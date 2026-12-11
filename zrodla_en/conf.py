@@ -85,7 +85,8 @@ language = 'en'
 
 # There are two options for replacing |today|: either, you set today to some
 # non-false value, then it is used:
-today = u'February 2026'
+import szablon
+today = szablon.build_month(language)  # data na okładce PDF-a: miesiąc budowania
 
 # Else, today_fmt is used as the format for a strftime call.
 #today_fmt = '%m-%d-%Y'
@@ -204,17 +205,9 @@ htmlhelp_basename = 'doc'
 
 # -- Options for LaTeX output ---------------------------------------------
 
-f = open(os.path.join(SHARED_DIR, 'latex.sty'), 'r', encoding='utf-8')
-PREAMBLE = f.read()
-
-latex_engine = 'xelatex'
-
-latex_elements = {
-	'papersize': 'a5paper',
-	'pointsize': '10pt',
-	'preamble': PREAMBLE,
-    'geometry': '\\usepackage[margin=0.75in]{geometry}'
-}
+# Wygląd PDF-a jest wspólny dla wszystkich języków: shared/szablon (latex.sty, druk/).
+import szablon
+globals().update(szablon.latex_settings())
 
 # Grouping the document tree into LaTeX files. List of tuples
 # (source start file, target name, title,
@@ -226,7 +219,7 @@ latex_documents = [
 
 # The name of an image file (relative to this directory) to place at the top of
 # the title page.
-latex_logo = 'static/logo.png'
+latex_logo = None  # logo jest na okładce (\pmcover w latex.sty)
 
 # For "manual" documents, if this is true, then toplevel headings are parts,
 # not chapters.

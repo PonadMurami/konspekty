@@ -1,7 +1,12 @@
+from docutils import nodes
 import sphinx.writers.html
 import sphinx.writers.latex
 import json
 import os
+
+# Do PDF-a (A5) i EPUB-a (z niego DOCX) zdjęcia nie muszą mieć 5000 px — zmniejszamy kopie w katalogu wyjściowym.
+PRINT_IMAGE_MAX_PX = 2000
+PRINT_JPEG_QUALITY = 90
 
 BaseTranslatorHtml = sphinx.writers.html.HTMLTranslator
 BaseTranslatorLatex = sphinx.writers.latex.LaTeXTranslator
@@ -41,9 +46,82 @@ class CustomLatexTranslator(BaseTranslatorLatex):
 
         self.body.append(text)
 
+
     def visit_attribution(self, node):
-        self.body.append('\\mynobreakpar\n\\begin{flushright}\n')
-        self.body.append(r'\textemdash\ ')
+        self.body.append('\n\\pmattribution{')
+
+    def depart_attribution(self, node):
+        self.body.append('}\n')
+
+    # tagi: „Tagi:” jako etykieta, każdy tag w polu, bez przecinków i linków
+    def visit_paragraph(self, node):
+        if 'tags' not in node.get('classes', []):
+            return BaseTranslatorLatex.visit_paragraph(self, node)
+        parts = []
+        for i, child in enumerate(node.children):
+            if isinstance(child, nodes.Element) and 'tags-sep-badge' in child.get('classes', []):
+                continue
+            text = child.astext().strip().strip(',').strip()
+            if text:
+                text = self.encode(text).replace('\\textasciitilde{}', '~')
+                parts.append('\\%s{%s}' % ('pmtagsintro' if i == 0 else 'pmtag', text))
+        self.body.append('\n\\begin{pmtags}%s\\end{pmtags}\n' % ''.join(parts))
+        raise nodes.SkipNode
+
+
+MONTHS = {
+    'pl': ['Styczeń', 'Luty', 'Marzec', 'Kwiecień', 'Maj', 'Czerwiec', 'Lipiec', 'Sierpień', 'Wrzesień',
+           'Październik', 'Listopad', 'Grudzień'],
+    'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
+           'November', 'December'],
+    'es': ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre',
+           'Noviembre', 'Diciembre'],
+    'pt': ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro',
+           'Novembro', 'Dezembro'],
+    'fr': ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre',
+           'Novembre', 'Décembre'],
+}
+
+
+def build_month(lang: str) -> str:
+    """Miesiąc i rok budowania (na okładkę PDF-a), np. „Grudzień 2026”."""
+    import datetime
+    today = datetime.date.today()
+    return f"{MONTHS[_normalize_lang_code(lang)][today.month - 1]} {today.year}"
+
+
+DRUK_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'druk')
+
+
+def latex_settings() -> dict:
+    """Wspólne ustawienia PDF-a dla wszystkich języków (wygląd w latex.sty)."""
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'latex.sty'), encoding='utf-8') as f:
+        preamble = f.read()
+    fonts = os.path.join(DRUK_DIR, 'fonts')
+    return {
+        'latex_engine': 'xelatex',
+        'latex_elements': {
+            'papersize': 'a5paper',
+            'pointsize': '10pt',
+            'extraclassoptions': 'openany,twoside',  # książka: strony parzyste i nieparzyste, rozdział od dowolnej
+            'fncychap': '',
+            'fontpkg': r'''
+\setmainfont{Noto Sans}
+\setsansfont{Noto Sans}
+\newfontfamily\pmserif{BonaNova}[Path=./, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic]
+''',
+            'sphinxsetup': 'TitleColor={HTML}{111111}, InnerLinkColor={HTML}{111111}, '
+                           'OuterLinkColor={HTML}{111111}, VerbatimColor={HTML}{F5F3EF}, '
+                           'VerbatimBorderColor={HTML}{F5F3EF}',
+            'geometry': '\\usepackage[top=16mm,bottom=22mm,inner=20mm,outer=15mm,footskip=11mm]{geometry}',
+            'maketitle': '\\pmcover',
+            'atendofbody': '\\pmbackcover',
+            'printindex': '',  # indeks byłby za tylną okładką
+            'preamble': preamble,
+        },
+        'latex_additional_files': [os.path.join(DRUK_DIR, 'pm-logo.pdf'), os.path.join(DRUK_DIR, 'pm-okladka.jpg')] + [
+            os.path.join(fonts, name) for name in ('BonaNova-Regular.ttf', 'BonaNova-Bold.ttf', 'BonaNova-Italic.ttf')],
+    }
 
 
 def _docname_to_url(baseurl: str, docname: str) -> str:
@@ -172,7 +250,48 @@ def add_i18n_context(app, pagename, templatename, context, doctree):
     context["lang_switch_lang"] = other_lang
 
 
+def _shrink_image(path: str) -> None:
+    try:
+        from PIL import Image
+    except ImportError:  # obraz bez Pillow: zostają oryginały
+        return
+    ext = os.path.splitext(path)[1].lower()
+    if ext not in ('.jpg', '.jpeg', '.png') or not os.path.isfile(path):
+        return
+    before = os.path.getsize(path)
+    with Image.open(path) as im:
+        im.load()
+        if max(im.size) > PRINT_IMAGE_MAX_PX:
+            im.thumbnail((PRINT_IMAGE_MAX_PX, PRINT_IMAGE_MAX_PX), Image.LANCZOS)
+        elif before < 400_000:
+            return
+        if ext == '.png':
+            im.save(path + '.tmp', 'PNG', optimize=True)
+        else:
+            im.convert('RGB').save(path + '.tmp', 'JPEG', quality=PRINT_JPEG_QUALITY, optimize=True, progressive=True)
+    if os.path.getsize(path + '.tmp') < before:
+        os.replace(path + '.tmp', path)
+    else:
+        os.remove(path + '.tmp')
+
+
+def _shrink_copied_images(app):
+    builder = app.builder
+    if builder.name not in ('latex', 'epub'):
+        return
+    original = builder.copy_image_files
+
+    def copy_and_shrink(*args, **kwargs):
+        original(*args, **kwargs)
+        target = os.path.join(builder.outdir, getattr(builder, 'imagedir', '') or '')
+        for name in builder.images.values():
+            _shrink_image(os.path.join(target, name))
+
+    builder.copy_image_files = copy_and_shrink
+
+
 def setup(app):
+    app.connect("builder-inited", _shrink_copied_images)
     app.connect("html-page-context", add_i18n_context)
 
     app.set_translator('html', CustomHTMLTranslator)

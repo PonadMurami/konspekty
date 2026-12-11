@@ -264,6 +264,9 @@ footer [role=contentinfo] p { text-transform: none; letter-spacing: 0; font-size
   html, body { height: auto; overflow: visible; }
   .wy-grid-for-nav { position: relative; height: auto; min-height: 100vh; }
 }
+/* skrypt RTD dodaje .stickynav (position: fixed), gdy okno jest wyższe niż menu – np. pionowy monitor;
+   wtedy menu wypadało z układu i zasłaniało treść */
+@media (min-width: 769px) { .wy-nav-side.stickynav { position: sticky; } }
 /* telefon: menu RTD wysuwane od góry — przyklejanie nie dotyczy */
 @media (max-width: 768px) { .wy-nav-side { top: 0 !important; } }
 /* lista menu nie może zasłaniać linii po prawej stronie panelu */

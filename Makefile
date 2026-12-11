@@ -173,12 +173,17 @@ mobi: epub
 	@echo "Build finished. The mobi files are in $(HTMLDIR)/(pl|en|es|pt|fr)."
 
 docx: epub
-	$(PANDOC) -o $(HTMLDIR)/pl/konspekty.docx $(HTMLDIR)/pl/konspekty.epub
-	$(PANDOC) -o $(HTMLDIR)/en/konspekty.docx $(HTMLDIR)/en/konspekty.epub
-	$(PANDOC) -o $(HTMLDIR)/es/konspekty.docx $(HTMLDIR)/es/konspekty.epub
-	$(PANDOC) -o $(HTMLDIR)/pt/konspekty.docx $(HTMLDIR)/pt/konspekty.epub
-	$(PANDOC) -o $(HTMLDIR)/fr/konspekty.docx $(HTMLDIR)/fr/konspekty.epub
-	@echo
+	python3 scripts/docx_pm.py reference $(BUILDDIR)/reference.docx
+	$(PANDOC) --reference-doc=$(BUILDDIR)/reference.docx --lua-filter=shared/szablon/druk/docx.lua -o $(HTMLDIR)/pl/konspekty.docx $(HTMLDIR)/pl/konspekty.epub
+	python3 scripts/docx_pm.py finish $(HTMLDIR)/pl/konspekty.docx
+	$(PANDOC) --reference-doc=$(BUILDDIR)/reference.docx --lua-filter=shared/szablon/druk/docx.lua -o $(HTMLDIR)/en/konspekty.docx $(HTMLDIR)/en/konspekty.epub
+	python3 scripts/docx_pm.py finish $(HTMLDIR)/en/konspekty.docx
+	$(PANDOC) --reference-doc=$(BUILDDIR)/reference.docx --lua-filter=shared/szablon/druk/docx.lua -o $(HTMLDIR)/es/konspekty.docx $(HTMLDIR)/es/konspekty.epub
+	python3 scripts/docx_pm.py finish $(HTMLDIR)/es/konspekty.docx
+	$(PANDOC) --reference-doc=$(BUILDDIR)/reference.docx --lua-filter=shared/szablon/druk/docx.lua -o $(HTMLDIR)/pt/konspekty.docx $(HTMLDIR)/pt/konspekty.epub
+	python3 scripts/docx_pm.py finish $(HTMLDIR)/pt/konspekty.docx
+	$(PANDOC) --reference-doc=$(BUILDDIR)/reference.docx --lua-filter=shared/szablon/druk/docx.lua -o $(HTMLDIR)/fr/konspekty.docx $(HTMLDIR)/fr/konspekty.epub
+	python3 scripts/docx_pm.py finish $(HTMLDIR)/fr/konspekty.docx
 	@echo "Build finished. The docx files are in $(HTMLDIR)/(pl|en|es|pt|fr)."
 
 release: clean html latexpdf epub mobi docx landing

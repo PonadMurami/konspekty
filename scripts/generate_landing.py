@@ -134,7 +134,7 @@ HTML = """<!doctype html>
             </nav>
           </div>
           <figure>
-            <img src="./pl/_static/pm/spotkanie.jpg?v=4" width="1200" height="800" alt="Spotkanie w&nbsp;małej grupie przy stole" />
+            __PHOTO__
           </figure>
         </div>
       </section>
@@ -166,6 +166,42 @@ HTML = """<!doctype html>
   </body>
 </html>
 """
+
+
+# Zdjęcia na stronie powitalnej (shared/szablon/sphinx_rtd_theme/static/pm): przy każdym odświeżeniu następne.
+PHOTOS = [
+    ("foto-pisanie.jpg", "Uczestnik pisze hebrajskie litery na kartce z&nbsp;ćwiczeniem"),
+    ("foto-litery.jpg", "Dłoń z&nbsp;pisakiem nad kartką z&nbsp;hebrajskimi literami"),
+    ("foto-notatnik.jpg", "Notatnik uczestnika z&nbsp;ogniskiem na okładce, położony na rozłożonych planach"),
+    ("foto-otwarty.jpg", "Otwarty notatnik z&nbsp;tekstem spotkania"),
+    ("foto-stos.jpg", "Stos notatników uczestnika z&nbsp;ogniskiem na okładce"),
+    ("foto-schematy.jpg", "Schematy i&nbsp;odręczne notatki z&nbsp;układania spotkań"),
+    ("foto-karteczki.jpg", "Kolorowe karteczki z&nbsp;odpowiedziami rozłożone na stole"),
+    ("foto-wydruki.jpg", "Wydrukowane konspekty spotkań rozłożone na stole"),
+]
+
+
+def photo_html() -> str:
+    """Skrypt zaraz za obrazkiem wybiera zdjęcie, zanim przeglądarka coś pobierze; bez JS zostaje pierwsze."""
+    import html
+    import json
+    base = "./pl/_static/pm/"
+    photos = json.dumps([[base + name, html.unescape(alt)] for name, alt in PHOTOS], ensure_ascii=False)
+    return f"""<img id="foto" width="1200" height="800" alt="" />
+            <script>
+              (function () {{
+                var photos = {photos}, i = Math.floor(Math.random() * photos.length);
+                try {{
+                  var last = parseInt(localStorage.getItem('konspekty-foto'), 10);
+                  if (last >= 0) i = (last + 1) % photos.length;
+                  localStorage.setItem('konspekty-foto', i);
+                }} catch (e) {{}}
+                var img = document.getElementById('foto');
+                img.alt = photos[i][1];
+                img.src = photos[i][0];
+              }})();
+            </script>
+            <noscript><style>#foto {{ display: none; }}</style><img src="{base}{PHOTOS[0][0]}" width="1200" height="800" alt="{PHOTOS[0][1]}" /></noscript>"""
 
 
 def count_outlines(src: str) -> tuple[int, int]:
@@ -210,7 +246,8 @@ def main() -> int:
         pages = pdf_pages(out_dir)
         pages_item = (f'<p class="item"><span class="num">{pages}</span><span class="label">stron w&nbsp;PDF</span></p>'
                       if pages else "")
-        f.write(HTML.replace("__CYCLES__", str(cycles)).replace("__MEETINGS__", str(meetings)).replace("__PAGES__", pages_item))
+        f.write(HTML.replace("__CYCLES__", str(cycles)).replace("__MEETINGS__", str(meetings)).replace("__PAGES__", pages_item)
+                .replace("__PHOTO__", photo_html()))
     return 0
 
 

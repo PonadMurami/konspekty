@@ -25,7 +25,7 @@ RUN apt-get update && \
       librsvg2-bin
 
 RUN wget -nv -O- https://download.calibre-ebook.com/linux-installer.sh | sh /dev/stdin
-RUN pip install sphinx-sitemap sphinx-design
+RUN pip install sphinx-sitemap sphinx-design Pillow fonttools
 RUN npm install grunt &&  npm install -g grunt
 
 CMD ["/bin/bash"]

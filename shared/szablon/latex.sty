@@ -37,3 +37,133 @@
   \parbox[t]{#1}{%
 }{}}
 \makeatother
+% =====================================================================
+% Druk w systemie wizualnym Ponad Murami (jak pm.css na stronie):
+% Bona Nova – tytuły, Noto Sans – tekst i etykiety; papier, czerń, szarość,
+% pomarańcz tylko w dużych tytułach; jedna linia: czarna 2 pt; bez cieni i zaokrągleń.
+% =====================================================================
+\definecolor{pmpaper}{HTML}{F5F3EF}
+\definecolor{pmink}{HTML}{111111}
+\definecolor{pmgrey}{HTML}{555555}
+\definecolor{pmaccent}{HTML}{D9531E}
+\color{pmink}
+\linespread{1.12}
+\usepackage{tikz}
+\usepackage{truncate}
+\usepackage[most]{tcolorbox}
+
+% etykieta: małe wersaliki z rozstrzeleniem, szara
+\newcommand{\pmlabel}[1]{{\normalfont\fontsize{7.5}{10}\selectfont\addfontfeatures{LetterSpace=12}\color{pmgrey}\MakeUppercase{#1}}}
+\newcommand{\pmfoot}[1]{{\normalfont\fontsize{7.5}{10}\selectfont\color{pmgrey}#1}}
+
+\makeatletter
+\renewcommand{\py@HeaderFamily}{\pmserif\bfseries}
+
+% ---------- okładka: zdjęcie ręki piszącej hebrajskie litery u góry, pomarańczowa apla jak menu strony ----------
+\definecolor{pmfill}{HTML}{DD6A38}
+\usetikzlibrary{calc}
+\newcommand{\pmcoverlabel}[1]{{\normalfont\fontsize{7.5}{10}\selectfont\addfontfeatures{LetterSpace=12}\color{pmink}\MakeUppercase{#1}}}
+\newcommand{\pmcover}{%
+  \begin{titlepage}%
+    \begin{tikzpicture}[remember picture,overlay]
+      \fill[pmfill] (current page.south west) rectangle (current page.north east);
+      \begin{scope}
+        \clip (current page.north west) rectangle ($(current page.north east)+(0,-0.52\paperheight)$);
+        \node[anchor=north, inner sep=0] at (current page.north) {\includegraphics[height=0.52\paperheight]{pm-okladka.jpg}};
+      \end{scope}
+      \draw[pmink, line width=2pt] ($(current page.north west)+(0,-0.52\paperheight)$) -- ($(current page.north east)+(0,-0.52\paperheight)$);
+      \node[anchor=south west, inner sep=0, text width=\paperwidth-34mm] at ($(current page.south west)+(17mm,18mm)$) {%
+        \includegraphics[width=30mm]{pm-logo.pdf}\par\vspace{12mm}
+        {\raggedright\pmserif\fontsize{28}{33}\selectfont\color{pmink}\@title\par}
+        \vspace{10pt}{\color{pmink}\rule{\linewidth}{2pt}}\par\vspace{8pt}
+        \pmcoverlabel{\@author}\hfill\pmcoverlabel{\@date}\par\vspace{10mm}
+        \pmcoverlabel{konspekty.ponadmurami.pl}};
+    \end{tikzpicture}%
+    \null
+  \end{titlepage}%
+  \cleardoublepage
+  \pmtitlepage
+}
+
+% ---------- tylna okładka: ostatnia, parzysta strona; apla jak z przodu ----------
+\newcommand{\pmbackcover}{%
+  \clearpage\ifodd\value{page}\thispagestyle{empty}\null\clearpage\fi
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[pmfill] (current page.south west) rectangle (current page.north east);
+    \node[anchor=south west, inner sep=0, text width=\paperwidth-34mm] at ($(current page.south west)+(17mm,18mm)$) {%
+      {\color{pmink}\rule{\linewidth}{2pt}}\par\vspace{10pt}
+      \includegraphics[width=30mm]{pm-logo.pdf}\hfill\raisebox{2mm}{\pmcoverlabel{konspekty.ponadmurami.pl}}};
+  \end{tikzpicture}%
+  \null
+}
+
+% ---------- strona tytułowa (wewnętrzna): papier, logo, tytuł, linia ----------
+\newcommand{\pmtitlepage}{%
+  \begin{titlepage}%
+    \begin{tikzpicture}[remember picture,overlay]
+      \fill[pmpaper] (current page.south west) rectangle (current page.north east);
+    \end{tikzpicture}%
+    \noindent\includegraphics[width=36mm]{pm-logo.pdf}\par
+    \vspace*{\stretch{2}}
+    {\raggedright\pmserif\fontsize{30}{35}\selectfont\color{pmink}\@title\par}
+    \vspace{14pt}\noindent{\color{pmink}\rule{\linewidth}{2pt}}\par\vspace{10pt}
+    \noindent\pmlabel{\@author}\par\vspace{4pt}
+    \noindent\pmlabel{\@date}\par
+    \vspace*{\stretch{3}}
+    \noindent\pmlabel{konspekty.ponadmurami.pl}\par
+  \end{titlepage}%
+  \cleardoublepage
+}
+
+% ---------- nagłówki ----------
+\titleformat{\chapter}[display]{\pmserif\raggedright\color{pmink}}
+  {\pmlabel{\chaptertitlename}\\[6pt]{\fontsize{56}{56}\selectfont\color{pmaccent}\thechapter}}
+  {12pt}{\fontsize{24}{29}\selectfont}[\vspace{12pt}{\color{pmink}\titlerule[2pt]}]
+\titleformat{name=\chapter,numberless}[display]{\pmserif\raggedright\color{pmink}}
+  {}{0pt}{\fontsize{24}{29}\selectfont}[\vspace{12pt}{\color{pmink}\titlerule[2pt]}]
+\titlespacing*{\chapter}{0pt}{0pt}{20pt}
+\titleformat{\section}[block]{{\color{pmink}\titlerule[2pt]}\vspace{8pt}\pmserif\bfseries\fontsize{15}{19}\selectfont\raggedright\color{pmink}}
+  {}{0em}{}
+\titlespacing*{\section}{0pt}{20pt}{12pt}
+% w obrębie konspektu numer lokalny: „6. Modlitwa”, nie „39.4.6”
+\titleformat{\subsection}{\pmserif\bfseries\fontsize{12.5}{16}\selectfont\raggedright\color{pmink}}{\arabic{subsection}.}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{16pt}{6pt}
+\titleformat{\subsubsection}{\pmserif\bfseries\fontsize{11}{14}\selectfont\raggedright\color{pmink}}{\arabic{subsection}.\arabic{subsubsection}.}{0.5em}{}
+
+% ---------- stopka książkowa: numer przy zewnętrznej krawędzi, obok nazwa cyklu (parzyste) lub spotkania (nieparzyste) ----------
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\fancypagestyle{normal}{%
+  \fancyhf{}%
+  \fancyfoot[LE]{\pmfoot{\thepage\hspace{12pt}\truncate{0.8\textwidth}{\nouppercase{\leftmark}}}}%
+  \fancyfoot[RO]{\pmfoot{\truncate{0.8\textwidth}{\nouppercase{\rightmark}}\hspace{12pt}\thepage}}%
+  \renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}}
+\fancypagestyle{plain}{%
+  \fancyhf{}\fancyfoot[LE,RO]{\pmfoot{\thepage}}%
+  \renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}}
+
+% ---------- cytaty: pomarańczowy cudzysłów, tekst szeryfowy, podpis jako etykieta ----------
+\newcommand{\pmquotemark}{\smash{\raisebox{-0.55\height}{\fontsize{44}{44}\selectfont\color{pmaccent}„}}}
+\renewenvironment{quote}
+  {\list{}{\leftmargin=2.6em\rightmargin=0.6em\labelwidth=2em\labelsep=0.5em\topsep=10pt plus 2pt\parsep=4pt}%
+   \item[\pmquotemark]\pmserif\fontsize{11}{15.5}\selectfont\ignorespaces}
+  {\endlist}
+\newcommand{\pmattribution}[1]{\par\nopagebreak\vspace{3pt}{\raggedright\pmlabel{#1}\par}}
+
+% ---------- uwagi dla animatora: pole w kolorze papieru, etykieta zamiast paska ----------
+\tcbset{pmnote/.style={enhanced, breakable, colback=pmpaper, colframe=pmpaper, boxrule=0pt, arc=0pt,
+          left=9pt, right=9pt, top=8pt, bottom=8pt, before skip=10pt, after skip=12pt},
+        pmloud/.style={pmnote, borderline west={2pt}{0pt}{pmink}}}
+\def\pm@loud@warning{}\def\pm@loud@important{}\def\pm@loud@danger{}\def\pm@loud@caution{}
+\def\pm@loud@attention{}\def\pm@loud@error{}
+\renewenvironment{sphinxadmonition}[2]
+  {\edef\pm@opts{\ifcsname pm@loud@#1\endcsname pmloud\else pmnote\fi}%
+   \expandafter\tcolorbox\expandafter[\pm@opts]%
+   \ifcsname pm@loud@#1\endcsname{\colorlet{pmgrey}{pmink}\pmlabel{#2}}\else\pmlabel{#2}\fi\par\vspace{4pt}}
+  {\endtcolorbox}
+
+% ---------- tagi: pola w kolorze papieru, bez linków ----------
+\newenvironment{pmtags}{\par\noindent\raggedright\setlength{\fboxsep}{3pt}}{\par\vspace{6pt}}
+\newcommand{\pmtagsintro}[1]{\pmlabel{#1}\hspace{4pt}}
+\newcommand{\pmtag}[1]{\colorbox{pmpaper}{\normalfont\fontsize{7.5}{9}\selectfont\addfontfeatures{LetterSpace=8}\color{pmink}\MakeUppercase{#1}}\hspace{3pt}\allowbreak}
+\makeatother
