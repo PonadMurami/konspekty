@@ -181,7 +181,7 @@ docx: epub
 	@echo
 	@echo "Build finished. The docx files are in $(HTMLDIR)/(pl|en|es|pt|fr)."
 
-release: clean html latexpdf epub mobi docx
+release: clean html latexpdf epub mobi docx landing
 
 latex:
 	$(SPHINXBUILD) -b latex $(ALLSPHINXOPTS_PL) $(BUILDDIR)/latex/pl
