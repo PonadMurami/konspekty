@@ -2,29 +2,21 @@
   {% if next or prev %}
     <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
       {% if next %}
-        <a href="{{ next.link|e }}" class="btn btn-neutral float-right" title="{{ next.title|striptags|e }}"> dalej <span class="fa fa-arrow-circle-right"></span></a>
+        <a href="{{ next.link|e }}" class="btn btn-neutral float-right" title="{{ next.title|striptags|e }}"> dalej</a>
       {% endif %}
       {% if prev %}
-        <a href="{{ prev.link|e }}" class="btn btn-neutral" title="{{ prev.title|striptags|e }}"><span class="fa fa-arrow-circle-left"></span> wstecz </a>
+        <a href="{{ prev.link|e }}" class="btn btn-neutral" title="{{ prev.title|striptags|e }}"> wstecz </a>
       {% endif %}
     </div>
   {% endif %}
 
   <hr/>
 
-  <div role="contentinfo">
-    <p>
-    {%- if show_copyright %}
-      {%- if hasdoc('copyright') %}
-        {% trans path=pathto('copyright'), copyright=copyright|e %}&copy; <a href="{{ path }}">Copyright</a> {{ copyright }}.{% endtrans %}
-      {%- else %}
-        {% trans copyright=copyright|e %}&copy; Copyright {{ copyright }}.{% endtrans %}
-      {%- endif %}
-    {%- endif %}
-
-    {%- if last_updated %}
-      {% trans last_updated=last_updated|e %}Last updated on {{ last_updated }}.{% endtrans %}
-    {%- endif %}
+  <div role="contentinfo" class="pm-foot">
+    <a class="pm-foot-logo" href="https://ponadmurami.pl/"><img src="{{ pathto('_static/pm/logo.svg', 1) }}" alt="Ponad Murami"></a>
+    <p class="pm-foot-text">
+      <span class="pm-foot-org">{{ (copyright.split(', ', 1)[-1])|e }}</span>
+      <a href="https://ponadmurami.pl/">ponadmurami.pl</a>
     </p>
   </div>
 </footer>

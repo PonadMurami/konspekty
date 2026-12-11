@@ -3,11 +3,21 @@ import sys
 
 
 HTML = """<!doctype html>
-<html class="no-js" lang="en">
+<html class="no-js" lang="pl">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ponad Murami – Konspekty</title>
+    <meta name="description" content="Gotowe spotkania formacyjne dla małych grup: cel, pytania, teksty i metody pracy dla animatora. Za darmo, w pięciu językach.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ponad Murami">
+    <meta property="og:title" content="Konspekty spotkań w małych grupach">
+    <meta property="og:description" content="Gotowe spotkania formacyjne: cel, pytania, teksty i metody pracy dla animatora. Za darmo, w pięciu językach.">
+    <meta property="og:url" content="https://konspekty.ponadmurami.pl/">
+    <meta property="og:image" content="https://konspekty.ponadmurami.pl/pl/_static/pm/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="robots" content="index,follow" />
 
     <link rel="alternate" hreflang="pl" href="./pl/" />
@@ -16,146 +26,176 @@ HTML = """<!doctype html>
     <link rel="alternate" hreflang="pt" href="./pt/" />
     <link rel="alternate" hreflang="fr" href="./fr/" />
     <link rel="alternate" hreflang="x-default" href="./" />
-
-    <!-- Typography + color palette inspired by sphinx_rtd_theme -->
-    <link rel="stylesheet" href="./pl/_static/css/fonts.css" type="text/css" />
-    <link rel="stylesheet" href="./pl/_static/css/theme.css" type="text/css" />
     <link rel="shortcut icon" href="./pl/_static/favicon.ico" />
 
+    <!-- System wizualny Ponad Murami (Diakonia → Baza wiedzy → Identyfikacja) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bona+Nova:wght@400&family=Noto+Sans:wght@400;600&display=swap&subset=latin-ext" />
     <style>
-      /* Keep it simple: centered logo + two language buttons. */
       :root {
-        --pm-accent: #2980b9; /* RTD blue */
-        --pm-bg: #edf0f2;     /* RTD body background */
-        --pm-text: #404040;   /* RTD text */
-        --pm-card: #ffffff;
-        --pm-border: #e1e4e5;
+        --paper: #F5F3EF; --white: #FFFFFF; --ink: #111111; --grey: #555555; --accent: #D9531E;
+        --line: 2px solid var(--ink);
+        --serif: 'Bona Nova', Georgia, serif; --sans: 'Noto Sans', system-ui, sans-serif;
       }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; }
+      body { background: var(--paper); color: var(--ink); font: 400 16px/24px var(--sans); }
+      a { color: var(--ink); }
+      .wrap { max-width: 1280px; margin: 0 auto; padding: 0 64px; }
+      .label { font: 400 13px/16px var(--sans); text-transform: uppercase; letter-spacing: .14em; color: var(--grey); margin: 0 0 16px; }
+      .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; }
 
-      html, body { height: 100%; }
-      body {
-        margin: 0;
-        background: radial-gradient(1200px 600px at 50% 20%, rgba(41,128,185,0.14), rgba(41,128,185,0.0) 60%),
-                    var(--pm-bg);
-        color: var(--pm-text);
-      }
+      header { border-bottom: var(--line); }
+      header .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 24px; padding-bottom: 24px; }
+      header img { display: block; width: 136px; height: auto; }
+      header a.site { text-decoration: none; }
+      header a.site:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 
-      .pm-wrap {
-        min-height: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 28px 18px;
-      }
+      .hero { padding: 96px 0; }
+      .hero .text { grid-column: 1 / span 6; align-self: center; }
+      .hero figure { grid-column: 8 / span 5; margin: 0; }
+      .hero img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+      h1 { font: 400 64px/72px var(--serif); margin: 0 0 24px; text-wrap: balance; }
+      h1 .hl { color: var(--accent); }
+      .lead { margin: 0 0 8px; max-width: 34em; }
+      .lead + .lead { color: var(--grey); margin-bottom: 48px; }
 
-      .pm-card {
-        width: 100%;
-        max-width: 520px;
-        background: var(--pm-card);
-        border: 1px solid var(--pm-border);
-        border-radius: 12px;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-        padding: 34px 30px 26px;
-        text-align: center;
-      }
+      .langs { display: grid; grid-template-columns: repeat(5, max-content); border: var(--line); width: max-content; max-width: 100%; }
+      .langs a { display: flex; align-items: center; justify-content: center; height: 48px; padding: 0 24px;
+        background: var(--white); color: var(--ink); text-decoration: none; }
+      .langs a + a { border-left: var(--line); }
+      .langs a:first-child { background: var(--ink); color: var(--white); }
+      .langs a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+      a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 
-      .pm-logo-badge {
-        width: 132px;
-        height: 132px;
-        margin: 0 auto 14px;
-        border-radius: 999px;
-        background: var(--pm-accent);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        box-shadow: 0 10px 18px rgba(41, 128, 185, 0.22);
-      }
-      .pm-logo {
-        width: 92px;
-        height: auto;
-        display: block;
-      }
+      .numbers { border-top: var(--line); padding: 64px 0; }
+      .numbers .wrap { display: flex; flex-wrap: wrap; gap: 32px 24px; }
+      .numbers .item { flex: 1 1 0; min-width: 160px; margin: 0; }
+      .num { display: block; font: 400 64px/72px var(--serif); color: var(--accent); }
 
-      .pm-title {
-        margin: 0 0 8px;
-        font-size: 22px;
-        line-height: 1.25;
-      }
+      .get { border-top: var(--line); padding: 64px 0 96px; }
+      .get h2 { grid-column: 1 / span 4; font: 400 28px/32px var(--serif); margin: 0; }
+      .get p { grid-column: 1 / span 4; margin: 16px 0 0; color: var(--grey); }
+      .tiles { grid-column: 6 / span 7; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; align-self: start; }
+      .tile { display: block; background: var(--white); padding: 24px; text-decoration: none; color: var(--ink); }
+      .tile:hover, .tile:focus-visible { outline: var(--line); outline-offset: -2px; }
+      .tile b { display: block; font: 400 28px/32px var(--serif); margin-top: 8px; }
 
-      .pm-subtitle {
-        margin: 0 0 18px;
-        opacity: 0.85;
-        font-size: 15px;
-        line-height: 1.5;
-      }
+      footer { border-top: var(--line); }
+      footer .wrap { padding-top: 24px; padding-bottom: 32px; color: var(--grey); }
+      footer a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 
-      .pm-actions {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 12px;
-        margin-top: 8px;
+      @media (max-width: 1023px) {
+        .wrap { padding: 0 40px; }
+        .grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+        .hero .text, .hero figure { grid-column: 1 / -1; }
+        .hero figure { margin-top: 64px; }
+        .get h2, .get p, .tiles { grid-column: 1 / -1; }
+        .tiles { margin-top: 32px; }
       }
-
-      a.pm-btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 10px 14px;
-        border-radius: 8px;
-        font-weight: 700;
-        text-decoration: none;
-        border: 1px solid rgba(0, 0, 0, 0.1);
-        background: #f3f6f6; /* RTD neutral */
-        color: #404040;
-        border-color: var(--pm-border);
-      }
-      a.pm-btn:hover { background: #e5ebeb; }
-
-      /* Highlight Polish as primary, others secondary/equal */
-      a.pm-btn.primary {
-        background: var(--pm-accent);
-        color: #fff;
-        border-color: rgba(0, 0, 0, 0.12);
-        grid-column: span 2; /* Make the main one full width if we want, or just let it flow */
-      }
-      a.pm-btn.primary:hover { background: #2e8ece; }
-
-      .pm-footer {
-        margin-top: 18px;
-        font-size: 12px;
-        opacity: 0.7;
-      }
-
-      @media (max-width: 420px) {
-        .pm-actions { grid-template-columns: 1fr; }
-        a.pm-btn.primary { grid-column: span 1; }
-        .pm-card { padding: 28px 22px 22px; }
+      @media (max-width: 767px) {
+        .wrap { padding: 0 24px; }
+        .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 16px; }
+        .hero { padding: 64px 0; }
+        .hero figure { margin-top: 48px; }
+        h1 { font-size: 40px; line-height: 48px; }
+        .langs { grid-template-columns: 1fr; width: 100%; }
+        .langs a + a { border-left: 0; border-top: var(--line); }
+        .numbers { padding: 48px 0; }
+        .numbers .item { flex-basis: 40%; min-width: 120px; }
+        .num { font-size: 40px; line-height: 48px; }
+        .get { padding: 48px 0 64px; }
+        .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       }
     </style>
   </head>
   <body>
-    <main class="pm-wrap" role="main">
-      <section class="pm-card" aria-label="Language selection">
-        <div class="pm-logo-badge" aria-hidden="true">
-          <img class="pm-logo" src="./pl/_static/logo.svg" alt="" />
+    <header>
+      <div class="wrap">
+        <a href="https://ponadmurami.pl/"><img src="./pl/_static/pm/logo.svg" alt="Ponad Murami" /></a>
+        <a class="site" href="https://ponadmurami.pl/">ponadmurami.pl</a>
+      </div>
+    </header>
+    <main role="main">
+      <section class="hero">
+        <div class="wrap grid">
+          <div class="text">
+            <p class="label">Wybierz język / Choose language</p>
+            <h1>Konspekty <span class="hl">spotkań</span> w&nbsp;małych grupach</h1>
+            <p class="lead">Gotowe spotkania formacyjne: cel, pytania, teksty i&nbsp;metody pracy dla animatora. Za darmo, w&nbsp;pięciu językach.</p>
+            <p class="lead" lang="en">Ready-to-use outlines for small group meetings, free, in five languages.</p>
+            <nav class="langs" aria-label="Język / Language">
+              <a href="./pl/" lang="pl">Polski</a>
+              <a href="./en/" lang="en">English</a>
+              <a href="./es/" lang="es">Español</a>
+              <a href="./pt/" lang="pt">Português</a>
+              <a href="./fr/" lang="fr">Français</a>
+            </nav>
+          </div>
+          <figure>
+            <img src="./pl/_static/pm/spotkanie.jpg?v=4" width="1200" height="800" alt="Spotkanie w&nbsp;małej grupie przy stole" />
+          </figure>
         </div>
-        <h1 class="pm-title">Konspekty spotkań</h1>
-        <p class="pm-subtitle">Wybierz język / Choose language</p>
-
-        <div class="pm-actions">
-          <a class="pm-btn primary" href="./pl/" lang="pl">Polski</a>
-          <a class="pm-btn" href="./en/" lang="en">English</a>
-          <a class="pm-btn" href="./es/" lang="es">Español</a>
-          <a class="pm-btn" href="./pt/" lang="pt">Português</a>
-          <a class="pm-btn" href="./fr/" lang="fr">Français</a>
+      </section>
+      <section class="numbers" aria-label="Liczby">
+        <div class="wrap">
+          <p class="item"><span class="num">20+</span><span class="label">lat wspólnej drogi</span></p>
+          <p class="item"><span class="num">__CYCLES__</span><span class="label">cykli spotkań</span></p>
+          <p class="item"><span class="num">__MEETINGS__</span><span class="label">konspektów</span></p>
+          __PAGES__
+          <p class="item"><span class="num">5</span><span class="label">języków</span></p>
         </div>
-
-        <div class="pm-footer">Diakonia Ponad Murami</div>
+      </section>
+      <section class="get">
+        <div class="wrap grid">
+          <h2>Całość do pobrania</h2>
+          <p>Wszystkie konspekty po polsku w&nbsp;jednym pliku: do druku i&nbsp;na czytnik.</p>
+          <div class="tiles">
+            <a class="tile" href="./pl/konspekty.pdf"><span class="label">Druk</span><b>PDF</b></a>
+            <a class="tile" href="./pl/konspekty.epub"><span class="label">Czytnik</span><b>EPUB</b></a>
+            <a class="tile" href="./pl/konspekty.mobi"><span class="label">Kindle</span><b>MOBI</b></a>
+            <a class="tile" href="./pl/konspekty.docx"><span class="label">Edycja</span><b>DOCX</b></a>
+          </div>
+        </div>
       </section>
     </main>
+    <footer>
+      <div class="wrap">Diakonia <a href="https://ponadmurami.pl/">Ponad Murami</a></div>
+    </footer>
   </body>
 </html>
 """
+
+
+def count_outlines(src: str) -> tuple[int, int]:
+    """Cykle = katalogi z index.rst (bez tagów i static), konspekty = pozostałe pliki .rst w nich."""
+    cycles = meetings = 0
+    for name in sorted(os.listdir(src)):
+        path = os.path.join(src, name)
+        if name in ("static", "tag") or name.startswith(("_", ".")) or not os.path.isfile(os.path.join(path, "index.rst")):
+            continue
+        cycles += 1
+        meetings += sum(1 for f in os.listdir(path) if f.endswith(".rst") and f != "index.rst")
+    return cycles, meetings
+
+
+def pdf_pages(out_dir: str) -> int:
+    """Liczba stron polskiego PDF: z logu LaTeX-a (make latexpdf), a bez niego z samego pliku przez pypdf."""
+    import re
+    log = os.path.join(out_dir, "..", "latex", "pl", "konspekty.log")
+    try:
+        with open(log, encoding="latin-1") as f:
+            found = re.findall(r"Output written on konspekty\.pdf \((\d+) pages", f.read())
+        if found:
+            return int(found[-1])
+    except OSError:
+        pass
+    try:
+        from pypdf import PdfReader
+        return len(PdfReader(os.path.join(out_dir, "pl", "konspekty.pdf")).pages)
+    except Exception:
+        return 0
 
 
 def main() -> int:
@@ -163,10 +203,14 @@ def main() -> int:
         print("Usage: generate_landing.py <output_html_dir>", file=sys.stderr)
         return 2
     out_dir = sys.argv[1]
+    cycles, meetings = count_outlines(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "zrodla_pl"))
     os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, "index.html")
     with open(out_path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(HTML)
+        pages = pdf_pages(out_dir)
+        pages_item = (f'<p class="item"><span class="num">{pages}</span><span class="label">stron w&nbsp;PDF</span></p>'
+                      if pages else "")
+        f.write(HTML.replace("__CYCLES__", str(cycles)).replace("__MEETINGS__", str(meetings)).replace("__PAGES__", pages_item))
     return 0
 
 

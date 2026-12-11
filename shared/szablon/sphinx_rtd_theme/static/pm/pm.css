@@ -1,0 +1,342 @@
+/* Konspekty w systemie wizualnym Ponad Murami (Ola, wersja z 10.12.2026; Diakonia → Baza wiedzy → Identyfikacja).
+   Nakładka na sphinx_rtd_theme: zmienia kroje, kolory, linie i przyciski, a nie układ (system to nie przebudowa).
+   Bona Nova – tytuły, Noto Sans – tekst i etykiety; papier, czerń, szarość, pomarańcz tylko w tytułach ≥ 28 px;
+   jedna linia: czarna 2 px; bez cieni, zaokrągleń i gradientów. */
+:root {
+  --paper: #F5F3EF; --white: #FFFFFF; --ink: #111111; --grey: #555555;
+  --accent: #D9531E; --fill: #DD6A38;
+  --line: 2px solid var(--ink);
+  --serif: 'Bona Nova', Georgia, serif;
+  --sans: 'Noto Sans', system-ui, sans-serif;
+}
+
+/* ---------- podstawa ---------- */
+body, .wy-body-for-nav, .wy-nav-content-wrap, .wy-nav-content { background: var(--paper); }
+body { color: var(--ink); font: 400 16px/24px var(--sans); }
+.wy-nav-content { max-width: 880px; padding: 48px 64px 64px; }
+.rst-content p, .rst-content li, .rst-content dd, .rst-content td, .rst-content .line-block { font: 400 16px/24px var(--sans); color: var(--ink); }
+.rst-content p { margin: 0 0 24px; }
+strong, b { font-weight: 600; }
+* { border-radius: 0 !important; box-shadow: none !important; text-shadow: none !important; }
+
+/* ---------- tytuły: Bona Nova, niepogrubione ---------- */
+h1, h2, h3, h4, h5, h6, .rst-content .toctree-wrapper p.caption { font-family: var(--serif); font-weight: 400; color: var(--ink); }
+.rst-content h1 { font-size: 64px; line-height: 72px; margin: 0 0 32px; text-wrap: balance; }
+/* sekcja zaczyna się linią */
+.rst-content h2 { font-size: 28px; line-height: 32px; border-top: var(--line); padding-top: 24px; margin: 48px 0 24px; }
+.rst-content h3, .rst-content h4, .rst-content h5, .rst-content h6 { font-size: 28px; line-height: 32px; margin: 32px 0 16px; }
+/* nagłówek tuż pod tytułem strony nie dostaje drugiej linii */
+.rst-content .headerlink { color: var(--grey); font-family: var(--sans); font-size: 16px; }
+
+/* ---------- linki: czarne, zawsze podkreślone 2 px ---------- */
+a, a:visited, .rst-content a, .rst-content a:visited { color: var(--ink); }
+.rst-content a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.rst-content a:hover { color: var(--ink); text-decoration-color: var(--accent); }
+.rst-content a.headerlink { text-decoration: none; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+
+/* ---------- etykiety (okruszki, podpis cytatu, tytuły ramek) ---------- */
+.wy-breadcrumbs, .wy-breadcrumbs li, .wy-breadcrumbs a, .rst-content .admonition-title,
+.rst-content blockquote .attribution, .wy-nav-side h3, .rst-content .tags > span:first-child, footer [role=contentinfo] p {
+  font: 400 13px/16px var(--sans); text-transform: uppercase; letter-spacing: .14em; color: var(--grey);
+}
+.wy-breadcrumbs { margin: 0; padding: 0; }
+.wy-breadcrumbs a { text-decoration: none; }
+.wy-breadcrumbs a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; color: var(--ink); }
+.wy-breadcrumbs li.wy-breadcrumbs-aside a { text-transform: none; letter-spacing: 0; }
+div[role=navigation] > hr { display: none; }
+.wy-breadcrumbs + hr, .rst-content > div[role=navigation] { margin-bottom: 48px; }
+
+/* ---------- menu boczne: papier, sam tekst, linia oddziela je od treści ---------- */
+.wy-nav-side { background: var(--paper); border-right: var(--line); }
+.wy-side-nav-search { background: var(--paper); padding: 32px 24px 24px; text-align: left; border-bottom: var(--line); margin-bottom: 0; }
+.wy-side-nav-search img.logo { display: block; width: 160px; height: auto; max-width: none; margin: 0 0 24px; padding: 0; background: none; }
+.wy-side-nav-search > a.pm-project, .wy-side-nav-search > a { display: block; color: var(--ink); font: 400 28px/32px var(--serif); margin: 0 0 24px; text-decoration: none; }
+.wy-side-nav-search > a:hover { background: none; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.wy-side-nav-search > a.fa:before { content: none; }
+.wy-side-nav-search input[type=text] {
+  width: 100%; height: 48px; padding: 0 16px; border: 0; background: var(--white); color: var(--ink);
+  font: 400 16px/24px var(--sans);
+}
+.wy-side-nav-search input[type=text]:focus { outline: 0; box-shadow: inset 0 0 0 2px var(--ink) !important; }
+.wy-side-nav-search input::placeholder { color: var(--grey); }
+
+.wy-nav-side h3 { padding: 0 24px; margin: 32px 0 8px; }
+.wy-menu-vertical { width: 300px; }
+.wy-menu-vertical a, .wy-menu-vertical li.current a, .wy-menu-vertical li.toctree-l2 a, .wy-menu-vertical li.toctree-l3 a,
+.wy-menu-vertical li.current > a, .wy-menu-vertical li.on a, .wy-menu-vertical li.toctree-l2.current > a,
+.wy-menu-vertical li.toctree-l2.current li.toctree-l3 > a {
+  color: var(--ink); background: none; border: 0; font: 400 16px/24px var(--sans); padding: 4px 24px;
+}
+.wy-menu-vertical li.toctree-l2 a { padding-left: 40px; color: var(--grey); }
+.wy-menu-vertical li.toctree-l3 a { padding-left: 56px; color: var(--grey); }
+.wy-menu-vertical a:hover, .wy-menu-vertical li.current a:hover, .wy-menu-vertical li.toctree-l2 a:hover {
+  background: none; color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px;
+}
+/* bieżąca strona: podkreślenie, bez tła */
+.wy-menu-vertical li.current > a, .wy-menu-vertical a.current, .wy-menu-vertical li.toctree-l2.current > a {
+  color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; font-weight: 400;
+}
+.wy-menu-vertical li.current, .wy-menu-vertical li.current ul, .wy-menu-vertical li.toctree-l2.current, .wy-menu-vertical li.toctree-l2.current li.toctree-l3 { background: none; }
+.wy-menu-vertical a span.toctree-expand, .wy-menu-vertical li.current > a span.toctree-expand { color: var(--grey); }
+.wy-menu-vertical ul { margin-bottom: 0; }
+.wy-menu-vertical > ul { padding: 0 0 8px; }
+.wy-menu-vertical p.caption { color: var(--grey); }
+
+/* ---------- pasek na telefonie ---------- */
+.wy-nav-top { background: var(--paper); color: var(--ink); border-bottom: var(--line); padding: 8px 24px; line-height: 32px; text-align: left; }
+.wy-nav-top a { color: var(--ink); font: 400 16px/32px var(--sans); text-decoration: none; }
+.wy-nav-top i { color: var(--ink); font-size: 24px; padding: 4px 16px 4px 0; }
+.wy-nav-top img { display: none; }
+
+/* ---------- tagi: białe pola, ramka po najechaniu (jak kafel) ---------- */
+.rst-content .sd-badge, .rst-content a.sd-badge {
+  display: inline-block; background: var(--white) !important; color: var(--ink) !important; border: 0;
+  font: 400 13px/16px var(--sans); text-transform: uppercase; letter-spacing: .14em;
+  padding: 8px 8px; margin: 0 4px 8px 0; text-decoration: none;
+}
+.rst-content a.sd-badge:hover, .rst-content a.sd-badge:focus-visible { outline: var(--line); outline-offset: -2px; }
+.rst-content .tags-sep-badge { display: none; }
+.rst-content .tags { margin-bottom: 48px; }
+
+/* ---------- cytaty: bez tła i ozdobnego cudzysłowu; linia jak przy grupie informacji ---------- */
+section > blockquote, .rst-content blockquote {
+  max-width: none; background: none; border: 0; border-left: var(--line); margin: 0 0 24px; padding: 0 0 0 24px;
+  font-style: italic;
+}
+section > blockquote:before { content: none; }
+.rst-content blockquote p, .rst-content blockquote .line-block { margin-bottom: 8px; }
+.rst-content blockquote .attribution { font-style: normal; margin-top: 8px; }
+
+/* ---------- uwagi dla animatora: biała przestrzeń działania, etykieta zamiast kolorowego paska ---------- */
+.rst-content .admonition, .rst-content .note, .rst-content .warning, .rst-content .important, .rst-content .tip, .rst-content .hint,
+.rst-content .attention, .rst-content .caution, .rst-content .danger, .rst-content .error, .rst-content .seealso {
+  background: var(--white); padding: 24px; margin: 0 0 24px; border: 0;
+}
+.rst-content .admonition-title, .rst-content .note .admonition-title, .rst-content .warning .admonition-title,
+.rst-content .important .admonition-title, .rst-content .tip .admonition-title {
+  background: none; margin: 0 0 16px; padding: 0; font-weight: 400;
+}
+/* ostrzeżenie różni się jednym parametrem: czarną etykietą zamiast szarej */
+.rst-content .warning .admonition-title, .rst-content .important .admonition-title, .rst-content .danger .admonition-title { color: var(--ink); }
+.rst-content .admonition-title:before { content: none; }
+.rst-content .admonition > :last-child { margin-bottom: 0; }
+
+/* ---------- tabele: linie 2 px ---------- */
+.rst-content table.docutils, .wy-table-bordered-all { border: var(--line); background: var(--white); }
+.rst-content table.docutils td, .rst-content table.docutils th, .wy-table-bordered-all td {
+  border: 0; border-top: var(--line); background: var(--white) !important; padding: 8px 16px; font-size: 16px;
+}
+.rst-content table.docutils thead th { font: 400 13px/16px var(--sans); text-transform: uppercase; letter-spacing: .14em; color: var(--grey); border-top: 0; }
+.rst-content table.docutils tr:first-child td { border-top: 0; }
+.rst-content table.docutils thead + tbody tr:first-child td { border-top: var(--line); }
+
+/* ---------- inne elementy treści ---------- */
+.rst-content hr, footer hr { border: 0; border-top: var(--line); margin: 48px 0; }
+.rst-content img { margin: 24px 0; }
+.rst-content code, .rst-content tt, code { background: var(--white); border: 0; color: var(--ink); font-size: 14px; padding: 0 4px; }
+.rst-content pre, .rst-content div[class^='highlight'] { background: var(--white); border: 0; }
+.rst-content dl dt { font: 400 28px/32px var(--serif); background: none; border: 0; color: var(--ink); padding: 0; margin: 24px 0 8px; }
+.rst-content ol li::marker { color: var(--ink); }
+
+/* ---------- przyciski: 48 px, czarny „dalej”, biały „wstecz” obok ważniejszego ---------- */
+.btn, .rst-footer-buttons .btn {
+  display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 24px;
+  border: var(--line); background: var(--ink); color: var(--white) !important; font: 400 16px/24px var(--sans);
+  text-decoration: none; text-transform: none; letter-spacing: 0;
+}
+.btn-neutral, .btn-neutral:visited { background: var(--ink) !important; color: var(--white) !important; }
+.rst-footer-buttons .btn-neutral:not(.float-right) { background: var(--white) !important; color: var(--ink) !important; }
+.btn:hover, .btn-neutral:hover { background: var(--ink) !important; color: var(--white) !important; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.rst-footer-buttons .btn .fa { display: none; }
+.rst-footer-buttons { margin: 64px 0 0; }
+
+/* ---------- stopka: zwykły tekst ---------- */
+footer [role=contentinfo] p { text-transform: none; letter-spacing: 0; font-size: 13px; }
+
+/* ---------- telefon ---------- */
+@media (max-width: 767px) {
+  .wy-nav-content { padding: 24px 24px 48px; }
+  .rst-content h1 { font-size: 40px; line-height: 48px; margin-bottom: 24px; }
+  .wy-breadcrumbs li.wy-breadcrumbs-aside { display: none; }
+  .rst-footer-buttons { display: flex; flex-direction: column-reverse; gap: 16px; }
+  .rst-footer-buttons .btn { width: 100%; float: none !important; }
+  section > blockquote, .rst-content blockquote { padding-left: 16px; }
+}
+@media (max-width: 768px) {
+  .wy-nav-side { border-right: var(--line); }
+}
+
+/* okruszki równo z tytułem (RTD dodaje li margines) */
+.wy-breadcrumbs li { margin-left: 0; margin-right: 8px; }
+/* spis treści to nawigacja: sam tekst, podkreślenie przy najechaniu */
+.rst-content .toctree-wrapper a, .rst-content .toctree-wrapper a:visited { text-decoration: none; }
+.rst-content .toctree-wrapper a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.rst-content .toctree-wrapper li.toctree-l2 a { color: var(--grey); }
+
+/* ---------- v5: menu wyraźnie oddzielone (biel = lista do wyboru), apla w nagłówku menu ---------- */
+.wy-nav-side { background: var(--white); }
+.wy-menu-vertical, .wy-menu-vertical ul, .wy-menu-vertical li { background: var(--white); }
+/* jedna apla na stronę: blok z logo, nazwą i wyszukiwarką — tekst czarny, bez linii i ramki */
+.wy-side-nav-search { background: var(--fill); border-bottom: 0; padding: 32px 24px; }
+.wy-side-nav-search > a.pm-project, .wy-side-nav-search > a { color: var(--ink); }
+.wy-side-nav-search input[type=text] { background: var(--paper); }
+.wy-side-nav-search input::placeholder { color: var(--grey); }
+/* stan wybrany: czarne tło, biały tekst, bez pogrubienia */
+.wy-menu-vertical li.current > a, .wy-menu-vertical a.current, .wy-menu-vertical li.toctree-l2.current > a,
+.wy-menu-vertical li.toctree-l3.current > a {
+  background: var(--ink) !important; color: var(--white) !important; text-decoration: none;
+}
+.wy-menu-vertical li.current > a:hover, .wy-menu-vertical a.current:hover { text-decoration: underline; text-decoration-color: var(--white); }
+.wy-menu-vertical li.current > a span.toctree-expand { color: var(--white); }
+/* rozwinięty cykl: jego spotkania przy linii po lewej */
+.wy-menu-vertical li.toctree-l1.current > ul { border-left: var(--line); margin-left: 24px; }
+.wy-menu-vertical li.toctree-l1.current li.toctree-l2 > a { padding-left: 16px; }
+/* telefon: pasek u góry na apli */
+.wy-nav-top { background: var(--fill); border-bottom: 0; }
+
+/* ---------- v6 ---------- */
+/* opis cyklu (lista definicji): karta informacyjna — etykieta nad treścią, bez niebieskiego */
+.rst-content dl:not(.docutils) dt, .rst-content dl dt {
+  display: block; background: none; border: 0; color: var(--grey); padding: 0; margin: 24px 0 8px;
+  font: 400 13px/16px var(--sans); text-transform: uppercase; letter-spacing: .14em;
+}
+.rst-content dl:not(.docutils) { border-top: var(--line); padding-top: 8px; margin-bottom: 48px; }
+.rst-content dl:not(.docutils) dd, .rst-content dl dd { margin: 0 0 8px; }
+
+/* tagi: trzy kategorie rozróżnione jednym parametrem — tłem z palety PM
+   treść = biel, metoda = czerń, charakter spotkania = apla */
+.rst-content a.sd-badge.sd-bg-primary { background: var(--white) !important; color: var(--ink) !important; }
+.rst-content a.sd-badge.sd-bg-success { background: var(--ink) !important; color: var(--white) !important; }
+.rst-content a.sd-badge.sd-bg-warning { background: var(--fill) !important; color: var(--ink) !important; }
+.rst-content a.sd-badge.sd-bg-success:hover { outline-color: var(--ink); text-decoration: underline; text-decoration-color: var(--white); }
+
+/* spis treści na stronie głównej: karty cykli w dwóch kolumnach (linia nad, tytuł 28, lista spotkań) */
+.rst-content .toctree-wrapper > ul {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 48px;
+}
+.rst-content .toctree-wrapper > ul > li { list-style: none; margin: 0; border-top: var(--line); padding-top: 16px; }
+.rst-content .toctree-wrapper > ul > li > a { display: block; font: 400 28px/32px var(--serif); color: var(--ink); margin-bottom: 16px; }
+.rst-content .toctree-wrapper > ul > li > ul { list-style: none; margin: 0; padding: 0; }
+.rst-content .toctree-wrapper > ul > li > ul > li { list-style: none; margin: 0 0 8px; }
+.rst-content .toctree-wrapper > ul > li > ul a { color: var(--ink); }
+@media (max-width: 767px) { .rst-content .toctree-wrapper > ul { grid-template-columns: 1fr; row-gap: 32px; } }
+
+/* ---------- v7: szersza strona, tekst w czytelnej kolumnie ---------- */
+.wy-nav-content { max-width: 1200px; }
+.rst-content [role=main] p, .rst-content [role=main] ul:not(.toctree-wrapper ul), .rst-content [role=main] ol,
+.rst-content [role=main] blockquote, .rst-content [role=main] .admonition, .rst-content [role=main] dl,
+.rst-content [role=main] .line-block, .rst-content [role=main] table.docutils { max-width: 760px; }
+.rst-content .toctree-wrapper ul { max-width: none; }
+@media (min-width: 1500px) { .rst-content .toctree-wrapper > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- v8 ---------- */
+/* całość treści w jednej kolumnie 800 px (linie = szerokość tekstu); szeroko tylko karty spisu treści */
+.rst-content [role=main] p, .rst-content [role=main] ul:not(.toctree-wrapper ul), .rst-content [role=main] ol,
+.rst-content [role=main] blockquote, .rst-content [role=main] .admonition, .rst-content [role=main] dl,
+.rst-content [role=main] .line-block, .rst-content [role=main] table.docutils { max-width: none; }
+.rst-content [role=main] section > *:not(section):not(.toctree-wrapper), .rst-content footer,
+.rst-content > div[role=navigation] { max-width: 800px; }
+/* menu na całą wysokość okna, przewijane osobno */
+@media (min-width: 769px) {
+  .wy-nav-side { position: fixed; top: 0; bottom: 0; left: 0; overflow-y: auto; overflow-x: hidden; min-height: 0; padding-bottom: 32px; }
+  .wy-nav-side .wy-menu-vertical { padding-bottom: 32px; }
+}
+
+/* ---------- v9 ---------- */
+/* karty spisu: szeroko tylko na stronie głównej; na stronie cyklu w kolumnie 800 px, jak reszta */
+.rst-content .toctree-wrapper { max-width: 800px; }
+.pm-home .rst-content .toctree-wrapper { max-width: none; }
+@media (min-width: 1500px) {
+  .rst-content .toctree-wrapper > ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pm-home .rst-content .toctree-wrapper > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+/* menu: bez własnego paska przewijania — przewija się ze stroną i przykleja do dołu (top liczy skrypt) */
+@media (min-width: 769px) {
+  .wy-grid-for-nav { display: flex; align-items: flex-start; }
+  .wy-nav-side { position: sticky; top: 0; bottom: auto; left: auto; flex: 0 0 300px; width: 300px;
+    min-height: 100vh; overflow: visible; padding-bottom: 32px; }
+  .wy-nav-content-wrap { margin-left: 0; flex: 1 1 auto; min-width: 0; min-height: 100vh; }
+}
+/* RTD trzyma siatkę na wysokości okna i przewija body — wtedy sticky nie ma gdzie działać */
+@media (min-width: 769px) {
+  html, body { height: auto; overflow: visible; }
+  .wy-grid-for-nav { position: relative; height: auto; min-height: 100vh; }
+}
+/* telefon: menu RTD wysuwane od góry — przyklejanie nie dotyczy */
+@media (max-width: 768px) { .wy-nav-side { top: 0 !important; } }
+/* lista menu nie może zasłaniać linii po prawej stronie panelu */
+.wy-nav-side .wy-side-scroll, .wy-nav-side .wy-menu-vertical { width: auto; }
+
+/* ---------- v12: więcej światła w tekście ---------- */
+.rst-content [role=main] p, .rst-content [role=main] li, .rst-content [role=main] dd,
+.rst-content [role=main] blockquote, .rst-content [role=main] .line-block { line-height: 28px; }
+.rst-content [role=main] p { margin-bottom: 24px; }
+.rst-content [role=main] blockquote { margin: 32px 0; }
+.rst-content [role=main] .toctree-wrapper li { line-height: 24px; }
+
+/* ---------- v13 ---------- */
+/* tagi: świadomy wyjątek od palety — trzy jasne odcienie dobrane do apli, czarny tekst, bez ramki */
+.rst-content a.sd-badge.sd-bg-primary { background: #F6CDB3 !important; color: var(--ink) !important; } /* treść: morela */
+.rst-content a.sd-badge.sd-bg-success { background: #CFDBC2 !important; color: var(--ink) !important; } /* metoda: szałwia */
+.rst-content a.sd-badge.sd-bg-warning { background: #C9D7E2 !important; color: var(--ink) !important; } /* charakter: mglisty błękit */
+.rst-content a.sd-badge.sd-bg-success:hover { text-decoration: none; }
+
+/* strony tagów: gęsta lista w trzech kolumnach zamiast pustych kart */
+.pm-tags .rst-content .toctree-wrapper { max-width: none; }
+.pm-tags .rst-content .toctree-wrapper > ul {
+  display: block; columns: 3 220px; column-gap: 24px; border-top: var(--line); padding-top: 16px;
+}
+.pm-tags .rst-content .toctree-wrapper > ul > li {
+  border-top: 0; padding: 0; margin: 0; break-inside: avoid;
+}
+.pm-tags .rst-content .toctree-wrapper > ul > li > a {
+  display: block; font: 400 16px/24px var(--sans); color: var(--ink); margin: 0; padding: 8px 0;
+}
+.pm-tags .rst-content .toctree-wrapper > ul > li > a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+/* stopka: logo i nazwa diakonii, jak w stopce ponadmurami.pl */
+.rst-content footer > hr { display: none; }
+.pm-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+  border-top: var(--line); margin-top: 64px; padding: 32px 0 16px;
+}
+.pm-foot-logo img { display: block; height: 40px; width: auto; }
+.pm-foot-logo { text-decoration: none !important; }
+.pm-foot-text { margin: 0 !important; display: flex; gap: 24px; flex-wrap: wrap; align-items: baseline;
+  font: 400 13px/16px var(--sans); text-transform: uppercase; letter-spacing: .14em; color: var(--grey); }
+.pm-foot-text a { color: var(--ink); }
+
+/* ---------- v14 ---------- */
+/* nagłówki sekcji pogrubione (Bona Nova 700) */
+.rst-content h2, .rst-content h3, .rst-content h4, .rst-content h5, .rst-content h6 { font-weight: 700; }
+
+/* cytaty: biała karta, duży pomarańczowy cudzysłów, tekst szeryfowy, podpis jako etykieta na równi z tekstem */
+section > blockquote, .rst-content blockquote, .rst-content [role=main] blockquote {
+  position: relative; background: var(--white); border: 0; font-style: normal;
+  margin: 40px 0; padding: 40px 48px 32px 104px;
+}
+.rst-content blockquote::before {
+  content: "„"; position: absolute; left: 32px; top: -8px;
+  font: 400 120px/1 var(--serif); color: var(--accent);
+}
+.rst-content blockquote > div > p, .rst-content blockquote .line-block, .rst-content blockquote .line-block .line,
+.rst-content blockquote > div > ul li, .rst-content blockquote > div > ol li {
+  font: 400 20px/32px var(--serif); color: var(--ink);
+}
+.rst-content blockquote .line-block { margin: 0 0 16px; padding: 0; }
+.rst-content blockquote .line-block .line-block { margin-left: 24px; }
+.rst-content blockquote > div > p:last-of-type { margin-bottom: 16px; }
+.rst-content blockquote .attribution {
+  margin: 24px 0 0 !important; padding: 0; text-indent: 0;
+  font: 400 13px/16px var(--sans); text-transform: uppercase; letter-spacing: .14em; color: var(--grey);
+}
+@media (max-width: 767px) {
+  section > blockquote, .rst-content blockquote, .rst-content [role=main] blockquote { padding: 64px 24px 24px; margin: 32px 0; }
+  .rst-content blockquote::before { left: 20px; top: -12px; font-size: 96px; }
+  .rst-content blockquote > div > p, .rst-content blockquote .line-block, .rst-content blockquote .line-block .line { font-size: 18px; line-height: 28px; }
+}
+.rst-content .pm-foot .pm-foot-logo img { height: 40px !important; width: auto !important; max-width: none; }
+.rst-content blockquote::before { top: -56px; }
+@media (max-width: 767px) { .rst-content blockquote::before { top: -48px; } }

@@ -17,6 +17,26 @@
   <title>{{ title|striptags|e }}{{ titlesuffix }}</title>
   {% endblock %}
 
+  {# Podgląd linku (Messenger, WhatsApp, Facebook) #}
+  {%- set _pm_base = 'https://konspekty.ponadmurami.pl/' ~ language ~ '/' -%}
+  {%- set _pm_desc = {
+      'pl': 'Gotowe spotkania formacyjne dla małych grup: cel, pytania, teksty i metody pracy dla animatora. Za darmo, w pięciu językach.',
+      'en': 'Ready-to-use formation meetings for small groups: aims, questions, texts and methods for the leader. Free, in five languages.',
+      'es': 'Encuentros formativos listos para grupos pequeños: objetivo, preguntas, textos y métodos para el animador. Gratis, en cinco idiomas.',
+      'pt': 'Encontros formativos prontos para pequenos grupos: objetivo, perguntas, textos e métodos para o animador. Grátis, em cinco línguas.',
+      'fr': 'Rencontres de formation prêtes pour petits groupes : objectif, questions, textes et méthodes pour l’animateur. Gratuit, en cinq langues.'
+    }.get(language, '') -%}
+  <meta name="description" content="{{ _pm_desc|e }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ project|e }}">
+  <meta property="og:title" content="{{ title|striptags|e }}">
+  <meta property="og:description" content="{{ _pm_desc|e }}">
+  <meta property="og:url" content="{{ _pm_base }}{{ pagename }}.html">
+  <meta property="og:image" content="{{ _pm_base }}_static/pm/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
   {# FAVICON #}
   {# Sphinx 7+ prefers favicon_url; keep backward-compatible fallbacks. #}
   {%- set _favicon_url = "" -%}
@@ -43,11 +63,17 @@
 
   <link rel="stylesheet" href="{{ pathto('_static/' + styles[-1], 1) }}" type="text/css" />
   <link rel="stylesheet" href="{{ pathto('_static/css/additional.css', 1) }}" type="text/css" />
+  {# System wizualny Ponad Murami: Bona Nova + Noto Sans i nakładka pm.css (podbij ?v= po zmianie) #}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Noto+Sans:ital,wght@0,400;0,600;1,400&display=swap&subset=latin-ext">
 
   {{ cssfile }}
   {% for cssfile in css_files %}
     <link rel="stylesheet" href="{{ pathto(cssfile, 1) }}" type="text/css" />
   {% endfor %}
+  {# pm.css na końcu: css_files dokłada jeszcze raz theme.css i sphinx-design #}
+  <link rel="stylesheet" href="{{ pathto('_static/pm/pm.css', 1) }}?v=15" type="text/css" />
 
   {%- block linktags %}
     {%- if hasdoc('about') %}
@@ -92,7 +118,7 @@
 
 </head>
 
-<body class="wy-body-for-nav" role="document">
+<body class="wy-body-for-nav{% if pagename == master_doc %} pm-home{% endif %}{% if pagename.startswith('tag/') %} pm-tags{% endif %}" role="document">
 
   <div class="wy-grid-for-nav">
 
@@ -108,9 +134,9 @@
         {%- else %}
           {%- set _logo_url = pathto('_static/logo.svg', 1) -%}
         {%- endif %}
-		<img class="logo" src="{{ _logo_url|e }}" alt="Logo"/>
+		<a href="https://ponadmurami.pl/"><img class="logo" src="{{ pathto('_static/pm/logo.svg', 1) }}" alt="Ponad Murami"/></a>
         {% block sidebartitle %}
-          <a href="{{ pathto(master_doc) }}" class="fa fa-home"> {{ project }}</a>
+          <a href="{{ pathto(master_doc) }}" class="pm-project">{{ project }}</a>
         {% endblock %}
         {% include "searchbox.html" %}
       </div>	  
@@ -195,6 +221,16 @@
 
     ga('create', 'UA-76477853-1', 'auto');
     ga('send', 'pageview');
+  </script>
+
+  {# Menu przewija się ze stroną, a gdy dojdzie do końca listy, przykleja się do dołu okna #}
+  <script>
+    (function () {
+      var side = document.querySelector('.wy-nav-side');
+      if (!side) return;
+      function fit() { side.style.top = Math.min(0, window.innerHeight - side.offsetHeight) + 'px'; }
+      fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+    })();
   </script>
 
   {%- block footer %} {% endblock %}
