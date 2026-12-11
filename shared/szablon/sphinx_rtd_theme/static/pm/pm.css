@@ -340,3 +340,11 @@ section > blockquote, .rst-content blockquote, .rst-content [role=main] blockquo
 .rst-content .pm-foot .pm-foot-logo img { height: 40px !important; width: auto !important; max-width: none; }
 .rst-content blockquote::before { top: -56px; }
 @media (max-width: 767px) { .rst-content blockquote::before { top: -48px; } }
+
+/* ---------- v16: nazwa książki jako podtytuł pod logiem, w jednej linii ---------- */
+.wy-side-nav-search > a:first-child { margin-bottom: 0; }
+.wy-side-nav-search img.logo { margin-bottom: 16px; }
+.wy-side-nav-search > a.pm-project {
+  font: 400 16px/24px var(--sans); letter-spacing: 0; margin: 0 0 24px; white-space: nowrap;
+}
+.wy-side-nav-search > a.pm-project:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
