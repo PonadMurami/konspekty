@@ -72,9 +72,11 @@
         \node[anchor=north, inner sep=0] at (current page.north) {\includegraphics[height=0.52\paperheight]{pm-okladka.jpg}};
       \end{scope}
       \draw[pmink, line width=2pt] ($(current page.north west)+(0,-0.52\paperheight)$) -- ($(current page.north east)+(0,-0.52\paperheight)$);
+      % logo w stałej odległości od linii, tytuł rośnie od dołu (jeden lub dwa wiersze)
+      \node[anchor=north west, inner sep=0] at ($(current page.north west)+(17mm,-0.52\paperheight-14mm)$) {\includegraphics[width=30mm]{pm-logo.pdf}};
       \node[anchor=south west, inner sep=0, text width=\paperwidth-34mm] at ($(current page.south west)+(17mm,18mm)$) {%
-        \includegraphics[width=30mm]{pm-logo.pdf}\par\vspace{12mm}
-        {\raggedright\pmserif\fontsize{28}{33}\selectfont\color{pmink}\@title\par}
+        % \spaceskip: TikZ ustawia odstęp między wyrazami z pisma 10 pt, w tytule 28 pt wyrazy by się sklejały
+        {\raggedright\pmserif\fontsize{28}{33}\selectfont\spaceskip=0pt\relax\color{pmink}\@title\par}
         \vspace{10pt}{\color{pmink}\rule{\linewidth}{2pt}}\par\vspace{8pt}
         \pmcoverlabel{\@author}\hfill\pmcoverlabel{\@date}\par\vspace{10mm}
         \pmcoverlabel{konspekty.ponadmurami.pl}};
