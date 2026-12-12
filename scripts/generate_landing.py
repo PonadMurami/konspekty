@@ -61,12 +61,12 @@ HTML = """<!doctype html>
       .lead { margin: 0 0 8px; max-width: 34em; }
       .lead + .lead { color: var(--grey); margin-bottom: 48px; }
 
-      .langs { display: grid; grid-template-columns: repeat(5, max-content); border: var(--line); width: max-content; max-width: 100%; }
-      .langs a { display: flex; align-items: center; justify-content: center; height: 48px; padding: 0 24px;
-        background: var(--white); color: var(--ink); text-decoration: none; }
-      .langs a + a { border-left: var(--line); }
-      .langs a:first-child { background: var(--ink); color: var(--white); }
-      .langs a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+      /* wejście do konspektów: przycisk z czasownikiem, a nie pasek języków (wyglądał jak przełącznik ustawiony na polski) */
+      .read, .langs a { display: inline-flex; align-items: center; justify-content: space-between; gap: 16px; border: var(--line); text-decoration: none; }
+      .read { height: 64px; padding: 0 32px; background: var(--ink); color: var(--white); font-size: 20px; margin: 0 0 32px; }
+      .langs { display: flex; flex-wrap: wrap; gap: 8px; }
+      .langs a { height: 48px; padding: 0 16px; background: var(--white); color: var(--ink); }
+      .read:hover, .langs a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
       a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 
       .numbers { border-top: var(--line); padding: 64px 0; }
@@ -100,8 +100,8 @@ HTML = """<!doctype html>
         .hero { padding: 64px 0; }
         .hero figure { margin-top: 48px; }
         h1 { font-size: 40px; line-height: 48px; }
-        .langs { grid-template-columns: 1fr; width: 100%; }
-        .langs a + a { border-left: 0; border-top: var(--line); }
+        .read { display: flex; padding: 0 24px; }
+        .langs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .numbers { padding: 48px 0; }
         .numbers .item { flex-basis: 40%; min-width: 120px; }
         .num { font-size: 40px; line-height: 48px; }
@@ -121,16 +121,16 @@ HTML = """<!doctype html>
       <section class="hero">
         <div class="wrap grid">
           <div class="text">
-            <p class="label">Wybierz język / Choose language</p>
             <h1>Konspekty <span class="hl">spotkań</span> w&nbsp;małych grupach</h1>
             <p class="lead">Gotowe spotkania formacyjne: cel, pytania, teksty i&nbsp;metody pracy dla animatora. Za darmo, w&nbsp;pięciu językach.</p>
             <p class="lead" lang="en">Ready-to-use outlines for small group meetings, free, in five languages.</p>
-            <nav class="langs" aria-label="Język / Language">
-              <a href="./pl/" lang="pl">Polski</a>
-              <a href="./en/" lang="en">English</a>
-              <a href="./es/" lang="es">Español</a>
-              <a href="./pt/" lang="pt">Português</a>
-              <a href="./fr/" lang="fr">Français</a>
+            <a class="read" href="./pl/">Czytaj po polsku <span aria-hidden="true">→</span></a>
+            <p class="label" id="other">Read online in</p>
+            <nav class="langs" aria-labelledby="other">
+              <a href="./en/" lang="en">English <span aria-hidden="true">→</span></a>
+              <a href="./es/" lang="es">Español <span aria-hidden="true">→</span></a>
+              <a href="./pt/" lang="pt">Português <span aria-hidden="true">→</span></a>
+              <a href="./fr/" lang="fr">Français <span aria-hidden="true">→</span></a>
             </nav>
           </div>
           <figure>
