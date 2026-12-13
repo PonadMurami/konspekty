@@ -1,5 +1,5 @@
-Reunião 1 - Descoberta do valor do homem
-****************************************
+Encontro 1 - Descoberta do valor do homem
+*****************************************
 
 .. tags:: conteudo|identidade|Identidade, conteudo|vocacao|Vocação, metodo|trabalho-com-texto|Trabalho com texto, metodo|perguntas-para-partilha|Perguntas para partilha, metodo|discussao|Discussão, tipo|formativo|Formativo
 
@@ -13,10 +13,10 @@ Oração
 
 Oração espontânea (nos grupos mais jovens deve-se lembrar de verificar se não é necessário introduzir esta forma de oração) ao Espírito Santo pedindo uma boa vivência do retiro e a sua proteção.
 
-Introdução à reunião
-====================
+Introdução ao encontro
+======================
 
-Pedimos aos participantes que se apresentem pelo menos com o nome e sobrenome e deem alguma informação sobre si mesmos. Em seguida, para nos conhecermos, colocamos a cada participante, por sua vez, as seguintes perguntas. O seu objetivo é tornar os participantes conscientes do que é um valor para eles.
+Pedimos aos participantes que se apresentem pelo menos com o nome e o apelido e deem alguma informação sobre si mesmos. Em seguida, para nos conhecermos, colocamos a cada participante, por sua vez, as seguintes perguntas. O seu objetivo é tornar os participantes conscientes do que é um valor para eles.
 
 * A que dedicas mais tempo?
 
@@ -26,11 +26,11 @@ Pedimos aos participantes que se apresentem pelo menos com o nome e sobrenome e 
 
 * Que comportamentos das pessoas ao teu redor valorizas?
 
-.. note:: Esta pergunta tem como objetivo descobrir dos participantes que valores apreciam nos outros. O que gostam nas pessoas e o que valorizam nelas, também se pode perguntar, por oposição, o que nos irrita nas pessoas.
+.. note:: Esta pergunta tem como objetivo descobrir que valores os participantes apreciam nos outros. De que gostam nas pessoas e o que valorizam nelas, também se pode perguntar, por oposição, o que nos irrita nas pessoas.
 
 * O que valorizas em ti mesmo?
 
-.. note:: Pergunta sobre que traços próprios, opiniões se consideram corretos e se me orgulho disso.
+.. note:: Pergunta sobre que traços e opiniões próprios se consideram corretos e se me orgulho disso.
 
 O valor do talento
 ==================
@@ -43,7 +43,7 @@ O resumo da troca de opiniões acima é um trecho do Evangelho:
 
 * O que entendo pelo conceito de talento?
 
-Talento é uma antiga unidade monetária usada nas áreas do Oriente Médio e Grécia. Alguma vez me perguntei que valor tem esta moeda? Aqui segue o "truque" com a Bíblia. Abrimos na palavra Talento e lemos as definições. Mostramos que um talento tinha um valor enorme. Para nos tornarmos mais conscientes do valor desta moeda, destacamos que 1 talento = 6000 diárias (32 quilogramas de ouro, 1 TALENTO). Este facto pode ser ainda mais enfatizado dizendo que com um trabalho normal durante um ano (isto é, 46 semanas por ano, descontando os feriados e o tempo de férias) e 5 dias úteis com 8 horas de trabalho, 46*5=230 diárias por ano, o que dá 26 anos de trabalho -> após tantos anos receberíamos um pagamento no valor de 1 talento.
+Talento é uma antiga unidade monetária usada nas regiões do Médio Oriente e da Grécia. Alguma vez me perguntei que valor tem esta moeda? Segue-se aqui o "truque" com a Bíblia (Biblia Tysiąclecia). Abrimos na palavra Talento e lemos as definições. Mostramos que um talento tinha um valor enorme. Para nos tornarmos mais conscientes do valor desta moeda, destacamos que 1 talento = 6000 diárias (32 quilogramas de ouro, 1 TALENTO). Este facto pode ser ainda mais enfatizado dizendo que com um trabalho normal durante um ano (isto é, 46 semanas por ano, descontando os feriados e o tempo de férias) e 5 dias úteis com 8 horas de trabalho, 46*5=230 diárias por ano, o que dá 26 anos de trabalho -> após tantos anos receberíamos um pagamento no valor de 1 talento.
 
 Para comparar, pode-se ler o texto sobre o óbolo da viúva:
 
@@ -51,7 +51,7 @@ Para comparar, pode-se ler o texto sobre o óbolo da viúva:
 
    -- Mc 12, 41-44
 
-As ofertas significam ação de graças. Uma pequena moeda pode simbolizar a nossa oferta - damos tão pouco a Deus, mesmo que seja tudo o que podemos dar-lhe. Nós recebemos d'Ele muito mais do que somos capazes de lhe oferecer. O que podemos dar a Deus nunca será proporcional ao que recebemos d'Ele (mas Deus continuará a dar-nos o tempo todo).
+As ofertas significam ação de graças. Uma pequena moeda pode simbolizar a nossa oferta - damos tão pouco a Deus, mesmo que seja tudo o que podemos dar-lhe. Nós recebemos d'Ele muito mais do que somos capazes de lhe oferecer. O que podemos dar a Deus nunca será proporcional ao que recebemos d'Ele (mas Deus continuará sempre a dar-nos tudo).
 
 Pedimos aos participantes que abram a Sagrada Escritura no Salmo 8. Lemos em voz alta.
 
@@ -78,14 +78,14 @@ Deus fez-nos à sua imagem, fez-nos senhores desta terra, ganhámos a nossa gran
 
 .. note:: Pedir aos participantes que deem exemplos que testemunhem a grandeza do homem, por exemplo algumas descobertas científicas, ações humanitárias, rapidez na tomada de decisões em caso de ameaça de guerra, possibilidade de comunicação global, etc.
 
-.. warning:: Conscientizar os participantes de que se fala DELES, não de OUTROS. De cada um deles individualmente. É possível que os nossos participantes não tenham realizado nenhuma grande coisa como a descoberta de um novo elemento e provavelmente não o farão. Mas sob o conceito de grandes coisas podemos incluir coisas como ser um amigo fiel, cumprir conscienciosamente os deveres, trabalho honesto no futuro, atividade de voluntariado.
+.. warning:: Consciencializar os participantes de que se fala DELES, não de OUTROS. De cada um deles individualmente. É possível que os nossos participantes não tenham realizado nenhuma grande coisa como a descoberta de um novo elemento e provavelmente não o farão. Mas sob o conceito de grandes coisas podemos incluir coisas como ser um amigo fiel, cumprir conscienciosamente os deveres, trabalho honesto no futuro, atividade de voluntariado.
 
 Aplicação
 =========
 
-A aplicação desta reunião será ir para a oração da noite com uma reflexão sobre si mesmo - o que é importante para mim, com o que posso servir as outras pessoas.
+A aplicação deste encontro será ir para a oração da noite com uma reflexão sobre si mesmo - o que é importante para mim, com o que posso servir as outras pessoas.
 
 Encerramento
 ============
 
-Oração espontânea ao Espírito Santo contendo ação de graças pelo tempo da reunião e pelos dons que cada um de nós recebeu de Deus.
+Oração espontânea ao Espírito Santo contendo ação de graças pelo tempo do encontro e pelos dons que cada um de nós recebeu de Deus.
