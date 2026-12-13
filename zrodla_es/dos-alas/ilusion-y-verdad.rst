@@ -6,168 +6,168 @@ Encuentro 1. - Ilusión y verdad
 Objetivo del encuentro e introducción para el animador
 =======================================================
 
-Este encuentro tiene carácter introductorio, es introducción a la parte posterior del retiro, donde partiendo de la libertad nos concentraremos en nuestras elecciones y sus consecuencias. Lo más importante aquí es entender qué es la verdadera libertad. El participante después del encuentro entiende qué es la libertad, puede definirla y distinguir el concepto de verdadera libertad de la ilusión de libertad. Puede indicar sus planos en su vida. El encuentro de hoy es introducción a la oración vespertina, cuyo objetivo principal será indicar a Cristo como aquel que trae la libertad. Debido al tiempo limitado, trata de mantener la fluidez dinámica de este encuentro.
+Este encuentro tiene carácter introductorio: es la puerta de entrada al resto del retiro, en el que, partiendo de la libertad, nos centraremos en nuestras elecciones y sus consecuencias. Lo más importante aquí es entender qué es la verdadera libertad. Después del encuentro, el participante entiende qué es la libertad, sabe definirla y distinguir la verdadera libertad de su ilusión. Sabe señalar los ámbitos de su vida en los que está en juego. El encuentro de hoy es una introducción a la oración vespertina, cuyo objetivo principal será mostrar a Cristo como aquel que trae la libertad. Como el tiempo es limitado, procura que el encuentro tenga un ritmo ágil.
 
-.. note:: Aquí pueden aparecer discusiones sobre "libertad" en el aborto, protestas negras, etc. Hay que contar con esto y estar preparado para ello.
+.. note:: Aquí pueden surgir discusiones sobre la "libertad" en el aborto, las "protestas negras" de 2016, etc. Hay que contar con ello y estar preparado.
 
-Recuerda, las respuestas de ejemplo dadas a las preguntas son solo sugerencia de los autores, no requerimos en ningún momento dar la palabra-clave. Tienes gran influencia en las personas que ahora están ante ti. En este tiempo eres especialmente responsable por ellas. No sin razón te encuentras precisamente en Brenna, en este retiro. Pasa con tu grupo cada tiempo libre posible. Está con los participantes en la habitación, hazles preguntas, está presente no solo en los encuentros grupales, sino en todo su tiempo de retiro. Una de las razones es la prosa de la vida y la necesidad de mantener la disciplina en el retiro para 100 personas. Razón más importante es establecer relación sin la cual todo lo que decimos será por definición 10 veces menor poder. Inspira, enciende, enseña, en caso de necesidad destruye y muestra cómo construir de nuevo. Que sea tiempo de acción del Espíritu Santo. ¡Éxito!
+Recuerda: las respuestas de ejemplo a las preguntas son solo una sugerencia de los autores; en ningún momento exigimos que salga una palabra clave. Tienes una gran influencia en las personas que ahora tienes delante. Durante este tiempo eres especialmente responsable de ellas. No es casualidad que estés precisamente en Brenna, en este retiro. Pasa con tu grupo todo el tiempo libre que puedas. Está con los participantes en sus habitaciones, hazles preguntas, hazte presente no solo en los encuentros de grupo, sino durante todo su retiro. Una de las razones es la prosa de la vida: hay que mantener la disciplina en un retiro de 100 personas. Una razón más importante es crear una relación, sin la cual todo lo que digamos tendrá, por definición, diez veces menos fuerza. Inspira, entusiasma, enseña; si hace falta, derriba y muestra cómo volver a construir. Que sea un tiempo en el que actúe el Espíritu Santo. ¡Mucho ánimo!
 
-* establecer comunidad, conocimiento mutuo
+* crear comunidad, conocerse mutuamente
 
-* inmediatamente en el contexto de la libertad - ¿cómo la entendemos, qué nos la quita, cómo reaccionamos a ello?
+* desde el principio, en el contexto de la libertad - ¿cómo la entendemos, qué nos la quita, cómo reaccionamos ante ello?
 
-* mostrar cómo se puede entender erróneamente la libertad y mostrar qué es realmente la libertad
+* mostrar cómo se puede entender mal la libertad y mostrar qué es realmente la libertad
 
-* mostrar el valor de la libertad, pero también la libertad como condición para que algo sea valioso (porque sin libertad no tiene razón de ser - por ejemplo, amor, moralidad…)
+* mostrar el valor de la libertad, pero también la libertad como condición para que algo tenga valor (porque sin libertad no tiene razón de ser - por ejemplo, el amor, la moralidad…)
 
-* introducción a la oración vespertina (la libertad no es fácil, a menudo por diversas razones nosotros mismos no podemos alcanzarla plenamente)
+* introducción a la oración vespertina (la libertad no es fácil; a menudo, por diversas razones, no somos capaces de alcanzarla plenamente por nosotros mismos)
 
-Conocimiento del grupo
+Presentación del grupo
 ======================
 
-El objetivo de este punto es conocerse, crear comunidad interna. Vale la pena, especialmente en grupos más jóvenes, enfatizar que pueden sentirse libres, que creamos un grupo cerrado. Forma libre (solo que no muy larga). Se pueden hacer varias preguntas sobre pasiones, película favorita, etc. y pasar fluidamente a la introducción haciendo una pregunta tipo: "¿cuándo te sientes libre?", "¿qué te alegra más?"
+El objetivo de este punto es conocerse y crear comunidad dentro del grupo. Vale la pena, sobre todo en los grupos de más jóvenes, subrayar que pueden sentirse a gusto, que formamos un grupo cerrado. La forma es libre (con tal de que no sea demasiado larga). Se pueden hacer algunas preguntas sobre aficiones, la película favorita, etc., y pasar con naturalidad a la introducción con una pregunta del tipo: "¿cuándo te sientes libre?", "¿qué es lo que más te alegra?"
 
-* Forma libre de oración por la apertura, acción del Espíritu Santo, petición de fuerzas para que sepamos aprovechar este tiempo.
+* Oración en forma libre pidiendo apertura y la acción del Espíritu Santo, y fuerzas para saber aprovechar este tiempo.
 
-* Conocimiento, por ejemplo: Tu película favorita, sueños, descríbete en varios adjetivos-¿por qué tales y no otros?
+* Presentación, por ejemplo: tu película favorita, tus sueños, descríbete con unos cuantos adjetivos: ¿por qué esos y no otros?
 
-* Se puede pedir que cada uno se haga una pregunta (a la que no responderemos): Qué pretendo hacer con este tiempo. Debo tomar una decisión: entro en esto al 100%, me esfuerzo, porque puedo ganar algo, porque en realidad qué tengo que perder o no.
+* Se puede pedir que cada uno se haga una pregunta (a la que no responderemos en voz alta): ¿Qué pienso hacer con este tiempo? Tengo que tomar una decisión: me meto en esto al 100%, me esfuerzo, porque puedo ganar algo, porque, en realidad, ¿qué tengo que perder?; o no.
 
 * ¿Cuándo te sientes feliz?
 
 * ¿Cuándo te sientes libre?
 
-Introducción-definir libertad
-==============================
+Introducción: definir la libertad
+=================================
 
-Aquí ya pasamos al contenido propio del encuentro. Proponemos una lluvia de ideas libre sobre la misma definición de libertad, que luego confrontaremos con la realidad. La constitución conciliar (Gaudium et spes (del lat. Alegría y Esperanza) – Constitución pastoral sobre la Iglesia en el mundo contemporáneo promulgada por el papa Pablo VI el 7 de diciembre de 1965. (KDK17)) entiende la libertad como: ausencia de coacción externa e independencia interna ante el mal. Une de esta manera dos concepciones de libertad: de elección y de autonomía de acción.
+Aquí pasamos ya al contenido propiamente dicho del encuentro. Proponemos una lluvia de ideas libre sobre la definición misma de libertad, que después confrontaremos con la realidad. La constitución conciliar (Gaudium et spes (del lat. Gozo y Esperanza) – Constitución pastoral sobre la Iglesia en el mundo actual, promulgada por el papa Pablo VI el 7 de diciembre de 1965 (GS 17)) entiende la libertad como ausencia de coacción externa e independencia interior frente al mal. De este modo une dos concepciones de la libertad: como elección y como autonomía de acción.
 
-Lluvia de ideas: ¿Qué es la libertad, con qué imágenes te asocia? ¿En qué esferas de mi vida aparece? (Las asociaciones se pueden escribir en una tarjeta en forma de "sol" con la palabra "libertad" en el centro. Por ejemplo: ausencia de coacción externa, independencia interna del mal, libre elección del bien, libertad en la ley, libertad del pecado, libertad de expresión, no voy bajo influencia de impulso ciego, libertad de la muerte)
+Lluvia de ideas: ¿Qué es la libertad, con qué imágenes la asocias? ¿En qué ámbitos de mi vida aparece? (Las asociaciones se pueden escribir en una hoja en forma de "sol", con la palabra "libertad" en el centro. Por ejemplo: ausencia de coacción externa, independencia interior frente al mal, libre elección del bien, libertad garantizada por la ley, libertad frente al pecado, libertad de expresión, no me dejo llevar por un impulso ciego, libertad frente a la muerte)
 
 Podemos ayudarnos y ver qué dice directamente la Escritura sobre la libertad.
 
-.. note:: Se puede elegir un fragmento de cada uno.
+.. note:: Se puede elegir un fragmento de cada apartado.
 
 Leamos:
 
 **Libertad en el conocimiento de Dios:**
 
-    ¿Acaso no soy libre? ¿Acaso no soy apóstol? ¿Acaso no vi a Jesús, nuestro Señor? ¿Acaso no sois mi obra en Cristo?
+    ¿No soy libre? ¿No soy apóstol? ¿No he visto a Jesús, Señor nuestro? ¿No sois vosotros obra mía en el Señor?
 
     -- 1 Cor 9,1
 
-    El Señor es el Espíritu, y donde está el Espíritu del Señor - allí está la libertad.
+    Ahora bien, el Señor es el Espíritu; y donde está el Espíritu del Señor, hay libertad.
 
     -- 2 Cor 3,17
 
-**Libertad del pecado:**
+**Libertad frente al pecado:**
 
-    y liberados del pecado os entregasteis a la esclavitud de la justicia.
+    Liberados del pecado, os habéis hecho esclavos de la justicia.
 
     -- Rom 6,18
 
-    Él nos liberó del poder de las tinieblas y nos trasladó al reino de su amado Hijo, en quien tenemos la redención - el perdón de los pecados.
+    Él nos ha sacado del dominio de las tinieblas, y nos ha trasladado al reino del Hijo de su amor, por cuya sangre hemos recibido la redención, el perdón de los pecados.
 
     -- Col 1,13-14
 
-**Libertad de la muerte:**
+**Libertad frente a la muerte:**
 
-    La creación fue sometida a la vanidad - no por su propia voluntad, sino por causa de Aquel que la sometió - con la esperanza de que también ella será liberada de la esclavitud de la corrupción, para participar en la libertad y gloria de los hijos de Dios.
+    Porque la creación fue sometida a la frustración, no por su voluntad, sino por aquel que la sometió, con la esperanza de que la creación misma sería liberada de la esclavitud de la corrupción, para entrar en la libertad gloriosa de los hijos de Dios.
 
     -- Rom 8,20-21
 
-    Ahora, sin embargo, para los que están en Cristo Jesús, ya no hay condenación. Porque la ley del Espíritu que da vida en Cristo Jesús te liberó de la ley del pecado y la muerte. Lo que era imposible para la Ley, porque la carne la hacía impotente, [esto lo hizo Dios]. Él envió a su Hijo en carne semejante a la carne del pecado y para [eliminar] el pecado pronunció en esta carne sentencia condenatoria del pecado, para que lo que ordena la Ley se cumpliera en nosotros, siempre que no caminemos según la carne, sino según el Espíritu.
+    Así pues, ahora no hay ninguna condenación para los que están en Cristo Jesús, pues la ley del Espíritu de la vida en Cristo Jesús te ha liberado de la ley del pecado y de la muerte. Lo que era imposible a la ley, por cuanto que estaba debilitada a causa de la carne, lo ha hecho Dios: enviando a su Hijo en semejanza de carne de pecado, y en orden al pecado, condenó el pecado en la carne, para que la justa exigencia de la ley se cumpliera en nosotros, los que procedemos no según la carne, sino según el Espíritu.
 
     -- Rom 8,1-4
 
 Preguntemos:
 
-* ¿Se puede vivir sin libertad? ¿Por qué sí, por qué no?
+* ¿Se puede vivir sin libertad? ¿Por qué sí o por qué no?
 
 * ¿La libertad es un estado constante? ¿Siempre soy libre?
 
-* ¿En qué momentos yo mismo me quito mi libertad?
+* ¿En qué momentos me quito yo mismo la libertad?
 
-* ¿Cómo reaccionas cuando alguien te quita/limita tu libertad?
+* ¿Cómo reaccionas cuando alguien te quita/limita la libertad?
 
-* ¿Cuál es tu motivación para hacer algo cuando tú mismo decides sobre ello, y cuál cuando te es impuesto? (Por ejemplo, la elección de escuela secundaria más bien no fue solo mi elección, pero ya la elección de actividades adicionales/organización/estudios sí (aunque no siempre))
+* ¿Cuál es tu motivación para hacer algo cuando lo decides tú mismo, y cuál cuando te lo imponen? (Por ejemplo, la elección del instituto probablemente no fue solo decisión mía, pero la de las actividades extraescolares/organizaciones/estudios sí (aunque no siempre))
 
-* ¿Qué actitud tengo hacia estas elecciones? ¿Cuáles me dan más satisfacción y plenitud?
+* ¿Qué actitud tengo ante estas elecciones? ¿Cuáles me dan más satisfacción y plenitud?
 
-* ¿Qué valor tienen los actos realizados por coacción? ¿Qué efectos tienen?
+* ¿Qué valor tienen los actos realizados por obligación? ¿Qué efectos tienen?
 
-* Se pueden confrontar las mismas situaciones, bajo influencia de coacción/en insinceridad y en libertad:
+* Se pueden comparar las mismas situaciones vividas bajo coacción/sin sinceridad y en libertad:
 
-    * Decirle a alguien "Te amo" en insinceridad y libertad
+    * Decirle a alguien "Te quiero" sin sinceridad y en libertad
 
-    * Ayudar a la abuela/mamá, porque quiero ayudar vs porque debo
+    * Ayudar a la abuela/a mamá porque quiero ayudar vs. porque tengo que hacerlo
 
-    * Estudiar o practicar en el instrumento - cuando me obligan los padres, o cuando yo mismo quiero
+    * Estudiar o practicar con un instrumento - cuando me obligan mis padres o cuando yo mismo quiero
 
-    * Encuentro con conocidos/familia - forzado vs elegido en libertad
+    * Quedar con amigos/con la familia - por obligación vs. elegido en libertad
 
-* ¿Por qué la libertad es condición para que algo sea valioso?
+* ¿Por qué la libertad es condición para que algo tenga valor?
 
-* ¿La libertad tiene alguna limitación?
+* ¿Tiene la libertad algún límite?
 
 Con la última pregunta pasamos al siguiente punto del encuentro.
 
 Ilusión de libertad
 ===================
 
-En este momento hay que enfatizar fuertemente y encontrar la diferencia, entre la verdadera libertad, que da felicidad, y la aparente "pseudo-libertad", que esclaviza. Llegamos a la conclusión de que la libertad no puede ser justificación del mal.
+En este momento hay que subrayar con fuerza y descubrir la diferencia entre la verdadera libertad, que da la felicidad, y la aparente "pseudolibertad", que esclaviza. Llegamos a la conclusión de que la libertad no puede ser una justificación del mal.
 
-**Visión de plena libertad**
+**Visión de la libertad total**
 
-Presentamos varios ejemplos de visión máxima, exagerada de libertad.
+Presentamos algunos ejemplos de una visión de la libertad llevada al extremo, exagerada.
 
-* ¿Cómo se vería una sociedad de máxima libertad? (Ausencia de responsabilidad penal, máxima libertad de expresión.)
+* ¿Cómo sería una sociedad de máxima libertad? (Sin responsabilidad penal, con total libertad de expresión.)
 
-* ¿Cómo se vería la relación dama-caballero? (Puedo tener muchos compañeros, hacer lo que quiero porque soy libre.)
+* ¿Cómo serían las relaciones entre hombres y mujeres? (Puedo tener muchas parejas, hacer lo que quiera, porque al fin y al cabo soy libre.)
 
 * ¿Qué peligros vemos en estas situaciones?
 
 **Ilusión de libertad**
 
-* ¿Refiriéndonos a los ejemplos presentados podemos afirmar que la libertad es equivalente a que todo me está permitido? ¿Es la posibilidad de hacer lo que se tiene ganas? ¿Por qué sí, por qué no?
+* A la vista de los ejemplos presentados, ¿podemos afirmar que la libertad equivale a que todo me está permitido? ¿Es la posibilidad de hacer lo que a uno le apetezca? ¿Por qué sí o por qué no?
 
-* ¿La libertad es ausencia de cualquier limitación (¿cuáles)?
+* ¿Es la libertad la ausencia de cualquier límite (¿de cuáles?)?
 
-* ¿Podemos medir la libertad por la cantidad de posibilidades que tenemos para elegir? (Entonces seríamos libres solo en el momento de la elección y mejor si nunca eligiéramos nada, porque cada elección hace que reduzcamos nuestro rango de posibilidades, y por tanto siguiendo esta pista - limitamos nuestra libertad)
+* ¿Podemos medir la libertad por la cantidad de opciones que tenemos para elegir? (Entonces solo seríamos libres en el momento de elegir, y lo mejor sería no elegir nunca nada, porque cada elección reduce nuestro abanico de posibilidades y, siguiendo este razonamiento, limita nuestra libertad)
 
-* ¿Entonces la libertad puede esclavizar - de qué manera? (La verdadera libertad no esclaviza, pero su ilusión - sí.)
+* Entonces, ¿puede la libertad esclavizar? ¿De qué manera? (La verdadera libertad no esclaviza, pero su ilusión sí.)
 
-* ¿Qué ilusiones de libertad existen? (Uno puede esclavizarse a sí mismo con la idea de libertad - es decir, querer tanto ser libre, que solo por la libertad misma (para demostrar que puedo) elijo algo que no quiero. Por ejemplo: un niño que solo para hacerle la contra a mamá se escapa de casa, y luego llora porque está triste sin mamá; simple-"para fastidiar a la abuela me congelo las orejas"; más serio, si se trata de consecuencias en la vida: voy a tales o cuales estudios, solo para demostrarle algo a alguien (por ejemplo, a los padres), manifestar mi libertad, aunque en el fondo no es esto lo que quisiera hacer...)
+* ¿Qué ilusiones de libertad existen? (Uno puede esclavizarse a sí mismo con la idea de la libertad, es decir, desear tanto ser libre que, solo por la libertad misma (para demostrar que puedo), elijo algo que no quiero. Por ejemplo: un niño que, solo por llevarle la contraria a su madre, se escapa de casa y luego llora porque está triste sin mamá; un ejemplo sencillo: "por fastidiar a la abuela, me dejo congelar las orejas"; algo más serio en cuanto a sus consecuencias para la vida: elijo tal o cual carrera solo para demostrarle algo a alguien (por ejemplo, a mis padres), para manifestar mi libertad, aunque en el fondo no es lo que me gustaría hacer...)
 
 Leamos:
 
-    Como personas libres [proceded], no como aquellos para quienes la libertad es justificación del mal, sino como siervos de Dios.
+    Como hombres libres, y no como quien hace de la libertad una tapadera para el mal, sino como siervos de Dios.
 
     -- 1 Pe 2,16
 
-* ¿Qué significa que para algunos la libertad es justificación del mal? ¿Tal libertad es verdadera libertad? (Conclusión)
+* ¿Qué significa que algunos hacen de la libertad una tapadera para el mal? ¿Es esa libertad verdadera libertad? (Conclusión)
 
 Leamos:
 
-    Todo me está permitido, pero no todo conviene. Todo me está permitido, pero yo no me entregaré a nada en esclavitud.
+    "Todo me es lícito", pero no todo me conviene. "Todo me es lícito", pero no me dejaré dominar por nada.
 
-    -- 1 Cor 6, 12
+    -- 1 Cor 6,12
 
-* ¿Cómo podría sonar esta frase de otra manera? ¿Cómo entiendo estas palabras?
+* ¿De qué otra manera podría expresarse esta frase? ¿Cómo entiendo estas palabras?
 
 
 Resumen y aplicación
 ====================
 
-* Si tuvieras que describir el contenido del encuentro en dos frases, ¿cómo serían?
+* Si tuvieras que resumir el encuentro en dos frases, ¿cuáles serían?
 
-Llegamos a la conclusión de que cada uno de nosotros es de alguna manera sensible en el punto de la libertad. Sus exigencias no son nada fáciles. Se necesita sensibilidad, tacto, escuchar a Dios, para poder distinguir qué realmente me conduce a la Plenitud de la Libertad.
+Llegamos a la conclusión de que cada uno de nosotros es, de alguna manera, sensible en lo que toca a la libertad. Sus exigencias no son nada fáciles. Hace falta sensibilidad, intuición y escuchar a Dios para poder distinguir qué me lleva de verdad a la Plenitud de la Libertad.
 
-Como introducción a la oración vespertina, sería hermoso decir en este lugar un testimonio sobre la libertad que me da Cristo.
+Como introducción a la oración vespertina, sería muy bonito dar aquí un testimonio sobre la libertad que me da Cristo.
 
-Elegiré tal espacio en mi vida donde me falta libertad y en un momento en la oración vespertina intentaré encomendarla a Dios.
+Elegiré un ámbito de mi vida en el que me falta libertad y, dentro de un momento, en la oración vespertina, intentaré confiárselo a Dios.
 
 Oración
 =======
 
-Oración por el buen vivir de este tiempo. En el marco de la responsabilidad, cada uno puede orar por otra persona de su grupo. Agradecemos por el tiempo del encuentro y pedimos gracias para el tiempo del retiro, por los Dones del Espíritu Santo en el discernimiento de qué en mi vida es verdadera libertad.
+Oración para vivir bien este tiempo. Como gesto de responsabilidad, cada uno puede rezar por otra persona de su grupo. Damos gracias por el tiempo del encuentro y pedimos gracias para el retiro, los dones del Espíritu Santo para discernir qué es verdadera libertad en mi vida.
