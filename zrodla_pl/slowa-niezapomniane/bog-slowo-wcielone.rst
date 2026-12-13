@@ -6,7 +6,7 @@ Spotkanie 3. - Bóg - Słowo wcielone
 Cel Spotkania
 =============
 
-Wzbudzenie w~sobie tęsknoty za słowem, które potrafiłoby się przebić do naszego serca i~nas zmieni. Interioryzacja "znanej prawdy", że "Słowo zamieszkało wśród nas".
+Wzbudzenie w~sobie tęsknoty za słowem, które potrafiłoby się przebić do naszego serca i~nas zmienić. Interioryzacja "znanej prawdy", że "Słowo zamieszkało wśród nas".
 
 Wprowadzenie dla animatora
 ==========================
@@ -21,13 +21,13 @@ O światło i~wrażliwość. Duch Święty jest nam niezbędny, abyśmy otwieral
 Wprowadzenie do spotkania
 =========================
 
-Przed chwilą czerpaliśmy papier z~masy utworzonej ze "zwykłych słów". Spróbujmy zacząć od podzielenia się naszymi refleksjami, od interpretacji tego co się stało:
+Przed chwilą czerpaliśmy papier z~masy utworzonej ze "zwykłych słów". Spróbujmy zacząć od podzielenia się naszymi refleksjami, od interpretacji tego, co się stało:
 
 * Dlaczego nie wyrzuciliśmy tamtych kartek do kosza i~nie wzięliśmy nowych kartek, tylko przekształcamy formę?
 
-* Jak się czułeś/aś w~czasie czerpania papieru? Czy kojarzysz taką inną sytuacje ze swojego życia, że coś "przebudowywałeś/aś"?
+* Jak się czułeś/aś w~czasie czerpania papieru? Czy kojarzysz taką inną sytuację ze swojego życia, że coś "przebudowywałeś/aś"?
 
-Staramy się na tych rekolekcjach walczyć o~słowo. Słów w~naszym życiu jest bardzo wiele - powiedzieliśmy sobie o~tym wczoraj. Próba poszukiwania "słów na które czekamy" poprzez dołożenie nowych 200 zdań tego co słyszymy codziennie nic by nie dała. Taka taktyka spowoduje tylko zwiększenie się gąszczu słów w~którym się poruszamy. Nie chcemy dokładać. Chcemy zmienić to co jest już teraz. O~to powalczymy na tym spotkaniu.
+Staramy się na tych rekolekcjach walczyć o~słowo. Słów w~naszym życiu jest bardzo wiele - powiedzieliśmy sobie o~tym wczoraj. Próba poszukiwania "słów, na które czekamy" poprzez dołożenie nowych 200 zdań tego, co słyszymy codziennie nic by nie dała. Taka taktyka spowoduje tylko zwiększenie się gąszczu słów, w~którym się poruszamy. Nie chcemy dokładać. Chcemy zmienić to, co jest już teraz. O~to powalczymy na tym spotkaniu.
 
 Bóg stał się Słowem
 ===================
@@ -75,15 +75,15 @@ Przeczytajmy:
 
    -- J 1,1-14
 
-W Ewangelii Janowej użyte jest greckie logos (λoγοσ) oznaczające słowo. Jest to słowo pochodzące od stoików i~nie jest łatwo je przetłumaczyć na język polski. Posiada trzy znaczenia:
+W Ewangelii Janowej użyte jest greckie logos (λόγος) oznaczające słowo. Jest to słowo pochodzące od stoików i~nie jest łatwo je przetłumaczyć na język polski. Posiada trzy znaczenia:
 
 1.	Logosu się słucha, bo jest on słowem;
 2.	Logos obdarza zrozumieniem, gdyż jest rozumem;
-3.	Logos łączy ludzi, bo oznacza "połączenie";
+3.	Logos łączy ludzi, bo oznacza "połączenie".
 
  * Które znaczenie słowa logos pasuje do kontekstu prologu?
 
-Każde. Właśnie o~to chodzi, że te trzy funkcje Słowa Przedwiecznego - Jezusa są równoczesne i~wzajemnie się uzupełniające. Odczytując zatem tę Ewangelię powinniśmy rozpatrywać każde zdanie na tych trzech płaszczyznach.
+Każde. Właśnie o~to chodzi, że te trzy funkcje Słowa Przedwiecznego - Jezusa są równoczesne i~wzajemnie się uzupełniające. Odczytując zatem tę Ewangelię, powinniśmy rozpatrywać każde zdanie na tych trzech płaszczyznach.
 Nie byłoby dobrze jednak, abyśmy odkrywali na tym spotkaniu jakąś teorię bez odnoszenia jej do własnego doświadczenia:
 
  * Czy słucham Boga w~jego Słowie?
@@ -92,15 +92,15 @@ Nie byłoby dobrze jednak, abyśmy odkrywali na tym spotkaniu jakąś teorię be
 
  * Czy kontakt ze Słowem Bożym prowadzi mnie do innych ludzi?
 
-Na te pytania ma się ochotę odpowiedzieć "no oczywiście, że tak!". Nie musi to być jednak takie proste. Kontakt z~Pismem Świętym nie jest łatwy. Czasami po prostu może wydawać się nam obce, albo "nieskuteczne"...jakoś nie dopasowane do świata w~którym ja żyję. Jak ktoś mi mówi "Bóg działał!" to raczej mam na myśli jakiś spektakularny cud, uzdrowienie, uniesienie prorockie....a nie Boga, który pokazuje się w~Słowie. Bóg wybrał "objawienie się w~słowie" wiedząc, że będzie nam ciężko czasami z~wiarą dlatego w~samym swoim Słowie pozostawił nam w~wielu miejscach obietnice odnoszące się do jego Słowa!
+Na te pytania ma się ochotę odpowiedzieć "no oczywiście, że tak!". Nie musi to być jednak takie proste. Kontakt z~Pismem Świętym nie jest łatwy. Czasami po prostu może wydawać się nam obce, albo "nieskuteczne"... jakoś niedopasowane do świata, w~którym ja żyję. Jak ktoś mi mówi "Bóg działał!", to raczej mam na myśli jakiś spektakularny cud, uzdrowienie, uniesienie prorockie... a nie Boga, który pokazuje się w~Słowie. Bóg wybrał "objawienie się w~słowie", wiedząc, że będzie nam ciężko czasami z~wiarą, dlatego w~samym swoim Słowie pozostawił nam w~wielu miejscach obietnice odnoszące się do jego Słowa!
 
 Przeczytajmy:
 
-   Jak ulewa i~śnieg spadają z~nieba i~tam nie powracają..., tak Słowo, które wychodzi z~ust moich, nie wraca do Mnie bezowocnie zanim wpierw nie dokona tego, co chciałem, i~nie spełni pomyślnie swego posłannictwa
+   Jak ulewa i~śnieg spadają z~nieba i~tam nie powracają..., tak Słowo, które wychodzi z~ust moich, nie wraca do Mnie bezowocne, zanim wpierw nie dokona tego, co chciałem, i~nie spełni pomyślnie swego posłannictwa.
 
-   -- Iz 55,11
+   -- Iz 55,10-11
 
-* Czy jest we mnie przekonanie i~wiara w~to, że "wystarczy tylko Twoje Słowo, a~(coś) będzie..."  ?
+* Czy jest we mnie przekonanie i~wiara w~to, że "wystarczy tylko Twoje Słowo, a~(coś) będzie..."?
 
 .. note:: Mówimy na każdej Mszy: "**ale powiedz tylko słowo**, a~będzie uzdrowiona dusza moja"
 
@@ -109,7 +109,7 @@ Przeczytajmy:
 My wypowiadamy słowa
 ====================
 
-Bóg jest Bogiem dialogu. Nie tylko kieruje do nas słowa, ale słucha naszej odpowiedzi. Gdy człowieka popełnia grzech, Bóg nie mówi mu kazania tylko pyta "Adamie gdzie jesteś?" (mimo, że zna odpowiedź). Skoro sam Bóg powiedział, że "Słowo, które wychodzi z~ust moich, nie wraca do mnie bezowocne zanim wpierw nie dokona tego, co chciałem" to oznacza to, że Jego Słowo spotyka się z~odpowiedzią!
+Bóg jest Bogiem dialogu. Nie tylko kieruje do nas słowa, ale słucha naszej odpowiedzi. Gdy człowiek popełnia grzech, Bóg nie mówi mu kazania, tylko pyta "Adamie, gdzie jesteś?" (mimo że zna odpowiedź). Skoro sam Bóg powiedział, że "Słowo, które wychodzi z~ust moich, nie wraca do mnie bezowocne, zanim wpierw nie dokona tego, co chciałem", to oznacza to, że Jego Słowo spotyka się z~odpowiedzią!
 
 Przeczytajmy:
 
@@ -120,11 +120,11 @@ Przeczytajmy:
 
 * Czy "myśl Boga" to musi być koniecznie jakaś "pobożna myśl"? Co to jest myśl Boga?
 
-Myśl Boga to Jego zamysł wobec Stworzenia - wszystko to w~czym się wypowiedział. Prawa fizyki, psychologii, natura, dociekanie filozoficzne, relacja z~bliskimi - to wszystko jest zaplanowane przez Stwórcę.
+Myśl Boga to Jego zamysł wobec Stworzenia - wszystko to, w~czym się wypowiedział. Prawa fizyki, psychologii, natura, dociekanie filozoficzne, relacja z~bliskimi - to wszystko jest zaplanowane przez Stwórcę.
 
 * Czy spotkałem w~swoim życiu jakąś "myśl Boga", która wydała mi się jakoś szczególnie moja? Jakaś, która moje serce "naturalnie zrozumiało"?
 
-Wszyscy słyszymy te same słowa od Boga. Każdy z~nas żyje w~tym samym świecie. To jednak co my wypowiadamy różni się pomiędzy sobą. Odpowiadamy w~inny sposób. **Bóg rozrzucił w~naszych sercach różną wrażliwość na swoje słowa po to, abyśmy byli wzajemnie sobie potrzebni** - abyśmy we wspólnocie spotykając się i~rozmawiając zawsze mieli więcej niż samemu.
+Wszyscy słyszymy te same słowa od Boga. Każdy z~nas żyje w~tym samym świecie. To jednak, co my wypowiadamy, różni się pomiędzy sobą. Odpowiadamy w~inny sposób. **Bóg rozrzucił w~naszych sercach różną wrażliwość na swoje słowa po to, abyśmy byli wzajemnie sobie potrzebni** - abyśmy we wspólnocie, spotykając się i~rozmawiając, zawsze mieli więcej niż samemu.
 
 **Ćwiczenie**
 
@@ -143,8 +143,8 @@ Tekst można wybrać dowolnie, ja proponuję:
    | spadają z~nieba i~tam nie powracają,
    | dopóki nie nawodnią ziemi, nie użyźnią jej i~nie zapewnią urodzaju,
    | tak iż wydaje nasienie dla siewcy
-   | i~chleb dla jedzącego,  tak słowo, które wychodzi z~ust moich,
-   | nie wraca do Mnie bezowocne,  zanim wpierw nie dokona tego, co chciałem,
+   | i~chleb dla jedzącego, tak słowo, które wychodzi z~ust moich,
+   | nie wraca do Mnie bezowocne, zanim wpierw nie dokona tego, co chciałem,
    | i~nie spełni pomyślnie swego posłannictwa. O~tak, z~weselem wyjdziecie
    | i~w pokoju was przyprowadzą.
    | Góry i~pagórki przed wami podniosą radosne okrzyki,
@@ -162,15 +162,15 @@ Po wykonaniu tego zadania (10 minut) animator zadaje pytanie:
 
 * Czy czytam w~ten sposób teksty? Czy czytam tak Słowo Boże?
 
-* Zinterpretuj proszę to co wykonałeś. Dlaczego wykonałem to w~taki sposób? Co to oznacza?
+* Zinterpretuj, proszę, to, co wykonałeś. Dlaczego wykonałem to w~taki sposób? Co to oznacza?
 
-Jeden tekst. Odpowiedzi na niego tyle ile czytających. Słowo Boże jest żywe i~pracuje w~nas. To co naprawdę ważne to to, aby odbierane słowo (każde! Nie tylko Słowo Boże!) nie było dla nas przezroczyste - aby coś znaczyło.
+Jeden tekst. Odpowiedzi na niego tyle, ile czytających. Słowo Boże jest żywe i~pracuje w~nas. To, co naprawdę ważne, to to, aby odbierane słowo (każde! Nie tylko Słowo Boże!) nie było dla nas przezroczyste - aby coś znaczyło.
 
 Przeczytajmy:
 
    Świat pierwotny i~antyczny, w~ogóle świat religijny, nie wie, co to "puste słowa"; nigdy nie mówi "dość już słów, przystąpmy wreszcie do czynu", a~tęsknota, by nigdy już nie "grzebać się w~słowach" jest mu obca. Nie bierze się to z~mniejszego poczucia realności świata; przeciwnie; to my sztucznie uczyniliśmy słowa pustymi, poniżyliśmy je sprowadzając do rzędu przedmiotów.
 
-   -- Gerardus van der Leeuw, Holenderski religioznawca, 1890-1950, profesor, wierny Kościoła ewangelicko-reformowanego
+   -- Gerardus van der Leeuw, holenderski religioznawca, 1890-1950, profesor, wierny Kościoła ewangelicko-reformowanego
 
 Może dobrze to brzmi, ale czy takie są nasze doświadczenia? Walka o~wiarę dokonuje się na tej podstawowej płaszczyźnie!
 
@@ -185,11 +185,11 @@ Jeżeli usłyszymy Słowo Boga i~odpowiemy na nie - rozpoczynamy wspaniałą wę
 
 Przeczytajmy:
 
-   Przeto wiara rodzi się z~tego, co się słyszy, tym zaś, co się słyszy, jest słowo Chrystusa
+   Przeto wiara rodzi się z~tego, co się słyszy, tym zaś, co się słyszy, jest słowo Chrystusa.
 
    -- Rz 10,17
 
-* Czy moja wiara opiera się na słowach Jezusa czy na "powszechnym poglądzie"?
+* Czy moja wiara opiera się na słowach Jezusa, czy na "powszechnym poglądzie"?
 
 * Czy doświadczyłem momentu weryfikacji, że myślałem, że Bóg jest jakiś, a~po przeczytaniu Jego Słowa przekonałem się, że się myliłem? Jaka to była sytuacja?
 
@@ -197,7 +197,7 @@ Przeczytajmy:
 
 .. note:: początek sekcji opcjonalnej
 
-Animator prosi uczestników, aby na kartce wypisali cechy Boga w~którego wierzą np.:
+Animator prosi uczestników, aby na kartce wypisali cechy Boga, w~którego wierzą, np.:
 
 .. hlist::
    :columns: 3
@@ -218,7 +218,7 @@ Animator prosi uczestników, aby na kartce wypisali cechy Boga w~którego wierz�
    * Odkupiciel
    * Sędzia
 
-Stworzenie tej listy powinno przyjść nam dosyć łatwo - przecież wszyscy wiedzą jaki jest Bóg ;). Spróbujmy teraz razem sprawdzić czy potrafimy znaleźć "uzasadnienie" naszej wiary w~Piśmie Świętym dla każdej z~tych Boskich cech! Najlepiej jeżeli potrafilibyśmy znaleźć w~Piśmie konkretne fragmenty i~odczytywali je na głos, ale można też opowiedzieć o~fragmencie jeżeli jest "powszechnie znany grupie".
+Stworzenie tej listy powinno przyjść nam dosyć łatwo - przecież wszyscy wiedzą, jaki jest Bóg ;). Spróbujmy teraz razem sprawdzić, czy potrafimy znaleźć "uzasadnienie" naszej wiary w~Piśmie Świętym dla każdej z~tych Boskich cech! Najlepiej, jeżeli potrafilibyśmy znaleźć w~Piśmie konkretne fragmenty i~odczytywali je na głos, ale można też opowiedzieć o~fragmencie, jeżeli jest "powszechnie znany grupie".
 
 Na koniec dzielimy się refleksjami:
 
@@ -226,9 +226,9 @@ Na koniec dzielimy się refleksjami:
 
 * Co było najtrudniejsze? Co było najłatwiejsze?
 
-* Czy odczuwamy potrzebę poszukiwaniu w~Słowie potwierdzenia naszej wiary?
+* Czy odczuwamy potrzebę poszukiwania w~Słowie potwierdzenia naszej wiary?
 
-Jeżeli nie potrafiliśmy czegoś znaleźć to nie znaczy, że należy założyć, że Bóg taki nie jest ;). Nie należy też w~takim wypadku być szczególnie smutnym. Celem nie jest odpowiedzenie na wszystkie pytania tu i~teraz, ale podjęcie pewnej drogi.
+Jeżeli nie potrafiliśmy czegoś znaleźć, to nie znaczy, że należy założyć, że Bóg taki nie jest ;). Nie należy też w~takim wypadku być szczególnie smutnym. Celem nie jest odpowiedzenie na wszystkie pytania tu i~teraz, ale podjęcie pewnej drogi.
 
 .. note:: koniec sekcji opcjonalnej
 
@@ -240,7 +240,7 @@ Przeczytajmy:
 
 * Co to znaczy dla mnie, że Słowo Boże jest żywe i~skuteczne?
 
-Dzisiejszego wieczoru przeżyjemy Celebrację Słowa Bożego. Chcemy realnie spotkać Chrystusa, który jest Słowem Wcielonym w~kartach Biblii. Dlatego to zdanie z~listu do Hebrajczyków jest dla nas wezwaniem. Musimy w~sobie wzbudzić "głód słowa", aby przeżyć to co przed nami. Musimy chcieć zostać dotkniętymi przez "miecz obosieczny".
+Dzisiejszego wieczoru przeżyjemy Celebrację Słowa Bożego. Chcemy realnie spotkać Chrystusa, który jest Słowem Wcielonym w~kartach Biblii. Dlatego to zdanie z~listu do Hebrajczyków jest dla nas wezwaniem. Musimy w~sobie wzbudzić "głód słowa", aby przeżyć to, co przed nami. Musimy chcieć zostać dotkniętymi przez "miecz obosieczny".
 
 .. warning:: Przeczytanie tego zdania niewątpliwie nic nie da grupie. **To jest miejsce na Twoje świadectwo**. Modlitwa wieczorna to centrum tych rekolekcji - musisz powalczyć o~swoich uczestników. Powiedz im o~swoim spotkaniem z~Słowem Przedwiecznym, opowiedz co zmieniło i~w jaki sposób w~Twoim życiu. Jesteś animatorem - ożywiaj, realizuj swoje powołanie - Duch poprowadzi.
 
@@ -258,26 +258,26 @@ Oraz fragment Nowego Testamentu:
 
 * Jaka wizja wspólnoty ludzi wierzących rysuje się na podstawie tych fragmentów?
 
-* Czy taka wizja jest dla mnie pociągająca czy muszę może o~nią w~sobie walczyć?
+* Czy taka wizja jest dla mnie pociągająca, czy muszę może o~nią w~sobie walczyć?
 
 * Czy mogę o~sobie obecnie powiedzieć, że Słowo Chrystusa we mnie przebywa?
 
 Słowa, które z~czasem odkrywają się przed nami
 ==============================================
 
-Czytanie Słowa Bożego jest przygodą. Naprawdę. Jedynym w~swoim rodzaju jest ten moment gdy czytamy Słowo Boże i~zaczynamy poprzez znaki stworzone tuszem na papierze widzieć głębszy sens. Spróbujmy tego doświadczyć!
+Czytanie Słowa Bożego jest przygodą. Naprawdę. Jedynym w~swoim rodzaju jest ten moment, gdy czytamy Słowo Boże i~zaczynamy poprzez znaki stworzone tuszem na papierze widzieć głębszy sens. Spróbujmy tego doświadczyć!
 
 .. warning:: Kochani animatorzy. Używając tego na Babicach tracimy możliwość wykorzystania tej wspaniałej egzegezy na rekolekcjach, konferencjach itp. Nie róbcie tego jeżeli ma być to na szybko i~czasu Wam miałoby brakować. Co będę ukrywać - to było do tej pory moje "animatorskie ninja" ;P
 
 Przeczytajmy:
 
-   Początek Ewangelii o~Jezusie Chrystusie, Synu Bożym. Jak jest napisane u~proroka Izajasza: Oto Ja posyłam anioła mego przed Tobą; on przygotuje drogę Twoją. Głos wołającego na pustyni: Przygotujcie drogę Panu, Dla Niego prostujcie ścieżki! Wystąpił Jan Chrzciciel na pustyni i~głosił chrzest nawrócenia na odpuszczenie grzechów. Ciągnęła do niego cała judzka kraina oraz wszyscy mieszkańcy Jerozolimy i~przyjmowali od niego chrzest w~rzece Jordan, wyznając [przy tym] swe grzechy. Jan nosił odzienie z~sierści wielbłądziej i~pas skórzany około bioder, a~żywił się szarańczą i~miodem leśnym. I~tak głosił: "Idzie za mną mocniejszy ode mnie, a~ja nie jestem godzien, aby się schylić i~rozwiązać rzemyk u~Jego sandałów. Ja chrzciłem was wodą, On zaś chrzcić was będzie Duchem Świętym". W~owym czasie przyszedł Jezus z~Nazaretu w~Galilei i~przyjął od Jana chrzest w~Jordanie. W~chwili gdy wychodził z~wody, ujrzał rozwierające się niebo i~Ducha jak gołębicę zstępującego na siebie. A~z~nieba odezwał się głos: "Tyś jest mój Syn umiłowany, w~Tobie mam upodobanie". Zaraz też Duch wyprowadził Go na pustynię. Czterdzieści dni przebył na pustyni, kuszony przez szatana. Żył tam wśród zwierząt, aniołowie zaś usługiwali Mu. Gdy Jan został uwięziony, Jezus przyszedł do Galilei i~głosił Ewangelię Bożą. Mówił: "Czas się wypełnił i~bliskie jest królestwo Boże. Nawracajcie się i~wierzcie w~Ewangelię!
+   Początek Ewangelii o~Jezusie Chrystusie, Synu Bożym. Jak jest napisane u~proroka Izajasza: Oto Ja posyłam anioła mego przed Tobą; on przygotuje drogę Twoją. Głos wołającego na pustyni: Przygotujcie drogę Panu, dla Niego prostujcie ścieżki! Wystąpił Jan Chrzciciel na pustyni i~głosił chrzest nawrócenia na odpuszczenie grzechów. Ciągnęła do niego cała judzka kraina oraz wszyscy mieszkańcy Jerozolimy i~przyjmowali od niego chrzest w~rzece Jordan, wyznając [przy tym] swe grzechy. Jan nosił odzienie z~sierści wielbłądziej i~pas skórzany około bioder, a~żywił się szarańczą i~miodem leśnym. I~tak głosił: "Idzie za mną mocniejszy ode mnie, a~ja nie jestem godzien, aby się schylić i~rozwiązać rzemyk u~Jego sandałów. Ja chrzciłem was wodą, On zaś chrzcić was będzie Duchem Świętym". W~owym czasie przyszedł Jezus z~Nazaretu w~Galilei i~przyjął od Jana chrzest w~Jordanie. W~chwili gdy wychodził z~wody, ujrzał rozwierające się niebo i~Ducha jak gołębicę zstępującego na siebie. A~z~nieba odezwał się głos: "Tyś jest mój Syn umiłowany, w~Tobie mam upodobanie". Zaraz też Duch wyprowadził Go na pustynię. Czterdzieści dni przebył na pustyni, kuszony przez szatana. Żył tam wśród zwierząt, aniołowie zaś usługiwali Mu. Gdy Jan został uwięziony, Jezus przyszedł do Galilei i~głosił Ewangelię Bożą. Mówił: "Czas się wypełnił i~bliskie jest królestwo Boże. Nawracajcie się i~wierzcie w~Ewangelię!"
 
-   -- MK 1,1-15
+   -- Mk 1,1-15
 
 * Co czytamy?
 
-Czytamy prolog, czyli jakąś ważną część w~której autor przedstawia jakiś cel stworzenia dzieła, albo zarysowuje główną myśl (patrz: Prolog Ewangelii Św. Jana)
+Czytamy prolog, czyli jakąś ważną część, w~której autor przedstawia jakiś cel stworzenia dzieła, albo zarysowuje główną myśl (patrz: Prolog Ewangelii św. Jana).
 
 * Jak wygląda ten opis u~innych ewangelistów?
 
@@ -287,28 +287,28 @@ Mt 3,13 - 4,11 - długi opis. Podobnie jak u~Łk. Rozwinięty opis chrztu
 
 J 1,31-33 - dziwnie krótki opis. Wspomniane jakby mimochodem.
 
-Znamy zatem kontekst. Spróbujmy zastanowić się czy opis Marka ma jakąś strukturę.
+Znamy zatem kontekst. Spróbujmy zastanowić się, czy opis Marka ma jakąś strukturę.
 
 .. note:: Animator ma przygotowane "paski kartek" z~fragmentami ewangelii jak na schemacie przedstawionym dalej
 
 Ułóżmy je chronologicznie.
 
-Spróbujmy od zestawić ze sobą pierwsze z~ostatnim, drugi z~przedostatnim itd.
+Spróbujmy zestawić ze sobą pierwszy z~ostatnim, drugi z~przedostatnim itd.
 
-* Czy widzicie jakieś części wspólne na pierwsze i~drugiej parze? podkreślmy ją
+* Czy widzicie jakieś części wspólne na pierwszej i~drugiej parze? Podkreślmy je
 
-Czy widzimy coś wspólnego na trzeciej parze? Zajrzyjmy jeszcze do bibli tysiąclecia i~sprawdźmy przypisy do tych dwóch fragmentów. Oba fragmenty cytują na dodatek praktycznie to samo miejsce Księgi Izajasza!
+Czy widzimy coś wspólnego na trzeciej parze? Zajrzyjmy jeszcze do Biblii Tysiąclecia i~sprawdźmy przypisy do tych dwóch fragmentów. Oba fragmenty cytują na dodatek praktycznie to samo miejsce Księgi Izajasza!
 
-* Czy widzimy coś wspólnego w~czwartej parze? podkreślmy to
+* Czy widzimy coś wspólnego w~czwartej parze? Podkreślmy to
 
-* Czym jest środkowy fragment. Czy w~nim też nie istnieje coś podobnego?
+* Czym jest środkowy fragment? Czy w~nim też nie istnieje coś podobnego?
 
 Wniosek - struktura tego prologu to:
-   **A - B - C -D - E - D’ - C’ - B’ - A’**
+   **A - B - C - D - E - D’ - C’ - B’ - A’**
 
-Przy czym C i~C’ są dodatkowo wzmocnione jako cytaty z~Księgi Izajasza z~tego samego miejsca - co wskazuje na absolutny zamierzone działanie autora.
+Przy czym C i~C’ są dodatkowo wzmocnione jako cytaty z~Księgi Izajasza z~tego samego miejsca - co wskazuje na absolutnie zamierzone działanie autora.
 
-   Głos się rozlega: "Drogę dla Pana przygotujcie na pustyni, wyrównajcie na pustkowiu gościniec naszemu Bogu!
+   Głos się rozlega: "Drogę dla Pana przygotujcie na pustyni, wyrównajcie na pustkowiu gościniec naszemu Bogu!"
 
    -- Iz 40,3
 
@@ -319,11 +319,11 @@ Przy czym C i~C’ są dodatkowo wzmocnione jako cytaty z~Księgi Izajasza z~teg
 Można to przedstawić tak:
 
 +------+------------------------------------------------------------------------------------------------------------------------------+
-| A~   | Początek **Ewangelii** o~Jezusie Chrystusie, Synu Bożym.                                                                     |
+| A    | Początek **Ewangelii** o~Jezusie Chrystusie, Synu Bożym.                                                                     |
 +------+------------------------------------------------------------------------------------------------------------------------------+
-| B    | Oto Ja posyłam **anioła** mego przed Tobą; on przygotuje drogę TwojąPoczątek Ewangelii o~Jezusie Chrystusie, Synu Bożym.     |
+| B    | Oto Ja posyłam **anioła** mego przed Tobą; on przygotuje drogę Twoją.                                                        |
 +------+------------------------------------------------------------------------------------------------------------------------------+
-| C    | **Głos** wołającego na pustyni: Przygotujcie drogę Panu, Dla Niego prostujcie ścieżki!                                       |
+| C    | **Głos** wołającego na pustyni: Przygotujcie drogę Panu, dla Niego prostujcie ścieżki!                                       |
 +------+------------------------------------------------------------------------------------------------------------------------------+
 | D    | Wystąpił **Jan Chrzciciel** na pustyni i~głosił **chrzest nawrócenia**                                                       |
 +------+------------------------------------------------------------------------------------------------------------------------------+
@@ -331,7 +331,7 @@ Można to przedstawić tak:
 +------+------------------------------------------------------------------------------------------------------------------------------+
 | D'   | W~owym czasie przyszedł **Jezus z~Nazaretu** w~Galilei i~przyjął od Jana **chrzest w~Jordanie**                              |
 +------+------------------------------------------------------------------------------------------------------------------------------+
-| C'   | A~z~nieba odezwał się **głos**: "Tyś jest mój  Syn umiłowany, w~Tobie mam upodobanie".                                       |
+| C'   | A~z~nieba odezwał się **głos**: "Tyś jest mój Syn umiłowany, w~Tobie mam upodobanie".                                        |
 +------+------------------------------------------------------------------------------------------------------------------------------+
 | B'   | Czterdzieści dni przebył na pustyni, kuszony przez szatana. Żył tam wśród zwierząt, **aniołowie** zaś usługiwali Mu.         |
 +------+------------------------------------------------------------------------------------------------------------------------------+
@@ -342,21 +342,21 @@ Niewątpliwie nie jest to przypadek i~jest to coś dziwnego. Przyjrzyjmy się te
 
 Symetrię! Czym jest symetria? Kiedy się jej używa? Jeżeli chce się pokazać jakąś równość albo identyczność dwóch rzeczy, doskonałą równowagę.
 
-* O~czym mówi jedno skrzydło tej konstrukcji, te pierwsze?
+* O~czym mówi jedno skrzydło tej konstrukcji, to pierwsze?
 
 Jezus jest wybrańcem. Zapowiedzianym Mesjaszem.
 
 * O~czym mówi drugie skrzydło?
 
-Jezus jest kimś kto odczuwa głód i~pragnienie, kusi go szatan. Jezus jest człowiekiem!
+Jezus jest kimś, kto odczuwa głód i~pragnienie, kusi go szatan. Jezus jest człowiekiem!
 
 * Czym jest oś symetrii?
 
-Połączenie chrztu wody i~Ducha. Jezus jest Bogiem i~Człowiekiem zarazem.... przy czym mamy tutaj doskonałą symetrię. Św. Marek w~swoim prologu "ukrywa" podstawowe wyznanie wiary w~osobę Jezusa Chrystusa!!!
+Połączenie chrztu wody i~Ducha. Jezus jest Bogiem i~Człowiekiem zarazem... przy czym mamy tutaj doskonałą symetrię. Św. Marek w~swoim prologu "ukrywa" podstawowe wyznanie wiary w~osobę Jezusa Chrystusa!!!
 
 Zakończenie - zastosowanie
 ==========================
 
 Zastosowaniem z~tego spotkania niech będzie nasze postanowienie, abyśmy zrobili w~sobie miejsce na spotkanie się ze Słowem Bożym na dzisiejszej modlitwie wieczornej.
 
-Teraz zaś pomódlmy się o~Ducha Świętego, aby naszej grupie w~tym dopomógł - bez Niego próżny jest nasz trud. Rozbudźmy w~sobie odważnie pragnienie! Żeby Słowo Boże nie było dla nas "bardzo ważną sprawą, której trzeba słuchać - bo to dobre dzieło", ale czymś na co nie potrafimy się doczekać, bo Ono nas przemienia w~piękniejszych ludzi!
+Teraz zaś pomódlmy się o~Ducha Świętego, aby naszej grupie w~tym dopomógł - bez Niego próżny jest nasz trud. Rozbudźmy w~sobie odważnie pragnienie! Żeby Słowo Boże nie było dla nas "bardzo ważną sprawą, której trzeba słuchać - bo to dobre dzieło", ale czymś, na co nie potrafimy się doczekać, bo Ono nas przemienia w~piękniejszych ludzi!
