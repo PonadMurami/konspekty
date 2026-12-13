@@ -10,12 +10,12 @@ Local de criação dos esquemas:
 Grupo-alvo:
     Retiro aberto para pessoas de 13 a 23 anos
 Descrição do retiro:
-    O retiro sensibiliza para o poder da palavra quotidiana e da Palavra de Deus: desde as palavras que esperamos, passando pelo seu peso criativo, até Cristo como Palavra encarnada. O último encontro convida a perseverar na luta pela Palavra: a escutar, indagar e encarná-la na vida.
+    O retiro sensibiliza para o poder da palavra quotidiana e da Palavra de Deus: desde as palavras que esperamos, passando pelo seu peso criativo, até Cristo como Palavra encarnada. O último encontro convida a perseverar na luta pela Palavra: a escutá-la, a aprofundá-la e a encarná-la na vida.
 
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de reuniões em grupos
+    .. rubric:: Lista de esquemas de encontros em grupos
 
 .. toctree::
    palavras-esperadas.rst

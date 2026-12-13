@@ -6,171 +6,171 @@ Encontro 2 - Valor da palavra
 Objetivo
 ========
 
-1.  Descoberta do valor da palavra.
-2.  Descoberta de que a palavra pronunciada ou ouvida muda a realidade.
-3.  Descoberta de como se diminui o significado das palavras.
+1.  Descobrir o valor da palavra.
+2.  Descobrir que a palavra dita ou ouvida muda a realidade.
+3.  Descobrir como se diminui o significado das palavras.
 
 Introdução para o animador
 ==========================
 
-Estamos depois de uma Missa em silêncio e uma conferência de Kasia. E estamos antes da meditação individual da Palavra de Deus. E temos que convencer sobre o valor da palavra, sobre que a palavra tem poder. Abordemos este encontro com fé de que "a minha palavra tem poder e a palavra de cada participante tem poder" - experimentemos que a palavra AGE neste encontro. Sejamos atentos ao ouvir e ao falar.
+Acabámos de viver uma Missa em silêncio e a conferência da Kasia. E estamos antes da meditação individual da Palavra de Deus. Cabe-nos convencer os participantes do valor da palavra, de que a palavra tem poder. Abordemos este encontro com a fé de que "a minha palavra tem poder e a palavra de cada participante tem poder" - façamos a experiência de que a palavra AGE neste encontro. Estejamos atentos ao ouvir e ao falar.
 
 Oração
 ======
 
-Por sensibilidade mútua, às palavras que vamos compartilhar. Pela condução do Espírito Santo - Ele é o Senhor da Palavra, Ele convence, Ele abre ao entendimento e à descoberta.
+Pela sensibilidade de uns para com os outros e para com as palavras que vamos partilhar. Pela condução do Espírito Santo - é Ele o Senhor da Palavra, é Ele que convence, que abre à compreensão e à descoberta.
 
 Introdução
 ==========
 
-De manhã participamos da Missa - não cantamos, as palavras foram limitadas, houve momentos mais longos de silêncio. Compartilhemos esta experiência.
+De manhã participámos na Missa - não cantámos, as palavras foram reduzidas, houve momentos de silêncio mais longos. Partilhemos esta experiência.
 
-*   Vocês sentiram a falta de palavras? Faltaram-lhes ou talvez "foi melhor do que de costume"? Por quê?
+*   Sentistes a falta de palavras? Fizeram-vos falta, ou talvez "tenha sido melhor do que o costume"? Porquê?
 
-*   Como vocês viveram esta Missa?
+*   Como vivestes esta Missa?
 
-*   A que prestaram atenção especialmente?
+*   A que prestastes especial atenção?
 
-Queremos hoje neste encontro refletir sobre o valor da palavra. Sobre se e o que muda a palavra quando é pronunciada e ouvida. Sobre como a palavra age e que poder tem.
-Tentemos estar muito atentos: ouvir e falar de tal maneira que as palavras realmente cheguem a nós - peguemos essas palavras que serão pronunciadas aqui, olhemos para elas.
+Queremos hoje, neste encontro, refletir sobre o valor da palavra. Sobre se a palavra muda alguma coisa, e o quê, quando é dita e ouvida. Sobre como a palavra age e que poder tem.
+Procuremos estar muito atentos: ouvir e falar de modo que as palavras cheguem verdadeiramente até nós - agarremos as palavras que aqui forem ditas e olhemos para elas com atenção.
 
 Poder da palavra
 ================
 
-Ontem escrevíamos em cartões palavras que são importantes para nós, que gostaríamos de ouvir. Palavras que esperamos.
+Ontem escrevemos em cartões palavras que são importantes para nós, que gostaríamos de ouvir. Palavras por que esperamos.
 
-*   Você já ouviu alguma vez algo que teve grande influência na Tua vida?
+*   Já alguma vez ouviste algo que teve grande influência na tua vida?
 
-*   Algo que a mudou de alguma maneira, a formou?
+*   Algo que, de alguma forma, a mudou, a moldou?
 
-*   Você experimentou como a palavra de alguém te muda?
+*   Já experimentaste como a palavra de alguém te muda?
 
-.. note:: Três versões à escolha para o animador
+.. note:: Três versões à escolha do animador
 
 Escutemos:
 
-   | Um certo filósofo explicava numa conferência o poder das palavras. Falava de como as pessoas reagem às palavras, como vivem delas (mais do que da realidade), como as palavras vão atrás delas. Então um dos estudantes levantou-se e protestou:
-   | - É impossível, senhor professor, que as palavras tenham tal influência nas pessoas!
-   | - Senta-te, filho da puta, quem te pediu a tua opinião? - gritou o filósofo.
-   | Na sala fez-se um silêncio sepulcral. O estudante empalideceu de raiva e quando engoliu em seco, disse confuso:
-   | - É uma vergonha e uma desonra que um professor se dirija assim aos seus estudantes!
-   | - Peço-lhe muitas desculpas, apenas me deixei levar. Peço-lhe cem vezes perdão por este exabrupto, sinto muito tê-lo ofendido.
-   | Quando a atmosfera na sala voltou finalmente ao normal, o filósofo disse:
-   | - Vejam, meus caros, um par de palavras bastou para provocar uma tempestade num homem, e um par de palavras fizeram de novo que a tempestade se acalmasse; não é este o poder das palavras?!
+   | Um filósofo explicava numa aula o poder das palavras. Falava de como as pessoas reagem às palavras, de como vivem delas (mais do que da realidade), de como as palavras as acompanham. Então um dos estudantes levantou-se e protestou:
+   | - É impossível, senhor professor, que as palavras tenham tanta influência nas pessoas!
+   | - Senta-te, seu filho da mãe, quem te pediu a opinião? - gritou o filósofo.
+   | Na sala fez-se um silêncio de morte. O estudante empalideceu de raiva e, depois de engolir em seco, disse, perturbado:
+   | - É uma vergonha e uma desonra que um professor trate assim os seus alunos!
+   | - Peço-lhe muitas desculpas, deixei-me apenas levar. Peço-lhe mil vezes perdão por este disparate, lamento muito tê-lo ofendido.
+   | Quando o ambiente na sala finalmente voltou ao normal, o filósofo disse:
+   | - Vedes, meus caros, bastaram umas quantas palavras para provocar uma tempestade num homem, e umas quantas palavras voltaram a acalmar a tempestade; não é isto o poder das palavras?!
 
    -- Cf. K. Wójtowicz, Alikwoty, 115
 
-   | Num canto de um grande parque, entre moitas de árvores e arbustos, cheios de flores e bagas coloridas, encontrava-se um pequeno lago, coberto de nenúfares brancos e rosados. No lago vivia uma família de sapos. Papai, mamãe e uma filhinha viva. Era uma família feliz.
-   | -És a criança mais bonita do mundo – sussurrava a mãe sapo à sua filhinha e cobria-a de beijos, e a sapinha coaxava de satisfação.
-   | -Tu és a melhor mamãe do mundo – repetia a pequena sapa, e depois corria para mergulhar na água fresca do lago.
-   | Papai olhava com orgulho para a sua família, para as margens floridas do lago, para a água escura e fresca, e dizia:
+   | Num canto de um grande parque, entre moitas de árvores e arbustos cheios de flores e de bagas coloridas, havia um pequeno lago coberto de nenúfares brancos e cor-de-rosa. No lago vivia uma família de sapos: o pai, a mãe e uma filhinha muito viva. Era uma família feliz.
+   | -És a criança mais bonita do mundo – sussurrava a mãe sapo à filhinha, cobrindo-a de beijos, e a sapinha coaxava de contentamento.
+   | -Tu és a melhor mãe do mundo – repetia a pequena sapa, e depois corria a mergulhar na água fresca do lago.
+   | O pai olhava com orgulho para a família, para as margens floridas do lago, para a água escura e fresca, e costumava dizer:
    | -Vivemos no lugar mais maravilhoso do mundo!
-   | Um dia a tranquila vida da família foi perturbada por uma série de gritos. Provinham de um grupo de meninas que passeavam pelo caminho à beira do lago:
-   | -Oh, que cheiro nojento!
-   | -É um autêntico esterco... Vamos embora daqui!
-   | -Água podre! Olhem esses horríveis sapos! São repugnantes!
-   | -E essa pequena, que criatura terrível!
-   | Os pais sapos esconderam-se na lama envergonhados. A pequena escondeu-se sob uma folha de nenúfar, deprimida e preocupada. A felicidade no lago acabou para sempre.
+   | Um dia, a vida tranquila da família foi perturbada por uma série de gritos. Vinham de um grupo de meninas que passeavam pelo caminho à beira do lago:
+   | -Ah, que cheiro nojento!
+   | -Isto é uma autêntica estrumeira... Vamo-nos embora daqui!
+   | -Água podre! Olhem para aqueles sapos horríveis! São repugnantes!
+   | -E aquele pequenino, que criatura horrorosa!
+   | Os pais sapos esconderam-se na lama, cheios de vergonha. A pequena escondeu-se debaixo de uma folha de nenúfar, abatida e triste. A felicidade no lago acabou para sempre.
 
    -- Bruno Ferrero
 
-   | História cotidiana. Uma mamãe diz ao seu filho:
-   | -Olha, meu pequeno, olha para esse corcundinha, como ele é engraçado.
-   | O filhinho pede:
-   | -Corcundinha, aproxima-te, para que eu possa tocar na tua corcunda, isso traz sorte!
+   | Uma história de todos os dias. Uma mãe diz ao filho:
+   | -Olha, meu pequenino, olha para aquele corcundinha, que engraçado que ele é.
+   | O filho pede:
+   | -Corcundinha, chega aqui, para eu poder tocar na tua corcunda, que dá sorte!
    | E o pequeno corcunda baixava a cabeça e fugia.
-   | Assim era diariamente. Durante muitos anos. E no entanto o seu coração não conhecia o ódio.
-   | Ele só desejava ser normal. Enquanto isso era corcunda.
-   | -Corcunda, Corcunda! – ouvia uma vez, sonhando à noite.
-   | Desejava dormir para esquecer. Envenenou-se...
+   | Era assim todos os dias. Durante muitos anos. E, no entanto, o seu coração não conhecia o ódio.
+   | Ele só queria ser normal. Mas era corcunda.
+   | -Corcunda, Corcunda! – ouviu certa vez, a sonhar durante a noite.
+   | Queria dormir para esquecer. Envenenou-se...
 
    -- Raoul Follereau
 
-Há palavras que fazem com que "cresças". Há também tais que te destroem. Frequentemente falamos de que as palavras ferem. Frequentemente também falamos de que constroem. As palavras têm poder. Quando pronuncias alguma palavra, mudas a realidade: pronunciando uma palavra, podes mudar a vida de alguém. Do mesmo modo ouvindo e recebendo uma palavra dirigida a Ti, a Tua vida pode ser mudada.
+Há palavras que te fazem "crescer". E há também palavras que te destroem. Dizemos muitas vezes que as palavras ferem. E dizemos muitas vezes também que constroem. As palavras têm poder. Quando dizes uma palavra, mudas a realidade: ao dizer uma palavra, podes mudar a vida de alguém. Do mesmo modo, ao escutar e acolher uma palavra dirigida a ti, a tua vida pode ser mudada.
 
-*   Podes dar algum exemplo de quando a palavra muda a realidade?
+*   Consegues dar um exemplo de uma situação em que a palavra muda a realidade?
 
-Nossas experiências confirmam o que antes fez Deus:
+As nossas experiências confirmam aquilo que Deus fez antes:
 
-   Então disse Deus: «Faça-se a luz!». E a luz se fez. Viu Deus que a luz era boa, e separou a luz das trevas. E chamou Deus à luz «dia», e às trevas chamou «noite».
+   Deus disse: «Faça-se a luz». E a luz foi feita. Deus viu que a luz era boa e separou a luz das trevas. Deus chamou à luz «dia» e às trevas «noite».
 
    -- Gn 1, 3-5a
 
-Deus pronunciou uma palavra e algo surgiu. Deus é Aquele que cria com a palavra. Mas aí não acaba tudo. Leiamos:
+Deus disse uma palavra e algo começou a existir. Deus é Aquele que cria pela palavra. Mas a coisa não fica por aqui. Leiamos:
 
-   E Deus os abençoou e lhes disse: «Sede fecundos e multiplicai-vos, enchei a terra e submetei-a; dominai sobre os peixes do mar, sobre as aves do céu e sobre todo animal que rasteja sobre a terra».
+   Deus abençoou-os, dizendo-lhes: «Sede fecundos e multiplicai-vos, enchei e dominai a terra. Dominai sobre os peixes do mar, sobre as aves do céu e sobre todos os animais que se movem na terra».
 
    -- Gn 1, 28
 
-   E o Senhor Deus formou do solo todos os animais do campo e todas as aves do céu e levou-os ante o homem para ver como os chamava, e para que cada ser vivente tivesse o nome que o homem lhe desse. O homem pôs nomes a todo o gado, às aves do céu e a todos os animais do campo...
+   O Senhor Deus, depois de ter formado da terra todos os animais do campo e todas as aves do céu, conduziu-os até junto do homem, para ver como ele os chamaria; e o nome que o homem desse a cada ser vivo, esse seria o seu nome. O homem deu nomes a todos os animais domésticos, a todas as aves do céu e a todos os animais do campo...
 
    -- Gn 2, 19-20a
 
-Deus nos deu uma tarefa. Nossa vocação é criar o mundo. O mundo das palavras é um mundo real. Deus quis que Adão desse nome às Suas criaturas. Fá-lo coautor da sua obra, coautor da criação. Ele sabe melhor que poder tem a palavra. A Sua palavra cria. A nossa palavra também pode criar.
+Deus deu-nos uma tarefa. A nossa vocação é criar o mundo. O mundo das palavras é um mundo real. Deus quis que Adão desse nome às Suas criaturas. Fá-lo coautor da Sua obra, coautor da criação. Ele sabe melhor do que ninguém que poder tem a palavra. A Sua palavra cria. Também a nossa palavra pode criar.
 
 Leiamos:
 
-   | Que Deus, que pela ressurreição do seu Filho realizou a nossa redenção e nos fez seus filhos, vos cumule de alegria com a sua bênção.
-   | R. Amém.
-   | Que o Redentor, que vos outorgou a verdadeira liberdade, vos dê parte na vida eterna.
-   | R. Amém.
-   | Pelo batismo ressuscitastes com Cristo, que Ele faça com que por uma vida boa mereçais unir-vos a Ele na pátria celestial.
-   | R. Amém.
-   | E a bênção de Deus todo-poderoso, Pai, Filho e Espírito Santo.
-   | R. Amém.
+   | Deus, que pela ressurreição do seu Filho realizou a nossa redenção e nos fez seus filhos, vos encha de alegria com a sua bênção.
+   | R. Amen.
+   | O Redentor, que vos concedeu a verdadeira liberdade, vos dê parte na vida eterna.
+   | R. Amen.
+   | Pelo Batismo ressuscitastes com Cristo; que Ele vos conceda merecer, por uma vida santa, unir-vos a Ele na pátria celeste.
+   | R. Amen.
+   | Abençoe-vos Deus todo-poderoso, Pai, Filho e Espírito Santo.
+   | R. Amen.
 
-*   O que é este texto?
+*   Que texto é este?
 
 *   O que é uma bênção? O que é um exorcismo? O que é um feitiço?
 
-*   Para que são estas "formas de expressar palavras"? Para que servem?
+*   Para que existem estas "formas de dizer palavras"? Para que servem?
 
-A palavra pode ser tanto algo curativo, positivo (bênção), como destrutivo e escravizante (feitiço, maldição). A palavra pronunciada torna-se realidade. Não podemos considerar que "falávamos de brincadeira". A palavra age.
+A palavra pode ser tanto algo que cura, positivo (a bênção), como algo que destrói e escraviza (o feitiço, a maldição). A palavra dita torna-se realidade. Não podemos considerar que "estávamos só a fingir". A palavra age.
 
-Palavras que perdem poder
-=========================
+Palavras que perdem o poder
+===========================
 
-Vejamos como é fácil às vezes esquecermo-nos do poder da palavra. Concentremo-nos e escutemos um certo texto:
+Vejamos como às vezes nos é fácil esquecer o poder da palavra. Concentremo-nos e escutemos um texto:
 
-   Tenho hoje como que um sonho! Tenho como que um sonho de que certo dia acho que todo vale será elevado, acho que toda colina e montanha será baixada, os lugares ásperos deveriam ser um pouco aplainados, os tortos deveriam ser um pouco endireitados, e a glória do Senhor revelada e acho que seria bom que as pessoas vissem isso. É como que a nossa esperança. É como que a fé com a qual talvez volte ao Sul. Com essa fé acho que poderemos lavrar da montanha do desespero uma pedra de alguma esperança. Com essa fé seremos talvez capazes de transformar as dissonâncias tilintantes da nossa nação em alguma, talvez bela, sinfonia de fraternidade. Com essa fé seremos talvez capazes de trabalhar juntos, talvez de rezar juntos, talvez de lutar juntos, de ir como que juntos para a prisão, de defender juntos a liberdade, sabendo como que um dia acho que seremos livres.
+   Tenho hoje assim uma espécie de sonho! Tenho assim um certo sonho de que um dia talvez todos os vales sejam elevados, talvez todas as colinas e montanhas sejam rebaixadas, os lugares ásperos deviam ficar um pouco aplanados, os tortuosos deviam ficar um bocadinho endireitados, e a glória do Senhor revelada, e talvez fosse bom que as pessoas vissem isso. É assim uma espécie de esperança nossa. É assim uma espécie de fé com a qual talvez eu volte ao Sul. Com esta fé talvez possamos talhar da montanha do desespero uma rocha de alguma esperança. Com esta fé seremos talvez capazes de transformar as dissonâncias estridentes da nossa nação numa qualquer, talvez bela, sinfonia de fraternidade. Com esta fé seremos talvez capazes de trabalhar juntos, talvez de rezar juntos de alguma forma, talvez de lutar juntos, de ir assim como que juntos para a prisão, de defender juntos a liberdade, sabendo assim mais ou menos que um dia talvez sejamos livres.
 
-*   Têm alguma suposição de que texto é este? Quem o disse e quando?
+*   Fazeis ideia de que texto é este? Quem o disse e quando?
 
-*   Este discurso vos convence?
+*   Este discurso convence-vos?
 
 Escutemos o original:
 
-   Tenho um sonho hoje! Tenho um sonho de que um dia todo vale será elevado, toda colina e montanha será baixada, os lugares ásperos serão aplainados e os lugares tortuosos endireitados; e a glória do Senhor será revelada e toda a carne juntamente a verá. Esta é a nossa esperança. Esta é a fé com a qual regresso ao Sul. Com esta fé poderemos lavrar da montanha do desespero uma pedra de esperança. Com esta fé poderemos transformar as dissonâncias tilintantes da nossa nação numa bela sinfonia de fraternidade. Com esta fé poderemos trabalhar juntos, rezar juntos, lutar juntos, ir para a prisão juntos, defender a liberdade juntos, sabendo que um dia seremos livres.
+   Tenho hoje um sonho! Tenho um sonho de que um dia todos os vales serão elevados, todas as colinas e montanhas rebaixadas, os lugares ásperos aplanados, os tortuosos endireitados, e a glória do Senhor será revelada e todos os homens juntos a verão. Esta é a nossa esperança. Esta é a fé com a qual regresso ao Sul. Com esta fé poderemos talhar da montanha do desespero uma rocha de esperança. Com esta fé seremos capazes de transformar as dissonâncias estridentes da nossa nação numa bela sinfonia de fraternidade. Com esta fé seremos capazes de trabalhar juntos, de rezar juntos, de lutar juntos, de ir juntos para a prisão, de defender juntos a liberdade, sabendo que um dia seremos livres.
 
    -- Martin Luther King -- I have a dream -- Washington, 1963.
 
 *   O que aconteceu na primeira versão do texto?
 
-*   Em que diferem estes dois textos que ouvimos?
+*   Em que diferem os dois textos que ouvimos?
 
-.. note:: Primeiro compartilhemos impressões gerais; depois podemos distribuir os textos, se o grupo tiver problemas para captar as mudanças CONCRETAS de palavras
+.. note:: Partilhemos primeiro as impressões gerais; depois podemos distribuir os textos, se o grupo tiver dificuldade em identificar as mudanças CONCRETAS nas palavras
 
-*   Acontece comigo fazer algo semelhante? Ouço isso ao meu redor?
+*   Também me acontece fazer algo semelhante? Ouço isto à minha volta?
 
-*   Por que o fazemos?
+*   Porque o fazemos?
 
-Por tais procedimentos fazemos com que as palavras percam poder. Deixam de significar exatamente o que significam. Enfraquecemo-las. Mais: enfraquecemo-las por outras palavras. Basta um pequeno "como que" para que a palavra "esperança" perca o seu poder. E é preciso realmente a nossa grande consciência quando queremos "desaprender" este hábito, quando queremos pronunciar atentamente as palavras, quando decidimos não as enfraquecer.
+Com estes truques fazemos que as palavras percam o poder. Deixam de significar exatamente aquilo que significam. Enfraquecemo-las. Mais ainda: enfraquecemo-las com outras palavras. Basta um pequeno "assim uma espécie de" para que a palavra "esperança" perca o seu poder. E é mesmo precisa muita consciência da nossa parte quando queremos "desaprender" este hábito, quando queremos dizer as palavras com atenção, quando decidimos não as enfraquecer.
 
-*   Que palavras são para mim tão importantes que por nada quereríamos que significassem outra coisa do que significam?
+*   Que palavras são para mim tão importantes que por nada deste mundo quereria que significassem outra coisa do que aquilo que significam?
 
 *   Que palavras quero defender do enfraquecimento?
 
-Pergunta para o final...
-========================
+Pergunta para terminar...
+=========================
 
-Alguém que sabia muito bem que grande poder e valor têm as palavras foi Jacó, que lutou com Deus para receber a Sua bênção:
+Alguém que sabia muito bem quão grande é o poder e o valor das palavras foi Jacob, que lutou com Deus para receber a Sua bênção:
 
-   E Jacó ficou sozinho, e um homem lutou com ele até o romper da aurora. Mas ao ver que não podia com ele, golpeou-o na articulação da coxa, e deslocou-se a articulação da coxa de Jacó enquanto lutava com ele. E disse: «Solta-me, que já rompe a aurora». Jacó respondeu: «Não te soltarei até que me tenhas abençoado». Então o outro lhe perguntou: «Qual é o teu nome?». Ele disse: «Jacó». E disse: «Não te chamarás mais Jacó, mas Israel, porque lutaste com Deus e com os homens, e venceste». Jacó então lhe perguntou: «Dize-me, por favor, o teu nome». Mas ele respondeu: «Por que perguntas pelo meu nome?». E o abençoou ali mesmo.
+   Jacob ficou sozinho. Então alguém lutou com ele até ao romper da aurora. Vendo que não o podia vencer, tocou-lhe na articulação da coxa, e a coxa de Jacob deslocou-se enquanto lutava com ele. Disse-lhe então: «Deixa-me ir, que já rompe a aurora». Jacob respondeu: «Não te deixarei ir enquanto não me abençoares». Perguntou-lhe o outro: «Qual é o teu nome?» Ele respondeu: «Jacob». Disse-lhe então: «Não voltarás a chamar-te Jacob, mas Israel, porque lutaste com Deus e com os homens e venceste». Jacob perguntou-lhe: «Diz-me, por favor, qual é o teu nome». Ele respondeu: «Porque perguntas pelo meu nome?» E ali mesmo o abençoou.
 
    -- Gn 32, 25-30
 
-*   Tenho eu tal consciência de que as palavras são tão importantes?
+*   Tenho eu esta consciência de que as palavras são assim tão importantes?
 
-*   Gostaria de tê-la?
+*   Gostaria de a ter?
 
 *   Quero lutar por ela?
