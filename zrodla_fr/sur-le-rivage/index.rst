@@ -8,13 +8,13 @@ Lieu des premières retraites :
 Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Réunions ouvertes pour les personnes à partir de 16 ans
+    Rencontres ouvertes aux personnes à partir de 16 ans
 Description de la retraite :
     Le rivage est un lieu où différents mondes s'interpénètrent. Le rivage nous invite à nous arrêter et à réfléchir à l'endroit où nous voulons aller. Nous avons ici un abri, du temps et de l'espace.
 
 .. only:: html
 
-    .. rubric:: Liste des schémas de réunions de groupe
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    sur-le-rivage-du-mystere.rst
