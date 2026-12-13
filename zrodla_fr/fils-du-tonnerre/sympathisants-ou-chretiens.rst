@@ -6,55 +6,55 @@ Rencontre 2. - Sympathisants ou chrétiens ?
 Objectif de la rencontre
 =========================
 
-1. Dans cette rencontre, l'essentiel est de souligner la question de la **fidélité**, que seuls l'engagement persévérant et fidèle portent de bons fruits.
-2. Les participants devraient sortir avec la conviction qu'on ne peut pas être chrétien à moitié. Soit on l'est, soit on ne l'est pas.
-3. La rencontre prépare à la **prière du soir** et c'est d'elle que dépend comment les participants la vivront.
+1. Dans cette rencontre, l'essentiel est de mettre en valeur la **fidélité** : seul un engagement persévérant et fidèle porte de bons fruits.
+2. Les participants devraient repartir convaincus qu'on ne peut pas être chrétien à moitié. Soit on l'est, soit on ne l'est pas.
+3. La rencontre prépare à la **prière du soir**, et c'est d'elle que dépend la manière dont les participants la vivront.
 
 Introduction pour l'animateur
 ==============================
 
-Ce ne sera probablement pas une découverte, mais dans cette rencontre, le moment clé doit être le témoignage de l'animateur. La vie naît de la vie, donc si les participants ne voient pas l'exemple de quelqu'un qui traite le christianisme sérieusement et s'y consacre entièrement, de longs fragments de l'Écriture Sainte ou d'autres livres sages ne les convaincront pas.
+Ce ne sera sans doute pas une surprise, mais dans cette rencontre, le moment clé doit être le témoignage de l'animateur. La vie naît de la vie : si les participants ne voient pas l'exemple de quelqu'un qui prend le christianisme au sérieux et s'y donne entièrement, de longs passages de l'Écriture Sainte ou d'autres livres de sagesse ne les convaincront pas.
 
-    Le baptême donne une certaine chance, une certaine possibilité, mais sans l'effort de l'homme, il peut rester mort en l'homme, ne révéler aucun effet.
+    Le baptême donne une certaine chance, une certaine possibilité, mais sans l'effort de l'homme, il peut rester mort en lui et ne produire aucun effet.
 
-    -- ks. Franciszek Blachnicki
+    -- père Franciszek Blachnicki
 
 Prière initiale
 ================
 
 .. note:: ~5 minutes
 
-Prière à l'Esprit Saint pour l'aide à garder la fidélité à Dieu.
+Prière à l'Esprit Saint pour lui demander de nous aider à rester fidèles à Dieu.
 
 Introduction à la rencontre
 ============================
 
-Nous sommes après la conférence et l'homélie, où nous avons entendu que la foi n'est pas une question d'éducation, que c'est notre décision, dans laquelle il faut persévérer et pour laquelle il faut lutter. Mais qu'est-ce que cela signifie ? En quoi consiste le sens de notre "croire" et comment prendre soin de ce don qu'est la foi ?
+Nous venons d'écouter la conférence et l'homélie, où nous avons entendu que la foi n'est pas une affaire d'éducation, mais notre décision, une décision dans laquelle il faut persévérer et pour laquelle il faut se battre. Mais qu'est-ce que cela veut dire ? Quel est le sens de notre "croire", et comment prendre soin de ce don qu'est la foi ?
 
 Passions
 ========
 
 .. note:: ~30 minutes
 
-Commençons par poser quelques questions :
+Commençons par quelques questions :
 
 * Qu'est-ce qu'une passion ?
 
-* Qu'est-ce qui caractérise une personne avec une passion ?
+* À quoi reconnaît-on une personne passionnée ?
 
-* Quelles passions avez-vous ? Qu'est-ce qui vous intéresse ? Qu'est-ce qui vous apporte le plus de joie et de satisfaction ?
+* Quelles sont vos passions ? À quoi vous intéressez-vous ? Qu'est-ce qui vous apporte le plus de joie et de satisfaction ?
 
-La plupart des gens ont une passion. Quelque chose qui leur tient à cœur, à quoi ils consacrent beaucoup de temps, à quoi ils reviennent volontiers.
+La plupart des gens ont une passion. Quelque chose qui leur tient à cœur, à quoi ils consacrent beaucoup de temps et à quoi ils reviennent volontiers.
 
-* Pourquoi ? Pourquoi se fatiguer ? Pourquoi consacrer beaucoup de temps à quelque chose dont généralement il n'y a aucun bénéfice ? Quelles sont les raisons et quel est le but ?
+* À quoi bon ? Pourquoi se donner tant de mal ? Pourquoi consacrer énormément de temps à quelque chose qui, la plupart du temps, ne rapporte rien ? Quelles sont les raisons, et quel est le but ?
 
 * La foi peut-elle être une passion ?
 
-Parmi les gens de l'Écriture Sainte, nous rencontrons beaucoup de personnes pour qui la foi était leur plus grande passion, pour laquelle elles étaient prêtes à beaucoup sacrifier.
+Dans l'Écriture Sainte, nous rencontrons beaucoup de personnes pour qui la foi était la plus grande passion, une passion pour laquelle elles étaient capables de sacrifier beaucoup.
 
 Lisons :
 
-    Noé, homme juste, se distinguait par son intégrité parmi ses contemporains ; Noé vivait en amitié avec Dieu. Noé était père de trois fils : Sem, Cham et Japhet. La terre était corrompue aux yeux de Dieu. Quand Dieu vit que la terre était corrompue, que tous les hommes se conduisaient sur la terre de manière perverse, il dit à Noé : « J'ai décidé de mettre fin à l'existence de tous les hommes, car la terre est pleine de transgressions contre moi ; je vais donc les détruire avec la terre. Toi, construis-toi une arche en bois résineux, fais des cloisons dans l'arche et enduis-la de bitume à l'intérieur et à l'extérieur. Moi, je vais faire venir sur la terre le déluge, pour détruire toute créature sous le ciel qui a souffle de vie ; tout ce qui existe sur la terre périra, mais avec toi je conclurai une alliance. Entre donc dans l'arche avec tes fils, ta femme et les femmes de tes fils. Parmi toutes les créatures vivantes, fais entrer dans l'arche un couple de chaque espèce, mâle et femelle, pour qu'elles survivent avec toi à la destruction. De chaque espèce d'oiseaux, de bétail et d'animaux qui rampent sur la terre, un couple ; qu'ils entrent chez toi, pour ne pas périr. Et toi, prends de toute nourriture - tout ce qui est comestible - et fais-en provision chez toi, pour qu'elle te serve de nourriture ainsi que de fourrage pour les animaux ». Et Noé fit tout ce que Dieu lui avait ordonné.
+    Voici l'histoire de Noé. Parmi ses contemporains, Noé fut un homme juste, parfait. Noé marchait avec Dieu. Il engendra trois fils : Sem, Cham et Japhet. Mais la terre s'était corrompue devant la face de Dieu, la terre était remplie de violence. Dieu regarda la terre, et voici qu'elle était corrompue car, sur la terre, tout être de chair avait une conduite corrompue. Dieu dit à Noé : « Je l'ai décidé, c'est la fin de tout être de chair ! À cause des hommes, la terre est remplie de violence. Eh bien ! je vais les détruire et la terre avec eux. Fais-toi une arche en bois de cyprès. Tu la diviseras en cellules et tu l'enduiras de bitume à l'intérieur et à l'extérieur. Et voici que moi je fais venir le déluge, les eaux recouvriront la terre ; ainsi je détruirai, sous les cieux, tout être de chair animé d'un souffle de vie. Tout ce qui vit sur la terre expirera. Mais, avec toi, j'établirai mon alliance. Toi, tu entreras dans l'arche et, avec toi, tes fils, ta femme et les femmes de tes fils. De tout ce qui vit, tout ce qui est de chair, tu feras entrer dans l'arche un mâle et une femelle, pour qu'ils restent en vie avec toi. De chaque espèce d'oiseaux, de chaque espèce d'animaux domestiques, de chaque espèce de reptiles du sol, un couple t'accompagnera pour rester en vie. Et toi, procure-toi de quoi manger ; fais-en provision. Ce sera ta nourriture et la leur. » Noé fit ainsi. Tout ce que Dieu lui avait ordonné, il le fit.
 
     -- Gn 6,9-14.17-22
 
@@ -62,119 +62,119 @@ Lisons :
 
 * Pourquoi l'a-t-il fait ?
 
-* Quelles ont pu être les réactions de son entourage au fait qu'il construisait un énorme bateau sur la terre sèche ? (rire, incompréhension, rejet ?)
+* Comment son entourage a-t-il pu réagir en le voyant construire un immense bateau sur la terre ferme ? (rires, incompréhension, rejet ?)
 
-Nous rencontrons souvent le fait que nos passions (tant les intérêts que la foi) sont incomprises par notre entourage. Les gens ne voient pas le sens de ce que nous faisons, essaient de nous en détourner, parfois se moquent.
+Il nous arrive souvent que nos passions (nos centres d'intérêt comme notre foi) ne soient pas comprises par notre entourage. Les gens ne voient pas le sens de ce que nous faisons, essaient de nous en détourner, se moquent parfois de nous.
 
-* Comment je me comporte dans une telle situation ? (ici devrait apparaître une mention des difficultés et du découragement)
+* Comment est-ce que je réagis dans une telle situation ? (ici devraient apparaître les difficultés et le découragement)
 
-* Qu'est-ce que je suis prêt à sacrifier pour ce qui est important pour moi ? Quels exemples de choix difficiles de ma vie me souviens-je, quand il fallait renoncer à quelque chose (priorités de vie "théoriques" vs. engagement réel, temps et énergie consacrés) ?
+* Qu'est-ce que je suis capable de sacrifier pour ce qui compte pour moi ? De quels choix difficiles de ma vie, où il a fallu renoncer à quelque chose, est-ce que je me souviens (priorités de vie "théoriques" vs engagement réel, temps et énergie consacrés) ?
 
-Regardons d'autres personnages qui étaient prêts à beaucoup sacrifier pour ce en quoi ils croyaient.
+Regardons d'autres personnages qui ont été capables de sacrifier beaucoup pour ce en quoi ils croyaient.
 
-Travail individuel : les participants reçoivent des feuilles avec un fragment biblique/courte description du personnage et des questions sur le texte. Chacun (y compris l'animateur) réfléchit sur la personne donnée, puis en forum nous présentons nos réflexions et cherchons des traits communs. Il y a 4 exemples, donc ils se répéteront. N'oubliez pas d'imprimer les textes pour tous.
+Travail individuel : les participants reçoivent des feuilles avec un passage biblique ou une courte présentation d'un personnage, et des questions sur le texte. Chacun (l'animateur aussi) réfléchit sur la personne reçue, puis nous présentons nos réflexions au groupe et cherchons les points communs. Il y a 4 exemples, ils seront donc attribués à plusieurs personnes. N'oubliez pas d'imprimer les textes pour tout le monde.
 
 Pierre et Jean (Ac 4,13-21)
-    Les chefs du peuple, les anciens et les scribes, voyant l'assurance de Pierre et de Jean, et sachant que c'étaient des hommes sans instruction et de condition modeste, ils étaient dans l'étonnement, et ils reconnaissaient en eux ceux qui étaient avec Jésus. Mais voyant l'homme qui avait été guéri se tenir là avec eux, ils n'avaient rien à répliquer. Ils leur ordonnèrent de sortir du Sanhédrin, et ils délibérèrent entre eux, disant : Que ferons-nous à ces hommes ? Car il est manifeste pour tous les habitants de Jérusalem qu'un miracle notable a été accompli par eux, et nous ne pouvons pas le nier. Mais, afin que la chose ne se répande pas davantage parmi le peuple, défendons-leur avec menaces de parler désormais à qui que ce soit en ce nom-là. Et les ayant appelés, ils leur défendirent absolument de parler et d'enseigner au nom de Jésus. Pierre et Jean leur répondirent : Jugez s'il est juste, devant Dieu, de vous obéir plutôt qu'à Dieu ; car nous ne pouvons pas ne pas parler de ce que nous avons vu et entendu. Eux, après les avoir menacés de nouveau, les relâchèrent, ne trouvant aucun moyen de les punir, à cause du peuple, parce que tous glorifiaient Dieu de ce qui était arrivé.
+    Les chefs du peuple, les anciens et les scribes, constatant l'assurance de Pierre et de Jean, et se rendant compte que c'était des hommes sans culture et de simples particuliers, étaient surpris ; d'autre part, ils reconnaissaient en eux ceux qui étaient avec Jésus. Mais comme ils voyaient, debout avec eux, l'homme qui avait été guéri, ils ne trouvaient rien à redire. Après leur avoir ordonné de quitter la salle du Conseil suprême, ils se mirent à discuter entre eux. Ils disaient : « Qu'allons-nous faire de ces gens-là ? Il est notoire, en effet, qu'ils ont opéré un miracle ; cela fut manifeste pour tous les habitants de Jérusalem, et nous ne pouvons pas le nier. Mais pour en limiter la diffusion dans le peuple, nous allons les menacer afin qu'ils ne parlent plus à personne en ce nom-là. » Ayant rappelé Pierre et Jean, ils leur interdirent formellement de parler ou d'enseigner au nom de Jésus. Ceux-ci leur répliquèrent : « Est-il juste devant Dieu de vous écouter, plutôt que d'écouter Dieu ? À vous de juger. Quant à nous, il nous est impossible de nous taire sur ce que nous avons vu et entendu. » Après de nouvelles menaces, ils les relâchèrent, faute d'avoir trouvé le moyen de les punir : c'était à cause du peuple, car tout le monde rendait gloire à Dieu pour ce qui était arrivé.
 
-Moïse (fragment du buisson ardent)
-    Moïse faisait paître le troupeau de Jéthro, son beau-père, prêtre de Madian. Il mena le troupeau au-delà du désert, et arriva jusqu'à la montagne de Dieu, à Horeb. L'ange de l'Éternel lui apparut dans une flamme de feu, au milieu d'un buisson. Moïse regarda ; et voici, le buisson était tout en feu, et le buisson ne se consumait point. Moïse dit : Je veux me détourner pour voir quelle est cette grande vision, et pourquoi le buisson ne se consume point. L'Éternel vit qu'il se détournait pour voir ; et Dieu l'appela du milieu du buisson, et dit : Moïse ! Moïse ! Et il répondit : Me voici ! Dieu dit : N'approche pas d'ici, ôte tes souliers de tes pieds, car le lieu sur lequel tu te tiens est une terre sainte. Et il ajouta : Je suis le Dieu de ton père, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob. Moïse se cacha le visage, car il craignait de regarder Dieu. L'Éternel dit : J'ai vu la souffrance de mon peuple qui est en Égypte, et j'ai entendu les cris que lui font pousser ses oppresseurs, car je connais ses douleurs. Je suis descendu pour le délivrer de la main des Égyptiens, et pour le faire monter de ce pays dans un bon et vaste pays, dans un pays où coulent le lait et le miel, dans les lieux qu'habitent les Cananéens, les Héthiens, les Amoréens, les Phéréziens, les Héviens et les Jébusiens. Voici, les cris des enfants d'Israël sont venus jusqu'à moi, et j'ai vu l'oppression que leur font souffrir les Égyptiens. Maintenant, va, je t'enverrai auprès de Pharaon, et tu feras sortir d'Égypte mon peuple, les enfants d'Israël. Moïse dit à Dieu : Qui suis-je, pour aller vers Pharaon, et pour faire sortir d'Égypte les enfants d'Israël ? Dieu dit : Je serai avec toi ; et ceci sera pour toi le signe que c'est moi qui t'ai envoyé : quand tu auras fait sortir d'Égypte le peuple, vous servirez Dieu sur cette montagne. Moïse dit à Dieu : J'irai donc vers les enfants d'Israël, et je leur dirai : Le Dieu de vos pères m'envoie vers vous. Mais, s'ils me demandent quel est son nom, que leur répondrai-je ? Dieu dit à Moïse : Je suis celui qui suis. Et il ajouta : C'est ainsi que tu répondras aux enfants d'Israël : Celui qui s'appelle "je suis" m'a envoyé vers vous. Dieu dit encore à Moïse : Tu parleras ainsi aux enfants d'Israël : L'Éternel, le Dieu de vos pères, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob, m'envoie vers vous. Voilà mon nom pour l'éternité, voilà mon nom de génération en génération.
+Moïse (le passage du buisson ardent)
+    Moïse était berger du troupeau de son beau-père Jéthro, prêtre de Madiane. Il mena le troupeau au-delà du désert et parvint à la montagne de Dieu, à l'Horeb. L'ange du Seigneur lui apparut dans la flamme d'un buisson en feu. Moïse regarda : le buisson brûlait sans se consumer. Moïse se dit alors : « Je vais faire un détour pour voir cette chose extraordinaire : pourquoi le buisson ne se consume-t-il pas ? » Le Seigneur vit qu'il avait fait un détour pour voir, et Dieu l'appela du milieu du buisson : « Moïse ! Moïse ! » Il dit : « Me voici ! » Dieu dit alors : « N'approche pas d'ici ! Retire les sandales de tes pieds, car le lieu où tu te tiens est une terre sainte ! Maintenant donc, va ! Je t'envoie chez Pharaon : tu feras sortir d'Égypte mon peuple, les fils d'Israël. » Moïse dit à Dieu : « Qui suis-je pour aller trouver Pharaon, et pour faire sortir d'Égypte les fils d'Israël ? » Dieu lui répondit : « Je suis avec toi. Et tel est le signe que c'est moi qui t'ai envoyé : quand tu auras fait sortir d'Égypte mon peuple, vous rendrez un culte à Dieu sur cette montagne. » Moïse répondit à Dieu : « J'irai donc trouver les fils d'Israël, et je leur dirai : “Le Dieu de vos pères m'a envoyé vers vous.” Ils vont me demander quel est son nom ; que leur répondrai-je ? » Moïse reprit la parole et dit : « Mais voilà ! Ils ne me croiront pas ; ils n'écouteront pas ma voix. Ils diront : Le Seigneur ne t'est pas apparu ! » Le Seigneur dit : « Que tiens-tu en main ? » Moïse répondit : « Un bâton. » Le Seigneur dit : « Jette-le à terre. » Moïse le jeta à terre : le bâton devint un serpent. Moïse dit encore au Seigneur : « Pardon, mon Seigneur, mais moi, je n'ai jamais été doué pour la parole, ni d'hier ni d'avant-hier, ni même depuis que tu parles à ton serviteur ; j'ai la bouche lourde et la langue pesante, moi ! » Le Seigneur lui dit : « Qui donc a donné une bouche à l'homme ? Qui rend muet ou sourd, voyant ou aveugle ? N'est-ce pas moi, le Seigneur ? Et maintenant, va. Je suis avec ta bouche et je te ferai savoir ce que tu devras dire. » Moïse répliqua : « Je t'en prie, mon Seigneur, envoie n'importe quel autre émissaire. » Alors la colère du Seigneur s'enflamma contre Moïse, et il dit : « Et ton frère Aaron, le lévite ? Je sais qu'il a la parole facile, lui ! Le voici justement qui sort à ta rencontre, et quand il te verra, son cœur se réjouira. Tu lui parleras et tu mettras mes paroles dans sa bouche. Et moi, je suis avec ta bouche et avec sa bouche, et je vous ferai savoir ce que vous aurez à faire. C'est lui qui parlera pour toi au peuple ; il sera ta bouche et tu seras son dieu. Quant à ce bâton, prends-le en main ! C'est par lui que tu accompliras les signes. »
 
-sainte Thérèse Bénédicte de la Croix (Edith Stein)
-    Edith Stein est née dans une famille juive nombreuse mais aisée à Wrocław. Elle était la plus jeune de onze enfants. Le père est mort quand elle n'avait que deux ans, depuis lors la mère s'occupait à la fois des enfants et de l'entreprise de son mari défunt. Malgré la foi vive de toute la famille, et surtout de la mère, à 14 ans Edith a déclaré qu'elle était athée. Elle a étudié à l'Université de Wrocław la germanistique, l'histoire. À partir de 1913, elle a étudié à Göttingen sous la direction d'Edmund Husserl. Elle a écrit et soutenu chez lui une thèse de doctorat Sur le problème de l'empathie. Grâce à l'un de ses connaissances, elle s'est rapprochée du catholicisme. Après la mort de son bon ami, elle serait tombée dans l'apathie et la déchirure spirituelle. Sous l'influence de la veuve de son ami, évangélique, elle a commencé à vivre une conversion, qui s'est finalement accomplie quand elle a lu la biographie de sainte Thérèse d'Avila. Le 1er janvier 1922, elle a reçu le baptême dans l'Église catholique, prenant le nom de Thérèse. Sa foi s'approfondit lors de l'étude notamment des travaux de saint Thomas d'Aquin. Le 13 octobre 1933, elle a fait ses adieux à sa famille (su mère ne s'est jamais réconciliée avec les décisions tant d'Edith que des autres enfants). Le lendemain, elle est entrée au Carmel de Cologne et a pris le nom de Thérèse Bénédicte de la Croix. Elle a choisi comme guides spirituels sainte Thérèse d'Avila et saint Jean de la Croix. Face aux persécutions croissantes des Juifs, le 31 décembre 1938, elle a été transférée au carmel d'Echt en Hollande. Quatre ans plus tard, le 2 août 1942, la Gestapo l'a arrêtée, avec d'autres catholiques d'origine juive, y compris des personnes consacrées. Au moment de l'arrestation, elle aurait dit à sa sœur Rose : Viens, allons souffrir pour notre peuple. Les arrêtés ont d'abord été détenus dans le camp de transit de Westerbork dans le nord de la Hollande. On l'a vue pour la dernière fois le 7 août à la gare principale de Wrocław lors de l'arrêt du train qui l'emmenait avec d'autres Juifs au camp d'Auschwitz. Probablement le 9 août, elle a été gazée dans le camp d'extermination allemand KL Auschwitz II-Birkenau.
+sainte Thérèse-Bénédicte de la Croix (Edith Stein)
+    Edith Stein est née à Wrocław dans une famille juive nombreuse mais aisée. Elle était la plus jeune de onze enfants. Son père est mort quand elle n'avait que deux ans ; dès lors, sa mère s'est occupée à la fois des enfants et de l'entreprise de son défunt mari. Malgré la foi vivante de toute la famille, et surtout de sa mère, Edith déclara à 14 ans qu'elle était athée. Elle étudia la philologie allemande et l'histoire à l'université de Wrocław. À partir de 1913, elle étudia à Göttingen sous la direction d'Edmund Husserl. Elle rédigea et soutint sous sa direction une thèse de doctorat, Le problème de l'empathie. Grâce à l'une de ses connaissances, elle entra plus profondément en contact avec le catholicisme. Après la mort d'un ami proche, elle serait tombée dans l'apathie et un profond déchirement spirituel. Sous l'influence de la veuve de cet ami, une protestante, elle commença à vivre une conversion, qui s'accomplit définitivement lorsqu'elle lut la vie de sainte Thérèse d'Avila. Le 1er janvier 1922, elle reçut le baptême dans l'Église catholique et prit le nom de Thérèse. Sa foi s'approfondit notamment par l'étude des œuvres de saint Thomas d'Aquin. Le 13 octobre 1933, elle fit ses adieux à sa famille (sa mère n'accepta jamais les décisions d'Edith, ni celles de ses autres enfants). Le lendemain, elle entra au Carmel de Cologne et prit le nom de Thérèse-Bénédicte de la Croix. Elle choisit pour guides spirituels sainte Thérèse d'Avila et saint Jean de la Croix. Face à la persécution croissante des Juifs, elle fut transférée le 31 décembre 1938 au carmel d'Echt, aux Pays-Bas. Quatre ans plus tard, le 2 août 1942, la Gestapo l'arrêta avec d'autres catholiques d'origine juive, dont des personnes consacrées. Au moment de son arrestation, elle aurait dit à sa sœur Rosa : « Viens, nous allons souffrir pour notre peuple. » Les personnes arrêtées furent d'abord internées au camp de transit de Westerbork, dans le nord des Pays-Bas. On la vit pour la dernière fois le 7 août à la gare centrale de Wrocław, lors d'un arrêt du train qui l'emmenait avec d'autres Juifs vers le camp d'Auschwitz. Elle fut probablement gazée le 9 août dans le camp d'extermination allemand KL Auschwitz II-Birkenau.
 
 saint François
-    François est venu au monde dans la famille d'un marchand aisé. Il a passé les premières années de sa vie à Assise. Il fréquentait l'école paroissiale près de l'église Saint-Georges, où il a acquis une éducation de base. À 21 ans, il a participé à la guerre entre Assise et Pérouse. Au tournant de 1202 et 1203, à la suite de la trahison d'un compagnon, il a été emprisonné à Pérouse. Libéré en 1204, à cause d'une maladie grave, il est retourné à Assise. L'année 1205 est le début du processus lent de conversion de François. Pendant l'expédition militaire en Apulie, à Spolète, il a eu une vision qui a décidé du cours de sa vie. À cause de la rechute de la maladie, il est retourné à Assise, où il a généreusement donné à un lépreux rencontré en chemin et lui a donné un baiser de paix. Dans l'église assisienne de San Damiano, à l'automne de la même année, il a entendu la voix du Christ parlant depuis l'icône de la croix, qui lui a ordonné d'aller et de reconstruire l'église. En réparant l'église, il a vendu son cheval et a pris du magasin de son père plusieurs ballots de drap, ce qui l'a mis en conflit avec lui. Le père l'a d'abord emprisonné, puis en 1206 l'a conduit devant le tribunal épiscopal (à la demande de François, qui considérait qu'aucun autre tribunal n'était fiable pour lui). L'évêque a décidé que François devait rembourser son père, sur quoi François a déclaré qu'il n'avait pas de père - il a enlevé ses vêtements, restant seulement en cilice, les a pliés et avec l'argent les a rendus à son père. Il a commencé une vie de pénitence, notamment en assistant dans un léproserie. Au printemps 1209, François a demandé à Rome l'approbation de la règle religieuse qu'il avait écrite. En 1224, il a reçu les stigmates sacrés. Une douleur terrible l'a transpercé, et quand il s'est réveillé, il a vu que ses pieds et ses poignets étaient percés de clous, et son côté ouvert. En 1225, François a commencé à ressentir de plus en plus les maux liés à la maladie des yeux. Sur les conseils du frère Élie, il s'est soumis à des interventions médicales infructueuses. Les derniers mois de sa vie, il les a passés à voyager de ville en ville. À la fin de l'été 1226, il est retourné à Assise. Il est mort, couché à sa propre demande sans vêtements sur la terre nue, le samedi 3 octobre 1226.
+    François est né dans la famille d'un riche marchand. Il passa les premières années de sa vie à Assise. Il fréquenta l'école paroissiale de l'église Saint-Georges, où il reçut une instruction de base. À 21 ans, il prit part à la guerre entre Assise et Pérouse. Au tournant des années 1202 et 1203, trahi par un compagnon, il fut fait prisonnier à Pérouse. Libéré en 1204, il revint à Assise à cause d'une grave maladie. L'année 1205 marque le début de la lente conversion de François. Au cours d'une expédition militaire vers les Pouilles, il eut à Spolète une vision qui décida du cours de sa vie. À cause d'une rechute de sa maladie, il revint de nouveau à Assise ; en chemin, il fit une aumône généreuse à un lépreux et lui donna le baiser de paix. À l'automne de la même année, dans l'église San Damiano d'Assise, il entendit la voix du Christ, qui lui parlait depuis le crucifix peint et lui ordonna d'aller réparer son église. Pour restaurer l'église, il vendit son cheval et prit dans la boutique de son père plusieurs ballots de drap, ce qui le brouilla avec lui. Son père commença par l'enfermer, puis, en 1206, le traîna devant le tribunal de l'évêque (à la demande de François, qui estimait qu'aucun autre tribunal n'était compétent pour lui). L'évêque décida que François devait rembourser son père ; François déclara alors qu'il n'avait plus de père - il ôta ses vêtements, ne gardant qu'un cilice, les plia et les rendit à son père avec l'argent. Il commença une vie de pénitence, en servant notamment dans une léproserie. Au printemps 1209, François demanda à Rome l'approbation de la règle qu'il avait rédigée. En 1224, il reçut les saints stigmates. Une douleur terrible le transperça, et quand il revint à lui, il vit que ses pieds et ses poignets étaient percés de clous, et son côté ouvert. En 1225, François commença à souffrir de plus en plus d'une maladie des yeux. Sur les instances de frère Élie, il se soumit à des soins médicaux qui restèrent sans effet. Il passa les derniers mois de sa vie à voyager de ville en ville. À la fin de l'été 1226, il revint à Assise. Il mourut le samedi 3 octobre 1226, étendu nu sur la terre nue, comme il l'avait demandé.
 
 Questions :
 
-* De quoi s'occupait cette personne ? En quoi se manifestait sa passion ?
+* Que faisait cette personne ? En quoi se manifestait sa passion ?
 
 * A-t-elle rencontré des difficultés ? Lesquelles ?
 
-* Comment s'est-elle comportée dans cette situation ?
+* Comment a-t-elle réagi dans cette situation ?
 
-En quoi est le problème ?
+Où est le problème ?
 ==========================
 
 .. note:: ~10 minutes
 
-Chacune de ces personnes a rencontré sur son chemin des adversités, mais toujours on a réussi d'une manière ou d'une autre à les surmonter. L'histoire est pleine de telles personnes, pour qui la foi était la valeur la plus importante dans la vie et qui étaient prêtes à tout sacrifier pour elle. Ce ne sont cependant pas des super-héros, des gens sans défauts, qui n'ont jamais douté et n'ont jamais subi d'échec. Le chapitre 11 de la Lettre aux Hébreux en parle.
+Chacune de ces personnes a rencontré des obstacles sur son chemin, mais elle a toujours réussi, d'une manière ou d'une autre, à les surmonter. L'histoire est pleine de personnes pour qui la foi était la valeur la plus importante de leur vie et qui ont été capables de tout lui sacrifier. Ce ne sont pourtant pas des super-héros, des gens sans défauts qui n'auraient jamais douté ni jamais échoué. C'est ce que montre le chapitre 11 de la Lettre aux Hébreux.
 
-.. note:: À ce moment, je conseille de donner aux participants une minute pour parcourir ce chapitre, voir de quoi il s'agit, lire quelques versets au hasard, pour avoir une vue d'ensemble. Je ne recommande pas de le lire à haute voix, qu'ils le fassent comme application de la rencontre. Le commentaire et l'interprétation de l'animateur sont importants, par exemple sur la base du texte ci-dessous. L'animateur devrait bien sûr lire tout ce fragment avant la rencontre.
+.. note:: À ce moment, je conseille de laisser aux participants une minute pour parcourir ce chapitre, voir de quoi il parle, lire quelques versets au hasard, afin d'en avoir une vue d'ensemble. Je ne recommande pas de le lire à voix haute ; qu'ils le fassent comme application de la rencontre. Ce qui compte, c'est le commentaire et l'interprétation de l'animateur, par exemple à partir du texte ci-dessous. L'animateur doit bien sûr lire tout ce chapitre avant la rencontre.
 
-Comme l'écrit l'archevêque Fulton Sheen :
+Comme l'écrit Mgr Fulton Sheen :
 
-    Quand nous sommes tentés de tomber dans le désespoir, il vaut la peine de regarder le chapitre 11 de la Lettre aux Hébreux, qui est un catalogue des saints de l'Ancien Testament. Il vaut la peine de temps en temps de parcourir ce catalogue. Et ensuite lisons sur la vie de ces hommes et femmes de l'Ancien Testament. Tous étaient comme des tisons tirés de l'incendie. Noé : s'est enivré après le déluge. Abraham : Dieu lui a ordonné de quitter le pays avec sa femme Sara, et il a emmené son neveu et sa femme, dont Dieu n'avait pas mentionné l'emmener, et ils lui ont causé des problèmes. Ensuite il est allé en Égypte en temps de famine, au lieu de faire confiance à Dieu, puis il a péché avec Agar et de cette union est né Ismaël. Malgré cela, Abraham dans un seul chapitre de la lettre aux Hébreux est loué onze fois pour sa foi. Moïse a tué un homme. Samson, adultère, a rompu ses vœux de naziréen. Barak, général, ne voulait pas aller à la guerre, sauf si une femme, Débora, se joignait à lui, pour qu'il puisse s'appuyer sur son jugement militaire. Et ainsi de suite. Dans l'Ancien Testament, ils semblaient être des gens complètement différents. Dieu les a choisis non pas en fonction de ce qu'ils étaient, mais de ce qu'ils pouvaient devenir. C'est pourquoi il nous a choisis : nous sommes ses instruments. La puissance de Dieu se révèle dans ce qu'il peut faire avec un roseau fragile.
+    Quand nous sommes tentés de désespérer, il est bon de nous tourner vers le chapitre 11 de la Lettre aux Hébreux, qui est un catalogue des saints de l'Ancien Testament. Il vaut la peine de parcourir ce catalogue de temps en temps. Lisons ensuite la vie de ces hommes et de ces femmes de l'Ancien Testament. Tous étaient comme des tisons arrachés au feu. Noé : il s'est enivré après le déluge. Abraham : Dieu lui avait ordonné de quitter son pays avec sa femme Sara, et il a emmené son neveu et la femme de celui-ci, dont Dieu n'avait pas parlé, et ils lui ont causé des ennuis. Ensuite, au temps de la famine, il est descendu en Égypte au lieu de faire confiance à Dieu, puis il a péché avec Agar, et de cette union est né Ismaël. Et pourtant, dans un seul chapitre de la Lettre aux Hébreux, Abraham est loué onze fois pour sa foi. Moïse a tué un homme. Samson, adultère, a rompu son vœu de naziréat. Barak, le général, refusait d'aller à la guerre si une femme, Débora, ne l'accompagnait pas, pour pouvoir s'appuyer sur son jugement militaire. Et ainsi de suite. Dans l'Ancien Testament, ils paraissaient tout autres. Dieu ne les a pas choisis pour ce qu'ils étaient, mais pour ce qu'ils pouvaient devenir. C'est pour cela qu'il nous a choisis : nous sommes ses instruments. La puissance de Dieu se manifeste dans ce qu'il peut faire d'un roseau fragile.
 
-.. centered:: **Dieu n'appelle pas les doués, mais il rend capables les appelés !**
+.. centered:: **Dieu n'appelle pas ceux qui sont capables, il rend capables ceux qu'il appelle !**
 
-Je propose d'écrire cette phrase sur une grande feuille et de demander aux participants leurs opinions sur ce fragment de la rencontre.
+Je propose d'écrire cette phrase sur une grande feuille et de demander aux participants de réagir à cette partie de la rencontre.
 
 * Es-tu d'accord avec cela ?
 
-* As-tu des expériences similaires ? Lesquelles ?
+* As-tu vécu des expériences semblables ? Lesquelles ?
 
 Que veux-je changer ? Qui veux-je être ?
 ==========================================
 
 .. note:: ~5 minutes
 
-Nous aussi rencontrons sur notre chemin diverses difficultés. Chacun a sa manière de les gérer. On ne peut cependant pas se laisser aller et reconnaître "je suis désespéré, rien ne marche pour moi, je ne suis bon à rien", mais trouver la cause de ce qui ne marche pas, de ce qui va mal.
+Nous aussi, nous rencontrons diverses difficultés sur notre chemin. Chacun a sa manière d'y faire face. Mais il ne faut pas baisser les bras en se disant : "je suis nul, je rate tout, je ne suis bon à rien" ; il faut plutôt chercher pourquoi cela ne marche pas, pourquoi cela va mal.
 
-Parfois nous cherchons la cause de nos échecs dans un endroit complètement inapproprié. J'ai toujours voulu jouer du violon, ça ne marche pas, pourquoi ? Pas parce que j'ai les doigts tordus, mais peut-être que je ne pratique pas assez, que je me décourage trop vite, que je n'ai pas envie de pratiquer les gammes, je voudrais tout de suite jouer Vivaldi ? Et peut-être que j'ai de bons doigts et même que je pratique beaucoup, seulement le problème est que j'essaie de jouer des parties destinées à la trompette ?
+Parfois, nous cherchons la cause de nos échecs complètement au mauvais endroit. J'ai toujours voulu jouer du violon, je n'y arrive pas : pourquoi ? Pas parce que j'ai les doigts tordus, mais peut-être parce que je ne m'exerce pas assez, que je me décourage trop vite, que je n'ai pas envie de travailler mes gammes et que je voudrais jouer du Vivaldi tout de suite ? Ou peut-être que j'ai de bons doigts et que je m'exerce beaucoup, mais que le problème, c'est que j'essaie de jouer des partitions écrites pour la trompette ?
 
-Réfléchissons (sans partage) :
+Réfléchissons (sans partager) :
 
-* Avec quoi ai-je eu récemment un problème ? Qu'est-ce qui n'a pas marché ? Pourquoi me suis-je découragé ?
+* Avec quoi ai-je eu du mal récemment ? Qu'est-ce qui n'a pas marché ? Pourquoi me suis-je découragé ?
 
-* Qu'est-ce qui a pu en être la cause ?
+* Quelle a pu en être la cause ?
 
-* Est-ce que je vois plus de telles situations dans ma vie ?
+* Est-ce que je vois d'autres situations semblables dans ma vie ?
 
 Fidélité
 ========
 
 .. note:: ~10 minutes
 
-.. note:: Cette partie de la rencontre a le caractère d'un récit par l'animateur. Il vaut la peine de la faire sous forme de conversation.
+.. note:: Dans cette partie de la rencontre, l'animateur raconte. Il est bon de la mener sous forme de conversation.
 
-Une des conditions fondamentales pour atteindre le succès et la satisfaction est la fidélité à ce qu'on fait. De même que je n'apprendrai pas à jouer du violon sans un exercice fastidieux de gammes ennuyeuses, de même je n'apprendrai pas à prier avec la Tente de la Rencontre sans de nombreuses heures sur l'Écriture Sainte, quand il me semble que cela n'a pas de sens.
+L'une des conditions essentielles pour réussir et trouver de la satisfaction, c'est la fidélité à ce que l'on fait. De même que je n'apprendrai pas à jouer du violon sans travailler longuement des gammes ennuyeuses, de même je n'apprendrai pas à prier avec la Tente de la Rencontre sans passer de nombreuses heures sur l'Écriture Sainte, même quand cela me semble n'avoir aucun sens.
 
-La fidélité n'est pas facile. Il est toujours plus facile de renoncer à quelque chose qui est difficile pour nous, que de persévérer dans notre décision. C'est le lieu pour un témoignage sur la fidélité. Fidélité à l'autre personne, fidélité à ses décisions, fidélité à ses intérêts, fidélité au mystère, fidélité à la prière, enfin fidélité à Dieu lui-même.
+La fidélité n'est pas facile. Il est toujours plus facile de renoncer à ce qui nous coûte que de persévérer dans sa décision. C'est le moment d'un témoignage sur la fidélité. Fidélité à une autre personne, fidélité à ses décisions, fidélité à ses centres d'intérêt, fidélité à un secret, fidélité à la prière, et enfin fidélité à Dieu lui-même.
 
-Le manque de fidélité et de persévérance mène à l'amollissement. Nous commençons à "sauter de fleur en fleur", rien ne nous plaît, nous ne nous engageons à rien à 100%, tout semble gris et ennuyeux. Notre vie devient lentement fade et perd son sens.
+Le manque de fidélité et de persévérance nous rend mous. Nous commençons à "papillonner", rien ne nous plaît, nous ne nous engageons à 100 % dans rien, tout semble gris et ennuyeux. Notre vie devient peu à peu insipide et perd son sens.
 
-.. warning:: Moment difficile, mais très important. Ne le passez pas à cause de quelques mots et concepts difficiles. Au lieu de cela, assurez-vous que les participants, surtout les plus jeunes, comprennent de quoi il s'agit. N'abaissons pas la barre. Expliquons à tous ce qu'est le relativisme moral et la vérité objective, c'est incroyablement important dans la vie de chaque personne. Et s'il vous plaît, ne lisez pas ces élaborations aux participants, préparez-vous bien et dites-le du cœur ;).
+.. warning:: Moment difficile, mais très important. Ne le sautez pas à cause de quelques mots et notions difficiles. Assurez-vous plutôt que les participants, surtout les plus jeunes, ont compris de quoi il s'agit. Ne baissons pas la barre. Expliquons à tous ce que sont le relativisme moral et la vérité objective : c'est extrêmement important dans la vie de chacun. Et s'il vous plaît, ne lisez pas ces longs développements aux participants, préparez-vous bien et parlez avec votre cœur ;).
 
-De nos jours, on propage des opinions selon lesquelles il n'existe pas de vérité objective, que la vie est une échelle de gris, et non des choix noir et blanc. Le relativisme moral règne et l'opinion que "chacun a sa propre vérité". On déforme les concepts de tolérance et de liberté d'expression, quand dans le cadre de ces conceptions on viole la dignité de l'autre personne. Ne nous laissons pas faire croire qu'il n'y a ni bien ni mal, et que la vérité se trouve au milieu.
+Aujourd'hui, on répand l'idée qu'il n'existe pas de vérité objective, que la vie est faite de nuances de gris et non de choix en noir et blanc. Le relativisme moral règne, avec l'idée que "chacun a sa vérité". On déforme les notions de tolérance et de liberté d'expression quand, en leur nom, on porte atteinte à la dignité d'autrui. Ne nous laissons pas persuader qu'il n'y a ni bien ni mal et que la vérité est au milieu.
 
-    Selon moi, c'est précisément le relativisme moral qui est aujourd'hui la plus grande menace pour les jeunes. Très souvent nous entendons que chacun a le droit à sa propre opinion. Oui, il a le droit, mais à condition que cela ne soit pas basé sur le mensonge. Si la personne "A" affirme que les robes rouges sont plus belles que les bleues, et la personne "B" que c'est l'inverse, tout va bien. Par contre, si la personne "A" affirme que 2+2=5, et la personne "B" que 2+2=4, cela signifie que la personne "B" a raison, tandis que la personne "A" se trompe. La vérité ne se trouve pas au milieu, la personne "A" n'a pas le droit à sa propre opinion. Que 2+2=4 est simplement une vérité objective. Il en est de même avec les valeurs morales. Quelque chose est soit bon, soit mauvais. Le radicalisme évangélique consiste à distinguer clairement l'un de l'autre, en d'autres termes à ne pas se mentir à soi-même.
+    Selon moi, c'est justement le relativisme moral qui est aujourd'hui la plus grande menace pour les jeunes. On entend très souvent que chacun a droit à son opinion. Oui, il en a le droit, mais à condition qu'elle ne repose pas sur une erreur. Si la personne "A" affirme que les robes rouges sont plus jolies que les bleues, et la personne "B" que c'est l'inverse, tout va bien. Mais si la personne "A" affirme que 2+2=5, et la personne "B" que 2+2=4, cela veut dire que la personne "B" a raison et que la personne "A" se trompe. La vérité n'est pas au milieu, la personne "A" n'a pas droit à sa propre opinion. Que 2+2=4, c'est tout simplement une vérité objective. Il en va de même pour les valeurs morales. Une chose est soit bonne, soit mauvaise. Le radicalisme évangélique consiste à distinguer clairement l'une de l'autre, autrement dit à ne pas se mentir à soi-même.
 
     -- Bartek Szaraniec (http://szara.jezuici.pl/)
 
 Lisons :
 
-    Vois ! Je mets aujourd'hui devant toi la vie et le bien, la mort et le mal. Moi, je te commande aujourd'hui d'aimer le Seigneur ton Dieu, de marcher dans ses voies, d'observer ses commandements, ses lois et ses ordonnances, afin que tu vives et que tu multiplies, et que le Seigneur ton Dieu te bénisse dans le pays où tu entres pour en prendre possession. Mais si ton cœur se détourne, si tu n'obéis point, et si tu te laisses entraîner à te prosterner devant d'autres dieux et à les servir, je vous déclare aujourd'hui que vous périrez certainement ; vous ne prolongerez point vos jours dans le pays où vous allez entrer pour en prendre possession, après avoir passé le Jourdain. J'en prends aujourd'hui à témoin contre vous le ciel et la terre : j'ai mis devant toi la vie et la mort, la bénédiction et la malédiction. Choisis la vie, afin que tu vives, toi et ta postérité, pour aimer le Seigneur ton Dieu, pour obéir à sa voix, et pour t'attacher à lui : car de cela dépendent ta vie et la prolongation de tes jours, et c'est ainsi que tu pourras demeurer dans le pays que le Seigneur a juré de donner à tes pères, à Abraham, à Isaac et à Jacob.
+    Vois ! Je mets aujourd'hui devant toi ou bien la vie et le bonheur, ou bien la mort et le malheur. Ce que je te commande aujourd'hui, c'est d'aimer le Seigneur ton Dieu, de marcher dans ses chemins, de garder ses commandements, ses décrets et ses ordonnances. Alors, tu vivras et te multiplieras ; le Seigneur ton Dieu te bénira dans le pays dont tu vas prendre possession. Mais si tu détournes ton cœur, si tu n'obéis pas, si tu te laisses entraîner à te prosterner devant d'autres dieux et à les servir, je vous le déclare aujourd'hui : certainement vous périrez, vous ne vivrez pas de longs jours sur la terre dont vous allez prendre possession quand vous aurez passé le Jourdain. Je prends aujourd'hui à témoin contre vous le ciel et la terre : je mets devant toi la vie ou la mort, la bénédiction ou la malédiction. Choisis donc la vie, pour que vous viviez, toi et ta descendance, en aimant le Seigneur ton Dieu, en écoutant sa voix, en vous attachant à lui ; c'est là que se trouve ta vie, une longue vie sur la terre que le Seigneur a juré de donner à tes pères, Abraham, Isaac et Jacob.
 
     -- Dt 30,15-20
 
-Dieu lui-même dit que le choix n'est qu'entre le bien et le mal, qu'il n'y a pas de choses intermédiaires, quelque chose comme "un peu de mort" ou "légère malédiction".
+Dieu lui-même dit que le choix se fait uniquement entre le bien et le mal, qu'il n'y a pas d'entre-deux, pas de "mort à moitié" ni de "malédiction légère".
 
-.. note:: On peut ajouter encore Mt 5,37 : Que votre parole soit oui, oui, non, non ; ce qu'on y ajoute vient du malin.
+.. note:: On peut ajouter Mt 5,37 : Que votre parole soit "oui", si c'est "oui", "non", si c'est "non". Ce qui est en plus vient du Mauvais.
 
 Sympathisants ou chrétiens ?
 ============================
 
 .. note:: ~20 minutes
 
-Dans l'Évangile selon saint Marc, nous lisons l'histoire de quelqu'un qui s'est trouvé devant un choix similaire :
+Dans l'Évangile selon saint Marc, nous lisons l'histoire de quelqu'un qui s'est trouvé devant un choix semblable :
 
-    Comme Jésus se mettait en chemin, un homme accourut, et se jetant à genoux devant lui : Bon maître, lui demanda-t-il, que dois-je faire pour hériter la vie éternelle ? Jésus lui dit : Pourquoi m'appelles-tu bon ? Il n'y a de bon que Dieu seul. Tu connais les commandements : Tu ne commettras point d'adultère ; tu ne tueras point ; tu ne déroberas point ; tu ne diras point de faux témoignage ; tu ne feras tort à personne ; honore ton père et ta mère. Il lui répondit : Maître, j'ai observé toutes ces choses dès ma jeunesse. Jésus, l'ayant regardé, l'aima, et lui dit : Il te manque une chose : va, vends tout ce que tu as, donne-le aux pauvres, et tu auras un trésor dans le ciel. Puis viens, et suis-moi. Mais, affligé de cette parole, cet homme s'en alla tout triste ; car il avait de grands biens.
+    Jésus se mettait en route quand un homme accourut et, tombant à ses genoux, lui demanda : « Bon Maître, que dois-je faire pour avoir la vie éternelle en héritage ? » Jésus lui dit : « Pourquoi dire que je suis bon ? Personne n'est bon, sinon Dieu seul. Tu connais les commandements : Ne commets pas de meurtre, ne commets pas d'adultère, ne commets pas de vol, ne porte pas de faux témoignage, ne fais de tort à personne, honore ton père et ta mère. » L'homme répondit : « Maître, tout cela, je l'ai observé depuis ma jeunesse. » Jésus posa son regard sur lui, et il l'aima. Il lui dit : « Une seule chose te manque : va, vends ce que tu as et donne-le aux pauvres ; alors tu auras un trésor au ciel. Puis viens, suis-moi. » Mais lui, à ces mots, devint sombre et s'en alla tout triste, car il avait de grands biens.
 
     -- Mc 10,17-22
 
-Interprétons ce fragment en nous aidant de l'image peinte par Heinrich Hoffmann.
+Interprétons ce passage à l'aide du tableau de Heinrich Hofmann.
 
 .. image:: bogaty.jpg
    :align: center
@@ -183,44 +183,44 @@ Interprétons ce fragment en nous aidant de l'image peinte par Heinrich Hoffmann
 
 * Comment se comporte Jésus ?
 
-* Que se passe-t-il en arrière-plan ?
+* Que se passe-t-il à l'arrière-plan ?
 
-Le jeune homme n'a pas pu se ranger d'un côté ou de l'autre. Il est bon, observe les commandements, mais il lui manque le zèle, il ne peut pas se consacrer et s'engager pleinement.
+Le jeune homme n'a pas su choisir son camp. Il est bon, il observe les commandements, mais il manque de zèle, il n'arrive pas à se donner et à s'engager pleinement.
 
-* Comment en est-il de nous ?
+* Et nous, où en sommes-nous ?
 
-* Que sommes-nous prêts à sacrifier pour notre foi ?
+* Que sommes-nous capables de sacrifier pour notre foi ?
 
-* Nous engageons-nous dans la foi pleinement, ou choisissons-nous seulement les éléments qui nous conviennent ?
+* Nous engageons-nous pleinement dans la foi, ou n'en choisissons-nous que les éléments qui nous arrangent ?
 
-On ne peut pas être "croyant-non-pratiquant", "un peu chrétien" ou "catholique, mais sans exagération". Soit je suis chrétien, soit je ne le suis pas. Nous ne pouvons pas être des "sympathisants", qui traitent la foi de manière lâche et non engageante. Les objectifs possibles ne sont que deux : 0% ou 100%.
-(Bien sûr, nous ne sommes pas parfaits et à un moment donné de notre vie, nous ne pouvons peut-être que 75%, mais notre objectif devrait toujours être 100%. Nous ne pouvons pas nous fixer un objectif à 60% et nous demander pourquoi ça va mal, c'est gris et sans caractère).
+On ne peut pas être "croyant non pratiquant", "un peu chrétien" ou "catholique, mais sans excès". Soit je suis chrétien, soit je ne le suis pas. Nous ne pouvons pas être des "sympathisants" qui vivent leur foi de façon décontractée et sans engagement. Il n'y a que deux objectifs possibles : 0 % ou 100 %.
+(Bien sûr, nous ne sommes pas parfaits, et à un moment donné de notre vie nous ne serons peut-être capables que de 75 %, mais notre objectif doit toujours être 100 %. Nous ne pouvons pas nous fixer un objectif de 60 % et nous demander ensuite pourquoi ça va mal, pourquoi tout est gris et terne.)
 
 Seulement à fond
 ================
 
 .. note:: ~5 minutes
 
-Si le christianisme, alors à fond - seule cette manière a du sens
+Le christianisme, c'est à fond - c'est seulement ainsi qu'il a du sens.
 
-* Qu'est-ce que cela signifie "à fond" ? Quels sont les indicateurs ?
+* Que veut dire "à fond" ? À quoi le reconnaît-on ?
 
 Lisons :
 
-    | « Heureux les pauvres en esprit, car le royaume des cieux est à eux !
-    | Heureux ceux qui pleurent, car ils seront consolés !
-    | Heureux les doux, car ils hériteront la terre !
-    | Heureux ceux qui ont faim et soif de la justice, car ils seront rassasiés !
-    | Heureux les miséricordieux, car ils obtiendront miséricorde !
-    | Heureux ceux qui ont le cœur pur, car ils verront Dieu !
-    | Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu !
-    | Heureux ceux qui sont persécutés pour la justice, car le royaume des cieux est à eux !
-    | Heureux serez-vous, lorsqu'on vous outragera, qu'on vous persécutera et qu'on dira faussement de vous toute sorte de mal, à cause de moi. Réjouissez-vous et soyez dans l'allégresse, car votre récompense sera grande dans les cieux ; car c'est ainsi qu'on a persécuté les prophètes qui ont été avant vous.
+    | « Heureux les pauvres de cœur, car le royaume des Cieux est à eux.
+    | Heureux ceux qui pleurent, car ils seront consolés.
+    | Heureux les doux, car ils recevront la terre en héritage.
+    | Heureux ceux qui ont faim et soif de la justice, car ils seront rassasiés.
+    | Heureux les miséricordieux, car ils obtiendront miséricorde.
+    | Heureux les cœurs purs, car ils verront Dieu.
+    | Heureux les artisans de paix, car ils seront appelés fils de Dieu.
+    | Heureux ceux qui sont persécutés pour la justice, car le royaume des Cieux est à eux.
+    | Heureux êtes-vous si l'on vous insulte, si l'on vous persécute et si l'on dit faussement toute sorte de mal contre vous, à cause de moi. Réjouissez-vous, soyez dans l'allégresse, car votre récompense est grande dans les cieux ! C'est ainsi qu'on a persécuté les prophètes qui vous ont précédés.
 
     -- Mt 5,3-11
 
-Si tu adhères à un club, tu acceptes toutes ses règles, et tu ne choisis pas seulement celles qui te conviennent le plus (pas de cafétéria religieuse).
-À la prière du soir d'aujourd'hui, nous demanderons la grâce pour que ce dont nous avons parlé à la rencontre puisse être mis en pratique dans la vie. L'indicateur le plus fondamental de l'engagement radical sérieux dans la foi sont les 10 commandements. La prière d'aujourd'hui sera le don à Dieu de notre résolution de mener une vie radicale selon l'Évangile.
+Quand on adhère à un club, on accepte toutes ses règles, on ne choisit pas seulement celles qui nous plaisent le plus (pas de religion à la carte).
+Pendant la prière du soir d'aujourd'hui, nous demanderons la grâce de mettre en pratique dans notre vie ce dont nous avons parlé pendant la rencontre. Le repère le plus fondamental d'un engagement radical et sérieux dans la foi, ce sont les 10 commandements. La prière de ce soir consistera à remettre à Dieu notre résolution de vivre radicalement l'Évangile.
 
 .. note:: C'est un bon moment pour remettre aux participants les feuilles pour la prière du soir
 
@@ -234,28 +234,28 @@ Application
 
 .. note:: ~1 minute
 
-* Je lirai He 11 et je connaîtrai l'histoire d'une personne qui y est mentionnée, que je ne connais pas (s'il y en a une)
+* Je lirai He 11 et je découvrirai l'histoire d'une personne qui y est mentionnée et que je ne connais pas (s'il y en a une)
 
-* J'écrirai dans mon carnet les choses que je fais dans la vie à 100% et celles dans lesquelles je ne veux pas ou ne peux pas m'engager pleinement.
+* J'écrirai dans mon carnet les choses que je fais à 100 % dans ma vie, et celles dans lesquelles je ne veux pas ou ne sais pas m'engager pleinement.
 
 Prière pour la fin de la rencontre
 ===================================
 
 .. note:: ~4 minutes
 
-Prière de remise à Dieu de notre christianisme, demande pour qu'il nous rende capables d'être chrétiens sérieusement, de construire son Royaume partout où il nous enverra. La proposition de fin de cette prière est un fragment du Psaume 51 :
+Prière pour confier à Dieu notre vie chrétienne et lui demander de nous rendre capables d'être chrétiens pour de vrai et de construire son Royaume partout où il nous enverra. On peut conclure cette prière par un passage du Psaume 51 :
 
-    | Crée en moi un cœur pur, ô Dieu !
-    | Et renouvelle en moi un esprit bien disposé !
-    | Ne me rejette pas loin de ta face,
-    | Ne me retire pas ton Esprit-Saint !
-    | Rends-moi la joie de ton salut,
-    | Et qu'un esprit de bonne volonté me soutienne !
-    | J'enseignerai tes voies à ceux qui pèchent,
-    | Et les pécheurs reviendront à toi.
-    | Délivre-moi du sang versé, ô Dieu, mon Dieu sauveur !
-    | Et ma langue célébrera ta miséricorde.
+    | Crée en moi un cœur pur, ô mon Dieu,
+    | renouvelle et raffermis au fond de moi mon esprit.
+    | Ne me chasse pas loin de ta face,
+    | ne me reprends pas ton esprit saint.
+    | Rends-moi la joie d'être sauvé ;
+    | que l'esprit généreux me soutienne.
+    | Aux pécheurs, j'enseignerai tes chemins ;
+    | vers toi, reviendront les égarés.
+    | Libère-moi du sang versé, Dieu, mon Dieu sauveur,
+    | et ma langue acclamera ta justice.
     | Seigneur, ouvre mes lèvres,
-    | Et ma bouche publiera ta louange.
+    | et ma bouche annoncera ta louange.
 
     -- Ps 51,12-17
