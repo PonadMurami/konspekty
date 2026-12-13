@@ -17,7 +17,7 @@ Materiały potrzebne do przeprowadzenia spotkania:
 
 1. małe puste karteczki (po 5 dla każdego uczestnika)
 2. pocięte kartki z~wypisanymi 20 wartościami (1 "komplet" na grupę)
-3. tekst modlitwy św. Franciszka dla każdego uczestnika
+3. tekst modlitwy przypisywanej św. Franciszkowi dla każdego uczestnika
 
 Modlitwa
 ========
@@ -213,7 +213,7 @@ Zastosowaniem z~tego spotkania będzie konkretne zaangażowanie się w~przygotow
 Modlitwa
 ========
 
-Na zakończenie pomódlmy się modlitwą św. Franciszka z~Asyżu, prosząc o~to, byśmy zawsze - bez względu na to, co robimy - byli tymi, którzy "posiadają siebie w~dawaniu siebie".
+Na zakończenie pomódlmy się modlitwą przypisywaną św. Franciszkowi z~Asyżu, prosząc o~to, byśmy zawsze - bez względu na to, co robimy - byli tymi, którzy "posiadają siebie w~dawaniu siebie".
 
    | O~Panie, uczyń z~nas narzędzia Twojego pokoju,
    | Abyśmy siali miłość tam, gdzie panuje nienawiść;

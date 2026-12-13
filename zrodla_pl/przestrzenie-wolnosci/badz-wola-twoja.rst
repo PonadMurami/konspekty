@@ -24,7 +24,7 @@ Modlitwa Ojcze nasz dla nas, jako chrześcijan, jest modlitwą szczególną. Jes
 
 Bogu nadaje się wiele tytułów: Wszechmocny, Król, Najwyższy itd. Jedne z~nich są prostsze i~bardziej przemawiają do naszego ludzkiego umysłu, inne mniej. Jezus zaczyna najprościej, jak się da "Ojcze nasz". Zwyczajnie i~po ludzku. Przecież "tata" to jedno z~pierwszych słów, które w~życiu wymawiamy.
 
-Więcej nawet – Jezus mówi o~Nim ‘Abba’ – co oznacza "kochający Ojciec". W~tym momencie właśnie znikają wszelkie granice, sztywność, dystans. Ojciec jest kimś dobrym, bliskim, NIE obcym. Kimś, do kogo chcemy mówić. Chcemy, a~nie musimy. Mówić, a~nie klepać.
+Więcej nawet – Jezus mówi o~Nim ‘Abba’ – co oznacza "ojcze", "tato". W~tym momencie właśnie znikają wszelkie granice, sztywność, dystans. Ojciec jest kimś dobrym, bliskim, NIE obcym. Kimś, do kogo chcemy mówić. Chcemy, a~nie musimy. Mówić, a~nie klepać.
 
 W pochylaniu się nad Modlitwą Pańską to jest pierwsza rzecz, na którą trzeba nam zwrócić uwagę. Kiedy rozmawiam z~tatą [ojcem, jak kto woli], kiedy mu o~czymś mówię, o~coś proszę – mówię całą sobą, mówię do kogoś bliskiego, a~przede wszystkim myślę o~tym, o~czym mówię. Myślę, czyli jestem w~pełni świadoma i~mam przekonanie do~swoich słów. To trzeba nam przekładać na relację do Ojca. O~tym trzeba pamiętać.
 
@@ -90,11 +90,11 @@ Podsumujmy:
 
 Ok... proszę, ale nie otrzymuję...
 
-   Modlicie się, a~nie otrzymujecie, bo się źle modlicie
+   Modlicie się, a~nie otrzymujecie, bo się źle modlicie, starając się jedynie o~zaspokojenie swych żądz.
 
    -- Jk 4,3
 
-Co to znaczy źle? Jezus daje odpowiedź:
+Co to znaczy źle? Św. Jakub sam podaje powód: prosimy tylko o~zaspokojenie własnych żądz. Jezus dodaje jeszcze jedną myśl:
 
    Niech ci się stanie jak uwierzyłeś
 

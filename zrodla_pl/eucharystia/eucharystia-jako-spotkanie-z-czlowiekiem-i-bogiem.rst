@@ -78,7 +78,7 @@ Uczestnicy mogą rozszerzyć tę listę!!!
 
     * W~kontaktach międzyludzkich dominuje dziś spojrzenie analityczne, redukujące i~wywodzące. Jest analityczne – lub raczej pseudoanalityczne – ponieważ traktuje cały byt cielesno-duchowy jako złożony, a~zatem i~rozkładalny;(...) Spojrzenie jest redukcyjne, ponieważ różnorodność osoby (...) chce sprowadzić do schematycznych i~powtarzających się wszędzie struktur.
 
-**Te DWA ostatnie cytaty animator KONIECZNIE musi zmienić, jeżeli uzna to za stosowne do grupy!!!**
+**Te DWA ostatnie cytaty animator może uprościć, jeżeli uzna to za stosowne do grupy!!!**
 
 W poszukiwaniu Spotkania
 ========================

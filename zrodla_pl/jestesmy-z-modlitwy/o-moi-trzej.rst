@@ -20,7 +20,7 @@ Jest możliwy wariant, że wszyscy w~grupie się znają. Niezależnie jednak, cz
 
 W trakcie naszych rekolekcji chcemy wsłuchiwać się w~głos innych wspólnot/ludzi z~Kościoła. Będziemy starać się przyjąć słowa Innego z~serdecznością i~życzliwością. Bóg mówi do nas nie tylko bezpośrednio w~modlitwie, w~Liturgii, poprzez Pismo Święte czy Magisterium Kościoła - Jego głos brzmi także w~Mistycznym Ciele.
 
-Dzisiejsze spotkanie inspirowane jest Lectio Divina rekolekcjonisty Salwatorianina, tekstami św. Augustyna oraz modlitwą bł. Elżbiety od Trójcy Przenajświętszej.
+Dzisiejsze spotkanie inspirowane jest Lectio Divina rekolekcjonisty Salwatorianina, tekstami św. Augustyna oraz modlitwą św. Elżbiety od Trójcy Przenajświętszej.
 
 .. note:: W~zasadzie konspekt jest zbudowany w~oparciu o~schemat Lectio Divina, choć interpretując go dość swobodnie. Poszczególne części to: Lectio (Ewangelia), Meditatio (pogłębienie św. Augustyn), Contemplatio (Modlitwa, poezja, mistyka), Actio (Zastosowanie), Oratio (Modlitwa wieczorna)
 
@@ -62,11 +62,16 @@ Miłość i~poznanie dla św. Augustyna są splecione, nierozerwalne.
 Modlitwa
 ========
 
-Chcąc wyjść od miłości, natrafiamy na wyraźną przeszkodę. Trudno jest opisywać miłość. Nie chcemy jednak zrobić uniku i~spróbujemy się z~tym zmierzyć. Wejdźmy w~doświadczenie kochania i~wyrażania miłości, inspirując się tym, jak zrobiła to bł. Elżbieta.
+Chcąc wyjść od miłości, natrafiamy na wyraźną przeszkodę. Trudno jest opisywać miłość. Nie chcemy jednak zrobić uniku i~spróbujemy się z~tym zmierzyć. Wejdźmy w~doświadczenie kochania i~wyrażania miłości, inspirując się tym, jak zrobiła to św. Elżbieta.
 
 Przeczytajmy:
 
-    | O~mój wieczny Boże,
+    | O~Boże mój, Trójco Przenajświętsza, którą uwielbiam,
+    | dopomóż mi zapomnieć zupełnie o~sobie samej,
+    | abym mogła zamieszkać w~Tobie nieporuszona i~spokojna,
+    | jakby moja dusza była już w~wieczności.
+    | Oby nic nie zmąciło mego pokoju
+    | i~nie wyprowadziło mnie z~Ciebie, o~mój Niezmienny,
     | ale niech każda minuta pogrąża mnie
     | coraz głębiej w~Twoje tajemnice.
     | Uspokój moją duszę.
@@ -89,7 +94,7 @@ Przeczytajmy:
     | czekając na wejście w~Twoją światłość
     | i~w przepaść Twego bezmiaru.
 
-    -- Bł. Elżbieta od Trójcy Przenajświętszej
+    -- św. Elżbieta od Trójcy Przenajświętszej
 
 - Który fragment tej modlitwy jest w~tej chwili życia mi najbliższy? Dlaczego?
 

@@ -73,7 +73,7 @@ Czas umożliwia zmianę
 
 * Jak kiedyś mierzono czas?
 
-    - Gnomon. Wynaleziony prawdopodobnie przez Chińczyków. Ok. 2500 r. p.n.e. Stanowił pionowo ustawiony słup lub pręt, u~podstawy którego oznaczano godziny. Przesuwający się w~ciągu dnia cień pełnił rolę wskazówki.
+    - Gnomon. Znany w~starożytnej Babilonii, Egipcie i~Chinach. Stanowił pionowo ustawiony słup lub pręt, u~podstawy którego oznaczano godziny. Przesuwający się w~ciągu dnia cień pełnił rolę wskazówki.
     - Zegar wodny. Skonstruowany przez Egipcjan. Był urządzeniem prostym, a~zarazem niedokładnym. Składał się z~naczynia napełnionego wodą, z~którego poprzez otwór denny wyciekała woda.
     - Klepsydra piaskowa. Upowszechniła się w~średniowieczu (Grecy klepsydrą nazywali zegar wodny). Była oparta na tej samej zasadzie, co zegar wodny, w~którym miejsce wody zajął piasek. Odznaczała się ona większą precyzją.
 
@@ -97,7 +97,7 @@ Przeczytajmy:
 
     -- Koh 3,1-11
 
-Prosimy uczestników, aby wypisali/wymienili z~tekstu wszystkie przeciwne sobie czasy (pierwszy jest tym, który chcemy zmienić). Następnie prosimy, aby wyjaśnili, jakie kroki trzeba podjąć, co musi się stać, aby zaszła taka zmiana.
+Prosimy uczestników, aby wypisali/wymienili z~tekstu wszystkie przeciwne sobie czasy (z każdej pary wybierają ten czas, który chcemy zmienić). Następnie prosimy, aby wyjaśnili, jakie kroki trzeba podjąć, co musi się stać, aby zaszła taka zmiana.
 
 np. czas umierania → czas rodzenia (np. porzucić stare myślenie na rzecz nowej idei - podjąć decyzję)
 

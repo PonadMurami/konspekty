@@ -113,9 +113,9 @@ W tym miejscu warto **poruszyć temat spotkań i~Spotkań**.
 
 Czy po tym wszystkim, co sobie powiedzieliśmy, możemy ustalić jakąś definicję tych dwóch słów, pozornie podobnych, ale jednak różnych? Czym różni się spotkanie od Spotkania? Pomocą ku temu będzie...
 
-...przedstawienie definicji spotkania ze słownika internetowego (http://www.sjp.pl/spotkanie) przedstawionej w~4 punktach:
+...przedstawienie definicji czasownika "spotkać", od którego pochodzi słowo "spotkanie", ze słownika internetowego (http://www.sjp.pl/spotkanie) przedstawionej w~4 punktach:
 
-   | spotkanie
+   | spotkać
    | 1. natknąć się na kogoś lub coś, zobaczyć się z~kimś;
    | 2. poznać kogoś;
    | 3. znaleźć coś gdzieś;
@@ -165,7 +165,7 @@ Cała ta sytuacja wynikła z~tego, że "wyszła" z~apostołów chęć dominowani
 
    -- Ga 2,11-15
 
-Paweł ostro wypowiada się w~liście. Jest bardzo wkurzony na Piotra - na tego, który został przecież wybrany, wyróżniony z~grona dwunastu. Co mógł pomyśleć sobie Piotr - że oto ten, który dopiero niedawno się nawrócił, będzie go pouczał? Jego, który znał osobiście Jezusa i, żeby tego było mało, został wybrany przez niego na przewodnika Kościoła? O~nie! Ale...przyjął te zarzuty, okazało się, że Paweł miał rację - przecież już na soborze jerozolimskim (Dz 15) przychylono się do jego stanowiska. Potrafił przyjąć krytykę.
+Paweł ostro wypowiada się w~liście. Jest bardzo wkurzony na Piotra - na tego, który został przecież wybrany, wyróżniony z~grona dwunastu. Co mógł pomyśleć sobie Piotr - że oto ten, który kiedyś prześladował Kościół, będzie go pouczał? Jego, który znał osobiście Jezusa i, żeby tego było mało, został wybrany przez niego na przewodnika Kościoła? O~nie! Ale...przyjął te zarzuty, okazało się, że Paweł miał rację - przecież już na soborze jerozolimskim (Dz 15) przychylono się do jego stanowiska. Potrafił przyjąć krytykę.
 
    Po pewnym czasie powiedział Paweł do Barnaby: Wróćmy już i~zobaczmy, jak się mają bracia we wszystkich miastach, w~których głosiliśmy słowo Pańskie. Barnaba chciał również zabrać Jana, zwanego Markiem; ale Paweł prosił, aby nie zabierał z~sobą tego, który odszedł od nich w~Pamfilii i~nie brał udziału w~ich pracy. Doszło do ostrego starcia, tak że się rozdzielili: Barnaba zabrał Marka i~popłynął na Cypr, a~Paweł dobrał sobie za towarzysza Sylasa i~wyszedł, polecony przez braci łasce Pana.
 
@@ -174,7 +174,7 @@ Paweł ostro wypowiada się w~liście. Jest bardzo wkurzony na Piotra - na tego,
 Prozaiczny spór. Ale warto podkreślić tutaj, jak Paweł i~Barnaba z~tego wybrnęli - czasem jest tak, że lepiej się rozejść, żeby nie zaogniać sytuacji. Był konflikt, "doszło do ostrego starcia", ale nie pozabijali się ze złości - znaleźli rozwiązanie.
 
 ZMIERZAMY KU KONKLUZJI...
-   * Te sytuacje uzmysławiają nam, że Apostołowie nie byli idealni. Ale też to, że my dziś jako członkowie czy przyszli członkowie wspólnot także tacy nie będziemy. I~wcale nie o~to chodzi. Grunt to ZDAĆ SOBIE Z~TEGO SPRAWĘ I~ZAAKCEPTOWAĆ TO. Konflikty i~trudności owszem powodują różne bolesne sprawy, obrażanie się, przekonanie, że już nie jestem w~stanie z~kimś znaleźć wspólnego języka. Ale w~tych historiach Jezus zostawia nam też wskazówki, jak radzić sobie z~tym, co jest przecież nieuchronnym elementem naszych spotkań.
+   * Te sytuacje uzmysławiają nam, że Apostołowie nie byli idealni. Ale też to, że my dziś jako członkowie czy przyszli członkowie wspólnot także tacy nie będziemy. I~wcale nie o~to chodzi. Grunt to ZDAĆ SOBIE Z~TEGO SPRAWĘ I~ZAAKCEPTOWAĆ TO. Konflikty i~trudności owszem powodują różne bolesne sprawy, obrażanie się, przekonanie, że już nie jestem w~stanie z~kimś znaleźć wspólnego języka. Ale te historie dają nam też wskazówki, jak radzić sobie z~tym, co jest przecież nieuchronnym elementem naszych spotkań.
    * I~tak naprawdę, **paradoksalnie, trzeba się cieszyć z~tego, że coś się dzieje, że jest dobrze, ale też z~tego, że bywa trudno i~boleśnie - Dlaczego? - Bo tam jest życie, prawdziwe, nie cukierkowe**. Czasem trzeba się pokłócić, żeby się spotkać naprawdę, żeby czegoś się dowiedzieć o~sobie i~o innych. Czasem musi zaboleć - bo przecież moc doskonali się w~słabości, chociaż po ludzku brzmi to dziwnie. Ale żeby nauczyć się takiej radości, trzeba przekonać samego siebie, że trudne spotkania, także we wspólnocie, to nie jest kara od Pana Boga, ale nauka dla każdego z~nas i~krok ku dojrzałości - życiowej i~chrześcijańskiej.
 
 Zbieramy treści z~całego spotkania w~całość (można skorzystać z~poprzedniego podsumowania oraz zerknąć sobie na cele spotkania i~według nich sformułować kilka słów na zakończenie). Polecam zakończyć rundką, ustną albo pisaną, zachęcającą uczestników do odpowiedzi na pytanie "Z~czym kończę to spotkanie?"

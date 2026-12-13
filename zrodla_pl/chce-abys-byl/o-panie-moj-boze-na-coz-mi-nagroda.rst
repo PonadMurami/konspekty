@@ -254,7 +254,7 @@ Przeczytajmy:
 
     “Człowiek, który chce zrozumieć siebie do końca — nie wedle jakichś tylko doraźnych, częściowych, czasem powierzchownych, a~nawet pozornych kryteriów i~miar swojej własnej istoty — musi ze swoim niepokojem, niepewnością, a~także słabością i~grzesznością, ze swoim życiem i~śmiercią, przybliżyć się do Chrystusa. Musi niejako w~Niego wejść z~sobą samym, musi sobie „przyswoić”, zasymilować całą rzeczywistość Wcielenia i~Odkupienia, aby siebie odnaleźć. Jeśli dokona się w~człowieku ów dogłębny proces, wówczas owocuje on nie tylko uwielbieniem Boga, ale także głębokim zdumieniem nad sobą samym. Jakąż wartość musi mieć w~oczach Stwórcy człowiek, skoro zasłużył na takiego i~tak potężnego Odkupiciela.”
 
-    -- Redemptor Hominis
+    -- Redemptor hominis 10
 
 Na modlitwie wieczornej będzie dzisiaj możliwość takiego zwrócenia się do Boga. Pomódlmy się za siebie nawzajem, abyśmy nie ukrywali swojego niepokoju, niepewności, słabości i~grzeszności, lecz byśmy powiedzieli Jezusowi wprost o~naszych pragnieniach.
 

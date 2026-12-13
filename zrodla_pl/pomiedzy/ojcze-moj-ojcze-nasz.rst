@@ -23,7 +23,7 @@ To przejście ma dokonać się na tym spotkaniu niejako mimochodem, w~sposób dy
 
 **Na to spotkanie przynieś z~sobą** „karty pracy Awinu”. Potrzebujesz po 5 kart dla każdego z~Twoich uczestników.
 
-.. note:: Karty będą do odebrania u~diakonii poligrafii, najprawdopodobniej już na samych rekolekcjach. Znajdzie się na nich to, co w~konspekcie opisano w~punkcie 4.
+.. note:: Karty będą do odebrania u~diakonii poligrafii, najprawdopodobniej już na samych rekolekcjach. Znajdzie się na nich to, co w~konspekcie opisano w~części „Awinu”.
 
 Zatrzymać się i~nazwać dobro
 ============================
@@ -70,7 +70,7 @@ Z~takim nastawieniem wejdźmy w~kolejny punkt naszego spotkania.
 
 *Animator wyciąga wydrukowane wersje modlitwy Ojcze Nasz, każdy z~uczestników odnajduje swoją i~zabiera.*
 
-.. note:: Wydrukowane wersje modlitw otrzymasz od diakonii „drukarzy” przed spotkaniem. Możesz spotkać się z~tym, że ktoś z~różnych powodów nie oddał w~ogóle swojej modlitwy (np. nie chciał jej oddać, bo dziecko płakało, czuł się z~tym niekomfortowo itd.). To jest OK. Spróbuj zachęcić taką osobę do podzielenia się swoimi refleksjami.
+.. note:: Wydrukowane wersje modlitw otrzymasz od diakonii poligrafii przed spotkaniem. Możesz spotkać się z~tym, że ktoś z~różnych powodów nie oddał w~ogóle swojej modlitwy (np. nie chciał jej oddać, bo dziecko płakało, czuł się z~tym niekomfortowo itd.). To jest OK. Spróbuj zachęcić taką osobę do podzielenia się swoimi refleksjami.
 
 - Jak się czułem/czułam w~trakcie pisania tej modlitwy?
 - Dlaczego napisałeś/-aś ją właśnie w~ten sposób? Co było trudne? Czy od początku taki był plan?

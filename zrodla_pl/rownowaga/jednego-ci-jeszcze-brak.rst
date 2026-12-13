@@ -6,7 +6,7 @@ Spotkanie 2. - "Jednego ci jeszcze brak..."
 Cel spotkania + wprowadzenie dla animatora
 ==========================================
 
-Spotkanie jest długie. Aby uniknąć znużenia pytaniami i~odpowiedziami, w~połowie znajduje się warsztat, który powinien aktywizować ludzi. **Nie próbuj zadać wszystkich pytań z~konspektu (jest ich 35!)**, gdyż czas nie pozwoli Ci na to - potraktuj je jako wskazówki do prowadzenia spotkania. Pamiętaj, że najważniejsze jest spotkanie się z~Bogiem w~Piśmie Świętym i~z sobą wzajemnie, a~nie wypełnienie każdego zdania z~konspektu.
+Spotkanie jest długie. Aby uniknąć znużenia pytaniami i~odpowiedziami, w~połowie znajduje się warsztat, który powinien aktywizować ludzi. **Nie próbuj zadać wszystkich pytań z~konspektu (jest ich 38!)**, gdyż czas nie pozwoli Ci na to - potraktuj je jako wskazówki do prowadzenia spotkania. Pamiętaj, że najważniejsze jest spotkanie się z~Bogiem w~Piśmie Świętym i~z sobą wzajemnie, a~nie wypełnienie każdego zdania z~konspektu.
 
 Cele:
     - Poznanie nauki KKK w~temacie wolności.

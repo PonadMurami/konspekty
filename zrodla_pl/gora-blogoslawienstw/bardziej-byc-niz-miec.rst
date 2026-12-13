@@ -55,7 +55,7 @@ Naszym zadaniem jest ułożenie ich według odpowiedniej kolejności od tych naj
 
 * Co było najłatwiejsze?
 
-Następnie warto pokazać, że wartość czegoś kojarzy nam się nieraz z~czymś nabytym, z~czymś, co dana rzecz ma od początku, a~tymczasem warto zmienić perspektywę:
+Następnie warto pokazać, że wartość czegoś kojarzy nam się nieraz z~czymś wrodzonym, z~czymś, co dana rzecz ma od początku, a~tymczasem warto zmienić perspektywę:
 
 To, jaką wartość coś ma, zależy od tego, jaką wartość nadamy. Przykłady:
 
@@ -114,7 +114,7 @@ Przeczytajmy:
 
 * Czy często słyszysz o~Chrystusie-Słudze? Jak myślisz, dlaczego? (Odpowiedź na to pytanie możesz uzyskać, sprawdzając, czy przed chwilą zapisałeś takie określenie w~trakcie ćwiczenia)
 
-Piotr dał obmyć sobie nogi. W~czasie wesela przyniesiono Jezusowi wodę, aby rozwiązał ich kryzys. Jak Ty pozwalasz Jezusowi, aby służył także Tobie?
+Piotr dał obmyć sobie nogi. W~czasie wesela słudzy na polecenie Jezusa napełnili stągwie wodą, aby rozwiązał ich kryzys. Jak Ty pozwalasz Jezusowi, aby służył także Tobie?
 
 Tutaj dygresja: słowa “być sługą” mogą kojarzyć się obecnie bardzo negatywnie. Kultura tak ukształtowała nasz język. Sługa to nie jest przecież człowiek wolny. Czasami sam język, który słyszymy w~Kościele może nas odstraszać tylko dlatego, że jest dla nas obecnie niezrozumiały. Te rekolekcje opowiadają o~odwadze do zmiany perspektywy. Przy wysiłku własnym można z~tym językiem się oswoić i~dotrzeć do treści, które za nim stoją.
 

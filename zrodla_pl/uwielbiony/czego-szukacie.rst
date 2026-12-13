@@ -142,7 +142,7 @@ Na początku spotkania mówiliśmy o~tym, że Bóg jest źródłem. Zobaczmy jed
 
     -- J 4,14
 
-Jesteśmy powołani do tego, żebyśmy sami stali się źródłem! Bycie blisko Boga owocuje tym, że sami już nie tyle szukamy, co dajemy z~siebie - w~tym wyraża się nasze uczestnictwo, dzięki otwartości, poprzez odwagę. Pięknie mówi o~tym modlitwa św. Franciszka - pomódlmy się nią wspólnie na koniec.
+Jesteśmy powołani do tego, żebyśmy sami stali się źródłem! Bycie blisko Boga owocuje tym, że sami już nie tyle szukamy, co dajemy z~siebie - w~tym wyraża się nasze uczestnictwo, dzięki otwartości, poprzez odwagę. Pięknie mówi o~tym modlitwa przypisywana św. Franciszkowi - pomódlmy się nią wspólnie na koniec.
 
 Modlitwa
 ========

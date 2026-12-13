@@ -66,11 +66,11 @@ Obecnie faryzeusze kojarzą nam się głównie z~czymś negatywnym. Jak w~każde
 
 Przeczytajmy:
 
-    Faryzeusze byli **ekspertami od rozumienia i~interpretacji Pisma Świętego**. Byli w~zasadzie stronnictwem ludzi świeckich, w~odróżnieniu od kapłańskiej arystokracji saduceuszów, starali się jednak w~swoim postępowaniu przestrzegać świątynnych reguł czystości. Faryzeusze wywodzili się z~biedniejszych warstw społeczeństwa żydowskiego i~reprezentowali żydowską religijność ludową. **Ustanawiali wszędzie szkoły i~synagogi**. Pouczali też ojców rodzin, aby dokładali starań, by ich **synowie otrzymali wykształcenie w~Prawie**. Również codzienne odmawianie “Słuchaj, Izraelu” oraz inne części synagogalnej służby Bożej są zasługą faryzeuszy. Wierzyli w~nadejście Mesjasza. **Nadzieje mesjańskie – w~odróżnieniu od poglądów saduceuszy, którym były one obce – były najważniejszą częścią ich nauczania**, widoczną we wszystkich częściach liturgii synagogalnej. Oznaczało to oczekiwanie królestwa Bożego. Ruch faryzejski rozwijał się od końca III w. p.n.e.
+    Faryzeusze byli **ekspertami od rozumienia i~interpretacji Pisma Świętego**. Byli w~zasadzie stronnictwem ludzi świeckich, w~odróżnieniu od kapłańskiej arystokracji saduceuszów, starali się jednak w~swoim postępowaniu przestrzegać świątynnych reguł czystości. Faryzeusze wywodzili się z~biedniejszych warstw społeczeństwa żydowskiego i~reprezentowali żydowską religijność ludową. **Ustanawiali wszędzie szkoły i~synagogi**. Pouczali też ojców rodzin, aby dokładali starań, by ich **synowie otrzymali wykształcenie w~Prawie**. Również codzienne odmawianie “Słuchaj, Izraelu” oraz inne części synagogalnej służby Bożej są zasługą faryzeuszy. Wierzyli w~nadejście Mesjasza. **Nadzieje mesjańskie – w~odróżnieniu od poglądów saduceuszy, którym były one obce – były najważniejszą częścią ich nauczania**, widoczną we wszystkich częściach liturgii synagogalnej. Oznaczało to oczekiwanie królestwa Bożego. Ruch faryzejski rozwijał się od II w. p.n.e.
 
-    (na podstawie “Józef Flawiusz: Dawne dzieje Izraela”. Zygmunt Kubiak, Jan Radożycki)
+    (opracowanie własne, częściowo na podstawie: “Józef Flawiusz: Dawne dzieje Izraela”, tłum. Zygmunt Kubiak, Jan Radożycki)
 
-Kto był zatem lepiej na ziemi przygotowany intelektualnie i~duchowo do rozpoznania Mesjasza jak nie faryzeusze? Od ponad 200 lat kilka pokoleń czytało Pismo, aby przygotować się na Jego nadejście. Robili to gorliwie - szerząc nauczanie wśród zwykłych ludzi z~przekonaniem i~oddaniem. Byli ekspertami.
+Kto był zatem lepiej na ziemi przygotowany intelektualnie i~duchowo do rozpoznania Mesjasza jak nie faryzeusze? Od ok. 150 lat kilka pokoleń czytało Pismo, aby przygotować się na Jego nadejście. Robili to gorliwie - szerząc nauczanie wśród zwykłych ludzi z~przekonaniem i~oddaniem. Byli ekspertami.
 
 * Jak mogli czuć się faryzeusze, słysząc od św. Jana zapowiedź, że nie poznali Mesjasza, który nie tyle nadchodzi, co już jest pośród nich?
 
@@ -78,7 +78,7 @@ Kto był zatem lepiej na ziemi przygotowany intelektualnie i~duchowo do rozpozna
 
 * Co dla nas współcześnie oznacza przykład opisany w~Ewangelii?
 
-Można założyć Ruch, który przetrwa 200 lat i~zbudować setki szkół. Można codziennie w~modlitwach wyrażać nadzieję na przyjście Mesjasza. Można przestrzegać wielu reguł. Można robić to wszystko i~przeoczyć Jezusa...
+Można założyć Ruch, który przetrwa 150 lat i~zbudować setki szkół. Można codziennie w~modlitwach wyrażać nadzieję na przyjście Mesjasza. Można przestrzegać wielu reguł. Można robić to wszystko i~przeoczyć Jezusa...
 
 Dostrajanie duchowe
 ===================

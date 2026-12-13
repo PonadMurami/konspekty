@@ -88,7 +88,7 @@ Komunia jednoczy nas nie tylko z~Jezusem, ale i~z sobą nawzajem. Łączą nas J
 
 Przeczytajmy fragment z~Konstytucji Dogmatycznej o~Kościele Lumen Gentium:
 
-    „Podobało się jednak Bogu uświęcić i~zbawiać ludzi nie pojedynczo, z~wykluczeniem wszelkiej wzajemnej między nimi więzi, lecz uczynić z~nich lud, który by Go poznawał w~prawdzie i~zbożnie Mu służył.”
+    „Podobało się jednak Bogu uświęcić i~zbawiać ludzi nie pojedynczo, z~wykluczeniem wszelkiej wzajemnej między nimi więzi, lecz uczynić z~nich lud, który by Go poznawał w~prawdzie i~zbożnie Mu służył.” (KK 9)
 
 * Dlaczego Bogu spodobało się uświęcić nas i~zbawić we wspólnocie?
 

@@ -8,7 +8,7 @@ Wprowadzenie (nie)tylko dla animatora
 
     Każde stworzenie mówi i~jest powołane do wyrażenia jakiegoś szczególnego aspektu myśli Boga. Tam odnajduje swoje imię i~tożsamość; potwierdza i~czyni bezpieczną swoją wolność i~oryginalność
 
-    -- Jan Paweł II -- *Dokument Końcowy Kongresu Powołań w~Rzymie*
+    -- *Nowe powołania dla nowej Europy (dokument końcowy Kongresu o~powołaniach w~Europie, Rzym 1997)*
 
 Na początek warto przytoczyć kilka fragmentów, które rozjaśnią nam nieco, czym będziemy się zajmować. Warto oczywiście wykorzystać je w~trakcie spotkania. Powinny być wcześniej przemyślane przez animatora, to baza, dzięki której nabierzemy pewności w~temacie.
 

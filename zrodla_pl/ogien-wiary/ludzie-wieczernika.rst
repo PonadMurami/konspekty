@@ -93,7 +93,7 @@ Nie tylko możemy pragnąć! Ono jest nam w~zasadzie obiecane i~to nie przez byl
 
 * Jak się czujemy z~taką obietnicą Jezusa? Co ona dla mnie znaczy?
 
-Co to znaczy większe dzieła? Czy Pan Jezus zachęca niecałe 7 miliardów żyjących osób, aby każda z~nich równocześnie zaczęła przenosić góry? Wprowadziłoby to lekki chaos.
+Co to znaczy większe dzieła? Czy Pan Jezus zachęca ponad 7 miliardów żyjących osób, aby każda z~nich równocześnie zaczęła przenosić góry? Wprowadziłoby to lekki chaos.
 
 * Czym mogą być zatem te "większe dzieła", o~których mówi Jezus?
 

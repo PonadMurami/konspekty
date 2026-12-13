@@ -49,7 +49,7 @@ Gdy jesteśmy dziećmi, nasz sposób postrzegania rzeczywistości jest dziecięc
 
 A jak moja wiara wygląda w~węższym horyzoncie czasowym? Co teraz we mnie pracuje? Co się teraz zmienia/ostatnio zmieniło? Na jakich płaszczyznach się “zmienia”?
 
-.. note:: Świadectwo animatora: o~widzeniu w~swoim życiu roli “światła” i~jego rozwoju tak samo jak i~“życia”. Rozwój wiary wznosi się na obu tych skrzydłach. Gdy za dużo światła i~życie kuleje bliższy jestem faryzeuszom. Gdy zaniedbuję rozwój rozmowy, moja wiara będzie zagrożona stagnacją.
+.. note:: Świadectwo animatora: o~widzeniu w~swoim życiu roli “światła” i~jego rozwoju tak samo jak i~“życia”. Rozwój wiary wznosi się na obu tych skrzydłach. Gdy za dużo światła i~życie kuleje bliższy jestem faryzeuszom. Gdy zaniedbuję rozwój światła, moja wiara będzie zagrożona stagnacją.
 
 Decyzyjność w~wierze
 ====================

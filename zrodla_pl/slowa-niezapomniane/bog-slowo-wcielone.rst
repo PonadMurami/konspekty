@@ -27,7 +27,7 @@ Przed chwilą czerpaliśmy papier z~masy utworzonej ze "zwykłych słów". Spró
 
 * Jak się czułeś/aś w~czasie czerpania papieru? Czy kojarzysz taką inną sytuację ze swojego życia, że coś "przebudowywałeś/aś"?
 
-Staramy się na tych rekolekcjach walczyć o~słowo. Słów w~naszym życiu jest bardzo wiele - powiedzieliśmy sobie o~tym wczoraj. Próba poszukiwania "słów, na które czekamy" poprzez dołożenie nowych 200 zdań tego, co słyszymy codziennie nic by nie dała. Taka taktyka spowoduje tylko zwiększenie się gąszczu słów, w~którym się poruszamy. Nie chcemy dokładać. Chcemy zmienić to, co jest już teraz. O~to powalczymy na tym spotkaniu.
+Staramy się na tych rekolekcjach walczyć o~słowo. Słów w~naszym życiu jest bardzo wiele - powiedzieliśmy sobie o~tym na pierwszym spotkaniu. Próba poszukiwania "słów, na które czekamy" poprzez dołożenie nowych 200 zdań tego, co słyszymy codziennie nic by nie dała. Taka taktyka spowoduje tylko zwiększenie się gąszczu słów, w~którym się poruszamy. Nie chcemy dokładać. Chcemy zmienić to, co jest już teraz. O~to powalczymy na tym spotkaniu.
 
 Bóg stał się Słowem
 ===================
@@ -281,7 +281,7 @@ Czytamy prolog, czyli jakąś ważną część, w~której autor przedstawia jaki
 
 * Jak wygląda ten opis u~innych ewangelistów?
 
-Łk 4,1-13 - długi opis. Szczegółowe scenariusze kuszeń. Samej scenie chrztu poświęcone niewiele uwagi
+Łk 3,21-22; 4,1-13 - długi opis. Szczegółowe scenariusze kuszeń. Samej scenie chrztu poświęcone niewiele uwagi
 
 Mt 3,13 - 4,11 - długi opis. Podobnie jak u~Łk. Rozwinięty opis chrztu
 
@@ -297,7 +297,7 @@ Spróbujmy zestawić ze sobą pierwszy z~ostatnim, drugi z~przedostatnim itd.
 
 * Czy widzicie jakieś części wspólne na pierwszej i~drugiej parze? Podkreślmy je
 
-Czy widzimy coś wspólnego na trzeciej parze? Zajrzyjmy jeszcze do Biblii Tysiąclecia i~sprawdźmy przypisy do tych dwóch fragmentów. Oba fragmenty cytują na dodatek praktycznie to samo miejsce Księgi Izajasza!
+Czy widzimy coś wspólnego na trzeciej parze? Zajrzyjmy jeszcze do Biblii Tysiąclecia i~sprawdźmy przypisy do tych dwóch fragmentów. Oba fragmenty cytują na dodatek tę samą część Księgi Izajasza!
 
 * Czy widzimy coś wspólnego w~czwartej parze? Podkreślmy to
 
@@ -306,7 +306,7 @@ Czy widzimy coś wspólnego na trzeciej parze? Zajrzyjmy jeszcze do Biblii Tysi�
 Wniosek - struktura tego prologu to:
    **A - B - C - D - E - D’ - C’ - B’ - A’**
 
-Przy czym C i~C’ są dodatkowo wzmocnione jako cytaty z~Księgi Izajasza z~tego samego miejsca - co wskazuje na absolutnie zamierzone działanie autora.
+Przy czym C i~C’ są dodatkowo wzmocnione jako cytaty z~tej samej części Księgi Izajasza - co wskazuje na absolutnie zamierzone działanie autora.
 
    Głos się rozlega: "Drogę dla Pana przygotujcie na pustyni, wyrównajcie na pustkowiu gościniec naszemu Bogu!"
 

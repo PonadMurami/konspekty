@@ -196,7 +196,7 @@ Przeczytajmy:
    |
    | Cierpliwie kusząc z~oddali tych, którzy chcieliby przebrnąć
    | Odwieczną w~swej własnej skali i~rozciągłości odległość
-   | Horyzont tkliwe wzruszenie w~bezbronnej oka źrenicy
+   | Horyzont tkwi niewzruszenie w~bezbronnej oka źrenicy
    | Pozostawiając nadzieję zbyt wielką na jedno życie
    |
    | Dalej niż sięga myśl wiodą w~przód ślady stóp

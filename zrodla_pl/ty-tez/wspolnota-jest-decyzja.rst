@@ -16,7 +16,7 @@ Dla animatora
 Modlitwa
 ========
 
-Jesteśmy po konferencji (Binia - najlepsze pozdrowienia :P) o~odwadze do decyzji oraz odpowiedzialności, o~niemarnowaniu czasu. Warto iść za ciosem i~pomodlić się o~to, abyśmy umieli z~tych trzech dni wyciągnąć dobre rzeczy, niezależnie czy zechcieliśmy się bardziej zaangażować w~jakąś wspólnotę, czy nie.
+Jesteśmy po konferencji o~odwadze do decyzji oraz odpowiedzialności, o~niemarnowaniu czasu. Warto iść za ciosem i~pomodlić się o~to, abyśmy umieli z~tych trzech dni wyciągnąć dobre rzeczy, niezależnie czy zechcieliśmy się bardziej zaangażować w~jakąś wspólnotę, czy nie.
 
 Wprowadzenie do spotkania
 =========================
@@ -114,7 +114,7 @@ Wspólnota nie spada z~nieba. Wspólnotę się buduje, a~do tego potrzeba naszyc
 Decyzja o~działaniu
 ===================
 
-Przeczytajmy modlitwę św. Franciszka:
+Przeczytajmy modlitwę przypisywaną św. Franciszkowi:
 
    | O~Panie, uczyń z~nas narzędzia Twojego pokoju,
    |
@@ -138,11 +138,11 @@ Przeczytajmy modlitwę św. Franciszka:
 
 * Czy trzecie pragnienie z~trzeciej części tej modlitwy jest nam bliskie? Czemu?
 
-* O~czym świadczy, że św. Franciszek się o~to modlił?
+* O~czym świadczy, że ktoś się o~to modlił?
 
 * Czy sami raczej szukamy, czy potrafimy działać?
 
-Św. Franciszek urodził się w~1181/1182 roku. Wciąż więcej wiemy, niż potrafimy wcielić w~życie. Można na to popatrzeć na co najmniej dwa sposoby. Pierwszy sposób to frustracja - od ponad 800 lat się nic nie zmieniło! Drugi sposób to nadzieja - jest wciąż tyle do zrobienia, wciąż tyle rzeczy czeka na ludzi, którzy się ich podejmą.
+Wciąż więcej wiemy, niż potrafimy wcielić w~życie. Można na to popatrzeć na co najmniej dwa sposoby. Pierwszy sposób to frustracja - tyle osób modliło się tymi słowami, a~wciąż tak niewiele się zmieniło! Drugi sposób to nadzieja - jest wciąż tyle do zrobienia, wciąż tyle rzeczy czeka na ludzi, którzy się ich podejmą.
 
 * Które podejście jest mi bliskie? Czy to, co widzę wokół siebie, motywuje mnie do działania, czy zniechęca?
 

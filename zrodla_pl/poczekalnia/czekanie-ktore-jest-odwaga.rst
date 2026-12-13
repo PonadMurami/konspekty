@@ -11,7 +11,7 @@ Rewizja naszych wątpliwości - analiza ich struktury. Pokazanie, że odważne (
 Wprowadzenie dla animatora
 ==========================
 
-Spotkanie ma charakter silnie dzieleniowy. Należy bardzo świadomie kontrolować czas spotkania - **ważniejsze jest, aby ludzie się realnie podzielili swoim życiem niż realizacja nawet ½ tego konspektu**. Konspekt jest obszerny - posiada 39 pytań dzieleniowych (!), wybierz z~nich to, co dla Twojej grupy będzie największą wartością - nie próbuj zadawać ich wszystkich. Może się okazać, że część tych treści zostanie poruszona na konferencjach/świadectwach wcześniej - nie umiemy przewidzieć, jak zawieje Duch Święty - ten konspekt jest buforem, który umożliwia dostosowanie linii programowej.
+Spotkanie ma charakter silnie dzieleniowy. Należy bardzo świadomie kontrolować czas spotkania - **ważniejsze jest, aby ludzie się realnie podzielili swoim życiem niż realizacja nawet ½ tego konspektu**. Konspekt jest obszerny - posiada ponad 40 pytań dzieleniowych (!), wybierz z~nich to, co dla Twojej grupy będzie największą wartością - nie próbuj zadawać ich wszystkich. Może się okazać, że część tych treści zostanie poruszona na konferencjach/świadectwach wcześniej - nie umiemy przewidzieć, jak zawieje Duch Święty - ten konspekt jest buforem, który umożliwia dostosowanie linii programowej.
 
 Modlitwa początkowa
 ===================
@@ -239,7 +239,7 @@ Jezus “nie przejmuje się” tym, że uczniowie będą czekali. Jednak co się
 
 * Jak Ty reagujesz, gdy po podjęciu decyzji sprawy nie toczą się według Twoich założeń?
 
-Apostołowie odważnie zdecydowali (wybrane = wartościowe) i~dodatkowo, mimo trudu oraz niespodziewanego przebiegu sytuacji (wyrzucali już złe duchy wcześniej!), potrafili czekać! Nie uciekli, nie próbowali zataić “niepowodzenia”, nie próbowali kombinować słowami typu: “tak naprawdę to się udało, ale zadziała dopiero jak Jezus przyjdzie”. Mimo że być może dotknęło ich to, że nie byli wybrani, aby iść z~Jezusem na górę, to nie zablokowało ich to przed działaniem. Czekali z~wiarą i~doczekali się dobrego zakończenia (wyczekane = wartościowe). Przyjęli do wiadomości, że to jeszcze nie ich czas, że jeszcze czegoś nie wiedzą - Jezus daje im bardzo precyzyjne wskazówki na przyszłość: “Ten zaś rodzaj złych duchów wyrzuca się tylko modlitwą i~postem”. Zmienia zatem ich stan wiedzy, etap duchowy, na którym się znajdują.
+Apostołowie odważnie zdecydowali (wybrane = wartościowe) i~dodatkowo, mimo trudu oraz niespodziewanego przebiegu sytuacji (wyrzucali już złe duchy wcześniej!), potrafili czekać! Nie uciekli, nie próbowali zataić “niepowodzenia”, nie próbowali kombinować słowami typu: “tak naprawdę to się udało, ale zadziała dopiero jak Jezus przyjdzie”. Mimo że być może dotknęło ich to, że nie byli wybrani, aby iść z~Jezusem na górę, to nie zablokowało ich to przed działaniem. Choć Jezus zganił ich za małą wiarę, wytrwali przy Nim i~doczekali się dobrego zakończenia (wyczekane = wartościowe). Przyjęli do wiadomości, że to jeszcze nie ich czas, że jeszcze czegoś nie wiedzą - Jezus daje im bardzo precyzyjne wskazówki na przyszłość: “Ten zaś rodzaj złych duchów wyrzuca się tylko modlitwą i~postem”. Zmienia zatem ich stan wiedzy, etap duchowy, na którym się znajdują.
 
 .. centered:: Zmienili się i~oni i~sytuacja w~jakiej byli
 

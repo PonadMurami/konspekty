@@ -12,9 +12,7 @@ Ukazanie następujących decyzji:
 
 * materialne
 * moralne
-* duchowe (dlaczego pojechaliście na te rekolekcje?)
 * taktyczne (dlaczego wybraliście to miejsce, na którym teraz siedzicie?)
-* sentymentalne
 
 Wszystkie te rodzaje decyzji można podzielić jeszcze na osobiste i~wspólnotowe.
 

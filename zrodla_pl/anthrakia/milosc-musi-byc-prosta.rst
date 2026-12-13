@@ -31,7 +31,7 @@ Jezus mógł wybrać dowolny obraz wspólnoty idealnej, który pozostawiłby nam
 
 W~naszych notatnikach mamy listę 75 wartości. Wykonamy teraz pracę indywidualną. Ważne jest, aby zadanie realizować według następujących trzech kroków:
 
-1. Z~powyższej listy wykreśl 30 wartości, które są dla Ciebie najmniej ważne
+1. Z~poniższej listy wykreśl 30 wartości, które są dla Ciebie najmniej ważne
 2. Z~pozostałych 45, wykreśl kolejne 20, które są mniej ważne od pozostałych
 3. W~tabeli pozostało 25 wartości, wykreśl 19 z~nich, tak żeby pozostało 6 najważniejszych dla Ciebie
 
@@ -97,7 +97,7 @@ Prostota to nie tylko kategoria estetyczna czy preferencja. Im bardziej skomplik
 - W~jakim doświadczeniu wiary wydaje mi się, że najłatwiej będzie mi znaleźć “wspólny język” z~osobą obok mnie?
 - Co według mojego subiektywnego patrzenia w~wierze współdzielimy między sobą w~Ponad Murami?
 
-Wyrazem szukania w~wierze tego, co współdzielimy jest Credo. Dlatego dzisiaj w~ramach Namiotu Spotkania będziemy medytować ten tekst.
+Wyrazem szukania w~wierze tego, co współdzielimy jest Credo. Dlatego jutro w~ramach Namiotu Spotkania będziemy medytować ten tekst.
 
 Zastosowanie
 ============

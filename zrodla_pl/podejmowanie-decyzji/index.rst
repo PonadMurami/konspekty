@@ -19,3 +19,4 @@ Opis rekolekcji:
 .. toctree::
    jakie-decyzje-podejmujemy.rst
    etapy-podejmowania-decyzji-czym-sie-kieruje.rst
+   konsekwencje-wyborow.rst

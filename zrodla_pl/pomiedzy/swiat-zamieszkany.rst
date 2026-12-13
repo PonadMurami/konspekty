@@ -91,11 +91,11 @@ Bardzo często mamy potrzebę, żeby to, co nienazwane, jakoś określić, zdefi
 
     -- 1 Krl 19,7-8
 
-**Apostołowie (Mt 4,18-22)**
+**Apostołowie (Mt 4,18-20)**
 
     „Gdy [Jezus] przechodził obok Jeziora Galilejskiego, ujrzał dwóch braci: Szymona, zwanego Piotrem, i~brata jego, Andrzeja, jak zarzucali sieć w~jezioro; byli bowiem rybakami. I~rzekł do nich: «Pójdźcie za Mną, a~uczynię was rybakami ludzi». Oni natychmiast zostawili sieci i~poszli za Nim”.
 
-    -- Mt 4,18-22
+    -- Mt 4,18-20
 
 Zastanówmy się wspólnie:
 

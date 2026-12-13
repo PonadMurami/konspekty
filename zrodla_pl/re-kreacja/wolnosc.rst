@@ -117,7 +117,7 @@ Poddanie pod dyskusję stwierdzenia: "wolność od... (brak zasad) vs. wolność
 
 * Co przez to rozumiecie?
 
-   * Wolność do wyboru szkoły, wolność do wyboru towarzystwa, wolność do wyboru żony (można humorystycznie zagaić do wyznawców Kościoła Zjednoczeniowego Moona, gdzie wybór dokonywany jest samoistnie na stadionie. Mąż pierwszy raz widzi na oczy żonę właśnie w~tym miejscu.)
+   * Wolność do wyboru szkoły, wolność do wyboru towarzystwa, wolność do wyboru żony (można humorystycznie zagaić do wyznawców Kościoła Zjednoczeniowego Moona, gdzie pary dobierał sam Moon, a~na stadionie odbywał się tylko masowy ślub. Mąż nieraz pierwszy raz widział żonę dopiero tuż przed nim.)
 
    * Wolność od szkoły, wolność od nakazów mamy, wolność od chodzenia do kościoła (często chodzenie do kościoła jest nakazem rodziców- trzeba spojrzeć w~tym świetle!),
 

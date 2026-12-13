@@ -104,7 +104,7 @@ Zastosowaniem z~tego spotkania może być np. stworzenie i~wprowadzenie w~życie
 Oto bowiem królestwo Boże pośród was jest
 =========================================
 
-Podsumowując spotkanie, trzeba zauważyć, że skoro już teraz budujemy to Nowe Królestwo, to zmieniamy świat wokół nas. Jesteśmy w~pełni świadomi zła tego świata (konflikty, wojny itd.), ale i~tak idziemy w~ten świat i~chcemy czynić go coraz lepszym. Niech ta myśl będzie obecna w~modlitwie na koniec spotkania. Można też wykorzystać tu modlitwę franciszkańską, w~której motyw zmieniania świata jest bardzo mocny.
+Podsumowując spotkanie, trzeba zauważyć, że skoro już teraz budujemy to Nowe Królestwo, to zmieniamy świat wokół nas. Jesteśmy w~pełni świadomi zła tego świata (konflikty, wojny itd.), ale i~tak idziemy w~ten świat i~chcemy czynić go coraz lepszym. Niech ta myśl będzie obecna w~modlitwie na koniec spotkania. Można też wykorzystać tu modlitwę przypisywaną św. Franciszkowi, w~której motyw zmieniania świata jest bardzo mocny.
 
     | O~Panie, uczyń z~nas narzędzia Twego pokoju;
     | abyśmy siali miłość, tam gdzie panuje nienawiść;

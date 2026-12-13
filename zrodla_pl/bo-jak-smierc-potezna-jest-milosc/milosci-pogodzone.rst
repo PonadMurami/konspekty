@@ -6,7 +6,7 @@ Spotkanie 2. - Miłości "pogodzone"
 Cel Spotkania
 =============
 
-1. Ukazanie Bożej miłości jako agape i~erosa równocześnie. Pokazanie, że chrześcijaństwo wcale nie wymaga od człowieka poświęcania ciała, że wyklucza ludzką cielesność z~porządku miłości.
+1. Ukazanie Bożej miłości jako agape i~erosa równocześnie. Pokazanie, że chrześcijaństwo wcale nie wymaga od człowieka poświęcania ciała ani nie wyklucza ludzkiej cielesności z~porządku miłości.
 
 2. "Mój miły jest mój, a~ja jestem jego" - miłość opisana w~Pnp jako całkowite i~dobrowolne oddanie się drugiej osobie, jako pełnia spotkania dwóch osób.
 
@@ -25,7 +25,7 @@ Modlitwa do Ducha Św. o~dar zrozumienia jego słowa, o~dar rozumu. I~inne inten
 Analiza tekstu
 ==============
 
-Pierwsza część spotkania wygląda podobnie jak wczoraj. Czytamy rozdz. od 6 do 8 i~staramy się wyobrażać sobie po kolei poszczególne sceny. Warto zwrócić uwagę na scenę znalezienia po szukaniu na końcu rozdz. 5 i~przeanalizować słowa, które zakochani do siebie wypowiadają. Zwłaszcza oblubieniec, który nie gani swej wybranej za to, że nie otworzyła mu poprzedniego dnia. Znajduje ją pobitą, brudną, bez ubrania (bo szukała swego umiłowanego nocą – patrz Pnp 5,7). Drugim elementem, któremu warto poświęcić więcej uwagi jest sam akt zaślubin (pieśń szósta – Pnp od 8,5), w~którym małżonkowie wychwalają miłość. Miłość, która ich całkowicie pochłonęła. (Warto np. podkreślić, że słów "Połóż mię jak pieczęć na twoim sercu, jak pieczęć na twoim ramieniu" nie napisał wcale Rubik, mam nadzieję, że to nie będzie zaskoczenie dla nikogo).
+Pierwsza część spotkania wygląda podobnie jak wczoraj. Czytamy rozdz. od 6 do 8 i~staramy się wyobrażać sobie po kolei poszczególne sceny. Warto zwrócić uwagę na scenę znalezienia po szukaniu na końcu rozdz. 5 i~przeanalizować słowa, które zakochani do siebie wypowiadają. Zwłaszcza oblubieniec, który nie gani swej wybranej za to, że nie otworzyła mu poprzedniego dnia. Znajduje ją pobitą, z~zerwanym płaszczem (bo szukała swego umiłowanego nocą – patrz Pnp 5,7). Drugim elementem, któremu warto poświęcić więcej uwagi jest sam akt zaślubin (pieśń szósta – Pnp od 8,5), w~którym małżonkowie wychwalają miłość. Miłość, która ich całkowicie pochłonęła. (Warto np. podkreślić, że słów "Połóż mię jak pieczęć na twoim sercu, jak pieczęć na twoim ramieniu" nie napisał wcale Rubik, mam nadzieję, że to nie będzie zaskoczenie dla nikogo).
 
 Cechy miłości
 =============
@@ -38,7 +38,7 @@ Następnie spróbujmy wraz z~uczestnikami wypisać na podstawie całego tekstu c
 
 * Jeśli nie, to dlaczego? Co jeszcze obejmuje?
 
-Wychodząc od tych pytań, spróbujmy razem z~uczestnikami określić, czy miłość Pnp dzieli człowieka na części, które mogą kochać i~warte są kochania, czy też traktuje człowieka, osobę całościowo. Wnioskiem niech będą słowa Jana Pawła II z~homilii na temat Pnp:
+Wychodząc od tych pytań, spróbujmy razem z~uczestnikami określić, czy miłość Pnp dzieli człowieka na części, które mogą kochać i~warte są kochania, czy też traktuje człowieka, osobę całościowo. Wnioskiem niech będą słowa Jana Pawła II z~katechez środowych na temat Pnp (1984):
 
    Dążenie miłości jest poszukiwanie doskonałości życia, która objęłaby syntetycznie całe piękno człowieka, piękno duszy i~ciała.
 
@@ -76,7 +76,7 @@ Można jeszcze powiedzieć, że Pnp jest też księgą niezwykłą w~tradycji ż
 
    -- Rdz 2,22-24
 
-Zachwyt Adama nad kobietą jest tym samym zachwytem, który wypowiada oblubieniec w~Pnp. W~Rdz, na dodatek, to nie kobieta idzie zamieszkać z~mężem, ale mężczyzna udaje się do domu kobiety. W~pierwszych kulturach to kobiety właśnie pełniły dominujące role w~życiu społecznym i~intrygowały mężczyzn, pociągały, były dla nich tajemnicą. W~Pnp widzimy
+Zachwyt Adama nad kobietą jest tym samym zachwytem, który wypowiada oblubieniec w~Pnp. W~Rdz, na dodatek, to nie kobieta idzie zamieszkać z~mężem, ale mężczyzna udaje się do domu kobiety. W~wielu dawnych kulturach to właśnie kobiety intrygowały mężczyzn, pociągały, były dla nich tajemnicą. W~Pnp widzimy
 już zmianę tradycji, jeśli chodzi o~miejsce mieszkania po ślubie, ale to kobieta nadal jest traktowana jako ukoronowanie stworzenia.
 
 Modlitwa końcowa

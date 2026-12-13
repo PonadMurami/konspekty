@@ -393,7 +393,7 @@ Realizacja Bożego planu zbawienia na ziemi; podmiot wykonawczy: Bóg. Ludzkie d
 
 **4. "chleba naszego powszedniego daj nam dzisiaj"**
 
-*Artos epiousios* gr. - chleb niezbędny do istnienia, powszedni = "należący do Dnia Pańskiego", chleb uczty Niebieskiej; dosłownie *epiousios* - nad-zwyczajny. Chleb w~tradycji biblijnej przywołuje wszelki dar zbawczy Boga: chleb słowa, chleb Eucharystyczny, chleb powszedni.
+*Artos epiousios* gr. - chleb niezbędny do istnienia, powszedni = "należący do Dnia Pańskiego", chleb uczty Niebieskiej; dosłownie *epi-ousios* - "nad-substancjalny" (KKK 2837). Chleb w~tradycji biblijnej przywołuje wszelki dar zbawczy Boga: chleb słowa, chleb Eucharystyczny, chleb powszedni.
 
 **2837** Ojciec niebieski zachęca nas, abyśmy jako dzieci nieba prosili o~Chleb z~nieba.
 

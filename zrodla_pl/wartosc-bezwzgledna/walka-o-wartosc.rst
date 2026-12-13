@@ -47,7 +47,7 @@ Moje wartości
 
 Na rekolekcjach nie chcemy tylko mówić o~wartościach, nie chcemy ich analizować, rozkładać na części i~im się przyglądać. Chcemy odnosić to wszystko do siebie. Tę naszą naturę dobrze rozumie Kościół, dlatego dajmy się poprowadzić słowom papieża.
 
-   Każdy z~Was, młodzi Przyjaciele, znajduje też w~życiu jakieś swoje Westerplatte, jakiś wymiar zadań, które trzeba podjąć i~wypełnić, jakąś słuszną sprawę, o~którą nie można nie walczyć, jakiś obowiązek, powinność, od której nie można się uchylić, nie można zdezerterować. Wreszcie, jakiś porządek prawd i~wartości, które trzeba utrzymać i~obronić, tak jak to Westerplatte. Utrzymać i~obronić, w~sobie i~wokół siebie, obronić dla siebie i~dla innych.
+   Każdy z~Was, młodzi Przyjaciele, znajduje też w~życiu jakieś swoje „Westerplatte”. Jakiś wymiar zadań, które trzeba podjąć i~wypełnić. Jakąś słuszną sprawę, o~którą nie można nie walczyć. Jakiś obowiązek, powinność, od której nie można się uchylić. Nie można „zdezerterować”. Wreszcie - jakiś porządek prawd i~wartości, które trzeba „utrzymać” i~„obronić”, tak jak to Westerplatte, w~sobie i~wokół siebie. Tak, obronić - dla siebie i~dla innych.
 
    -- Jan Paweł II, Gdańsk, 12 czerwca 1987.
 

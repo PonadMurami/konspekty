@@ -47,11 +47,11 @@ Rozłożenie na stole kartek z~przykładami tego, o~czym można powiedzieć w~kw
 +------------------+------------------------+----------------+
 | WHATSAPP         | YOUTUBE                | INSTAGRAM      |
 +------------------+------------------------+----------------+
-| FACEBOOK         | FACEBOOK               | GOTOWANIE      |
+| FACEBOOK         | TIKTOK                 | GOTOWANIE      |
 +------------------+------------------------+----------------+
 | SNOWBOARD        | INFORMATYKA            | KWIATY         |
 +------------------+------------------------+----------------+
-| PISMO ŚWIĘTE     | LITURGIA               | LITURGIA       |
+| PISMO ŚWIĘTE     | LITURGIA               | MODLITWA       |
 +------------------+------------------------+----------------+
 | SILENTIUM SACRUM | REKOLEKCJE             | KRĘGLE         |
 +------------------+------------------------+----------------+
@@ -137,7 +137,7 @@ Trwanie w~ciszy rodzi pragnienie Słowa. Jest to postawa słuchaczy Jezusa w~syn
 Podsumowanie
 ============
 
-Jezus na krzyżu cierpiał, ogromnie cierpiał (czasem mam wrażenie, że to słowo jest mocno oklepane, że to dla nas takie oczywiste). Jego Męka trwała (na samym krzyżu) 3 godziny. Odkrycie człowieczeństwa Jezusa pomaga zobaczyć, że bycie Bogiem wcale jej nie ułatwiło. Odczuwał każdą ranę dokładnie tak, jak odczułby ją każdy z~nas. Wielu pewnie zemdlałoby jeszcze w~drodze na Golgotę. Skoro Jezus tak samo odczuwał wszystkie pragnienia i~potrzeby, tak samo też odczuwał ból. Tak samo… a~może mocniej? Jako Bóg zrobił to świadomie, w~pełni zgadzając się z~wolą Ojca; wiedział, że w~każdej ranie jest grzech, nasz grzech. 180 minut męki, w~tym tylko ok. 1 minuty wypowiadania słów. Jakże ważne muszą być te słowa, które Jezus nam zostawił. (Nawiązujemy tutaj do myśli z~konferencji wprowadzającej). One są ważne; bo tak jak świadomie szedł na krzyż, tak samo wiedział, co chce nam przekazać; wiedział, z~czym chce nas zostawić i~to właśnie chcemy odkryć w~czasie, który przed nami. Jednak tak jak Jezus w~czasie krzyża zdecydowanie więcej milczał, tak samo my musimy zamilknąć; musimy wejść w~ciszę, która jest niezbędna, aby usłyszeć, co mówi do mnie Krzyż, bo, jak mówi Benedykt XVI:
+Jezus na krzyżu cierpiał, ogromnie cierpiał (czasem mam wrażenie, że to słowo jest mocno oklepane, że to dla nas takie oczywiste). Jego Męka trwała (na samym krzyżu) według tradycji ok. 3 godzin. Odkrycie człowieczeństwa Jezusa pomaga zobaczyć, że bycie Bogiem wcale jej nie ułatwiło. Odczuwał każdą ranę dokładnie tak, jak odczułby ją każdy z~nas. Wielu pewnie zemdlałoby jeszcze w~drodze na Golgotę. Skoro Jezus tak samo odczuwał wszystkie pragnienia i~potrzeby, tak samo też odczuwał ból. Tak samo… a~może mocniej? Jako Bóg zrobił to świadomie, w~pełni zgadzając się z~wolą Ojca; wiedział, że w~każdej ranie jest grzech, nasz grzech. 180 minut męki, w~tym tylko ok. 1 minuty wypowiadania słów. Jakże ważne muszą być te słowa, które Jezus nam zostawił. (Nawiązujemy tutaj do myśli z~konferencji wprowadzającej). One są ważne; bo tak jak świadomie szedł na krzyż, tak samo wiedział, co chce nam przekazać; wiedział, z~czym chce nas zostawić i~to właśnie chcemy odkryć w~czasie, który przed nami. Jednak tak jak Jezus w~czasie krzyża zdecydowanie więcej milczał, tak samo my musimy zamilknąć; musimy wejść w~ciszę, która jest niezbędna, aby usłyszeć, co mówi do mnie Krzyż, bo, jak mówi Benedykt XVI:
 
     Mamy raczej poczucie, że w~nadmiarze słów zabrakło tego, co najbardziej istotne: wejścia w~milczenie Jezusa, z~którego rodzą się Jego słowa. Jeśli nie zdołamy wejść w~Jego milczenie, to słów też będziemy słuchać tylko powierzchownie i~nie zrozumiemy ich naprawdę.
 

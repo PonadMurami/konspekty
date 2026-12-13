@@ -37,7 +37,7 @@ Cała rozmowa rozpoczyna się od wody, czyli od potrzeby zaspokojenia pragnienia
 
     Gdyż ten sam Bóg, który oświadcza, że nie musi nam wcale mówić, czy jest głodny, nie wahał się żebrać u~Samarytanki o~trochę wody. Był spragniony... Lecz mówiąc “Daj mi pić”, Stworzyciel domagał się właśnie miłości od swego biednego stworzenia. Był spragniony miłości... Ach! Czuję to bardziej niż kiedykolwiek: Jezusowi chce się pić
 
-    -- św. Matka Teresa z~Kalkuty
+    -- św. Teresa od Dzieciątka Jezus
 
 Chrystus pokazuje człowiekowi swoje pragnienia. Tak jak do Samarytanki, podchodzi do każdego z~nas i~mówi, czego pragnie. W~ten sposób prowokuje w~nas ważne pytania o~to, czego my sami pragniemy.
 

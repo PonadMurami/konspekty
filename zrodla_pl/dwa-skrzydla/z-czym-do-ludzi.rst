@@ -72,7 +72,7 @@ Jeśli widzisz potrzebę podkreślenia tego zagadnienia (bo np. nie wybrzmiało,
 W ramach wstępu, dla pobudzenia wyobraźni, można też przywołać postać V. Frankla i~jego pomysł na Statuę Odpowiedzialności:
 
     Viktor Frankl - psychoterapeuta, który podczas drugiej wojny światowej, przebywając jako więzień w~obozie koncentracyjnym, wnikliwie obserwował, jak zachowuje się ludzka wolność w~sytuacjach skrajnych - podkreślał, że istotą ludzkiej egzystencji jest branie odpowiedzialności, podejmowanie decyzji, bo zdawanie się na przypadek jest zagrożeniem dla kluczowej wartości w~istnieniu człowieka – wolności.
-    Frankl zaapelował nawet do włodarzy Stanów Zjednoczonych, gdzie cieszył się dużym szacunkiem opinii publicznej, o~wzniesienie na zachodnim wybrzeżu kraju Statuy Odpowiedzialności będącej uzupełnieniem Statuy Wolności na wschodnim skrawku kontynentu. "Wolność to tylko połowa prawdy" - pisał.
+    Frankl zaproponował nawet w~książce „Człowiek w~poszukiwaniu sensu”, by w~Stanach Zjednoczonych, gdzie cieszył się dużym szacunkiem opinii publicznej, wznieść na zachodnim wybrzeżu kraju Statuę Odpowiedzialności będącą uzupełnieniem Statuy Wolności na wschodnim skrawku kontynentu. "Wolność to tylko połowa prawdy" - pisał.
 
 
 Wybór wiary, jeśli jest odpowiedzialną i~świadomą decyzją, tym bardziej prowadzi nas do tego, żeby aktywnie uczestniczyć w~świecie, będąc rękami i~nogami Kościoła w~jego misji niesienia światu Dobrej Nowiny.

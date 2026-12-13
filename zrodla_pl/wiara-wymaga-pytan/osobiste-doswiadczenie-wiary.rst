@@ -102,6 +102,8 @@ Wątpliwości to "prezent"! Bóg, dając wątpliwości, zapewne ma w~tym swój c
 
     Musimy naszą wiarę stale podawać w~wątpliwość, pytać, czy zawierzamy ją Bogu prawdziwemu, czy też bożkom, które sobie wytwarzamy.
 
+    -- Tomáš Halík
+
 **"Stale"**! To normalny, codzienny element wiary. Uciekać przed nim oznacza ucieczkę przed dojrzałą wiarą (często pod pretekstem szukania "prawdziwej" wiary...).
 
 .. centered:: NIE ISTNIEJE wiara bez wąpliwości.

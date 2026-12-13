@@ -63,7 +63,7 @@ Człowiek letni to człowiek próbujący ukryć swoje wątpliwości i~pytania. K
 O wartości poszukiwania
 =======================
 
-Nasze poszukiwania wzbudzają wiele różnych emocji – mówiliśmy o~tym wczoraj. Często jest to zniecierpliwienie, zaniepokojenie, może nawet złość, czasami radość. Nie są one przypisane do tego, czy szukamy czegoś materialnego, czy duchowego. Można się cieszyć, biorąc udział w~poszukiwaniu skarbu w~grze terenowej, można się cieszyć z~rozgryzania Pisma Świętego. Można także się denerwować skrajnie nie potrafiąc znaleźć ważnego dokumentu w~mieszkaniu lub kompletnie nie umiejąc odpowiedzieć sobie na pytanie o~własne powołanie.
+Nasze poszukiwania wzbudzają wiele różnych emocji. Często jest to zniecierpliwienie, zaniepokojenie, może nawet złość, czasami radość. Nie są one przypisane do tego, czy szukamy czegoś materialnego, czy duchowego. Można się cieszyć, biorąc udział w~poszukiwaniu skarbu w~grze terenowej, można się cieszyć z~rozgryzania Pisma Świętego. Można także się denerwować skrajnie nie potrafiąc znaleźć ważnego dokumentu w~mieszkaniu lub kompletnie nie umiejąc odpowiedzieć sobie na pytanie o~własne powołanie.
 
 *Należy wyraźnie rozróżnić radość z~szukania i~znalezienia! To zupełnie różne rzeczy.*
 

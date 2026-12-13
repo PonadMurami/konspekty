@@ -102,7 +102,7 @@ Waga imienia:
 Bóg jest również tym, który zna mnie najlepiej i~który (uwaga!) ma dla mnie imię - wyjątkowe, przeznaczone tylko dla mnie.
 
 Warto tu przypomnieć o:
-1. wadze imion nadawanych przez Pana Boga różnym ludziom np. Piotr=Skała, Abraham=ojciec mnóstwa, zmiana imienia Szaweł-> Paweł; każde coś oznacza i~określa jakoś daną osobę, jej misję czy zadanie.
+1. wadze imion nadawanych przez Pana Boga różnym ludziom np. Piotr=Skała, Abraham=ojciec mnóstwa, zmiana imienia Jakub -> Izrael (Rdz 32,29); każde coś oznacza i~określa jakoś daną osobę, jej misję czy zadanie.
 2. o~tym, jak Pan Bóg zwracał się do ludzi w~ST tzn. bezpośrednio, PO IMIENIU, np. "Samuelu, Samuelu...", "Mojżeszu...". Świadczy to o~realnej, bezpośredniej więzi pomiędzy Bogiem a~tymi ludźmi.
 
 Pogłębienie- znaczenie naszych imion- pytania:

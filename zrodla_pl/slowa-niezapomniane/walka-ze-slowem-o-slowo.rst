@@ -23,7 +23,7 @@ O odwagę, o~wprowadzanie tego, co usłyszeliśmy, w~życie, o~umiejętność ś
 Wprowadzenie do spotkania
 =========================
 
-Przed chwilą pisaliśmy na wyczerpanych kartkach. Każdy pisał jeden fragment. I~potem z~naszego tworzenia powstała księga. I~to księga zawierająca Słowa Boga.
+Przed chwilą pisaliśmy na czerpanych kartkach. Każdy pisał jeden fragment. I~potem z~naszego tworzenia powstała księga. I~to księga zawierająca Słowa Boga.
 
 * Czy widziałem już kiedyś takie Pismo Święte?
 

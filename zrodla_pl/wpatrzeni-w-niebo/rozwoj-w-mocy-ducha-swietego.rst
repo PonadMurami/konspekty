@@ -105,7 +105,7 @@ Zapytajmy:
 
 * Jaki krok do przodu wykonują dzięki temu apostołowie w~swojej wierze?
 
-To nie krok do przodu - to przełom! **Apostołowie nie wykonują “kroku do przodu”, oni dają się porwać mocy Ducha Świętego**. Nie mają wątpliwości, że to nie dzieje się ich mocą (oni w~Wieczerniku chowali się, nie wiedząc, co ze sobą począć) - teraz dzięki zrealizowanej obietnicy Jezusa wszystko się zmienia w~jeden wieczór.
+To nie krok do przodu - to przełom! **Apostołowie nie wykonują “kroku do przodu”, oni dają się porwać mocy Ducha Świętego**. Nie mają wątpliwości, że to nie dzieje się ich mocą (oni w~Wieczerniku chowali się, nie wiedząc, co ze sobą począć) - teraz dzięki zrealizowanej obietnicy Jezusa wszystko się zmienia w~jeden dzień.
 
 * Kiedy Duch Święty jest Ci najbliższy? Co jest Twoim wieczernikiem?
 

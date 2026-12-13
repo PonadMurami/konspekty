@@ -145,11 +145,11 @@ Warto zrobić tu jakąś burzę mózgów, mapę myśli i~spisać to wszystko, co
 2. "Nigdy nie nauczę się grać na gitarze." => "Jeśli będę systematycznie ćwiczyć, wkrótce nauczę się grać na gitarze."
 3. "Nie jestem interesującą osobą, więc lepiej nie będę się odzywał." => "Jestem jedyną i~niepowtarzalną osobą, jeśli odważę się częściej odzywać przy innych ludziach, będę mógł ukazać swoje interesujące wnętrze."
 
-Niemożliwe jest wznoszenie się ponad mury bez Jezusa - tylko On jest w~stanie każdą naszą słabość nie tylko pokonać, ale przemienić w~coś dobrego. To On dziś staje przy mnie i~mówi, że chce zjeść ze mną kolację w~moim domu. Jezus nie chce porywać nas z~tego świata - chce wejść w~nasz świat, w~nim się zatrzymać i~w nim z~nami pozostać. W~doskonały sposób ujęła to św. Matka Teresa z~Kalkuty (tekst ten zamieszczony jest w~notatniku):
+Niemożliwe jest wznoszenie się ponad mury bez Jezusa - tylko On jest w~stanie każdą naszą słabość nie tylko pokonać, ale przemienić w~coś dobrego. To On dziś staje przy mnie i~mówi, że chce zjeść ze mną kolację w~moim domu. Jezus nie chce porywać nas z~tego świata - chce wejść w~nasz świat, w~nim się zatrzymać i~w nim z~nami pozostać. W~doskonały sposób ujął to św. Franciszek Salezy (tekst ten zamieszczony jest w~notatniku):
 
    Ten sam nieskończenie dobry i~miłosierny Bóg, który opiekuje się tobą dzisiaj, będzie się tobą opiekował także jutro i~każdego następnego dnia. Albo odwróci od ciebie cierpienie, albo da ci siłę do jego przetrwania. Dlatego zachowaj spokój i~odrzuć od siebie cały strach, bojaźń i~niepokój, który podpowiada ci twoja wyobraźnia.
 
-   -- św. Matka Teresa z~Kalkuty
+   -- św. Franciszek Salezy
 
 Dostrzec horyzont
 =================
@@ -166,7 +166,7 @@ Spróbujmy na chwilę uruchomić wyobraźnię. Zamknijmy oczy i~spróbujmy przyw
    | W~dowolnie wybranym czasie.
    |
    | Odległość od horyzontu,
-   | Bezwładna z~racji przypuszczeń,
+   | Bezładna z~racji przypuszczeń,
    | Pozwala obserwującym,
    | Nabierać kolejnych złudzeń,
    | I~zmieniać je w~przekonania,
@@ -266,7 +266,7 @@ Skrypt o~samoograniczających przekonaniach - do zapoznania się dla animatora p
 
    Drugim elementem poczucia własnej wartości jest świadomość, że zasługuję. Ludzie, którzy wiedzą, że zasługują na szczęście w~życiu, i~wierzą, że zasługują na nagrody za swoje działanie, nagrody te z~reguły zdobywają. Ludzie, którzy wewnętrznie przekonani są o~swojej małej wartości, nie mają wiary w~siebie i~automatycznie z~góry stawiają się w~pozycji przegranych. Ten aspekt poczucia własnej wartości był w~historii często wykorzystywany do manipulowania ludźmi. Przez wmawianie człowiekowi, jak bardzo jest marnym i~niedoskonałym stworzeniem, rozwija się przekonanie, że nie zasługuje on na nagrody wynikające z~jego pracy. Dlatego oczekuje się od niego, że owoce swojej pracy odda tym, którzy nim manipulują (i którzy tylko na to czekają).
 
-   Ludzie zewnętrznie sterowani, o~których była mowa w~rozdziale 5, dobrowolnie oddają innym prawo oceniania, w~jakim stopniu zasługują na nagrody oferowane przez życie. Odzyskanie tego prawa może nastąpić poprzez podniesienie poczucia własnej wartości. Przeprogramowanie na "zasługuję" nie może być jednak skutecznie wykonane za pomocą zwykłej propagandy, jak to często obserwuje się w~Ameryce. Nauczenie się mówienia "jestem genialny" samo w~sobie nie rozwiązuje problemu, jeśli nie kryją się za tym rzeczywiste umiejętności, czyli "potrafię". Musi wystąpić równowaga między "potrafię" i~"zasługuję".
+   Ludzie zewnętrznie sterowani dobrowolnie oddają innym prawo oceniania, w~jakim stopniu zasługują na nagrody oferowane przez życie. Odzyskanie tego prawa może nastąpić poprzez podniesienie poczucia własnej wartości. Przeprogramowanie na "zasługuję" nie może być jednak skutecznie wykonane za pomocą zwykłej propagandy, jak to często obserwuje się w~Ameryce. Nauczenie się mówienia "jestem genialny" samo w~sobie nie rozwiązuje problemu, jeśli nie kryją się za tym rzeczywiste umiejętności, czyli "potrafię". Musi wystąpić równowaga między "potrafię" i~"zasługuję".
 
    Należy tutaj podkreślić, że wysokie poczucie własnej wartości nie oznacza zarozumialstwa, a~przeciwnie, zarozumiałość oraz kompleksy wyższości są objawami niskiego poczucia własnej wartości i~usiłowaniem kompensowania jego braku. Doktor Nathaniel Branden odkrył, że poczucie własnej wartości nie jest wrodzoną i~niezmienną cechą człowieka. Można je doskonalić i~ćwiczyć, podobnie jak wykonując ćwiczenia fizyczne, rozwija się mięśnie. Tak jak praktycznie nie ma limitu rozwijania swoich zdolności fizycznych, tak proces podnoszenia poczucia własnej wartości nie ma ograniczeń. Każdy z~nas może nieustannie rozwijać poczucie własnej wartości, odkrywając coraz ciekawsze i~piękniejsze aspekty swojego JA. Nie ma osoby, która nie mogłaby skorzystać z~rozwijania "mięśni intelektualnych", wystarczy tylko zrozumieć, na czym to zjawisko polega i~poznać ćwiczenia, które służą rozwojowi tych "mięśni".
 

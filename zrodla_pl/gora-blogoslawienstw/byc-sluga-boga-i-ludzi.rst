@@ -39,7 +39,7 @@ Przeczytajmy:
 
     “Ten prosty fakt zaistnienia powinien nade wszystko przepełnić wszystkich zachwytem i~niezmierną wdzięcznością dla Tego, który w~całkowicie darmowy sposób powołał nas z~niczego, wymawiając nasze imię. **Zrozumienie zatem, że życie jest darem, nie powinno jedynie wzbudzić postawy uznania, lecz powoli powinno sugerować pierwszą wielką odpowiedź na zasadnicze pytanie o~jego sens**: życie człowieka jest arcydziełem stwórczej miłości Boga i~jest samo w~sobie wezwaniem do miłości. **Otrzymany dar ze swojej natury dąży do stania się dobrem dawanym.** Miłość jest pełnym sensem życia. Bóg tak umiłował człowieka, że oddał za niego Swoje życie i~uczynił go zdolnym do życia i~miłowania na sposób boski.”
 
-    -- Kongres Nowych Powołań w~Europie
+    -- Nowe powołania dla nowej Europy (dokument końcowy Kongresu o~powołaniach w~Europie, Rzym 1997)
 
 * Służbie komu/czemu chciałbyś poświęcić obecnie swoje życie? Dlaczego?
 
@@ -49,7 +49,7 @@ Przeczytajmy:
 
     “Jak świętość jest dla wszystkich ochrzczonych w~Chrystusie, tak też **istnieje specyficzne powołanie każdego żyjącego;** jak ta pierwsza jest zaszczepiona we Chrzcie świętym, tak to drugie jest związane z~samym faktem istnienia. Powołanie jest myślą opatrznościową Stwórcy względem każdego stworzenia, jest Jego ideą-projektem, jakby pewnym marzeniem, które jest w~sercu Boga, ponieważ los stworzenia leży Mu na sercu. **Bóg-Ojciec pragnie, by było ono różne i~specyficzne dla każdego żyjącego. Istota ludzka jest w~rzeczywistości «powołana» do życia i, gdy zaczyna żyć, niesie i~odnajduje w~sobie obraz Tego, który ją powołał.**”
 
-    -- Kongres Nowych Powołań w~Europie
+    -- Nowe powołania dla nowej Europy (dokument końcowy Kongresu o~powołaniach w~Europie, Rzym 1997)
 
 .. note:: Nie przeoczmy tego momentu - tutaj dokopujemy się do konkretu. Od tego może zależeć cała wartość tych rekolekcji. To moment swoistej weryfikacji i~“ostatni dzwonek” na to, abyśmy spróbowali pomóc raz jeszcze uczestnikom przeżyć rekolekcje.
 
@@ -112,7 +112,7 @@ Przeczytajmy ostatni fragment:
 
     “**Częścią kultury powołaniowej jest: zdolność snucia marzeń i~wielkich pragnień;** zdumienie, które pozwala docenić piękno i~wybrać je dla samej jego wewnętrznej wartości, ponieważ czyni życie pięknym i~prawdziwym; altruizm, który jest nie tylko solidarnością w~potrzebie, lecz rodzi się z~odkrycia godności kogokolwiek z~sióstr i~braci. Kulturze przyjemności, która ryzykuje straceniem z~pola widzenia i~unicestwieniem poważnych pytań, przeciwstawia się kultura zdolna do znalezienia odwagi i~upodobania w~wielkich pytaniach człowieka, odnoszących się do jego przyszłości.”
 
-    -- Kongres Nowych Powołań w~Europie
+    -- Nowe powołania dla nowej Europy (dokument końcowy Kongresu o~powołaniach w~Europie, Rzym 1997)
 
 * Jakie masz obawy związane z~“byciem dla”?
 

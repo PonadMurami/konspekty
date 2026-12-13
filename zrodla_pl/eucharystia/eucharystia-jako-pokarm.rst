@@ -105,7 +105,7 @@ Nie może być Eucharystia źródłem i~szczytem życia chrześcijanina, jego na
 
     W~Eucharystii, w~odróżnieniu od każdego innego sakramentu, tajemnica [komunii] jest tak doskonała, iż prowadzi do szczytu wszelkich dóbr: to tu znajduje kres wszelkie pragnienie, ponieważ tu otrzymujemy Boga i~Bóg wchodzi w~doskonałe zjednoczenie z~nami.
 
-    -- Jan Paweł II
+    -- Mikołaj Kabasilas (cyt. za: Jan Paweł II, Ecclesia de Eucharistia, 34)
 
 **To właśnie znaczy, że Eucharystia jest szczytem życia chrześcijanina, ponieważ w~niej dokonuje się największe pragnienie chrześcijanina: jednoczy się z~Bogiem.**
 

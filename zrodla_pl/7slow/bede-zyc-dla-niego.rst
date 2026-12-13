@@ -39,9 +39,9 @@ Psalm, mimo iż powstał wiele wieków przed narodzeniem Chrystusa, podaje szcze
 
 Zestawmy to z~fragmentem:
 
-    | Inni jednak mówili: „Poczekaj! Zobaczymy, czy przyjdzie Eliasz, aby Go wybawić”.
+    | „Zaufał Bogu: niechże Go teraz wybawi, jeśli Go miłuje. Przecież powiedział: «Jestem Synem Bożym»”.
 
-    -- Mt 27,49
+    -- Mt 27,43
 
 Zwróćmy także uwagę na:
 
@@ -73,7 +73,7 @@ Trzy postawy
 - Jak zmienia się nastawienie psalmisty na przestrzeni całego psalmu?
 - Jakie części możemy w~tym psalmie wyodrębnić? Czy jest widoczna granica między nimi?
 
-Możemy zaobserwować w~tym psalmie 3 części, a~zarazem 3 rodzaje modlitw - lamentacja (wersety 1-19), błagalna (wersety 20-23) i~dziękczynna/uwielbienia (24-32).
+Możemy zaobserwować w~tym psalmie 3 części, a~zarazem 3 rodzaje modlitw - lamentacja (wersety 2-19), błagalna (wersety 20-22) i~dziękczynna/uwielbienia (23-32).
 
 - W~jakich proporcjach są one opisane? Jakie to może mieć znaczenie?
 - Co odróżnia poszczególne części od siebie? Co jest charakterystyczne dla każdej z~nich?

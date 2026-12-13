@@ -13,7 +13,7 @@ Najważniejszym momentem spotkania jest jego zastosowanie - próba realnego budo
 Modlitwa
 ========
 
-Modlitwa przed spotkaniem co do treści - zostawiamy to rozeznaniu animatora grupy. Poprzednie spotkania rozpoczynaliśmy od zapalenia świecy. Na dzisiejszym spotkaniu nie wprowadzamy tego elementu. Świeca jest znakiem obecności Ducha Świętego pośród nas. Dzisiaj taką rolę będzie pełniło Pismo Święte.
+Modlitwa przed spotkaniem co do treści - zostawiamy to rozeznaniu animatora grupy. Zwykle spotkania rozpoczynamy od zapalenia świecy. Na dzisiejszym spotkaniu nie wprowadzamy tego elementu. Świeca jest znakiem obecności Ducha Świętego pośród nas. Dzisiaj taką rolę będzie pełniło Pismo Święte.
 
 Rozpoczynając modlitwę, przeczytajmy fragment J 17,20-26, a~następnie połóżmy Pismo Święte na środku stołu (podobnie jak zrobilibyśmy ze świecą).
 

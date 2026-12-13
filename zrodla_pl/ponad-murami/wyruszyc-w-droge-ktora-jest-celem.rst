@@ -111,7 +111,7 @@ Jeśli przyjmujemy Jezusa, nasze życie musi się zmienić. Nie możemy żyć, j
 
 * Jakiej zmiany najbardziej się boję? Czy mam odwagę  podjąć wyzwanie?
 
-Jezus daje także obietnice związane z~życiem według Jego nauki, według standardów określonych przez Niego. Spójrzmy:
+Bóg daje także obietnice związane z~życiem według Jego nauki, według standardów określonych przez Niego. Spójrzmy:
 
    | On wschodzi w~ciemnościach jak światło dla prawych,
    | łagodny, miłosierny i~sprawiedliwy.
@@ -145,7 +145,7 @@ Każdy z~Was dostanie ode mnie kredkę/ołówek. Proszę, spróbujcie ją złama
 
 * Czy da się? Dlaczego?
 
-Teraz poproszę jednego silnego ochotnika, aby złamał pęczek kredek. (zakładam, że nie złamie, a~jeśli złamie, to koncentrujemy się na tym, że było dużo trudniej, a~co dopiero z~1,2 mld kredek [liczba katolików na świecie])
+Teraz poproszę jednego silnego ochotnika, aby złamał pęczek kredek. (zakładam, że nie złamie, a~jeśli złamie, to koncentrujemy się na tym, że było dużo trudniej, a~co dopiero z~1,4 mld kredek [liczba katolików na świecie])
 
 * Dlaczego się nie udało?
 
@@ -226,11 +226,14 @@ Podpowiedzi dla animatora:
 **Owczarnia:**
    mamy jednego Pasterza, który troszczy się o~nas, a~gdy się zabłąkamy, przyjmuje nas z~radością z~powrotem. Owce ufają Pasterzowi, bo On wie, gdzie są soczyste pastwiska dla nich. Owce znają swojego Pasterza i~są wierne. Pasterz zna swoje owce i~jest gotów życie za nie ryzykować.
 
+**Krzew Winny:**
+   Chrystus jest prawdziwym krzewem winnym, a~my latoroślami (J 15,1-5). Latorośl nie może przynosić owocu sama z~siebie, jeśli nie trwa w~krzewie - tak i~my bez Niego nic nie możemy uczynić. Przez wszystkie gałązki płynie ten sam sok: we wspólnocie wszyscy czerpiemy z~jednego źródła, a~Ojciec jako Winogrodnik oczyszcza każdą latorośl, aby przynosiła obfitszy owoc.
+
 **Nowe Jeruzalem:**
    miasto, które zgromadzi wszystkich sprawiedliwych świata. Miasto jest miejscem życia, czymś "na stałe". Miasto jest zbudowane wokół czegoś - rynku/katedry, co je zespala. Równocześnie jego "budulcem" są nie pomniki, lecz domy rodzinne - pomniki w~mieście to afirmacja tego, co dzieje się w~domach mieszkańców. Miasto jest otwarte na podróżujących i~przyjmuje ich, pozwalając zachwycić się sobą i~"czytać" swoją historię i~dziedzictwo.
 
 **Ciało Chrystusa:**
-   gdy boli mnie  noga, to cała jestem smutna i~źle się czuję, gdy jeden z~nas cierpi, inni powinni odczuwać. Jeden członek nie wejdzie na Mount Everest - tylko współpraca wszystkich członków ciała do tego doprowadzi.
+   gdy boli mnie  noga, to cały jestem smutny i~źle się czuję, gdy jeden z~nas cierpi, inni powinni odczuwać. Jeden członek nie wejdzie na Mount Everest - tylko współpraca wszystkich członków ciała do tego doprowadzi.
 
 * Co możemy wywnioskować na podstawie tych obrazów?
 
@@ -249,7 +252,7 @@ Analizując takie obrazy nachodzi nas myśl - czy oglądam coś przez szybę, wi
 
 .. note:: Grupa to nie to samo co wspólnota, jednak uważałbym na nadużywanie słowa "wspólnota", bo to słowo niekoniecznie dobrze się kojarzy osobom "z zewnątrz" (wspólnota mieszkaniowa). Dlatego polecamy wyjść naprzeciw uczestnikowi i~użyć świadomie słowa mniej poprawnego znaczeniowo, jednak bliższego jego życiu. Różnicowanie grupy i~wspólnoty nie jest celem tego fragmentu spotkania, choć może się nim stać według rozeznania animatora.
 
-* W~jakich wspólnotach/grupach  uczestniczysz? (klasowej, drużyna sportowa, klan w~grze MORPG itd.)
+* W~jakich wspólnotach/grupach  uczestniczysz? (klasowej, drużyna sportowa, klan w~grze MMORPG itd.)
 
 * Co daje Ci bycie częścią wspólnoty?
 
@@ -311,7 +314,7 @@ Czy trzeba przeczytać 1000 książek? Czy trzeba kupić specjalny strój do mod
 Zastosowanie
 ============
 
-Napisać w~notatniku 3 sprawy, które chciałbym/chciałabym wynieść z~tych rekolekcji (teraz, jeśli jest czas) i~nie zapomnieć o~nich za pół roku. Ustawić sobie w~telefonie budzik/przypomnienie na 1 września 2014 roku z~informacją "zajrzyj do notatnika z~rekolekcji «Ponad Murami» i~sprawdź, co tam napisałeś/aś!".
+Napisać w~notatniku 3 sprawy, które chciałbym/chciałabym wynieść z~tych rekolekcji (teraz, jeśli jest czas) i~nie zapomnieć o~nich za pół roku. Ustawić sobie w~telefonie budzik/przypomnienie za ok. pół roku z~informacją "zajrzyj do notatnika z~rekolekcji «Ponad Murami» i~sprawdź, co tam napisałeś/aś!".
 
 Dodatkowo każdy uczestnik może oczywiście dodać do zastosowania coś swojego indywidualnego i~się tym z~innymi podzielić.
 

@@ -101,7 +101,7 @@ Jezus mówi, że mamy stać się jak dzieci.
 
    Życie można przeżyć tylko na dwa sposoby: albo tak, jakby nic nie było cudem, albo tak, jakby cudem było wszystko.
 
-   -- Albert Einstein
+   -- (przypisywane A. Einsteinowi)
 
    Widzieć góry jako góry i~wodę jako wodę. Nie ma w~tym nic nadzwyczajnego i~dlatego jest to takie nadzwyczajne. Powiedzieć, że coś jest zwyczajne, to bluźnierstwo wobec Absolutu
 

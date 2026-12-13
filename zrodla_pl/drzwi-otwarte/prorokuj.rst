@@ -104,6 +104,12 @@ Przeczytajmy:
 
     -- 1 Tes 5,11-13
 
+oraz:
+
+    Znam twoje czyny. Oto postawiłem jako dar przed tobą drzwi otwarte, których nikt nie może zamknąć, bo ty chociaż moc masz znikomą, zachowałeś moje słowo i~nie zaparłeś się mego imienia.
+
+    -- Ap 3,8
+
 * Co jest we mnie “silne mimo mocy znikomej”?
 * Kto “wspina się po mnie” w~górę?
 

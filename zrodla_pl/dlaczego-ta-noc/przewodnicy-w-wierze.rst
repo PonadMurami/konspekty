@@ -118,7 +118,7 @@ Ewangelia nie jest o~cudach, ale o~relacjach. Dlatego Jezus w~tak ważnym momenc
 
 .. note:: To kluczowy moment spotkania. Jeśli w~to nie wierzymy, to po co mamy aktorów w~Chorzowskim Teatrze Rozrywki, a~nie oglądamy wszystkich transmisji z~Broadway'u? Jeśli w~to nie wierzymy, to po co sami śpiewamy w~kościołach pieśni zamiast używać mp3 itd.
 
-- Czy wierzysz, że Twoja opowieść tu i~teraz będzie lepsza dla zbawienia innych na rekolekcjach niż odtworzenie im z~multimediów “lepszych mówców” (np. Langusty na Palmie, Zielone pastwisko)?
+- Czy wierzysz, że Twoja opowieść tu i~teraz będzie lepsza dla zbawienia innych na rekolekcjach niż odtworzenie im z~multimediów “lepszych mówców” (np. Langusta na palmie, Zielone pastwisko)?
 
 .. centered:: W~chrześcijaństwie “średnia” odpowiedź brata lub siostry obok jest znacznie lepsza niż wybitna odpowiedź niedostępnego profesora - chrześcijaństwo jest o~relacji!
 

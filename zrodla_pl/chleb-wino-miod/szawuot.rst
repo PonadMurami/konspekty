@@ -31,7 +31,7 @@ W trakcie naszych rekolekcji szukamy korzeni chrześcijańskich. Robiliśmy to r
 
 Za chwilę każdy z~nas dostanie swój tekst, z~miejscami do uzupełnienia oraz zakrytym fragmentem. Przed pracą nad nim posłuchamy razem fragmentu muzycznego. Gdy każda grupa skończy swoje zadanie, kładzie kartki na środek z~krótkim omówieniem, jaki fragment dostała i~jakie informacje uzupełniła.
 
-.. note:: Mamy 4 fragmenty muzyczne. Pierwsze trzy to pojedyncze kolejne głosy tego samego utworu “Ubi Caritas” autorstwa Ola Gjeilo. Fragment 4 pokazuje jak one wszystkie brzmią równocześnie. Obrazuje to jakościową zmianę widzenia rzeczy połączonych. Tabele potnij poziomo na 8 par fragmentów, a~fragmenty po prawej stronie zaklej karteczkami post-it, tak żeby nie były widoczne dla uczestników podczas pierwszej części zadania. Karteczki oderwij we wskazanym w~konspekcie momencie.
+.. note:: Mamy 4 fragmenty muzyczne. Pierwsze trzy to pojedyncze kolejne głosy tego samego utworu “Ubi Caritas” autorstwa Ola Gjeilo. Fragment 4 pokazuje jak one wszystkie brzmią równocześnie. Obrazuje to jakościową zmianę widzenia rzeczy połączonych. Tabele potnij poziomo na 7 par fragmentów, a~fragmenty po prawej stronie zaklej karteczkami post-it, tak żeby nie były widoczne dla uczestników podczas pierwszej części zadania. Karteczki oderwij we wskazanym w~konspekcie momencie.
 
 .. important:: bazujemy na Dan Stevers “True and better”
 
@@ -257,7 +257,7 @@ Po chwili spontanicznego przeczytania, co odsłoniliśmy na kartach, przechodzim
 - Kiedy i~gdzie był mój Emaus, moment “otwarcia się oczu”, gdy pewne rzeczy się połączyły razem?
 - Co jest trudne w~widzeniu rzeczy połączonymi?
 
-W Hamlecie William Shakespeare ukazuje scenę, w~której główny bohater zwierza się Horacemu, że widuje ducha swojego zmarłego ojca. Na pytanie „Gdzie?” odpowiada: **„Przed oczyma duszy mojej”**. Do dostrzeżenia rzeczywistości ukrytej w~głębi potrzebny jest duchowy wzrok. To kluczowa intuicja w~duchowości. Ta intuicja poety, choć wypowiedziana w~zupełnie innym kontekście, odnosi się do naszej wiary:
+W Hamlecie William Shakespeare ukazuje scenę, w~której główny bohater mówi Horacemu, że widzi swojego zmarłego ojca (o~jego duchu jeszcze nie wie). Na pytanie „Gdzie?” odpowiada: **„Przed oczyma duszy mojej”**. Do dostrzeżenia rzeczywistości ukrytej w~głębi potrzebny jest duchowy wzrok. To kluczowa intuicja w~duchowości. Ta intuicja poety, choć wypowiedziana w~zupełnie innym kontekście, odnosi się do naszej wiary:
 
     Gdy to czynimy podczas sprawowania Eucharystii, mamy przed oczyma duszy misterium paschalne.
 
@@ -348,7 +348,7 @@ Po ułożeniu mapy, mając już obraz całości, przeczytajmy fragment:
 
     W~Izraelu są dwa morza: Galilejskie (Kinneret) i~Martwe. Są one tak różne, jak tylko można sobie wyobrazić. Morze Galilejskie jest pełne życia, a~Morze Martwe, jak sama nazwa wskazuje, nie ma życia wcale. Dziwne jest to, że oba morza zasilane są tą samą rzeką – Jordan. Jaka jest różnica między tymi dwoma morzami? Odpowiedź jest taka, że Morze Galilejskie przyjmuje wodę, ale również ją oddaje na drugim końcu, podczas gdy Morze Martwe przyjmuje wodę, ale jej nie oddaje.
 
-    -- fragment - Rabbi Lord Jonathan Sacks: To heal a~fractured world, Konferencja Sinai Indaba 2015.
+    -- fragment - Rabbi Lord Jonathan Sacks: To heal a~fractured world, Konferencja Sinai Indaba 2013, Johannesburg.
 
 Zwróciliśmy już uwagę na to, że wszyscy jesteśmy powołani do owocnej wiary, do tego, aby z~naszego życia duchowego wypływały owoce, którymi warto dzielić się z~innymi. Dwa morza są obrazem tego, że to właśnie wiara przyjmująca i~przekazująca dalej jest żywa i~budująca, gdy jednak tylko przyjmujemy, a~nic nie wypływa z~nas dalej, możemy wpaść w~stagnację.
 

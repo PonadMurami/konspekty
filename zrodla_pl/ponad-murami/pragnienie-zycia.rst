@@ -204,7 +204,7 @@ Radykalna decyzja
 
 Przyjrzyjmy się samemu miejscu, w~którym rozgrywa się akcja. Sadzawka przy Owczej Bramie jest całkowicie realna, szczegóły o~pięciu krużgankach potwierdziły odkrycia archeologiczne. Nazwa Owczej Bramy wzięła swoją nazwę z~tradycji - przez tę bramę przechodziły zwierzęta przed ofiarowaniem ich na ołtarzu. Zwróćmy uwagę na legendę o~Aniele poruszającym wodę, która miała uzdrowić pierwszego, który do niej wejdzie. Ten fragment rozpatrujemy bardziej pod kątem analizy biblijnej (możemy sobie pozwolić na więcej słów od siebie). Chcemy utożsamić się z~bohaterem, "wejść w~jego skórę".
 
-* Scharakteryzujmy naszego bohatera (Leży tam od 38 lat, szmat czasu, leży w~jednym miejscu, czeka na cud i~nic.)
+* Scharakteryzujmy naszego bohatera (Choruje od 38 lat, szmat czasu, leży w~jednym miejscu, czeka na cud i~nic.)
 
 * Dlaczego nic się nie dzieje? (Luźna dywagacja na ten temat "A~może Anioł nie przyszedł", "Spóźnił się", "Był za wolny żeby dobiec" itd. aby w~następnych punktach dojść do tego, że przecież nie miał go nikt zaprowadzić.)
 
@@ -220,13 +220,13 @@ Jezus tak naprawdę pyta się: Czy Ty tego chcesz, Czy Ty tego naprawdę pragnie
 
 Dochodzimy do tego, że pragnienie zobowiązuje nas do podjęcia decyzji - Chcę to pragnienie spełnić, chcę za nim pójść lub nie. **Najważniejsze pytanie: Czego tak naprawdę chcesz? Czy to jest to, czego pragniesz? Wrócimy do tych pytań w~zastosowaniu.**
 
-* Jakimi dwoma słowami działa Jezus w~tej sytuacji? (Wstań i~idź. Co myślimy słysząc takie słowa? Zaraz nasuwa nam się ‘ale gdzie? po co?’)
+* Jakimi słowami działa Jezus w~tej sytuacji? (Wstań, weź swoje łoże i~chodź. Co myślimy słysząc takie słowa? Zaraz nasuwa nam się ‘ale gdzie? po co?’)
 
 * Czy jedna decyzja potrafi odmienić życie człowieka; w~jaki sposób, podajcie przykłady? (Np. powiedzenie ‘tak’ przy ołtarzu, decyzje lekarskie ratujące życie itd.)
 
 * Czy doświadczyliście kiedyś takiej sytuacji? W~jaki sposób? Co się potem stało?
 
-* Co by się stało, gdyby mężczyzna nie posłuchał Jezusa? (Prawdopodobnie siedziałby przy tej sadzawce przez kolejne 38 lat. Liczący na cud.)
+* Co by się stało, gdyby mężczyzna nie posłuchał Jezusa? (Prawdopodobnie leżałby chory przy tej sadzawce przez kolejne 38 lat. Liczący na cud.)
 
 * Co Jezus chce przez to powiedzieć? Jak to odnosi się do naszego życia? (Wstań, rusz się. To miejsce, w~którym aktualnie się znajdujesz, nie jest dla Ciebie.)
 

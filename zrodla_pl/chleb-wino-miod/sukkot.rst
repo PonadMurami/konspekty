@@ -148,7 +148,7 @@ Przeczytajmy:
      - **Zacheusz** - pogardzany przez wszystkich celnik, bogaty, niski.
 
        Jezus nie odrzucał ludzi pogardzanych przez innych.
-       Otwartość Jezusa skłoniła Zacheusza do zaproszenia Go do swojego domu, co ostatecznie było przyczyną przemiany Zacheusza.
+       Otwartość Jezusa, który sam chciał się zatrzymać w~jego domu, skłoniła Zacheusza, by przyjął Go z~radością, co ostatecznie było przyczyną przemiany Zacheusza.
 
        Będąc małego wzrostu, wykorzystał to, co mógł (drzewo), aby zobaczyć Jezusa, o~którym słyszał. Nie przejmował się tym, że ludzie zobaczą go siedzącego na drzewie, że być może będą mieli temat do drwin.
 

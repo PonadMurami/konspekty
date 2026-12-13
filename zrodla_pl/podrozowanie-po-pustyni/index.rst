@@ -19,4 +19,3 @@ Opis rekolekcji:
 .. toctree::
    wyjscie-na-pustynie.rst
    pustynia-nas-ksztaltuje.rst
-   konsekwencje-wyborow.rst

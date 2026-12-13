@@ -3,8 +3,10 @@
 Ten plik jest **listą kanonicznych tagów** używanych w konspektach (`.rst`) przez dyrektywę:
 
 ```rst
-.. tags:: tag1, tag2, tag3
+.. tags:: kategoria|id|Etykieta, kategoria|id|Etykieta
 ```
+
+Każdy tag ma postać `kategoria|id|Etykieta`, gdzie `kategoria` to `tresc`, `metoda` albo `typ` (odpowiada sekcjom poniżej), np. `tresc|duch-swiety|Duch Święty`.
 
 ## Zasady
 
@@ -21,7 +23,7 @@ Ten plik jest **listą kanonicznych tagów** używanych w konspektach (`.rst`) p
   - 1–3 tagi metody (jak pracujemy)
   - 0–2 tagi typu/charakteru
   - (opcjonalnie) 1 tag pomocniczy
-- **Nie tagujemy nazw cykli rekolekcji** (to już wynika ze struktury katalogów w `zrodla/`).
+- **Nie tagujemy nazw cykli rekolekcji** (to już wynika ze struktury katalogów w `zrodla_pl/`).
 
 ## Treści (o czym)
 
@@ -53,7 +55,7 @@ Ten plik jest **listą kanonicznych tagów** używanych w konspektach (`.rst`) p
 - `eucharystia` — Eucharystia
 - `dojrzalosc` — Dojrzałość
 - `nadzieja` — Nadzieja
-- `krolestwo_boze` — Królestwo Boże
+- `krolestwo-boze` — Królestwo Boże
 - `prawda` — Prawda
 - `krzyz` — Krzyż
 - `czas` — Czas

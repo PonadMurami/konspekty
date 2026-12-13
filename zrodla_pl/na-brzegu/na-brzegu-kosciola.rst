@@ -63,7 +63,7 @@ Miłość możemy realizować w~rzeczach tak prostych jak czytanie różnych wyp
 .. image:: wyp2.*
    :align: center
 
-[TŁUMACZENIE] Chociaż nie mamy wszystkich potrzebnych narzędzi, to te, które mamy, pozwolą nam zmniejszyć globalne ocieplenie o~2 stopnie Celsjusza. Jeżeli chcemy uniknąć katastrofy na skalę światową, musimy uczynić to zadanie naszym priorytetem.
+[TŁUMACZENIE] Mamy część, ale nie wszystkie narzędzia potrzebne, by ograniczyć globalne ocieplenie do mniej niż 2 stopni Celsjusza. Musimy priorytetowo zająć się uzupełnieniem tej luki.
 
 **Wypowiedź numer 3**
 

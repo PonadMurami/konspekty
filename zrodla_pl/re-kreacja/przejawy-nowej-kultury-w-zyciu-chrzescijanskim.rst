@@ -179,5 +179,5 @@ Zastosowanie
 ============
 
 1. Zachęta do zawierzenia Bogu swojego życia (może po raz kolejny, może po raz pierwszy)
-2. Zastanowienie się nad swoimi "maskami" (nadal bez wprowadzania do LM!)
+2. Zastanowienie się nad swoimi "maskami" (nadal bez wprowadzania do leitmotivu!)
 3. Wprowadzenie do modlitwy wieczornej

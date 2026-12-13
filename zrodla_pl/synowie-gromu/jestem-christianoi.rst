@@ -116,7 +116,7 @@ Wykonajmy takie ćwiczenie (każdy indywidualnie). Zapiszmy na kartce listę rze
 2.	Nie ma rozwodów w~Kościele
 3.	Bóg jest wszechwiedzący
 4.	Są święta, wspomnienia i~uroczystości
-5.	Duże uroczystości mają po sobie oktawę
+5.	Boże Narodzenie i~Wielkanoc mają po sobie oktawę
 6.	W Wielkim Poście nie śpiewamy Alleluja
 7.	...
 
@@ -221,7 +221,7 @@ Przeczytajmy:
 
 Głoszenie Ewangelii to nie tylko zadanie, to łaska. Umywanie nóg to naśladowanie mistrza. Głoszenie Ewangelii to stawanie się (na jakiś czas) nauczycielem dla innych.
 
-.. warning:: Animatorze: Opowiedz o~tym jak to jest być animatorem i~prowadzić innych do Jezusa. Opowiedz o~tym czy potrzebne Ci do tego było bardziej KODA czy bardziej otwarte serce i~odwaga? Dla części animatorów wskazówką będą takie słowa: “Powołani przez słowo Jezusa. Z~pośród świata wybrani na światków, przyjmujemy zadanie i~łaskę czynić uczniów ze wszystkich narodów. W~tej wspólnocie jesteśmy Kościołem, **Uczniem Pana i~drogą dla uczniów**. Jak latorośl w~Winnym Krzewie, by być drzewem dojrzałym i~siewem.”
+.. warning:: Animatorze: Opowiedz o~tym jak to jest być animatorem i~prowadzić innych do Jezusa. Opowiedz o~tym czy potrzebne Ci do tego było bardziej KODA czy bardziej otwarte serce i~odwaga? Dla części animatorów wskazówką będą takie słowa: “Powołani przez słowo Jezusa. Z~pośród świata wybrani na świadków, przyjmujemy zadanie i~łaskę czynić uczniów ze wszystkich narodów. W~tej wspólnocie jesteśmy Kościołem, **Uczniem Pana i~drogą dla uczniów**. Jak latorośl w~Winnym Krzewie, by być drzewem dojrzałym i~siewem.”
 
 To jest mój czas
 ================

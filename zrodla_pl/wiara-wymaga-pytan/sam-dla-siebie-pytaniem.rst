@@ -38,7 +38,7 @@ Efektem tego powinno być stwierdzenie:
 
     Można bez żadnych zastrzeżeń uznawać istnienie Boga, a~zarazem być człowiekiem niewierzącym.
 
-    -- św. Tomasz z~Akwinu
+    -- o. Jacek Salij (za św. Tomaszem)
 
 Jako pomoc przywołuję rozważanie o. Jacka Salija.
 
@@ -50,8 +50,8 @@ Można oczywiście podać inne przykłady, ważne, aby to uczestnicy sami doszli
 
     -- o. Jacek Salij
 
-Wiara żywa. Paradoksy ateizmu.
-==============================
+Cechy Prawdziwego Spotkania
+===========================
 
 Najpierw przeczytajmy takie zdanie. Być może będziemy się z~nim zgadzać lub nie – będzie ono wprowadzeniem do naszej dalszej rozmowy.
 
@@ -77,8 +77,8 @@ Spotkanie to dar. Coś absolutnie niesamowitego. Jeżeli mamy niewiele wpisów n
 
 Postanowienie: Świetną okazją, aby "podziękować" za ten "cud spotkania" osobom, które pojawiły się w~naszym życiu, jest jutrzejsza Eucharystia! Niech to będzie pierwszym owocem tego spotkania (o ile ktoś chce) – aby jutrzejszą Eucharystię ofiarować w~ich intencji.
 
-Cechy Prawdziwego Spotkania
-===========================
+Wiara żywa. Paradoksy ateizmu.
+==============================
 
 *(Ten punkt, podobnie jak następny, można tylko zasygnalizować, nie trzeba go omawiać w~całości. Warto jednak, aby uczestnicy poznali "paradoksy" ateizmu. Nawet jeśli animator zrobi miniwykład.)*
 

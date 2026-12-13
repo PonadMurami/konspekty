@@ -58,7 +58,7 @@ Oczywiście, w~razie potrzeby, można też pomodlić się litanią “klasycznie
 | słodkie orzeźwienie.
 | W~pracy Tyś ochłodą
 | W~skwarze żywą wodą,
-| W~płaczu utuleniem.
+| W~płaczu utulenie.
 |
 | 3.Światłości najświętsza,
 | serc wierzących wnętrza,
@@ -75,11 +75,11 @@ Oczywiście, w~razie potrzeby, można też pomodlić się litanią “klasycznie
 | Prowadź zabłąkane.
 |
 | 5.Daj Twoim wierzącym,
-| Tobie ufającym,
+| W~Tobie ufającym,
 | siedmiorakie dary.
 | Daj zasługę męstwa,
 | Daj wieniec zwycięstwa,
-| Daj szczęścia bez miary.
+| Daj szczęście bez miary.
 
 **Litania do Ducha Świętego**
 

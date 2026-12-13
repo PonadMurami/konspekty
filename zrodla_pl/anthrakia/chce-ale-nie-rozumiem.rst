@@ -54,6 +54,12 @@ To mocna przestroga, aby nigdy nie utracić czujności. Św. Piotr, choć był b
 Dzielenie się tekstem
 =====================
 
+Przeczytajmy teraz jeszcze raz w~ciszy tekst św. Cypriana metodą Västerås. Każdy zaznacza w~tekście:
+
+#. **podkreśleniem** - to, co jest dla niego ważne lub nowe,
+#. **strzałką** - to, co odbiera jako wezwanie skierowane do siebie osobiście,
+#. **znakiem zapytania** - to, czego nie rozumie lub co budzi jego sprzeciw.
+
 Prawdopodobnie z~powodu ograniczeń czasowych będziemy w~stanie wybrać tylko jedno z~poniższych pytań:
 
 - Co zaznaczyłem/zaznaczyłam podkreśleniem? Dlaczego?

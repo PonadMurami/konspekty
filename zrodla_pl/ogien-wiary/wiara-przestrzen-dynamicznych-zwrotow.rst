@@ -138,7 +138,7 @@ Kładziemy na stole kartkę ze słowami "ZMARTWYCHWSTANIE TO DUŻO SZUMU O~NIC"
 Wnioski
 =======
 
-Trudno nam sobie poradzić ze zmartwychwstaniem. Mamy świadomość doniosłości tego wydarzenia, wciąż ktoś cytuje św. Pawła, że "jeżeli Chrystus nie zmartwychwstał, daremna jest nasza wiara"; wciąż ktoś powtarza, że Wielkanoc to najważniejsze dla chrześcijan święta... ale czy ja to dźwigam? Czy ja to przyjmuję? Czy to faktycznie jest dla mnie ważne? Czy ja tego chcę? I~nie chodzi o~to, żeby teraz na te wszystkie pytania odpowiedzieć twierdząco, ale aby chcieć stanąć w~prawdzie i~uświadomić sobie, że MOGĘ nie rozumieć, nie przyjmować, nie dźwigać, ale nie powinienem odpuszczać, być obojętnym. Każdy z~nas czuje, że jego osobista wiara jest czymś dla niego ważnym. A~o~rzeczy ważne warto, a~nawet trzeba walczyć.
+Trudno nam sobie poradzić ze zmartwychwstaniem. Mamy świadomość doniosłości tego wydarzenia, wciąż ktoś cytuje św. Pawła, że "jeżeli Chrystus nie zmartwychwstał, daremna jest wasza wiara" (1 Kor 15,17); wciąż ktoś powtarza, że Wielkanoc to najważniejsze dla chrześcijan święta... ale czy ja to dźwigam? Czy ja to przyjmuję? Czy to faktycznie jest dla mnie ważne? Czy ja tego chcę? I~nie chodzi o~to, żeby teraz na te wszystkie pytania odpowiedzieć twierdząco, ale aby chcieć stanąć w~prawdzie i~uświadomić sobie, że MOGĘ nie rozumieć, nie przyjmować, nie dźwigać, ale nie powinienem odpuszczać, być obojętnym. Każdy z~nas czuje, że jego osobista wiara jest czymś dla niego ważnym. A~o~rzeczy ważne warto, a~nawet trzeba walczyć.
 
 * Czy chcielibyście, aby to inaczej wyglądało? Czy chcielibyście więcej?
 

@@ -149,7 +149,7 @@ Przeczytajmy inny tekst pewnego obserwatora sprzed 1800 lat:
 
 Wiara to zawsze tajemnica serc wierzących. Wiemy na pewno, że pierwsi chrześcijanie brali wiarę bardzo na serio (groziła im śmierć za jej wyznawanie). Wiemy też, że zadawali bardzo wiele pytań i~dociekali. Jesteśmy pewni, że taka wiara jest możliwa także teraz. Nie mamy wątpliwości jednak, że “nie zrobi się to samo”.
 
-.. note:: od 325r. do 787r. odbyło się 7 soborów powszechnych. Czyli średnio co 66 lat.
+.. note:: od 325r. do 787r. odbyło się 7 soborów powszechnych. Czyli średnio co 77 lat.
 
 Ciągle uderza pytanie: **dlaczego tak żyli, co było ich motywacją?** Chrześcijanie to ludzie, którzy odkryli coś bardzo ważnego. To odkrycie ma taką moc, że przemienia ich życie i~całe ich otoczenie. Chrześcijanie to ludzie, którzy odkryli prawdę o~Bogu i~sobie samym. Jesteśmy poszukiwaczami, ludźmi stawiającymi pytania i~słuchającymi odpowiedzi. Samo to poszukiwanie jest doświadczeniem wiary.
 
@@ -344,7 +344,7 @@ Czemu w~czasie przeistoczenia ministrant uderza w~gong?
     Wyobraź sobie długie świątynie, w~których Msza odprawiana jest po łacinie. Lud wierny w~tym czasie, nie rozumiejąc za wiele, modli się tak, jak umie po swojemu. Przy długiej świątyni i~słabym oświetleniu nie zawsze wszyscy wiedzieli, jaki jest moment akcji liturgicznej. Dzwonki czy gong ułatwiał sprawę. Spodobało nam się to i~zostawiliśmy, mimo że obecnie w~sumie można by z~tego zrezygnować. Bez ogródek: czasami sami lubimy ten gong, bo gdy myśli odpływają (tak! Zaangażowani chrześcijanie nie zawsze na Mszy są na pełnym skupieniu), to taki gong doprowadza w~momencie do porządku :).
 
 Dlaczego nie mogę pójść do nieba ze swoim psem?
-    Bo pies nie ma duszy i~nie jest osobą.
+    Bo pies nie ma duszy nieśmiertelnej i~nie jest osobą.
 
 Po co Bogu nasze zdobne świątynie, skoro w~niebie ma pewnie nieskończenie ładniej?
     Nie są mu one potrzebne. Jezus jednoznacznie przedstawił swój punkt widzenia na przepych rozumiany po ludzku w~6 rozdziale Ewangelii św. Mateusza: “Przypatrzcie się liliom na polu, jak rosną: nie pracują ani przędą. A~powiadam wam: nawet Salomon w~całym swoim przepychu nie był tak ubrany jak jedna z~nich.” Świątynie budujemy w~ten sposób, bo są wierni, którym to pomaga. Chcemy Bogu, tak w~naszym rozumieniu, dać to, co najlepsze i~najszlachetniejsze (Por. J 12,1-8). Nie mamy jednak wątpliwości, że Bóg nie chce tak naprawdę niczego od nas, chce nas.
