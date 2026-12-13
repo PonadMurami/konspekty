@@ -6,29 +6,29 @@ Spotkanie 1. - Odkrycie wartości człowieka
 Cel
 ===
 
-Odkrycie wartości człowieka (do czego jest on zdolny, co stanowi o~jego sile, co sprawia , że hasło ‘’Człowiek-to brzmi dumnie jest prawdziwe). Odkrycie własnej wartości - ja też jestem zdolny do dokonania wielkich rzeczy, mam w~sobie ten potencjał.
+Odkrycie wartości człowieka (do czego jest on zdolny, co stanowi o~jego sile, co sprawia, że hasło "Człowiek - to brzmi dumnie" jest prawdziwe). Odkrycie własnej wartości - ja też jestem zdolny do dokonania wielkich rzeczy, mam w~sobie ten potencjał.
 
 Modlitwa
 ========
 
-Modlitwa spontaniczna (w młodszych grupach trzeba pamiętać, aby sprawdzić czy nie trzeba wprowadzić do tej formy modlitwy) do Ducha Świętego z~prośbą o~dobre przeżycie rekolekcji i~jego opiekę.
+Modlitwa spontaniczna (w młodszych grupach trzeba pamiętać, aby sprawdzić, czy nie trzeba wprowadzić do tej formy modlitwy) do Ducha Świętego z~prośbą o~dobre przeżycie rekolekcji i~jego opiekę.
 
 Wprowadzenie do spotkania
 =========================
 
-Prosimy uczestników, by przedstawili się chociaż z~imienia i~nazwiska i~podali jakąś informacje o~sobie.Następnie w~ramach zapoznania się stawiamy każdemu z~uczestników po kolei następujące pytania. Ich celem jest uświadomienie uczestnikom, co dla nich jest wartością.
+Prosimy uczestników, by przedstawili się chociaż z~imienia i~nazwiska i~podali jakąś informację o~sobie. Następnie w~ramach zapoznania się stawiamy każdemu z~uczestników po kolei następujące pytania. Ich celem jest uświadomienie uczestnikom, co dla nich jest wartością.
 
-* Na co poświęcasz najwięcej czasu ?
+* Na co poświęcasz najwięcej czasu?
 
-* Bez czego nie potrafisz wyobrazić sobie życia ?
+* Bez czego nie potrafisz wyobrazić sobie życia?
 
 .. note:: co jest dla nas ważne w~życiu ? Czy potrafimy np. przeżyć jeden dzień bez facebooka. Co cenimy- przyjaźń, miłość ? Czy wyobrażamy sobie życie bez przyjaciół ? Można opowiedzieć o~jakieś bliskiej osobie->to pytanie o~system wartości ; priorytety,  jakie mamy w~życiu
 
-* Jakie zachowania ludzi w~ okół Ciebie doceniasz ?
+* Jakie zachowania ludzi wokół Ciebie doceniasz?
 
 .. note:: to pytanie ma na celu odkrycie z~uczestników, jakie wartości cenią u~innych. Co lubią w~ludziach i~co w~nich cenią, można również zapytać, na zasadzie przeciwieństwa, co nas w~ludziach denerwuje
 
- * Co cenisz w~sobie ?
+ * Co cenisz w~sobie?
 
 .. note:: pytanie, jakie swoje cechy, poglądy uważa się za słuszne i~czy ja jestem z~tego dumny
 
@@ -41,9 +41,9 @@ Podsumowaniem powyższej wymiany zdań jest fragment z~Ewangelii:
 
    -- Mt 25,14-30
 
-* Co rozumiem pod pojęciem talent ?
+* Co rozumiem pod pojęciem talent?
 
-Talent to starożytna jednostka monetarna używana na terenach Bliskiego Wschodu i~Grecji. Czy kiedykolwiek zastanawiałem się, jaką wartość ma ta moneta? Tutaj następuje "trik"" z~Biblia Tysiąclecia. Otwieramy na słowie Talent i~czytamy definicje. Pokazujemy, że jeden talent miał ogromna wartość. Żeby bardziej uświadomić sobie wartość tej monety podkreślamy, 1 talent=6000 dniówek   (32 kilogramy złota,1 TALENT). Podkreślić ten fakt można jeszcze tym, że pryz normalnej pracy w~ciągu roku (tj.46 tyg. w~roku,odliczając pryz tym dni świąteczne oraz czas urlopu) i~5 dniach roboczych z~8 godzinami pracy 46*5=230 dniówkę rocznie, co daje 26 lat pracy->po tylu latach dostalibyśmy zapłatę w~wysokości 1 talentu.
+Talent to starożytna jednostka monetarna używana na terenach Bliskiego Wschodu i~Grecji. Czy kiedykolwiek zastanawiałem się, jaką wartość ma ta moneta? Tutaj następuje "trik" z~Biblią Tysiąclecia. Otwieramy na słowie Talent i~czytamy definicję. Pokazujemy, że jeden talent miał ogromną wartość. Żeby bardziej uświadomić sobie wartość tej monety, podkreślamy: 1 talent = 6000 dniówek (32 kilogramy złota, 1 TALENT). Podkreślić ten fakt można jeszcze tym, że przy normalnej pracy w~ciągu roku (tj. 46 tyg. w~roku, odliczając przy tym dni świąteczne oraz czas urlopu) i~5 dniach roboczych z~8 godzinami pracy 46*5=230 dniówek rocznie, co daje 26 lat pracy->po tylu latach dostalibyśmy zapłatę w~wysokości 1 talentu.
 
 Dla porównania można przeczytać tekst o~wdowim groszu:
 
@@ -51,19 +51,19 @@ Dla porównania można przeczytać tekst o~wdowim groszu:
 
    -- Mk 12,41-44
 
-Ofiary oznaczają dziękczynienie. Jeden grosz może symbolizować naszą ofiarę-dajemy tak mało Bogu, nawet, jak jest to wszystko, co możemy mu dać. My dostajemy od niego znacznie więcej niż jesteśmy w~stanie sami mu zaoferować. To, co możemy dać Bogu, nigdy nie będzie współmierne z~tym,co od niego otrzymujemy. ( ale Bóg cały czas będzie nam dawał wszystko).
+Ofiary oznaczają dziękczynienie. Jeden grosz może symbolizować naszą ofiarę - dajemy tak mało Bogu, nawet jak jest to wszystko, co możemy mu dać. My dostajemy od niego znacznie więcej, niż jesteśmy w~stanie sami mu zaoferować. To, co możemy dać Bogu, nigdy nie będzie współmierne z~tym, co od niego otrzymujemy. (ale Bóg cały czas będzie nam dawał wszystko).
 
 Prosimy uczestników, by otwarli Pismo Święte na Psalmie 8. Odczytujemy na głos.
 
 Pytania:
 
-* Co budzi w~nas zachwyt w~otaczającym nas świecie ?
+* Co budzi w~nas zachwyt w~otaczającym nas świecie?
 
-* Czy dostrzegamy potęgę Boga w~otaczającym nas świecie ?
+* Czy dostrzegamy potęgę Boga w~otaczającym nas świecie?
 
 * Jaką rolę dał Bóg człowiekowi?
 
-* Co sprawiło, że człowiek stał się właściwie panem stworzenia ?
+* Co sprawiło, że człowiek stał się właściwie panem stworzenia?
 
 Bóg posiada nieograniczoną władzę, jest wszechpotężny i~wielki. Jednak władzę nad tym wszystkim podarował człowiekowi, który patrząc na ogrom rzeczy stworzonych przez Boga, popada w~zdumienie.
 
@@ -72,9 +72,9 @@ WNIOSKI:
 
 Pytania:
 
-* Co stanowi o~naszej wielkości ?
+* Co stanowi o~naszej wielkości?
 
-Bóg uczynił nas na swoje podobieństwo, uczynił nas panami tej ziemi, zyskaliśmy nasza wielkość dlatego, że Bóg jest wielki)
+Bóg uczynił nas na swoje podobieństwo, uczynił nas panami tej ziemi, zyskaliśmy naszą wielkość dlatego, że Bóg jest wielki.
 
 .. note:: poprosić uczestników, by podali przykłady świadczące o~wielkości człowieka, np jakieś odkrycia naukowe, akcje humanitarne, szybkość podejmowania decyzji w~wypadku np zagrożenia wojną, możliwość globalnej komunikacji itd.
 
@@ -83,7 +83,7 @@ Bóg uczynił nas na swoje podobieństwo, uczynił nas panami tej ziemi, zyskali
 Zastosowanie
 ============
 
-Zastosowaniem z~tego spotkania będzie udanie się na modlitwę wieczorną z~refleksją na temat siebie-co dla mnie jest ważne, czym ja mogę przysłużyć się innym ludziom.
+Zastosowaniem z~tego spotkania będzie udanie się na modlitwę wieczorną z~refleksją na temat siebie - co dla mnie jest ważne, czym ja mogę przysłużyć się innym ludziom.
 
 Zakończenie
 ===========
