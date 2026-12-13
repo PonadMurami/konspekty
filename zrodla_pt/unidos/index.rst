@@ -10,11 +10,11 @@ Lugar de criação dos esquemas:
 Grupo alvo:
     Retiro aberto para pessoas a partir de 14 anos
 Descrição do retiro:
-    Retiro online organizado durante as restrições de reuniões públicas devido à pandemia de covid-19.
+    Retiro online organizado durante as restrições aos ajuntamentos públicos devido à pandemia de covid-19.
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de reuniões em grupos
+    .. rubric:: Índice de esquemas de encontros em grupos
 
 .. toctree::
    com-um-so-coracao-e-uma-so-voz.rst
