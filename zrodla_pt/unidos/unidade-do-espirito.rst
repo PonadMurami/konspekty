@@ -1,48 +1,48 @@
-Reunião 3 - “Unidade do Espírito”
-*********************************
+Encontro 3. - “Unidade do Espírito”
+***********************************
 
 .. tags:: conteudo|espirito-santo|Espírito Santo, conteudo|unidade|Unidade, conteudo|oracao|Oração, metodo|trabalho-com-texto|Trabalho com texto, metodo|perguntas-para-partilha|Perguntas para partilha, tipo|de-oracao|De oração
 
-Objetivo da reunião
-===================
+Objetivo do encontro
+====================
 
-- Partilhar a Tenda do Encontro e as impressões de escrever a carta de unidade
-- oração ao Espírito Santo e partilhar a experiência d'Ele
-- intercâmbio de intenções
+- Partilhar a Tenda do Encontro e as impressões da escrita da carta de unidade
+- oração ao Espírito Santo e partilha da experiência que temos d'Ele
+- partilha de intenções
 
-A metade já passou
+Já vamos a meio
 ==================
 
-No início desta reunião queremos partilhar as impressões do que já passou (Tenda do Encontro, escrita da carta de unidade, seguimento dos relatos dos viajantes, conferências):
+No início deste encontro queremos partilhar as impressões sobre o que já vivemos (Tenda do Encontro, escrita da carta de unidade, acompanhamento dos relatos dos viajantes, conferências):
 
 * Como vivi a Tenda do Encontro?
 
-* Como me resultou escrever a carta de unidade? O que foi difícil? O que foi fácil? Se quero partilhá-lo - a quem escrevi?
+* Como foi para mim escrever a carta de unidade? O que foi difícil? O que foi fácil? Se quiser partilhá-lo - a quem escrevi?
 
-* O que é para mim o mais interessante nos relatos dos participantes? Que declaração sobre a unidade na Igreja me chegou mais?
+* O que acho mais interessante nos relatos dos participantes? Que testemunho sobre a unidade na Igreja mais me tocou?
 
-* Que reflexões tenho depois da conferência ouvida há um momento? O que foi uma descoberta para mim?
+* Que reflexões tenho depois da conferência que acabámos de ouvir? O que foi para mim uma descoberta?
 
 Vínculo
 =======
 
-Até agora falámos muito sobre diferentes imagens da Igreja, sobre o que a constrói e graças a que a sua unidade se torna possível. Às vezes, no entanto, permanecer nela torna-se difícil. Não tenhamos medo de admiti-lo. No entanto, tanto mais nos damos conta do que nos mantém nela com mais força:
+Até agora falámos muito sobre diferentes imagens da Igreja, sobre o que a constrói e graças a que a sua unidade se torna possível. Às vezes, no entanto, permanecer nela torna-se difícil. Não tenhamos medo de o admitir. Mas é precisamente então que tomamos mais consciência daquilo que nos mantém nela com mais força:
 
-* Noto em mim o desejo de cortar-me daquilo com que me resulta difícil identificar-me na Igreja? O que diz de mim esse desejo?
+* Noto em mim o desejo de me afastar daquilo com que tenho dificuldade em identificar-me na Igreja? O que diz de mim esse desejo?
 
 * O que te ajuda a sentir-te enraizado na Igreja?
 
-* O que me dá o sentido de pertença?
+* O que me dá o sentimento de pertença?
 
 Oração - eco da Palavra
 =======================
 
-O artífice da unidade da Igreja é o Espírito que a une. Hoje vivemos a vigília de Pentecostes. Por isso para esta reunião propomos como oração a Ladainha ao Espírito Santo ou o eco da palavra utilizando a Sequência "Vinde, Espírito Santo". A escolha tanto do texto como da forma pertence ao animador. Se no grupo dado for possível, encorajamos a ir um passo mais além para a oração espontânea e dependendo do texto:
+O autor da unidade da Igreja é o Espírito, que a mantém unida. Hoje vivemos a vigília de Pentecostes. Por isso, para este encontro propomos como oração a Ladainha do Espírito Santo ou o eco da Palavra com a Sequência "Vinde, Espírito Santo". A escolha, tanto do texto como da forma, cabe ao animador. Se for possível no grupo, incentivamos a dar mais um passo em direção à oração espontânea, conforme o texto:
 
-#. no caso da Ladainha, ao final de uma das séries de invocações (melhor a primeira, com a resposta "tende piedade de nós") dar a possibilidade de pronunciar em oração espontânea as próprias invocações
-#. no caso da Sequência, depois de lê-la, além da oração utilizando fragmentos do texto, encorajar a pronunciar as próprias invocações inspiradas na Sequência.
+#. no caso da Ladainha, no fim de uma das séries de invocações (de preferência a primeira, com a resposta "tende piedade de nós"), dar a possibilidade de dizer invocações próprias em oração espontânea
+#. no caso da Sequência, depois de a ler, além de rezar com fragmentos do texto, incentivar a dizer invocações próprias inspiradas na Sequência.
 
-Por suposto, em caso de necessidade, também se pode orar com a ladainha "classicamente", ou utilizar a Sequência como base para a meditação e a oração dirigida apenas pelo animador.
+Claro que, se necessário, também se pode rezar a ladainha da forma "clássica", ou usar a Sequência como base para a meditação e para uma oração conduzida apenas pelo animador.
 
 **Sequência “Vinde, Espírito Santo”**
 
@@ -86,24 +86,24 @@ Por suposto, em caso de necessidade, também se pode orar com a ladainha "classi
 | dai o fim da salvação,
 | dai a alegria eterna.
 
-**Ladainha ao Espírito Santo**
+**Ladainha do Espírito Santo**
 
-*Pedimos utilizar o devocionário ou procurar na internet.*
+*Pedimos que se use um devocionário ou se procure na internet.*
 
-Protagonista da tarde
+Protagonista da noite
 =====================
 
-Depois da oração propomos partilhar sobre o papel do Espírito Santo na nossa vida quotidiana:
+Depois da oração propomos uma partilha sobre o papel do Espírito Santo no nosso dia a dia:
 
-* Que definição do Espírito Santo me fala mais forte?
+* Que designação do Espírito Santo mais me fala?
 
 * Que dom do Espírito Santo quero pedir hoje especialmente?
 
 * Como experimento a ação do Espírito Santo na minha vida?
 
-Intercâmbio de intenções
+Partilha de intenções
 ========================
 
-Dentro de um momento participaremos juntos na transmissão da Santa Missa. Ontem falávamos de que nas cartas de unidade não se trata apenas de palavras, mas também de apoio concreto, por isso os nossos viajantes visitando a diferentes pessoas, perguntam pelas intenções, nas quais ofereceremos a Eucaristia. Façamos agora o mesmo no espaço do nosso pequeno grupo, partilhemos aquilo por que queremos que os outros orem por nós:
+Daqui a pouco vamos participar juntos na transmissão da Santa Missa. Ontem dissemos que, nas cartas de unidade, não se trata só de palavras, mas também de apoio concreto; por isso, os nossos viajantes, ao visitarem diferentes pessoas, perguntam-lhes pelas intenções pelas quais ofereceremos a Eucaristia. Façamos agora o mesmo no nosso pequeno grupo: partilhemos aquilo por que queremos que os outros rezem por nós:
 
-* Por que intenção de oração gostarias de pedir ao nosso grupo?
+* Por que intenção gostarias de pedir a oração do nosso grupo?

@@ -1,28 +1,28 @@
-Reunião 4 - “O amor vínculo da unidade”
-***************************************
+Encontro 4. - “O amor, vínculo da unidade”
+******************************************
 
 .. tags:: conteudo|amor|Amor, conteudo|unidade|Unidade, conteudo|relacionamentos|Relacionamentos, metodo|trabalho-com-texto|Trabalho com texto, metodo|perguntas-para-partilha|Perguntas para partilha, tipo|de-oracao|De oração
 
-Objetivo da reunião
-===================
+Objetivo do encontro
+====================
 
-É a última reunião de grupo, o que costuma ser um lugar para o testemunho dos participantes sobre o retiro que chega ao fim. No entanto, queremos aproveitar plenamente este tempo para mostrar que, independentemente de quão diferentes sejamos, somos um em Cristo e recebendo-O na Eucaristia tornamo-nos realmente irmãos e irmãs, redimidos pelo Seu Sangue pelo amor, que é o vínculo perfeito de unidade.
+Este é o último encontro de grupo, que costuma ser o momento para o testemunho dos participantes sobre o retiro que está a terminar. Queremos, no entanto, aproveitar ainda plenamente este tempo para mostrar que, por mais diferentes que sejamos, somos um em Cristo e, recebendo-O na Eucaristia, tornamo-nos realmente irmãos e irmãs, redimidos pelo Seu Sangue, por meio do amor, que é o vínculo perfeito da unidade.
 
-Objetivos da reunião:
+Objetivos do encontro:
 
-- partilhar vivências dos últimos eventos
-- mostrar a unidade nos relacionamentos difíceis
-- a filiação divina como fator comum para todos
-- o Amor como vínculo de unidade
+- partilhar o que vivemos nos últimos acontecimentos
+- mostrar a unidade nas relações difíceis
+- a filiação divina como fator comum a todos
+- o Amor como vínculo da unidade
 
 Viver a unidade
 ===============
 
 * Que momento do retiro foi o mais importante para mim e porquê?
 
-* De que maneira vivi a Missa da Vigília de Pentecostes de ontem?
+* Como vivi ontem a Missa da Vigília de Pentecostes?
 
-* O que ficou mais na minha memória da conferência ouvida há um momento?
+* O que mais me ficou na memória da conferência que acabámos de ouvir?
 
 Animados pelo amor
 ==================
@@ -31,13 +31,13 @@ Durante a conferência de hoje pudemos ouvir que a unidade é um desafio, entre 
 
 Leiamos:
 
-    Onde não há grego, nem judeu, circuncisão, nem incircuncisão, bárbaro, cita, servo ou livre; mas Cristo é tudo em todos. Revesti-vos, pois, como eleitos de Deus, santos e amados, de entranhas de misericórdia, de benignidade, humildade, mansidão, longanimidade; Suportando-vos uns aos outros, e perdoando-vos uns aos outros, se algum tiver queixa contra outro; assim como Cristo vos perdoou, assim fazei vós também. E, sobre tudo isto, revesti-vos de amor, que é o vínculo da perfeição. E a paz de Deus, para a qual também fostes chamados em um corpo, domine em vossos corações; e sede agradecidos.
+    Aí não há grego nem judeu, circuncisão ou incircuncisão, bárbaro, cita, escravo ou livre, mas Cristo, que é tudo e está em todos. Como eleitos de Deus, santos e amados, revesti-vos, pois, de sentimentos de misericórdia, de bondade, de humildade, de mansidão, de paciência. Suportai-vos uns aos outros e perdoai-vos mutuamente, se alguém tiver razão de queixa contra outro. Tal como o Senhor vos perdoou, assim também vós. E, acima de tudo isto, revesti-vos do amor, que é o vínculo da perfeição. Reine nos vossos corações a paz de Cristo, para a qual fostes chamados num só Corpo. E sede agradecidos.
 
     -- Cl 3, 11-14
 
-* Com que frequência me acontece colar aos outros algumas etiquetas, catalogar?
+* Com que frequência me acontece colar rótulos aos outros, arrumá-los em gavetas?
 
-* Com qual das características mencionadas (misericórdia, benignidade, humildade, mansidão, longanimidade) tenho hoje problema?
+* Com qual das características mencionadas (misericórdia, bondade, humildade, mansidão, paciência) tenho hoje dificuldade?
 
 * Que características me são mais necessárias para construir a unidade?
 
@@ -46,84 +46,84 @@ Leiamos:
 Oração - eco da palavra
 =======================
 
-São Paulo diz-nos que o vínculo da perfeição é o amor. É o dom mais importante, que sempre devemos pedir, especialmente quando procuramos a unidade. Sem amor, qualquer dom que deva servir para construir a unidade "é nada". Ilustra-o perfeitamente o Hino ao amor, com o qual agora queremos orar juntos:
+São Paulo diz-nos que o vínculo da perfeição é o amor. É o dom mais importante, que sempre devemos pedir, especialmente quando procuramos a unidade. Sem amor, qualquer dom que deva servir para construir a unidade "não é nada". Ilustra-o perfeitamente o Hino ao Amor, com o qual queremos agora rezar juntos:
 
-    | Ainda que eu falasse as línguas dos homens e dos anjos,
-    | e não tivesse amor,
-    | seria como o metal que soa
-    | ou como o sino que tine.
-    | E ainda que tivesse o dom de profecia,
-    | e conhecesse todos os mistérios
+    | Ainda que eu fale as línguas dos homens e dos anjos,
+    | se não tiver amor,
+    | sou como bronze que soa
+    | ou como címbalo que retine.
+    | Ainda que eu tenha o dom da profecia
+    | e conheça todos os mistérios
     | e toda a ciência,
-    | e ainda que tivesse toda a fé, de maneira tal que transportasse os montes,
-    | e não tivesse amor,
-    | nada seria.
-    | E ainda que distribuísse toda a minha fortuna para sustento dos pobres,
-    | e ainda que entregasse o meu corpo para ser queimado,
-    | e não tivesse amor,
-    | nada disso me aproveitaria.
-    | O amor é sofredor,
-    | é benigno;
-    | o amor não é invejoso;
-    | o amor não trata com leviandade,
-    | não se ensoberbece.
-    | Não se porta com indecência,
-    | não busca os seus interesses,
-    | não se irrita,
-    | não suspeita mal;
-    | Não folga com a injustiça,
-    | mas folga com a verdade;
-    | Tudo sofre,
+    | ainda que eu tenha tanta fé que transporte montanhas,
+    | se não tiver amor,
+    | nada sou.
+    | Ainda que eu distribua todos os meus bens aos pobres
+    | e entregue o meu corpo para ser queimado,
+    | se não tiver amor,
+    | de nada me aproveita.
+    | O amor é paciente,
+    | o amor é prestável;
+    | o amor não é invejoso,
+    | não é arrogante
+    | nem orgulhoso;
+    | nada faz de inconveniente,
+    | não procura o seu próprio interesse,
+    | não se irrita
+    | nem guarda ressentimento;
+    | não se alegra com a injustiça,
+    | mas rejubila com a verdade.
+    | Tudo desculpa,
     | tudo crê,
     | tudo espera,
     | tudo suporta.
-    | O amor nunca falha;
-    | mas havendo profecias, serão aniquiladas;
-    | havendo línguas, cessarão;
-    | havendo ciência, desaparecerá;
-    | Porque, em parte, conhecemos,
-    | e em parte profetizamos;
+    | O amor jamais passará.
+    | As profecias terão o seu fim,
+    | o dom das línguas terminará
+    | e a ciência vai ser inútil.
+    | Pois o nosso conhecimento é imperfeito
+    | e também imperfeita é a nossa profecia.
     | Mas, quando vier o que é perfeito,
-    | então o que o é em parte será aniquilado.
-    | Quando eu era menino,
-    | falava como menino,
-    | sentia como menino,
-    | discorria como menino,
-    | mas, logo que cheguei a ser homem,
-    | acabei com as coisas de menino.
-    | Porque agora vemos por espelho em enigma,
-    | mas então veremos face a face;
-    | agora conheço em parte,
-    | mas então conhecerei como também sou conhecido.
-    | Agora, pois, permanecem a fé, a esperança e o amor, estes três,
-    | mas o maior destes é o amor.
+    | o que é imperfeito desaparecerá.
+    | Quando eu era criança,
+    | falava como criança,
+    | sentia como criança,
+    | pensava como criança;
+    | mas, quando me tornei homem,
+    | deixei o que era próprio de criança.
+    | Agora vemos como num espelho, de maneira confusa;
+    | depois, veremos face a face.
+    | Agora conheço de modo imperfeito;
+    | depois, conhecerei como sou conhecido.
+    | Agora permanecem estas três coisas: a fé, a esperança e o amor;
+    | mas a maior de todas é o amor.
 
-    -- 1 Co 13, 1-13
+    -- 1 Cor 13, 1-13
 
 Laços de sangue
 ===============
 
 Leiamos:
 
-    | São Paulo atesta que formamos um só Corpo com Cristo, sempre que recebemos o seu santo Corpo. Fala ele deste mistério da piedade: "A qual noutros séculos não foi manifestada aos filhos dos homens, como agora tem sido revelada pelo Espírito aos seus santos apóstolos e profetas; A saber, que os gentios são coerdeiros, e de um mesmo corpo, e participantes da promessa em Cristo pelo evangelho".
+    | São Paulo atesta que formamos um só Corpo com Cristo, sempre que recebemos o seu santo Corpo. Fala ele deste mistério da piedade: "Não foi dado a conhecer aos filhos dos homens das gerações passadas, como agora foi revelado aos seus santos apóstolos e profetas, no Espírito: os gentios são co-herdeiros, membros do mesmo Corpo e participantes da promessa em Cristo Jesus".
     | [...]
-    | Mas também é evidente que pela participação estamos unidos com o Espírito Santo. Deixámos para trás a vida segundo o corpo e tornamo-nos obedientes às leis do Espírito. Acaso não é claro para todos que nós, depois de deixar de alguma maneira a nossa vida e unir-nos com o Espírito Santo, fomos transformados de maneira celestial e a nossa natureza foi de alguma maneira transformada? Já não somos então apenas homens, mas filhos de Deus e homens celestiais, porque nos tornámos participantes da natureza Divina. Assim pois todos somos um no Pai e no Filho, e no Espírito Santo. Somos um, repito, participando na natureza Divina, assemelhados a Cristo no amor e na comunidade do Seu santo Corpo e recebendo um só Espírito Santo.
+    | Mas também é evidente que, pela participação, estamos unidos ao Espírito Santo. Deixámos para trás a vida segundo a carne e tornámo-nos obedientes às leis do Espírito. Não é, pois, claro para todos que nós, tendo de certo modo deixado a nossa vida e tendo-se o Espírito Santo unido a nós, fomos transformados de modo celeste e a nossa natureza foi de certo modo transfigurada? Já não somos, portanto, apenas homens, mas filhos de Deus e homens celestes, porque nos tornámos participantes da natureza divina. Assim, todos somos um no Pai, no Filho e no Espírito Santo. Somos um, repito, participando na natureza divina, configurados com Cristo no amor e na comunhão do Seu santo Corpo, e recebendo um só Espírito Santo.
 
     -- São Cirilo de Alexandria
 
-São Cirilo de Alexandria no seu comentário torna-nos conscientes - ou antes nos recorda - a nossa filiação Divina e a nossa união pelos laços do Sangue de Cristo, a quem recebemos na Santa Comunhão:
+São Cirilo de Alexandria, no seu comentário, faz-nos tomar consciência - ou antes recorda-nos - da nossa filiação divina e da nossa união pelos laços do Sangue de Cristo, que recebemos na Sagrada Comunhão:
 
 * Como vivo eu o facto de ser filho de Deus?
 
-* O que muda na minha forma de olhar para os outros o facto de que todos fomos redimidos por Jesus?
+* O que muda na minha forma de olhar para os outros o facto de todos termos sido redimidos por Jesus?
 
-A participação na Santa Comunhão une-nos com Cristo, pelo que todos nós estamos unidos entre nós n'Ele. Vale a pena aproximar-se o mais frequentemente possível da mesa do Senhor, para que através desta profunda união com Cristo, nos unamos com a comunidade paroquial (p.ex. hoje na missa).
+A participação na Sagrada Comunhão une-nos a Cristo, e assim todos nós estamos unidos uns aos outros n'Ele. Vale a pena aproximarmo-nos o mais frequentemente possível da mesa do Senhor, para que, através desta profunda união com Cristo, nos unamos à comunidade paroquial (p. ex. hoje na missa).
 
 Unidos!
 =======
 
-* Com que saio do retiro? O que mudo desde hoje na minha vivência da unidade e como vou construí-la?
+* Com que saio do retiro? O que mudo a partir de hoje na forma como vivo a unidade e como a vou construir?
 
-* De que maneira posso introduzir a unidade no meu ambiente?
+* De que maneira posso levar a unidade ao meu ambiente?
 
-Está bem recordar no final agradecer ao grupo pelo tempo passado juntos, por esta descoberta comum do caminho para a unidade plena na Igreja.
+No final, é bom lembrar-se de agradecer ao grupo o tempo passado juntos, esta descoberta comum do caminho para a unidade plena na Igreja.
