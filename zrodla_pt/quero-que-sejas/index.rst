@@ -1,12 +1,12 @@
 Quero que sejas
 ###############
 
-Data de criação dos roteiros:
+Data de criação dos esquemas:
     Outono de 2017
 Local do primeiro retiro:
-    Kokotek, diocese de Gliwice (Polônia)
-Local de criação dos roteiros:
-    Diocese de Gliwice (Polônia)
+    Kokotek, diocese de Gliwice (Polónia)
+Local de criação dos esquemas:
+    Diocese de Gliwice (Polónia)
 Grupo-alvo:
     Retiro aberto para pessoas de 13 a 32 anos
 Descrição do retiro:
@@ -14,7 +14,7 @@ Descrição do retiro:
 
 .. only:: html
 
-    .. rubric:: Lista de roteiros dos encontros em grupo
+    .. rubric:: Lista de esquemas dos encontros em grupo
 
 .. toctree::
    o-inicio-da-viagem.rst
