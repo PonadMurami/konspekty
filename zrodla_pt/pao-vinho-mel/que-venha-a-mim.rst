@@ -6,113 +6,113 @@ Encontro 2. - "Que venha a Mim"
 Introdução para o animador
 ==========================
 
-Este encontro baseia-se em dois elementos importantes relacionados à celebração do Sukkot - a tradição de convidar hóspedes para a tenda, e o carregamento de água da piscina de Siloé. Queremos tratar esses costumes como ponto de partida para refletir sobre nossa própria fé e seus três aspectos - hospitalidade (fé que convida), esforço (fé que exige) e liberdade (fé que liberta). **Durante o encontro utilizaremos materiais que estão no caderno**, por isso vale a pena antes do encontro garantir que os participantes os tenham consigo. Nem todas as perguntas precisam ser feitas, mas queremos que todos os três aspectos da fé sejam abordados. Não propomos nenhuma oração específica para o início e fim do encontro, deixamos liberdade nessa questão. Acreditamos que cada animador adaptará o conteúdo deste encontro ao seu grupo, para que seja o mais frutífero possível ;)
+Este encontro baseia-se em dois elementos importantes ligados à celebração do Sukkot – a tradição de convidar hóspedes para a tenda e o transporte da água da piscina de Siloé. Queremos tomar estes costumes como ponto de partida para refletir sobre a nossa própria fé e os seus três aspetos – a hospitalidade (fé que convida), o esforço (fé que exige) e a liberdade (fé que liberta). **Durante o encontro vamos usar materiais que se encontram no caderno**, por isso convém, antes do encontro, garantir que os participantes os tragam consigo. Não é preciso fazer todas as perguntas, mas queremos que os três aspetos da fé sejam abordados. Não propomos nenhuma oração concreta para o início e o fim do encontro; deixamos liberdade nesta questão. Acreditamos que cada animador vai adaptar o conteúdo deste encontro ao seu grupo, para que seja o mais frutuoso possível ;)
 
 Introdução
 ==========
 
-Estamos após a experiência de construir juntos a tenda e a conversa online com convidados especiais. Compartilhemos brevemente nossas impressões:
+Acabámos de viver a experiência de construir juntos a tenda e a conversa online com convidados especiais. Partilhemos brevemente as nossas impressões:
 
-- O que foi para mim construir a tenda? O que levo disso para mim?
-- O que mais me marcou da conversa conduzida com nosso convidado?
-- Se eu pudesse convidar qualquer pessoa para nossa tenda - quem seria? Por que exatamente essa pessoa?
+- O que foi para mim construir a tenda? O que levo daí para mim?
+- O que mais me ficou da conversa com o nosso convidado?
+- Se pudesse convidar qualquer pessoa para a nossa tenda, quem seria? Porquê precisamente essa pessoa?
 
-Olhemos agora um pouco mais de perto a própria tradição de convidar hóspedes durante o Sukkot.
+Olhemos agora um pouco mais de perto para a própria tradição de convidar hóspedes durante o Sukkot.
 
 Fé que convida
 ==============
 
-Na tradição judaica acreditava-se que a cada dia da festa do Sukkot visitam a tenda os ancestrais espirituais do povo judeu, conhecidos como Ushpizin (do aramaico: "hóspedes").
+Na tradição judaica acreditava-se que, em cada dia da festa do Sukkot, a cabana era visitada pelos antepassados espirituais do povo judeu, conhecidos como Ushpizin (do aramaico: "hóspedes").
 
-Abraão, por exemplo, deixou a casa de seu pai e foi para uma terra estrangeira por ordem de Deus. José foi vendido como escravo para o Egito. E Moisés fugiu do Egito para Midiã, onde encontrou Deus na sarça ardente. Assim como os Ushpizin abandonaram o que era conhecido e confortável, a serviço do mandamento de Deus, assim nós no Sukkot deixamos a segurança de nossas casas em favor de um abrigo temporário por ordem de Deus. Esta tradição nos ensina que a verdadeira fé é inclusiva, aberta a todos. A festa do Sukkot é projetada para que cada um se encontre nela.
+Abraão, por exemplo, deixou a casa de seu pai e partiu para uma terra estrangeira por ordem de Deus. José foi vendido como escravo para o Egito. E Moisés fugiu do Egito para Madiã, onde encontrou Deus na sarça ardente. Tal como os Ushpizin deixaram o que era conhecido e cómodo para obedecer à ordem de Deus, também nós, no Sukkot, deixamos a segurança das nossas casas por um abrigo provisório, por indicação de Deus. Esta tradição ensina-nos que a verdadeira fé é inclusiva, aberta a todos. A festa do Sukkot está pensada de modo que cada um se encontre nela.
 
-A fé não é um círculo fechado destinado apenas aos escolhidos – é uma casa aberta, na qual cada um encontrará lugar. Não somos nós os anfitriões da fé, mas ela nos acolhe, nos convida e nos dá espaço para crescer. Independentemente de nossa história, fraquezas, dúvidas ou quedas, a fé nos acolhe como somos.
+A fé não é um círculo fechado destinado apenas a alguns eleitos – é uma casa aberta, onde cada um encontra lugar. Não somos nós os anfitriões da fé; é ela que nos acolhe, nos convida e nos dá espaço para crescer. Independentemente da nossa história, fraquezas, dúvidas ou quedas, a fé acolhe-nos tal como somos.
 
-- Como recebo a fé? Como no espaço da minha vida descubro sua hospitalidade?
-- De que maneira posso aprender a receber a fé como dom, e não como propriedade?
+- Como acolho a fé? Como descubro a sua hospitalidade no espaço da minha vida?
+- De que maneira posso aprender a receber a fé como um dom, e não como uma propriedade?
 
-A festa do Sukkot para os judeus é uma festa alegre. Celebração, alegria da verdade revelada. A fonte da fé em si deve constituir um convite para todos aqueles que ainda buscam essa fé:
+Para os judeus, a festa do Sukkot é uma festa alegre: celebração, alegria pela verdade revelada. A própria fonte da fé deve ser um convite para todos os que ainda procuram essa fé:
 
-    Celebrarás a Festa das Tendas durante sete dias, depois de recolheres os produtos da tua eira e do teu lagar. Nesta festa te alegrarás, tu, teu filho e tua filha, teu servo e tua serva, bem como o levita, o estrangeiro, o órfão e a viúva que estão dentro das tuas portas. Durante sete dias celebrarás a festa em honra do Senhor, teu Deus, no lugar que o Senhor escolher, porque o Senhor, teu Deus, te abençoará em todas as tuas colheitas e em todo trabalho das tuas mãos, e estarás completamente alegre.
+    Celebrarás a festa das Tendas durante sete dias, depois de teres recolhido o produto da tua eira e do teu lagar. Alegrar-te-ás nesta festa, tu, o teu filho e a tua filha, o teu servo e a tua serva, o levita, o estrangeiro, o órfão e a viúva que vivem dentro das tuas portas. Durante sete dias celebrarás a festa em honra do Senhor, teu Deus, no lugar que o Senhor escolher, porque o Senhor, teu Deus, te abençoará em todas as tuas colheitas e em todo o trabalho das tuas mãos, para que vivas plenamente feliz.
 
     -- Dt 16,13-15
 
-- Qual é para mim o maior desafio, nessa forma de convidar pessoas que ainda buscam a verdade?
-- O que posso fazer para transformar minha vivência da fé em Festa do Sukkot?
+- Qual é para mim o maior desafio nesta forma de convidar as pessoas que ainda procuram a verdade?
+- O que posso fazer para transformar a minha vivência da fé numa festa do Sukkot?
 
-Um dos elementos da festa do Sukkot era a "reunião" de objetos simbólicos: o fruto do etrog, o ramo da palmeira, a murta e o salgueiro:
+Um dos elementos da festa do Sukkot era "juntar" objetos simbólicos: o fruto do etrog, um ramo de tamareira, a murta e o salgueiro:
 
-    No décimo quinto dia do sétimo mês, quando tiverdes recolhido os produtos da terra, celebrareis a festa do Senhor durante sete dias. O primeiro dia será de descanso solene e o oitavo dia também será de descanso solene. **No primeiro dia tomareis frutos de árvores formosas, ramos de palmeiras, ramos de árvores frondosas e salgueiros das ribeiras**. E vos alegrareis diante do Senhor, vosso Deus, durante sete dias.
+    No dia quinze do sétimo mês, quando tiverdes recolhido os produtos da terra, celebrareis a festa do Senhor durante sete dias. O primeiro dia será de repouso solene, e o oitavo dia também será de repouso solene. **No primeiro dia, tomareis frutos de árvores formosas, ramos de palmeira, ramos de árvores frondosas e salgueiros das ribeiras**, e alegrar-vos-eis diante do Senhor, vosso Deus, durante sete dias.
 
     -- Lv 23,39-40
 
-O animador mostra ilustrações preparadas dos objetos com suas características descritas e ilustrações das características das pessoas (ex. É piedoso, mas não conhece a Torá). A tarefa dos participantes é combinar o objeto com a característica que descreve a pessoa.
+O animador mostra ilustrações já preparadas dos objetos, com a legenda das suas características, e ilustrações de características de pessoas (p. ex. "É piedoso, mas não conhece a Torá"). A tarefa dos participantes é fazer corresponder cada objeto à característica que descreve a pessoa.
 
 .. image:: lulaw.jpg
    :align: center
 
-O rito de reunir os quatro objetos do Sukkot nos conscientiza de que cada um de nós, apesar de características, experiências e tradições únicas, é um elemento inseparável de uma comunidade maior. Isso nos lembra que a diversidade de nossas convicções e formas de vida enriquece o todo, e cada um de nós contribui de forma essencial para construir um mundo harmonioso e coerente.
+O rito de juntar os quatro objetos do Sukkot faz-nos tomar consciência de que cada um de nós, apesar das suas características, experiências e tradições únicas, é parte inseparável de uma comunidade maior. Recorda-nos que a diversidade das nossas convicções e modos de vida enriquece o todo e que cada um de nós dá um contributo essencial para construir um mundo harmonioso e coeso.
 
-- Como recebo a fé que nos acolhe como crentes como seus hóspedes – tanto os profundamente dedicados, os da tradição, instruídos mas não praticantes, quanto aqueles que se sentem distantes de Deus?
+- Como vejo uma fé que nos acolhe a nós, crentes, como seus hóspedes – tanto os profundamente dedicados como os que vêm da tradição, instruídos mas não praticantes, e também os que se sentem afastados de Deus?
 
-Celebrar momentos importantes e alegres em nossa vida muitas vezes faz com que queiramos celebrá-los junto com o maior número possível de pessoas. Um bom exemplo disso pode ser um casamento, para o qual geralmente convidamos a família próxima e distante, bem como amigos e conhecidos de diferentes ambientes. Todos se unem naquele dia junto com o jovem casal na alegria comum. Quanto essa perspectiva na fé pode mudar o olhar, por exemplo, sobre a própria Eucaristia, que definitivamente mais do que uma coleção de alguns rituais conhecidos apenas pelos iniciados, é antes de tudo uma festa que nos reúne em torno de uma mesa.
+Quando celebramos momentos importantes e alegres da nossa vida, muitas vezes queremos fazê-lo com o maior número possível de pessoas. Um bom exemplo disso é um casamento, para o qual costumamos convidar a família próxima e afastada, bem como amigos e conhecidos de diferentes meios. Nesse dia, todos se unem aos noivos numa alegria comum. Quanto esta perspetiva na fé pode mudar o nosso olhar, por exemplo, sobre a própria Eucaristia, que, muito mais do que um conjunto de rituais conhecidos apenas pelos iniciados, é antes de mais um banquete que nos reúne à volta de uma só mesa.
 
 Fé que exige
 ============
 
-.. note:: Este ponto baseia-se no capítulo 9 do Evangelho de João, que conta inteiramente uma história. Durante o próprio encontro lemos apenas os fragmentos mais importantes, mas encorajamos os líderes a lerem o todo em preparação, isso permitirá captar melhor o contexto.
+.. note:: Este ponto baseia-se no capítulo 9 do Evangelho de João, que conta do princípio ao fim uma única história. Durante o encontro lemos apenas os fragmentos mais importantes, mas encorajamos os animadores a lerem o capítulo inteiro durante a preparação, o que permitirá captar melhor o contexto.
 
-Um elemento importante da celebração da festa do Sukkot é também o rito de extrair água da piscina de Siloé. O sacerdote transporta um jarro cheio até o templo, para lá derramar sobre o altar, pedindo chuva e colheita - este rito tornava-se não apenas uma súplica pela abertura das portas do céu e o envio de chuvas abundantes do período de inverno, mas com o tempo, quando aumentavam os anseios por mudança de situação, quando a fome espiritual crescia entre os filhos de Israel, tornava-se um clamor pelo derramamento das fontes da salvação, Rucha ha-Kodesz, sobre a terra ressecada dos corações humanos, dos assuntos e dos destinos. O caminho que o sacerdote percorre não é fácil e agradável - a rota levava subindo e não era muito curta.
+Um elemento importante da celebração do Sukkot é também o rito de tirar água da piscina de Siloé. O sacerdote leva o jarro cheio até ao templo, para aí derramar a água sobre o altar, pedindo chuva e boas colheitas. Este rito não era apenas uma súplica para que se abrissem as portas do céu e caíssem as chuvas abundantes do inverno; com o tempo, à medida que crescia o desejo de que a situação mudasse e aumentava a fome espiritual entre os filhos de Israel, tornou-se um clamor para que as fontes da salvação, a Ruach ha-Kodesh, se derramassem sobre a terra ressequida dos corações, das situações e dos destinos humanos. O caminho que o sacerdote percorria não era fácil nem agradável – o percurso era a subir e não era nada curto.
 
-Olhemos agora para a história do Evangelho, na qual uma certa pessoa teve que percorrer esse mesmo caminho:
+Olhemos agora para uma história do Evangelho, em que uma pessoa teve de percorrer esse mesmo caminho:
 
-    Ao passar, Jesus viu um homem cego de nascença. Seus discípulos perguntaram-lhe: "Rabi, quem pecou para que este homem nascesse cego: ele ou seus pais?". Jesus respondeu: "Nem ele pecou nem seus pais, mas isso aconteceu para que nele se manifestem as obras de Deus. Enquanto é dia, é necessário que realizemos as obras daquele que me enviou. Vem a noite, e então ninguém poderá agir. Enquanto estou no mundo, sou a luz do mundo". Dizendo isso, Jesus cuspiu no chão, fez um pouco de lama com a saliva, aplicou-a nos olhos do cego e ordenou-lhe: "Vai e lava-te na piscina de Siloé" – que significa: Enviado. Ele foi, lavou-se e voltou vendo.
+    Jesus, ao passar, viu um homem cego de nascença. Os discípulos perguntaram-Lhe: «Rabi, quem pecou para ele nascer cego? Ele ou os seus pais?». Jesus respondeu-lhes: «Nem ele pecou nem os seus pais, mas aconteceu assim para se manifestarem nele as obras de Deus. É preciso que realizemos, enquanto é dia, as obras d'Aquele que Me enviou. Vai chegar a noite, em que ninguém pode trabalhar. Enquanto estou no mundo, sou a luz do mundo». Dito isto, cuspiu em terra, fez com a saliva um pouco de lodo, ungiu com ele os olhos do cego e disse-lhe: «Vai lavar-te à piscina de Siloé» – que quer dizer "Enviado". Ele foi, lavou-se e voltou a ver.
 
     -- Jo 9,1-7
 
-A cura de uma pessoa cega de nascença é considerada pelos judeus como um dos milagres mais extraordinários, que requer a intervenção especial do próprio Deus. Jesus primeiro cria lama e a aplica nos olhos do doente, depois ordena que ele se lave na Piscina de Siloé, simbolizando o Espírito Santo, cujo envio anuncia. Jesus não tanto realiza a cura, mas recria esse homem, assim como Deus modelou Adão do pó da terra e soprou nele o sopro da vida. A cura não aconteceu imediatamente, o cego teve primeiro que percorrer o caminho até a piscina, para depois voltar transformado. Primeiro teve que experimentar a fraqueza e a total dependência dos outros, para poder enxergar. A fé exige de nós confronto com nossa própria pecaminosidade e é um caminho a percorrer, que embora emocionante e alegre, também pode ser difícil e exigente.
+A cura de uma pessoa cega de nascença é considerada pelos judeus um dos milagres mais extraordinários, que exige uma intervenção especial do próprio Deus. Jesus primeiro faz lodo e põe-no nos olhos do doente e depois manda-o lavar-se na piscina de Siloé, que simboliza o Espírito Santo, cujo envio Ele anuncia. Jesus não se limita a curar: cria aquele homem de novo, tal como Deus modelou Adão do pó da terra e soprou nele o sopro da vida. A cura não aconteceu de imediato: o cego teve primeiro de percorrer o caminho até à piscina, para depois voltar transformado. Primeiro teve de experimentar a fraqueza e a total dependência dos outros, para poder ver. A fé exige de nós que nos confrontemos com o nosso próprio pecado e é um caminho a percorrer que, embora empolgante e alegre, também pode ser difícil e exigente.
 
-- De que maneira eu descreveria meu desenvolvimento espiritual? O que foi mais difícil para mim nesse caminho?
-- Em quais espaços me sinto mais dependente dos outros?
-- O que em mim precisa ser recriado?
+- Como descreveria o meu crescimento espiritual? O que foi mais difícil para mim neste caminho?
+- Em que áreas me sinto mais dependente dos outros?
+- O que em mim precisa de ser criado de novo?
 
-A história desse cego descrita no Evangelho não termina na própria cura. Devido à grande importância que tinha e ao fato de ter sido realizada no sábado, desperta grande interesse entre os fariseus, que convocam esse homem e seus pais para interrogatório. Querem questionar a credibilidade e questionar a capacidade de Jesus de realizar um milagre tão grande, mas o interrogado declara que seu curador deve vir de Deus, caso contrário não poderia ter restaurado sua visão. Isso resulta finalmente em sua expulsão da sinagoga, e consequentemente, em sua exclusão da comunidade. Antes marginalizado devido à deficiência, agora rejeitado devido à fé em Jesus, encontra-se com ele novamente - leiamos:
+A história deste cego narrada no Evangelho não termina com a cura. Por ter sido um acontecimento tão importante, e ainda por cima realizado ao sábado, desperta grande interesse entre os fariseus, que chamam aquele homem e os seus pais para os interrogar. Querem pôr em causa a credibilidade de Jesus e a sua capacidade de realizar um milagre tão grande, mas o interrogado declara que quem o curou tem de vir de Deus, pois de outro modo não lhe poderia ter devolvido a vista. Isso acaba por levar à sua expulsão da sinagoga e, consequentemente, à exclusão da comunidade. Antes marginalizado por causa da deficiência, agora rejeitado por causa da fé em Jesus, encontra-se de novo com Ele – leiamos:
 
-    Jesus soube que o tinham expulsado. Quando o encontrou, perguntou: "Acreditas no Filho do Homem?". Ele respondeu: "Quem é ele, Senhor, para que eu acredite?". Então Jesus declarou: "É aquele que viste e que está falando contigo". Ele disse: "Creio, Senhor", e prostrou-se diante dele. E Jesus disse: "Vim a este mundo para julgar: Os que não veem, recuperarão a vista, e os que veem, ficarão cegos".
+    Jesus soube que o tinham expulsado e, quando o encontrou, perguntou-lhe: «Tu acreditas no Filho do homem?». Ele respondeu: «Quem é, Senhor, para eu acreditar n'Ele?». Disse-lhe Jesus: «Já O viste: é Aquele que está a falar contigo». Ele disse: «Eu creio, Senhor», e prostrou-se diante d'Ele. Então Jesus disse: «Eu vim a este mundo para um juízo: para que os que não veem vejam e os que veem fiquem cegos».
 
     -- Jo 9,35-39
 
-Este é um dos poucos casos descritos no Evangelho em que Jesus encontra novamente uma pessoa que curou. O Filho do Homem não é mais para esse homem um Messias inatingível e anônimo, mas alguém que conheceu e experimentou sua ação. Agora, quando recuperou a vista, tem em si a disposição de arriscar e apostar tudo naquele que o curou.
+Este é um dos poucos casos narrados no Evangelho em que Jesus volta a encontrar alguém que curou. Para este homem, o Filho do homem já não é um Messias inacessível e anónimo, mas alguém que conheceu e cuja ação experimentou. Agora que vê, está disposto a arriscar e a apostar tudo n'Aquele que o curou.
 
-- Quando Jesus se tornou para mim aquele que vi?
-- Em quais questões é mais difícil para mim confiar em Deus?
+- Quando é que Jesus se tornou para mim Aquele que vi?
+- Em que questões me é mais difícil confiar em Deus?
 - O que significa para mim crer?
 
-O rito de carregar água da piscina de Siloé até o templo é repetido por sete dias consecutivos. Apesar do esforço que isso envolve, tem um caráter extremamente alegre - os rabinos, olhando para trás, diziam que quem não viu a cerimônia de extração da água, não viu em sua vida verdadeira alegria. A fé exige conversão contínua, trabalho constante sobre si mesmo e ao mesmo tempo total confiança em Deus e consciência de como somos dependentes dele. No entanto, essa perspectiva também tem algo libertador.
+O rito de levar a água da piscina de Siloé até ao templo repete-se durante sete dias seguidos. Apesar do esforço que implica, tem um caráter extremamente alegre – os rabinos, olhando para trás, diziam que quem não tinha visto a cerimónia da tiragem da água nunca tinha visto na vida a verdadeira alegria. A fé exige uma conversão contínua, um trabalho constante sobre si mesmo e, ao mesmo tempo, uma entrega total a Deus e a consciência de quanto dependemos d'Ele. No entanto, esta perspetiva também tem algo de libertador.
 
 Fé que liberta
 ==============
 
-Um momento especial durante as celebrações do Sukkot era o sétimo dia - grande louvor - Hosanna Raba, vivido com grande emoção, sendo ao mesmo tempo uma oração pela salvação dos pecados e pelo perdão. No Evangelho de João temos descrito um evento que acontecia exatamente então:
+Um momento especial das celebrações do Sukkot era o sétimo dia – o grande louvor, Hosanna Raba –, vivido com grande entusiasmo e que era ao mesmo tempo uma oração pela libertação dos pecados e pelo perdão. O Evangelho de João descreve um acontecimento que se deu precisamente nesse dia:
 
-    No último e mais solene dia da festa, Jesus, de pé, exclamou em alta voz: «Se alguém tem sede, venha a mim e beba! Quem crê em mim, como diz a Escritura, do seu interior fluirão rios de água viva». Ele disse isso a respeito do Espírito, que os que nele cressem haviam de receber; pois o Espírito ainda não tinha sido dado, porque Jesus ainda não tinha sido glorificado.
+    No último dia, o mais solene da festa, Jesus, de pé, exclamou em alta voz: «Se alguém tem sede e crê em Mim, venha a Mim e beba! Como diz a Escritura, do seu seio correrão rios de água viva». Disse isto referindo-Se ao Espírito que haviam de receber os que acreditassem n'Ele. De facto, o Espírito ainda não tinha sido dado, porque Jesus ainda não tinha sido glorificado.
 
     -- Jo 7,37-39
 
-- Como a fé em Cristo liberta segundo este fragmento?
+- Segundo este fragmento, de que modo liberta a fé em Cristo?
 
-Jesus não critica a prática em si, mas indica que o ritual tradicional é apenas um anúncio daquilo que virá em plenitude em sua pessoa e através do dom do Espírito Santo. Através da metáfora da "água viva" Jesus mostra que a verdadeira bênção não vem de rituais externos, mas de uma relação profunda com Deus, que transforma a vida.
+Jesus não critica a prática em si, mas mostra que o ritual tradicional é apenas um anúncio daquilo que virá em plenitude na Sua pessoa e através do dom do Espírito Santo. Com a metáfora da "água viva", Jesus mostra que a verdadeira bênção não vem de rituais exteriores, mas de uma relação profunda com Deus, que transforma a vida.
 
-Essa reinterpretação enfatiza que a fé que liberta não consiste apenas em observar rituais, mas em abrir o coração à ação do Espírito Santo. Essa abertura traz transformação e renovação interior que ultrapassam o que os ritos tradicionais oferecem.
+Esta reinterpretação sublinha que a fé que liberta não consiste apenas em observar rituais, mas em abrir o coração à ação do Espírito Santo. Essa abertura traz uma transformação e uma renovação interior que ultrapassam o que os ritos tradicionais oferecem.
 
-- Que diferenças você percebe entre a observância formal dos rituais e a experiência autêntica de transformação do coração? Quais são suas reflexões sobre isso?
-- De que maneira, cuidando da observância dos rituais, posso experimentar a fé viva?
-- Como você interpreta o conceito de "água viva" em sua vida?
+- Que diferenças vês entre a observância formal dos rituais e a experiência autêntica da transformação do coração? Que reflexões tens sobre isto?
+- De que maneira, ao cuidar da observância dos rituais, posso fazer a experiência de uma fé viva?
+- Como interpretas a "água viva" na tua vida?
 
 Resumo e aplicação
 ==================
 
-Passando pelas tradições judaicas encontramo-nos com três aspectos de nossa fé: hospitaleiro, exigente e libertador. A fé é um dom que recebemos. Cada um de nós vive sua fé de maneira diferente. Preparando-nos para a conferência que se aproxima, façamo-nos perguntas:
+Percorrendo as tradições judaicas, encontrámos três aspetos da nossa fé: a fé que acolhe, a que exige e a que liberta. A fé é um dom que recebemos. Cada um de nós vive a sua fé de maneira diferente. Ao prepararmo-nos para a próxima conferência, façamo-nos estas perguntas:
 
-- Por qual dos aspectos sou mais grato a Deus?
-- Qual aspecto da minha fé exige de mim trabalho especial?
+- Por qual destes aspetos estou mais grato a Deus?
+- Que aspeto da minha fé exige de mim um trabalho especial?
