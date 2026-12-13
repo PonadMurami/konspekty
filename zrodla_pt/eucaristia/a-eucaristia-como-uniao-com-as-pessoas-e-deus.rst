@@ -1,5 +1,5 @@
-Encontro 3. - A Eucaristia como união com as pessoas e Deus
-***********************************************************
+Encontro 3. - A Eucaristia como união com as pessoas e com Deus
+****************************************************************
 
 .. tags:: conteudo|eucaristia|Eucaristia, conteudo|unidade|Unidade, conteudo|comunidade|Comunidade, conteudo|amor|Amor, metodo|trabalho-com-texto|Trabalho com texto, tipo|mistagogico|Mistagógico
 
@@ -8,102 +8,102 @@ Introdução para o Animador
 
 O objetivo do encontro de hoje é:
 
-1. chamar atenção para a necessidade de preparação para a Eucaristia;
-2. mostrar a unidade das pessoas através do prisma da recepção do Corpo e Sangue de Cristo;
-3. mostrar a Eucaristia como fonte de atitudes que devemos praticar em nossa vida cotidiana.
+1. chamar a atenção para a necessidade de nos prepararmos para a Eucaristia;
+2. mostrar a unidade das pessoas através do prisma da receção do Corpo e do Sangue de Cristo;
+3. mostrar a Eucaristia como fonte de atitudes que devemos praticar na nossa vida quotidiana.
 
-O encontro de hoje acontece após a Eucaristia de domingo, por isso as conclusões e propostas se referirão a cada missa seguinte após o retorno para casa, sem a comunidade de retiro. Por isso, a coisa mais importante é conscientizarmos os participantes sobre essas novas comunidades, muitas vezes pessoas casuais, para que antes de tudo mostremos no encontro de hoje a unidade e igualdade das pessoas que participam da missa e se alimentam do Corpo e Sangue de Cristo. O segundo ponto importante é mostrar a missa como fonte de atitudes e modelo a seguir em nossa vida cotidiana, mostrar a Eucaristia, onde acontece a comunidade perfeita das pessoas em Deus, que devemos buscar criar também fora da igreja.
+O encontro de hoje realiza-se depois da Eucaristia de domingo, por isso as conclusões e os propósitos dirão respeito a cada uma das missas seguintes, depois do regresso a casa, já sem a comunidade do retiro. Por isso, o mais importante é consciencializarmos os participantes destas novas comunidades, muitas vezes de pessoas que se juntam por acaso, e mostrarmos, antes de mais, no encontro de hoje, a unidade e a igualdade das pessoas que participam na missa e se alimentam do Corpo e do Sangue de Cristo. O segundo ponto importante é mostrar a missa como fonte de atitudes e modelo a seguir na nossa vida quotidiana; mostrar a Eucaristia, onde se realiza a comunidade perfeita das pessoas em Deus, que devemos procurar construir também fora da igreja.
 
-Hoje o mais importante é referir-se às vivências, sentimentos dos participantes. Que contem como viveram essas missas durante estes retiros, se diferiam de outras até então por eles vividas. Esta reflexão pode seguir segundo as perguntas no esquema, mas também pode abordar outros momentos da missa. A coisa mais importante nesta parte é extrair atitudes concretas que vamos buscar introduzir em nossa vida após o retorno. Este encontro tem antes de tudo caráter de partilha. É preciso "ajudar" os participantes a lembrar fragmentos importantes da Eucaristia, e até buscar pelo em ovo, provocar a expressão de sua opinião.
+Hoje o mais importante é partir das vivências e dos sentimentos dos participantes. Que contem como viveram as missas durante este retiro, se foram diferentes das que tinham vivido até agora. Esta reflexão pode seguir as perguntas do esquema, mas também pode abordar outros momentos da missa. O mais importante nesta parte é chegar a atitudes concretas que vamos procurar introduzir na nossa vida depois do regresso. Este encontro tem, antes de mais, um caráter de partilha. É preciso "ajudar" os participantes a recordar momentos importantes da Eucaristia, e até procurar pelo em ovo, provocá-los a darem a sua opinião.
 
 A Eucaristia como presença salvífica de Jesus na comunidade dos fiéis
 ======================================================================
 
-    No primeiro dia dos Ázimos, quando se oferecia a Páscoa, os discípulos de Jesus perguntaram-lhe: «Onde queres que vamos preparar para que possas comer a Páscoa?» E enviou dois de seus discípulos com esta ordem: «Ide à cidade, e vos encontrará um homem carregando um cântaro de água. Segui-o e, onde ele entrar, direis ao dono da casa: O Mestre pergunta: onde está para Mim a sala, na qual poderia comer a Páscoa com meus discípulos? Ele vos mostrará no andar superior uma sala grande, estendida e pronta. Lá preparareis para nós». Os discípulos partiram e chegaram à cidade, onde encontraram, como lhes disse, e prepararam a Páscoa.
+    No primeiro dia dos Ázimos, em que se imolava o cordeiro pascal, os discípulos perguntaram a Jesus: «Onde queres que vamos fazer os preparativos para comeres a Páscoa?» Jesus enviou dois dos seus discípulos e disse-lhes: «Ide à cidade e virá ao vosso encontro um homem com uma bilha de água. Segui-o e, onde ele entrar, dizei ao dono da casa: O Mestre pergunta: Onde está a sala em que hei de comer a Páscoa com os meus discípulos? Ele vos mostrará uma grande sala no andar de cima, alcatifada e pronta. Preparai-nos lá o que é preciso». Os discípulos partiram e foram à cidade; encontraram tudo como Jesus lhes tinha dito e prepararam a Páscoa.
 
     -- Mc 14,12-16
 
-Durante a última ceia ao redor de Jesus reuniram-se 12 apóstolos. Eles eram o germe da Igreja, da comunidade que podemos viver atualmente. Antes de comer a ceia, Jesus ordena aos discípulos que preparem a sala. Deve ser "grande, estendida e pronta". Também nós devemos nos preparar para o encontro com Deus.
+Na última ceia, os 12 apóstolos reuniram-se à volta de Jesus. Eles foram o gérmen da Igreja, da comunidade que hoje podemos viver. Antes da ceia, Jesus manda os discípulos preparar a sala. Deve ser "grande, alcatifada e pronta". Também nós devemos preparar-nos para o encontro com Deus.
 
-* Como é minha preparação para a Eucaristia? (Ao marcar um encontro importante com alguém próximo ao nosso coração, nos preparamos bem — aparência, pontualidade, andamento da conversa.)
+* Como é a minha preparação para a Eucaristia? (Quando marcamos um encontro importante com alguém que nos é querido, preparamo-nos bem — o aspeto, a pontualidade, o rumo da conversa.)
 
 Leiamos:
 
-    O pão que partimos, não é participação no Corpo de Cristo? Porque há um só pão, nós, que somos muitos, formamos um só Corpo. Pois todos participamos do mesmo pão
+    O pão que partimos não é comunhão com o Corpo de Cristo? Uma vez que há um único pão, nós, embora muitos, formamos um só corpo, porque todos participamos do único pão
 
     -- 1 Cor 10,16-17
 
-    O que na realidade é o pão? É o Corpo de Cristo. Em que se tornam aqueles que o recebem? Corpo de Cristo; mas não muitos corpos, mas um só corpo. Na verdade, assim como o pão é unidade, embora seja composto de muitos grãos, que embora não se conheçam, nele se encontram, de modo que sua diversidade desaparece em sua perfeita união — da mesma forma também nós estamos mutuamente unidos entre nós, e todos juntos com Cristo
+    O que é, na realidade, o pão? É o Corpo de Cristo. Em que se tornam aqueles que o recebem? No Corpo de Cristo; não em muitos corpos, mas num só corpo. De facto, assim como o pão é uma unidade, embora seja feito de muitos grãos, que, sem se conhecerem, nele se encontram, de modo que a sua diversidade desaparece na sua perfeita união — do mesmo modo também nós estamos unidos uns aos outros, e todos juntos com Cristo
 
     -- Comentário de São João Crisóstomo
 
-A Eucaristia, e especialmente receber Jesus na Comunhão, faz com que nos tornemos um com todos que recebem este Corpo. Nossa diversidade constrói a comunidade.
+A Eucaristia, e sobretudo receber Jesus na Comunhão, faz com que nos tornemos um com todos os que recebem este Corpo. A nossa diversidade constrói a comunidade.
 
-* Qual é minha relação, atitude para com os demais participantes da Missa?
+* Qual é a minha relação, a minha atitude para com os outros participantes da Missa?
 
-* Consigo aceitar e reconciliar-me com a diversidade das pessoas que participam da Eucaristia?
+* Sou capaz de aceitar a diversidade das pessoas que participam na Eucaristia e de me reconciliar com ela?
 
 * O que significa para mim que esta diversidade desaparece em Jesus? Como entendo estas palavras?
 
-    Se, pois, trouxeres tua oferta ao altar e ali te lembrares de que teu irmão tem algo contra ti, deixa ali tua oferta diante do altar, e vai primeiro reconciliar-te com teu irmão! Depois vem e oferece tua oferta!
+    Portanto, se fores apresentar a tua oferta ao altar e ali te recordares de que o teu irmão tem alguma coisa contra ti, deixa lá a tua oferta diante do altar e vai primeiro reconciliar-te com o teu irmão! Depois, vem apresentar a tua oferta!
 
     -- Mt 5,23-24
 
-Jesus nos chama para que saibamos nos perdoar mutuamente. Para que possamos sem ira participar do Sacrifício de Cristo. Os judeus antes de se sentarem à ceia com a família, amigos lavavam as mãos. Além dos aspectos higiênicos, isso fazia com que fosse preciso relaxar a mão. Já não se podia ter a mão fechada em punho. O relaxamento da mão fazia com que todas as emoções ruins fossem embora, a pessoa se acalmasse. Atualmente, a mesma função, e talvez ainda maior, expressa a transmissão do "sinal da paz". Através deste gesto nos unimos com outras pessoas, nos transmitimos mutuamente a paz, a paz cristã — ou seja, libertação de todas as preocupações, cuidados, raiva, ira, etc.
+Jesus chama-nos a sabermos perdoar-nos mutuamente. A podermos participar no Sacrifício de Cristo sem ira. Os judeus, antes de se sentarem à mesa com a família e os amigos, lavavam as mãos. Além das razões de higiene, isso obrigava a descontrair a mão. Já não se podia ter a mão cerrada num punho. Ao descontrair a mão, todas as más emoções iam-se embora e a pessoa acalmava-se. Hoje, essa mesma função, e talvez ainda maior, é expressa pelo "gesto da paz". Através deste gesto unimo-nos às outras pessoas, transmitimos uns aos outros a paz, a paz de Cristo — ou seja, a libertação de todas as preocupações, inquietações, irritações, ira, etc.
 
-* Consigo perdoar e reconciliar-me antes de entrar na igreja?
+* Sou capaz de perdoar e de me reconciliar antes de entrar na igreja?
 
-* Que papel em minha vivência da Eucaristia tem o "sinal da paz"? É apenas dar a mão, porque é assim que se faz? Consigo na missa dar a mão àqueles que magoei, àqueles que me magoaram?
+* Que papel tem o "gesto da paz" na minha vivência da Eucaristia? É apenas dar a mão, porque fica bem? Sou capaz de, na missa, dar a mão àqueles que magoei, àqueles que me magoaram?
 
-A participação deve ser ativa!
-==============================
+A participação tem de ser ativa!
+================================
 
-A participação na missa deve ser ativa. Não se pode ser apenas ouvinte, alguém que observa de lado. Para que o encontro possa ocorrer, para que seja frutífero e benéfico para ambas as partes, deve haver participação ativa dessas 2 partes.
+A participação na missa tem de ser ativa. Não se pode ser apenas ouvinte, alguém que observa de fora. Para que o encontro possa acontecer, para que seja fecundo e proveitoso para ambas as partes, é necessária a participação ativa dessas 2 partes.
 
-* Quais são minhas respostas aos apelos do sacerdote?
+* Como são as minhas respostas às invocações do sacerdote?
 
-* Respondo de todo, ou apenas escuto o que os outros dizem? Qual é meu envolvimento no canto durante a liturgia?
+* Respondo de todo, ou limito-me a ouvir o que os outros dizem? Qual é o meu empenho no canto durante a liturgia?
 
 Leiamos:
 
-    O dom de Cristo e de seu Espírito, que recebemos na Comunhão eucarística, preenche com abundância os ardentes desejos de unidade fraterna que se escondem nos corações humanos, e ao mesmo tempo eleva a experiência da fraternidade própria da participação comum na mesma mesa eucarística a um nível muito superior ao banquete humano comum. Graças à união com o Corpo de Cristo, a Igreja se torna cada vez mais profundamente em Cristo «como que sacramento, ou seja, sinal e instrumento da união íntima com Deus e da unidade de todo o gênero humano».
+    O dom de Cristo e do seu Espírito, que recebemos na comunhão eucarística, realiza com superabundância os anseios de unidade fraterna que habitam no coração humano e, ao mesmo tempo, eleva a experiência de fraternidade, presente na participação comum na mesma mesa eucarística, a níveis que estão muito acima da simples experiência de um banquete humano. Por meio da comunhão do corpo de Cristo, a Igreja consegue ser cada vez mais profundamente, «em Cristo, como que o sacramento, ou sinal, e o instrumento da íntima união com Deus e da unidade de todo o género humano».
 
-    Como mostra a experiência cotidiana, aos primórdios da divisão entre as pessoas, tão profundamente enraizada na humanidade por causa do pecado, opõe-se o poder unificador do Corpo de Cristo que renasce. A Eucaristia, construindo a Igreja, justamente por isso cria comunhão entre as pessoas.
+    Aos germes de desagregação entre os homens, que a experiência quotidiana mostra tão enraizados na humanidade por causa do pecado, contrapõe-se a força geradora de unidade do corpo de Cristo. A Eucaristia, construindo a Igreja, cria por isso mesmo comunidade entre os homens.
 
     -- João Paulo II -- Ecclesia de Eucharistia
 
-*Vale a pena aqui perguntar aos participantes sobre celebrações familiares (ou quaisquer outras) que acontecem à mesa. Como são, como se comportam as pessoas que vêm a elas. Como tais celebrações são recebidas por nós, pelos participantes (não abordar o tema do álcool). O que faz com que as pessoas se sentem à mesma mesa, se reúnem na celebração? Por que fazem isso? Qual é o objetivo deste encontro? O encontro eucarístico tem objetivo semelhante? O que durante ele nos atrai? O que faz com que nos reunamos em um lugar e tempo?*
+*Vale a pena perguntar aqui aos participantes pelas festas de família (ou quaisquer outras) que decorrem à mesa. Como são, como se comportam as pessoas que nelas participam. Como são vividas essas festas por nós, pelos participantes (não abordar o tema do álcool). O que leva as pessoas a sentar-se à mesma mesa, a reunir-se para uma festa? Porque o fazem? Qual é o objetivo desse encontro? A assembleia eucarística tem um objetivo semelhante? O que nos atrai nela? O que faz com que nos reunamos num mesmo lugar e num mesmo tempo?*
 
-Durante a Eucaristia nos tornamos irmãos, nos unimos, não por nós mesmos, mas graças à participação em um só Corpo e Sangue. A Ceia do Senhor não é uma ceia comum. Desde sempre, as pessoas, para estarem mais próximas, para se unirem, organizam ceias. Os eventos mais importantes na vida de cada pessoa, alegria, tristeza vivemos precisamente durante a ceia, jantar, etc. Lá as pessoas se encontram, se abrem mutuamente. Também esses encontros com a pessoa mais próxima acontecem à mesa. Um dos elementos do tempo perfeito, romântico passado com o amado é precisamente o jantar conjunto.
+Durante a Eucaristia tornamo-nos irmãos, unimo-nos, não por nós mesmos, mas graças à participação no único Corpo e Sangue. A Ceia do Senhor não é uma refeição comum. Desde sempre as pessoas organizam banquetes para estarem mais próximas, para se unirem. Os acontecimentos mais importantes da vida de cada pessoa, a alegria, a tristeza, vivemo-los precisamente à volta de um banquete, de um jantar, etc. Aí as pessoas encontram-se e abrem-se umas às outras. Também os encontros com a pessoa mais próxima acontecem à mesa. Um dos elementos de um tempo perfeito e romântico passado com a pessoa amada é precisamente o jantar a dois.
 
-A Eucaristia nos transporta, no entanto, para um nível superior. Aqui nos une o alimento que comemos juntos. É Ele que nos permite perceber a unidade entre nós, é Ele que nos une. Deve-se notar que todas as pessoas se reúnem por causa deste Alimento, é ele que nos une. A Ceia do Senhor constitui fonte de compreensão mútua,
-respeito, fonte de comunidade das pessoas, renova a unidade entre as pessoas, que o pecado quebrou. A Eucaristia nos ensina o amor aos nossos irmãos:
+No entanto, a Eucaristia leva-nos a um nível superior. Aqui une-nos o alimento que comemos juntos. É Ele que nos permite ver a unidade entre nós, é Ele que nos une. Note-se que todas as pessoas se reúnem por causa deste Alimento; é Ele que nos une. A Ceia do Senhor é fonte de compreensão mútua,
+de respeito, fonte de comunhão entre as pessoas, renova a unidade entre as pessoas que o pecado quebrou. A Eucaristia ensina-nos o amor aos nossos irmãos:
 
-    A Eucaristia nos educa para este amor da forma mais profunda, mostra que valor aos olhos de Deus tem cada pessoa, nosso irmão e irmã, já que a cada um da mesma forma Cristo se dá a si mesmo sob as espécies do pão e do vinho.
+    A Eucaristia educa-nos para este amor do modo mais profundo; ela mostra, de facto, que valor tem aos olhos de Deus cada homem, nosso irmão e irmã, se Cristo se oferece a si mesmo de igual modo a cada um, sob as espécies do pão e do vinho.
 
     -- João Paulo II
 
 Aplicação
 =========
 
-Vamos tentar nesta parte do encontro refletir sobre coisas práticas resultantes da Eucaristia. Como a Eucaristia não está separada da realidade, e deve nos ajudar em nossa vida cotidiana, é imagem da vida ideal em comunidade com outras pessoas e Deus, por isso vamos refletir com base no sermão do Pe. Blachnicki, quais elementos da Eucaristia posso e quero melhorar e aprofundar em minha vida (no contexto do tema do dia). Vamos analisar juntos com os participantes o texto deste sermão. Vamos tentar destacar esses pontos da liturgia que podemos transferir para o terreno de nossa vida cotidiana.
+Procuremos, nesta parte do encontro, refletir sobre as consequências práticas da Eucaristia. Uma vez que a Eucaristia não está desligada da realidade, mas deve ajudar-nos na nossa vida quotidiana, e é imagem da vida ideal em comunhão com as outras pessoas e com Deus, reflitamos, a partir da homilia do Pe. Blachnicki, sobre os elementos da Eucaristia que posso e quero melhorar e aprofundar na minha vida (no contexto do tema do dia). Analisemos com os participantes o texto desta homilia. Procuremos destacar os pontos da liturgia que podemos transpor para o terreno da nossa vida quotidiana.
 
-    Na liturgia devemos não apenas nos unir com Deus, mas nos unir entre nós e viver no sinal externo esta verdade, que somos comunidade, que somos Igreja, que somos povo de Deus. E novamente isso depende de nós, de nossa abertura não apenas para Deus, mas também para os irmãos. [...] Quando viemos à assembleia litúrgica, viemos não para cumprir nosso dever religioso pessoal e não para nos enriquecermos pessoalmente com a Palavra de Deus ou a graça de Deus. A liturgia não é algum, poder-se-ia usar esta comparação, comércio, onde cada um vem para comprar para si alguma mercadoria que precisa. Na liturgia não há isso de que nos colocamos na fila e cada um pega o que é seu e vai embora satisfeito para casa. A liturgia em sua totalidade é sinal daquilo que é a Igreja, ou seja, sinal da comunidade. Indo à missa, ou a outra assembleia litúrgica, vamos para nos unir em comunidade, para dar expressão ao fato de que cada um de nós é membro da comunidade, para viver nossa unidade com toda a comunidade da Igreja e para expressá-la externamente. Na assembleia litúrgica devo me sentir membro da comunidade da Igreja, devo entrar com toda consciência nesta assembleia, na essência do cristianismo e da Igreja, ou seja, na comunidade com Deus e com os irmãos.
+    Na liturgia não devemos apenas unir-nos a Deus, mas também unir-nos entre nós e viver, num sinal exterior, esta verdade: que somos comunidade, que somos Igreja, que somos povo de Deus. E, mais uma vez, isso depende de nós, da nossa abertura não só a Deus, mas também aos irmãos. [...] Quando vimos à assembleia litúrgica, não vimos para cumprir o nosso dever religioso pessoal, nem para nos enriquecermos pessoalmente com a Palavra de Deus ou com a graça de Deus. A liturgia não é, se assim se pode dizer, uma loja aonde cada um vem comprar para si a mercadoria de que precisa. Na liturgia não se trata de nos pormos na fila, cada um levar o que é seu e ir-se embora satisfeito para casa. A liturgia, no seu todo, é sinal daquilo que a Igreja é, ou seja, sinal da comunidade. Quando vamos à missa, ou a outra assembleia litúrgica, vamos para nos unirmos em comunidade, para exprimir que cada um de nós é membro da comunidade, para viver a nossa unidade com toda a comunidade da Igreja e para a exprimir exteriormente. Na assembleia litúrgica tenho de me sentir membro da comunidade da Igreja, tenho de entrar com plena consciência nesta assembleia, na essência do cristianismo e da Igreja, ou seja, na comunhão com Deus e com os irmãos.
 
-    Por isso, condição para entrar na assembleia litúrgica é a reconciliação com os irmãos, rejeitar de nosso coração tudo aquilo que nos separa. "Se trouxeres tua oferta ao altar — diz Cristo — e te lembrares no caminho que teu irmão tem algo contra ti, vai primeiro reconciliar-te com teu irmão, e depois vem e oferece a Deus a oferta". Ora, esta palavra de Cristo se refere antes de tudo à nossa participação na assembleia Eucarística. Ninguém de nós deve entrar nesta assembleia, se está em conflito com outra pessoa, se tem no coração ressentimentos contra alguém, se odeia alguém, se ainda não perdoou, não perdoou a ofensa a alguém.
+    Por isso, a condição para entrar na assembleia litúrgica é a reconciliação com os irmãos, é lançar fora do coração tudo aquilo que nos separa. "Se fores apresentar a tua oferta ao altar — diz Cristo — e no caminho te recordares de que o teu irmão tem alguma coisa contra ti, vai primeiro reconciliar-te com o teu irmão, e depois vem oferecer a Deus o teu sacrifício". Ora, esta palavra de Cristo refere-se antes de mais à nossa participação na assembleia eucarística. Nenhum de nós deveria entrar nesta assembleia se está de mal com outra pessoa, se guarda no coração ressentimento contra alguém, se odeia alguém, se ainda não perdoou a alguém, se não lhe perdoou a ofensa.
 
-    Cristo nos dá a si mesmo e espera nossa resposta de fé e amor. Recebendo a comunhão, ou seja, recebendo o Corpo de Cristo, confesso através disso que estou em unidade com Cristo e com todos que à mesma mesa comem o mesmo Pão. Este é o sinal da unidade. Assim como em nossa vida humana sentar-se à mesa comum é sinal de amizade, sinal de amor. Alguém que está hostilmente disposto, que tem no coração ódio, não será convidado à mesa, não se sentará à mesa comum no círculo da família. Da mesma forma a Eucaristia: comer o Corpo do Senhor na comunidade do povo de Deus, sacramento — sinal da unidade. Se me aproximo da Mesa do Senhor, recebo o Corpo de Cristo, então expresso externamente que estou em unidade com Cristo e com todos que também estão em unidade com Cristo, que do mesmo Pão comem. Se agora alguém se aproxima desta comunhão externa, sacramental, e no coração não tem fé nem amor para com Cristo, não tem em seu coração amor para com os irmãos, não está pronto para perdoar a todos, não está reconciliado com todos, então cumpre externamente um sinal que é falsidade, ao qual não correspondem as vivências e atitudes internas
+    Cristo dá-se a nós e espera a nossa resposta de fé e de amor. Ao comungar, ou seja, ao receber o Corpo de Cristo, confesso com isso que estou em unidade com Cristo e com todos os que, à mesma mesa, comem o mesmo Pão. É o sinal da unidade. Tal como na nossa vida humana sentar-se à mesma mesa é sinal de amizade, sinal de amor. Alguém que está hostil, que tem ódio no coração, não será convidado para a mesa, não se sentará à mesa comum no seio da família. O mesmo se passa com a Eucaristia: comer o Corpo do Senhor na comunidade do povo de Deus, sacramento — sinal da unidade. Se me aproximo da Mesa do Senhor, se recebo o Corpo de Cristo, então exprimo exteriormente que estou em unidade com Cristo e com todos os que também estão em unidade com Cristo, que comem do mesmo Pão. Se alguém se aproxima desta comunhão exterior, sacramental, e não tem no coração fé nem amor a Cristo, não tem no coração amor aos irmãos, não está disposto a perdoar a todos, não está reconciliado com todos, então realiza exteriormente um sinal que é uma mentira, ao qual não correspondem as vivências e as atitudes interiores
 
-    -- Pe. Franciszek Blachnicki -- Fragmentos de conferência sobre liturgia dirigida aos participantes da oásis em Krościenko no dia 28 VII 1973
+    -- Pe. Franciszek Blachnicki -- Excertos de uma conferência sobre a liturgia dirigida aos participantes da oásis em Krościenko, em 28 VII 1973
 
 Perguntemos:
 
-* Como muda nossa atitude após sair da missa? Por quanto tempo nos dura esta força para "suportar" outras pessoas na comunidade?
+* Como muda a nossa atitude depois de sairmos da missa? Quanto tempo nos dura esta força para "suportar" as outras pessoas na comunidade?
 
-* A Eucaristia tem algum ponto em comum com nossa vida cotidiana? Não é talvez algo completamente separado dela, tempo em que nos comportamos completamente diferente do que na realidade e não buscamos transferir esses valores para nossa vida?
+* A Eucaristia tem algum ponto em comum com a nossa vida quotidiana? Não será ela, talvez, algo completamente desligado da vida, um tempo em que nos comportamos de maneira completamente diferente da realidade, sem procurarmos transpor esses valores para a nossa vida?
 
-* De que forma posso me preparar melhor para a missa? Crio para mim a possibilidade de tal preparação?
+* De que forma me posso preparar melhor para a missa? Crio para mim a possibilidade dessa preparação?
 
 * Durante a missa estou aberto à ação de Deus em mim? Estou aberto aos outros participantes da liturgia?
 
-Que a proposta após este encontro seja encontrar uma coisa na Eucaristia que vou buscar realizar mais após o retorno. (Por exemplo, que seja encontrar tempo para preparação para a missa, olhar mais profundo para o "sinal da paz", tentar entender outros participantes da liturgia, e não apenas reclamar deles.) Enquanto isso, durante a próxima Eucaristia agradeçamos a Deus por esta comunidade que acontece através da recepção do Corpo e Sangue de Cristo. Agradeçamos a Deus pelas pessoas, pelos irmãos, que junto comigo constituem o Corpo de Jesus Cristo.
+Que o propósito depois deste encontro seja encontrar uma coisa na Eucaristia que vou procurar pôr mais em prática depois do regresso. (Por exemplo, encontrar tempo para me preparar para a missa, olhar de forma mais profunda para o "gesto da paz", tentar compreender os outros participantes da liturgia, e não apenas queixar-me deles.) E, durante a próxima Eucaristia, agradeçamos a Deus por esta comunhão que se realiza através da receção do Corpo e do Sangue de Cristo. Agradeçamos a Deus pelas pessoas, pelos irmãos, que juntamente comigo formam o Corpo de Jesus Cristo.
