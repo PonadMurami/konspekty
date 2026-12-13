@@ -6,12 +6,12 @@ Encuentro 3. - ¿Cómo busco?
 Objetivo del Encuentro
 ======================
 
-Compartir la experiencia de la propia búsqueda. Descubrir la ilusión entre la declaración de búsqueda y la búsqueda real. El objetivo educativo es plantear a cada uno de los participantes la pregunta fundamental: ¿qué buscas?
+Compartir la experiencia de la propia búsqueda. Descubrir la ilusión que hay entre lo que declaramos buscar y lo que realmente buscamos. El objetivo educativo es plantear a cada uno de los participantes la pregunta fundamental: ¿qué buscas?
 
 Observaciones para el animador
 ===============================
 
-El encuentro de hoy se concentra a pesar de todo en la búsqueda espiritual. Identifico este concepto con "búsqueda en la fe" muy conscientemente. Los hilos de "metodología de búsqueda" en casos generales fueron considerados exhaustivamente en la segunda conferencia de ayer. Hago también ciertas analogías entre buscar y esperar – a pesar de que son cualitativamente asuntos distintos están relacionados entre sí. Si busco en serio entonces debo tener conciencia de que no todas las respuestas vendrán de inmediato (parte de los participantes puede/debe estar en esa etapa). El encuentro puede parecer corto, pero posee alrededor de 10 preguntas para compartir, los participantes son alrededor de 8 y los minutos 90. Eso da un minuto por persona si en el encuentro no pasara nada más.
+El encuentro de hoy se centra, a pesar de todo, en la búsqueda espiritual. Identifico este concepto con la "búsqueda en la fe" de forma muy consciente. Los temas de la "metodología de la búsqueda" en general se trataron exhaustivamente ayer en la segunda conferencia. Hago también ciertas analogías entre buscar y esperar: aunque son cosas cualitativamente distintas, están relacionadas entre sí. Si busco en serio, debo ser consciente de que no todas las respuestas llegarán de inmediato (parte de los participantes puede/debe de estar justo en esa etapa). El encuentro puede parecer corto, pero tiene unas 10 preguntas para compartir, hay unos 8 participantes y 90 minutos. Eso da un minuto por persona si en el encuentro no pasara nada más.
 
 Oración inicial
 ===============
@@ -21,174 +21,176 @@ Encendido de la vela: Sal 105,4
 Introducción
 ============
 
-* ¿Lograron realizar la resolución de ayer? ¿Fue difícil? ¿Les dio algo?
+* ¿Habéis conseguido cumplir el propósito de ayer? ¿Ha sido difícil? ¿Os ha aportado algo?
 
-.. note:: los participantes pueden haberse dado una aplicación que se refiere a un punto de los ejercicios espirituales que aún no había – entonces obviamente no responden
+.. note:: puede que algún participante se haya propuesto una aplicación referida a un punto del retiro que todavía no ha tenido lugar – entonces, obviamente, no responde
 
 ¡Ojalá fueras frío o caliente!
 ===============================
 
-Al principio consideremos un fragmento del Apocalipsis de san Juan. Que los participantes después de leerlo se expresen cómo lo entienden.
+Para empezar, meditemos un fragmento del Apocalipsis de san Juan. Después de leerlo, que los participantes digan cómo lo entienden.
 
-   | Al ángel de la Iglesia de Laodicea escribe:
+   | Escribe al ángel de la Iglesia en Laodicea:
    | Esto dice el Amén,
-   | el Testigo fiel y veraz,
-   | el Principio de la creación de Dios:
+   | el testigo fiel y veraz,
+   | el principio de la creación de Dios.
    | Conozco tus obras: no eres ni frío ni caliente.
    | ¡Ojalá fueras frío o caliente!
    | Pero porque eres tibio,
-   | y no frío ni caliente,
-   | voy a vomitarte de mi boca.
+   | ni frío ni caliente,
+   | estoy a punto de vomitarte de mi boca.
 
    -- Ap 3,14-16
 
-Intentemos junto con los participantes realizar una caracterización de las actitudes mencionadas en este fragmento.
+Intentemos caracterizar, junto con los participantes, las actitudes mencionadas en este fragmento.
 
 * ¿Qué significa ser frío o caliente? ¿Qué significa ser tibio?
 
 * ¿Cómo se puede caracterizar cada una de estas actitudes?
 
-Leamos la declaración de cierto sacerdote:
+Leamos lo que dice cierto sacerdote:
 
-   Paul Tillich consideraba que la frontera más importante no pasa entre aquellos que se tienen por creyentes y aquellos que se consideran ateos, sino entre el grupo de aquellos que a las preguntas que sugiere la fe se refieren con indiferencia – ya se trate de ateos convencionales o creyentes convencionales – y aquellos que estas preguntas plantean – ya sean creyentes para quienes la fe no deja de ser "extraordinaria aventura de búsqueda", ya sean ateos que de una u otra manera "luchan con Dios".
+   Paul Tillich consideraba que la frontera más importante no pasa entre aquellos que se tienen por creyentes y aquellos que se consideran ateos, sino entre quienes se muestran indiferentes ante las preguntas que plantea la fe – ya se trate de ateos convencionales o de creyentes convencionales – y quienes se plantean esas preguntas – ya sean creyentes para quienes la fe no deja de ser una "extraordinaria aventura de búsqueda", ya sean ateos que de una u otra manera "luchan con Dios".
 
    -- P. Tomáš Halík
 
-El hombre tibio es el hombre que intenta ocultar sus dudas y preguntas. Que no quiere buscar, porque así le es más cómodo. En este texto hay varias cuestiones intrigantes – discutamos sobre ellas:
+El hombre tibio es el que intenta ocultar sus dudas y preguntas. El que no quiere buscar, porque así le resulta más cómodo. En este texto hay varias cuestiones intrigantes – discutamos sobre ellas:
 
-* ¿Intentaron alguna vez mirar de esta manera la "tibieza en la fe"?
+* ¿Habéis intentado alguna vez mirar así la "tibieza en la fe"?
 
-* ¿Nos sugiere la fe algunas preguntas? ¿O tal vez por el hecho de que desde el nacimiento somos católicos "todo para nosotros es obvio"? ¿Qué preguntas son?
+* ¿Nos sugiere la fe algunas preguntas? ¿O tal vez, por ser católicos desde que nacimos, "todo nos resulta obvio"? ¿Qué preguntas son?
 
 Sobre el valor de la búsqueda
 =============================
 
-Nuestras búsquedas despiertan muchas emociones diferentes – hablamos de esto ayer. A menudo es impaciencia, preocupación, tal vez incluso ira, a veces alegría. No están asignadas a si buscamos algo material o espiritual. Se puede alegrar participando en la búsqueda del tesoro en el juego de campo, se puede alegrar descifrando la Sagrada Escritura. También se puede molestar extremadamente no pudiendo encontrar un documento importante en el apartamento o completamente no pudiendo responderse la pregunta sobre la propia vocación.
+Nuestras búsquedas despiertan muchas emociones diferentes – hablamos de ello ayer. A menudo es impaciencia, inquietud, tal vez incluso ira, a veces alegría. No dependen de si buscamos algo material o espiritual. Uno puede disfrutar participando en la búsqueda de un tesoro en un juego al aire libre, y puede disfrutar desentrañando la Sagrada Escritura. También puede ponerse muy nervioso al no encontrar un documento importante en casa o al no saber en absoluto responderse a la pregunta sobre la propia vocación.
 
-*Hay que distinguir claramente la alegría de buscar y encontrar! Son cosas completamente diferentes.*
+*¡Hay que distinguir claramente la alegría de buscar de la de encontrar! Son cosas completamente diferentes.*
 
-* ¿Vivieron alguna vez la ira en la búsqueda?
+* ¿Habéis sentido alguna vez ira al buscar?
 
-* ¿Vivieron la "extraordinaria aventura de búsqueda"?
+* ¿Habéis vivido la "extraordinaria aventura de búsqueda"?
 
-* ¿Qué ejemplo les fue más fácil encontrar en su memoria? ¿Por qué?
+* ¿Qué ejemplo os ha resultado más fácil encontrar en vuestra memoria? ¿Por qué?
 
-Realmente la respuesta a esta pregunta descubre ante nosotros hasta qué punto podemos vivir nuestra búsqueda como algo valioso en sí mismo. No se puede ocultar que es difícil. No hay que desanimarse cuando no nos sale. Planteemos cierta pregunta mediante analogía (Artur: que a mí personalmente me llega):
+En realidad, la respuesta a esta pregunta nos revela hasta qué punto sabemos vivir nuestra búsqueda como algo valioso en sí mismo. No se puede ocultar que es difícil. No hay que desanimarse cuando no nos sale. Planteemos una pregunta mediante una analogía (Artur: que a mí personalmente me llega):
 
-* ¿Podemos alegrarnos del mismo caminar a la cima de la montaña así como de la vista al final o tal vez consideramos el caminar como "mal necesario", que sin embargo vale la pena emprender por causa de la hermosa vista?
+* ¿Sabemos disfrutar de la propia subida a la cima de la montaña y también de la vista al final, o quizá consideramos la subida un "mal necesario" que, sin embargo, vale la pena emprender por la hermosa vista?
 
-Intentemos llegar a la "belleza de buscar/búsqueda/espera". Imaginemos otro ejemplo. Cada uno de ustedes seguramente experimentó algo así, que cuando regresaba tarde a casa veía desde lejos en la ventana la cortina ligeramente abierta y la figura de su mamá buscando nuestro regreso. Aquí el objetivo es nuestra llegada a casa. La espera de mamá en la ventana – buscando nuestra silueta en la oscuridad.
+Intentemos llegar a la "belleza de buscar/búsqueda/espera". Imaginemos otro ejemplo. Seguramente a cada uno de vosotros le ha pasado que, al volver tarde a casa, veía ya desde lejos la cortina ligeramente apartada y la figura de su madre esperando a ver si llegaba. Aquí el objetivo es que lleguemos a casa. La espera de mamá en la ventana es buscar nuestra silueta en la oscuridad.
 
-* ¿De qué da testimonio que alguien busca algo/a alguien?
+* ¿Qué dice de alguien el hecho de que busque algo/a alguien?
 
 * ¿Qué da la búsqueda a la persona que busca? ¿Qué da la búsqueda a la persona buscada?
 
-Notemos que todo este bien tiene lugar a pesar de las emociones negativas: miedo, temor, preocupación, ira, que aún no estamos, etc.! Sin embargo, son emociones, no tienen valor moral. En otras palabras – pueden pasar cosas buenas a pesar de emociones no agradables. ¡Lo mismo es en nuestras búsquedas! (Artur: ¡esto no tiene que ser un estímulo para que los participantes regresen tarde a casa! ;))
+¡Fijémonos en que todo este bien tiene lugar a pesar de las emociones negativas: miedo, temor, inquietud, enfado porque aún no hemos llegado, etc.! Pero son emociones, y no tienen valor moral. En otras palabras – pueden pasar cosas buenas a pesar de emociones desagradables. ¡Lo mismo ocurre en nuestras búsquedas! (Artur: ¡esto no pretende animar a los participantes a volver tarde a casa! ;))
 
-Cada uno de nosotros busca algo – nos dábamos cuenta desde el principio de estos ejercicios espirituales. Sin hablar de qué buscamos (si no queremos) respondámonos la pregunta que nos mostrará cómo se puede aprovechar este nuestro tiempo de "búsqueda":
+Cada uno de nosotros busca algo – hemos ido tomando conciencia de ello desde el principio de este retiro. Sin decir qué buscamos (si no queremos), respondamos a la pregunta que nos mostrará cómo podemos aprovechar este tiempo nuestro de "búsqueda":
 
 * ¿Qué me da/puede darme mi tiempo actual de búsqueda/espera?
 
-.. note:: momento importante del encuentro, por favor destinarle suficiente tiempo. Si consideramos que hay tal necesidad y posibilidad entonces se puede "trasladar" la pregunta a la oración final en el marco de acción de gracias por poder buscar/esperar y por qué. Por supuesto del contexto de las declaraciones se puede "adivinar" de qué asunto se trata, pero los participantes si no quieren decir encontrarán manera de decirlo de manera más general.
+.. note:: momento importante del encuentro, por favor, dedicadle suficiente tiempo. Si consideramos que hace falta y es posible, se puede "trasladar" la pregunta a la oración final, como acción de gracias por poder buscar/esperar y por qué. Por supuesto, por el contexto se puede "adivinar" de qué asunto se trata, pero si los participantes no quieren decirlo, encontrarán la manera de expresarse de forma más general.
 
 ¿Cómo busco?
 ============
 
-Nuestras búsquedas son entonces algo sumamente importante. Quisiéramos entonces que fueran lo mejor posible. Surge la pregunta – ¿cómo hacerlo? ¿Cómo buscar bien? Perfectamente sabemos que buscar es cierta habilidad que se puede dominar en mayor o menor grado. No todos encontrarán en google información igual de rápido, así como no todos con la misma destreza se sirven de la enciclopedia. Intentemos conversar un poco sobre esto - ¿Cómo buscar? Comencemos escuchando un fragmento:
+Así pues, nuestras búsquedas son algo sumamente importante. Por eso quisiéramos que fueran lo mejor posible. Surge la pregunta – ¿cómo hacerlo? ¿Cómo buscar bien? Sabemos perfectamente que buscar es una habilidad que se puede dominar en mayor o menor grado. No todos encuentran información en Google igual de rápido, igual que no todos manejan una enciclopedia con la misma destreza. Intentemos hablar un poco de esto - ¿cómo buscar? Comencemos escuchando un fragmento:
 
-   El hombre no está creado para vivir solo. Nace y crece en la familia, para después incorporarse con su trabajo a la vida social. Desde el día del nacimiento está entonces incorporado en diversas tradiciones, tomando de ellas no solo el idioma y la formación cultural, sino también numerosas verdades en las que cree de alguna manera instintivamente. En el período de crecimiento y maduración de la personalidad estas verdades pueden ser cuestionadas y sometidas a evaluación crítica, que es una forma particular de actividad del pensamiento. Cuando sin embargo se realiza este proceso, sucede que el hombre nuevamente acepta las mismas verdades, basándose en su propia experiencia o en el razonamiento que realizó. A pesar de esto en la vida del hombre aún hay mucho más verdades en las que simplemente cree que aquellas que aceptó después de verificación personal. ¿Quién sería capaz de someter a evaluación crítica los innumerables resultados de investigaciones científicas en los que se basa la vida contemporánea? ¿Quién podría por su cuenta controlar el flujo de información que día tras día llega de todas las partes del mundo y que básicamente se aceptan como verdaderas? ¿Quién finalmente podría recorrer nuevamente los caminos de experiencias y reflexiones en los que la humanidad acumuló tesoros de sabiduría y religiosidad? El hombre, ser que busca la verdad, es entonces también aquel cuya vida se basa en la fe.
+   El hombre no ha sido creado para vivir solo. Nace y crece en una familia para insertarse más tarde con su trabajo en la sociedad. Desde el nacimiento, pues, está inmerso en varias tradiciones, de las cuales recibe no sólo el lenguaje y la formación cultural, sino también muchas verdades en las que, casi instintivamente, cree. De todos modos el crecimiento y la maduración personal implican que estas mismas verdades puedan ser puestas en duda y discutidas por medio de la peculiar actividad crítica del pensamiento. Esto no quita que, tras este paso, las mismas verdades sean « recuperadas » sobre la base de la experiencia llevada que se ha tenido o en virtud de un razonamiento sucesivo. A pesar de ello, en la vida de un hombre las verdades simplemente creídas son mucho más numerosas que las adquiridas mediante la constatación personal. En efecto, ¿quién sería capaz de discutir críticamente los innumerables resultados de las ciencias sobre las que se basa la vida moderna? ¿quién podría controlar por su cuenta el flujo de informaciones que día a día se reciben de todas las partes del mundo y que se aceptan en línea de máxima como verdaderas? Finalmente, ¿quién podría reconstruir los procesos de experiencia y de pensamiento por los cuales se han acumulado los tesoros de la sabiduría y de religiosidad de la humanidad? El hombre, ser que busca la verdad, es pues también aquél que vive de creencias.
 
    -- Juan Pablo II -- Encíclica "Fides et Ratio"
 
-* ¿De qué manera buscamos respuesta a la pregunta que nos sugiere la fe? ¿A dónde recurrimos? ¿A quién escuchamos? ¿Actuamos completamente por nuestra cuenta?
+* ¿De qué manera buscamos respuesta a las preguntas que nos plantea la fe? ¿A qué recurrimos? ¿A quién escuchamos? ¿Actuamos completamente por nuestra cuenta?
 
-* ¿Tenemos alguna "fuente de información favorita"? (por ejemplo escritos de san Francisco, Catecismo de Bolsillo, Encíclicas, sacerdote conocido, Google, animador)
+* ¿Tenemos alguna "fuente de información favorita"? (por ejemplo, los escritos de san Francisco, un catecismo de bolsillo, las encíclicas, un sacerdote conocido, Google, el animador)
 
-.. note:: este punto hay que parafrasearlo adecuadamente dependiendo de las respuestas del grupo. Si no mencionaron al Espíritu Santo no hay que señalárselo con el principio "¡ajá! ¡Te tengo!!!!" – no se trata de eso.
+.. note:: este punto hay que adaptarlo según las respuestas del grupo. Si no han mencionado al Espíritu Santo, no hay que echárselo en cara en plan "¡ajá! ¡Te pillé!!!!" – no se trata de eso.
 
-¿Mencionamos al Espíritu Santo? El Espíritu Santo es la luz de nuestro corazón, indica el camino, es fuente de inspiraciones en nuestra vida que sugieren en qué dirección debemos ir. Entre las personas creyentes a menudo alrededor del Espíritu Santo hay muchas "paradojas". Por un lado rezamos a él "más frecuentemente", por otro lado a menudo no creemos en su acción real. Tal vez cedemos a la actitud "El Espíritu Santo puede causar movimiento en la oración, pero darme a saber si debería ...... – no, eso es mi asunto".
+¿Hemos mencionado al Espíritu Santo? El Espíritu Santo es la luz de nuestro corazón, indica el camino, es fuente de inspiraciones en nuestra vida que sugieren en qué dirección debemos ir. Entre los creyentes, en torno al Espíritu Santo hay a menudo muchas "paradojas". Por un lado, es a quien "más a menudo" rezamos; por otro, con frecuencia no creemos en su acción real. Quizá caemos en la actitud de "Que el Espíritu Santo me conmueva en la oración, vale, pero que me dé a entender si debería ...... – no, eso es asunto mío".
 
-* ¿Quién es para ustedes el Espíritu Santo? ¿Se dirigen a él con sus búsquedas?
+* ¿Quién es para vosotros el Espíritu Santo? ¿Acudís a Él con vuestras búsquedas?
 
-* ¿Buscan en Él respuesta o buscan junto con Él respuesta? ("delegar en Dios mis decisiones")
+* ¿Buscáis en Él la respuesta o buscáis la respuesta junto con Él? ("delegar en Dios mis decisiones")
 
-.. note:: esta pregunta es un asunto resbaladizo [Dios conoce todas las respuestas entonces no las busca] – la dejo en el esquema, porque creo que sienten de qué se trata y si acaso serán capaces de decirlo adecuadamente)
+.. note:: esta pregunta es un asunto resbaladizo [Dios conoce todas las respuestas, así que no las busca] – la dejo en el esquema porque creo que intuís a qué me refiero y, llegado el caso, sabréis expresarlo adecuadamente)
 
-Hablamos ayer en el encuentro sobre cierta dinámica de búsqueda. Si todo el tiempo buscamos entonces estamos abiertos a sorpresas, cambios, romper "lo que nos parecía". Leamos:
+Ayer, en el encuentro, hablamos de cierta dinámica de la búsqueda. Si buscamos continuamente, estamos abiertos a sorpresas, a cambios, a que se rompa "lo que nos parecía". Leamos:
 
-   Ese mismo día, dos de ellos iban a un pueblo llamado Emaús, que distaba sesenta estadios de Jerusalén. Iban conversando entre ellos sobre todo lo que había pasado. Mientras conversaban y discutían, el mismo Jesús se acercó y siguió con ellos; pero sus ojos estaban retenidos para que no le conocieran. Él les dijo: «¿De qué vais hablando entre vosotros mientras vais andando?» Ellos se detuvieron entristecidos. Uno de ellos, llamado Cleofás, le respondió: «¿Eres tú el único residente en Jerusalén que no sabe las cosas que estos días han pasado en ella?» Él les dijo: «¿Qué cosas?» Ellos le dijeron: «Lo de Jesús el Nazareno, que fue un profeta poderoso en obras y palabras ante Dios y ante todo el pueblo; cómo le entregaron los sumos sacerdotes y nuestros magistrados para ser condenado a muerte y le crucificaron. **Nosotros esperábamos que sería él quien iba a librar a Israel**. Pero, con todas estas cosas, llevamos ya tres días desde que esto pasó."
+   Aquel mismo día, dos de ellos iban caminando a una aldea llamada Emaús, distante de Jerusalén unos sesenta estadios; iban conversando entre ellos de todo lo que había sucedido. Mientras conversaban y discutían, Jesús en persona se acercó y se puso a caminar con ellos. Pero sus ojos no eran capaces de reconocerlo. Él les dijo: «¿Qué conversación es esa que traéis mientras vais de camino?». Ellos se detuvieron con aire entristecido. Y uno de ellos, que se llamaba Cleofás, le respondió: «¿Eres tú el único forastero en Jerusalén que no sabes lo que ha pasado allí estos días?». Él les dijo: «¿Qué?». Ellos le contestaron: «Lo de Jesús el Nazareno, que fue un profeta poderoso en obras y palabras, ante Dios y ante todo el pueblo; cómo lo entregaron los sumos sacerdotes y nuestros jefes para que lo condenaran a muerte, y lo crucificaron. **Nosotros esperábamos que él iba a liberar a Israel**, pero, con todo esto, ya estamos en el tercer día desde que esto sucedió."
 
    -- Lc 24,13-21
 
-* ¿Por qué los apóstoles dijeron tal frase? (porque dejaron de buscar)
+* ¿Por qué los discípulos dijeron esa frase? (porque dejaron de buscar)
 
-* ¿Experimentaron algo similar, que algo clasificaron y luego sinceramente se sorprendieron cuando resultó que lo hicieron erróneamente?
+* ¿Os ha pasado algo parecido: encasillar algo y luego llevaros una sorpresa sincera al ver que os habíais equivocado?
 
 Busco estando abierto a la sorpresa
 ===================================
 
-Ser "incesantemente abierto" a sorprender es ser hombre de fe. Este sorprender sin embargo no tiene matiz negativo. Cada tal "sorpresa" es descubrir más profundamente alguna verdad. ¡Véanlo tal vez ustedes mismos!
+Estar "incesantemente abierto" a dejarse sorprender es ser hombre de fe. Pero esta sorpresa no tiene un matiz negativo. Cada una de esas "sorpresas" es descubrir más a fondo alguna verdad. ¡Quizá lo veáis vosotros mismos!
 
-* ¿Asocian algún fragmento de la Sagrada Escritura que diga que mientras estemos en la tierra entonces buscar debe ser para nosotros algo normal?
+* ¿Recordáis algún fragmento de la Sagrada Escritura que diga que, mientras estemos en la tierra, buscar debe ser para nosotros algo normal?
 
 Leamos:
 
    | Si hablara las lenguas de los hombres y de los ángeles,
    | pero no tengo amor,
-   | vengo a ser como metal que resuena
-   | o címbalo que retiñe.
-   | Si tuviera el don de profecía,
-   | y conociera todos los misterios
-   | y toda la ciencia;
-   | si tuviera tanta fe como para trasladar montañas,
-   | pero no tengo amor, nada soy.
-   | Y si repartiera todos mis bienes para dar de comer a los pobres,
-   | y si entregara mi cuerpo para ser quemado,
-   | pero no tengo amor, de nada me sirve.
-   | El amor es paciente, es bondadoso.
-   | El amor no tiene envidia, no busca su propio interés,
-   | no se irrita, no guarda rencor;
+   | no sería más que un metal que resuena
+   | o un címbalo que aturde.
+   | Si tuviera el don de profecía
+   | y conociera todos los secretos
+   | y todo el saber;
+   | si tuviera fe como para mover montañas,
+   | pero no tengo amor, no sería nada.
+   | Si repartiera todos mis bienes entre los necesitados;
+   | si entregara mi cuerpo a las llamas,
+   | pero no tengo amor, de nada me serviría.
+   | El amor es paciente, es benigno;
+   | el amor no tiene envidia, no presume, no se engríe;
+   | no es indecoroso ni egoísta;
+   | no se irrita; no lleva cuentas del mal;
    | no se alegra de la injusticia,
-   | sino que se alegra con la verdad.
-   | Todo lo disculpa, todo lo cree,
+   | sino que goza con la verdad.
+   | Todo lo excusa, todo lo cree,
    | todo lo espera, todo lo soporta.
-   | El amor nunca deja de ser;
-   | pero las profecías acabarán,
-   | y cesarán las lenguas,
-   | y la ciencia acabará.
-   | Porque en parte conocemos,
-   | y en parte profetizamos;
-   | mas cuando venga lo perfecto,
-   | entonces lo que es en parte se acabará.
-   | Cuando yo era niño, hablaba como niño,
-   | pensaba como niño, juzgaba como niño;
-   | mas cuando ya fui hombre, dejé lo que era de niño.
-   | Ahora vemos por espejo, oscuramente;
-   | mas entonces veremos cara a cara:
-   | Ahora conozco en parte,
-   | pero entonces conoceré como fui conocido.
-   | Y ahora permanecen la fe, la esperanza y el amor, estos tres;
-   | pero el mayor de ellos es el amor.
+   | El amor no pasa nunca.
+   | Las profecías, por el contrario, se acabarán;
+   | las lenguas cesarán;
+   | el conocimiento se acabará.
+   | **Porque conocemos imperfectamente**
+   | **e imperfectamente profetizamos;**
+   | **mas, cuando venga lo perfecto,**
+   | **lo imperfecto se acabará.**
+   | Cuando yo era niño, hablaba como un niño,
+   | sentía como un niño, razonaba como un niño.
+   | Cuando me hice un hombre,
+   | acabé con las cosas de niño.
+   | **Ahora vemos como en un espejo, confusamente;**
+   | **entonces veremos cara a cara.**
+   | **Mi conocer es ahora limitado;**
+   | **entonces conoceré como he sido conocido por Dios.**
+   | En una palabra, quedan estas tres: la fe, la esperanza y el amor.
+   | La más grande es el amor.
 
-   -- 1 Co 13,1-13
+   -- 1 Cor 13,1-13
 
 
-Este fragmento es obviamente muy conocido por todos y tal vez por eso es difícil notar en él estos versículos "como si no encajaran". Cuando abrimos el Himno del Amor a menudo buscamos en él lo que quisiéramos, evitando lo que en él está! Intentemos "sorprendernos" leyendo lo que la Escritura nos dice:
+Este fragmento es obviamente muy conocido por todos y tal vez por eso es difícil notar en él estos versículos "como si no encajaran". ¡Cuando abrimos el Himno a la Caridad, a menudo buscamos en él lo que quisiéramos, pasando por alto lo que realmente dice! Intentemos "sorprendernos" leyendo lo que la Escritura nos dice:
 
 * ¿De qué hablan estos versos "que no encajan"?
 
-* ¿Realmente "no encajan"? ¿Cómo los leeríamos en el contexto del Himno del Amor?
+* ¿Realmente "no encajan"? ¿Cómo los leeríamos en el contexto del Himno a la Caridad?
 
-Ciertamente – estando en la tierra nunca conoceremos la Verdad hasta el final. No significa sin embargo que aquí no podamos hacer nada. ¿Reconocemos que cuando amamos a alguien desde hace 3 años ya sabemos hasta el final qué es el amor? ¡No! Dentro de 15 años diremos que nuestro amor de ese tiempo era aún tan inmaduro, tan poco sabíamos aún sobre él. Pero tanto nuestro amor aquí y ahora como aquel como lo entenderemos al final de nuestra vida y con todo el bagaje de experiencias luchas/oraciones/conversaciones **es el mismo** y ¡proviene de Dios!
+Ciertamente – estando en la tierra nunca conoceremos la Verdad hasta el final. Sin embargo, eso no significa que aquí no podamos hacer nada. ¿Acaso pensamos que, cuando amamos a alguien desde hace 3 años, ya sabemos del todo qué es el amor? ¡No! Dentro de 15 años diremos que nuestro amor de entonces era todavía muy inmaduro, que sabíamos aún muy poco de él. Pero tanto nuestro amor aquí y ahora como el amor tal como lo entenderemos al final de nuestra vida, con todo el bagaje de experiencias de luchas/oraciones/conversaciones, **es el mismo** y ¡proviene de Dios!
 
-San Pablo dice "veo como en espejo, oscuramente, conozco solo una parte" justo al lado "si no tengo amor, nada soy". Esto nunca se excluye... se complementa. Por eso la búsqueda incesante es algo normal... es camino.
+San Pablo dice "vemos como en un espejo, confusamente, mi conocer es limitado" justo al lado de "si no tengo amor, no sería nada". Esto nunca se excluye... se complementa. Por eso la búsqueda incesante es algo normal... es un camino.
 
 Aplicación
 ==========
 
-Como aplicación de este encuentro hagamos alguna resolución en relación con algo que actualmente buscamos, que intentaremos tratarlo como un don, y no como un obstáculo en nuestra vida. (Parcialmente de inmediato para realizar en la oración después del encuentro)
+Como aplicación de este encuentro, hagamos el propósito de intentar tratar algo que buscamos actualmente como un don, y no como un obstáculo en nuestra vida. (En parte, para realizarlo enseguida, en la oración después del encuentro)
 
 Oración
 =======
 
-Oración espontánea de acción de gracias por poder buscar/esperar. Por todos los dones que recibimos gracias a esto (descubiertos (por ejemplo características del carácter) y no descubiertos). Mencionar también a todos los que buscan su primer encuentro con Dios, para que encuentren personas responsables de la Iglesia que den testimonio del Creador.
+Oración espontánea de acción de gracias por poder buscar/esperar. Por todos los dones que hemos recibido gracias a ello (descubiertos (por ejemplo, rasgos del carácter) y aún no descubiertos). Recordar también a todos los que buscan su primer encuentro con Dios, para que encuentren en la Iglesia personas responsables que den testimonio del Creador.
