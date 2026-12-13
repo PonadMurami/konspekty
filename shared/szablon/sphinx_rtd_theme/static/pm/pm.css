@@ -351,3 +351,10 @@ section > blockquote, .rst-content blockquote, .rst-content [role=main] blockquo
   font: 400 16px/24px var(--sans); letter-spacing: 0; margin: 0 0 24px; white-space: nowrap;
 }
 .wy-side-nav-search > a.pm-project:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+/* ---------- v17: obrazy na tej samej osi co tekst ---------- */
+/* sekcja miała szerokość całej strony (do 1200 px), a tekst limit 800 px — wyśrodkowane obrazy lądowały na prawo od osi tekstu */
+body:not(.pm-home):not(.pm-tags) .rst-content [role=main] section { max-width: 800px; }
+/* na wąskim ekranie obraz nie wystaje poza kolumnę */
+.rst-content [role=main] section > img:not(section):not(.toctree-wrapper), .rst-content [role=main] img { max-width: 100%; height: auto; }
+.rst-content [role=main] img.align-center { margin: 24px auto; }
