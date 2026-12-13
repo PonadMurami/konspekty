@@ -6,7 +6,7 @@ Spotkanie 4. - “Miłość więzią jedności”
 Cel spotkania
 =============
 
-Jest to ostatnie spotkanie grupowe, co zazwyczaj jest miejscem na świadectwo uczestników o~dobiegających końca rekolekcjach. Chcemy jednak jeszcze w~pełni wykorzystać ten czas, aby ukazać, że bez względu na to jak różni jesteśmy, jesteśmy jedno w~Chrystusie i~przyjmując Go w~Eucharystii stajemy się rzeczywiście braćmi i~siostrami, odkupionymi Jego Krwią przez miłość, która jest doskonałą więzią jedności.
+Jest to ostatnie spotkanie grupowe, co zazwyczaj jest miejscem na świadectwo uczestników o~dobiegających końca rekolekcjach. Chcemy jednak jeszcze w~pełni wykorzystać ten czas, aby ukazać, że bez względu na to, jak różni jesteśmy, jesteśmy jedno w~Chrystusie i~przyjmując Go w~Eucharystii, stajemy się rzeczywiście braćmi i~siostrami, odkupionymi Jego Krwią przez miłość, która jest doskonałą więzią jedności.
 
 Cele spotkania:
 
@@ -33,11 +33,11 @@ Przeczytajmy:
 
     A~tu już nie ma Greka ani Żyda, obrzezania ani nieobrzezania, barbarzyńcy, Scyty, niewolnika, wolnego, lecz wszystkim we wszystkich [jest] Chrystus. Jako więc wybrańcy Boży - święci i~umiłowani - obleczcie się w~serdeczne miłosierdzie, dobroć, pokorę, cichość, cierpliwość, znosząc jedni drugich i~wybaczając sobie nawzajem, jeśliby miał ktoś zarzut przeciw drugiemu: jak Pan wybaczył wam, tak i~wy! Na to zaś wszystko [przyobleczcie] miłość, która jest więzią doskonałości. A~sercami waszymi niech rządzi pokój Chrystusowy, do którego też zostaliście wezwani w~jednym Ciele. I~bądźcie wdzięczni!
 
-    -- Kol 3, 11-14
+    -- Kol 3,11-15
 
 * Jak często zdarza mi się przyklejać do innych jakieś etykietki, szufladkować?
 
-* Z~którą z~wymienionych cech (miłosierdzie, dobroć, pokorę, cichość, cierpliwość) mam dzisiaj problem?
+* Z~którą z~wymienionych cech (miłosierdzie, dobroć, pokora, cichość, cierpliwość) mam dzisiaj problem?
 
 * Które cechy mi są najbardziej potrzebne do budowania jedności?
 
@@ -55,7 +55,7 @@ Modlitwa - echo słowa
     | Gdybym też miał dar prorokowania
     | i~znał wszystkie tajemnice,
     | i~posiadał wszelką wiedzę,
-    | i~wszelką [możliwą] wiarę, tak iżbym góry przenosił.
+    | i~wszelką [możliwą] wiarę, tak iżbym góry przenosił,
     | a~miłości bym nie miał,
     | byłbym niczym.
     | I~gdybym rozdał na jałmużnę całą majętność moją,
@@ -98,7 +98,7 @@ Modlitwa - echo słowa
     | Tak więc trwają wiara, nadzieja, miłość - te trzy:
     | z~nich zaś największa jest miłość.
 
-    -- 1 Kor 13, 1-13
+    -- 1 Kor 13,1-13
 
 Więzy krwi
 ==========
@@ -126,4 +126,4 @@ Zjednoczeni!
 
 * W~jaki sposób ja mogę wprowadzać jedność w~swoim otoczeniu?
 
-Dobrze na koniec pamiętać, aby podziękować grupie za wspólnie spędzony czas, ze to wspólne odkrywanie drogi do pełnej jedności w~Kościele.
+Dobrze na koniec pamiętać, aby podziękować grupie za wspólnie spędzony czas, za to wspólne odkrywanie drogi do pełnej jedności w~Kościele.
