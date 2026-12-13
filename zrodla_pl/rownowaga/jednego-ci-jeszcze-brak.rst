@@ -17,7 +17,7 @@ Cele:
 Wprowadzenie
 ============
 
-Wczoraj rozmawialiśmy o~tym, iloma drugorzędnymi sprawami zajmujemy się w~naszym życiu. Widzieliśmy Jezusa, który chce, abyśmy skoncentrowali się na tym, co naprawdę ważne. Powiedzieliśmy Mu w~modlitwie wieczornej: “Panie, otwórz moje oczy, mój umysł i~serce”. Dzisiaj rano rozmawialiśmy o~Bogu, który odpowiada na nasze prośby, który z~nami współpracuje. Bóg odpowiedział. W~Namiocie Spotkania usłyszeliśmy wyraźnie: “wprowadzajcie zaś słowo w~czyn, a~nie bądźcie tylko słuchaczami oszukującymi samych siebie”. To radosne słowa, ale może pojawić się w~nas też niepokój - jak mam to robić? Czy potrafię? Dzisiaj chcemy porozmawiać o~tym, jak rozpoznać co jest ważne, co ważniejsze, a~co najważniejsze.
+Wczoraj rozmawialiśmy o~tym, iloma drugorzędnymi sprawami zajmujemy się w~naszym życiu. Widzieliśmy Jezusa, który chce, abyśmy skoncentrowali się na tym, co naprawdę ważne. Powiedzieliśmy Mu w~modlitwie wieczornej: “Panie, otwórz moje oczy, mój umysł i~serce”. Dzisiaj rano rozmawialiśmy o~Bogu, który odpowiada na nasze prośby, który z~nami współpracuje. Bóg odpowiedział. W~Namiocie Spotkania usłyszeliśmy wyraźnie: “wprowadzajcie zaś słowo w~czyn, a~nie bądźcie tylko słuchaczami oszukującymi samych siebie”. To radosne słowa, ale może pojawić się w~nas też niepokój - jak mam to robić? Czy potrafię? Dzisiaj chcemy porozmawiać o~tym, jak rozpoznać, co jest ważne, co ważniejsze, a~co najważniejsze.
 
 * Co na rekolekcjach od ostatniego spotkania było dla Ciebie najważniejsze? Co nadało temu tę rangę?
 
@@ -28,7 +28,7 @@ Wczoraj rozmawialiśmy o~tym, iloma drugorzędnymi sprawami zajmujemy się w~nas
 Wolność
 =======
 
-Często na spotkaniach religijnych słuchamy wielu mądrych i~pięknych słów o~wolności, wybieraniu, rozeznawaniu, nawracaniu, odkrywaniu. Zróbmy na początku tego spotkania trzy kroki w~tył i~zastanówmy się: Dlaczego rzeczy trzeba rozpoznawać? Dlaczego trzeba wybierać? Dlaczego trzeba szukać? Dlaczego trzeba się męczyć? Czemu Dobry Bóg nie dał nam tego wszystkiego czarno na białym? Dlaczego nie jest łatwiej? Sprawdźmy co na ten temat mówi Kościół:
+Często na spotkaniach religijnych słuchamy wielu mądrych i~pięknych słów o~wolności, wybieraniu, rozeznawaniu, nawracaniu, odkrywaniu. Zróbmy na początku tego spotkania trzy kroki w~tył i~zastanówmy się: Dlaczego rzeczy trzeba rozpoznawać? Dlaczego trzeba wybierać? Dlaczego trzeba szukać? Dlaczego trzeba się męczyć? Czemu Dobry Bóg nie dał nam tego wszystkiego czarno na białym? Dlaczego nie jest łatwiej? Sprawdźmy, co na ten temat mówi Kościół:
 
     “Wolność jest zakorzenioną w~rozumie i~woli możliwością działania lub niedziałania, czynienia tego lub czegoś innego, a~więc podejmowania przez siebie dobrowolnych działań. Dzięki wolnej woli każdy decyduje o~sobie.”
 
@@ -38,7 +38,7 @@ Zapytajmy:
 
 * Kiedy najbardziej czujesz się wolny/wolna?
 
-* Wolisz sam/sama wybierać na jaki film idziesz do kina czy wolisz, aby ktoś Ci jakiś zaproponował?
+* Wolisz sam/sama wybierać, na jaki film idziesz do kina, czy wolisz, aby ktoś Ci jakiś zaproponował?
 
 * W~jakich przestrzeniach lubisz decydować/wybierać, a~w jakich nie?
 
@@ -48,11 +48,11 @@ Bóg chce, abyśmy szukali, rozpoznawali, wybierali. Nasze życie składa się z
 
     -- Katechizm Kościoła Katolickiego 1732-1733
 
-Mówiliśmy o~tym na poprzednich rekolekcjach. Apostołowie wpatrują się w~niebo, a~potem wracają i~wybierają. Nie są to wybory między dobrem a~złem, tylko wybory pomiędzy dobrem, a~większym dobrem.
+Mówiliśmy o~tym na poprzednich rekolekcjach. Apostołowie wpatrują się w~niebo, a~potem wracają i~wybierają. Nie są to wybory między dobrem a~złem, tylko wybory pomiędzy dobrem a~większym dobrem.
 
 .. note:: Jeżeli ktoś nie był na poprzednich rekolekcjach to nic się złego nie stanie od takiego nawiązania - nie jest to niezbędne, aby dobrze przeżyć te spotkanie. Warto jednak promować rozwój duchowy jako proces, a~nie wydarzenie.
 
-* Jaki wybór między dobrem, a~większym dobrem ostatnio podjęłam/podjąłem?
+* Jaki wybór między dobrem a~większym dobrem ostatnio podjęłam/podjąłem?
 
 * Jakie moje decyzje są najbardziej naznaczone tym punktem odniesienia?
 
@@ -79,7 +79,7 @@ Przeczytajmy:
 
 .. note:: Odnośnie przykazań, ważne jest pamiętanie o~samej kolejności, często mamy tendencje do skupiania się na tych dalszych przykazaniach (np. na szóstym), bo one powodują większe wyrzuty sumienia, tymczasem nie bez powodu te najważniejsze są na początku.
 
-Czyli utrzymać równowagę! Faryzeusze źle wybrali priorytety w~swoim życiu. Ciężko powiedzieć, że zachowywanie prawa dziesięciny jest czymś złym. Złem jest zaniedbywanie najważniejszego. Czy faryzeusze robili to celowo? A~może pogubili się po prostu w~wszystkich zasadach i~przykazaniach? Czy sami wczoraj nie odkrywaliśmy, że mamy tendencję do tracenia najważniejszego sprzed oczu?
+Czyli utrzymać równowagę! Faryzeusze źle wybrali priorytety w~swoim życiu. Ciężko powiedzieć, że zachowywanie prawa dziesięciny jest czymś złym. Złem jest zaniedbywanie najważniejszego. Czy faryzeusze robili to celowo? A~może pogubili się po prostu we wszystkich zasadach i~przykazaniach? Czy sami wczoraj nie odkrywaliśmy, że mamy tendencję do tracenia najważniejszego sprzed oczu?
 
 Przeczytajmy:
 
@@ -95,42 +95,42 @@ Przeczytajmy:
 
 .. note:: Dostosować do grupy wiekowej. Warto, aby w~tym miejscu na zachętę animator podzielił się swoim świadectwem.
 
-Rozeznawanie chrześcijańskie jest pełne radości. Rozeznawanie między dobrem, a~dobrem to realizacja daru wolności, który otrzymaliśmy od Boga i~który wyróżnia nas pośród innych stworzeń. Każdy dokonany wybór to w~pewien sposób celebrowanie naszego człowieczeństwa. Chcemy, aby nasze wybory były prawdziwe i~służyły Prawdzie.
+Rozeznawanie chrześcijańskie jest pełne radości. Rozeznawanie między dobrem a~dobrem to realizacja daru wolności, który otrzymaliśmy od Boga i~który wyróżnia nas pośród innych stworzeń. Każdy dokonany wybór to w~pewien sposób celebrowanie naszego człowieczeństwa. Chcemy, aby nasze wybory były prawdziwe i~służyły Prawdzie.
 
 Przeczytajmy:
 
     "Jeśli pozostaniecie wierni mojej nauce, będziecie rzeczywiście moimi uczniami i~poznacie prawdę, a~prawda uczyni was wolnymi."
 
-    -- J 8,32
+    -- J 8,31-32
 
 * Jaki jest podstawowy warunek, który musi spełniać każdy nasz wybór?
 
-* Gdyby ktoś zapytał Cię w~windzie o~to jaka jest nauka Chrystusa i~miałbyś 60 sekund na odpowiedź - co byś powiedział/powiedziała?
+* Gdyby ktoś zapytał Cię w~windzie o~to, jaka jest nauka Chrystusa i~miałbyś 60 sekund na odpowiedź - co byś powiedział/powiedziała?
 
-Prawda, o~której jest mowa w~tym fragmencie to grecka aletheia (od a-lethès, „nie ukryte”). Prawda nie jest czymś, co trzeba odkrywać (stwierdzenie “Ukryta prawda” jest wręcz paradoksem). Ona zawsze jest jawna. Tylko to my musimy patrzeć w~odpowiedni sposób, uzyskać perspektywę, która pozwoli ją dostrzec. Z~pewnością pomaga nam w~tym Duch Święty - nazywany zresztą przez Jezusa Duchem Prawdy. To dzięki Jego działaniu jesteśmy w~stanie spojrzeć na świat przez pryzmat Bożej logiki i~działać zgodnie z~Jego wolą, przyczyniając się do budowania Królestwa.
+Prawda, o~której jest mowa w~tym fragmencie, to grecka aletheia (od a-lethès, „nie ukryte”). Prawda nie jest czymś, co trzeba odkrywać (stwierdzenie “Ukryta prawda” jest wręcz paradoksem). Ona zawsze jest jawna. Tylko to my musimy patrzeć w~odpowiedni sposób, uzyskać perspektywę, która pozwoli ją dostrzec. Z~pewnością pomaga nam w~tym Duch Święty - nazywany zresztą przez Jezusa Duchem Prawdy. To dzięki Jego działaniu jesteśmy w~stanie spojrzeć na świat przez pryzmat Bożej logiki i~działać zgodnie z~Jego wolą, przyczyniając się do budowania Królestwa.
 
-Czy Jezus podał nam na tacy rozwiązania jak mamy szukać dobrej decyzji? Nie. Dał nam jednak Swojego Ducha i~Wspólnotę Kościoła, która od 2000 lat uczy się i~doskonali w~rozeznawaniu woli Bożej. Dał też obietnicę, że poznamy Prawdę jeżeli będziemy rzeczywiście Jego uczniami.
+Czy Jezus podał nam na tacy rozwiązania, jak mamy szukać dobrej decyzji? Nie. Dał nam jednak Swojego Ducha i~Wspólnotę Kościoła, która od 2000 lat uczy się i~doskonali w~rozeznawaniu woli Bożej. Dał też obietnicę, że poznamy Prawdę, jeżeli będziemy rzeczywiście Jego uczniami.
 
 * Po czym poznajesz, że coś jest Prawdą? Jak to weryfikujesz?
 
-Spróbujmy w~takim razie jako ludzie Kościoła dołączyć do tej wiekowej tradycji :) i~wspólnie zastanowić się jak “po chrześcijańsku” dokonać pewnych wyborów. Będą to wybory między dobrem, a~dobrem. Nie koncentrujmy się zatem na tym co jest “dobre a~co złe”, ale na samym sposobie rozeznania danego tematu.
+Spróbujmy w~takim razie jako ludzie Kościoła dołączyć do tej wiekowej tradycji :) i~wspólnie zastanowić się, jak “po chrześcijańsku” dokonać pewnych wyborów. Będą to wybory między dobrem a~dobrem. Nie koncentrujmy się zatem na tym, co jest “dobre a~co złe”, ale na samym sposobie rozeznania danego tematu.
 
 Jak rozeznawać?
 ===============
 
-Grupa może sama wybrać sprawę do rozeznawania, ale równie dobrze można skorzystać z~naszych propozycji. Uwagę należy zwrócić na to, aby w~grupie gdzie mało osób ma doświadczenie wspólnoty Kościelnej nie wybrać przykładu, który na tym bazuje. Jeżeli nie wiesz tego jeszcze o~swoich uczestnikach - dopytaj. Nie unikniemy zapewne dyskusji “co jest lepsze obiektywnie” :) - nie zabijajmy na siłę takiego kierunku, ale miejmy to pod kontrolą - najważniejsze jest rozmawianie o~PROCESIE rozeznawania. Jeżeli czas na to pozwoli można porozmawiać o~więcej niż jednym przykładzie. Chcemy w~nim wyłapać kluczowe elementy:
+Grupa może sama wybrać sprawę do rozeznawania, ale równie dobrze można skorzystać z~naszych propozycji. Uwagę należy zwrócić na to, aby w~grupie, gdzie mało osób ma doświadczenie wspólnoty kościelnej, nie wybrać przykładu, który na tym bazuje. Jeżeli nie wiesz tego jeszcze o~swoich uczestnikach - dopytaj. Nie unikniemy zapewne dyskusji “co jest lepsze obiektywnie” :) - nie zabijajmy na siłę takiego kierunku, ale miejmy to pod kontrolą - najważniejsze jest rozmawianie o~PROCESIE rozeznawania. Jeżeli czas na to pozwoli, można porozmawiać o~więcej niż jednym przykładzie. Chcemy w~nim wyłapać kluczowe elementy:
 
 1. Modlitwa prośby do Ducha Świętego
 2. Zebranie na poziomie rozumu konsekwencji drogi 1 i~drogi 2
-3. Im poważniejsza decyzja tym poważniejsze rozeznanie - odpowiedniość czasu do materii (Poświęcanie więcej niż 15 sekund na wybór czy zjeść kromkę z~dżemem truskawkowym czy powidłami zakrawa o~skrupulanctwo i~marnowanie czasu, który jest darem od Boga)
-4. Możliwość skorzystania ze źródła obiektywizującego (np. Ksiądz, animator, przyjaciel)
+3. Im poważniejsza decyzja, tym poważniejsze rozeznanie - odpowiedniość czasu do materii (Poświęcanie więcej niż 15 sekund na wybór, czy zjeść kromkę z~dżemem truskawkowym czy powidłami zakrawa o~skrupulanctwo i~marnowanie czasu, który jest darem od Boga)
+4. Możliwość skorzystania ze źródła obiektywizującego (np. ksiądz, animator, przyjaciel)
 5. Wzięcie pod uwagę obowiązków stanu (pro)
 6. Dojrzałość życia duchowego - odwołanie się do wcześniejszych procesów rozeznawania i~ich konsekwencji. Element retrospekcji (Czasami mogło mi się wydawać, że coś jest dobre, a~nie było. Świat się nie kończy, ale warto o~tym pamiętać na przyszłość).
 7. Powierzenie Bogu konsekwencji naszej decyzji
 
 .. note:: Ordo Caritatis - Najpierw obowiązki wobec Boga, Wobec najbliższych (rodzina), zadania stanu (szkoła, praca zawodowa). [Jeżeli mam wybór pomiędzy przygotowaniem do sprawdzianu, a~przygotowaniem spotkania grupowego powinienem wybrać przygotowanie do sprawdzianu. Jeżeli nie z~powodu mojego zaniedbania staje przed dylematem iść wieczorem w~niedzielę na Mszę Świętą czy nauczyć się do sprawdzianu - powinienem iść na Mszę Świętą]
 
-Nawiązujemy do tego, co mówią uczestnicy i~rozwijamy punkty o~wiedzę z~przypisów. Celem jest, aby uczestnicy spotkania zobaczyli szerzej w~praktyce rozeznawanie duchowe. Jeżeli będą punkty z~powyższej listy do których grupa się nie zbliża, to zapytajmy ich wprost co myślą o~takim elemencie. Unikajmy odczucia “trafiania w~klucz”.
+Nawiązujemy do tego, co mówią uczestnicy i~rozwijamy punkty o~wiedzę z~przypisów. Celem jest, aby uczestnicy spotkania zobaczyli szerzej w~praktyce rozeznawanie duchowe. Jeżeli będą punkty z~powyższej listy, do których grupa się nie zbliża, to zapytajmy ich wprost, co myślą o~takim elemencie. Unikajmy odczucia “trafiania w~klucz”.
 
 Proponowane dylematy:
      - Wyjechać z~przyjaciółmi w~góry na weekend czy uczestniczyć w~Wigilii Zesłania Ducha Świętego w~parafii.
@@ -164,11 +164,11 @@ Przeczytajmy:
 
 * Czy któraś z~sióstr wybrała zło? (Nie! Troska o~należyte przyjęcie gościa jest elementem kultury)
 
-* Jakie mogły być motywacje Marty, a~jakie Marii? (Np. Czy Marta naprawdę, szczerze chciała służyć ? Czy robić to co wypada? Co wydawało jej się, że powinna robić?)
+* Jakie mogły być motywacje Marty, a~jakie Marii? (Np. Czy Marta naprawdę, szczerze chciała służyć? Czy robić to, co wypada? Co wydawało jej się, że powinna robić?)
 
 * Czym różniła się postawa Marty od postawy Marii? (Tu żeby wybrzmiało to, że Marta porównywała się do siostry - “Ja tu haruję, a~ta się obija”, tymczasem Maria robiła po prostu swoje.)
 
-Troska Marty o~godne ugoszczenie Pana Jezusa nie była niczym złym. Nie kwestionujemy tego, że jej gotowość do służenia, dzięki której inni mogli skupić się na słuchaniu Jezusa, była godna podziwu (pomijając fakt, że w~tamtej kulturze gościnność była tak istotna, że w~sumie to z~punktu widzenia obyczaju, to właśnie Maria postępuje źle...). Być może jednak niepotrzebnie porównywała się do siostry. Mogło to wynikać z~tego, że poczuła się gorsza, bo skupiła się na bardziej przyziemnych rzeczach, albo poczuła się niesprawiedliwe potraktowana, pokrzywdzona. Tymczasem Jezus mówi o~najlepszej cząstce - tym czymś własnym, co robię szczerze, co jest moje i~nie muszę tego porównywać z~innymi, co nie może mi zostać odebrane.
+Troska Marty o~godne ugoszczenie Pana Jezusa nie była niczym złym. Nie kwestionujemy tego, że jej gotowość do służenia, dzięki której inni mogli skupić się na słuchaniu Jezusa, była godna podziwu (pomijając fakt, że w~tamtej kulturze gościnność była tak istotna, że w~sumie to z~punktu widzenia obyczaju, to właśnie Maria postępuje źle...). Być może jednak niepotrzebnie porównywała się do siostry. Mogło to wynikać z~tego, że poczuła się gorsza, bo skupiła się na bardziej przyziemnych rzeczach, albo poczuła się niesprawiedliwie potraktowana, pokrzywdzona. Tymczasem Jezus mówi o~najlepszej cząstce - tym czymś własnym, co robię szczerze, co jest moje i~nie muszę tego porównywać z~innymi, co nie może mi zostać odebrane.
 
 * Jak często myślę o~swoich motywacjach? Jak często analizuję własne intencje?
 
@@ -176,9 +176,9 @@ Troska Marty o~godne ugoszczenie Pana Jezusa nie była niczym złym. Nie kwestio
 
 * Jak może wyglądać nasze oczyszczenie motywacji w~sprawach wiary w~XXI w.?
 
-Klucze jest stawianie sobie często pytania “po co to robię?”. “Dlaczego przychodzę na Oazę?”, Jeżeli naprawdę dla modlitwy to czy gdyby z~Oazy usunąć wszystkie spotkania i~wyjazdy i~zabawy to nadal chodziłbym tak samo chętnie? Służę jako animator, bo chcę naśladować Jezusa Chrystusa czy może ważne jest dla mnie też miano “animatora” i~możliwość dostępu do elitarnego grona? Czytam Pismo Święte, bo chcę poznać historię wiary? O~czym świadczy zatem moje omijanie ksiąg historycznych, a~wyraźna skłonność do poszukiwania cytatów “aforyzmowatych”?
+Kluczem jest stawianie sobie często pytania “po co to robię?”. “Dlaczego przychodzę na Oazę?”. Jeżeli naprawdę dla modlitwy, to czy gdyby z~Oazy usunąć wszystkie spotkania i~wyjazdy i~zabawy, to nadal chodziłbym tak samo chętnie? Służę jako animator, bo chcę naśladować Jezusa Chrystusa czy może ważne jest dla mnie też miano “animatora” i~możliwość dostępu do elitarnego grona? Czytam Pismo Święte, bo chcę poznać historię wiary? O~czym świadczy zatem moje omijanie ksiąg historycznych, a~wyraźna skłonność do poszukiwania cytatów “aforyzmowatych”?
 
-Co ciekawe, w~Ewangelii Jana możemy przeczytać, że podczas namaszczenia w~Betanii Marta usługiwała dalej, ale już nie narzekała, że to ona pracuje, a~Maria namaszcza olejkiem. Zaszła w~niej jakaś zmiana, zrozumiała, co jest jej najlepszą cząstką. Zrozumienie tego wiązało się zapewne jednak z~podjęciem jakiegoś wysiłku, jakimś rozwojem, konkretną pracą, którą trzeba było wykonać. Możemy przypuszczać, że Marta zdecydowała co dla niej jest najważniejsze i~postanowiła ostatecznie się tego trzymać.
+Co ciekawe, w~Ewangelii Jana możemy przeczytać, że podczas namaszczenia w~Betanii Marta usługiwała dalej, ale już nie narzekała, że to ona pracuje, a~Maria namaszcza olejkiem. Zaszła w~niej jakaś zmiana, zrozumiała, co jest jej najlepszą cząstką. Zrozumienie tego wiązało się zapewne jednak z~podjęciem jakiegoś wysiłku, jakimś rozwojem, konkretną pracą, którą trzeba było wykonać. Możemy przypuszczać, że Marta zdecydowała, co dla niej jest najważniejsze i~postanowiła ostatecznie się tego trzymać.
 
     Urządzono tam dla Niego ucztę. Marta posługiwała, a~Łazarz był jednym z~zasiadających z~Nim przy stole. Maria zaś wzięła funt szlachetnego i~drogocennego olejku nardowego i~namaściła Jezusowi nogi, a~włosami swymi je otarła. A~dom napełnił się wonią olejku.
 
@@ -215,12 +215,12 @@ Przeczytajmy:
 
 Kiedy wartość przestaje być wartościowa - kiedy sól traci swój smak. My jesteśmy solą, my mamy kształtować wartości wokół nas. Musimy być świadomi naszej własnej wartości, która determinuje wybór tego, co najważniejsze.
 
-Dzisiaj w~czasie ciszy nocnej będziemy chcieli się zastanowić nad naszym nadawaniem wartości. Rozdajemy gotowe arkusze, na których znajduje się koło podzielone na osiem pół-osi, w~które wpisujemy wybrane przez nas wartości. Każda z~nich ma swoją oś z~cyframi od 1 do 10, na której będziemy zaznaczać na ile rzeczywiście realizuję daną wartość na ten moment, oraz to na ile chciałbym ją realizować (można różnymi kolorami).
+Dzisiaj w~czasie ciszy nocnej będziemy chcieli się zastanowić nad naszym nadawaniem wartości. Rozdajemy gotowe arkusze, na których znajduje się koło podzielone na osiem pół-osi, w~które wpisujemy wybrane przez nas wartości. Każda z~nich ma swoją oś z~cyframi od 1 do 10, na której będziemy zaznaczać, na ile rzeczywiście realizuję daną wartość na ten moment, oraz to, na ile chciałbym ją realizować (można różnymi kolorami).
 
 .. image:: chart.*
    :align: center
 
-Po zrobieniu tego ćwiczenia porozmawiajcie jutro w~czasie wolnym z~dowolną osobą z~tych rekolekcji odpowiadając na pytania z~tyłu kartki:
+Po zrobieniu tego ćwiczenia porozmawiajcie jutro w~czasie wolnym z~dowolną osobą z~tych rekolekcji, odpowiadając na pytania z~tyłu kartki:
 
 * Co było łatwe, a~co trudne w~stworzeniu takiego koła?
 
@@ -243,11 +243,11 @@ Przeczytajmy:
 
 * Co może zaskakiwać w~postawie młodzieńca? (pragnienie więcej)
 
-Warto zwrócić uwagę na to, że Jezus spojrzał na młodzieńca i~umiłował go, wiedząc że ten się zasmuci, że nie będzie gotowy pójść za Nim. Ale mimo to go umiłował. My też możemy nie czuć się gotowi. Mieć wrażenie, że dla nas to za dużo, że to nas przerasta. Ale pamiętajmy, że Bóg w~tym nas kocha. I~daje nam czas, na to byśmy dojrzeli do pewnych decyzji. Nie wiemy, czy po jakimś czasie młodzieniec jednak nie wrócił.
+Warto zwrócić uwagę na to, że Jezus spojrzał na młodzieńca i~umiłował go, wiedząc, że ten się zasmuci, że nie będzie gotowy pójść za Nim. Ale mimo to go umiłował. My też możemy nie czuć się gotowi. Mieć wrażenie, że dla nas to za dużo, że to nas przerasta. Ale pamiętajmy, że Bóg w~tym nas kocha. I~daje nam czas na to, byśmy dojrzeli do pewnych decyzji. Nie wiemy, czy po jakimś czasie młodzieniec jednak nie wrócił.
 
-Całe rekolekcje rozmawiamy o~rzeczach ważnych i~najważniejszych. Uczymy się to rozróżniać i~nazywać po imieniu. Pójdziemy dzisiaj razem na modlitwę wieczorną, by powiedzieć: “Boże chcę Ci to wszystko zawierzyć! Opiekuj się tym, troszcz się o~to. Nie daj mi o~tym zapomnieć co dla mnie ważne! Nie pozwól, aby przerodziło się to w~moją obsesję. Wprowadź ład. Jesteś obok mnie, wiem, że mnie kochasz. Tobie się oddaję”.
+Całe rekolekcje rozmawiamy o~rzeczach ważnych i~najważniejszych. Uczymy się to rozróżniać i~nazywać po imieniu. Pójdziemy dzisiaj razem na modlitwę wieczorną, by powiedzieć: “Boże, chcę Ci to wszystko zawierzyć! Opiekuj się tym, troszcz się o~to. Nie daj mi o~tym zapomnieć, co dla mnie ważne! Nie pozwól, aby przerodziło się to w~moją obsesję. Wprowadź ład. Jesteś obok mnie, wiem, że mnie kochasz. Tobie się oddaję”.
 
-Powiedz uczestnikom dlaczego jest dla Ciebie ważne, aby stanęli przed Jezusem dzisiaj razem z~Tobą (ważne jest dla nas, aby uczestnicy chodzili na każdy punkt programu, ważniejsze jest dla nas czy czują się tutaj szanowani, ale najważniejsze jest to czy spotkają się z~Jezusem). Powiedz dlaczego ważnym jest, aby nie tyle przyglądać się Kościołowi, co być Kościołem. Daj świadectwo o~tym jaka jest różnica między mówieniem o~miłości Boga, a~zaufaniem Bogu. To od nas zależy wartość rzeczy, czasu, spotkań. Powiedz im o~tym co dla Ciebie jest tym najważniejszym.
+Powiedz uczestnikom, dlaczego jest dla Ciebie ważne, aby stanęli przed Jezusem dzisiaj razem z~Tobą (ważne jest dla nas, aby uczestnicy chodzili na każdy punkt programu, ważniejsze jest dla nas, czy czują się tutaj szanowani, ale najważniejsze jest to, czy spotkają się z~Jezusem). Powiedz, dlaczego ważnym jest, aby nie tyle przyglądać się Kościołowi, co być Kościołem. Daj świadectwo o~tym, jaka jest różnica między mówieniem o~miłości Boga a~zaufaniem Bogu. To od nas zależy wartość rzeczy, czasu, spotkań. Powiedz im o~tym, co dla Ciebie jest tym najważniejszym.
 
 .. note:: ważne < ważniejsze < najważniejsze to synteza rekolekcji do tego momentu. Pokaż ją w~praktyce z~Twojej perspektywy!
 
