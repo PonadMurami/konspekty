@@ -51,7 +51,7 @@ Odkrycie i~zrozumienie
 
 * Na czym polega tworzenie Nowej Kultury w~codziennym życiu?
 
-.. note:: Wysłuchujemy odpowiedzi uczestników, nieco ich naprowadzając i~starając się by pojawiły się szczególnie dwa elementy: uwolnienie od tego, co poniża godność człowieka i~rozwijanie wartości osoby i~wspólnoty - nawiązanie do dwóch poprzednich spotkań
+.. note:: Wysłuchujemy odpowiedzi uczestników, nieco ich naprowadzając i~starając się, by pojawiły się szczególnie dwa elementy: uwolnienie od tego, co poniża godność człowieka i~rozwijanie wartości osoby i~wspólnoty - nawiązanie do dwóch poprzednich spotkań
 
 
 Tekst Drogowskazu (pierwsza część). Ksiądz Franciszek Blachnicki Nową Kulturę określił jako:
@@ -82,7 +82,7 @@ Wiemy już, że Nowa Kultura jest dla nas wezwaniem do twórczości, że każda,
 
 * Jakie KONKRETNE przejawy Nowej Kultury możemy wcielać w~życie?
 
-.. note:: Rozmowa. Wysłuchujemy odpowiedzi uczestników, naprowadzamy ich posiłkując się poniższymi punktami (nie rozdrabniać się nad tym! i~absolutnie im tego nie czytać – pomoc dla animatora):
+.. note:: Rozmowa. Wysłuchujemy odpowiedzi uczestników, naprowadzamy ich, posiłkując się poniższymi punktami (nie rozdrabniać się nad tym! i~absolutnie im tego nie czytać – pomoc dla animatora):
 
 * **kultura ładu** – jestem chrześcijaninem i~w moim życiu Bóg jest na pierwszym miejscu, tam, gdzie jestem, zawsze jest miejsce dla Niego
 * **kultura czystości** – odnoszenie się do innych, ubiór, zachowanie, unikanie prowokacyjnych tekstów, dbanie o~czyste relacje z~chłopakiem/dziewczyną

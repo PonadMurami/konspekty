@@ -309,7 +309,7 @@ Czasem wydaje nam się, że aby dać coś Kościołowi, trzeba być kimś specja
 Dwa morza Izraela
 =================
 
-.. note:: Wyjmujemy mapę przedstawiająca przebieg Jordanu wraz z~dwoma morzami: Morzem (jeziorem) Galilejskim i~Morzem Martwym. Potnij ją w~paski wyznaczone kropkowanymi liniami (mapa powinna być przygotowana i~pocięta przed spotkaniem). Następnie razem z~uczestnikami ułóżcie mapę zaczynając od góry (źródeł Jordanu) zwracając uwagę na charakterystyczne punkty opisane na pomarańczowo. Chodzi o~to, żeby uczestnicy zobaczyli znajome im z~różnych fragmentów Ewangelii miejsca.
+.. note:: Wyjmujemy mapę przedstawiającą przebieg Jordanu wraz z~dwoma morzami: Morzem (jeziorem) Galilejskim i~Morzem Martwym. Potnij ją w~paski wyznaczone kropkowanymi liniami (mapa powinna być przygotowana i~pocięta przed spotkaniem). Następnie razem z~uczestnikami ułóżcie mapę, zaczynając od góry (źródeł Jordanu), zwracając uwagę na charakterystyczne punkty opisane na pomarańczowo. Chodzi o~to, żeby uczestnicy zobaczyli znajome im z~różnych fragmentów Ewangelii miejsca.
 
 .. image:: dwa_morza.jpg
    :align: center

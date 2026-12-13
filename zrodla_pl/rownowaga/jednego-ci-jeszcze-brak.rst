@@ -50,7 +50,7 @@ Bóg chce, abyśmy szukali, rozpoznawali, wybierali. Nasze życie składa się z
 
 Mówiliśmy o~tym na poprzednich rekolekcjach. Apostołowie wpatrują się w~niebo, a~potem wracają i~wybierają. Nie są to wybory między dobrem a~złem, tylko wybory pomiędzy dobrem a~większym dobrem.
 
-.. note:: Jeżeli ktoś nie był na poprzednich rekolekcjach to nic się złego nie stanie od takiego nawiązania - nie jest to niezbędne, aby dobrze przeżyć te spotkanie. Warto jednak promować rozwój duchowy jako proces, a~nie wydarzenie.
+.. note:: Jeżeli ktoś nie był na poprzednich rekolekcjach, to nic się złego nie stanie od takiego nawiązania - nie jest to niezbędne, aby dobrze przeżyć to spotkanie. Warto jednak promować rozwój duchowy jako proces, a~nie wydarzenie.
 
 * Jaki wybór między dobrem a~większym dobrem ostatnio podjęłam/podjąłem?
 
@@ -128,7 +128,7 @@ Grupa może sama wybrać sprawę do rozeznawania, ale równie dobrze można skor
 6. Dojrzałość życia duchowego - odwołanie się do wcześniejszych procesów rozeznawania i~ich konsekwencji. Element retrospekcji (Czasami mogło mi się wydawać, że coś jest dobre, a~nie było. Świat się nie kończy, ale warto o~tym pamiętać na przyszłość).
 7. Powierzenie Bogu konsekwencji naszej decyzji
 
-.. note:: Ordo Caritatis - Najpierw obowiązki wobec Boga, Wobec najbliższych (rodzina), zadania stanu (szkoła, praca zawodowa). [Jeżeli mam wybór pomiędzy przygotowaniem do sprawdzianu, a~przygotowaniem spotkania grupowego powinienem wybrać przygotowanie do sprawdzianu. Jeżeli nie z~powodu mojego zaniedbania staje przed dylematem iść wieczorem w~niedzielę na Mszę Świętą czy nauczyć się do sprawdzianu - powinienem iść na Mszę Świętą]
+.. note:: Ordo Caritatis - Najpierw obowiązki wobec Boga, wobec najbliższych (rodzina), zadania stanu (szkoła, praca zawodowa). [Jeżeli mam wybór pomiędzy przygotowaniem do sprawdzianu a~przygotowaniem spotkania grupowego, powinienem wybrać przygotowanie do sprawdzianu. Jeżeli nie z~powodu mojego zaniedbania staję przed dylematem iść wieczorem w~niedzielę na Mszę Świętą czy nauczyć się do sprawdzianu - powinienem iść na Mszę Świętą]
 
 Nawiązujemy do tego, co mówią uczestnicy i~rozwijamy punkty o~wiedzę z~przypisów. Celem jest, aby uczestnicy spotkania zobaczyli szerzej w~praktyce rozeznawanie duchowe. Jeżeli będą punkty z~powyższej listy, do których grupa się nie zbliża, to zapytajmy ich wprost, co myślą o~takim elemencie. Unikajmy odczucia “trafiania w~klucz”.
 

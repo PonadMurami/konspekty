@@ -53,7 +53,7 @@ Pytania naprowadzające na esencję (luźno dla grupy):
 - Czy w~którymś obszarze mojego życia tracę nadzieję na działanie Boga, czy wciąż potrafię wyczekiwać Jego owoców?
 - Bóg Stwórca świata to dla mnie bardziej troskliwy rodzic czy potężny demiurg? A~może ktoś jeszcze inny?
 
-.. note:: *Demiurg* (z~greckiego dēmiourgós, „rzemieślnik", „twórca") to pojęcie filozoficzne i~religijne oznaczające boską istotę lub siłę, która stwarza i~kształtuje świat materialny z~gotowej materii, działając na wzór idei. W~filozofii Platona był dobrym, boskim budowniczym świata. W~gnostycyzmie stał się postacią negatywną – niższą, często złą istotą (identyfikowaną z~Jahwe), stworzycielem niedoskonałego świata, w~którym uwięzione są ludzkie dusze, w~odróżnieniu od prawdziwego, transcendentnego Boga.
+.. note:: *Demiurg* (z~greckiego dēmiourgós, „rzemieślnik”, „twórca”) to pojęcie filozoficzne i~religijne oznaczające boską istotę lub siłę, która stwarza i~kształtuje świat materialny z~gotowej materii, działając na wzór idei. W~filozofii Platona był dobrym, boskim budowniczym świata. W~gnostycyzmie stał się postacią negatywną – niższą, często złą istotą (identyfikowaną z~Jahwe), stworzycielem niedoskonałego świata, w~którym uwięzione są ludzkie dusze, w~odróżnieniu od prawdziwego, transcendentnego Boga.
 
 Niepoznana przestrzeń
 =====================

@@ -24,7 +24,7 @@ Wczoraj mówiliśmy o~pustyni jako miejscu niebezpiecznym i~groźnym, to natural
 
 * Czy mieliście doświadczenie znudzenia lub marnowania czasu? Co wtedy robiliście?
 
-.. note:: animatorzy: zburzmy z~miejsca tendencje do "dobrych odpowiedzi, które chce usłyszeć animator" i~sprowokujmy otwartą rozmowę
+.. note:: animatorzy: zburzmy z~miejsca tendencję do "dobrych odpowiedzi, które chce usłyszeć animator" i~sprowokujmy otwartą rozmowę
 
 "Życie toczy się samo, my się do niego zręcznie dopasowujemy"
 =============================================================

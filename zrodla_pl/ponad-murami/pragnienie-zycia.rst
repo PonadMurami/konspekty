@@ -52,11 +52,11 @@ Nazwa dzisiejszego spotkania, "Pragnienie Życia", mówi o~tym, że pośród tyl
 O samym pragnieniu
 ==================
 
-.. note:: Przydatna wypowiedź kleryka (V rok, Wyższe Międzydiecezjalne Seminarium Duchowne w~Opolu):  "Pragnienia dla mnie to sygnały, które daje mi organizm lub dusza informujące mnie, co jest potrzebne mojemu organizmowi lub duszy, a~czego nie jestem w~stanie w~inny sposób zobaczyć. Jeśli mówić o~pragnieniach organizmu - niezaspakajanie ich prowadzi do śmierci po określonym czasie, jednak niezaspakajanie potrzeb duszy czasem jest mniej zauważalne, a~tłumione wręcz powoduje że potrzeby znikają. Tu ciekawe, do czego doszedłem myśląc o~tym - niezaspokojone potrzeby duszy można zauważyć dopiero kiedy się je zaspokoi choćby w~znikomy sposób - co daje wielką wolność i~otwiera drogę do nawrócenia". /Łukasz Michalik/
+.. note:: Przydatna wypowiedź kleryka (V rok, Wyższe Międzydiecezjalne Seminarium Duchowne w~Opolu):  "Pragnienia dla mnie to sygnały, które daje mi organizm lub dusza informujące mnie, co jest potrzebne mojemu organizmowi lub duszy, a~czego nie jestem w~stanie w~inny sposób zobaczyć. Jeśli mówić o~pragnieniach organizmu - niezaspakajanie ich prowadzi do śmierci po określonym czasie, jednak niezaspakajanie potrzeb duszy czasem jest mniej zauważalne, a~tłumione wręcz powoduje, że potrzeby znikają. Tu ciekawe, do czego doszedłem myśląc o~tym - niezaspokojone potrzeby duszy można zauważyć dopiero kiedy się je zaspokoi choćby w~znikomy sposób - co daje wielką wolność i~otwiera drogę do nawrócenia". /Łukasz Michalik/
 
 W tej części chcemy się przypatrzeć samemu pojęciu pragnienia. Czym ono właściwie jest?
 
-.. note:: Można wyciągnąć kartkę z~napisem "pragnienia" i~poprosić uczestników aby wypisali skojarzenia do tego słowa. Jeżeli widzisz, że grupa nie jest zbyt skłonna do wypowiadania się, poproś, aby każdy na swojej kartce wypisał skojarzenia ze słowem "pragnienia" i~potem się nimi podzielił. Spróbujmy zdefiniować pojęcie pragnienia w~oparciu o~skojarzenia z~kartki.
+.. note:: Można wyciągnąć kartkę z~napisem "pragnienia" i~poprosić uczestników, aby wypisali skojarzenia do tego słowa. Jeżeli widzisz, że grupa nie jest zbyt skłonna do wypowiadania się, poproś, aby każdy na swojej kartce wypisał skojarzenia ze słowem "pragnienia" i~potem się nimi podzielił. Spróbujmy zdefiniować pojęcie pragnienia w~oparciu o~skojarzenia z~kartki.
 
 * Czym dla Ciebie są pragnienia i~skąd pochodzą? Bardziej wołanie serca czy spełnianie potrzeb?
 
@@ -177,7 +177,7 @@ Czasami odczuwamy wrażenie jakby ktoś nas skrępował i~zamknął w~czterech �
 
 * Dlaczego Jezus chciał koniecznie pozostać w~domu Zacheusza (który miał opinię grzesznika "Do grzesznika poszedł w~gościnę"), a~nie wolał zatrzymać się np. u~jakiegoś kapłana?
 
-.. note:: "Dziś muszę się zatrzymać w~twoim domu". δει ("dei" z~grec.):  jest konieczne/musi. To samo słowo jest również użyte m. in. Mk 8,31 "I~zaczął ich uczyć, że Syn Człowieczy musi wiele wycierpieć(...)". μειναι (meinai): pozostać. To samo słowo użyte w~"I~przymusili Go, mówiąc: Zostań z~nami, gdyż ma się ku wieczorowi dzień się nachylił. I~wstąpił, by z~nimi zostać"
+.. note:: "Dziś muszę się zatrzymać w~twoim domu". δει ("dei" z~grec.):  jest konieczne/musi. To samo słowo jest również użyte m. in. Mk 8,31 "I~zaczął ich uczyć, że Syn Człowieczy musi wiele wycierpieć (...)". μειναι (meinai): pozostać. To samo słowo użyte w~"I~przymusili Go, mówiąc: Zostań z~nami, gdyż ma się ku wieczorowi dzień się nachylił. I~wstąpił, by z~nimi zostać"
 
 Jak mówiliśmy; dom może symbolizować aktualną sytuację, w~której się znajdujemy. Jezus, w~pierwszej kolejności, nie chce go pięknego, schludnego, wymodlonego, "na pokaz". On chce go prawdziwego.  Tylko wtedy wszystko może się udać. Bo tylko wtedy może wejść z~nim w~prawdziwą relację. Tylko wtedy może dać mu się poznać.
 
@@ -245,7 +245,7 @@ Ruszyłem, co dalej?
 
 Jak starczy czasu, to można zadać pomocnicze pytania:
 
-.. note:: Warto też powiedzieć coś więcej na temat tych pytań, podprowadzić uczestników do odpowiedzi, gdyż w~tabelce znajdują się same pytanie. Pytania te niech będą pomocą przy zmianach, które - miejmy nadzieję - nastąpią po rekolekcjach. Każdy niech zapisze swoje odpowiedzi w~tabeli. Jeżeli uznasz, że jest dość wystarczająco czasu, aby się tym podzielić - śmiało!
+.. note:: Warto też powiedzieć coś więcej na temat tych pytań, podprowadzić uczestników do odpowiedzi, gdyż w~tabelce znajdują się same pytania. Pytania te niech będą pomocą przy zmianach, które - miejmy nadzieję - nastąpią po rekolekcjach. Każdy niech zapisze swoje odpowiedzi w~tabeli. Jeżeli uznasz, że jest dość wystarczająco czasu, aby się tym podzielić - śmiało!
 
 * Jak wyobrażam sobie swoje życie za 5 lat? Jak chcę to osiągnąć? Dam radę sam?
 

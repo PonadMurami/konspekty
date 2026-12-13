@@ -125,7 +125,7 @@ Piotr mógł przecież odmówić. Powiedzieć, że jest zajęty/zmęczony/cokolw
 
 * Jak mogli się poczuć prości rybacy, kiedy ten debiutujący nauczyciel z~synagogi nagle pojawia się pośród nich, kiedy zajęci są w~najlepsze swoim rzemiosłem?
 
-.. Note:: Dla animatora: Pomocne może być uzmysłowienie sobie, że rybacy wówczas łowili w~nocy. Więc w~momencie gdy Jezus prosi Szymona by odbił od brzegu, są prawdopodobnie po ciężkiej nocce, w~dodatku nic nie złowili. Teraz myją i~reperują sieci co jest pracą żmudną i~bardzo ważną dla ich “biznesu”. Warto również mieć na względzie, że Jezus najprawdopodobniej nie był na tym etapie całkowicie obcy Szymonowi i~jego towarzyszom. Trochę już nauczał w~okolicy, więc conajmniej o~nim słyszeli.
+.. Note:: Dla animatora: Pomocne może być uzmysłowienie sobie, że rybacy wówczas łowili w~nocy. Więc w~momencie, gdy Jezus prosi Szymona, by odbił od brzegu, są prawdopodobnie po ciężkiej nocce, w~dodatku nic nie złowili. Teraz myją i~reperują sieci, co jest pracą żmudną i~bardzo ważną dla ich “biznesu”. Warto również mieć na względzie, że Jezus najprawdopodobniej nie był na tym etapie całkowicie obcy Szymonowi i~jego towarzyszom. Trochę już nauczał w~okolicy, więc co najmniej o~nim słyszeli.
 
 Jezus za okazaną mu pomoc, jak i~zaufanie odpłaca się połowem obfitym ponad miarę, mimo wszelkich logicznych przesłanek sztuki rybackiej. Nie wiemy nawet, o~czym dokładnie nauczał z~łodzi, ale najwyraźniej “mądrze prawił”, skoro zaintrygował Piotra na tyle, że ten zdecydował się zaryzykować i~zarzucić sieci wbrew wszelkiej logice.
 

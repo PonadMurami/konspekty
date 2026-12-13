@@ -242,7 +242,7 @@ Przeczytajmy:
 
 Dzisiejszego wieczoru przeżyjemy Celebrację Słowa Bożego. Chcemy realnie spotkać Chrystusa, który jest Słowem Wcielonym w~kartach Biblii. Dlatego to zdanie z~listu do Hebrajczyków jest dla nas wezwaniem. Musimy w~sobie wzbudzić "głód słowa", aby przeżyć to, co przed nami. Musimy chcieć zostać dotkniętymi przez "miecz obosieczny".
 
-.. warning:: Przeczytanie tego zdania niewątpliwie nic nie da grupie. **To jest miejsce na Twoje świadectwo**. Modlitwa wieczorna to centrum tych rekolekcji - musisz powalczyć o~swoich uczestników. Powiedz im o~swoim spotkaniem z~Słowem Przedwiecznym, opowiedz co zmieniło i~w jaki sposób w~Twoim życiu. Jesteś animatorem - ożywiaj, realizuj swoje powołanie - Duch poprowadzi.
+.. warning:: Przeczytanie tego zdania niewątpliwie nic nie da grupie. **To jest miejsce na Twoje świadectwo**. Modlitwa wieczorna to centrum tych rekolekcji - musisz powalczyć o~swoich uczestników. Powiedz im o~swoim spotkaniu ze Słowem Przedwiecznym, opowiedz, co zmieniło i~w jaki sposób w~Twoim życiu. Jesteś animatorem - ożywiaj, realizuj swoje powołanie - Duch poprowadzi.
 
 Przeczytajmy jeszcze dwa teksty:
 

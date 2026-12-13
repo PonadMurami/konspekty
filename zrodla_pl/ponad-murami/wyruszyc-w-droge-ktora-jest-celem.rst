@@ -19,7 +19,7 @@ Wprowadzenie dla animatora
 
 To ostatnie i~bardzo ważne spotkanie na rekolekcjach. Nie możemy pozwolić, aby uczestnicy odnieśli wrażenie, że to koniec rekolekcji, ponieważ przed nami jest Eucharystia i~godzina świadectw. Spotkanie na początku ma charakter dzieleniowy, potem skupiamy się na trudzie wędrówki oraz kolejnych punktach kerygmatu: Wspólnota i~Duch Święty. Spotkanie powinno ukierunkować uczestników na to, co będzie po rekolekcjach. Nie możemy zatrzymać się na tych treściach i~osiąść na laurach. Ostatni dzień rekolekcji to spojrzenie na konsekwencje, owoce spotkania, które się dokonało. Moment, w~którym Jezus wchodzi do naszego domu, jest tym, w~którym nasze życie realnie nabiera innego wymiaru. Istotnym jest, że te owoce są rzeczywiste (Zacheusz czyni szereg konkretnych rzeczy). Końcówka rekolekcji to moment wyjścia w~podróż (dzisiaj nic się nie kończy, lecz zaczyna). Wznosimy się ponad nasze mury i~idziemy w~świat z~bagażem dobrych doświadczeń i~chcemy ten świat zmieniać. Bo to, co przed nami, to nie mury, lecz lista miast, które chcemy odwiedzić i~miejsc, których chcemy doświadczyć.
 
-.. warning:: Konspekt składa się z~ponad 40 pytań dzieleniowych. Spotkanie ma 90 minut. NIE ZREALIZUJESZ wszystkiego . Ten konspekt ma być Ci pomocą, a~nie scenariuszem. Rozeznaj co dla Twojej grupy będzie najważniejsze i~na tym się skoncentruj.
+.. warning:: Konspekt składa się z~ponad 40 pytań dzieleniowych. Spotkanie ma 90 minut. NIE ZREALIZUJESZ wszystkiego. Ten konspekt ma być Ci pomocą, a~nie scenariuszem. Rozeznaj, co dla Twojej grupy będzie najważniejsze i~na tym się skoncentruj.
 
 Modlitwa
 ========
@@ -132,9 +132,9 @@ Jezus daje także obietnice związane z~życiem według Jego nauki, według stan
 
 * Czy życie chrześcijanina jest łatwe? Dlaczego?
 
-.. note:: luźna rozmowa o~trudnościach wynikających z~pójścia za Jezusem ale nie za długo :)
+.. note:: luźna rozmowa o~trudnościach wynikających z~pójścia za Jezusem, ale nie za długo :)
 
-.. warning:: To jest miejsce na świadectwo animatora o~trudzie wędrówki, pyle drogi, atakującym zniechęceniu, o~wierności wyborowi, o~satysfakcji z~tego, co za nami, o~odczuciu, że jest się na właściwym miejscu swojego życia i~o błysku w~oku, który ma człowiek, który zrozumiał po co żyje.
+.. warning:: To jest miejsce na świadectwo animatora o~trudzie wędrówki, pyle drogi, atakującym zniechęceniu, o~wierności wyborowi, o~satysfakcji z~tego, co za nami, o~odczuciu, że jest się na właściwym miejscu swojego życia i~o błysku w~oku, który ma człowiek, który zrozumiał, po co żyje.
 
 Ale nie samemu!
 ===============
@@ -155,7 +155,7 @@ Teraz poproszę jednego silnego ochotnika, aby złamał pęczek kredek. (zakład
 
 Proszę, ustawcie się w~rozsypce, jedną osobę prosimy do środka pomieszczenia - to jest symbol Pana Boga (alternatywna wersja - świeczka to Pan Bóg).  A~teraz  powoli odsuwajcie się na zewnątrz, dobrze, a~teraz z~powrotem do środka.
 
-.. note:: W~czasie tego doświadczenia odległości pomiędzy poszczególnymi uczestnikami będą maleć lub się powiększać. Wspólny cel jakiejś grupy osób  determinuje [na poziomie matematycznej logiki!] zbliżanie się do siebie jego członków
+.. note:: W~czasie tego doświadczenia odległości pomiędzy poszczególnymi uczestnikami będą maleć lub się powiększać. Wspólny cel jakiejś grupy osób  determinuje [na poziomie matematycznej logiki!] zbliżanie się do siebie jej członków.
 
 * Co ciekawego możemy zauważyć?
 
@@ -212,7 +212,7 @@ Do każdego symbolu zadaje pytania:
 
 Podpowiedzi dla animatora:
 
-.. note:: Oczywiście jako wielce niedoskonała pomoc, która stara się streścić nieudolnie nasze doświadczenie IIIst w~kilku słowach. Świadomi tego prosimy o~zrozumienie i~wybaczenie w~zawężenia tematu.
+.. note:: Oczywiście jako wielce niedoskonała pomoc, która stara się streścić nieudolnie nasze doświadczenie IIIst w~kilku słowach. Świadomi tego prosimy o~zrozumienie i~wybaczenie zawężenia tematu.
 
 **Łódź:**
    jest różnorodność funkcji i~specjalizacji, ale wszystkie służą osiągnięciu wspólnego celu. Jeśli ktoś zawala swoją pracę, ryzykuje bezpieczeństwo wszystkich. Łódź płynie wbrew falom i~mierzy się z~przeszkodami, ale tylko ci, którzy mają respekt wobec drogi, wpływają do bezpiecznego portu.
@@ -247,7 +247,7 @@ Ja we wspólnocie?
 
 Analizując takie obrazy nachodzi nas myśl - czy oglądam coś przez szybę, witrynę sklepową, co jest obce i~odległe? A~może jest mi to w~jakiś sposób bliskie, jest "moje"? Czy żyję we wspólnocie? Czy ważna jest dla mnie wspólnota?
 
-.. note:: Grupa to nie to samo co wspólnota, jednak uważałbym na nadużywanie słowa "wspólnota" bo to słowo nie koniecznie dobrze się kojarzy osobom "z zewnątrz" (wspólnota mieszkaniowa). Dlatego polecamy wyjść naprzeciw uczestnikowi i~użyć świadomie słowa mniej poprawnego znaczeniowo jednak bliższego jego życiu. Różnicowanie grupy i~wspólnoty nie jest celem tego fragmentu spotkania choć może się nim stać według rozeznania animatora.
+.. note:: Grupa to nie to samo co wspólnota, jednak uważałbym na nadużywanie słowa "wspólnota", bo to słowo niekoniecznie dobrze się kojarzy osobom "z zewnątrz" (wspólnota mieszkaniowa). Dlatego polecamy wyjść naprzeciw uczestnikowi i~użyć świadomie słowa mniej poprawnego znaczeniowo, jednak bliższego jego życiu. Różnicowanie grupy i~wspólnoty nie jest celem tego fragmentu spotkania, choć może się nim stać według rozeznania animatora.
 
 * W~jakich wspólnotach/grupach  uczestniczysz? (klasowej, drużyna sportowa, klan w~grze MORPG itd.)
 
@@ -281,7 +281,7 @@ Człowiek żyje we wspólnocie, bo już od momentu stworzenia jest do niej powo�
 
 To jest miejsce na drugie (krótkie) świadectwo animatora o~doświadczeniu wspólnoty Kościoła. O~spotkaniu drugiego, który jest Inny, ale przez to pasjonujący, o~tym, że Galatei nie da się szczęśliwie pokochać! O~tym, jak te spotkania nas zmieniają i~pozwalają w~relacji z~drugim rozwinąć w~pełni swoje talenty i~odkryć sens "bycia dla".
 
-.. note:: Mitologia grecka: Pigmalion był zapalonym rzeźbiarzem i~wyrzeźbił w~kości słoniowej swój ideał kobiety (nazwał ją Galateą). Rzeźba była wykonana perfekcyjnie, a~odróżnić ją od prawdziwej kobiety można było tylko przez dotyk. Pigmalion obdarowywał ją kwiatami i~prezentami, przebierał także w~wytworne suknie. Za sprawą Afrodyty, która usłuchała modłów króla podczas wiosennych obchodów jej święta, rzeźba ożyła podczas jego pieszczot. Mimo, że związek ten zaowocował córką Pafos to Pigmalion był człowiekiem głęboko nieszczęśliwym, bo nie było w~jego żonie niczego czego by nie znał, żadnej tajemnicy.
+.. note:: Mitologia grecka: Pigmalion był zapalonym rzeźbiarzem i~wyrzeźbił w~kości słoniowej swój ideał kobiety (nazwał ją Galateą). Rzeźba była wykonana perfekcyjnie, a~odróżnić ją od prawdziwej kobiety można było tylko przez dotyk. Pigmalion obdarowywał ją kwiatami i~prezentami, przebierał także w~wytworne suknie. Za sprawą Afrodyty, która usłuchała modłów króla podczas wiosennych obchodów jej święta, rzeźba ożyła podczas jego pieszczot. Mimo że związek ten zaowocował córką Pafos, to Pigmalion był człowiekiem głęboko nieszczęśliwym, bo nie było w~jego żonie niczego, czego by nie znał, żadnej tajemnicy.
 
 * Czy chciałbyś/chciałabyś być częścią wspólnoty, która stara się razem dojrzewać?
 
@@ -320,4 +320,4 @@ Modlitwa
 
 Modlitwa o~umocnienie owoców tych rekolekcji w~naszym życiu. Modlitwa za wybraną inną małą grupę wstawienniczo (!) o...
 
-.. note:: Grupa niech sama zdecyduje o~co chce się modlić i~za jaką grupę - uczymy się odpowiedzialności. Jeśli ktoś będzie miał troskę, że w~ten sposób jakaś grupa może zostać "nieomodlona" proszę uspokoić i~wskazać na Diakonię Modlitwy ;)
+.. note:: Grupa niech sama zdecyduje, o~co chce się modlić i~za jaką grupę - uczymy się odpowiedzialności. Jeśli ktoś będzie miał troskę, że w~ten sposób jakaś grupa może zostać "nieomodlona", proszę uspokoić i~wskazać na Diakonię Modlitwy ;)

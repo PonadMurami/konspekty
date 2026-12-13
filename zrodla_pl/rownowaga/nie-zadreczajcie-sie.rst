@@ -19,7 +19,7 @@ Wprowadzenie i~zapoznanie
 
 Modlitwa. Ewentualne sprawy organizacyjne. (Warto m.in. wspomnieć o~możliwości spowiedzi podczas modlitwy wieczornej).
 
-.. note:: Tak pro forma: Zwróćmy uwagę, że być może nie dla wszystkich uczestników taka praktyka spotkań w~małej grupie będzie jasna, więc w~razie czego nie zapomnijmy zaznaczyć, tak podstawowych kwestii jak np. to, że nie krytykujemy i~nie oceniamy tego co ktoś mówi, że dzielimy się, a~nie odpowiadamy wg klucza, albo że to czym się dzielimy zostaje między nami.
+.. note:: Tak pro forma: Zwróćmy uwagę, że być może nie dla wszystkich uczestników taka praktyka spotkań w~małej grupie będzie jasna, więc w~razie czego nie zapomnijmy zaznaczyć tak podstawowych kwestii jak np. to, że nie krytykujemy i~nie oceniamy tego, co ktoś mówi, że dzielimy się, a~nie odpowiadamy wg klucza, albo że to, czym się dzielimy, zostaje między nami.
 
 Zacznijmy koniecznie jakąś formą integracji, która będzie od razu wprowadzać w~temat. Np.: “Nazywam się… zajmuję się… Trzy najważniejsze dla mnie rzeczy w~życiu to…”
 
@@ -43,7 +43,7 @@ Następnie na rozgrzewkę możemy **krótko** pogadać o~sytuacjach ogólnie spo
 
 **UWAGA**! Nie chcemy tu krytykować wszystkich dookoła, czy nawet siebie samych, i~wytykać komuś jego błędów! Chodzi raczej o~wyczulenie na swoisty “przerost formy nad treścią”, który bardzo łatwo staje się naszym udziałem, i~którego często nawet nie dostrzegamy. Chcemy to w~naszym życiu odkryć, a~nie straszyć tym i~przestrzegać!
 
-.. note::  Miejmy jednak świadomość, że drugorzędność w~naszym życiu nie dotyczy tylko formy. Zajmowanie się grami komputerowymi w~momencie gdy obok mnie ludzie proszą, żebym nauczył ich matematyki to nie jest forma, która przerosła treść, a~jest to zajmowanie się drugorzędnością...
+.. note::  Miejmy jednak świadomość, że drugorzędność w~naszym życiu nie dotyczy tylko formy. Zajmowanie się grami komputerowymi w~momencie, gdy obok mnie ludzie proszą, żebym nauczył ich matematyki, to nie jest forma, która przerosła treść, a~jest to zajmowanie się drugorzędnością...
 
 "Wydatki czasowe"
 =================
@@ -108,7 +108,7 @@ Jednym ze sposobów na szukanie Królestwa Bożego, do którego zresztą nadarza
 Zastosowanie:
     Każdy indywidualnie wpisuje sobie do notatnika **3 rzeczy**, które są dla niego **ważne na tych rekolekcjach**. Niech to będzie dla nas taki drogowskaz na ten czas. **Wróćmy do niego** jutro rano, albo nawet dziś przed pójściem spać, żeby stale sobie przypominać, po co tu przyjechaliśmy!
 
-.. warning:: Może nie trzeba o~tym wspominać, ale pamiętajmy, że to sprawa indywidualna. Tak jak zaznaczyliśmy na początku spotkania, nie mamy absolutnie na celu wstrzelenia się w~jakiś klucz. Jeśli dla kogoś jedzenie albo relacje będą wyraźnie ważniejsze niż np. modlitwa to też spoko. Każdy przyjeżdża tu z~czymś innym. Nie narzucamy gotowego modelu, tylko pomagamy każdemu świadomie kształtować swoje życie duchowe! My z~naszej strony możemy jedynie zaproponować i~zaprosić do tego żeby jednak istotną część tego czasu i~uwagi poświęcić Bogu, bo z~doświadczenia wiemy, że warto, i~że to zmienia życie.
+.. warning:: Może nie trzeba o~tym wspominać, ale pamiętajmy, że to sprawa indywidualna. Tak jak zaznaczyliśmy na początku spotkania, nie mamy absolutnie na celu wstrzelenia się w~jakiś klucz. Jeśli dla kogoś jedzenie albo relacje będą wyraźnie ważniejsze niż np. modlitwa, to też spoko. Każdy przyjeżdża tu z~czymś innym. Nie narzucamy gotowego modelu, tylko pomagamy każdemu świadomie kształtować swoje życie duchowe! My z~naszej strony możemy jedynie zaproponować i~zaprosić do tego, żeby jednak istotną część tego czasu i~uwagi poświęcić Bogu, bo z~doświadczenia wiemy, że warto, i~że to zmienia życie.
 
 Podsumowanie i~modlitwa
 =======================

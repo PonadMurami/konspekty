@@ -19,7 +19,7 @@ Cele spotkania:
 Modlitwa i~ewentualne sprawy organizacyjne
 ==========================================
 
-.. note:: Zwróćmy uwagę, że być może nie dla wszystkich uczestników taka praktyka spotkań w~małej grupie będzie jasna, więc w~razie czego nie zapomnijmy zaznaczyć tak podstawowych kwestii jak np. to, że nie krytykujemy i~nie oceniamy tego co ktoś mówi, że dzielimy się, a~nie odpowiadamy wg klucza, albo że to czym się dzielimy, zostaje między nami.
+.. note:: Zwróćmy uwagę, że być może nie dla wszystkich uczestników taka praktyka spotkań w~małej grupie będzie jasna, więc w~razie czego nie zapomnijmy zaznaczyć tak podstawowych kwestii jak np. to, że nie krytykujemy i~nie oceniamy tego, co ktoś mówi, że dzielimy się, a~nie odpowiadamy wg klucza, albo że to, czym się dzielimy, zostaje między nami.
 
 Spotkanie możemy rozpocząć **jakąś formą integracji**, która od razu wprowadzi nas w~temat. Możemy przedstawić się w~taki sposób: “Nazywam się… zajmuję się… Trzy rzeczy, których oczekuję to…”
 

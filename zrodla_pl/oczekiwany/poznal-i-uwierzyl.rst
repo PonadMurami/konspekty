@@ -62,7 +62,7 @@ Przeczytajmy:
 
 Obecnie faryzeusze kojarzą nam się głównie z~czymś negatywnym. Jak w~każdej społeczności i~pośród faryzeuszy nie brakowało osób obłudnych, nieprawdziwych. Warto jednak, abyśmy przez chwilę zastanowili się, kim byli faryzeusze.
 
-.. note:: To taki moment spotkania, który może “uderzać” w~mocno utrwalone sposoby myślenia. Polecam, abyśmy jako animatorzy sami się z~tym zmierzyli i~poczytali zanim podejdziemy do spotkania.
+.. note:: To taki moment spotkania, który może “uderzać” w~mocno utrwalone sposoby myślenia. Polecam, abyśmy jako animatorzy sami się z~tym zmierzyli i~poczytali, zanim podejdziemy do spotkania.
 
 Przeczytajmy:
 
@@ -155,7 +155,7 @@ Ujął ten temat wspaniale Pieter Bruegel w~swoich obrazach. Chcielibyśmy teraz
 
 * Co przedstawia ten obraz?
 
-.. note:: Dopiero po dokładnym przyjrzeniu się można dostrzec sceny nowotestamentalne. W~centralnej części, zaraz nad jeźdźcem na białym koniu, zauważyć można upadek Chrystusa pod ciężarem krzyża. Jego oprawcy kłócą się czy go podnieść, czy pozostawić na ziemi. Ich niezdecydowanie związane jest z~drugą sceną rozgrywającą się równocześnie nieco niżej po lewej stronie. Z~grupy chłopów powracających do domu, zostaje wyciągnięty mężczyzna. Jego żona trzyma męża nie chcąc go puścić. Żołnierz na koniu toruje miejsce wśród gapiów i~oglądając się za siebie ponagla go do podejścia do krzyża i~upadłego Jezusa. Mężczyzną opierającym się oprawcom jest Szymon Cyrenejczyk. (Wikipedia)
+.. note:: Dopiero po dokładnym przyjrzeniu się można dostrzec sceny nowotestamentalne. W~centralnej części, zaraz nad jeźdźcem na białym koniu, zauważyć można upadek Chrystusa pod ciężarem krzyża. Jego oprawcy kłócą się, czy go podnieść, czy pozostawić na ziemi. Ich niezdecydowanie związane jest z~drugą sceną rozgrywającą się równocześnie nieco niżej po lewej stronie. Z~grupy chłopów powracających do domu, zostaje wyciągnięty mężczyzna. Jego żona trzyma męża, nie chcąc go puścić. Żołnierz na koniu toruje miejsce wśród gapiów i~oglądając się za siebie ponagla go do podejścia do krzyża i~upadłego Jezusa. Mężczyzną opierającym się oprawcom jest Szymon Cyrenejczyk. (Wikipedia)
 
 Zapytajmy:
 

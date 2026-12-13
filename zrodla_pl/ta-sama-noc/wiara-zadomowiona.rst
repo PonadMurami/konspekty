@@ -57,14 +57,14 @@ Przestrzenie dedykowane
 
 Żydzi połączyli zatem uporządkowany rytuał spożywania posiłku sederowego z~opowieścią, która ma budzić zdziwienie. Spróbujmy przypatrzeć się temu pomysłowi z~naszej perspektywy i~zobaczyć, czy rezonuje z~tym, jak żyjemy.
 
-.. note:: Animator wyciąga planszę ze schematem Bazyliki św. Klemensa na dużej kartce. św. Klemensa staje się pewnego rodzaju leitmotivem spotkań grupowych. Pierwszy raz pojawi się w~konferencji w~sobotę rano. Potem na spotkaniu grupowym. Teraz pojawia się na tym spotkaniu w~odniesieniu do domu. Ostatni raz pojawi się na spotkaniu grupowym w~niedzielę. Materiał podglądowy: https://ta-sama-noc.ponadmurami.pl/symbol/
+.. note:: Animator wyciąga planszę ze schematem Bazyliki św. Klemensa na dużej kartce. Bazylika św. Klemensa staje się pewnego rodzaju leitmotivem spotkań grupowych. Pierwszy raz pojawi się w~konferencji w~sobotę rano. Potem na spotkaniu grupowym. Teraz pojawia się na tym spotkaniu w~odniesieniu do domu. Ostatni raz pojawi się na spotkaniu grupowym w~niedzielę. Materiał poglądowy: https://ta-sama-noc.ponadmurami.pl/symbol/
 
 .. image:: bazylika_dom-01.jpg
    :align: center
 
 Mamy przed sobą schemat Bazyliki, ale nie jest dla nas tak istotne, czy to ta konkretna Bazylika w~Rzymie - niech będzie dla nas znakiem każdego naszego kościoła parafialnego. Trzymając się pewnej alegorii i~starając się nie traktować pytań wyłącznie literalnie, spróbujmy razem odpowiedzieć sobie na pytania:
 
-.. note:: Animator w~czasie, gdy grupa odpowiada, zaznacza obszary na planie bazyliki zakreślaczem - każde pytanie odrębnym kolorem. Należy zapamiętać jaki kolor używamy do każdego z~pytań np. poprzez zrobienie kolorowej kropki przy pytaniu w~konspekcie. Należy podejść do tego ćwiczenia kreatywnie np. zaznaczamy obszar przy ścianie zakładając że w~kościołach często stoją tam konfesjonały (mimo, że na planie ich nie ma). Celem jest zauważenie że np w~kościele mamy przestrzeń ambony wspierająca opowiadanie. Mamy przestrzeń kaplic bocznych wspierające rozmyślania. Mamy przestrzeń konfesjonałów gdzie się otwieram. Mamy tylną ławkę w~lewej nawie gdzie idę jak jestem zmęczony i~nie chce żeby ktoś mnie widział. Mamy chór gdzie idę aby mój głos był słyszalny itd. Kościół nie jest jednolitą salą konferencyjną gdzie każdy 1m2 może być wszystkim w~zależności od potrzeb. To przestrzeń uporządkowana - postrefowana.
+.. note:: Animator w~czasie, gdy grupa odpowiada, zaznacza obszary na planie bazyliki zakreślaczem - każde pytanie odrębnym kolorem. Należy zapamiętać, jakiego koloru używamy do każdego z~pytań np. poprzez zrobienie kolorowej kropki przy pytaniu w~konspekcie. Należy podejść do tego ćwiczenia kreatywnie np. zaznaczamy obszar przy ścianie zakładając, że w~kościołach często stoją tam konfesjonały (mimo że na planie ich nie ma). Celem jest zauważenie, że np. w~kościele mamy przestrzeń ambony wspierającą opowiadanie. Mamy przestrzeń kaplic bocznych wspierającą rozmyślania. Mamy przestrzeń konfesjonałów, gdzie się otwieram. Mamy tylną ławkę w~lewej nawie, gdzie idę, jak jestem zmęczony i~nie chcę, żeby ktoś mnie widział. Mamy chór, gdzie idę aby mój głos był słyszalny itd. Kościół nie jest jednolitą salą konferencyjną, gdzie każdy 1m2 może być wszystkim w~zależności od potrzeb. To przestrzeń uporządkowana - postrefowana.
 
 - Gdzie opowiadam lub słucham opowieści?
 - Gdzie rozmyślam?

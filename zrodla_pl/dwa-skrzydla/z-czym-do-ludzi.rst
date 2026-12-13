@@ -16,7 +16,7 @@ Ważne jest, abyś podzielił się z~uczestnikami tym, jak Ty przeżywasz swoją
 
 Jednocześnie dzisiejszy konspekt nie przewiduje żadnego specjalnie w~tym celu wydzielonego miejsca na świadectwo animatora. Sam zdecyduj, który moment tego spotkania jest Ci najbliższy i~czym w~tym temacie chcesz się podzielić ze swoimi uczestnikami. Nie musi być dużo, ważne, żeby było od serca - tak jak cała grupa dzieli się swoim życiem, odczuciami, etc. tak samo Ty włączaj się w~to dzielenie - słowem: wplataj świadectwo, gdzie się da!
 
-.. note:: Animatorze! może się zdarzyć, że w~Twojej grupie NIKT podczas wczorajszej modlitwy wieczornej (ani w~żadnym innym momencie) nie podjął żadnej decyzji. Przygotuj się również na taką ewentualność, bądź gotów podejść do każdego ze swoich uczestników z~miłością, szacunkiem i~zrozumieniem. Nie ciągniemy motywu “skoro wybrałeś wiarę” tylko dlatego, że “konspekt mówi, że wybrałeś, bo tak przewiduje nasz przebieg myśli”! Skoro, jak mówiliśmy w~piątek, nikt tak nie szanuje naszej wolności jak Bóg (“Zaklinam was, córki jerozolimskie, na gazele, na łanie pól: Nie budźcie ze snu, nie rozbudzajcie ukochanej, póki nie zechce sama.” (Pnp 3,5) ), to byłoby skrajną hipokryzją, gdybyśmy - robiąc rekolekcje o~wolności! - starali się w~tym miejscu “przycinać” naszych uczestników do spreparowanych przez nas szablonów i~foremek. Być może nie każdy wszedł w~te rekolekcje wystarczająco mocno, być może w~kimś zaczyna coś kiełkować, ale na jeden weekend to za dużo i~za szybko, żeby podejmować wielkie decyzje. Bierzmy przykład z~Jezusa, który “nie zagasi knotka o~nikłym płomyku” (Iz 42,3)! Proponujemy w~takiej sytuacji skupić się na tym, żeby zachęcić uczestników do poszukiwań, do zadawania pytań. Bo koniec końców zarówno człowiek wierzący jak i~niewierzący, powinien cały czas weryfikować swoje przekonania i~postawy.
+.. note:: Animatorze! Może się zdarzyć, że w~Twojej grupie NIKT podczas wczorajszej modlitwy wieczornej (ani w~żadnym innym momencie) nie podjął żadnej decyzji. Przygotuj się również na taką ewentualność, bądź gotów podejść do każdego ze swoich uczestników z~miłością, szacunkiem i~zrozumieniem. Nie ciągniemy motywu “skoro wybrałeś wiarę” tylko dlatego, że “konspekt mówi, że wybrałeś, bo tak przewiduje nasz przebieg myśli”! Skoro, jak mówiliśmy w~piątek, nikt tak nie szanuje naszej wolności jak Bóg (“Zaklinam was, córki jerozolimskie, na gazele, na łanie pól: Nie budźcie ze snu, nie rozbudzajcie ukochanej, póki nie zechce sama.” (Pnp 3,5) ), to byłoby skrajną hipokryzją, gdybyśmy - robiąc rekolekcje o~wolności! - starali się w~tym miejscu “przycinać” naszych uczestników do spreparowanych przez nas szablonów i~foremek. Być może nie każdy wszedł w~te rekolekcje wystarczająco mocno, być może w~kimś zaczyna coś kiełkować, ale na jeden weekend to za dużo i~za szybko, żeby podejmować wielkie decyzje. Bierzmy przykład z~Jezusa, który “nie zagasi knotka o~nikłym płomyku” (Iz 42,3)! Proponujemy w~takiej sytuacji skupić się na tym, żeby zachęcić uczestników do poszukiwań, do zadawania pytań. Bo koniec końców zarówno człowiek wierzący, jak i~niewierzący, powinien cały czas weryfikować swoje przekonania i~postawy.
 
 #. podsumowanie rekolekcji, nadrobienie tego, co umknęło, rozwinięcie tego, co ważne dla grupy
 
@@ -87,7 +87,7 @@ Przeczytajmy:
 
 * Ile to jest 1 talent? Co nam to mówi o~naszej wartości w~oczach Boga? (Jeśli to my jesteśmy sługami, a~on Panem?)
 
-.. note:: 1 talent = 6000 drachm; Generalnie kupa szmalu, bo drachma to rzymska moneta z~3,85g srebra, równowartość greckiego denara, który był dziennym wynagrodzeniem robotnika. Czyli 1 talent to 23,1kg czystego srebra, albo jak kto woli - równowartość 6000 dniówek!.
+.. note:: 1 talent = 6000 drachm; generalnie kupa szmalu, bo drachma to rzymska moneta z~3,85g srebra, równowartość greckiego denara, który był dziennym wynagrodzeniem robotnika. Czyli 1 talent to 23,1kg czystego srebra, albo jak kto woli - równowartość 6000 dniówek!
 
 * Dlaczego Pan potępia ostatniego sługę? Bo “się nie dorobił”? Za co tak naprawdę go gani?
 
@@ -123,7 +123,7 @@ Przykłady z~życia:
 
 Chodzi o~to, żeby pokazać, że ważniejszy jest indywidualny wysiłek i~to, jak wykorzystuje się swoje możliwości, niż to, jaki obiektywnie osiąga się sukces… (a wiadomo, że komu więcej dano, od tego więcej wymagać się będzie!)
 
-.. warning:: Oznacza to również, że Twoja wiara, nawet jeśli wydaje Ci się strasznie mała - dla Boga już znaczy wiele! Warto zachowywać pewien dystans (albo jeśli ktoś woli: ograniczone zaufanie) wobec własnego osądu. To że ja uważam, że moje życie jest mało interesujące, albo w~ogóle nieudane, nie oznacza, że tak jest w~istocie - na sądzie ostatecznym mogę być bardzo zaskoczony gdy zobaczę jaki był mój wpływ na życie wielu ludzi. Bóg widzi bez zasłon. To samo dotyczy wiary w~moim życiu. Może mi się np. wydawać, że moja modlitwa "nie wyszła" i~jest niewiele warta, a~tymczasem w~niebie jest wielkie weselicho, że w~końcu przekroczyłem ważny etap i~przestałem "jechać na emocjach".
+.. warning:: Oznacza to również, że Twoja wiara, nawet jeśli wydaje Ci się strasznie mała - dla Boga już znaczy wiele! Warto zachowywać pewien dystans (albo jeśli ktoś woli: ograniczone zaufanie) wobec własnego osądu. To, że ja uważam, że moje życie jest mało interesujące, albo w~ogóle nieudane, nie oznacza, że tak jest w~istocie - na sądzie ostatecznym mogę być bardzo zaskoczony, gdy zobaczę, jaki był mój wpływ na życie wielu ludzi. Bóg widzi bez zasłon. To samo dotyczy wiary w~moim życiu. Może mi się np. wydawać, że moja modlitwa "nie wyszła" i~jest niewiele warta, a~tymczasem w~niebie jest wielkie weselicho, że w~końcu przekroczyłem ważny etap i~przestałem "jechać na emocjach".
 
 Jak mawiał br. Roger z~Taizé:
 
@@ -143,7 +143,7 @@ Skoro już o~kiełkowaniu mowa, możemy przeczytać:
 
 **Dla wątpiących…**
 
-.. warning:: Animatorze, rozważ, czy to nie byłby dobry moment, aby przekazać pewną ważną myśl-zachętę wszystkim osobom które “nie wpisują się w~scenariusz” - tj. nie przekonawszy się póki co dostatecznie mocno do wiary, nie podjęli żadnej decyzji; albo ich wiara jest właśnie tym “nikłym płomykiem”, którego pod żadnym pozorem nie wolno nam zgasić, albo po prostu tylko wydaje im się za mała... (albo też zwyczajnie olewają to, bo im to zwisa - też mają takie prawo!)
+.. warning:: Animatorze, rozważ, czy to nie byłby dobry moment, aby przekazać pewną ważną myśl-zachętę wszystkim osobom, które “nie wpisują się w~scenariusz” - tj. nie przekonawszy się póki co dostatecznie mocno do wiary, nie podjęli żadnej decyzji; albo ich wiara jest właśnie tym “nikłym płomykiem”, którego pod żadnym pozorem nie wolno nam zgasić, albo po prostu tylko wydaje im się za mała... (albo też zwyczajnie olewają to, bo im to zwisa - też mają takie prawo!)
 
 Oprócz powyższego fragmentu i~zapewnienia, że nawet najmniejsza wiara wystarczy, by dać początek mocnemu drzewu, można też przywołać słowa ks. Tomáša Halíka, bardzo ważnej postaci, jeśli chodzi o~dialog Kościoła z~niewierzącymi:
 
@@ -177,7 +177,7 @@ Przeczytajmy:
 
 * Co to dla mnie konkretnie znaczy?
 
-.. note:: jeśli Ci to pomoże, możesz posłużyć się interpretacją w~podobnym stylu: "Zamknijmy oczy. Wyobraźmy sobie, że jesteśmy w~jaskini - nie ma żadnego źródła światła. Naszą decyzją jest zapalenie latarki, żeby móc iść dalej. Jednak gdy będziemy ją przykrywać jakimś materiałem albo ręką - mała część światła oświetli drogę i~ciężko będzie podjąć jakieś działania. Wiara jest zapaleniem naszej pochodni w~świecie. Gdy jednak będziemy ją przysłaniać, decyzja staje się mdłą, bezwartościową - niewiele wniesie. Gdy jednak otworzymy się w~całości i~damy jej działać - wszystko dookoła rozświetli się, a~my możemy kroczyć drogą dalej zapalając innych. Bo czy dwie, trzy latarki w~jaskini nie oświetlą drogi lepiej niż jedna?"
+.. note:: jeśli Ci to pomoże, możesz posłużyć się interpretacją w~podobnym stylu: "Zamknijmy oczy. Wyobraźmy sobie, że jesteśmy w~jaskini - nie ma żadnego źródła światła. Naszą decyzją jest zapalenie latarki, żeby móc iść dalej. Jednak gdy będziemy ją przykrywać jakimś materiałem albo ręką - mała część światła oświetli drogę i~ciężko będzie podjąć jakieś działania. Wiara jest zapaleniem naszej pochodni w~świecie. Gdy jednak będziemy ją przysłaniać, decyzja staje się mdłą, bezwartościową - niewiele wniesie. Gdy jednak otworzymy się w~całości i~damy jej działać - wszystko dookoła rozświetli się, a~my możemy kroczyć drogą dalej, zapalając innych. Bo czy dwie, trzy latarki w~jaskini nie oświetlą drogi lepiej niż jedna?"
 
 * Czy potrafię dzielić się swoimi przemyśleniami z~innymi (wnioskami i~odkryciami, jak i~pytaniami czy wątpliwościami)?
 
@@ -244,7 +244,7 @@ Dajmy sobie ok. 7 minut na oszacowanie, jakie są główne przestrzenie naszego 
 
 Możemy w~pewnym uproszczeniu powiedzieć, że wskazaliśmy w~ten sposób główne przestrzenie naszego życia, naszego funkcjonowania w~świecie.
 
-.. warning:: Może się zdarzyć tak, że czegoś co jest dla nas ważne jednak tu nie wypisaliśmy, bo pomimo, że jest dla nas czymś bardzo istotnym, to jednak nie poświęcamy temu aż tyle czasu - choćby dlatego, że np. dana czynność nie jest zbyt czasochłonna. Można o~tym wspomnieć, żeby takie “przestrzenie” też nam nie umknęły.
+.. warning:: Może się zdarzyć tak, że czegoś, co jest dla nas ważne, jednak tu nie wypisaliśmy, bo pomimo że jest dla nas czymś bardzo istotnym, to jednak nie poświęcamy temu aż tyle czasu - choćby dlatego, że np. dana czynność nie jest zbyt czasochłonna. Można o~tym wspomnieć, żeby takie “przestrzenie” też nam nie umknęły.
 
 Przyjrzyjmy się tym przestrzeniom naszego życia, zaangażowania, wykorzystania naszej energii i~zastanówmy się:
 
@@ -271,9 +271,9 @@ Podsumowanie i~zastosowanie
 
 * Jeżeli miałbyś opisać treść spotkania w~dwóch zdaniach, jak one by wyglądały?
 
-.. warning:: Na sam koniec chcemy znaleźć i~postanowić coś prostego, ale konkretnego. Coś co w~najbliższym czasie w~swoim życiu zmienię, ze względu na to, że świadomie chcę być człowiekiem wierzącym.
+.. warning:: Na sam koniec chcemy znaleźć i~postanowić coś prostego, ale konkretnego. Coś, co w~najbliższym czasie w~swoim życiu zmienię, ze względu na to, że świadomie chcę być człowiekiem wierzącym.
 
-.. warning:: Jeśli nie wybrałem wiary (patrz: sam początek konspektu), to nie znaczy, że nic sobie nie postanawiam. Mogę np. postanowić czego i~jak dokładnie będę szukał?
+.. warning:: Jeśli nie wybrałem wiary (patrz: sam początek konspektu), to nie znaczy, że nic sobie nie postanawiam. Mogę np. postanowić, czego i~jak dokładnie będę szukał?
 
 A zatem zadajmy pytanie:
 

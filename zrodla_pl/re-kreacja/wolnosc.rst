@@ -140,7 +140,7 @@ Kiedy już uczestnicy co nieco powiedzą, można spróbować ich trochę "zagią
 * Chyba przecież o~to chodzi, by swoje życie "uzależnić" od Jezusa?
 * Dlaczego więc to uzależnienie ma być wolnością, a~inne nie?
 
-.. note:: Tutaj ma szansę wykazania się animator. Najważniejsze, żeby było widać, że treści, które przekazuje animator wypływają z~jego życia, że on tym żyje!
+.. note:: Tutaj ma szansę wykazania się animator. Najważniejsze, żeby było widać, że treści, które przekazuje animator, wypływają z~jego życia, że on tym żyje!
 
 Proponuję zrobić wcześniej Namiot Spotkania na podstawie dwóch fragmentów Biblii zamieszczonych poniżej.
 

@@ -61,7 +61,7 @@ To wezwanie jest ważne - "nie można nie walczyć, nie można się uchylić". S
 
 .. note:: Można oczywiście własnymi słowami zachowując sens. To zadanie koniecznie musi dokonywać się w~wolności. Jeżeli ktoś odczuwa przed nim bunt -  dobrze! Niech podzieli się z~grupą powodem. Ważne, aby się z~tym skonfrontować.
 
-.. centered::   **Dla mnie [imię] [nazwisko] jednymi z~najważniejszych wartości są......... dlatego chce o~nie walczyć i~nie uchylić się od tego dla siebie oraz innych.**
+.. centered::   **Dla mnie [imię] [nazwisko] jednymi z~najważniejszych wartości są......... dlatego chcę o~nie walczyć i~nie uchylić się od tego dla siebie oraz innych.**
 
 Jak uczestnicy skończą pisać, zapytajmy:
 

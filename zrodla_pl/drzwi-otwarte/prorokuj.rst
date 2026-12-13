@@ -121,7 +121,7 @@ Modlitwa
 
 Odwróćcie teraz stronę. Jest tam napisana modlitwa naszej diakonii rekolekcyjnej, którą chcę się teraz z~Wami pomodlić.
 
-.. note:: Wariant alternatywny do rozeznania przez animatora: Jeśli uważasz, że będzie to dawać życie grupie to możesz zaproponować, aby w~ramach modlitwy osoby chętnie przeczytały swoje marzenia. Niech to, czego pragniemy staje się treścią modlitwy. Wtedy na koniec przeczytanie przez animatora modlitwy będzie kolektą.
+.. note:: Wariant alternatywny do rozeznania przez animatora: Jeśli uważasz, że będzie to dawać życie grupie, to możesz zaproponować, aby w~ramach modlitwy osoby chętne przeczytały swoje marzenia. Niech to, czego pragniemy, staje się treścią modlitwy. Wtedy na koniec przeczytanie przez animatora modlitwy będzie kolektą.
 
 Treść modlitwy:
     | Boże, który stworzyłeś niebo i~ziemię, który umiłowałeś człowieka i~prowadziłeś go w~historii zbawienia. Którego stworzyłeś w~ogrodzie Eden i~za którego prosiłeś w~Ogrodzie Oliwnym. Ty złożyłeś obietnicę Abrahamowi i~wyprowadziłeś Izraelitów z~niewoli egipskiej, który przyjąłeś ludzkie ciało w~osobie Jezusa Chrystusa i~założyłeś Kościół. Bądź uwielbiony w~dziele swojego Kościoła, w~ludziach, którzy gromadzą się w~Twoje imię, we wspólnotach, w~których żyją, w~rodzinach, w~trudach i~radościach codziennego życia.

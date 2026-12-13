@@ -62,7 +62,7 @@ Zacznijmy nasze spotkanie od przeczytania:
 
 Podejmij refleksję nad ołówkiem analogiczną do wykładu noblisty Miltona Friedmana (`obejrzyj film <https://youtu.be/TUZPBws9pGE>`_, do 1:30). Możesz przygotować ten element w~wersji bardziej interaktywnej, w~zależności od Twojej grupy. Celem jest pokazanie, jak z~pozoru prosty przedmiot angażuje długi łańcuch dostaw i~usług we współpracy nad finalnym produktem.
 
-.. note:: Innym obrazem naczyń połączonych jest cytat z~pewnego współczesnego myśliciela - "Jak ktoś się mnie kiedyś zapyta co to jest «efekt motyla» to mu powiem, że jak w~styczniu jakiś Chińczyk je nietoperza, to w~marcu trzeba w~Polsce windę wzywać łokciem."
+.. note:: Innym obrazem naczyń połączonych jest cytat z~pewnego współczesnego myśliciela - "Jak ktoś się mnie kiedyś zapyta, co to jest «efekt motyla» to mu powiem, że jak w~styczniu jakiś Chińczyk je nietoperza, to w~marcu trzeba w~Polsce windę wzywać łokciem."
 
 - Na jakie osoby masz największy wpływ za pomocą swoich wyborów?
 - Jakie osoby mają największy wpływ na Ciebie za pomocą swoich wyborów?
@@ -115,7 +115,7 @@ Zaczynamy jako w~pełni zależni od innych (dzieci), potem stajemy się niezale�
 
 Szczególne miejsce na tej drodze pokory zajmuje wiara. Początkowo wiara jest zdeterminowana przez „Ty” naszych rodziców. Potem następuje moment, w~którym nawiązujemy **naszą osobistą** relację z~Jezusem. Wtedy czasami budujemy się - przez jakiś czas - w~kontrze do tego, co wcześniej znaliśmy, czyli „niedzielnego katolicyzmu”, „mówienia zdrowasiek” itd. Ale także w~kwestii wiary dochodzimy do miejsca, w~którym po doświadczeniu całego dobra wynikającego z~odnalezienia swojej tożsamości oraz niezależności duchowej i~religijnej zaczynamy dostrzegać wartość „my” - wspólnoty Kościoła.
 
-.. note:: To świetne miejsce na świadectwo animatora. Przemodlone i~przemyślane w~duchu odpowiedzialności za Kościół. Okazja, aby opowiedzieć o~tym jak można zakorzenić (konieczny) zachwyt osobistą relacją z~Jezusem we wspólnocie Kościoła. Ks. Franciszek Blachnicki pisał o~tym w~sposób następujący: „U podstaw rozważań leży pragnienie, aby ruchy w~Kościele nie stawały się zalążkiem nowego Kościoła, ale pozostawały zawsze przejawem Kościoła w~ruchu, Kościoła żywego, czyli Kościoła w~odnowie, odnowionego Kościoła".
+.. note:: To świetne miejsce na świadectwo animatora. Przemodlone i~przemyślane w~duchu odpowiedzialności za Kościół. Okazja, aby opowiedzieć o~tym, jak można zakorzenić (konieczny) zachwyt osobistą relacją z~Jezusem we wspólnocie Kościoła. Ks. Franciszek Blachnicki pisał o~tym w~sposób następujący: „U podstaw rozważań leży pragnienie, aby ruchy w~Kościele nie stawały się zalążkiem nowego Kościoła, ale pozostawały zawsze przejawem Kościoła w~ruchu, Kościoła żywego, czyli Kościoła w~odnowie, odnowionego Kościoła”.
 
 Modlitwa „Ojcze NASZ”
 ======================

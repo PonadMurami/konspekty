@@ -46,7 +46,7 @@ Konspekt ma momenty trudniejsze intelektualnie (teksty z~Księgi Kapłańskiej c
 Wprowadzenie
 ============
 
-.. note:: łącznik z~tym co działo się przed spotkaniem grupowym
+.. note:: łącznik z~tym, co działo się przed spotkaniem grupowym
 
 W piątek rozmawialiśmy o~wolności. Dzisiaj cały dzień poruszaliśmy temat tego, że wiara jest wyborem. Chrystus nas wybrał i~składa nam pewną ofertę. Czy my ją przyjmujemy? Jak odpowiadamy na to wezwanie?
 
@@ -58,7 +58,7 @@ W piątek rozmawialiśmy o~wolności. Dzisiaj cały dzień poruszaliśmy temat t
 
 * Jak obecnie wygląda moja relacja z~Jezusem?
 
-.. note:: Jest to ważny moment dla całości rekolekcji. Grupa pracuje razem już kilkanaście godzin. **Jest to dobry moment na to, aby spróbować zrobić dzielenie nie tylko faktami i~historiami, ale tym co w~nas**. Dla Ciebie animatorze to moment w~którym musisz bardzo dużo słuchać i~jak najmniej mówić, a~już totalnie wyłączyć chęć wyjaśnienia wszystkiego.
+.. note:: Jest to ważny moment dla całości rekolekcji. Grupa pracuje razem już kilkanaście godzin. **Jest to dobry moment na to, aby spróbować zrobić dzielenie nie tylko faktami i~historiami, ale tym, co w~nas**. Dla Ciebie, animatorze, to moment, w~którym musisz bardzo dużo słuchać i~jak najmniej mówić, a~już totalnie wyłączyć chęć wyjaśnienia wszystkiego.
 
 Wybór szczery i~konsekwentny
 ============================
@@ -109,7 +109,7 @@ Ten schemat “jeśli chcesz” rzuca się w~oczy, ale nie jest to jedyna cecha 
 
 * Przekładając to na Twoje życie, co oznacza dla Ciebie danie Bogu “najczystszego”/“bez skazy”?
 
-.. note:: Jak idę do restauracji spodziewam się otrzymania potrawy z~najlepszych składników przygotowanych przy wykorzystaniu wszystkich zdolności kucharza. Co to oznacza dla Ciebie animatorze? Powiedz o~tym krótkie świadectwo czym jest bycie “uczciwym” wobec Boga. Czym jest uczciwa modlitwa?
+.. note:: Jak idę do restauracji, spodziewam się otrzymania potrawy z~najlepszych składników przygotowanych przy wykorzystaniu wszystkich zdolności kucharza. Co to oznacza dla Ciebie, animatorze? Powiedz o~tym krótkie świadectwo, czym jest bycie “uczciwym” wobec Boga. Czym jest uczciwa modlitwa?
 
 Bóg nie zmusza Cię do kontaktu z~nim. Wymaga natomiast, abyś, jeżeli już się na ten kontakt decydujesz, traktował to serio i~nie “po macoszemu”. To jest uczciwe. Nikt z~nas nie chciałby mieć przyjaciela na 50%, czy ukochanej osoby, która jest wierna tylko w~każdy poniedziałek i~wtorek. Porozmawiajmy o~wierze, która będzie gorąca, a~nie letnia.
 
@@ -170,7 +170,7 @@ Przeczytajmy:
 
 Wiara szuka odpowiedzi na najważniejsze pytania, jakie możemy sobie postawić. Jest też na te pytania odpowiedzią. Po co jesteśmy na świecie? Dlaczego mam takie dary, jakie mam? Dlaczego na ziemi będę tylko przez kilkadziesiąt lat i~czym jest śmierć? Co jest najważniejsze ze wszystkich spraw? Dlaczego ja jestem świadomy, a~zwierzęta mają instynkt? Co to jest wolność i~gdzie są jej granice? Wiara się tych pytań nie boi, a~co ważniejsze nie udaje, że ich nie ma. Nie próbuje też ich wyśmiać i~uznać za mało współczesne. Te pytania istnieją, a~odpowiedź na nie jest ważniejsza niż się wydaje (Dla starszych grup: w~XXw. były dwa nurty filozoficzne, które bardzo błędnie zdefiniowały odpowiedzi na zasadnicze pytania o~sens życia. Doprowadziło to do największego cierpienia w~dziejach ludzkości). Odpowiedzi na takie pytania nie da się udzielić poprzez demokratyczne głosowanie. To proces w~sercu każdego z~nas.
 
-.. note:: Zastanów się czy jesteś w~stanie samemu zaświadczyć o~swojej drodze poszukiwania Boga i~wnikania coraz głębiej w~Tajemnice Wiary.. To jest miejsce na to, aby twórczo przekształcić to w~świadectwo animatora
+.. note:: Zastanów się, czy jesteś w~stanie samemu zaświadczyć o~swojej drodze poszukiwania Boga i~wnikania coraz głębiej w~Tajemnice Wiary. To jest miejsce na to, aby twórczo przekształcić to w~świadectwo animatora
 
 * Czym dla Ciebie jest poszukiwanie prawdy?
 
@@ -178,7 +178,7 @@ Wiara szuka odpowiedzi na najważniejsze pytania, jakie możemy sobie postawić.
 
 Wyobraźcie sobie, że stoi przed Wami mędrzec, który może Wam udzielić w~100% poprawnej odpowiedzi na pytania. Nie ma jednak dla Was wiele czasu i~możecie zadać mu tylko jedno pytanie. Które wybierzecie?
 
-.. note:: Ten punkt to “plan zapasowy” na wypadek gdyby ktoś na poprzednie pytania o~“ważne pytania” nie umiał żadnego wskazać. Chcemy ukonkretyzować jakiego typu to mogą być pytania. W~pozostałych przypadkach jest to dobra okazja do dzielenia się. W~starszych grupach można nie robić listy i~od razu przejść do pytania jakie pytanie by zadali sami z~siebie
+.. note:: Ten punkt to “plan zapasowy” na wypadek, gdyby ktoś na poprzednie pytania o~“ważne pytania” nie umiał żadnego wskazać. Chcemy ukonkretyzować, jakiego typu to mogą być pytania. W~pozostałych przypadkach jest to dobra okazja do dzielenia się. W~starszych grupach można nie robić listy i~od razu przejść do pytania, jakie pytanie by zadali sami z~siebie
 
 (Animator czyta listę dwa razy, uczestnicy mówią, które wybierają. Listę można dostosować do swojej grupy wiekowej)
 
@@ -287,7 +287,7 @@ Nie ma złych pytań. Warto pytania sobie stawiać nawet o~te najmniejsze sprawy
 
 Jako pomoc w~odpowiedzi na pytania, gdyby uczestnicy dociekali, udostępniamy "ściągę":
 
-.. note:: Animatorzy nie muszą się zgadzać z~przedstawionym tutaj punktem widzenia. Możecie pokazać inne spojrzenie. Ważne żeby na pytania odpowiadać klarownie i~prosto z~mostu, jak to ostatnio jest popularne: “mówić jak jest”. Taki styl mówienia ma np. o. Adam Szustak. Ludzie chcą informacji, wiedzy, a~nie bajerowania. Wyczuwają bajerowanie na 5 km.
+.. note:: Animatorzy nie muszą się zgadzać z~przedstawionym tutaj punktem widzenia. Możecie pokazać inne spojrzenie. Ważne, żeby na pytania odpowiadać klarownie i~prosto z~mostu, jak to ostatnio jest popularne: “mówić jak jest”. Taki styl mówienia ma np. o. Adam Szustak. Ludzie chcą informacji, wiedzy, a~nie bajerowania. Wyczuwają bajerowanie na 5 km.
 
 Dlaczego składamy ręce razem, a~nie trzymamy się za kolana?
     Taki sposób składania dłoni na modlitwie zaczął się rozpowszechniać od XIII wieku. Zwyczaj ten praktykowany był w~liturgii i~w modlitwach prywatnych. Gest ten wywodzi się z~germańskiej formy oddawania czci, zgodnie z~którą wasal z~tak złożonymi rękami przystępował do swego lennika i~otrzymywał od niego zewnętrzny znak nadania lenna. W~zamian za lenno wasal zobowiązywał się służyć wiernie seniorowi.
