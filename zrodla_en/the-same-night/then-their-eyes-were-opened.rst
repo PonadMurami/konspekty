@@ -109,7 +109,7 @@ When everyone has shared their answer, we ask deepening questions:
 - How does each of them change the way I see God?
 - What questions arose in me after hearing these interpretations?
 
-There is one more possible interpretation of this passage, according to which God has in mind above all Jesus - who already existed as a man, with a human nature, when the world was created. It was looking at him that the Father created us. So Jesus is not so much the New Adam as, in fact, the original Adam, the model for all humanity. However, we can only realize this when we look back at the Bible and the history of salvation with hindsight.
+There is one more possible interpretation of this passage, according to which God has in mind above all Jesus - who already existed as the eternal Word when the world was created. It was looking at him that the Father created us. So Jesus is not so much the New Adam as, in fact, the original Adam, the model for all humanity. However, we can only realize this when we look back at the Bible and the history of salvation with hindsight.
 
 Interpreting the Word of God
 ============================

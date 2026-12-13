@@ -70,7 +70,7 @@ After each description has been read, the animator asks:
 
 * What did Christianity take from each of them?
 
-The first Christians, like the Sadducees, celebrated the Eucharist themselves; like the Pharisees, they believed in immortality; like the Essenes, they formed communities and cultivated mysticism; and like the Zealots, they recognized the importance of personal freedom. Openness and drawing from others were written into our faith by Jesus Christ himself. It is thought that some of the apostles belonged to particular groups - the Gospel tells us, for example, about Simon, who was nicknamed "the zealous one" - in Greek zelotes - which may point to his belonging to the Zealots; Judas is sometimes counted among them too. Because of his hermit's way of life, John the Baptist is considered an Essene by some sources, as are his disciples who later followed Jesus. We also know that Nicodemus was a Pharisee.
+The first Christians, like the Sadducees, took part in the worship of the Temple; like the Pharisees, they believed in immortality; like the Essenes, they formed communities and cultivated mysticism; and like the Zealots, they recognized the importance of personal freedom. Openness and drawing from others were written into our faith by Jesus Christ himself. It is thought that some of the apostles belonged to particular groups - the Gospel tells us, for example, about Simon, who was nicknamed "the zealous one" - in Greek zelotes - which may point to his belonging to the Zealots; Judas is sometimes counted among them too. Because of his hermit's way of life, John the Baptist is considered an Essene by some sources, as are his disciples who later followed Jesus. We also know that Nicodemus was a Pharisee.
 
 * What similarities do I see between the groups of that time and today's Church?
 
@@ -124,6 +124,8 @@ Sometimes in our faith we assume that something is so obvious, so familiar, that
 
 Finally, let us read:
 
-    This passage comes from the end of St. Paul's Hymn to Love - for now we are not able either to love perfectly, or to fully know or understand another person. But that does not mean we should not try. In a moment we will go to evening prayer - let us not decide in advance what we want to happen there; as far as possible, let us try to let go of expectations and simply be open to what God wants to tell us. Let us pause and awaken in ourselves a curiosity directed both at the One before whom we will stand and at the people with whom we will pray. Let us allow ourselves to be surprised.
+    For now we see in a mirror dimly, but then face to face. Now I know in part; then I shall understand fully, even as I have been fully understood.
 
     -- 1 Cor 13:12
+
+This passage comes from the end of St. Paul's Hymn to Love - for now we are not able either to love perfectly, or to fully know or understand another person. But that does not mean we should not try. In a moment we will go to evening prayer - let us not decide in advance what we want to happen there; as far as possible, let us try to let go of expectations and simply be open to what God wants to tell us. Let us pause and awaken in ourselves a curiosity directed both at the One before whom we will stand and at the people with whom we will pray. Let us allow ourselves to be surprised.

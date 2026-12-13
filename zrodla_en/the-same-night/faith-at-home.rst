@@ -142,7 +142,7 @@ And:
 
 .. note:: It is worth adding that this is said after the men have joined the army, after the news that the battle will be fought today, after the speech telling them not to be afraid because God will be with them - and suddenly someone seems to remember that dedicating one's house is more important than all that.
 
-In mezuzahs, Jews placed a prayer that reads:
+In mezuzahs, Jews place a scroll with the text of the Shema Yisrael prayer (Deut 6:4-9; 11:13-21). The meaning of this custom is well expressed by the words:
 
    "May your house be holy! Let your house not be just a roof, nor just your sign: let it be your temple!"
 

@@ -156,7 +156,7 @@ Let us read: (or Jn 13:1-17 (the washing of the feet))
 
 * How do you feel when you imagine others calling you, e.g., "Kamil, the servant of people"? Why?
 
-Let us read an excerpt from John Paul II's 1987 homily at Westerplatte, dividing it into two parts:
+Let us read an excerpt from John Paul II's 1987 address at Westerplatte, dividing it into two parts:
 
     | **[1]** The words of Cardinal Newman are relevant here: we need "men who know their religion, who enter into it, who know just where they stand, who know what they hold and what they do not, who know their creed so well that they can give an account of it, who know so much of history that they can defend it" (John Henry Newman, On Consulting the Faithful in Matters of Doctrine).
     | **[2]** The young man in the Gospel had a very clear view of the principles on which human life should be built. And yet even he, at a certain moment, was unable to cross the threshold of his own conditioning. When Christ, looking at him with love, said: "follow me" (cf. Mk 10:21) - he did not follow. He did not follow because "he had great possessions" (cf. Mk 10:22). The desire to keep everything he had held him back. The desire to "have", to "have more", kept him from "being more".

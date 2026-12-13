@@ -10,7 +10,7 @@ Place of creation of outlines:
 Target group:
     Retreat open for adults
 Description of the retreat:
-    As Christians, every day we surround ourselves with a multitude of answers to the questions about faith that trouble us. We want to focus not on the answers, but to search for the questions. As Christians, every day we have at our disposal a multitude of answers to the questions about faith that trouble us. These include, for example, books, prayers or objects that are important for our spiritual life. All these things are answers to questions that were asked a very long time ago. We want to pause over the question that is asked on every Seder night: why is this night different from all other nights?
+    We want to focus not on the answers, but to search for the questions. As Christians, every day we have at our disposal a multitude of answers to the questions about faith that trouble us. These include, for example, books, prayers or objects that are important for our spiritual life. All these things are answers to questions that were asked a very long time ago. We want to pause over the question that is asked on every Seder night: why is this night different from all other nights?
 
 .. only:: html
 

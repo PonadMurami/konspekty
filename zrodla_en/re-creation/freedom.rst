@@ -104,11 +104,11 @@ Definitions of freedom:
 
    5. Freedom is the possibility, rooted in reason and will, of acting or not acting, doing this or something else, thus undertaking voluntary actions by oneself.
 
-   6. Freedom is a right permitted by law.
+   6. Freedom is the right to do everything the laws permit.
 
    7. Freedom is the core of the inalienable dignity of every human being, as it constitutes their deepest "I".
 
-   8. Freedom is the possibility, rooted in reason and will, of acting or not acting, doing this or something else, thus undertaking voluntary actions by oneself.
+   8. Freedom consists in being able to do anything that does not harm another.
 
 * Which of the definitions could you most identify with? (Here we lay out the cut-out definitions of freedom and encourage them to choose one.)
 
@@ -117,7 +117,7 @@ Put the following up for discussion: "freedom from... (lack of principles) vs. f
 
 * What do you understand by this?
 
-   * Freedom to choose a school, freedom to choose company, freedom to choose a wife (you can make a humorous reference to the Mormons, where the choice is supposedly made for you at a stadium, and the husband sees his wife for the first time right there.)
+   * Freedom to choose a school, freedom to choose company, freedom to choose a wife (you can make a humorous reference to the followers of the Moon Unification Church, where the choice is supposedly made for you at a stadium, and the husband sees his wife for the first time right there.)
 
    * Freedom from school, freedom from mom's commands, freedom from going to church (often going to church is a command from parents - this should be considered in that light!),
 

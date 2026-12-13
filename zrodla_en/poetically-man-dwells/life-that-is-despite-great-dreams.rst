@@ -105,7 +105,7 @@ Let's read:
 
 * What is hardest to reconcile here? Why do sparks sometimes fly?
 
-Let's look at the testimony of someone who lived in Poland in our own times:
+Let's look at the testimony of someone who lived in Poland in times close to ours:
 
    Looking back now, because in the end I was involved in all sorts of things that put at risk not only me but also those around me, well... I would say from 1940 right up to the rebirth of an independent Poland... almost half a century. One might wonder how this affected my family, my personal life, those around me.... one has to say it with open, brutal honesty - of course it affected them BADLY. My loved ones felt the effects of all kinds of harassment, and I must say that their full approval and their supportive attitude, their solidarity with me, their goodwill towards the path I had chosen... well... helped me enormously... well... gave me strength, and in any case... let's be honest..... freed me from certain additional moral dilemmas - that, you know, I was being a tormentor to my own family.
 

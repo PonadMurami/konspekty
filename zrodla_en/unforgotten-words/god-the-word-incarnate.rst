@@ -75,7 +75,7 @@ Let's read:
 
    -- John 1:1-14
 
-John's Gospel uses the Greek word logos (λoγοσ), meaning "word". The term comes from the Stoics and is not easy to translate. It has three meanings:
+John's Gospel uses the Greek word logos (λoγοσ), meaning "word". The term was used in Greek philosophy from Heraclitus to the Stoics and is not easy to translate. It has three meanings:
 
 1. We listen to the Logos, because it is word;
 2. The Logos gives understanding, because it is reason;
@@ -350,7 +350,7 @@ Jesus is the Chosen One. The promised Messiah.
 
 * What does the second wing speak about?
 
-Jesus is someone who feels hunger and thirst; Satan tempts him. Jesus is a man!
+Jesus is someone whom Satan tempts, who stays in the wilderness among the wild beasts. Jesus is a man!
 
 * What is the axis of symmetry?
 

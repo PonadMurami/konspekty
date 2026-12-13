@@ -43,7 +43,7 @@ The above exchange of views is summed up by a passage from the Gospel:
 
 * What do I understand by the word "talent"?
 
-A talent was an ancient monetary unit used in the Middle East and Greece. Have I ever wondered what this coin was worth? Here comes the "trick" with the Millennium Bible: we open it at the entry Talent and read the definition. We show that one talent was worth an enormous amount. To bring home the value of this coin even more, we point out that 1 talent = 6,000 days' wages (32 kilograms of gold, 1 TALENT). This can be stressed further by working it out: with normal work throughout the year (i.e. 46 weeks a year, after deducting public holidays and vacation time) and 5 working days of 8 hours each, 46*5 = 230 days' wages a year, which gives 26 years of work -> only after that many years would we receive pay equal to 1 talent.
+A talent was an ancient unit of weight, also used as a measure of monetary value in the Middle East and Greece. Have I ever wondered what a talent was worth? Here comes the "trick" with the Millennium Bible: we open it at the entry Talent and read the definition. We show that one talent was worth an enormous amount. To bring home the value of a talent even more, we point out that 1 talent = 6,000 days' wages (about 32 kilograms of silver, 1 TALENT). This can be stressed further by working it out: with normal work throughout the year (i.e. 46 weeks a year, after deducting public holidays and vacation time) and 5 working days of 8 hours each, 46*5 = 230 days' wages a year, which gives 26 years of work -> only after that many years would we receive pay equal to 1 talent.
 
 For comparison, you can read the passage about the widow's mite:
 

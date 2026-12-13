@@ -27,7 +27,7 @@ Quotes to use:
 
    For the same God, who declares that He does not need to tell us at all whether He is hungry, did not hesitate to beg the Samaritan woman for a little water. He was thirsty... But saying "Give me a drink", the Creator was demanding love from His poor creature. He was thirsty for love... Ah! I feel it more than ever: Jesus is thirsty
 
-   -- St. Mother Teresa of Calcutta
+   -- St. Thérèse of the Child Jesus
 
    It is very clear to me that among the Missionaries of Charity (M.C.) everything is aimed solely at quenching the Thirst of Jesus. His words, written on the wall of every M.C. chapel, do not belong to the past, but are alive here and now, are spoken for You. Do you believe this? If so, you will hear and feel His presence... if you were to remember only one thing from this letter, let it be this: "I thirst" is a much deeper word than if Jesus had simply said: "I love you". Until you know, and in a very personal way, that Jesus desires You, you will not be able to know who He wants to be for You; nor who He wants You to be for Him
 

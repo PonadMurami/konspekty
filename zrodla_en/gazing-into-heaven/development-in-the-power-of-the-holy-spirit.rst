@@ -156,7 +156,7 @@ It is worth mentioning that there are many more passages like this, e.g. Mt 10:1
 
 * How do you behave when you are given responsibility for something?
 
-A moment ago we looked at the Ascension and the Descent of the Holy Spirit. We deliberately skipped one event that took place between them. It is the apostles' first great challenge, their first decision that they must make without Jesus present. They can no longer physically go up to him and ask what He thinks. There are 11 of them and they want to make up their number. They have to choose a bishop.
+A moment ago we looked at the Ascension and the Descent of the Holy Spirit. We deliberately skipped one event that took place between them. It is the apostles' first great challenge, their first decision that they must make without Jesus present. They can no longer physically go up to him and ask what He thinks. There are 11 of them and they want to make up their number. They have to choose a twelfth apostle.
 
 Let's read:
 

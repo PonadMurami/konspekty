@@ -33,7 +33,7 @@ We have been sent. We have been called. This is one of the basic truths of faith
 
 .. note:: It's fine not to know yet!
 
-At the turn of 1997 and 1998 a congress devoted to vocations took place in Rome. Let's now turn to this official Church text and engage with it.
+In May 1997 a congress devoted to vocations took place in Rome. Let's now turn to this official Church text and engage with it.
 
 Let us read:
 
@@ -143,7 +143,7 @@ The key is precisely the change of perspective from Friday. Someone at work once
 Serving in community, to the end and… starting now
 ==================================================
 
-In his Lenten Message for this year Pope Francis reminded us: "How greatly I desire that **all those places where the Church is present, especially our parishes and our communities, may become islands of mercy in the midst of the sea of indifference!**"
+In his Lenten Message for 2015 Pope Francis reminded us: "How greatly I desire that **all those places where the Church is present, especially our parishes and our communities, may become islands of mercy in the midst of the sea of indifference!**"
 
 * The Pope speaks of communities, of groups. Why?
 
@@ -161,14 +161,14 @@ As the saying goes, "it takes two to tango". The mere fact that we want to be in
 
 The service of mercy is something you choose for good. Once you have seen the Gospel perspective we keep talking about here, it leaves a lasting mark. That is why, in such a case, "you come down from the Mount of Beatitudes a different person".
 
-Let us read a further passage from the homily we read parts of at yesterday's meeting:
+Let us read a further passage from the address we read parts of at yesterday's meeting:
 
     | “We know that here, in this place, on Westerplatte, in September 1939, a group of young Poles, soldiers, under the command of Major Henryk Sucharski, held out with noble tenacity, taking up an unequal fight against the invader. A heroic fight.
     | They have remained in the nation's memory as an eloquent symbol. This symbol must go on speaking, it must be a challenge for ever new people and generations of Poles.
     | **Each of you, young friends, also finds some "Westerplatte" of your own in life. Some dimension of tasks that you must take up and fulfill. Some just cause that you cannot fail to fight for. Some duty, some obligation that you cannot evade. You cannot "desert".**
     | Finally — some order of truths and values that must be "held" and "defended", like this Westerplatte, within oneself and around oneself. Yes, defended — for oneself and for others.”
 
-    -- Homily during the Liturgy of the Word for young people gathered at Westerplatte -- June 12, 1987
+    -- Address during the Liturgy of the Word to young people gathered at Westerplatte -- June 12, 1987
 
 Although we have been together for less than two days, let's try to open up to one another in a spirit of Christian trust. Shall we take on questions like these?
 
@@ -195,7 +195,7 @@ Each participant tries to offer a mature service of mercy to everyone else. A pa
 Summary + Application
 =====================
 
-On January 11, 2016, at the Angelus, Pope Francis said: “Mercy is needed today, and it is essential that the lay faithful live it and carry it into the various spheres of society. Forward! We are living in the time of mercy; this is the time of mercy.”
+On January 11, 2015, at the Angelus, Pope Francis said: “Mercy is needed today, and it is essential that the lay faithful live it and carry it into the various spheres of society. Forward! We are living in the time of mercy; this is the time of mercy.”
 
 Let's each choose one act of mercy we will do:
 

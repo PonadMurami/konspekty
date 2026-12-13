@@ -56,7 +56,7 @@ Together we make a list on a sheet of paper. Here are some examples of what migh
 2. What we push out comes back sooner or later (because others have not pushed it out), which can lead to living a lie (oh yes, yes.....I do the Tent of Meeting every day for an hour and a half)
 3. Without being aware of the things we need to work on, it is practically impossible not to fall into Pride
 
-The parable of the elephant and the blind men (dating from 2000 years before Christ), which teaches us about the consequences of "picking and choosing" elements from the whole:
+The parable of the elephant and the blind men (originating in ancient India), which teaches us about the consequences of "picking and choosing" elements from the whole:
 
     Three blind men wanted to find out what an elephant is. One grabbed its ear and declared: "an elephant is like a cabbage leaf". The second put his arms around its leg and said: "an elephant is like a tree trunk". The third grabbed the elephant by the tail and said: "an elephant is like a rope". Then - as the parable says - they began to quarrel, and shouting "an elephant is like this and like that", they threw themselves at one another and started hitting each other with their fists.
 

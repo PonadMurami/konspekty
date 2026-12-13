@@ -17,7 +17,7 @@ To begin with, it is worth quoting a few passages that will clarify somewhat wha
     * **"The ability to dream and think big is also part of this vocational culture, that wonder that allows the appreciation of beauty and the choosing of it for its intrinsic worth, so that it might make life beautiful and true, that altruism which is not only an emergency solidarity, but which is born of the discovery of the dignity of every brother and sister**. In opposition to the culture of distraction, which risks losing sight of and annulling the serious questions, there is a culture which can once more find courage and zest for the big questions, those related to one's future: **in fact, the big questions also make small answers big**. Nothing and no-one can smother in man the demand for meaning and the desire for truth." (Final Document of the Congress on Vocations in Rome)
 
 | *Notes:*
-| Fr. Dr. Marek Dziewiecki has been the national chaplain for vocations since April 1999. That is why his words are often quoted here, as I assume he is one of the most competent people writing in Polish on this subject.
+| Fr. Dr. Marek Dziewiecki is a psychologist and pastor, the author of many publications on vocation. That is why his words are often quoted here, as I assume he is one of the most competent people writing in Polish on this subject.
 | *Reminder:*
 | **Light-Life Movement meetings are sharing-based, not lectures. We are to enrich one another. The value of the meeting is not meant to lie in the content of the outline but in the encounter with another person in a spirit of trust and in sharing ourselves.**
 

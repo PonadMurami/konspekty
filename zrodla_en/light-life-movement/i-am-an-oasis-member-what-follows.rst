@@ -108,9 +108,11 @@ As I mentioned earlier, the animator may decide that some matters need more atte
 
 * **1 Cor 11:17–20**	The importance of the Eucharist and avoiding disputes.
 * **Eph 5:17–20**	Discerning God's will; shared prayer of praise, especially prayer in song.
-* **1 Tim 2:1–4**	Community intercessory prayer for the world. Jas 2:14–19	Works of mercy.
+* **1 Tim 2:1–4**	Community intercessory prayer for the world.
+* **Jas 2:14–19**	Works of mercy.
 * **Eph 5:3–4**	Care in how we speak.
-* **Gal 6:1–3**	Supporting one another and responsibility for each other. Phil 2:1–5; Eph 4:1–3 Unity of mind and humility.
+* **Gal 6:1–3**	Supporting one another and responsibility for each other.
+* **Phil 2:1–5; Eph 4:1–3**	Unity of mind and humility.
 
 Act
 ===

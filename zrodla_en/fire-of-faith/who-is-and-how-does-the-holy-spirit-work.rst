@@ -22,7 +22,7 @@ Before we reach for the Holy Scripture let's try to "start" the topic and ask a 
 
 * What would we say about Him to a Wikipedia fan?
 
-The Holy Scripture is a treasury of knowledge, so let's turn to it to recall, refresh and perhaps even discover a thing or two. We will read a few passages from the Old and New Testaments. The animator has prepared cards, each marked with a Bible reference. He draws the cards one by one (participants do not see how many the animator still has) and everyone reads the passage given on it and then writes on the card "what we know about the Holy Spirit".
+The Holy Scripture is a treasury of knowledge, so let's turn to it to recall, refresh and perhaps even discover a thing or two. We will read a few passages from the Old and New Testaments. The animator has prepared puzzle pieces, each marked with a Bible reference. He draws the pieces one by one (participants do not see how many the animator still has) and everyone reads the passage given on it and then writes on the piece "what we know about the Holy Spirit".
 
 The Holy Spirit in the OT:
 
@@ -142,7 +142,7 @@ Application
 
 Think about it and name the matter/area/thing in your life in which perhaps you are not yet quite ready to be open to the action of the Spirit. Once you have named it, tell God that this is how it is. Just simply e.g. "Lord God I know that in the matter of... it seems to me that I am least able to open myself to the action of Your Spirit. I am aware of this and I stand before You with this." God will not chase you away... He likes and appreciates sincerity. It would be good if you managed to do it at any time before the evening prayer.
 
-Application
-===========
+Prayer
+======
 
 There is one person who was radically open to everything the Spirit brought her. That is Mary. Therefore we will end this meeting with a decade of the rosary with added clauses.

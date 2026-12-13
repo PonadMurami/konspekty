@@ -165,7 +165,7 @@ This whole situation arose because the apostles' desire to dominate, to be notic
 
    -- Gal 2:11-14
 
-Paul speaks sharply in the letter. He's really angry with Peter - with the one who, after all, was chosen and singled out from among the Twelve. What might Peter have thought - that this man, only recently converted, was going to lecture him? Him, who had known Jesus personally and, on top of that, had been chosen by him to lead the Church? Oh no! But... he accepted these reproaches; it turned out Paul was right, and the council came round to his position. He was able to accept criticism.
+Paul speaks sharply in the letter. He's really angry with Peter - with the one who, after all, was chosen and singled out from among the Twelve. What might Peter have thought - that this man, only recently converted, was going to lecture him? Him, who had known Jesus personally and, on top of that, had been chosen by him to lead the Church? Oh no! But... he accepted these reproaches; it turned out Paul was right - after all, the Council of Jerusalem (Acts 15) had already come round to his position. He was able to accept criticism.
 
    And after some days Paul said to Barnabas, "Come, let us return and visit the brethren in every city where we proclaimed the word of the Lord, and see how they are." And Barnabas wanted to take with them John called Mark. But Paul thought best not to take with them one who had withdrawn from them in Pamphylia, and had not gone with them to the work. And there arose a sharp contention, so that they separated from each other; Barnabas took Mark with him and sailed away to Cyprus, but Paul chose Silas and departed, being commended by the brethren to the grace of the Lord.
 

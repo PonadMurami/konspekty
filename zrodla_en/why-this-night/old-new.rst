@@ -56,7 +56,7 @@ Open your notebook at the introduction. There you will find the declaration of t
 
 The last line of the first paragraph is missing a period, isn't it? We did that on purpose. If you like, add your name there now after the comma and/or finish it with a period.
 
-.. note:: You can refer back to the invitations to the retreat. We put quotations on them, asking whether they were said by someone from the diaconia or by someone "wise and famous" (like Benedict XVI or St. Teresa of the Cross). For many of us it was a difficult experience to "allow ourselves" even to consider that someone might mistake our words for those of "someone so great".
+.. note:: You can refer back to the invitations to the retreat. We put quotations on them, asking whether they were said by someone from the diaconia or by someone "wise and famous" (like Benedict XVI or St. Teresa Benedicta of the Cross). For many of us it was a difficult experience to "allow ourselves" even to consider that someone might mistake our words for those of "someone so great".
 
 - [for those who wrote their names in] How do you feel about placing yourself in such company?
 - [for those who did not] What would have to happen for you to be able to write yourself in there?
@@ -132,7 +132,7 @@ Triduum
 
 A man died recently who wrote more than 60 books, 3 encyclicals and 4 exhortations. There was a time when he probably had the greatest theological knowledge of anyone alive. His last words were:
 
-    Jesus, I love you!
+    Signore, ti amo! (Lord, I love you!)
 
     -- Benedict XVI
 

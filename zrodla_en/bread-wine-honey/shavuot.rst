@@ -143,7 +143,7 @@ In a moment each of us will get a text with gaps to fill in and a covered passag
 
        **Who was Jesus for the people in this scene?**
 
-       The mediator between God and the Father.
+       The mediator between God and men.
 
 .. list-table::
    :widths: 50 50

@@ -75,7 +75,7 @@ Time enables change
 
     - Gnomon. Probably invented by the Chinese, c. 2500 BC. It was an upright pole or rod with the hours marked around its base. The shadow moving across it during the day served as the clock hand.
     - Water clock. Built by the Egyptians. It was a simple but inaccurate device. It consisted of a vessel filled with water, which leaked out through a hole in the bottom.
-    - Hourglass. Invented by the Greeks. It worked on the same principle as the water clock, with sand in place of water. It was more precise.
+    - Sand hourglass. It became widespread in the Middle Ages (the Greeks used the word clepsydra for a water clock). It worked on the same principle as the water clock, with sand in place of water. It was more precise.
 
 * What was it measured by? What does time make possible? (Change)
 

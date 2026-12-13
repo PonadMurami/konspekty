@@ -120,7 +120,7 @@ Let's read the prayer of St. Francis:
    |
    | That we may sow love where there is hatred;
    | Forgiveness where there is injury;
-   | Unity where there is doubt;
+   | Faith where there is doubt;
    | Hope where there is despair;
    | Light where there is darkness;
    | Joy where there is sadness.

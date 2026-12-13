@@ -38,7 +38,7 @@ Introduction to the Meeting
 
 .. note:: ~10 minutes
 
-At the beginning of the meeting, we must get to know each other. We will use the "unfinished sentences" method for this. The animator hands each participant a sheet with 10 sentences (see the attachment). Everyone then writes their name on the sheet and completes the sentences. We let them know that what they write will be shared with the others. Then everyone presents their answers, and the group asks each person to expand on one thing. For the animator, this is a chance to pick up the first information about the participants.
+At the beginning of the meeting, we must get to know each other. We will use the "unfinished sentences" method for this. The animator hands each participant a sheet with 9 sentences (see the attachment). Everyone then writes their name on the sheet and completes the sentences. We let them know that what they write will be shared with the others. Then everyone presents their answers, and the group asks each person to expand on one thing. For the animator, this is a chance to pick up the first information about the participants.
 
 * What I value in others is...
 * I smile when...

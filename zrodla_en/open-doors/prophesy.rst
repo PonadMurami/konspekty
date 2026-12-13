@@ -79,7 +79,7 @@ It does not come by itself. Immersion is a demanding stage that requires effort 
 Without incense
 ===============
 
-Today we meditated on a passage of Scripture about leading a quiet and peaceable life. Let us look at these words in the light of Evangelii nuntiandi:
+Today we meditated on a passage of Scripture about leading a quiet and peaceable life. Let us look at these words in the light of the apostolic exhortation Evangelii nuntiandi:
 
 Let us read:
 

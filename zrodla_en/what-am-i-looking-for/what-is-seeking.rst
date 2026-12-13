@@ -48,7 +48,7 @@ Travelers - seekers
 
 Now I will read you a more serious text. It is a short biography - guess whose:
 
-   Born August 25 or October 31, 1451 in Genoa, died May 20, 1506 in Valladolid. A European sailor and navigator.
+   Born between August 25 and October 31, 1451 in Genoa, died May 20, 1506 in Valladolid. A European sailor and navigator.
 
    Captain of the first expedition in modern history to cross the tropical Atlantic Ocean, in 1492.
 

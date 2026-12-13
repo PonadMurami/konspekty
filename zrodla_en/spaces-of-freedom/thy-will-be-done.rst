@@ -49,7 +49,7 @@ According to the Catechism:
 
 God leaves us free space to act => we have freedom after all. We received signposts to follow. If we observe and apply them, we act according to the Father's will.
 
-Okaaay, all well and good. Jesus says "Pray constantly" and "If you ask anything of the Father, he will give it to you in my name" (Jn 16:23). OK, I pray, I ask... and then I say "Thy will be done"...
+Okaaay, all well and good. St. Paul writes "Pray constantly" (1 Thess 5:17), and Jesus says "If you ask anything of the Father, he will give it to you in my name" (Jn 16:23). OK, I pray, I ask... and then I say "Thy will be done"...
 
 * Since God's will is our conversion, coming to salvation, why are not all my requests answered (after all, sometimes I know that what I ask for **is good**)
 * Why pray, if God will act His way anyway?

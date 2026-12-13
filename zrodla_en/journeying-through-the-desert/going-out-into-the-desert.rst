@@ -23,7 +23,7 @@ To begin, let's ask the participants which 5 items they would take to the desert
 .. hlist::
    :columns: 3
 
-   * Tolkien's trilogy
+   * Tolkien's "The Lord of the Rings"
    * Wireless Internet
    * Down sleeping bag
    * Gorzkie Żale (Lenten Lamentations) booklet

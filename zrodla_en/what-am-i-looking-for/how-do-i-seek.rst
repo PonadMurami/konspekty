@@ -6,7 +6,7 @@ Meeting 3 — How Do I Seek?
 Goal of the Meeting
 ===================
 
-Sharing our experience of our own search. Uncovering the illusion: the gap between saying we are seeking and actually seeking. The formative aim is to put the basic question to each participant: what are you looking for?
+Discovering the value of searching itself, even when it is accompanied by difficult emotions and a lack of answers. Reflecting on where and how we look for answers to questions of faith, and in particular what place the Holy Spirit has in this. The formative aim is to convince participants that constant searching, open to surprise, is the normal path of a person of faith.
 
 Notes for the animator
 =========================
@@ -73,7 +73,7 @@ Our searching stirs up many different emotions – we talked about this yesterda
 
 * Which example was easier for you to recall? Why?
 
-In fact, the answer to this question shows us to what extent we can experience our seeking as something valuable in itself. There's no denying that this is difficult. We shouldn't get discouraged when we don't manage it. Let's ask a question by way of an analogy (Artur: one that speaks to me personally):
+In fact, the answer to this question shows us to what extent we can experience our seeking as something valuable in itself. There's no denying that this is difficult. We shouldn't get discouraged when we don't manage it. Let's ask a question by way of an analogy:
 
 * Can we enjoy both the hike to the top of the mountain and the view at the end, or do we see the hike as a "necessary evil", worth undertaking only because of the beautiful view?
 
@@ -83,7 +83,7 @@ Let's try to get at the "beauty of seeking/searching/waiting". Let's imagine ano
 
 * What does seeking give the person who seeks? What does it give the person who is sought?
 
-Notice that all this good happens despite negative emotions: fear, anxiety, worry, anger that we aren't back yet, etc.! But these are emotions, and they have no moral value. In other words – good things can happen in spite of unpleasant emotions. It is the same with our searching! (Artur: this is not meant to encourage participants to come home late! ;))
+Notice that all this good happens despite negative emotions: fear, anxiety, worry, anger that we aren't back yet, etc.! But these are emotions, and they have no moral value. In other words – good things can happen in spite of unpleasant emotions. It is the same with our searching!
 
 Each of us is looking for something – we have been realizing this since the beginning of this retreat. Without saying what we are looking for (if we don't want to), let's answer a question that will show us how we can make use of this time of "seeking":
 
@@ -120,7 +120,7 @@ At yesterday's meeting we talked about a certain dynamic of seeking. If we keep 
 
    -- Lk 24:13-21
 
-* Why did the apostles say this? (because they had stopped seeking)
+* Why did the disciples say this? (because they had stopped seeking)
 
 * Have you ever experienced something similar: you pigeonholed something and later were genuinely surprised to find out you had got it wrong?
 
