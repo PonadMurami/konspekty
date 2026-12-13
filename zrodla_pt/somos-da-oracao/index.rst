@@ -7,10 +7,10 @@ Local do primeiro retiro:
     Siedlec perto de Krzeszowice, arquidiocese de Cracóvia
 Local de criação dos esquemas:
     Diocese de Gliwice
-Grupo alvo:
+Grupo-alvo:
     Retiro próprio para a comunidade Ponad Murami
 Descrição do retiro:
-    Este retiro interno desenrola-se na Oração Sacerdotal: do amor e do Espírito da Verdade para a vida eterna como conhecer o Pai e o Filho, pela unidade e pela alegria em plenitude, até ao testamento da unidade de que -- segundo Jesus -- depende a fé do mundo.
+    Este retiro próprio estende-se ao longo da Oração Sacerdotal: do amor e do Espírito da Verdade até à verdade de que a vida eterna é conhecer o Pai e o Filho, passando pela unidade e pela alegria em plenitude, até ao testamento da unidade, da qual -- segundo Jesus -- depende a fé do mundo.
 
 .. only:: html
 

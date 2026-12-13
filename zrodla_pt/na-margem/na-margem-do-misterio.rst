@@ -1,37 +1,37 @@
-Reunião 1. - “Na Margem do Mistério”
-************************************
+Encontro 1. - “Na Margem do Mistério”
+*************************************
 
 .. tags:: conteudo|oracao|Oração, conteudo|espiritualidade|Espiritualidade, conteudo|verdade|Verdade, conteudo|busca|Busca, metodo|trabalho-com-imagem|Trabalho com imagem, metodo|trabalho-em-grupo|Trabalho em grupo, tipo|oficina|Oficina
 
-Objetivo da reunião
-===================
+Objetivo do encontro
+====================
 
-As reuniões em grupos “Na Margem” têm como objetivo principal criar um espaço de diálogo e escuta mútua da voz de outros membros da Igreja. A este objetivo foram subordinadas as conferências que precedem as reuniões: para inspirar, criar uma experiência comum à qual agora poderemos nos referir juntos.
+Os encontros em grupos “Na Margem” têm como objetivo principal criar um espaço de diálogo e escuta mútua da voz de outros membros da Igreja. A este objetivo foram subordinadas as conferências que precedem os encontros: inspirar, criar uma experiência comum à qual agora nos poderemos referir juntos.
 
-A oração de hoje é um Pai Nosso expandido. Queremos “buscar lá onde parece que já sabemos tudo”. O objetivo desta reunião é explorar esses espaços em nossa vida espiritual que talvez “se tenham tornado óbvios” e, através de um olhar comum, buscar neles algo que continue sendo vivificante para nós.
+A oração de hoje é um Pai Nosso desenvolvido. Queremos “procurar lá onde parece que já conhecemos tudo”. O objetivo deste encontro é explorar os espaços da nossa vida espiritual que talvez “se tenham tornado óbvios” e, através de um olhar comum, procurar neles algo que continue a ser vivificante para nós.
 
-Constituição da comunidade - por que estamos na margem?
-=======================================================
+Constituição da comunidade - porque estamos na margem?
+======================================================
 
-Há pouco, durante a conferência, ouvimos sobre milhões de ofertas que competem pelo nosso tempo e cada uma promete ser importante. No entanto, nós escolhemos estar aqui - por quê? Vamos usar a resposta a esta pergunta para nos conhecermos um pouco melhor.
+Há pouco, durante a conferência, ouvimos falar de milhões de ofertas que competem pelo nosso tempo, e cada uma promete ser importante. No entanto, nós escolhemos estar aqui - porquê? Aproveitemos a resposta a esta pergunta para nos conhecermos um pouco melhor.
 
-* Como você se descreveria em 5 frases?
+* Como te descreverias a ti mesmo/a ti mesma em 5 frases?
 
-* Por que você está agora conosco “na margem”?
+* Porque estás agora connosco “na margem”?
 
 Limites difusos
 ===============
 
-Falamos muito hoje sobre os limites que introduzimos automaticamente em nossa vida. Muitas vezes é muito sensato e útil. Vamos tentar fazer um exercício juntos.
+Falámos hoje bastante sobre os limites que, por nós próprios, introduzimos na nossa vida. Muitas vezes isso é muito sensato e útil. Procuremos fazer juntos um exercício.
 
-.. note:: O animador tira as pranchas preparadas com quadrados coloridos. Os participantes tentam organizar as cores na ordem da paleta de cores anotando os números no caderno - a chave de resposta também se encontra no caderno.
+.. note:: O animador tira as pranchas preparadas com quadrados coloridos. Os participantes procuram ordenar as cores segundo a paleta, anotando os números no caderno - a chave de resposta também se encontra no caderno.
 
 .. image:: kolory_tabela.*
    :align: center
 
 * Que sentimentos surgem em mim quando algo que é contínuo (espectro) foi fragmentado?
 
-* Em que medida sou capaz de reconstruir a imagem do todo olhando através dos detalhes (fragmentos)?
+* Em que medida sou capaz de reconstruir a imagem do todo olhando através dos pormenores (fragmentos)?
 
 .. note:: O animador tira as pranchas preparadas com tiras coloridas. Nelas vê-se o elemento que falta do espectro que não tínhamos nos quadrados.
 
@@ -42,33 +42,33 @@ Falamos muito hoje sobre os limites que introduzimos automaticamente em nossa vi
 
 * Que experiência da vida privada poderíamos comparar com o exercício de há pouco?
 
-Quando queremos conhecer algo, tanto a visão do todo quanto a do detalhe são importantes. Dividir a complicada questão da história da Polônia em fragmentos menores de 20 anos facilitará a nossa entrada nos detalhes e um real conhecimento aprofundado sobre eventos específicos. No entanto, não devemos parar por aí - mudar a perspectiva e abordar o tema de forma mais ampla pode ser crítico para ver problemas e motivos recorrentes.
+Quando queremos conhecer algo, tanto a visão do todo como a do pormenor são importantes. Dividir a complicada questão da história da Polónia em fragmentos mais pequenos de 20 anos facilitar-nos-á a entrada nos pormenores e um conhecimento real e aprofundado dos diferentes acontecimentos. No entanto, não devemos ficar por aí - mudar a perspectiva e abordar o tema de forma mais ampla pode ser crítico para ver problemas e motivos recorrentes.
 
-.. note:: Este é um bom lugar para o testemunho do animador. O autor dos esquemas tem a experiência das chamadas “Escolas de Liturgia” nas quais se fascinou com as diretrizes detalhadas, fez dezenas de páginas de notas, “sensibilizou-se” (porque principalmente aos “erros”) para a liturgia paroquial e… perdeu muito fortemente ao mesmo tempo o sentido do todo.
+.. note:: Este é um bom lugar para o testemunho do animador. O autor dos esquemas tem a experiência das chamadas “Escolas de Liturgia” nas quais se fascinou com as diretrizes detalhadas, fez dezenas de páginas de notas, “sensibilizou-se” (sobretudo aos “erros”) em relação à liturgia paroquial e… ao mesmo tempo, perdeu fortemente o sentido do todo.
 
 * O que podemos tirar deste exercício para nós mesmos no espaço da nossa espiritualidade?
 
-O mesmo acontece em questão de fé e espiritualidade. Se olharmos para as conversas sobre religião, na maioria das vezes dizem respeito a questões muito detalhadas: Devemos ensinar religião na escola ou nas salas paroquiais? Tomar remédios quebra o jejum eucarístico? O que acontece se, ao rezar o terço, omitirmos uma Ave Maria?
-No entanto, a exploração excessiva de tais detalhes não aumenta as chances de que algo muito mais importante nos escape?
+O mesmo acontece em questão de fé e espiritualidade. Se olharmos para as conversas sobre religião, na maioria das vezes dizem respeito a questões muito detalhadas: Devemos ensinar religião na escola ou nas salas paroquiais? Tomar medicamentos quebra o jejum eucarístico? O que acontece se, ao rezar o terço, omitirmos uma Avé-Maria?
+No entanto, a exploração excessiva destes pormenores não aumenta a probabilidade de nos escapar algo muito mais importante?
 
 Limites inexistentes
 ====================
 
 Leiamos:
 
-    | “Senhor, tu me sondas e me conheces.
-    | Sabes quando me sento e quando me levanto;
-    | de longe penetras os meus pensamentos.
-    | Discernes o meu caminho e o meu descanso;
-    | todos os meus caminhos te são familiares.
-    | Antes mesmo que a palavra me chegue à língua,
-    | tu já a conheces inteiramente, Senhor.
-    | Tu me cercas, por trás e pela frente,
-    | e pões a tua mão sobre mim.
-    | Tal conhecimento é maravilhoso demais e está além do meu alcance,
-    | é tão elevado que não o posso atingir.”
+    | “Senhor, Vós me examinais e conheceis,
+    | sabeis quando me sento e quando me levanto;
+    | de longe penetrais os meus pensamentos.
+    | Vedes o meu caminhar e o meu descanso,
+    | todos os meus passos Vos são conhecidos.
+    | A palavra ainda não chegou à minha língua
+    | e já Vós, Senhor, a conheceis toda.
+    | Vós me envolveis por todos os lados
+    | e pondes sobre mim a vossa mão.
+    | Admirável é para mim a vossa sabedoria,
+    | tão sublime que não a posso atingir.”
     |
-    | -- Sl 139, 1-6
+    | -- Sl 139,1-6
 
 O salmista não divide a sua vida em “quadrados”. Não há nele um espaço “religioso” e “comum”. Ele tem uma profunda consciência de que Deus permeia toda a sua vida.
 
@@ -76,29 +76,29 @@ O salmista não divide a sua vida em “quadrados”. Não há nele um espaço �
 
 * Descrevemos como “sagradas” as coisas que têm relação com a nossa religião. Que coisas ou lugares são o nosso sacrum?
 
-* Ao longo da vida, o nosso profanum tornou-se sacrum? Que passos podem ser tomados para que assim seja?
+* Ao longo da vida, o nosso profanum tornou-se sacrum? Que passos se podem dar para que assim seja?
 
-Muitos limites que definimos na nossa vida nos servem - são úteis. Por exemplo, funcionamos melhor quando definimos um tempo para relaxar e descansar, porque há menos chances de desistirmos dele. O próprio Deus, no momento da criação do mundo, fez divisões importantes - separou as águas da terra, o dia da noite, os dias úteis do sétimo dia. No entanto, introduzimos uma parte de divisões que já não nos servem - afastam-nos da sabedoria. Encontraremos a saudade da falta de tensão resultante da “atribuição” em Isaías:
+Muitos limites que definimos na nossa vida servem-nos - são úteis. Por exemplo, funcionamos melhor quando reservamos um tempo para relaxar e descansar, porque é menos provável que desistamos dele. O próprio Deus, no momento da criação do mundo, fez divisões importantes - separou as águas da terra, o dia da noite, os dias úteis do sétimo dia. No entanto, introduzimos também divisões que já não nos servem - afastam-nos da sabedoria. A saudade de um mundo sem a tensão que resulta da “atribuição” encontramo-la em Isaías:
 
 Leiamos:
 
-    | “O lobo viverá com o cordeiro,
-    | o leopardo se deitará com o bode,
-    | o bezerro, o leão e o novilho gordo pastarão juntos;
-    | e uma criança os guiará.
-    | A vaca e a ursa pastarão juntas,
-    | as suas crias se deitarão juntas,
+    | “O lobo habitará com o cordeiro
+    | e o leopardo dormirá com o cabrito;
+    | o novilho e o leão comerão juntos
+    | e um menino os conduzirá.
+    | A vaca e o urso pastarão juntos,
+    | as suas crias repousarão juntas,
     | e o leão comerá palha como o boi.
-    | A criancinha brincará perto do esconderijo da cobra,
-    | a criança colocará a mão no ninho da víbora.
-    | Ninguém fará nenhum mal, nem destruirá coisa alguma
+    | A criança de peito brincará junto à toca da cobra,
+    | e o menino meterá a mão na toca da víbora.
+    | Não haverá dano nem destruição
     | em todo o meu santo monte,
-    | pois a terra se encherá do conhecimento do Senhor,
-    | como as águas cobrem o mar.”
+    | porque a terra estará cheia do conhecimento do Senhor,
+    | como as águas que cobrem o mar.”
     |
-    | -- Is 11, 6-9
+    | -- Is 11,6-9
 
-* Que categorização está presente na minha vida tão fortemente que até deixei de tentar revertê-la, embora gostasse muito?
+* Que categorização está tão fortemente presente na minha vida que até deixei de tentar invertê-la, embora o desejasse muito?
 
 * Que atribuição de categoria não nos serve na vida espiritual?
 
@@ -109,11 +109,11 @@ A capacidade de deixar ir
 
     -- Papa Francisco (Twitter, dezembro de 2013)
 
-Como ouvimos na conferência, muitas coisas apresentam-se de forma atraente. São “grandes”, “loucas”, “extremas”, etc. Exatamente o mesmo pode acontecer à nossa fé e experiência de Deus. Experimentamos isso muito frequentemente em perguntas inofensivas como: “como foi hoje na oração?” “como foi na missa?”. Se comparássemos estas perguntas com as nossas outras realidades, notaríamos muito facilmente que algo não está bem com elas. Como reagiríamos à pergunta: “como foi hoje no teu casamento?”. Se é simplesmente “bom”, significa que experimentamos um crescimento lento, a nossa rotina torna-se solo para o desenvolvimento. Não se pode crescer de forma estável se a nossa ambição é viver uma revolução diária.
+Como ouvimos na conferência, muitas coisas apresentam-se de forma atraente. São “grandes”, “loucas”, “extremas”, etc. Exatamente o mesmo pode acontecer à nossa fé e experiência de Deus. Experimentamos isso muitas vezes em perguntas inofensivas como: “como foi hoje na oração?” “como foi na missa?”. Se comparássemos estas perguntas com as nossas outras realidades, notaríamos muito facilmente que algo não está bem com elas. Como reagiríamos à pergunta: “como foi hoje no teu casamento?”. Se é simplesmente “bom”, significa que experimentamos um crescimento lento, a nossa rotina torna-se solo para o desenvolvimento. Não se pode crescer de forma estável se a nossa ambição é viver uma revolução diária.
 
 Leiamos:
 
-    “A cotidianidade das coisas comuns é a morada do mistério silencioso de Deus e da Sua graça.”
+    “A banalidade das coisas de todos os dias é a morada do mistério silencioso de Deus e da Sua graça.”
 
     -- Karl Rahner
 
@@ -121,29 +121,28 @@ Leiamos:
 
 * Em que medida espero da minha fé que seja extraordinária?
 
-O caminho da humildade e do lento crescimento no amor junto de Deus e das pessoas é-nos mostrado pelo próprio Senhor Jesus. Podemos encontrá-lo não só na sua vida pública, mas também, e talvez sobretudo, na grande maioria da sua vida passada em Nazaré. Trinta anos comuns, simples - infância, adolescência e idade adulta, dos quais sabemos muito pouco. Jesus era então um homem comum, vivendo como qualquer outro palestino. Com a sua “vida oculta”, Jesus santifica os nossos corações que querem experimentar grandes impressões religiosas. Quando vivemos a nossa vida quotidiana, vivemos como Jesus.
+O caminho da humildade e do lento crescimento no amor diante de Deus e dos homens é-nos mostrado pelo próprio Senhor Jesus. Podemos encontrá-lo não só na sua vida pública, mas também, e talvez sobretudo, na grande maioria da sua vida passada em Nazaré. Trinta anos comuns, simples - infância, adolescência e idade adulta, dos quais sabemos muito pouco. Jesus era então um homem comum, vivendo como qualquer outro palestino. Com a sua “vida oculta”, Jesus santifica os nossos corações que querem experimentar grandes impressões religiosas. Quando vivemos a nossa vida quotidiana, vivemos como Jesus.
 
 Leiamos:
 
-    | Senhor, o meu coração não é orgulhoso
-    | e os meus olhos não são altivos.
-    | Não procuro grandes coisas,
-    | nem coisas maravilhosas demais para mim.
-    | Pelo contrário, fiz calar e sossegar a minha alma;
-    | como a criança desmamada se aquieta nos braços de sua mãe,
-    | como essa criança é a minha alma para comigo.
+    | Não ando à procura de grandezas,
+    | nem de coisas superiores às minhas forças.
+    | Pelo contrário: mantenho a minha alma
+    | em paz e sossego.
+    | Como criança ao colo de sua mãe,
+    | como criança - assim está a minha alma em mim.
     |
-    | -- Sl 131
+    | -- Sl 131,1-2
 
 * De que maneira encontro Deus no meu quotidiano?
 
-* Onde me sinto na Igreja/Fé “como uma criança nos braços de sua mãe”? Por que penso que é assim?
+* Onde me sinto na Igreja/na Fé “como criança ao colo de sua mãe”? Porque penso que é assim?
 
-* O que me é mais difícil deixar ir na tensão entre a minha imagem de pessoa crente e a consciência de como me saio?
+* O que me é mais difícil deixar ir, na tensão entre a minha imagem de pessoa crente e a consciência de como isso me corre?
 
 Este é um bom lugar para o testemunho do animador sobre deixar ir algo na fé que realmente não nos conduzia a uma relação aprofundada com Jesus.
 
 Aplicação
 =========
 
-* O que posso deixar ir este ano para me dar uma maior oportunidade de encontrar Deus na minha vida?
+* O que posso deixar ir este ano, para me dar uma maior oportunidade de encontrar Deus na minha vida?

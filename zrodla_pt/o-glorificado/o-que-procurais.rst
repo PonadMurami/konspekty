@@ -6,7 +6,7 @@ Encontro 1. - "O que procurais?"
 Introdução para o animador e objetivos
 ======================================
 
-O encontro de sexta-feira desempenha um papel importante: forma a~comunidade do pequeno grupo, introduz conteúdos importantes e~dispõe para a~oração da noite. Baseia-se em três aspetos principais -- participação, abertura e~coragem. Seria bom tocar em cada um deles. Não conseguiremos fazer todas as perguntas; escolhemos as que, na nossa opinião, exprimem melhor o essencial de cada tema e~funcionarão melhor no nosso grupo. O~mais importante é mostrar que, muitas vezes, aquilo que mais procuramos pode ser encontrado precisamente naquilo que damos de nós mesmos.
+O encontro de sexta-feira desempenha um papel importante: forma a~comunidade do pequeno grupo, introduz conteúdos importantes e~dispõe para a~oração da noite. Baseia-se em três aspetos principais -- participação, abertura e~coragem. Seria bom tocar em cada um deles. Não conseguiremos fazer todas as perguntas; escolhamos as que exprimem melhor o essencial de cada tema e~funcionarão melhor no nosso grupo. O~mais importante é mostrar que, muitas vezes, aquilo que mais procuramos pode ser encontrado precisamente naquilo que damos de nós mesmos.
 
 Tempo do encontro: **55 min**
 
@@ -42,10 +42,10 @@ Na conferência pudemos ouvir que a~cultura é busca, descoberta da centelha de 
 
 Deus é fonte -- não podemos conhecer o sabor da fonte sem dela provar. *Provar* é atividade, ação, decisão de experimentar algo e~de participar em algo, de ver alguma coisa sob uma luz diferente daquela a~que estávamos habituados.
 
-- Em quê participo eu no dia a~dia?
+- Em que participo eu no dia a~dia?
 - O~que significa para mim ser participante de alguma coisa? O~que significa para mim ser participante deste retiro?
 - Pode-se participar em algo passivamente? Como reconheço que participo em alguma coisa?
-- Em que é que participo com mais gosto, e~em quê prefiro não me envolver?
+- Em que é que participo com mais gosto, e~em que prefiro não me envolver?
 
 Às vezes, em vez de experimentar alguma coisa e~de nos comprometermos com ela, preferimos ficar de lado a~observar, muitas vezes comentando e~criticando. É mais fácil olhar para o mundo através de um vidro, que dá sensação de segurança e~aparência de proximidade, mas que na verdade não nos permite viver algo autenticamente, conhecer, entrar em relação.
 
@@ -77,7 +77,7 @@ Leiamos:
 
     Aproximaram-se d'Ele os discípulos e~perguntaram-Lhe: «Porque lhes falas em parábolas?». Ele respondeu-lhes: «A~vós foi dado conhecer os mistérios do Reino dos Céus, mas a~eles não lhes foi dado. Pois àquele que tem, será dado e~terá em abundância; mas àquele que não tem, até o que tem lhe será tirado. Por isso lhes falo em parábolas, porque, com os olhos abertos, não veem, e, com os ouvidos abertos, não ouvem nem compreendem. Assim se cumpre neles a~profecia de Isaías: Ouvireis com os ouvidos, mas não entendereis; olhareis com os olhos, mas não vereis. Porque o coração deste povo tornou-se insensível, os seus ouvidos endureceram e~fecharam os seus olhos, para que não vejam com os olhos, nem ouçam com os ouvidos, nem compreendam com o coração, nem se convertam, para que Eu os cure. Felizes, porém, os vossos olhos, porque veem, e~os vossos ouvidos, porque ouvem. Em verdade vos digo: muitos profetas e~justos desejaram ver o que vedes e~não viram, e~ouvir o que ouvis e~não ouviram.
 
-    -- Mt 13,13-17
+    -- Mt 13,10-17
 
 - À~luz deste fragmento, o que significa a~verdadeira abertura? De que é feita?
 - Porque é que há coisas que eu não consigo ver?
@@ -92,7 +92,7 @@ A abertura não é uma característica estável, dada de uma vez para sempre. N�
 - Que experiências (tuas ou de outras pessoas) influenciaram a~tua realidade ou mudaram algo na tua forma de olhar para o mundo?
 - A~abertura equivale a~uma procura incessante de "terras desconhecidas"?
 
-Um pouco sim e~um pouco não. As novas experiências constroem o caminho de novas possibilidades e~alargam horizontes (por exemplo: a~história dos voos espaciais; a~história dos elementos descobertos pelos cientistas e~depois utilizados na quimio e~na radioterapia -- o polónio e~o rádio; as minhas próprias experiências de vida, que me levaram ao lugar onde estou hoje). No entanto, a~abertura não é apenas a~arte de descobrir coisas novas, mas também a~capacidade de perceber e~explorar detalhes em espaços e~fenómenos que já conhecemos. É descobrir "pequenos sabores" e~alegrar-se com eles. Para decidir participar em alguma coisa é necessária abertura, e~para chegar a~ela precisamos de coragem.
+Um pouco sim e~um pouco não. As novas experiências abrem caminho a~novas possibilidades e~alargam horizontes (por exemplo: a~história dos voos espaciais; a~história da descoberta do polónio e~do rádio pelos cientistas -- o rádio foi depois utilizado na radioterapia; as minhas próprias experiências de vida, que me levaram ao lugar onde estou hoje). No entanto, a~abertura não é apenas a~arte de descobrir coisas novas, mas também a~capacidade de perceber e~explorar detalhes em espaços e~fenómenos que já conhecemos. É descobrir "pequenos sabores" e~alegrar-se com eles. Para decidir participar em alguma coisa é necessária abertura, e~para chegar a~ela precisamos de coragem.
 
 Coragem
 =======
@@ -101,7 +101,7 @@ Para ir em direção ao que é novo, é preciso ter coragem.
 
     *A coragem não é a~ausência de medo, mas antes a~constatação de que algo é mais importante do que o medo.*
 
-    -- Chris Bradford, Jovem Samurái. O Caminho do Guerreiro
+    -- Chris Bradford, O Jovem Samurai. O Caminho do Guerreiro
 
 - O~que é a~coragem para mim? Que rostos tem?
 - Qual é a~diferença entre coragem e~temeridade?
@@ -110,11 +110,11 @@ Para ir em direção ao que é novo, é preciso ter coragem.
 
 .. note:: Neste contexto, a~temeridade é uma atitude que despreza o perigo, uma coragem exibicionista.
 
-A coragem tem muitos rostos (superar o medo, reconhecer um erro, exprimir a~própria opinião); motiva-nos, empurra-nos para a~ação, permite-nos experimentar. Nas páginas da Sagrada Escritura, Jesus muito frequentemente chama e~encoraja a~vencer o medo (diversas formas do apelo de Deus à~coragem aparecem na Escritura 366 vezes). Será que isso significa que já nunca posso sentir medo? Não. O~medo é um elemento natural da vida, mas aqui convém distinguir entre medo e~angústia.
+A coragem tem muitos rostos (superar o medo, reconhecer um erro, exprimir a~própria opinião); motiva-nos, empurra-nos para a~ação, permite-nos experimentar. Nas páginas da Sagrada Escritura, Jesus muito frequentemente chama e~encoraja a~vencer o medo (diversas formas do apelo de Deus à~coragem aparecem na Escritura muitas vezes). Será que isso significa que já nunca posso sentir medo? Não. O~medo é um elemento natural da vida, mas aqui convém distinguir entre medo e~angústia.
 
 Na terminologia psicológica, o medo e~a~angústia são estados emocionais diferentes. O~medo aparece diante de uma ameaça real, enquanto a~angústia resulta de um perigo imaginado ou previsto.
 
-Às vezes podemos trazer dentro de nós uma imagem de Deus que desperta angústia. Ou a~convicção de que, se Lhe entregarmos a~nossa vida, Ele nos vai tirar alguma coisa. Tememos que não seja "como nós queremos". Entretanto, Deus nunca quer o nosso mal e~nunca quer impor-nos algo a~que não damos o nosso consentimento.
+Às vezes podemos trazer dentro de nós uma imagem de Deus que desperta angústia. Ou a~convicção de que, se Lhe entregarmos a~nossa vida, Ele nos vai tirar alguma coisa. Tememos que não seja "como nós queremos". No entanto, Deus nunca quer o nosso mal e~nunca quer impor-nos algo a~que não damos o nosso consentimento.
 
 .. note:: Exemplo típico: "Tenho medo de que Deus me chame à~vida religiosa, mas eu quero constituir família". Este pode ser um bom lugar para o animador partilhar um testemunho sobre a~mudança do próprio modo de pensar.
 
@@ -129,9 +129,9 @@ Na terminologia psicológica, o medo e~a~angústia são estados emocionais difer
 - Quais foram as perguntas mais importantes da tua vida? Quais foram as suas consequências?
 - Com que perguntas vim para este retiro?
 
-Há muitas coisas que nos levam a~fazer perguntas -- a~curiosidade, o espanto, o desejo de conhecer outra pessoa. Fazer perguntas também implica abertura para o fato de que a~resposta nem sempre será aquela que esperávamos. Os discípulos perguntaram a~Jesus onde morava. Ainda não suspeitavam até onde os levaria a~resposta a~essa pergunta. À~nossa frente está a~oração da noite. É uma oportunidade para não apenas observar, mas participar verdadeiramente no encontro com Deus com abertura e~coragem. Não tenhamos medo de nos aproximar mais de Deus.
+Há muitas coisas que nos levam a~fazer perguntas -- a~curiosidade, o espanto, o desejo de conhecer outra pessoa. Fazer perguntas também implica abertura para o facto de que a~resposta nem sempre será aquela que esperávamos. Os discípulos perguntaram a~Jesus onde morava. Ainda não suspeitavam até onde os levaria a~resposta a~essa pergunta. À~nossa frente está a~oração da noite. É uma oportunidade para não apenas observar, mas participar verdadeiramente no encontro com Deus com abertura e~coragem. Não tenhamos medo de nos aproximar mais de Deus.
 
-.. note:: Pode ser uma oportunidade para fazer uma breve escola de oração. Expliquemos em que consiste a~oração espontânea, mostremos que vale a~pena envolver-se e~pronunciar em voz alta as invocações, porque isso pode enriquecer os outros, mas ao mesmo tempo sublinhemos que a~participação ativa na oração não é o mesmo que falar em voz alta. Trata-se, antes de mais nada, da atitude interior e~da disposição do coração.
+.. note:: Pode ser uma oportunidade para fazer uma breve escola de oração. Expliquemos em que consiste a~oração espontânea, mostremos que vale a~pena envolver-se e~pronunciar em voz alta as invocações, porque isso pode enriquecer os outros, mas ao mesmo tempo sublinhemos que a~participação ativa na oração não é o mesmo que falar em voz alta. Trata-se, antes de mais, da atitude interior e~da disposição do coração.
 
 Resumo e aplicação
 ==================
@@ -142,7 +142,7 @@ No início do encontro dissemos que Deus é fonte. Vejamos, porém, o que Jesus 
 
     -- Jo 4,14
 
-Somos chamados a~tornar-nos nós mesmos fonte! Estar perto de Deus dá fruto no sentido de que já não procuramos tanto para nós, mas damos de nós mesmos -- é nisso que se exprime a~nossa participação, graças à~abertura, através da coragem. A~oração de São Francisco diz-o de modo belo. Rezemo-la juntos no final.
+Somos chamados a~tornar-nos nós mesmos fonte! Estar perto de Deus dá fruto no sentido de que já não procuramos tanto para nós, mas damos de nós mesmos -- é nisso que se exprime a~nossa participação, graças à~abertura, através da coragem. A~oração atribuída a~São Francisco di-lo de modo belo. Rezemo-la juntos no final.
 
 Oração
 ======

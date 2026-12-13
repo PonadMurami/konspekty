@@ -1,12 +1,12 @@
-Reunião 2 - Etapas da tomada de decisão – o que me guia?
-********************************************************
+Encontro 2. - Etapas da tomada de decisão – o que me guia?
+**********************************************************
 
 .. tags:: conteudo|decisoes|Decisões, conteudo|discernimento|Discernimento, conteudo|liberdade|Liberdade, metodo|trabalho-com-definicao|Trabalho com definição, metodo|discussao|Discussão, tipo|oficina|Oficina
 
 Objetivo
 ========
 
-Ver diferentes motivações na tomada de decisões (com base em que tomo decisões?)
+Perceber as diferentes motivações na tomada de decisões (com base em que tomo decisões?)
 
 Oração
 ======
@@ -16,76 +16,76 @@ Adaptada às possibilidades do grupo.
 Introdução
 ==========
 
-Ontem dizíamos que escolher não é coisa fácil. De facto, quando estamos perante um dilema de escolha significa que já temos atrás de nós o caminho de "ver as possibilidades"! Falámos disto nos retiros do Advento – trata-se da busca, de ver caminhos. Estamos portanto depois de realizar certo trabalho e podemos estar cansados. A escolha apresenta-se-nos frequentemente como um dever, que é o "último obstáculo" para ter a chamada "santa paz". Tentemos refletir sobre isso!
+Ontem dissemos que escolher não é fácil. Na verdade, quando estamos perante o dilema de uma escolha, isso significa que já percorremos o caminho de "ver as possibilidades"! Falámos disto no retiro do Advento – trata-se de procurar, de ver os caminhos. Já fizemos, portanto, um certo trabalho e podemos estar cansados. A escolha surge-nos muitas vezes como uma obrigação, o "último obstáculo" para termos o tão desejado "sossego". Tentemos refletir sobre isso!
 
-* Era fácil para mim tomar decisões?
+* Foi fácil para mim tomar decisões?
 
-* Sentíamos pressão de que não sabíamos o que escolher, mas tínhamos de marcar alguma coisa?
+* Sentimos a pressão de não sabermos o que escolher, mas de termos de assinalar alguma coisa?
 
 Fazer uma escolha/ter algo escolhido
 ====================================
 
-O homem pensa com a ajuda de palavras. As associações que temos com as palavras traduzem-se diretamente na forma como tratamos o que significam. Olhemos para as nossas associações!
+O homem pensa por meio de palavras. As associações que fazemos com as palavras refletem-se diretamente na forma como tratamos aquilo que elas significam. Olhemos para as nossas associações!
 
-* Que formulações associais à palavra "escolha"?
+* Que expressões associais à palavra "escolha"?
 
 .. note:: "tens de fazer uma escolha", "escolha do caminho de vida", "escolha difícil", "escolha de escola", "escolha de roupa", etc.
 
-São coisas difíceis, por vezes dramáticas como "tens de fazer uma escolha". Associam-se frequentemente a algum rasgão, um ato irreversível, por vezes a algo comum. Tentemos no entanto de outra maneira...
+São coisas difíceis, às vezes dramáticas, como "tens de fazer uma escolha". Associam-se muitas vezes a um dilaceramento, a um ato irreversível, e às vezes a algo banal. Mas tentemos de outra maneira...
 
-* Que formulações associais à palavra "escolhido/escolhida"?
+* Que expressões associais à palavra "escolhido/escolhida"?
 
-.. note:: "povo eleito", "anel escolhido", "eleita da vida", "escolhido entre muitos", "bom vinho escolhido", etc.
+.. note:: "povo eleito", "anel escolhido", "a eleita do coração", "escolhido entre muitos", "um bom vinho escolhido", etc.
 
 São associações muito, muito positivas.
 
-* De onde pensais que vem esta diferença nas associações de palavras tão semelhantes?
+* Donde pensais que vem esta diferença nas associações de palavras tão parecidas?
 
-Escolha – o que podemos dar graças a ela?
+Escolha – o que podemos dar através dela?
 =========================================
 
 .. centered:: **"Escolhido significa valioso!"**
 
 * Porque pensas que é assim?
 
-* Tens a experiência de algo que é particularmente importante para Ti porque foi escolhido?
+* Tens experiência de algo que é particularmente importante para ti porque foi escolhido?
 
-Por um lado escolhemos aquelas coisas que têm o maior valor - por isso se algo foi escolhido significa que não era "comum". Podemos referir tal categoria ao mundo das coisas materiais. Esta frase tem no entanto um segundo fundo.
+Por um lado, escolhemos as coisas que têm maior valor - por isso, se algo foi escolhido, quer dizer que não era "comum". Podemos aplicar esta categoria ao mundo das coisas materiais. Esta frase tem, no entanto, um sentido mais profundo.
 
-* Em que pensas que consiste este segundo fundo?
+* Em que achas que consiste esse sentido mais profundo?
 
-.. note:: o grupo tenta combinar em conjunto
+.. note:: o grupo tenta descobrir em conjunto
 
-Podemos por exemplo usar o critério do "maior valor" em referência à escolha do parceiro de vida? Cada ser humano é igualmente inestimável. E no entanto – aquele que foi escolhido entre milhões e nos disse "sim" tornou-se o mais importante. Precisamente – tornou-se! O próprio momento da **escolha** faz com que a coisa/pessoa/assunto adquira maior valor para nós. A possibilidade de escolha torna-se uma "força potencial" que pode fazer com que algo ou alguém se torne importante para nós.
+Podemos, por exemplo, usar o critério do "maior valor" na escolha do parceiro para a vida? Cada ser humano é igualmente inestimável. E no entanto – aquele que foi escolhido entre milhões e nos disse "sim" tornou-se o mais importante. Precisamente – tornou-se! O próprio momento da **escolha** faz com que a coisa/pessoa/assunto adquira maior valor para nós. A possibilidade de escolha torna-se uma "força potencial" que pode fazer com que algo ou alguém se torne importante para nós.
 
 * Que coisas na minha vida, normalmente "comuns", se tornaram para mim muito valiosas graças à minha escolha?
 
-.. note:: amigo, escolha de alcunha, lugar onde pela primeira vez algo ;) foi, etc.
+.. note:: amigo, escolha de alcunha, lugar onde pela primeira vez algo ;) aconteceu, etc.
 
 * Tenho consciência de que ao tomar decisões posso "mudar para sempre o valor de algo na minha vida"?
 
-Olhemos que aqui não se trata de que escolhemos, que algo a partir deste momento já não será/será importante (desde que tal escolha seja tecnicamente possível, para mudar tal coisa com um ato da razão!!!), mas que ao tomar decisões isso acontece automaticamente como "em segundo plano".
+Reparemos que aqui não se trata de escolhermos que algo, a partir de agora, deixará de ser/passará a ser importante (se é que tal escolha é tecnicamente possível, mudar algo assim por um ato da razão!!!), mas de que, ao tomarmos decisões, isso acontece automaticamente, como que "em segundo plano".
 
-As minhas escolhas – análise de passos
-======================================
+As minhas escolhas – análise dos passos
+=======================================
 
-Ontem preenchíamos uma sondagem. Tínhamos de fazer escolhas concretas, mesmo aquelas "contra nós" quando quereríamos encontrar outra (melhor) solução, mas tal não estava incluída nas possibilidades de resposta. Tentemos analisar agora cada uma das 14 situações. Tentemos no entanto concentrar-nos nas etapas da tomada de decisão mais do que no seu próprio conteúdo.
+Ontem preenchemos um questionário. Tivemos de fazer escolhas concretas, até algumas "contra nós", quando queríamos encontrar outra (melhor) solução, mas ela não estava prevista nas respostas possíveis. Tentemos agora analisar cada uma das 14 situações. Procuremos, no entanto, concentrar-nos mais nas etapas da tomada de decisão do que no seu conteúdo.
 
-Analisamos uma por uma as 14 perguntas do pe. Jarek. Em cada uma fazemos perguntas:
+Analisamos, uma a uma, as 14 perguntas do Pe. Jarek. Em cada uma fazemos as seguintes perguntas:
 
-* A resposta era óbvia para Ti?
+* A resposta era óbvia para ti?
 
 * Em que consistia exatamente o dilema desta resposta?
 
-* A decisão foi intuitiva para Ti?
+* A decisão foi intuitiva para ti?
 
-* Com base em que te guiaste ao dá-la? (ao máximo concreto! Se alguém diz que no ensinamento de Jesus que diga a que parábola/ensinamento se refere concretamente)
+* Em que te baseaste ao responder? (o mais concretamente possível! Se alguém disser que no ensinamento de Jesus, que diga concretamente a que parábola/ensinamento se refere)
 
-* O que jogou o maior papel? Coração? Razão? Consciência? Sentido de justiça? etc.
+* O que teve maior peso? Coração? Razão? Consciência? Sentido de justiça? etc.
 
-.. warning:: Esta é a parte fundamental da reunião e deve transformar-se numa conversa livre, no entanto conduzida segundo tal esquema, cuja obrigação de manter tem o animador. Se o grupo for ambicioso e o tempo o permitir que crie por si mesmo outras situações chamadas "temas difíceis" ex. In-vitro, contraceção, eutanásia, popularização da fé, etc. Não nos concentremos no entanto, como costuma acontecer, no próprio conteúdo e nos argumentos das partes mas na análise da escolha e na essência do dilema!
+.. warning:: Esta é a parte principal do encontro e deve transformar-se numa conversa livre, mas conduzida segundo este esquema, que cabe ao animador manter. Se o grupo for ambicioso e o tempo o permitir, que crie ele próprio outras situações, os chamados "temas difíceis", p. ex. fertilização in vitro, contraceção, eutanásia, divulgação da fé, etc. Não nos concentremos, porém, como costuma acontecer, no conteúdo e nos argumentos de cada lado, mas na análise da escolha e na essência do dilema!
 
-Exemplo, para que como animadores vejais quão reveladoras podem ser estas conversas:
+Um exemplo, para que vós, animadores, vejais quão reveladoras podem ser estas conversas:
 
 * Contraceção
 
@@ -93,18 +93,18 @@ Exemplo, para que como animadores vejais quão reveladoras podem ser estas conve
 
    * Baseamo-nos em quê? Na Humanae Vitae? A sério? Quantas pessoas a leram?
 
-   * Baseamo-nos talvez então no que diz o Pároco?
+   * Ou baseamo-nos, então, no que diz o pároco?
 
-   * Em que consiste PARA NÓS o dilema? Em que algo é mau ou em que somos desobedientes à Igreja?
+   * Em que consiste PARA NÓS o dilema? No facto de algo ser mau ou no facto de desobedecermos à Igreja?
 
-   * Porque é que para algumas pessoas a resposta a este assunto é tão óbvia?
+   * Porque é que para algumas pessoas a resposta a esta questão é tão óbvia?
 
-.. note:: **Claro** que é preciso equilibrar adequadamente entre respostas pessoais e "análise geral" dependendo da intimidade do tema (isto aplica-se também às perguntas do pe. Jarek!)
+.. note:: **Claro** que é preciso encontrar o devido equilíbrio entre as respostas pessoais e a "análise geral", conforme o tema seja mais ou menos íntimo (isto vale também para as perguntas do Pe. Jarek!)
 
 **Objetivo:**
-   Ver que a tomada de decisão é um processo complexo, difícil de colocar em esquemas, sempre individual. Chamar a atenção para o facto de que usamos diferentes planos da nossa vida para lançar luz sobre o assunto (intelecto, intuição, emoções, etc.). Ver que planos usamos quando.
+   Perceber que fazer uma escolha é um processo complexo, difícil de encaixar em esquemas, sempre individual. Chamar a atenção para o facto de usarmos diferentes dimensões da nossa vida para lançar luz sobre a questão (intelecto, intuição, emoções, etc.). Ver que dimensões usamos e quando.
 
 Resumo
 ======
 
-Toma aqui e agora alguma decisão, mesmo a mais simples, mas reflete por que assim e não de outra maneira e põe-na em prática ainda hoje.
+Toma aqui e agora uma decisão, mesmo a mais simples, mas pensa porque é assim e não de outra maneira, e põe-na em prática ainda hoje.

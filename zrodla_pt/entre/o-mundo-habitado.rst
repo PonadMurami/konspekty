@@ -17,12 +17,12 @@ Assim que encontrarmos a~sala (física) para os nossos encontros, encorajamos a~
 - evitar comentários -- não comentamos as reflexões nem as experiências dos outros
 - evitar dar conselhos -- evitamos aconselhar-nos mutuamente
 
-**Como primeira atividade preparámos fotografias** (não é preciso imprimi-las por conta própria; elas serão entregues no retiro antes do encontro) com diferentes paisagens. Pedimos aos participantes que escolham uma delas e~digam brevemente por que escolheram justamente aquela entre todas. O essencial é conhecer não apenas os participantes em si, mas alguma característica deles, por exemplo: "Escolhi uma paisagem de montanha porque gosto muito de caminhar na montanha -- Sou a~Alina."
+**Como primeira atividade preparámos fotografias** (não é preciso imprimi-las por conta própria; elas serão entregues no retiro antes do encontro) com diferentes paisagens. Pedimos aos participantes que escolham uma delas e~digam brevemente por que escolheram justamente aquela entre todas. O essencial é conhecer não apenas os participantes em si, mas alguma característica deles, por exemplo: "Escolhi uma paisagem de montanha porque gosto muito de caminhar na montanha. Sou a~Alina."
 
 Espaço conhecido
 ================
 
-Começamos o primeiro encontro com um trecho extenso sobre a~criação do mundo. Esta será a~parte que abre todo o retiro e~o encontro. Queremos olhar mais uma vez para o Criador divino e~olhar outra vez para o mundo -- que se tornou para nós e~nos foi confiado com cuidado. O essencial desta parte do encontro é tomar consciência da verdade de que eu -- ser humano -- sou filho no mundo criado por Deus. O mundo inteiro foi criado e~cuidadosamente sustentado para que eu possa crescer e~agir. Os pais têm uma experiência muito semelhante durante a~gravidez e~após o nascimento do filho. São eles que cedem espaço da sua casa, muitas vezes o escritório ou o quarto, para que a~criança possa crescer. É uma bela intuição do pai ou da mãe que cria espaço por amor.
+Começamos o primeiro encontro com um trecho extenso sobre a~criação do mundo. Esta será a~parte que abre todo o retiro e~o encontro. Queremos olhar mais uma vez para o Criador divino e~para o mundo, que foi feito para nós e~nos foi confiado com cuidado. O essencial desta parte do encontro é tomar consciência da verdade de que eu -- ser humano -- sou filho no mundo criado por Deus. O mundo inteiro foi criado e~cuidadosamente sustentado para que eu possa crescer e~agir. Os pais têm uma experiência muito semelhante durante a~gravidez e~após o nascimento do filho. São eles que cedem espaço da sua casa, muitas vezes o escritório ou o quarto, para que a~criança possa crescer. É uma bela intuição do pai ou da mãe que cria espaço por amor.
 
 Leiamos: Gn 1,1-31
 
@@ -60,16 +60,16 @@ Espaço desconhecido
 
 Falámos sobre aquilo que hoje é o nosso espaço conhecido e~familiar. Mas, assim como a~criança descobre com o tempo que o mundo é maior do que o ventre da mãe, o quarto ou a~casa que lhe foi dada, também em nós surge muitas vezes a~sensação de que existe algo mais para além daquilo que conhecemos até agora. Ao longo dos séculos, o ser humano, contemplando o céu, perguntava-se sobre os limites do mundo conhecido e~sobre aquilo que existe muito para lá do horizonte. Santo Agostinho disse que "nos criaste para Ti, e~inquieto está o nosso coração enquanto não repousa em Ti". Existe em nós uma certa saudade, por vezes sem nome. Leiamos:
 
-    «Homens de Atenas, vejo que sois, em tudo, extremamente religiosos. Porque, passando e~observando os vossos lugares sagrados, encontrei também um altar com esta inscrição: "Ao Deus desconhecido". Pois bem, Aquele que adorais sem O~conhecer, é esse que eu vos anuncio. O~Deus que fez o mundo e~tudo o~que nele existe, sendo Senhor do céu e~da~terra, não habita em templos feitos por mãos humanas, nem é servido por mãos humanas, como se precisasse de alguma coisa, pois é Ele quem dá a~todos a~vida, a~respiração e~tudo mais. De um só homem fez nascer todo o género humano, para habitar sobre toda a~face da~terra. Fixou os tempos anteriormente determinados e~os limites da sua habitação, para que procurassem a~Deus e~tentassem encontrá-Lo, ainda que como às apalpadelas. Na verdade, Ele não está longe de cada um de nós.»
+    «Homens de Atenas - disse Paulo, de pé no meio do Areópago -, vejo que sois, em tudo, extremamente religiosos. Porque, passando e~observando os vossos lugares sagrados, encontrei também um altar com esta inscrição: "Ao Deus desconhecido". Pois bem, Aquele que adorais sem O~conhecer, é esse que eu vos anuncio. O~Deus que fez o mundo e~tudo o~que nele existe, sendo Senhor do céu e~da~terra, não habita em templos feitos por mãos humanas, nem é servido por mãos humanas, como se precisasse de alguma coisa, pois é Ele quem dá a~todos a~vida, a~respiração e~tudo mais. De um só homem fez nascer todo o género humano, para habitar sobre toda a~face da~terra. Fixou os tempos anteriormente determinados e~os limites da sua habitação, para que procurassem a~Deus e~tentassem encontrá-Lo, ainda que como às apalpadelas. Na verdade, Ele não está longe de cada um de nós. Pois é n'Ele que vivemos, nos movemos e~existimos, como disseram também alguns dos vossos poetas: "Pois nós somos também da sua linhagem".»
 
-    -- At 17,22-27
+    -- At 17,22-28
 
 - Quando experimento mais fortemente a~sensação de que existe algo mais do que aquilo que conheci até agora?
 - Do que sinto mais saudades?
 - Como percebo que algo novo está a~chegar na minha vida?
 - Quanto de explorador existe em mim? O~que mais gosto de explorar?
 
-Muitas vezes sentimos necessidade de definir e~dar nome àquilo que ainda não tem nome -- isso é totalmente normal. No entanto, às vezes vale a~pena permanecer nesse estado em que ainda "não sabemos bem do que se trata, mas sentimos muito fortemente que se trata de algo importante". Os gregos em Atenas ergueram um altar a~uma divindade desconhecida -- não os incomodava adorar algo que ainda não tinham captado por completo. Em certo sentido anteciparam o conhecimento do Evangelho -- também nós, por vezes, temos de esperar pelo momento oportuno, porque a~fé precede o nosso conhecimento. O~impulso para descobrir algo novo pode vir de nós, mas também pode ser um chamamento de Deus. Ao longo de toda a~história da salvação, o Criador chamou pessoas concretas a~sair daquilo que lhes era familiar e~a~partir em viagem -- Abraão, Moisés, os apóstolos. Olhemos agora para algumas descrições desse chamamento:
+Muitas vezes sentimos necessidade de definir e~dar nome àquilo que ainda não tem nome -- isso é totalmente normal. No entanto, às vezes vale a~pena permanecer nesse estado em que ainda "não sabemos bem do que se trata, mas sentimos muito fortemente que se trata de algo importante". Os gregos em Atenas ergueram um altar a~uma divindade desconhecida -- não os incomodava adorar algo que ainda não tinham captado por completo. Em certo sentido anteciparam o conhecimento do Evangelho -- também nós, por vezes, temos de esperar pelo momento oportuno, porque a~fé precede o nosso conhecimento. O~impulso para descobrir algo novo pode vir de nós, mas também pode ser um chamamento de Deus. Ao longo de toda a~história da salvação, o Criador chamou pessoas concretas a~sair daquilo que lhes era familiar e~a~partir em viagem -- Abraão, Moisés, Elias, os apóstolos. Olhemos agora para algumas descrições desse chamamento:
 
 .. note:: Os trechos são lidos apenas pelo animador, a~título ilustrativo -- não queremos aprofundar o seu conteúdo.
 
@@ -91,11 +91,11 @@ Muitas vezes sentimos necessidade de definir e~dar nome àquilo que ainda não t
 
     -- 1 Rs 19,7-8
 
-**Apóstolos (Mt 4,18-22)**
+**Apóstolos (Mt 4,18-20)**
 
     «Enquanto [Jesus] caminhava junto ao mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e~o seu irmão André, que lançavam a~rede ao mar, porque eram pescadores. E~disse-lhes: "Vinde após mim, e~eu farei de vós pescadores de homens." Eles imediatamente deixaram as redes e~seguiram-n'O.»
 
-    -- Mt 4,18-22
+    -- Mt 4,18-20
 
 Pensemos juntos:
 
@@ -108,7 +108,7 @@ Muitas vezes dizemos que a~fé é caminho -- não somos chamados a~ficar parados
 
     Por isso dobro os meus joelhos diante do Pai, de quem recebe o nome toda a~família nos céus e~na~terra, para que, segundo a~riqueza da sua glória, vos conceda serdes fortalecidos no homem interior pelo seu Espírito. Que Cristo habite pela fé nos vossos corações, a~fim de que, arraigados e~fundados no amor, possais compreender, com todos os santos, qual é a~largura, o~comprimento, a~altura e~a~profundidade, e~conhecer o amor de Cristo, que excede todo o conhecimento, para que sejais preenchidos com toda a~plenitude de Deus. Àquele que, pelo poder que opera em nós, pode realizar infinitamente mais do que pedimos ou compreendemos, a~Ele a~glória na Igreja e~em Cristo Jesus por todas as gerações, pelos séculos dos séculos! Ámen.
 
-    -- Ef 3,14-20
+    -- Ef 3,14-21
 
 - De que modo costumo viajar? Planeando tudo do princípio ao fim, ou deixando também espaço para a~espontaneidade?
 - Deixo-me guiar mais pela intuição ou por indicações precisas? De onde isso vem?
@@ -122,7 +122,7 @@ O Criador que se tornou habitante
 
 O lugar originário de habitação do ser humano era o paraíso e, desde que o deixámos, sentimos uma falta profunda. Em certo sentido, toda a~nossa vida é uma viagem que pode ser descrita como um regresso a~casa. No entanto, Deus permanece para nós não apenas como Aquele que nos criou um lugar para viver. Leiamos:
 
-    No mundo estava [a Palavra],
+    Estava no mundo [o Verbo], e o mundo veio à existência por Ele, mas o mundo não O reconheceu. Veio para o que era seu, e os seus não O receberam. Mas a quantos O receberam, aos que n'Ele creem, deu-lhes o poder de se tornarem filhos de Deus - os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus. E o Verbo fez-se carne e habitou entre nós. Nós vimos a sua glória, glória que Lhe vem do Pai, como Filho Unigénito, cheio de graça e de verdade.
 
     -- Jo 1,10-14
 
@@ -133,4 +133,4 @@ Procuramos voltar ao paraíso, mas, na realidade, foi o próprio paraíso que ve
 Conclusão e aplicação
 =====================
 
-Vamos agora para a~oração da noite com todo o nosso sentido de falta, de saudade, com tudo aquilo que em nós ainda não tem nome, e~entreguemo-lo a~Deus, que quer estar tão perto de nós quanto lhe é possível.
+Vamos agora para a~oração da noite com todo o nosso sentido de falta, de saudade, com tudo aquilo que em nós ainda não tem nome, e~entreguemo-lo a~Deus, que quer estar tão perto de nós quanto possível.

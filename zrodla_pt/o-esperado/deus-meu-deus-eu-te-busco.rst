@@ -6,7 +6,7 @@ Encontro 1 - Deus, meu Deus, eu Te busco
 Objetivos do encontro + introdução para o animador
 ==================================================
 
-O encontro de sexta-feira é uma resposta direta à conferência em que falamos sobre parar e refletir sobre como é a nossa busca de sentido. Este encontro de quase uma hora é um pouco mais curto que os outros, mas igualmente necessário para começar o retiro e criar uma cooperação frutífera dentro do grupo. Tentaremos desenvolver o pensamento contido na conferência e olhar não tanto para a nossa busca, mas encontrar a sua causa e refletir sobre o próprio papel do conhecimento na nossa vida. Tentaremos também ver o que são e como são as nossas expectativas. A parte da partilha não pode ocupar todo o encontro, por isso propomos apenas uma ou duas propostas. A aplicação deste encontro será uma boa entrada na oração da noite e em todo o retiro.
+O encontro de sexta-feira é uma resposta direta à conferência em que falámos sobre parar e refletir sobre como é a nossa busca de sentido. Este encontro de quase uma hora é um pouco mais curto que os outros, mas igualmente necessário para começar o retiro e criar uma cooperação frutífera dentro do grupo. Tentaremos desenvolver o pensamento contido na conferência e olhar não tanto para a nossa busca, mas encontrar a sua causa e refletir sobre o próprio papel do conhecimento na nossa vida. Tentaremos também ver o que são e como são as nossas expectativas. A parte da partilha não pode ocupar todo o encontro, por isso propomos apenas uma ou duas questões. A aplicação deste encontro será uma boa entrada na oração da noite e em todo o retiro.
 
 Este esquema contém muitos elementos que podem ser citados pelo animador como um convite a percorrer um caminho comum. Preparemo-nos para que nós mesmos possamos contar bem as nossas experiências em relação aos elementos individuais do esquema. Isso aplica-se especialmente à parte sobre a deceção consigo mesmo, com Deus, com a fé. Devemos ser credíveis. Confirmemos o conteúdo deste esquema com a nossa história.
 
@@ -19,7 +19,7 @@ Objetivos do encontro:
 Oração e eventuais questões organizacionais
 ===========================================
 
-.. note:: Prestemos atenção ao facto de que talvez nem para todos os participantes esta prática de reuniões em pequenos grupos seja clara, por isso, em caso de necessidade, não esqueçamos de assinalar questões tão básicas como, por exemplo, que não criticamos nem julgamos o que alguém diz, que partilhamos e não respondemos segundo uma chave, ou que o que partilhamos fica entre nós.
+.. note:: Prestemos atenção ao facto de que talvez nem para todos os participantes esta prática de encontros em pequenos grupos seja clara, por isso, em caso de necessidade, não esqueçamos de assinalar questões tão básicas como, por exemplo, que não criticamos nem julgamos o que alguém diz, que partilhamos e não respondemos segundo uma chave, ou que o que partilhamos fica entre nós.
 
 Podemos começar o encontro com **alguma forma de integração** que nos introduza imediatamente no tema. Podemos apresentar-nos assim: "Chamo-me... ocupo-me de... Três coisas que espero são..."
 
@@ -32,13 +32,13 @@ Reflitamos sobre como o desejo de Deus é retratado na nossa vida.
 
 Leiamos:
 
-    | Ó Deus, tu és o meu Deus,
-    | desde a aurora te procuro.
-    | A minha alma tem sede de ti,
-    | o meu corpo anseia por ti,
-    | como terra árida, exausta, sem água.
-    | Eu quero contemplar-te no santuário,
-    | para ver o teu poder e a tua glória.
+    | Senhor, sois o meu Deus:
+    | desde a aurora Vos procuro.
+    | A minha alma tem sede de Vós.
+    | Por Vós suspiro,
+    | como terra árida, sequiosa, sem água.
+    | Quero contemplar-Vos no santuário,
+    | para ver o vosso poder e a vossa glória.
     
     -- Sl 63, 2-3
 
@@ -50,7 +50,7 @@ Leiamos:
 
 "O desejo físico expressa o desejo de algo, mas tão forte que morremos se formos privados disso". As palavras de Santa Teresa de Ávila no "Caminho de Perfeição" permitem-nos compreender por que o desejo e a fome, a primeira e mais importante experiência do ser físico, se tornaram um símbolo universal do desejo e da fome sobretudo espirituais (dizemos por exemplo "fome de conhecimento").
 
-Neste lugar podemos perceber como se unem perfeitamente dois mundos: o físico e o espiritual: de manhã tenho fome e sede, e desde a aurora a minha alma – diz o Salmista – é dilacerada pelo desejo de Deus, fonte da minha vida interior. Por isso sente-se como terra seca, cujas fendas são como gargantas abertas e bocas que suspiram pela água vivificante.
+Neste ponto podemos perceber como se unem perfeitamente dois mundos, o físico e o espiritual: de manhã tenho fome e sede, e desde a aurora a minha alma – diz o Salmista – é dilacerada pelo desejo de Deus, fonte da minha vida interior. Por isso sente-se como terra seca, cujas fendas são como gargantas abertas e bocas que suspiram pela água vivificante.
 
     "A espera sem ação é uma paródia da esperança"
     
@@ -63,11 +63,11 @@ Deve sublinhar-se que o desejo de mudança ou se associa à atividade e à mudan
 Desejo - busca - atividade
 ==========================
 
-A atividade que será o resultado da busca de Deus mais cedo ou mais tarde levar-nos-á ao momento em que ficaremos dececionados com a realidade. A deceção é o efeito que alcançamos quando as nossas expectativas são dolorosamente verificadas.
+A atividade que será o resultado da busca de Deus mais cedo ou mais tarde levar-nos-á ao momento em que ficaremos dececionados com a realidade. A deceção é o efeito que alcançamos quando as nossas expectativas são dolorosamente confrontadas com a realidade.
 
 Vale a pena sublinhar neste momento que a deceção será um elemento obrigatório no caminho para a verdade. No caminho da nossa relação com Deus, acontecer-nos-ão deceções. Tentemos usá-las para conhecer melhor tanto a Deus como a nós mesmos.
 
-No início, olhemos para a própria palavra "deceção" (em polaco "rozczarowanie" vem de "czar" - encanto/magia, por isso significa desencanto). Não é interessante? Significa nada menos que a privação do encanto, da magia.
+No início, olhemos para a própria palavra "desencanto", que usamos como sinónimo de deceção. Não é interessante? Significa, nem mais nem menos, a privação do encanto, da magia.
 
 Leiamos:
 
@@ -87,7 +87,7 @@ As deceções são uma reação normal a uma situação difícil em que nos enco
 
 Vale a pena mencionar aqui que podemos distinguir dois tipos de deceção e provavelmente ambos são um passo necessário para que nos apercebamos onde estamos no nosso caminho para Deus.
 
-A primeira deceção é a situação em que a situação muda, mas de forma completamente diferente do que pensávamos.
+A primeira deceção surge quando a situação muda, mas de forma completamente diferente do que pensávamos.
 
 Leiamos
 
@@ -97,17 +97,17 @@ Leiamos
 
 e opcionalmente:
 
-    Deus viu as suas obras, como se convertiam do seu mau caminho; e Deus arrependeu-se do mal que tinha dito que lhes faria, e não o fez. Mas isso desagradou extremamente a Jonas, e ele ficou irado. E orou ao SENHOR, e disse: Ah! SENHOR! Não foi isso o que eu disse, estando ainda na minha terra? Por isso me preveni, fugindo para Társis, pois sabia que és Deus compassivo e misericordioso, longânimo e grande em benignidade, e que te arrependes do mal. Peço-te, pois, ó SENHOR, tira-me a vida, porque melhor me é morrer do que viver. E disse o SENHOR: É razoável essa tua ira? Então Jonas saiu da cidade, e sentou-se ao oriente dela; e ali fez uma cabana, e sentou-se debaixo dela, à sombra, até ver o que aconteceria à cidade. E fez o SENHOR Deus nascer uma aboboreira, que subiu por cima de Jonas, para que fizesse sombra sobre a sua cabeça, a fim de o livrar do seu enfado; e Jonas se alegrou em extremo com a aboboreira. Mas Deus enviou um bicho, no dia seguinte ao subir da alva, o qual feriu a aboboreira, e esta se secou. E aconteceu que, aparecendo o sol, Deus mandou um vento calmoso oriental, e o sol feriu a cabeça de Jonas; e ele desmaiou, e desejou com toda a sua alma morrer, dizendo: Melhor me é morrer do que viver. Então disse Deus a Jonas: É razoável essa tua ira por causa da aboboreira? Ele disse: É razoável a minha ira até à morte. E disse o SENHOR: Tiveste tu compaixão da aboboreira, na qual não trabalhaste, nem a fizeste crescer, que numa noite nasceu, e numa noite pereceu; E não hei de eu ter compaixão da grande cidade de Nínive, em que estão mais de cento e vinte mil homens...?
+    Deus viu as suas obras e como se tinham convertido do seu mau caminho; e Deus arrependeu-se do mal que resolvera fazer-lhes, e não o fez. Jonas ficou muito desgostoso com isto e irritou-se. Orou ao Senhor, dizendo: «Ah, Senhor! Não era isto mesmo o que eu dizia, quando ainda estava na minha terra? Foi por isso que quis fugir para Társis, pois eu sabia que Tu és um Deus clemente e misericordioso, paciente e cheio de bondade, que Te compadeces da desgraça. Agora, Senhor, peço-Te, tira-me a vida, porque para mim é melhor morrer do que viver.» O Senhor respondeu: «Parece-te bem irritares-te assim?» Jonas saiu da cidade e ficou a oriente dela; fez ali uma cabana e sentou-se à sua sombra, para ver o que aconteceria à cidade. Então o Senhor Deus fez crescer um rícino por cima de Jonas, para lhe dar sombra à cabeça e o livrar do seu desgosto. Jonas ficou muito contente com o rícino. Mas, ao romper da aurora do dia seguinte, Deus mandou um bicho, que roeu o rícino, e este secou. Ao nascer do sol, Deus mandou um vento quente do oriente; o sol bateu na cabeça de Jonas, que desfaleceu. Desejou então morrer e disse: «Para mim é melhor morrer do que viver.» Deus disse a Jonas: «Parece-te bem irritares-te assim por causa do rícino?» Ele respondeu: «Tenho razão para me irritar até à morte.» O Senhor disse: «Tu tens pena do rícino, que não te custou trabalho nem o fizeste crescer, que numa noite nasceu e numa noite morreu. E Eu não havia de ter pena de Nínive, a grande cidade, onde há mais de cento e vinte mil pessoas que não sabem distinguir a mão direita da esquerda, e também muitos animais?»
     
     -- Jon 3,10 e 4,1-11
 
 João Batista também estava profundamente perturbado e dececionado com o comportamento de Jesus. A forma como Jesus cumpria a missão do Messias estava longe do que João ensinava quando batizava nas águas do Jordão. Na prisão vive uma prova de fé peculiar, que o purifica completamente e o aproxima ainda mais do coração de Deus. Lembremo-nos também que João Batista está dececionado simultaneamente com o Messias e com o seu primo.
 
-Jonas, por sua vez, ofende-se com Deus porque Ele cumpriu o que tinha anunciado. Às vezes acontece que no fundo da nossa alma temos a esperança de que Deus faça algo à nossa maneira, e não à sua.
+Jonas, por sua vez, zanga-se com Deus porque Ele não executou o castigo anunciado, mas teve compaixão de Nínive. Às vezes acontece que no fundo da nossa alma temos a esperança de que Deus faça algo à nossa maneira, e não à sua.
 
 * Com que frequência a deceção por causa de uma coisa me oculta todos os outros dons de Deus?
 
-O segundo tipo de deceção será a deceção consigo mesmo - o que fazemos é insuficiente. Será uma lição para nós pedir ao Espírito Santo ajuda em tudo o que fazemos no nosso caminho de fé.
+O segundo tipo de deceção será a deceção consigo mesmo - o que fazemos é insuficiente. Será para nós uma lição para pedirmos ao Espírito Santo ajuda em tudo o que fazemos no nosso caminho de fé.
 
 Leiamos um poema do Pe. Jan Twardowski (tradução livre):
 
@@ -130,7 +130,7 @@ Leiamos um poema do Pe. Jan Twardowski (tradução livre):
 Humildade na busca e aplicação
 ==============================
 
-Este ponto tem como objetivo fazer-nos conscientes do papel da humildade na nossa busca de Deus e permitir-nos entrar bem nos seguintes elementos do retiro. A aplicação deste encontro também se baseará na questão da humildade. Não omitamos esta dependência - a humildade é um bom ponto para a discussão.
+Este ponto tem como objetivo fazer-nos conscientes do papel da humildade na nossa busca de Deus e permitir-nos entrar bem nos seguintes elementos do retiro. A aplicação deste encontro também se baseará na questão da humildade. Não descuremos esta ligação - a humildade é um bom ponto para a discussão.
 
 * O que é a humildade?
 
@@ -138,31 +138,31 @@ Este ponto tem como objetivo fazer-nos conscientes do papel da humildade na noss
 
 Leiamos:
 
-    | Senhor, o meu coração não se elevou,
-    | nem os meus olhos se levantaram;
-    | não me exercito em grandes assuntos,
-    | nem em coisas muito elevadas para mim.
-    | Pelo contrário, fiz calar e sossegar a minha alma;
-    | como a criança desmamada se aquieta nos braços de sua mãe,
-    | como essa criança é a minha alma para comigo.
+    | Senhor, o meu coração não é orgulhoso,
+    | nem os meus olhos são altivos.
+    | Não ando à procura de grandezas,
+    | nem de coisas superiores às minhas forças.
+    | Antes, mantenho a minha alma em paz e sossego,
+    | como criança ao colo de sua mãe;
+    | como uma criança está a minha alma dentro de mim.
     
     -- Sl 131,1-2
 
 A humildade é a aceitação da verdade sobre si mesmo. Será um esforço sincero para se conhecer a si mesmo e concordar com o que se conhece sobre si mesmo. A humildade pode levar-nos a uma afirmação muito simples: como ser humano tenho capacidades limitadas, não posso fazer tudo. Isso aplica-se tanto a assuntos quotidianos, por exemplo, talentos artísticos, como sobrenaturais.
 
-A humildade é um assunto difícil: alguns dizem que a humildade é uma virtude que desaparece no momento em que te apercebes dela. É um pensamento muito sóbrio.
+A humildade é um assunto difícil: alguns dizem que a humildade é uma virtude que desaparece no momento em que te apercebes dela. É um pensamento que nos faz pôr os pés na terra.
 
-Nos assuntos de Deus, o homem humilde deve reconhecer que todo o bem provém apenas de Deus, e olhando para os seus dons e talentos inatos sabe que os recebeu de Deus, por isso, embora fosse muito talentoso, não se sentirá melhor nem humilhará os menos capazes, e não tendo alguns dons naturais especiais não desesperará nem invejará os outros, pois sabe que se Deus não lhos concedeu, é que evidentemente não precisa deles.
+Nos assuntos de Deus, o homem humilde deve reconhecer que todo o bem provém apenas de Deus, e olhando para os seus dons e talentos inatos sabe que os recebeu de Deus, por isso, por mais talentoso que seja, não se sentirá melhor nem humilhará os menos capazes, e, não tendo dons naturais especiais, não desesperará nem invejará os outros, pois sabe que se Deus não lhos concedeu, é que evidentemente não precisa deles.
 
-A aplicação do encontro é bastante simples, e ao mesmo tempo significativa no que diz respeito ao nosso caminho para a santidade. A primeira coisa a que devemos prestar atenção é se estamos prontos para a verdade. Jonas é um bom exemplo para nós de que mesmo quando Deus cumprir o que disse, continuaremos insatisfeitos, porque as nossas expectativas não serão satisfeitas.
+A aplicação do encontro é bastante simples, e ao mesmo tempo significativa no que diz respeito ao nosso caminho para a santidade. A primeira coisa a que devemos prestar atenção é se estamos prontos para a verdade. Jonas é um bom exemplo para nós de que mesmo quando Deus mostrar misericórdia, podemos ficar insatisfeitos, porque as nossas expectativas não serão satisfeitas.
 
-Reflitamos sobre estes aspetos da nossa vida que requerem conhecimento e busca. Busquemos essas esferas da nossa vida que temos medo de conhecer, porque nos aterra o que podemos descobrir e que nos dececionaremos. Pensemos nisto à noite e anotemos as nossas reflexões. Confiemo-las a Deus durante a oração da manhã de sábado.
+Reflitamos sobre os aspetos da nossa vida que precisam de ser conhecidos e procurados. Procuremos as áreas da nossa vida que temos medo de conhecer, porque nos assusta o que podemos descobrir e a deceção que daí pode vir. Pensemos nisto à noite e anotemos as nossas reflexões. Confiemo-las a Deus durante a oração da manhã de sábado.
 
 Oração final
 ============
 
 Leiamos:
 
-    Porque assim diz o SENHOR: Certamente que passados setenta anos em Babilónia, eu vos visitarei, e cumprirei sobre vós a minha boa palavra, tornando a trazer-vos a este lugar. Porque eu bem sei os pensamentos que tenho a vosso respeito, diz o SENHOR; pensamentos de paz, e não de mal, para vos dar o fim que esperais. Então me invocareis, e ireis, e orareis a mim, e eu vos ouvirei. E buscar-me-eis, e me achareis, quando me buscardes com todo o vosso coração.
+    Eis o que diz o Senhor: Quando se completarem setenta anos para a Babilónia, Eu vos visitarei e cumprirei em vosso favor a minha promessa, fazendo-vos voltar a este lugar. Porque Eu conheço bem os desígnios que tenho a vosso respeito - oráculo do Senhor -, desígnios de paz e não de desgraça, para vos dar o futuro que esperais. Invocar-Me-eis e vireis rezar-Me, e Eu vos atenderei. Procurar-Me-eis e haveis de encontrar-Me, porque Me procurareis de todo o coração.
     
     -- Jr 29,10-13

@@ -6,60 +6,60 @@ Encontro 1. - Meu hoje, grande hoje
 Objetivo
 ========
 
-Reflexão que introduz o tema e a atmosfera do retiro. Tentemos responder às perguntas: Somos capazes de **olhar** nossa vida "com nossos próprios olhos", de maneira pessoal? Como se parece minha vida "aqui e agora", neste momento? Como percebo as mudanças que ocorrem em minha vida?
+Reflexão que introduz o tema e a atmosfera do retiro. Tentemos responder às perguntas: Somos capazes de **olhar** para a nossa vida "com os nossos próprios olhos", de maneira pessoal? Como é a minha vida "aqui e agora", neste momento? Como vejo as mudanças que ocorrem na minha vida?
 
 Oração
 ======
 
-Invocação ao Espírito Santo. Oração de súplica para abrir-nos à sua ação, abrir meus olhos, pensamentos e coração, sabedoria de julgamento.
+Invocação ao Espírito Santo. Oração de súplica para nos abrirmos à sua ação, para que abra os meus olhos, pensamentos e coração, e pela sabedoria no discernimento.
 
 Introdução
 ==========
 
-   "[...] precisamos de fé na força dos encantos que podem nos encontrar, se apenas estivermos dispostos a nos submeter a eles. Nos momentos mais pequenos, em lugares bem conhecidos, entre aqueles que estão conosco há anos..., está escondido o fenômeno da vida, seu sabor. E tudo realmente se decide não nos gabinetes dos políticos, mas durante a escolha de um livro, um filme no cinema ou um programa de televisão. Tudo se decide no momento em que decidimos fazer uma visita ao teatro ou à filarmônica, quando planejamos um passeio, férias ou uma noite com amigos. Estas são as coisas mais simples, mais pequenas e mais cotidianas, mas é precisamente destes momentos e destas coisas mais simples que mais depende. E por isso certamente não vivemos em tempos piores que outros. Ao contrário, vivemos no momento mais maravilhoso de nossa vida, porque é nosso »agora« e nele podemos escolher a beleza, o bem e a verdade
+   "[...] precisamos de fé na força dos encantos que nos podem acontecer, se apenas estivermos dispostos a entregar-nos a eles. Nos mais pequenos momentos, em lugares bem conhecidos, entre aqueles que estão connosco há anos..., está escondido o fenómeno da vida, o seu sabor. E tudo se decide realmente não nos gabinetes dos políticos, mas na escolha de um livro, de um filme no cinema ou de um programa de televisão. Tudo se decide no momento em que decidimos fazer uma visita ao teatro ou à filarmónica, quando planeamos um passeio, as férias ou um serão com amigos. Estas são as coisas mais simples, mais pequenas e mais quotidianas, mas é precisamente destes momentos e destas coisas mais simples que mais depende. E por isso certamente não vivemos em tempos piores do que outros. Pelo contrário, vivemos no momento mais maravilhoso da nossa vida, porque é o nosso »agora« e nele podemos escolher a beleza, o bem e a verdade
 
-   -- Jacek Kurek -- No momento mais maravilhoso de nossa vida. Pensamentos sobre a Silésia.
+   -- Jacek Kurek -- No momento mais maravilhoso da nossa vida. Pensamentos sobre a Silésia.
 
 "Meu hoje"
 ==========
 
-.. note:: possibilidade de reproduzir a canção. Cada participante deve ter sua própria versão do texto
+.. note:: possibilidade de reproduzir a canção. Cada participante deve ter a sua própria versão do texto
 
-Leiamos certo poema:
+Leiamos um poema:
 
-   | Meu amanhã por que sei
+   | O meu amanhã, porque sei
    | tudo sobre ele, embora
    | não tenha acontecido
    | que envie a boa sorte,
    | quando não pode dar o golpe
-   | embora seja complicado
-   | E enquanto isso me protege
-   | tanto do bem quanto do mal
+   | ao menos uma complicação
+   | E entretanto protege-me
+   | tanto do bem como do mal
    | E na oferta tem há anos
-   | uma novidade mudança de data
+   | uma novidade: mudança de data
    | Meu hoje, grande hoje
-   | deve finalmente chegar
-   | Parar de repente na porta
+   | há de finalmente chegar
+   | Parar de repente à porta
    | e fascinar, que sou eu
    | Meu hoje, grande hoje
    | o mais belo de todos os dias
-   | E assim me desperto há anos
-   | para dar-lhe uma nova chance
+   | E assim acordo há anos
+   | para lhe dar uma nova oportunidade
    | Manhãs com café tête-à-tête
    | para dar impulso à vida
    | antes que passe
-   | Enquanto não incomoda a falta
+   | Enquanto ainda me inquieta a falta
    | de mudanças de repertório
    | no cinema da vida
    | Embora raramente haja sorte
-   | melhor que as cartas marcadas
+   | melhor do que as cartas marcadas
    | Embora ontem, amanhã, hoje
    | notório déjà vu
-   | Creio que me encontrará
-   | diferente de todos os dias um dia
+   | Creio que me há de encontrar
+   | um dia diferente de todos os outros
    | Meu hoje, grande hoje
-   | deve finalmente chegar
-   | Parar de repente na porta
+   | há de finalmente chegar
+   | Parar de repente à porta
    | e fascinar, que sou eu
    | Meu hoje, grande hoje
 
@@ -67,53 +67,53 @@ Leiamos certo poema:
 
 Façamo-nos perguntas sobre este poema:
 
-   | Meu amanhã por que sei
+   | O meu amanhã, porque sei
    | tudo sobre ele, embora
    | não tenha acontecido
 
-* Sei o que acontecerá amanhã em minha vida? Quanto isso depende de mim?
+* Sei o que vai acontecer amanhã na minha vida? Quanto é que isso depende de mim?
 
 * Faço planos de vida, planos para os próximos dias, meses?
 
-* O tempo planejado é para mim uma alegria ou um fardo?
+* O tempo planeado é para mim uma alegria ou um fardo?
 
 Leiamos o fragmento:
 
    | que envie a boa sorte,
    | quando não pode dar o golpe
-   | embora seja complicado
+   | ao menos uma complicação
 
-* As complicações dos planos podem ser positivas, de desenvolvimento?
+* As complicações dos planos podem ser positivas, fazer-nos crescer?
 
 Leiamos:
 
-   Entrai pela porta estreita! Porque larga é a porta e espaçoso o caminho que conduz à perdição, e muitos são os que entram por ela. Quão estreita é a porta e quão apertado o caminho que conduz à vida! E poucos são os que a encontram.
+   Entrai pela porta estreita, porque larga é a porta e espaçoso o caminho que conduz à perdição, e muitos são os que seguem por ele. Como é estreita a porta e quão apertado o caminho que conduz à vida, e quão poucos são os que o encontram!
 
    -- Mt 7,13-14
 
-* O que pode ser em minha vida a "porta estreita"?
+* O que pode ser na minha vida a "porta estreita"?
 
 Leiamos o fragmento:
 
-   | E enquanto isso me protege
-   | tanto do bem quanto do mal
+   | E entretanto protege-me
+   | tanto do bem como do mal
    | E na oferta tem há anos
-   | uma novidade mudança de data
+   | uma novidade: mudança de data
 
-* Estou aberto a mudanças de vida?
+* Estou aberto a mudanças na vida?
 
-* Estou muito apegado a "minha vida", à sua estabilidade, à sensação de segurança?
+* Estou muito apegado à "minha vida", à sua estabilidade, à sensação de segurança?
 
 Leiamos o fragmento:
 
    | Meu hoje, grande hoje
-   | deve finalmente chegar
-   | Parar de repente na porta
+   | há de finalmente chegar
+   | Parar de repente à porta
    | e fascinar, que sou eu
    | Meu hoje, grande hoje
    | o mais belo de todos os dias
-   | E assim me desperto há anos
-   | para dar-lhe uma nova chance
+   | E assim acordo há anos
+   | para lhe dar uma nova oportunidade
 
 * O que é este "meu hoje, grande hoje"?
 
@@ -125,7 +125,7 @@ Leiamos o fragmento:
 
 * A ideia do meu futuro desperta em mim medo?
 
-* O que me impede de olhar "agora"?
+* O que me impede de olhar para o "agora"?
 
 Leiamos o fragmento:
 
@@ -139,42 +139,42 @@ Leiamos o fragmento:
 
 * O que espero da vida?
 
-* Sinto que vivo? A monotonia me esmaga?
+* Sinto que vivo? A monotonia esmaga-me?
 
 Leiamos o fragmento:
 
-   | Creio que me encontrará
-   | diferente de todos os dias um dia
+   | Creio que me há de encontrar
+   | um dia diferente de todos os outros
    | Meu hoje, grande hoje
-   | deve finalmente chegar
-   | Parar de repente na porta
+   | há de finalmente chegar
+   | Parar de repente à porta
    | e fascinar, que sou eu
    | Meu hoje, grande hoje
 
 * "Ser eu mesmo" – o que significa para mim?
 
-* Tens experiência de fascinação de que "és tu"?
+* Já tiveste a experiência de te encantares por "seres tu"?
 
 Leiamos:
 
-   Vós sois o sal da terra. Mas se o sal perder o sabor, com que se há de salgar? Para nada mais serve senão para ser lançado fora e ser pisado pelos homens. Vós sois a luz do mundo. Não se pode esconder uma cidade situada sobre um monte. Nem se acende uma lâmpada e se coloca debaixo do alqueire, mas sim no candeeiro, e alumia a todos os que estão na casa. Assim resplandeça vossa luz diante dos homens, para que vejam as vossas boas obras e glorifiquem vosso Pai que está nos céus.
+   Vós sois o sal da terra. Ora, se o sal perder o sabor, com que se há de salgar? Não serve para mais nada, senão para ser lançado fora e ser pisado pelos homens. Vós sois a luz do mundo. Não se pode esconder uma cidade situada sobre um monte; nem se acende a candeia para a colocar debaixo do alqueire, mas sim em cima do candelabro, e assim alumia a todos os que estão em casa. Assim brilhe a vossa luz diante dos homens, para que, vendo as vossas boas obras, glorifiquem o vosso Pai, que está no Céu.
 
    -- Mt 5,13-16
 
-* O que é para mim a "autenticidade vital"?
+* O que é para mim a "autenticidade de vida"?
 
 * Há em mim abertura ao tempo que me é dado, à diferença deste tempo?
 
-* Há em mim abertura a ser encontrado pelo Senhor Deus, a ouvir sua voz?
+* Há em mim abertura a ser encontrado pelo Senhor Deus, a ouvir a sua voz?
 
 Resumo e aplicação
 ==================
 
 Oração comum com o fragmento:
 
-   | Ouvi, ó Senhor, tua mensagem,
-   | vi, ó Senhor, tua obra.
-   | Quando chegar o tempo, que reviva,
-   | quando chegar o tempo, permite-nos conhecê-la.
+   | Senhor, ouvi a Tua mensagem,
+   | vi, Senhor, a Tua obra.
+   | No decurso dos anos, fá-la reviver,
+   | no decurso dos anos, dá-a a conhecer.
 
    -- Hab 3,2ab

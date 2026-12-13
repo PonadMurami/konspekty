@@ -15,9 +15,9 @@ Objetivos do encontro:
 Deus está no meio das pessoas...
 ================================
 
-Na conferência da manhã falámos sobre conhecer e descobrir. Às vezes acontece que temos a intuição de que algo existe, que "há algo aí", embora não possamos nomeá-lo, defini-lo. Alguns de nós têm tais sentimentos nas relações com os outros: "Há algo entre nós. Algo faíscou. Ainda não sei o que será exatamente, mas sinto que é algo importante".
+Na conferência da manhã falámos sobre conhecer e descobrir. Às vezes acontece que temos a intuição de que algo existe, que "há algo aí", embora não possamos nomeá-lo, defini-lo. Alguns de nós têm tais sentimentos nas relações com os outros: "Há algo entre nós. Houve ali uma faísca. Ainda não sei o que será exatamente, mas sinto que é algo importante".
 
-Assim começa uma das histórias mais belas da história da humanidade.
+Assim começa uma das mais belas histórias de toda a humanidade.
 
 Leiamos:
 
@@ -25,7 +25,7 @@ Leiamos:
     
     -- Ex 3,13-14
 
-* Qual é a primeira coisa que os israelitas crentes aprenderam sobre Deus? Por que tão pouco?
+* Qual é a primeira coisa que os israelitas crentes aprenderam sobre Deus? Porquê tão pouco?
 
 * Como te apresentarias a Deus se Ele te perguntasse quem és?
 
@@ -43,7 +43,7 @@ Leiamos
 
 * O que na minha vida fez com que reconhecesse que Deus está entre nós?
 
-Em cada época, lugar e tempo, Deus busca o homem e o caminho para o seu coração. Deus está presente na nossa história, entra no nosso espaço, cultura, desejos. Deus desperta nos corações o desejo de encontrar-se com Ele. Independentemente de falarmos dos tempos de Moisés no século XIII a.C., ou dos tempos de São Paulo no século I d.C. ou dos tempos modernos 2000 anos após a Ressurreição de Jesus - todo o tempo tem lugar a mesma busca do homem para que seja salvo. Deus foi, é e será.
+Em cada época, lugar e tempo, Deus busca o homem e o caminho para o seu coração. Deus está presente na nossa história, entra no nosso espaço, cultura, desejos. Deus desperta nos corações o desejo de encontrar-se com Ele. Independentemente de falarmos dos tempos de Moisés no século XIII a.C., ou dos tempos de São Paulo no século I d.C. ou dos tempos modernos 2000 anos após a Ressurreição de Jesus - acontece sempre a mesma procura do homem, para que seja salvo. Deus foi, é e será.
 
 ...despercebido
 ===============
@@ -56,46 +56,46 @@ Leiamos:
 
 * O que significa "que não conheceis"?
 
-* Por que Jesus não foi reconhecido pelas pessoas do seu tempo?
+* Porque é que Jesus não foi reconhecido pelas pessoas do seu tempo?
 
 * Quem eram os enviados?
 
-Atualmente, os fariseus associam-se principalmente a algo negativo. Como em qualquer comunidade, entre os fariseus não faltavam pessoas hipócritas, falsas. No entanto, vale a pena que reflitamos um momento sobre quem eram os fariseus.
+Atualmente, associamos os fariseus sobretudo a algo negativo. Como em qualquer comunidade, entre os fariseus não faltavam pessoas hipócritas, falsas. No entanto, vale a pena que reflitamos um momento sobre quem eram os fariseus.
 
-.. note:: Este é um momento do encontro que pode "atingir" formas de pensar fortemente enraizadas. Recomendo que como animadores nos confrontemos com isto nós mesmos e leiamos antes de abordar o encontro.
+.. note:: Este é um momento do encontro que pode "atingir" formas de pensar fortemente enraizadas. Recomendo que como animadores nos confrontemos nós mesmos com isto e leiamos sobre o tema antes de prepararmos o encontro.
 
 Leiamos:
 
-    Os fariseus eram **especialistas na compreensão e interpretação da Sagrada Escritura**. Eram basicamente um partido de leigos, ao contrário da aristocracia sacerdotal dos saduceus, no entanto, esforçavam-se por observar as regras de pureza do templo na sua conduta. Os fariseus provinham das camadas mais pobres da sociedade judaica e representavam a religiosidade popular judaica. **Estabeleciam escolas e sinagogas em toda a parte**. Também instruíam os pais de família para que se esforçassem para que os seus **filhos recebessem educação na Lei**. Também a recitação diária do "Shema Israel" e outras partes do serviço divino da sinagoga são mérito dos fariseus. Acreditavam na vinda do Messias. **As esperanças messiânicas – ao contrário das opiniões dos saduceus, a quem eram alheias – eram a parte mais importante do seu ensino**, visível em todas as partes da liturgia da sinagoga. Isso significava a espera do reino de Deus. O movimento fariseu desenvolveu-se a partir do final do século III a.C.
+    Os fariseus eram **especialistas na compreensão e interpretação da Sagrada Escritura**. Eram basicamente um partido de leigos, ao contrário da aristocracia sacerdotal dos saduceus, no entanto, esforçavam-se por observar as regras de pureza do templo na sua conduta. Os fariseus provinham das camadas mais pobres da sociedade judaica e representavam a religiosidade popular judaica. **Estabeleciam escolas e sinagogas em toda a parte**. Também instruíam os pais de família para que se empenhassem em que os seus **filhos recebessem educação na Lei**. Também a recitação diária do "Shema Israel" e outras partes do serviço divino da sinagoga são mérito dos fariseus. Acreditavam na vinda do Messias. **As esperanças messiânicas – ao contrário das opiniões dos saduceus, a quem eram alheias – eram a parte mais importante do seu ensino**, visível em todas as partes da liturgia da sinagoga. Isso significava a espera do reino de Deus. O movimento farisaico desenvolveu-se a partir do século II a.C.
     
-    (baseado em "Flávio Josefo: Antiguidades Judaicas")
+    (baseado em parte em "Flávio Josefo: Antiguidades Judaicas" e em estudos históricos)
 
-Quem estava então melhor preparado intelectual e espiritualmente na terra para reconhecer o Messias senão os fariseus? Durante mais de 200 anos, várias gerações leram as Escrituras para se prepararem para a Sua vinda. Faziam-no com zelo - difundindo o ensino entre as pessoas comuns com convicção e dedicação. Eram especialistas.
+Quem estava então melhor preparado intelectual e espiritualmente na terra para reconhecer o Messias senão os fariseus? Durante cerca de 150 anos, várias gerações leram as Escrituras para se prepararem para a Sua vinda. Faziam-no com zelo - difundindo o ensino entre as pessoas comuns com convicção e dedicação. Eram especialistas.
 
-* Como puderam sentir-se os fariseus ao ouvir de São João o anúncio de que não reconheceram o Messias, que não é que se aproxime, mas que já está entre eles?
+* Como puderam sentir-se os fariseus ao ouvir de São João o anúncio de que não reconheceram o Messias, que não está apenas para chegar, mas já está no meio deles?
 
-* Por que Jesus não é reconhecido pelas pessoas contemporâneas a nós?
+* Porque é que Jesus não é reconhecido pelas pessoas do nosso tempo?
 
 * O que significa para nós hoje o exemplo descrito no Evangelho?
 
-Pode-se fundar um Movimento que dure 200 anos e construir centenas de escolas. Pode-se expressar diariamente em orações a esperança da vinda do Messias. Podem-se observar muitas regras. Pode-se fazer tudo isso e perder Jesus...
+Pode-se fundar um Movimento que dure 150 anos e construir centenas de escolas. Pode-se expressar diariamente em orações a esperança da vinda do Messias. Podem-se observar muitas regras. Pode-se fazer tudo isso e deixar passar Jesus...
 
 Sintonização espiritual
 =======================
 
 No entanto, alguns reconheceram Jesus.
 
-* Por que achas que São João reconheceu Jesus? O que tinha ele?
+* Porque achas que São João reconheceu Jesus? O que tinha ele de especial?
 
 * A que coisas espirituais és sensível?
 
 * Que assuntos espirituais "passam ao teu lado"?
 
-Há pessoas que têm em si mesmas a disposição do coração para aceitar a Sua pessoa e ensino. É chave um certo tipo de sensibilidade e abertura. Às vezes dizemos que "estamos na mesma onda" com alguém, não é? O encontro com Deus requer tal "sintonização espiritual". São João tinha isso em si mesmo: era sensível à voz de Deus.
+Há pessoas que têm em si mesmas a disposição do coração para aceitar a Sua pessoa e ensino. É fundamental um certo tipo de sensibilidade e abertura. Às vezes dizemos que "estamos na mesma onda" com alguém, não é? O encontro com Deus requer tal "sintonização espiritual". São João tinha isso em si mesmo: era sensível à voz de Deus.
 
 Antes do retiro publicámos no nosso perfil vários anúncios do Messias do Antigo Testamento.
 
-.. important:: Por razões de poupança de tempo, proponho que o animador os leia do esquema ou os dê a ler a alguém - a navegação no AT pode levar-nos muito tempo.
+.. important:: Para poupar tempo, proponho que o animador os leia do esquema ou os dê a ler a alguém - a navegação no AT pode levar-nos muito tempo.
 
 Entre outros, estes:
 
@@ -111,11 +111,11 @@ Entre outros, estes:
     
     -- Zc 9,9
 
-    Dias virão - oráculo do SENHOR - em que cumprirei a promessa de felicidade que fiz à casa de Israel e à casa de Judá. Naqueles dias e naquele tempo, farei germinar para David um rebento de justiça, **que exercerá o direito e a justiça na terra**.
+    Dias virão - oráculo do Senhor - em que cumprirei a promessa de felicidade que fiz à casa de Israel e à casa de Judá. Naqueles dias e naquele tempo, farei germinar para David um rebento de justiça, **que exercerá o direito e a justiça na terra**.
     
     -- Jr 33,14-15
 
-    Vou enviar o meu mensageiro, para desimpedir o caminho diante de mim. E, de repente, **entrará no seu santuário o Senhor que buscais** e o anjo da aliança que desejais. Ei-lo que vem - diz o SENHOR do Universo.
+    Vou enviar o meu mensageiro, para desimpedir o caminho diante de mim. E, de repente, **entrará no seu santuário o Senhor que buscais** e o anjo da aliança que desejais. Ei-lo que vem - diz o Senhor do Universo.
     
     -- Ml 3,1
 
@@ -123,14 +123,14 @@ Entre outros, estes:
 
 * Qual destes anúncios se revelou falso?
 
-Todos são verdadeiros! Mas quanto surpreendeu Jesus a todos. Ele veio como Rei e verdadeiramente reinou: da Cruz e lavando os pés aos apóstolos. Os primeiros cristãos tinham em si mesmos a disposição para mudar a sua forma de pensar, para **sintonizar-se** com o que o Messias dizia. Escutando os ensinamentos de Jesus, tentavam entendê-los com um olhar fresco. Estavam prontos para mudar a compreensão do que significa ser rei.
+Todos são verdadeiros! Mas como Jesus surpreendeu toda a gente! Ele veio como Rei e verdadeiramente reinou: da Cruz e lavando os pés aos apóstolos. Os primeiros cristãos tinham em si mesmos a disposição para mudar a sua forma de pensar, para **sintonizar-se** com o que o Messias dizia. Escutando os ensinamentos de Jesus, tentavam entendê-los com um olhar novo. Estavam prontos para mudar a compreensão do que significa ser rei.
 
-* A que Messias esperas? Com qual queres encontrar-te hoje na oração da noite?
+* Que Messias esperas? Com qual queres encontrar-te hoje na oração da noite?
 
 Atenção
 =======
 
-No nosso retiro queremos tentar juntos entrar em tal disposição e abertura a Deus. Queremos **esperar** Jesus tal como quer vir a nós. Vemos no exemplo dos fariseus quão chave é este assunto. Para que isto tenha sucesso, não devemos perder esta consciência. Devemos estar **atentos**.
+No nosso retiro queremos tentar juntos entrar em tal disposição e abertura a Deus. Queremos **esperar** Jesus tal como quer vir a nós. Vemos no exemplo dos fariseus como isto é essencial. Para que isto resulte, não devemos perder esta consciência. Devemos estar **atentos**.
 
 * O que é para ti a atenção? Quando te é fácil estar atento/a?
 
@@ -140,11 +140,11 @@ No nosso retiro queremos tentar juntos entrar em tal disposição e abertura a D
 
 Entramos num espaço difícil da fé onde nomear as coisas depende fortemente da nossa sensibilidade e experiências prévias. O desenvolvimento espiritual é descrito, dependendo da perspetiva, por ambas estas imagens.
 
-Da perspetiva da pessoa, no processo de desenvolvimento muitas vezes sentimo-nos como se passássemos de uma sala para outra descobrindo novos Mistérios, aspetos, conexões. Lemos os livros do Antigo Testamento e de repente revela-se-nos a tipologia de Moisés em relação a Jesus, de Eva em relação a Maria. É como descer a sucessivos círculos de iniciação, e cada passo alarga o nosso coração e causa maior gratidão para com o Plano de Salvação pelo qual o Bom Deus nos guia.
+Da perspetiva da pessoa, no processo de desenvolvimento muitas vezes sentimo-nos como se passássemos de uma sala para outra descobrindo novos Mistérios, aspetos, ligações. Lemos os livros do Antigo Testamento e de repente revela-se-nos a tipologia de Moisés em relação a Jesus, de Eva em relação a Maria. É como descer a sucessivos círculos de iniciação, e cada passo alarga o nosso coração e causa maior gratidão para com o Plano de Salvação pelo qual o Bom Deus nos guia.
 
-Por outro lado, tudo isto acontece com o nosso pleno acesso ao Mistério. Estamos parados imediatamente no centro da catedral e podemos ver e conhecer tudo. Não, não formamos cristãos de tal maneira que antes que venham à Santa Missa, lhes exijamos passar por 50 salas e entender completamente o que acontece nelas. Temos acesso "imediatamente" à "Fonte e cume". Não há "Advento para principiantes" e "Advento para místicos" - há Advento.
+Por outro lado, tudo isto acontece com o nosso pleno acesso ao Mistério. Estamos desde logo no centro da catedral e podemos ver e conhecer tudo. Não, não formamos cristãos de tal maneira que antes que venham à Santa Missa, lhes exijamos passar por 50 salas e entender completamente o que acontece nelas. Temos acesso "imediatamente" à "Fonte e cume". Não há "Advento para principiantes" e "Advento para místicos" - há Advento.
 
-A Missa, o Advento, a Sagrada Escritura não mudam. No entanto, temos a sensação de que "avançamos" - porquê? Algo em nós muda. Muda precisamente a nossa atenção ao Mistério. Entramos nele, navegamos para o fundo.
+A Missa, o Advento, a Sagrada Escritura não mudam. No entanto, temos a sensação de que "avançamos" - porquê? Algo em nós muda. Muda precisamente a nossa atenção ao Mistério. Entramos nele, fazemo-nos ao largo.
 
 * A que elementos na oração és agora especialmente sensível?
 
@@ -155,13 +155,13 @@ Este tema foi captado maravilhosamente por Pieter Bruegel nas suas pinturas. Gos
 
 * O que representa esta pintura?
 
-.. note:: Só depois de olhar de perto se podem perceber cenas do Novo Testamento. Na parte central, logo acima do cavaleiro no cavalo branco, pode-se notar a queda de Cristo sob o peso da cruz. Os seus algozes discutem se levantá-lo ou deixá-lo no chão. A sua indecisão está relacionada com a segunda cena que tem lugar simultaneamente um pouco mais abaixo à esquerda. De um grupo de camponeses que regressam a casa, um homem é tirado. A sua esposa segura o marido não querendo soltá-lo. Um soldado a cavalo abre caminho entre os curiosos e, olhando para trás, insta-o a aproximar-se da cruz e de Jesus caído. O homem que resiste aos algozes é Simão de Cirene. (Wikipedia)
+.. note:: Só depois de olhar de perto se podem perceber cenas do Novo Testamento. Na parte central, logo acima do cavaleiro no cavalo branco, pode-se notar a queda de Cristo sob o peso da cruz. Os seus algozes discutem se o hão de levantar ou deixar no chão. A sua indecisão está relacionada com a segunda cena que tem lugar simultaneamente um pouco mais abaixo à esquerda. De um grupo de camponeses que regressam a casa, é arrancado um homem. A sua esposa segura o marido não querendo soltá-lo. Um soldado a cavalo abre caminho entre os curiosos e, olhando para trás, insta-o a aproximar-se da cruz e de Jesus caído. O homem que resiste aos algozes é Simão de Cirene. (Wikipedia)
 
 Perguntemos:
 
 * O que achas que o artista quer transmitir-nos desta maneira?
 
-Poderíamos ser um dos muitos personagens na pintura que não notam quão importante momento na história está a ter lugar. No entanto, podemos olhar para o próprio funcionamento da pintura: Bruegel criou uma obra que se tornou o que descreve; também poderíamos ser uma das muitas pessoas que passam junto à tela sem lhe prestar demasiada atenção e sem refletir sobre o que representa. A história dos fariseus repete-se como um eco ao longo dos séculos.
+Poderíamos ser uma das muitas personagens da pintura que não reparam no momento tão importante da história que está a acontecer. No entanto, podemos olhar para o próprio funcionamento da pintura: Bruegel criou uma obra que se tornou o que descreve; também poderíamos ser uma das muitas pessoas que passam junto à tela sem lhe prestar demasiada atenção e sem refletir sobre o que representa. A história dos fariseus repete-se como um eco ao longo dos séculos.
 
 * **O que podemos fazer para estar mais atentos?**
 
@@ -169,7 +169,7 @@ Poderíamos ser um dos muitos personagens na pintura que não notam quão import
 
 * Como é a minha busca de Deus? Vejo Deus no meu "hoje" ou espero uma grande vinda no fim dos tempos?
 
-.. note:: A primeira pergunta depende muito do grupo etário. Vale a pena refletir sobre isto um mesmo. É necessário que sejam coisas concretas. A alguns ajuda uma cruz na parede do quarto (peca-se tolamente junto à cruz... talvez não seja uma mestria de motivação, mas funciona para alguns [para os mais velhos: tal barreira de atenção para os noivos muitas vezes constitui-a uma cruz usada sob a roupa - restaura a vigilância em momentos críticos]), e a outros uma notificação configurada no telefone de que é hora de rezar.
+.. note:: A primeira pergunta depende muito do grupo etário. Vale a pena cada um refletir sobre isto. É necessário que sejam coisas concretas. A alguns ajuda uma cruz na parede do quarto (fica mal pecar diante da cruz... talvez não seja a melhor das motivações, mas resulta com alguns [para os mais velhos: para os noivos, essa barreira de atenção é muitas vezes uma pequena cruz usada por baixo da roupa - restaura a vigilância em momentos críticos]), e a outros uma notificação configurada no telefone de que é hora de rezar.
 
 Deus às vezes vem de maneira espetacular. Alguns de nós gostam muito disso: anjos, trombetas, uma estrela no céu. Parece que todo o universo nos grita então "olha! Algo importante está a acontecer". Mas essa não é a única maneira... É provavelmente uma maneira rara.
 
@@ -178,7 +178,7 @@ Conheceu e acreditou
 
 Baseamos todo o retiro num fragmento da 1ª carta de São João:
 
-    E nós conhecemos o amor que Deus tem por nós e acreditamos nele.
+    Nós conhecemos e acreditámos no amor que Deus nos tem.
     
     -- 1 Jo 4,16a
 
@@ -186,33 +186,33 @@ São João dirige as suas cartas e o Evangelho a cristãos que já têm uma fé 
 
 Leiamos alguns fragmentos:
 
-    E nós **conhecemos e cremos** no amor que Deus nos tem.
+    Nós **conhecemos e acreditámos** no amor que Deus nos tem.
     
     -- 1 Jo 4,16a
 
-    Então entrou também o outro discípulo, que chegara primeiro ao sepulcro, e **viu, e creu**.
+    Então entrou também o outro discípulo, que chegara primeiro ao sepulcro. **Viu e acreditou**.
     
     -- Jo 20,8
 
-    O pai **reconheceu** ser aquela a mesma hora em que Jesus lhe dissera: O teu filho vive; **e creu** ele, e toda a sua casa.
+    O pai **reconheceu** que fora àquela hora que Jesus lhe dissera: «O teu filho está vivo.» **E acreditou** ele e toda a sua família
     
     -- Jo 4,53
 
-    Então disse Jesus aos doze: Quereis vós também retirar-vos? Respondeu-lhe, pois, Simão Pedro: Senhor, para quem iremos nós? Tu tens as palavras da vida eterna. E nós **temos crido e conhecido** que tu és o Cristo, o Filho do Deus vivente.
+    Disse então Jesus aos Doze: «Também vós quereis ir embora?» Respondeu-lhe Simão Pedro: «A quem iremos nós, Senhor? Tu tens palavras de vida eterna! Nós **acreditámos e conhecemos** que Tu és o Santo de Deus.»
     
     -- Jo 6,67-69
 
-    Porque lhes dei as palavras que tu me deste; e eles as receberam, e **têm verdadeiramente conhecido** que saí de ti, e **creram** que me enviaste.
+    porque as palavras que Me confiaste Eu lhas dei, e eles receberam-nas e **reconheceram verdadeiramente** que saí de Ti, e **acreditaram** que Tu Me enviaste
     
     -- Jo 17,8
 
-    Mas, se as faço, e não credes em mim, **crede nas obras; para que conheçais e acrediteis** que o Pai está em mim e eu nele.
+    Mas, se as faço, ainda que não acrediteis em Mim, **acreditai nas obras, para que conheçais e saibais** que o Pai está em Mim e Eu no Pai.»
     
     -- Jo 10,38
 
 Olhemos agora para estes 6 fragmentos e vejamos o que têm em comum.
 
-* Por que o conhecimento e a fé estão tão estreitamente relacionados?
+* Porque é que o conhecimento e a fé estão tão estreitamente relacionados?
 
 * O que seria a fé sem o conhecimento?
 
@@ -223,7 +223,7 @@ Olhemos agora para estes 6 fragmentos e vejamos o que têm em comum.
 Espírito Santo
 ==============
 
-Muito conteúdo para uma reunião de uma hora, não é? Tudo isto parece ser demasiado grande e demasiado difícil para o homem. E assim é. Deus sabe disso, por isso vem com ajuda. Há um fragmento que talvez muitos de nós já tenhamos ouvido, mas como se lê de forma diferente neste momento em que estamos agora!
+Muito conteúdo para um encontro de uma hora, não é? Tudo isto parece ser demasiado grande e demasiado difícil para o homem. E assim é. Deus sabe disso, por isso vem em nosso auxílio. Há um fragmento que talvez muitos de nós já tenhamos ouvido, mas como se lê de forma diferente neste momento em que estamos agora!
 
 Leiamos:
 
@@ -237,7 +237,7 @@ Antes de dizermos pela primeira vez na vida "Jesus é o meu Senhor", o Espírito
 
 * Com que frequência começas qualquer oração com uma oração ao Espírito Santo?
 
-A cooperação com a graça é chave para o crescimento espiritual. É uma habilidade como qualquer outra: é preciso treiná-la para que cresça. No início manteremos a atenção, a concentração durante 10 segundos durante a Missa quando pensarmos "em que estás a pensar? É a transubstanciação!". Depois será um minuto, depois dois... E depois?
+A cooperação com a graça é fundamental para o crescimento espiritual. É uma habilidade como qualquer outra: é preciso treiná-la para que cresça. No início manteremos a atenção, a concentração durante 10 segundos na Missa, quando pensarmos: "em que estás a pensar? É a consagração!". Depois será um minuto, depois dois... E depois?
 
 Leiamos:
 
@@ -245,19 +245,19 @@ Leiamos:
     
     -- Gl 2,20
 
-É uma perspetiva real. Testemunham disso não só os santos, mas muitos cristãos crentes. Então sentes-te como em casa. Sentes que **conheceste** a fé como a tua casa e **acreditaste**.
+É uma perspetiva real. Disso dão testemunho não só os santos, mas muitos cristãos crentes. Então sentes-te como em casa. Sentes que **conheceste** a fé como a tua casa e **acreditaste**.
 
 Aplicação
 =========
 
 Tentaremos sair deste encontro com a resolução de dar um passo em frente. Não tem de ser uma grande coisa. O mais valioso são as coisas que decidimos nós mesmos no coração. Para inspiração damos algumas possibilidades:
 
-- Antes de cada leitura na oração da noite de hoje, suspirar no coração pela bênção para o leitor, para que faça bem o seu serviço (treino de atenção)
-- Um momento antes da oração da noite estar na sala e fazer-se perguntas:
+- Antes de cada leitura na oração da noite de hoje, pedir no coração uma bênção para o leitor, para que faça bem o seu serviço (treino de atenção)
+- Um momento antes da oração da noite estar na sala e fazer a si mesmo as perguntas:
     - Para que rezamos juntos?
     - O que vai acontecer aqui?
 - Durante a oração:
     - De que maneira esta oração é contínua? Esta oração termina?
-    - Para ambiciosos: Fazer-se estas perguntas antes de cada Eucaristia, até ao Natal.
+    - Para os mais ambiciosos: fazer a si mesmo estas perguntas antes de cada Eucaristia, até ao Natal.
 
-No entanto, queremos pedir duas coisas diretamente: por favor escreve a tua resolução no caderno, fala sobre ela com uma pessoa (do retiro ou de fora) antes de terminar o domingo.
+No entanto, queremos pedir duas coisas diretamente: por favor, escreve a tua resolução no caderno e fala sobre ela com uma pessoa (do retiro ou de fora) até ao fim de domingo.

@@ -1,20 +1,20 @@
 Espiritualidade humana
 #######################
 
-Tempo de criação dos esquemas:
+Data de criação dos esquemas:
     Primavera de 2006
-Local dos primeiros retiros:
+Local do primeiro retiro:
     Babice, diocese de Gliwice
 Local de criação dos esquemas:
     Arquidiocese de Katowice
 Grupo-alvo:
-    Oásis paroquial, da pré-oásis à formação antes do III estágio
-Descrição dos retiros:
-    Retiros paroquiais organizados pela diaconia local com o objetivo de integração e aumento da consciência de responsabilidade pela própria comunidade. Realizados durante a Quaresma, o que justifica o tema. O objetivo da diaconia era conduzir os participantes ao Sacramento da Penitência e Reconciliação.
+    Oásis paroquial, da pré-oásis à formação antes do III grau
+Descrição do retiro:
+    Retiro paroquial organizado pela diaconia local, com o objetivo de integrar os participantes e aumentar a consciência da responsabilidade pela própria comunidade. Realiza-se durante a Quaresma, o que justifica o tema. O objetivo da diaconia era conduzir os participantes ao sacramento da Penitência e da Reconciliação.
 
 .. only:: html
 
-    .. rubric:: Índice dos esquemas de encontros em grupos
+    .. rubric:: Lista de esquemas dos encontros em grupo
 
 .. toctree::
    condicao-espiritual-do-homem.rst

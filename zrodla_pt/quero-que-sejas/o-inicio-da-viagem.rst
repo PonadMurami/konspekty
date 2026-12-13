@@ -6,109 +6,109 @@ Encontro 1 - O início da viagem
 Objetivo do encontro e introdução para o animador
 =================================================
 
-O encontro de sexta-feira é uma introdução ao retiro, o primeiro momento de encontro do animador com o seu grupo e o início de uma jornada conjunta. Cada um de nós está em um lugar diferente em sua vida, cada um já percorreu um caminho diferente, mas juntos queremos correr o risco de partir para o desconhecido.
+O encontro de sexta-feira é uma introdução ao retiro, o primeiro momento de encontro do animador com o seu grupo e o início de uma caminhada conjunta. Cada um de nós está num lugar diferente da sua vida, cada um já percorreu um caminho diferente, mas juntos queremos correr o risco de partir para o desconhecido.
 
-O mais importante neste retiro é "ser para". Queremos criar um espaço de confiança mútua e segurança, onde todos os que vêm ao retiro, sejam participantes, animadores ou padres, ouçam claramente "quero que sejas".
+O mais importante neste retiro é "ser para". Queremos criar um espaço de confiança mútua e de segurança, onde todos os que vêm ao retiro, sejam participantes, animadores ou padres, ouçam claramente "quero que sejas".
 
-Cuide do seu grupo, seja para eles pai, mãe e guia neste retiro. Passe tempo com eles, interesse-se por suas vidas, dê-lhes a sensação de que não é por acaso que se encontram neste lugar, neste momento e exatamente neste grupo. Durante este fim de semana, você é especialmente responsável por eles e por sua boa vivência deste tempo. Dê-lhes seu tempo, atenção, ouça o que têm a dizer. Em qualquer momento do encontro, você pode dar um testemunho sobre o tema abordado. Talvez lhe pareça que eles não estão vivendo o retiro, que esse tempo não lhes traz nada, que os conteúdos são muito fáceis, muito difíceis ou totalmente inadequados às suas experiências de vida. Não importa. Aproveitem este tempo juntos da melhor maneira possível. Semeie a semente, e talvez outra pessoa colha os frutos. Deixe-se guiar pelo poder do Espírito Santo e permita que Ele aja através de você. Boa sorte!
+Cuida do teu grupo, sê para eles pai, mãe e guia neste retiro. Passa tempo com eles, interessa-te pelas suas vidas, dá-lhes a sensação de que não é por acaso que se encontram neste lugar, neste momento e precisamente neste grupo. Durante este fim de semana, és especialmente responsável por eles e por viverem bem este tempo. Dá-lhes o teu tempo e a tua atenção, ouve o que têm a dizer. Em qualquer momento do encontro, podes dar um testemunho sobre o tema abordado. Talvez te pareça que eles não estão a viver o retiro, que este tempo não lhes traz nada, que os conteúdos são demasiado fáceis, demasiado difíceis ou totalmente desadequados às suas experiências de vida. Não importa. Aproveitai este tempo juntos da melhor maneira possível. Lança a semente, e talvez outra pessoa colha os frutos. Deixa-te guiar pelo poder do Espírito Santo e permite que Ele aja através de ti. Boa sorte!
 
 Oração e apresentação do grupo
 ==============================
 
-O objetivo deste ponto é conhecer-se e criar uma "pequena comunidade". O retiro é muito curto para uma longa integração, por isso é preciso aproveitar cada momento. Pode-se enfatizar que no grupo pode-se sentir à vontade, que o conteúdo da partilha não sai para fora.
+O objetivo deste ponto é conhecerem-se e criar uma "pequena comunidade". O retiro é demasiado curto para uma longa integração, por isso é preciso aproveitar cada momento. Pode-se sublinhar que no grupo todos se podem sentir à vontade e que o conteúdo da partilha não sai do grupo.
 
-* Oração ao Espírito Santo por uma vivência frutífera do retiro (forma livre – adaptada ao grupo);
+* Oração ao Espírito Santo por uma vivência frutuosa do retiro (forma livre – adaptada ao grupo);
 
 * Algumas palavras sobre si mesmo (nome, de onde vem, o que faz na vida, paixões, etc.);
 
-* Conhecer-se mutuamente referindo-se ao tema da viagem:
+* Conhecerem-se mutuamente a partir do tema da viagem:
 
     * gosto de viajar? onde já estive?
 
     * sou mais viajante ou caseiro?
 
-    * arrisco mais, vou no impulso ou preciso ter tudo planejado e calculado?
+    * arrisco mais, vou por impulso ou preciso de ter tudo planeado e calculado?
 
     * prefiro ter o tempo preenchido com visitas ou ficar deitado na praia?
 
-    * como isso se traduz na minha vida? - fico no quentinho ou arrisco e vou em frente?
+    * como é que isto se traduz na minha vida? - fico no quentinho ou arrisco e vou em frente?
 
     * é importante para mim a viagem em si ou o seu destino?
 
-A viagem tem valor em si mesma, nem sempre o destino da viagem é o mais importante (caminhadas nas montanhas, viagens de carona, caiaque, etc.).
+A viagem tem valor em si mesma, nem sempre o destino da viagem é o mais importante (caminhadas na montanha, viagens à boleia, canoagem, etc.).
 
-Cada um de nós é diferente, tem experiências, sonhos e interesses diferentes, mas o que nos une é que todos estamos constantemente em viagem. Vamos para a escola, para a faculdade, para o trabalho, para a família, de carro, de ônibus, de trem. Uns gostam mais de viajar, outros menos. Uns adoram voar de avião, outros têm medo. Queremos viver o tempo do retiro baseando-nos na descrição da vida de um dos viajantes do Antigo Testamento.
+Cada um de nós é diferente, tem experiências, sonhos e interesses diferentes, mas o que nos une é que todos estamos constantemente em viagem. Vamos para a escola, para a faculdade, para o trabalho, para a família, de carro, de autocarro, de comboio. Uns gostam mais de viajar, outros menos. Uns adoram andar de avião, outros têm medo. Queremos viver o tempo do retiro tomando como base a descrição da vida de um dos viajantes do Antigo Testamento.
 
-Introdução ao Livro do Gênesis
+Introdução ao Livro do Génesis
 ==============================
 
-.. warning:: se houver necessidade no grupo, pode-se fazer aqui uma breve introdução ao caráter do Livro do Gênesis (não se deve entender tudo literalmente, a Sagrada Escritura é um livro de fé, não um manual de história ou biologia).
+.. warning:: se houver necessidade no grupo, pode-se fazer aqui uma breve introdução ao carácter do Livro do Génesis (não se deve entender tudo literalmente, a Sagrada Escritura é um livro de fé, não um manual de história ou de biologia).
 
-Certamente cada um de nós já ouviu falar de Abraão. Sua história está descrita no Livro do Gênesis, nos capítulos de 12 a 25.
+Certamente cada um de nós já ouviu falar de Abraão. A sua história está descrita no Livro do Génesis, nos capítulos 12 a 25.
 
 **Brainstorming: o que sabemos sobre Abraão?**
 
-.. note:: Os participantes dizem o que sabem, o animador complementa. ATENÇÃO! Falamos de alguns eventos mais importantes, não de todos e absolutamente não de sua interpretação, para não dar *spoiler* de todo o retiro :)
+.. note:: Os participantes dizem o que sabem, o animador completa; pode-se usar a história descrita no material do encontro de preparação – anexo. ATENÇÃO! Falamos de alguns acontecimentos mais importantes, não de todos e de modo nenhum da sua interpretação, para não fazer *spoiler* de todo o retiro :)
 
-Abrão parte em uma viagem para o desconhecido – tinha uma vida organizada, casa, esposa, riqueza, reputação, mas tinha em si o desejo de algo mais.
+Abrão parte numa viagem para o desconhecido – tinha uma vida organizada, casa, mulher, riqueza, reputação, mas tinha em si o desejo de algo mais.
 
-Vamos ler um trecho pouco antes do início da nossa história:
+Vamos ler um trecho de pouco antes do início da nossa história:
 
-    Terá tomou o seu filho Abrão, o seu neto Ló, filho de Harã, e a sua nora Sarai, mulher do seu filho Abrão, e juntos partiram de Ur dos caldeus para a terra de Canaã. Mas, chegando a Harã, estabeleceram-se ali. Terá viveu duzentos e cinco anos e morreu em Harã.
+    Tera tomou Abrão, seu filho, Lot, filho de Haran, seu neto, e Sarai, sua nora, mulher de Abrão, seu filho, e saiu com eles de Ur dos caldeus, para ir para a terra de Canaã. Chegaram a Haran e estabeleceram-se ali. Tera viveu duzentos e cinco anos e morreu em Haran.
 
     -- Gn 11,31-32
 
-Canaã é a "Terra Prometida" bíblica. O pai de Abrão também queria chegar lá, mas não conseguiu, porque ao chegar a Harã decidiu que ali estava "bom o suficiente". Ele se contentou com um meio-termo, mas em Abrão permaneceu o desejo de chegar ao destino original da viagem, sonhou com isso ainda muito tempo depois. A vocação de Deus não surge do nada, baseia-se sempre em algum desejo que já está em nós há muito tempo, mas talvez nem sempre percebamos isso.
+Canaã é a "Terra Prometida" bíblica. O pai de Abrão também queria chegar lá, mas não conseguiu, porque ao chegar a Haran decidiu que ali estava "suficientemente bem". Contentou-se com um meio-termo, mas em Abrão permaneceu o desejo de chegar ao destino original da viagem, sonhou com isso ainda muito tempo depois. O chamamento de Deus não surge do nada, baseia-se sempre em algum desejo que já está em nós há muito tempo, mas talvez nem sempre o percebamos.
 
-Embora Abrão tenha vivido há cerca de 3800 anos, ele nos é mais próximo do que parece. Caminhamos sobre a mesma terra, temos sobre a cabeça as mesmas estrelas e no coração os mesmos sonhos, medos e esperanças.
+Embora Abrão tenha vivido há cerca de 3800 anos, está-nos mais próximo do que parece. Caminhamos sobre a mesma terra, temos sobre a cabeça as mesmas estrelas e no coração os mesmos sonhos, medos e esperanças.
 
 A fé é uma aventura
 ===================
 
 Vamos ler:
 
-    O Senhor disse a Abrão: «Deixa a tua terra, a tua família e a casa do teu pai, e vai para a terra que Eu te indicar. Farei de ti uma grande nação; abençoar-te-ei e engrandecerei o teu nome. Sê uma bênção! Abençoarei quem te abençoar, e amaldiçoarei quem te amaldiçoar. Por ti serão abençoadas todas as famílias da terra». Abrão partiu, como o Senhor lhe ordenara, e Ló foi com ele. Abrão tinha setenta e cinco anos quando saiu de Harã. Abrão levou consigo a sua mulher Sarai, o seu sobrinho Ló, todos os bens que tinham adquirido e os escravos que tinham comprado em Harã. Partiram em direção à terra de Canaã e lá chegaram. Abrão atravessou o país até ao lugar de Siquém, até ao Carvalho de Moré.
+    O Senhor disse a Abrão: «Deixa a tua terra, a tua família e a casa de teu pai, e vai para a terra que Eu te indicar. Farei de ti um grande povo, abençoar-te-ei, engrandecerei o teu nome e serás uma fonte de bênçãos. Abençoarei aqueles que te abençoarem, e amaldiçoarei aqueles que te amaldiçoarem. E todas as famílias da Terra serão em ti abençoadas». Abrão partiu, como o Senhor lhe dissera, e Lot foi com ele. Abrão tinha setenta e cinco anos quando saiu de Haran. Tomou consigo Sarai, sua mulher, Lot, filho de seu irmão, todos os bens que possuíam e os escravos que tinham adquirido em Haran, e partiram para a terra de Canaã, onde chegaram. Abrão atravessou a região até ao lugar de Siquém, até ao carvalho de Moré.
 
     -- Gn 12,1-6a
 
 Vamos perguntar:
 
-* Em que situação de vida se encontra Abrão no momento em que Deus fala com ele?
+* Em que situação de vida se encontra Abrão no momento em que Deus lhe fala?
 
-* Imaginem o que se passava no coração de Abrão, o que sentia, o que pensava, quais eram as suas esperanças, dúvidas, medos?
+* Imaginai o que se passava no coração de Abrão, o que sentia, o que pensava, quais eram as suas esperanças, dúvidas, medos?
 
-* O que poderia ganhar, o que perder?
+* O que podia ganhar, o que podia perder?
 
-Imaginemos Abrão antes do início da nossa história. Tem 75 anos, uma vida organizada, esposa, mora entre a família, é rico. Por outro lado, nunca lhe foi dado ver Canaã, a terra prometida, aonde o seu pai queria chegar. Também não tem descendente, com o qual sempre sonhou, sua vida é incompleta.
+Imaginemos Abrão antes do início da nossa história. Tem 75 anos, uma vida organizada, mulher, vive no meio da família, é rico. Por outro lado, nunca lhe foi dado ver Canaã, a terra prometida, aonde o seu pai queria chegar. Também não tem o descendente com que sempre sonhou; a sua vida é incompleta.
 
-Ao contrário do que parece, Deus não exige o impossível. Abrão estava acostumado a viajar, seu povo estava frequentemente a caminho, ele mesmo já havia viajado de Ur dos caldeus para Harã com seu pai. Além disso, Deus não manda deixar sua família, nem seus bens, apenas permite que leve tudo consigo. Não quer tirar nada dele, não manda renunciar a quem ele é, as mudanças são graduais, o importante é o momento de partir.
+Ao contrário do que parece, Deus não exige o impossível. Abrão estava habituado a viajar, o seu povo andava frequentemente de um lado para o outro, ele próprio já tinha viajado de Ur dos caldeus para Haran com o seu pai. Além disso, Deus não manda deixar a família, nem os bens, permite-lhe levar tudo consigo. Não lhe quer tirar nada, não manda renunciar a quem ele é, as mudanças são graduais, o importante é o momento de partir.
 
-Deus baseia-se em nossos sonhos. Abrão sonhava com um filho e com a terra prometida. Como sabemos, ambas as coisas se realizariam em sua vida, mas não imediatamente. Deus sai com uma proposta e espera pelo nosso movimento. Nós devemos decidir se queremos responder a Ele e partir para o caminho para o qual nos convida.
+Deus parte dos nossos sonhos. Abrão sonhava com um filho e com a terra prometida. Como sabemos, ambas as coisas se haviam de realizar na sua vida, mas não imediatamente. Deus vem com uma proposta e espera o nosso movimento. Nós é que devemos decidir se Lhe queremos responder e partir pelo caminho para o qual nos convida.
 
-Para viver uma aventura, é preciso primeiro se mexer, correr o risco, tomar a decisão de sair de casa, da "zona de conforto".
+Para viver uma aventura, é preciso primeiro mexer-se, correr o risco, tomar a decisão de sair de casa, da "zona de conforto".
 
 A fé é uma decisão
 ==================
 
-Tomamos muitas decisões na vida com diferentes consequências. De algumas ficamos mais satisfeitos, de outras menos, mas elas nos movem para frente em nossa jornada.
+Tomamos muitas decisões na vida, com diferentes consequências. Com algumas ficamos mais satisfeitos, com outras menos, mas fazem-nos avançar no nosso caminho.
 
-* Que decisões tive que tomar recentemente? O que mudou como resultado delas? Foi uma escolha fácil ou difícil?
+* Que decisões tive de tomar recentemente? O que mudou em consequência delas? Foi uma escolha fácil ou difícil?
 
-* Que decisões tenho para tomar num futuro próximo? O que está ligado a elas? Que esperanças e medos tenho relacionados a elas?
+* Que decisões tenho de tomar num futuro próximo? O que está ligado a elas? Que esperanças e medos tenho em relação a elas?
 
-Abraão tomou a decisão de partir para Canaã, mas descobriu que em sua terra prometida sonhada reina a fome, que não é tão bonito lá, e foi forçado a continuar a jornada:
+Abraão tomou a decisão de partir para Canaã, mas descobriu que na terra prometida dos seus sonhos reinava a fome, que lá nada era tão bonito, e foi obrigado a continuar a viagem:
 
-    Abrão ia acampando de lugar em lugar, em direção ao Negueb. Houve fome naquela terra. Abrão desceu ao Egito para aí ficar algum tempo, pois a fome assolava a terra.
+    Depois, Abrão foi acampando de lugar em lugar, em direção ao Négueb. Houve fome naquela terra, e Abrão desceu ao Egito, para aí residir algum tempo, porque a fome assolava a terra.
 
     -- Gn 12,9-10
 
-Saindo para o caminho, tomando decisões, corremos o risco de que algo dê errado. Nossas expectativas podem não se cumprir, provavelmente imaginávamos essa jornada de outra forma, a mochila seria mais leve, o caminho não tão pedregoso, e em nossa terra prometida haveria abundância, e não fome.
+Ao pormo-nos a caminho, ao tomar decisões, corremos o risco de que algo corra mal. As nossas expectativas podem não se cumprir; provavelmente imaginávamos esta viagem de outra forma: a mochila seria mais leve, o caminho não tão pedregoso, e na nossa terra prometida haveria abundância, e não fome.
 
 Resumo e aplicação
 ==================
 
-Cada um de nós já deu o primeiro passo vindo a este retiro. Isso significa que há em nós um desejo de aventura, vontade de alguma mudança, de correr risco. Não é fácil sair de sua vida e vir a um lugar cheio de estranhos para dedicar dois dias a Deus.
+Cada um de nós já deu o primeiro passo ao vir a este retiro. Isso significa que há em nós um desejo de aventura, vontade de alguma mudança, de correr riscos. Não é fácil sair da própria vida e vir para um lugar cheio de desconhecidos para dedicar dois dias a Deus.
 
-O próximo ponto no plano é a oração da noite, na qual queremos refletir sobre a jornada de nossa vida. Sobre o que já ficou para trás, o que já passamos e pelo que podemos agradecer a Deus, mas também sobre o que ainda nos espera, para onde Deus nos envia e como podemos responder ao seu chamado.
+O próximo ponto do programa é a oração da noite, na qual queremos refletir sobre o caminho da nossa vida. Sobre o que já ficou para trás, o que já vivemos e pelo que podemos agradecer a Deus, mas também sobre o que ainda nos espera, para onde Deus nos envia e como podemos responder ao seu chamamento.
 
-**Aplicação**: Vou refletir hoje se Deus quer que eu parta para algum lugar agora, tome alguma decisão importante? Com o que venho a este retiro? O que me detém em meu Harã? Oferecerei isso hoje a Deus na oração da noite, pedirei a Ele um bom discernimento e rezarei pelo meu pequeno grupo.
+**Aplicação**: Vou refletir hoje: será que Deus quer que eu parta agora para algum lado, que tome alguma decisão importante? Com o que venho a este retiro? O que me retém no meu Haran? Vou oferecer isso hoje a Deus na oração da noite, vou pedir-Lhe um bom discernimento e vou rezar pelo meu pequeno grupo.

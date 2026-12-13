@@ -6,7 +6,7 @@ Encontro 4. - Pai Meu - Pai Nosso
 Introdução para o animador e objetivos
 ======================================
 
-Já conheces o teu grupo. Pensa se ele está pronto para que o verdadeiro final deste encontro de grupo seja, de fato, uma oração comum de intercessão. Se não estiver, adapta o último ponto para uma oração de intercessão conduzida por ti (nesse caso poderás reservar-lhe menos tempo).
+Já conheces o teu grupo. Pensa se ele está pronto para que o verdadeiro final deste encontro de grupo seja, de facto, uma oração comum de intercessão. Se não estiver, adapta o último ponto para uma oração de intercessão conduzida por ti (nesse caso poderás reservar-lhe menos tempo).
 
 Desde o último encontro de grupo aconteceu muita coisa -- o Sêder, a~Missa com o Bispo, duas conferências, a~presença de convidados -- e~não queremos "passar por cima" disto. Foram momentos culminantes importantes do retiro. Queremos reforçá-los através da partilha.
 
@@ -23,7 +23,7 @@ Esta passagem deve acontecer neste encontro quase sem se dar por isso, de maneir
 
 **Para este encontro leva contigo** as "fichas de trabalho Awinu". Precisas de 5 fichas para cada participante do teu encontro.
 
-.. note:: As fichas serão provavelmente levantadas junto da diaconia da impressão durante o próprio retiro. Nelas estará aquilo que aparece no esquema no ponto 4.
+.. note:: As fichas serão provavelmente levantadas junto da diaconia da impressão durante o próprio retiro. Nelas estará aquilo que no esquema se descreve na parte "Awinu".
 
 Parar e nomear o bem
 ====================
@@ -70,7 +70,7 @@ Com esta disposição, entremos no ponto seguinte do nosso encontro.
 
 *O animador tira as versões impressas da oração do Pai nosso; cada participante encontra a~sua e~leva-a consigo.*
 
-.. note:: Receberás as versões impressas das orações da diaconia "dos impressores" antes do encontro. Pode acontecer que alguém, por diferentes razões, não tenha entregado de todo a~sua oração (porque não quis entregá-la: a~criança chorava, sentiu-se desconfortável, etc.). Está tudo bem. Tenta encorajar essa pessoa a~partilhar as suas reflexões.
+.. note:: Receberás as versões impressas das orações da diaconia da impressão antes do encontro. Pode acontecer que alguém, por diferentes razões, não tenha entregado de todo a~sua oração (por exemplo, não quis entregá-la porque a~criança chorava, ou sentiu-se desconfortável com isso, etc.). Está tudo bem. Tenta encorajar essa pessoa a~partilhar as suas reflexões.
 
 - Como me senti ao escrever esta oração?
 - Por que a~escrevi dessa forma? O~que foi difícil? Já tinha esse plano desde o início?
@@ -87,7 +87,7 @@ Awinu
 
 Estamos a~dar-vos um pedaço do esquema. Queremos assumir aberta e~conscientemente, JUNTOS, a~responsabilidade pelo espaço deste encontro. Até aqui, era natural sentir que alguém preparara o conteúdo, planeara a~dinâmica e traçara o rumo. Agora damos um passo em frente -- este espaço torna-se comum. Já não é um "encontro para vós", mas um "encontro convosco e~por vós".
 
-Daqui a~pouco vamos escolher uma pergunta por etapa, à qual cada um de nós quererá responder. Isso significa que, na prática, podem ser até 20-25 intervenções curtas em 30 minutos. Isto exige atenção, concisão, respeito mútuo pelo tempo e~disponibilidade para não dizer tudo, mas dizer aquilo que é mais importante. Cada um de nós co-cria a~dinâmica deste tempo -- pela sua palavra, pelo seu silêncio, pela duração da sua fala, pela forma de escutar.
+Daqui a~pouco vamos escolher uma pergunta por etapa, à qual cada um de nós quererá responder. Isso significa que, na prática, podem ser até 20-25 intervenções curtas em 30 minutos. Isto exige atenção, concisão, respeito mútuo pelo tempo e~disponibilidade para não dizer tudo, mas dizer aquilo que é mais importante. Cada um de nós cocria a~dinâmica deste tempo -- pela sua palavra, pelo seu silêncio, pela duração da sua fala, pela forma de escutar.
 
 Não entramos em conteúdos novos. Aquilo que tendes diante de vós não é outra conferência nem uma teoria nova. É um resumo do nosso caminho comum desde sexta-feira. Voltamos àquilo que já foi semeado -- às experiências, às orações, às conversas, aos movimentos do coração. Voltamos para ver mais profundamente.
 
@@ -106,19 +106,19 @@ Agora essa experiência passa pelas vossas palavras.
 **אב** (o primeiro na casa, fundamento da linhagem, pai)
 
 - Qual das casas em que vivo é aberta como a~letra "bet" (a~letra bet parece uma tenda vista de lado; as tendas foram durante muitos anos a~casa dos israelitas -- cf. a~festa de Sukkot)?
-- O~que desperta em mim o fato de que, ao escrever em hebraico "Deus Pai", desenho uma casa na folha?
+- O~que desperta em mim o facto de que, ao escrever em hebraico "Deus Pai", desenho uma casa na folha?
 - Para quem sou eu Pai/Mãe, isto é, "criador de casa"?
 
-**אבי** (eu ao lado do pai, papai)
+**אבי** (eu ao lado do pai, papá)
 
 - O~que muda em mim quando acrescento a~mim mesmo, **י**, ao lado do pai -- quando o Pai se torna pessoal e~não anónimo?
 - Quando e~de que modo a~minha experiência religiosa deixou entrar a~proximidade?
 - Onde, na experiência da fé, vejo mais claramente a~relacionalidade expressa nesta palavra?
 
-**אבינו** (o meu papai, que ao mesmo tempo é nosso)
+**אבינו** (o meu papá, que ao mesmo tempo é nosso)
 
 - Como transferir para a~comunidade dos crentes a~relacionalidade e~a~intimidade contidas em "avi", para "awinu"?
-- A~palavra **papai** é íntima e, ao mesmo tempo, comunitária -- **o nosso** papai. Onde, na experiência da Igreja, vejo sinais de tal relação?
+- A~palavra **papá** é íntima e, ao mesmo tempo, comunitária -- **o nosso** papá. Onde, na experiência da Igreja, vejo sinais de tal relação?
 - Unir a~intimidade da relação com a~sua abertura aos outros é exigente. O~que isso me diz sobre Jesus? Como se traduz isso na minha fé?
 
 Partilhámos a~nossa leitura de "Awinu" -- Pai meu, que és nosso. Como resumo, leiamos:
@@ -137,7 +137,7 @@ Sejamos animadores!
 
 - Por que achas que te estou a~dar várias folhas iguais?
 
-**Este é um momento muito simples, mas importante**: não tanto "conduzimos um encontro", mas começamos a~co-criar um lugar onde os outros possam sentir-se seguros, livres e~verdadeiros. O~espaço não nasce de um plano pronto, mas da nossa presença, da nossa atenção e~da nossa benevolência uns para com os outros.
+**Este é um momento muito simples, mas importante**: não tanto "conduzimos um encontro", mas começamos a~cocriar um lugar onde os outros possam sentir-se seguros, livres e~verdadeiros. O~espaço não nasce de um plano pronto, mas da nossa presença, da nossa atenção e~da nossa benevolência uns para com os outros.
 
 Levai este encontro convosco para as vossas casas, ambientes, conhecidos e~amigos. Falai com eles sobre "Pai meu, que és nosso", sobre aquilo que aqui vivestes e~sobre aquilo que eles vivem na fé.
 

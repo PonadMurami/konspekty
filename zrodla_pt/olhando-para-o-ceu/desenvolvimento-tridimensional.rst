@@ -15,7 +15,7 @@ Este é o nosso primeiro encontro em pequeno grupo durante estes retiros, por is
 
 .. Note:: Serão necessários pequenos papéis para os participantes (normais ou post-it)!
 
-Como sempre no início do primeiro encontro, vale a pena construir confiança mútua no grupo, enfatizando: que todo o nosso partilhar pessoal permanece no espaço do nosso grupo, que não há "respostas erradas", e que respondemos sempre com sinceridade, e não "de acordo com a chave"
+Como sempre no início do primeiro encontro, vale a pena construir confiança mútua no grupo, enfatizando: que todo o nosso partilhar pessoal permanece no espaço do nosso grupo, que não há "respostas erradas", e que respondemos sempre com sinceridade, e não "o que se espera que digamos"
 
 Tem sempre em conta que os teus participantes podem ter experiências muito diferentes e o que para uns é fácil, para outros será muito difícil. Mantém sempre a vigilância e a sensibilidade para tudo aquilo com que cada um vem para estes retiros!
 
@@ -60,7 +60,7 @@ Depois tentemos refletir e falar sobre:
 **De que forma estes espaços se entrelaçam?**
 
 De que forma os exemplos dados de desenvolvimento numa das esferas da minha vida tiveram influência em alguma (ou ambas) das restantes?
-À medida que precisamos estas dependências, movemos/recortamos os papéis com os exemplos para os lugares entre os nossos três pontos extremos (dos vértices do triângulo, para os seus lados, ou mesmo para o seu centro, se considerarmos que algo diz respeito às 3 esferas da nossa vida simultaneamente).
+À medida que vamos precisando estas dependências, deslocamos/descolamos e voltamos a colar os papéis com os exemplos para os lugares entre os nossos três pontos extremos (dos vértices do triângulo, para os seus lados, ou mesmo para o seu centro, se considerarmos que algo diz respeito às 3 esferas da nossa vida simultaneamente).
 
 .. Note:: Existe a probabilidade de que em alguns grupos a divisão do exercício nestas duas partes não seja necessária, porque já desde o início durante o preenchimento e colagem as pessoas começarão a perceber que "afinal isto está relacionado!" Nesse caso, naturalmente tudo se ligará de forma muito fluida.
 
@@ -72,7 +72,7 @@ Lista de emergência:
 
 * Conhecer a Criação abre à experiência do Criador.
 
-* "O Senhor Deus concedeu-me uma língua eloquente, para que eu possa vir em auxílio do cansado com uma palavra que o conforte" (Is 50,4)
+* "O Senhor Deus deu-me a língua de um discípulo, para que eu saiba dizer uma palavra de alento aos que andam abatidos" (Is 50,4)
 
 * Preciso das cordas vocais para dizer "Amo-te."
 
@@ -80,7 +80,7 @@ Lista de emergência:
 
 * "A vida sem quantidade suficiente de trabalho e ação está exposta a diversos perigos espirituais" (São Bento)
 
-* "Quão preciosa coisa é a nossa saúde, de que gozamos. Penso que devemos colocá-la ao serviço daqueles que não a têm." (Beato Pier-Giorgio Frassati)
+* "Quão preciosa coisa é a nossa saúde, de que gozamos. Penso que devemos colocá-la ao serviço daqueles que não a têm." (Beato Pier Giorgio Frassati)
 
 * Acontece que um confessor prudente aconselha o penitente a procurar aconselhamento psicológico.
 
@@ -96,12 +96,12 @@ Vamos, porém, dar um passo mais adiante:
 
 Também a divisão entre o que em mim é secular e o que em mim é espiritual é apenas aparente. Não há um "eu secular" e um "eu espiritual". Todos cedemos à tentação de tal divisão, no entanto Deus absolutamente não age desta forma e não olha desta forma para o homem. Observemos a cena do chamamento de Pedro descrita no Evangelho segundo São Lucas.
 
-O pescador Papa
-===============
+De pescador a Papa
+==================
 
 Leiamos:
 
-    Uma vez - quando a multidão se comprimia junto d'Ele para ouvir a palavra de Deus, e Ele estava junto ao lago de Genesaré - viu dois barcos junto à margem; os pescadores, porém, tinham saído deles e estavam a lavar as redes. Entrando num dos barcos, que era de Simão, pediu-lhe que se afastasse um pouco da margem. Depois sentou-se e, do barco, ensinava as multidões. Quando acabou de falar, disse a Simão: «Faz-te ao largo e lançai as redes para a pesca!». Simão respondeu: «Mestre, trabalhamos toda a noite e nada apanhámos. Mas, porque Tu o dizes, lançarei as redes». Tendo-o feito, apanharam tão grande quantidade de peixes que as redes começavam a romper-se. Fizeram sinal aos companheiros do outro barco para que viessem ajudar. Estes aproximaram-se e encheram ambos os barcos, a ponto de quase se afundarem. Vendo isto, Simão Pedro caiu aos joelhos de Jesus, dizendo: «Afasta-te de mim, Senhor, porque sou um homem pecador». Ele, bem como todos os seus companheiros, estavam assombrados com a pesca que tinham feito; como também Tiago e João, filhos de Zebedeu, que eram companheiros de Simão. Jesus disse a Simão: «Não tenhas medo; de agora em diante serás pescador de homens». E, depois de terem encostado os barcos à margem, deixaram tudo e seguiram-n'O.
+    Certo dia, estando a multidão aglomerada em volta de Jesus para ouvir a palavra de Deus, Ele encontrava-Se à beira do lago de Genesaré e viu dois barcos estacionados no lago. Os pescadores tinham deixado os barcos e estavam a lavar as redes. Jesus subiu para um barco, que era de Simão, e pediu-lhe que se afastasse um pouco da terra. Depois sentou-Se e do barco pôs-Se a ensinar a multidão. Quando acabou de falar, disse a Simão: «Faz-te ao largo e lançai as redes para a pesca». Respondeu-Lhe Simão: «Mestre, andámos na faina toda a noite e não apanhámos nada. Mas, já que o dizes, lançarei as redes». Eles assim fizeram e apanharam tão grande quantidade de peixes que as redes começavam a romper-se. Fizeram sinal aos companheiros que estavam no outro barco, para virem ajudá-los; eles vieram e encheram ambos os barcos de tal modo que quase se afundavam. Ao ver o sucedido, Simão Pedro lançou-se aos pés de Jesus e disse-Lhe: «Senhor, afasta-Te de mim, que sou um homem pecador». Na verdade, o temor tinha-se apoderado dele e de todos os seus companheiros, por causa da pesca realizada. Isto mesmo sucedeu a Tiago e a João, filhos de Zebedeu, que eram companheiros de Simão. Jesus disse a Simão: «Não temas. Daqui em diante serás pescador de homens». Tendo conduzido os barcos para terra, eles deixaram tudo e seguiram Jesus.
 
    -- Lc 5,1-11
 
@@ -138,29 +138,29 @@ Pois bem, Simão assume um risco considerável e lança as redes como Jesus lhe 
 
 A propósito, é possível até que no início Pedro tenha tratado isto como: "está bem, este tipo fala de forma interessante. Se é tão sábio, então lancemos estas redes - apesar de as termos acabado de lavar! Vamos ver se desta conversa resulta algo...". Outra questão, para a qual podemos chamar a atenção, é que Pedro nas páginas do Evangelho muitas vezes age sob impulso. E aqui pode ter sido semelhante.
 
-* Sobre o que testemunham as palavras de Simão, surpreendido com a pesca abundante?
+* O que revelam as palavras de Simão, surpreendido com a pesca abundante?
 
-Duvidou de si mesmo? Assustou-se com este "mestre incrível"? Incerteza, medo perante o desafio; perante a própria fraqueza, perante cometer um erro ("... porque sou um homem pecador")! Transformação interior em relação a Jesus! - antes dirigia-se a ele como "mestre/professor", como a qualquer rabi, agora diz "Senhor"!
+Duvidou de si mesmo? Assustou-se com este "mestre incrível"? Incerteza, medo perante o desafio; perante a própria fraqueza, perante cometer um erro ("... que sou um homem pecador")! Transformação interior em relação a Jesus! - antes dirigia-se a ele como "mestre/professor", como a qualquer rabi, agora diz "Senhor"!
 
-* O que responde Jesus a isto? Sobre o que testemunha?
+* O que responde Jesus a isto? O que revela isso?
 
 * Que influência poderia isto ter tido em Simão Pedro? O que muda este encontro na vida de Simão Pedro e dos seus companheiros?
 
-"Deixaram tudo e seguiram-n'O.", portanto assumem um certo caminho, partem para o desconhecido atrás deste mestre extraordinário
+"Deixaram tudo e seguiram Jesus.", portanto assumem um certo caminho, partem para o desconhecido atrás deste mestre extraordinário
 
 * Quem é Simão depois deste encontro?
 
-"Não tenhas medo; de agora em diante serás pescador de homens." Continuará a pescar, só que de forma mais ambiciosa! Não deixa de repente de ser o pescador impulsivo da Galileia, continuará a ser ele mesmo, mas com o tempo Jesus irá formá-lo, "trabalhará" o seu carácter, para que compreenda em profundidade o ensino do Mestre e para que da melhor forma possível sirva os irmãos! Simão não se perde a si mesmo, continua a ser ele mesmo. Ganha, porém, muito, porque já pode olhar para si não apenas com os próprios olhos ("afasta-te, porque sou pecador"), mas também abre-se-lhe a possibilidade de se conhecer tal como Deus o vê ("serás pescador de homens").
+"Não temas. Daqui em diante serás pescador de homens." Continuará a pescar, só que de forma mais ambiciosa! Não deixa de repente de ser o pescador impulsivo da Galileia, continuará a ser ele mesmo, mas com o tempo Jesus irá formá-lo, "trabalhará" o seu carácter, para que compreenda em profundidade o ensino do Mestre e para que da melhor forma possível sirva os irmãos! Simão não se perde a si mesmo, continua a ser ele mesmo. Ganha, porém, muito, porque já pode olhar para si não apenas com os próprios olhos ("afasta-Te de mim, que sou pecador"), mas também abre-se-lhe a possibilidade de se conhecer tal como Deus o vê ("serás pescador de homens").
 
 * Que momentos semelhantes poderia eu indicar na minha vida?
 
 * Simão de certa forma recebe um desafio que o muda, mas em última análise não faz com que fique perdido. O que favorece isto? Graças a quê acontece assim?
 
-Parece que tem bastante importância nesta cena o facto de Jesus vir ter com Pedro durante a pesca de peixes. Não aparece de repente de uma nuvem e não diz ao pescador: "Olá, tu! Deixa esses peixes e fica à frente da comunidade da Igreja. Receberás um anel e uma veste, andarás pelo mundo e ensinarás" - tal chamamento provavelmente não o teria cativado…
+Parece que tem bastante importância nesta cena o facto de Jesus vir ter com Pedro durante a pesca de peixes. Não aparece de repente de uma nuvem e não diz ao pescador: "Ei, tu! Deixa esses peixes e fica à frente da comunidade da Igreja. Receberás um anel e uma veste, andarás pelo mundo e ensinarás" - tal chamamento provavelmente não o teria cativado…
 
 Jesus usa uma linguagem compreensível para Simão. Não fala de "falar às pessoas", de "converter", de ensinar - nada disso. Jesus diz: "serás pescador". Todo o tempo a relação de Pedro com Jesus é construída de forma coerente e compatível com quem e como é Pedro.
 
-Deus vem ter com o homem no próprio coração da nossa vida quotidiana - onde estamos, tais como somos. Por isso não devemos dividir a nossa vida em secular e espiritual. Por um lado, somos sempre nós mesmos: em tudo o que fazemos no dia a dia mas também na Igreja! Por outro lado, a tentação de dividir a nossa vida em: "Eu da igreja" e "Eu do mundo" constitui um obstáculo ao desenvolvimento da fé. Todos provavelmente experimentamos tal tentação, enquanto Deus interessa-se não apenas pelo que é "espiritual"! Ele quer o nosso desenvolvimento - ou seja, integrado e integral.
+Deus vem ter com o homem no próprio coração da nossa vida quotidiana - onde estamos, tais como somos. Por isso não devemos dividir a nossa vida em secular e espiritual. Por um lado, somos sempre nós mesmos: em tudo o que fazemos no dia a dia mas também na Igreja! Por outro lado, a tentação de dividir a nossa vida em: "Eu da igreja" e "Eu do mundo" constitui um obstáculo ao desenvolvimento da fé. Todos provavelmente experimentamos tal tentação, quando a Deus não interessa apenas o que é "espiritual"! Ele quer o nosso desenvolvimento - ou seja, integrado e integral.
 
 Podemos mesmo neste lugar evocar as palavras do místico medieval da Igreja:
 
@@ -187,14 +187,14 @@ A Simão Jesus disse "Serás pescador".
 
 * Como é a minha oração? Em que medida incluo nela também os meus "assuntos terrenos"?
 
-* Confio a Cristo o facto de: "aquele chefe me irrita tanto", "não tenho ideia nenhuma para este projeto", "gosto tanto daquela rapariga", "temos este desafio para este mês", "não entendo nada dos meus pais", "não entendo matemática", "o cliente enganou-me", "fiz uma tradução excelente", "tirei 5 a biologia", "estou na m... com a tese de mestrado!", "trabalhámos toda a noite e não apanhamos nada..."?
+* Confio a Cristo o facto de: "aquele chefe me irrita tanto", "não tenho ideia nenhuma para este projeto", "gosto tanto daquela rapariga", "temos este desafio para este mês", "não entendo nada dos meus pais", "não entendo matemática", "o cliente enganou-me", "fiz uma tradução excelente", "tirei 5 a biologia", "estou na m... com a tese de mestrado!", "andámos na faina toda a noite e não apanhámos nada..."?
 
 Resumo e aplicação
 ==================
 
 A aplicação deste encontro queremos levar connosco para a oração da noite. Escrevamos no caderno uma breve oração:
 
-    "Senhor Deus, dá-me ouvir a Tua voz dirigida a mim especialmente no espaço ............., no qual sei que também queres estar comigo"
+    "Senhor Deus, faz-me ouvir a Tua voz dirigida a mim especialmente no espaço ............., no qual sei que também queres estar comigo"
 
 Preenchamos a lacuna pontilhada na oração da noite, inserindo nela aquele espaço que encontramos como nosso, e no qual, tal como no barco de pesca de Simão, Deus quer estar presente.
 

@@ -22,11 +22,11 @@ Alef
 Os retiros têm os seus momentos culminantes. No nosso retiro já passámos pelo primeiro deles -- a~adoração da noite.
 
 - O~que levas desta experiência para ti?
-- Como te encontraste numa "etapização" tão clara da vigília, em que, no entanto, foste tu mesmo/a quem decidiu avançar? (Alef)
+- Como te sentiste numa divisão tão clara da vigília em etapas, em que foste tu mesmo/a a decidir quando avançar? (Alef)
 
 Não deveria um ponto culminante ser "construído", "preparado" e~"conduzido" por uma entrada progressiva no tema ao longo de várias horas? Não necessariamente. Não precisámos de uma longa preparação. Às vezes é até mais fácil entrar em profundidade *ad hoc* do que construir expectativas.
 
-*O animador abre a~"caixa 1" e~tira de dentro um conjunto de xícaras e~chá. Nelas há uma inscrição tapada: "Encontro Alef".*
+*O animador abre a~"caixa 1" e~tira de dentro um conjunto de chávenas e~chá. Nelas há uma inscrição tapada: "Encontro Alef".*
 
 - Como preferes viver as "coisas importantes" -- com preparação ou "simplesmente"?
 
@@ -47,7 +47,7 @@ Leiamos:
 
     -- Is 54,1-3
 
-*O animador abre a~"caixa 2" e~tira de dentro um conjunto para montar uma tenda. Neles há uma inscrição tapada: "Viajar".*
+*O animador abre a~"caixa 2" e~tira de dentro um conjunto para montar uma tenda. Nele há uma inscrição tapada: "Viajar".*
 
 - O~que é o teu espaço?
 - Que alargamento do teu espaço aconteceu recentemente?
@@ -62,7 +62,7 @@ Por exemplo:
 
 #. **[escala da família]** Abrão deve sair de Ur dos caldeus e~alargar o seu mundo.
 #. **[escala da tribo]** O~Egito, embora no início tenha sido muito bom para os judeus, com o tempo torna-se demasiado limitador e, por isso, com Moisés eles partem para a~Terra Prometida.
-#. **[escala da nação]** Muitas cidades e~povoados dão alegria e~paz, mas Deus desperta o desejo de identificação com um povo. Por isso David e~Salomão constroem o templo.
+#. **[escala da nação]** Muitas cidades e~povoados dão alegria e~paz, mas Deus desperta o desejo de identificação com um povo. Por isso David prepara a~construção do templo e~Salomão constrói-o.
 #. **[escala da humanidade]** O~Povo Eleito é uma bênção para o mundo, mas Deus quer que pessoas de toda a~língua se unam. Por isso Jesus funda a~Igreja.
 
 O~alargamento do coração acontece em duas escalas -- macro e~micro. A~escala macro é a~história da salvação. Deus ensina-nos gradualmente uma "capacidade de coração" cada vez maior. A~escala micro é aquilo que acontece no coração de cada crente.
@@ -71,7 +71,7 @@ O~alargamento do coração acontece em duas escalas -- macro e~micro. A~escala m
 
 .. note:: Há muito mais exemplos: o Concílio Vaticano II alarga o acesso à liturgia através das línguas nacionais, há algum tempo ordenamos diáconos permanentes, o que alarga o conjunto de experiências das pessoas que pregam homilias, o movimento ecuménico alarga a~nossa forma de pensar a~Igreja, etc. O~animador deve escolher os exemplos que lhe são mais próximos.
 
-- O~que aprendes com essa pessoa que alargou o seu coração?
+- Quem, à tua volta, alargou o seu coração? O~que aprendes com essa pessoa?
 
 Leiamos:
 
@@ -106,9 +106,9 @@ Voltemos ao exemplo de Abrão.
 
 Leiamos:
 
-    O~Senhor disse a~Abrão: «Sai da tua terra, da tua parentela e~da casa de teu pai, para a~terra que Eu te mostrarei. Farei de ti uma grande nação, abençoar-te-ei e~engrandecerei o teu nome: tornar-te-ás uma bênção. Abençoarei os que te abençoarem, amaldiçoarei os que te amaldiçoarem, e~em ti serão abençoados todos os povos da terra.» Ora Abrão era muito rico em gado, prata e~ouro.
+    O~Senhor disse a~Abrão: «Sai da tua terra, da tua parentela e~da casa de teu pai, para a~terra que Eu te mostrarei. Farei de ti uma grande nação, abençoar-te-ei e~engrandecerei o teu nome: tornar-te-ás uma bênção. Abençoarei os que te abençoarem, amaldiçoarei os que te amaldiçoarem, e~em ti serão abençoados todos os povos da terra.» (...) Abrão tomou consigo Sarai, sua mulher, Lot, filho de seu irmão, todos os bens que possuíam e~os servos que tinham adquirido em Haran, e~partiram para a~terra de Canaã.
 
-    -- Gn 12,1-3; 13,2
+    -- Gn 12,1-3.5
 
 *O animador abre a~"caixa 4" e~dentro dela há turfa. Nela há uma inscrição tapada: "Esperança".*
 
@@ -141,7 +141,7 @@ Leiamos:
 
     -- Ex 15,22-27
 
-**Rapha -- o Senhor cura.** Caminham três dias sem água, depois encontram água envenenada. Deus torna-a potável e, em seguida, dá-lhes a~experiência de doze fontes.
+**Rapha -- o Senhor cura.** Caminham três dias sem água, depois encontram água amarga. Deus torna-a potável e, em seguida, dá-lhes a~experiência de doze fontes.
 
 Leiamos:
 
@@ -183,7 +183,7 @@ Cuidado com o espaço
 
 *O animador arranca os papéis dos objetos que estão sobre a~mesa. Todos, menos três. Deixa um pouco de tempo para que o grupo reaja espontaneamente. Se alguém arrancar por si mesmo os três papéis que faltam, assim seja.*
 
-Não abdiquemos de nos preocupar com o espaço à nossa volta -- tanto com aquele que já nos foi confiado como com aquele que ainda nos será confiado. Não fiquemos sentados no nosso Ur dos caldeus. Deixemo-nos conduzir a~novas áreas que estão à nossa espera. O~espaço não são apenas metros quadrados. São relações. É a~forma de pensar. São os limites que nós mesmos estabelecemos. São as nossas convicções sobre quem está "dentro" e~quem está "fora".
+Não abdiquemos da responsabilidade pelo espaço à nossa volta -- tanto com aquele que já nos foi confiado como com aquele que ainda nos será confiado. Não fiquemos sentados no nosso Ur dos caldeus. Deixemo-nos conduzir a~novas áreas que estão à nossa espera. O~espaço não são apenas metros quadrados. São relações. É a~forma de pensar. São os limites que nós mesmos estabelecemos. São as nossas convicções sobre quem está "dentro" e~quem está "fora".
 
 Cada oração que invoca o Espírito Santo traz em si um certo "risco". O~risco de que o Espírito venha -- e~comece a~alargar o nosso coração para além do que tínhamos planeado. Que comece a~questionar as nossas fronteiras. Que nos mostre pessoas que até agora evitávamos. Que ponha em causa aquilo que construímos durante anos.
 

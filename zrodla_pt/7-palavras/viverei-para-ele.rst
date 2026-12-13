@@ -17,7 +17,7 @@ Este encontro é inteiramente dedicado ao salmo 22. Por isso é importante lê-l
 Introdução ao contexto do salmo
 ===============================
 
-Neste encontro meditaremos a palavra de Jesus "Meu Deus, meu Deus, porque me abandonaste?" (Mt 27,46 ; Mc 15,34). Jesus pronuncia-a no momento em que sente com toda a força todo o peso de todos os pecados cometidos por nós. Ele próprio nunca antes tinha experimentado o pecado, a separação do Pai, a rutura da relação, que é para Ele algo do mais natural. Ao nível emocional sente-se totalmente abandonado. No entanto, acontece que estas Palavras são também o início do salmo 22, escrito cerca de 600 anos antes do Nascimento de Cristo. Os judeus davam grande importância à Palavra de Deus e conheciam fragmentos de cor. Uma das formas de oração com o texto do salmo era pronunciar as suas primeiras palavras, tendo em mente a totalidade, que era bem conhecida por todos. É provável, portanto, que Jesus ao pronunciar estas palavras na cruz expresse não só o seu abandono causado pelo esmagamento do peso dos pecados, mas também tudo o que acarreta o sentido global do salmo 22. É incrível também que, segundo a tradição judaica, este era o salmo que se pronunciava sobre os moribundos. Ninguém o pronunciou sobre Jesus, por isso ele próprio o fez para si. Mas não só. Pronunciou-o também em nosso nome, por nós - moribundos por causa do pecado.
+Neste encontro meditaremos a palavra de Jesus "Meu Deus, meu Deus, porque me abandonaste?" (Mt 27,46 ; Mc 15,34). Jesus pronuncia-a no momento em que sente com toda a força todo o peso de todos os pecados cometidos por nós. Ele próprio nunca antes tinha experimentado o pecado, a separação do Pai, a rutura da relação, que é para Ele o que há de mais natural. Ao nível emocional sente-se totalmente abandonado. No entanto, acontece que estas Palavras são também o início do salmo 22, atribuído a David. Os judeus davam grande importância à Palavra de Deus e conheciam fragmentos de cor. Uma das formas de oração com o texto do salmo era pronunciar as suas primeiras palavras, tendo em mente a totalidade, que era bem conhecida por todos. É provável, portanto, que Jesus ao pronunciar estas palavras na cruz expresse não só o seu abandono causado pelo esmagamento do peso dos pecados, mas também tudo o que acarreta o sentido global do salmo 22. É incrível também que, segundo a tradição judaica, este era o salmo que se pronunciava sobre os moribundos. Ninguém o pronunciou sobre Jesus, por isso ele próprio o fez para si. Mas não só. Pronunciou-o também em nosso nome, por nós - moribundos por causa do pecado.
 
 
 Leiamo-lo pois agora e pensemos no que faz com que seja tão excecional.
@@ -30,7 +30,7 @@ Caráter profético
 - O que indica que as palavras do salmo se referem diretamente a Jesus?
 - O que torna este salmo messiânico e profético?
 
-O salmo, embora tenha surgido cerca de 6 séculos antes do nascimento de Cristo, dá detalhes que indicam muito claramente que são um anúncio da Sua paixão. O rei David, reconhecido como autor do salmo, ao escrevê-lo, referindo-se talvez às suas próprias experiências, provavelmente não fazia ideia de que na realidade estava a criar uma profecia que se cumpriria na pessoa do Messias.
+O salmo, embora tenha surgido muitos séculos antes do nascimento de Cristo, dá detalhes que indicam muito claramente que são um anúncio da Sua paixão. O rei David, reconhecido como autor do salmo, ao escrevê-lo, referindo-se talvez às suas próprias experiências, provavelmente não fazia ideia de que na realidade estava a criar uma profecia que se cumpriria na pessoa do Messias.
 
     | Todos os que me veem de mim escarnecem, fazem trejeitos e abanam a cabeça:
     | «Confiou no SENHOR, que ele o livre! Que o salve, se é que o ama!».
@@ -39,9 +39,9 @@ O salmo, embora tenha surgido cerca de 6 séculos antes do nascimento de Cristo,
 
 Comparemos isto com o fragmento:
 
-    | Mas os outros diziam: «Espera! Vejamos se Elias vem salvá-lo».
+    | «Confiou em Deus; que Ele o livre agora, se o ama, pois disse: "Eu sou Filho de Deus"».
 
-    -- Mt 27,49
+    -- Mt 27,43
 
 Prestemos atenção também a:
 
@@ -54,7 +54,7 @@ Prestemos atenção também a:
 
 Vale a pena prestar especial atenção a este fragmento:
 
-    Diante dele se prostrarão todos os que descem ao pó, inclinar-se-ão todos os que descem à terra. **E eu viverei para Ele**.
+    Hão de adorá-lo e prostrar-se diante dele todos os poderosos da terra. Diante dele se inclinarão todos os que descem ao pó. **E eu viverei para Ele**.
 
     -- Sl 22,30
 
@@ -73,7 +73,7 @@ Três atitudes
 - Como muda a atitude do salmista ao longo de todo o salmo?
 - Que partes podemos distinguir neste salmo? É visível o limite entre elas?
 
-Podemos observar neste salmo 3 partes, e ao mesmo tempo 3 tipos de orações - lamentação (versículos 1-19), súplica (versículos 20-23) e ação de graças/louvor (24-32).
+Podemos observar neste salmo 3 partes, e ao mesmo tempo 3 tipos de orações - lamentação (versículos 2-19), súplica (versículos 20-22) e ação de graças/louvor (23-32).
 
 - Em que proporções estão descritas? Que significado pode ter isto?
 - O que distingue as partes individuais entre si? O que é característico de cada uma delas?
@@ -95,4 +95,4 @@ Vale a pena que o animador dê um breve testemunho e assim encoraje os participa
 Resumo + oração
 ===============
 
-Acabámos de nos dar testemunho mutuamente. Durante o decurso destes retiros ouvimos muitos testemunhos que são edificantes para nós. Partilhar o que Deus fez por nós é extremamente importante para a nossa fé. Todo o salmo 22 é também um grande testemunho - o testemunho de Jesus - um homem sofredor, que passou pelo inferno, mas apesar disso não perdeu a esperança e a fé. Que com a sua morte e ressurreição fez com que não haja na nossa vida tal lugar, tal escuridão, tal pecado, em que Ele não esteja junto a nós. Do qual Ele não seja capaz de nos tirar. Daqui a pouco iremos para a Tenda do Encontro, durante a qual haverá também oportunidade para a confissão. Que este tempo seja um encontro de tudo o que em nós está abandonado e sofredor, com o Jesus abandonado e sofredor, que deseja atrair-nos a si. Não analisemos já as palavras, apenas encontremo-Lo nestas palavras. Não interpretemos, apenas falemos sinceramente com Ele - lamentemos, peçamos, louvemos.
+Acabámos de nos dar testemunho mutuamente. Ao longo deste retiro ouvimos muitos testemunhos que são edificantes para nós. Partilhar o que Deus fez por nós é extremamente importante para a nossa fé. Todo o salmo 22 é também um grande testemunho - o testemunho de Jesus - um homem sofredor, que passou pelo inferno, mas apesar disso não perdeu a esperança e a fé. Que com a sua morte e ressurreição fez com que não haja na nossa vida tal lugar, tal escuridão, tal pecado, em que Ele não esteja junto a nós. Do qual Ele não seja capaz de nos tirar. Daqui a pouco iremos para a Tenda do Encontro, durante a qual haverá também oportunidade para a confissão. Que este tempo seja um encontro de tudo o que em nós está abandonado e sofredor, com o Jesus abandonado e sofredor, que deseja atrair-nos a si. Já não analisemos as palavras, mas encontremo-Lo nestas palavras. Não interpretemos, mas falemos sinceramente com Ele - lamentemos, peçamos, louvemos.

@@ -1,5 +1,5 @@
-"Poeticamente habita o homem" - Teu cotidiano - Tuas fascinações
-################################################################
+"Poeticamente habita o homem" - O teu quotidiano - As tuas fascinações
+######################################################################
 
 Tempo de criação dos esquemas:
     Outono de 2009
@@ -10,7 +10,7 @@ Lugar de criação dos esquemas:
 Grupo alvo:
     Retiro aberto para pessoas de 13 a 23 anos
 Descrição do retiro:
-    Retiro sobre a paixão e o cotidiano. Baseado inteiramente na analogia da cidade - na qual há espaços cotidianos, ligados à chamada "vida cinzenta", mas também aqueles que despertam em nós admiração. Guiamos os participantes para o pensamento de que estes dois espaços não lutam entre si, mas coexistem e são mutuamente dependentes. A analogia litúrgica é a procissão das oferendas - onde o que é cotidiano se torna extraordinário. É, no entanto, uma analogia dupla, porque as próprias oferendas são a união do cotidiano e da celebração - são água e vinho. A chave é a paz entre estes dois junto com a oferta de ambos a Deus. Ele santifica o que é cotidiano e o que é fascinação da mesma maneira.
+    Retiro sobre a paixão e o quotidiano. Baseado inteiramente na analogia da cidade - na qual há espaços quotidianos, ligados à chamada "vida cinzenta", mas também aqueles que despertam em nós admiração. Guiámos os participantes para o pensamento de que estes dois espaços não lutam entre si, mas coexistem e são mutuamente dependentes. A analogia litúrgica é a procissão das oferendas - onde o que é quotidiano se torna extraordinário. É, no entanto, uma analogia dupla, porque as próprias oferendas são a união do quotidiano e da celebração - são água e vinho. A chave é a paz entre estes dois, juntamente com a oferta de ambos a Deus. Ele santifica o que é quotidiano e o que é fascinação da mesma maneira.
 
 .. only:: html
 

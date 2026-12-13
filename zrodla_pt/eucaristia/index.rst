@@ -8,9 +8,9 @@ Local dos primeiros retiros:
 Local de criação dos esquemas:
     Arquidiocese de Katowice
 Grupo-alvo:
-    Oásis paroquial, desde pré-oásis até formação antes do III estágio
+    Oásis paroquial, da pré-oásis à formação antes do III grau
 Descrição dos retiros:
-    O tema dos retiros surgiu da observação de tendências na comunidade local em relação à frequência dos participantes na Eucaristia que precede os encontros de grupo na sexta-feira à noite. Por isso, assumimos a tentativa de aprofundar o tema não do ponto de vista litúrgico-técnico, mas na dimensão comunitária. Isso ditou três espaços: Eucaristia como encontro, como alimento e união. Um elemento experiencial importante destes retiros foi a preparação do pão à mão por cada grupo. No âmbito da "noite alegre" amassávamos a massa, e durante a noite cada grupo tinha um horário determinado para assar o pão, durante o qual ocorria um dos encontros de grupo. Os participantes compreenderam assim a simplicidade deste alimento, bem como a questão do "fermento". Durante o café da manhã de domingo, cada grupo partilhava seu pão com os outros.
+    O tema dos retiros nasceu da observação das tendências na comunidade local quanto à participação dos membros na Eucaristia que precede os encontros de grupo na sexta-feira à noite. Por isso, procurámos aprofundar o tema não do ponto de vista litúrgico-técnico, mas na dimensão comunitária. Daí resultaram três espaços: a Eucaristia como encontro, como alimento e como união. Um elemento importante da vivência destes retiros foi cada grupo preparar o pão com as próprias mãos. No âmbito do "serão alegre" amassávamos a massa, e durante a noite cada grupo tinha um horário marcado para cozer o pão, após o qual decorria um dos encontros de grupo. Assim, os participantes compreenderam a simplicidade deste alimento, bem como a questão do "fermento". Durante o pequeno-almoço de domingo, cada grupo partilhou o seu pão com os outros.
 
 .. only:: html
 

@@ -7,10 +7,10 @@ Local do primeiro retiro:
     Babice, diocese de Gliwice
 Local de criação dos esquemas:
     Arquidiocese de Katowice
-Grupo alvo:
-    Retiro aberto para pessoas de 16 a 23 anos
+Grupo-alvo:
+    Retiro aberto para pessoas dos 16 aos 23 anos
 Descrição do retiro:
-    Retiro da Quaresma sobre a experiência de dificuldade e vazio no caminho da vida. Dirigido a pessoas mais velhas - principalmente estudantes. O momento culminante do retiro foi a Via Sacra no sábado ao amanhecer, que ocorreu em completo silêncio. Foi uma experiência de imobilidade, silêncio, deserto para os participantes. Com base nessa experiência, construímos o restante do retiro. A experiência do deserto nos obriga a fazer perguntas, e estas a tomar decisões. O deserto surpreende, embora possa parecer que é o mais previsível. É difícil ser perseverante nas experiências que a vida nos dá, a decisão de permanecer traz várias consequências para nós. Essas consequências, no entanto, não precisam ser assustadoras - não se trata de termos a capacidade de diminuí-las, mas a capacidade de olhá-las de outra maneira.
+    Retiro quaresmal sobre a experiência da dificuldade e do vazio no caminho da vida. Destinava-se a pessoas mais velhas - sobretudo estudantes universitários. O ponto culminante do retiro foi a Via Sacra de sábado ao amanhecer, que decorreu em completo silêncio. Foi para os participantes uma experiência de imobilidade, de silêncio, de deserto. Com base nessa experiência, construímos o resto do retiro. A experiência do deserto obriga-nos a fazer perguntas, e estas obrigam-nos a tomar decisões. O deserto surpreende, embora possa parecer o lugar mais previsível. É difícil perseverar nas experiências que a vida nos traz, e a decisão de perseverar tem para nós várias consequências. Essas consequências, no entanto, não têm de ser assustadoras - não se trata de sermos capazes de as reduzir, mas de sermos capazes de olhar para elas de outra maneira.
 
 .. only:: html
 
@@ -19,4 +19,3 @@ Descrição do retiro:
 .. toctree::
    saida-para-o-deserto.rst
    o-deserto-nos-molda.rst
-   consequencias-das-escolhas.rst

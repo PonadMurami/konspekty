@@ -1,54 +1,54 @@
-Reunião 1 - “Com um só coração e uma só voz”
-********************************************
+Encontro 1. - “Com um só coração e uma só voz”
+**********************************************
 
 .. tags:: conteudo|comunidade|Comunidade, conteudo|unidade|Unidade, conteudo|oracao|Oração, metodo|trabalho-com-texto|Trabalho com texto, metodo|trabalho-artistico|Trabalho artístico, metodo|perguntas-para-partilha|Perguntas para partilha, tipo|de-integracao|De integração
 
-Objetivo da reunião
-===================
+Objetivo do encontro
+====================
 
-Não é apenas a primeira reunião de grupo deste retiro, para a maioria será provavelmente a primeira reunião deste tipo online (tanto para animadores como para participantes), e para alguns será a primeira experiência num pequeno grupo em geral. Por esta razão, vale a pena cuidar especialmente da sensação de segurança estabelecendo regras adequadas. Por isso, em grande medida, esta reunião tem como tarefa a formação da comunidade do pequeno grupo. O esquema não tem conteúdos complicados para transmitir, compõe-se principalmente de perguntas para partilha e indicações, contém uma ativação na forma de criação da sua própria assinatura para a carta de unidade e o seu envio por e-mail, e no final há um tempo dedicado a uma oração comunitária muito importante.
+Este não é apenas o primeiro encontro de grupo deste retiro: para a maioria será provavelmente o primeiro encontro deste tipo online (tanto para os animadores como para os participantes), e para alguns será mesmo a primeira experiência de pequeno grupo. Por isso, vale a pena cuidar especialmente do sentimento de segurança, estabelecendo regras adequadas. Também por isso, este encontro tem, em grande medida, a tarefa de formar a comunidade do pequeno grupo. O esquema não tem conteúdos complicados para transmitir: compõe-se principalmente de perguntas para partilha e de indicações, inclui uma atividade - criar a própria assinatura para a carta de unidade e enviá-la por e-mail - e no final tem um tempo dedicado a uma oração em comum muito importante.
 
-Objetivos da reunião:
-    - apresentação das regras das reuniões de grupo
-    - conhecimento dos participantes e formação da comunidade do pequeno grupo
-    - criação das suas assinaturas necessárias para a carta de unidade
-    - oração comunitária - **cuidemos do tempo para ela!**
+Objetivos do encontro:
+    - apresentar as regras dos encontros de grupo
+    - os participantes conhecerem-se e formarem a comunidade do pequeno grupo
+    - criar as assinaturas necessárias para a carta de unidade
+    - oração em comum - **reservemos tempo para ela!**
 
 Introdução das regras
 =====================
 
-Depois de nos assegurarmos de que todos os participantes "chegaram" à reunião e as condições técnicas permitem realizá-la, passemos à apresentação das regras necessárias que nos ajudarão a criar uma atmosfera segura e um espaço para partilha e oração:
+Depois de nos assegurarmos de que todos os participantes "chegaram" ao encontro e de que as condições técnicas permitem realizá-lo, passemos à apresentação das regras necessárias, que nos ajudarão a criar uma atmosfera segura e um espaço para a partilha e a oração:
 
-- Cuidamos da confidencialidade e do anonimato do que os outros membros do grupo partilham sobre si mesmos
-- Não fazemos capturas de ecrã, não gravamos as reuniões
-- Encorajamos a ligar a câmara, mas não insistimos nisso
-- Dependendo das condições da reunião (ruído) e do tipo de equipamento (feedback), silenciamos o microfone quando não falamos
-- Tentamos não nos interromper - em condições online isto costuma ser difícil, no entanto é importante não o fazer de propósito
-- Ouvimo-nos mutuamente, especialmente porque as reuniões têm principalmente um caráter de partilha!
-- Não comentamos desnecessariamente, não julgamos as declarações dos outros
+- Guardamos a confidencialidade e o anonimato daquilo que os outros membros do grupo partilham sobre si mesmos
+- Não fazemos capturas de ecrã, não gravamos os encontros
+- Incentivamos a ligar a câmara, mas não insistimos
+- Dependendo das condições do encontro (ruído) e do tipo de equipamento (microfonia), desligamos o microfone quando não estamos a falar (Ctrl + D)
+- Procuramos não nos interromper uns aos outros - online isso acontece com frequência, mas é importante não o fazer de propósito
+- Escutamo-nos uns aos outros, sobretudo porque os encontros são principalmente de partilha!
+- Não fazemos comentários desnecessários, não julgamos o que os outros dizem
 - Partilhamos os nossos próprios sentimentos, experiências, não generalizamos nem moralizamos
 - Respeitamo-nos mutuamente e respeitamos o nosso tempo
 
-Podemos perguntar se estas regras são claras para todos e se os participantes concordam com elas e se têm algo mais a acrescentar. Depois do acordo final, passamos a conhecer-nos.
+Podemos perguntar se estas regras são claras para todos, se os participantes concordam com elas e se têm mais alguma coisa a acrescentar. Depois de chegarmos a acordo, passamos às apresentações.
 
 Integração + partilha
 =====================
 
-Propomos apresentar-nos segundo a seguinte chave:
+Propomos que cada um se apresente segundo o seguinte esquema:
 
 - Chamo-me…
 - Sou de…
-- Ocupo-me de...
-- Quero que saibam de mim que gosto de…
-- Da conferência de hoje o que mais recordei é que…
-- 3 situações em que sinto a maior unidade com os outros são...
+- Dedico-me a...
+- Quero que saibam que gosto de…
+- Da conferência de hoje, o que mais me ficou foi que…
+- 3 situações em que sinto maior unidade com os outros são...
 
-A pessoa seguinte faz referência a algo que tem em comum com o antecessor - o animador começa primeiro, enquanto o participante que captou que tem algo em comum com ele, partilha a seguir e assim por diante - graças a isto surgirá uma dinâmica de partilha, porque haverá que "aproveitar a ocasião" de poder referir-me a algo. Também pode acontecer que alguém se veja um pouco obrigado a procurar alguma semelhança, mas isto também mostrará que com cada um se pode encontrar algo em comum.
+A pessoa seguinte liga-se a algo que tem em comum com a anterior - o animador começa e o participante que percebeu que tem algo em comum com ele partilha a seguir, e assim por diante. Graças a isto surge uma dinâmica na partilha, porque é preciso "aproveitar a ocasião" para pegar em alguma coisa. Pode também acontecer que alguém se veja um pouco obrigado a procurar alguma semelhança, mas isso também mostrará que com toda a gente se encontra algo em comum.
 
 Cartas de unidade
 =================
 
-Quando todos já se apresentaram, passamos a ler a carta de unidade, de que se falou na conferência. Depois pedimos aos participantes que em folhas brancas preparadas realizem a sua assinatura (**importante: pode ser apenas o nome**), tirem uma fotografia (preferivelmente com flash) e a enviem para o e-mail (se houver um designado para isto, se não, omitir esta parte específica do envio ou adaptá-la).
+Quando todos já se tiverem apresentado, passamos à leitura da carta de unidade de que se falou na conferência. Depois pedimos aos participantes que façam a sua assinatura nas folhas brancas preparadas (**importante: pode ser só o nome**), lhe tirem uma fotografia (de preferência com flash) e a enviem por e-mail (se houver um endereço designado para isso; caso contrário, omitir ou adaptar esta parte do envio). Não é obrigatório - incentivemos, mas sem pressionar.
 
 O que são para nós as cartas?
 =============================
@@ -59,54 +59,54 @@ Quando todos os que queriam já enviaram as suas assinaturas, queremos refletir 
 
 * Qual foi a carta mais importante na minha vida?
 
-* Que carta gostaria de receber alguma vez?
+* Que carta gostaria de receber um dia?
 
 Oração com a Palavra de Deus
 ============================
 
-Às vezes diz-se que a Bíblia é uma grande carta escrita por Deus ao homem. Queremos então inclinar-nos sobre fragmentos selecionados das cartas de São Paulo a diferentes comunidades e orar com o *eco da Palavra*, que consiste em ler em voz alta aqueles versículos que mais me tocam e com os quais quero fazer a minha própria oração.
+Diz-se por vezes que a Bíblia é uma grande carta escrita por Deus ao homem. Queremos, por isso, debruçar-nos sobre alguns fragmentos das cartas de São Paulo a diferentes comunidades e rezar com o *eco da Palavra*, que consiste em ler em voz alta os versículos que mais me tocam e que quero fazer minha oração.
 
-É muito possível que para muitos tal oração possa ser uma novidade (e certamente quase para todos será uma novidade orar desta maneira online). Por esta razão, nesta primeira reunião queremos familiarizar-nos um pouco com esta oração, dando-lhe uma forma um pouco simplificada:
+É bem possível que para muitos esta oração seja uma novidade (e certamente quase para todos será novidade rezar assim online). Por isso, neste primeiro encontro queremos familiarizar-nos um pouco com esta oração, dando-lhe uma forma um pouco simplificada:
 
-- no início o animador lê todos os fragmentos em voz alta;
-- depois damo-nos um momento para olhar para eles em silêncio; cada um escolhe um fragmento que mais lhe fala, e com o qual gostaria de orar
-- no final, cada um por sua vez lê o fragmento escolhido por ele em voz alta, após o qual o animador termina com uma breve oração (pode ser simplesmente um "Glória ao Pai") e todos juntos terminamos com um "Ámen" comum.
+- no início, o animador lê todos os fragmentos em voz alta;
+- depois damo-nos um momento para olhar para eles em silêncio; cada um escolhe o fragmento que mais lhe fala e com o qual gostaria de rezar
+- no final, cada um, à vez, lê em voz alta o fragmento que escolheu; depois, o animador termina com uma breve oração (pode ser simplesmente um "Glória ao Pai") e todos juntos concluímos com um "Ámen".
 
-Notas práticas: Vale a pena convidar os participantes a que adotem uma postura confortável, mas adequada para a oração (podem continuar sentados frente ao computador/telemóvel, mas que p.ex. se endireitem). Pode-se mencionar também que se alguém se sente estranho a orar "ao ecrã" pode pôr ao lado uma cruz, ou alguma imagem santa, ou também concentrar a vista nas palavras da Sagrada Escritura. O animador pode no início iniciar algumas palavras de oração da sua parte, p.ex. ao Espírito Santo. Não nos desanimemos se se produzir um silêncio prolongado, que em forma online pode ser ainda mais incómodo. Adaptemos o tempo de oração ao grau de compromisso dos participantes.
+Notas práticas: Vale a pena convidar os participantes a adotar uma posição confortável, mas adequada à oração (podem continuar sentados diante do computador/telemóvel, mas, por exemplo, endireitando-se). Pode-se também referir que, se alguém se sentir estranho a rezar "para o ecrã", pode pôr ao lado uma cruz ou uma imagem sagrada, ou então fixar o olhar nas palavras da Sagrada Escritura. No início, o animador pode dizer algumas palavras de oração, por exemplo, ao Espírito Santo. Não desanimemos se houver um silêncio prolongado, que online pode ser ainda mais constrangedor. Adaptemos o tempo de oração ao grau de envolvimento dos participantes.
 
-    Portanto, se há algum conforto em Cristo, se alguma consolação de amor, se alguma comunhão no Espírito, se alguns entranháveis afetos e compaixões, completai o meu gozo, para que sintais o mesmo, tendo o mesmo amor, o mesmo ânimo, sentindo uma mesma coisa.
+    Se há, pois, alguma consolação em Cristo, algum conforto no amor, alguma comunhão no Espírito, alguma ternura e compaixão, completai a minha alegria, tendo os mesmos sentimentos e o mesmo amor.
 
     -- Fl 2, 1-2
 
-    E peço isto: que o vosso amor cresça mais e mais em ciência e em todo o conhecimento.
+    E é isto o que peço na oração: que o vosso amor cresça cada vez mais em conhecimento e em todo o discernimento.
 
     -- Fl 1, 9
 
-    Para que o Deus de nosso Senhor Jesus Cristo, o Pai da glória, vos dê em seu conhecimento o espírito de sabedoria e de revelação.
+    Que o Deus de Nosso Senhor Jesus Cristo, o Pai da glória, vos dê um espírito de sabedoria e de revelação, para O conhecerdes verdadeiramente.
 
-    -- Ef 1, 17-18
+    -- Ef 1, 17
 
-    Ora, o Senhor é o Espírito; e onde está o Espírito do Senhor, aí há liberdade. Mas todos nós, com rosto descoberto, refletindo como um espelho a glória do Senhor, somos transformados de glória em glória na mesma imagem, como pelo Espírito do Senhor.
+    O Senhor é o Espírito, e onde está o Espírito do Senhor, aí está a liberdade. E todos nós, de rosto descoberto, refletimos a glória do Senhor e somos transformados na sua própria imagem, de glória em glória, pela ação do Senhor, que é Espírito.
 
-    -- 2 Co 3, 17-18
+    -- 2 Cor 3, 17-18
 
-    Mas vós sois dele, em Jesus Cristo, o qual para nós foi feito por Deus sabedoria, e justiça, e santificação, e redenção.
+    É por Ele que vós estais em Cristo Jesus, o qual se tornou para nós sabedoria vinda de Deus, justiça, santificação e redenção.
 
-    -- 1 Co 1, 30
+    -- 1 Cor 1, 30
 
-    Ora, o Deus de paciência e consolação vos conceda o mesmo sentimento uns para com os outros, segundo Cristo Jesus. Para que concordes, a uma boca, glorifiqueis ao Deus e Pai de nosso Senhor Jesus Cristo.
+    O Deus da perseverança e da consolação vos conceda que tenhais os mesmos sentimentos uns para com os outros, segundo Cristo Jesus, para que, com um só coração e uma só voz, glorifiqueis a Deus, Pai de Nosso Senhor Jesus Cristo.
 
     -- Rm 15, 5-6
 
-    Quem nos separará do amor de Cristo? A tribulação, ou a angústia, ou a perseguição, ou a fome, ou a nudez, ou o perigo, ou a espada?
+    Quem nos separará do amor de Cristo? A tribulação, a angústia, a perseguição, a fome, a nudez, o perigo ou a espada?
 
     -- Rm 8, 35
 
-    Se Deus é por nós, quem será contra nós?
+    Se Deus está por nós, quem estará contra nós?
 
     -- Rm 8, 31
 
-    E a esperança não traz confusão, porquanto o amor de Deus está derramado em nossos corações pelo Espírito Santo que nos foi dado.
+    E a esperança não engana, porque o amor de Deus foi derramado nos nossos corações pelo Espírito Santo que nos foi dado.
 
     -- Rm 5, 5
 
@@ -115,8 +115,8 @@ Resumo
 
 Perguntemos:
 
-* Como orei com estas palavras?
+* Como foi para mim rezar com estas palavras?
 
-* Que fragmento me tocou mais fortemente?
+* Que fragmento me tocou mais profundamente?
 
 * Que valor percebo eu nas cartas de unidade?

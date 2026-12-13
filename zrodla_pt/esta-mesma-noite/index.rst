@@ -14,7 +14,7 @@ Descrição do retiro:
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de reuniões em grupos
+    .. rubric:: Lista de esquemas de encontros em grupos
 
 .. toctree::
    conte-me.rst

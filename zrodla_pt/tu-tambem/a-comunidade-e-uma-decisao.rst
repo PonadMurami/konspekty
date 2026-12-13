@@ -6,121 +6,121 @@ Encontro 3. - A comunidade é uma decisão
 Objetivo
 ========
 
-Penúltimo ponto de conteúdo do retiro. Decididamente resumimos, reunimos, partilhamos experiências. Convencer para uma atitude aberta e ativa na própria vida, para sair além do próprio "eu".
+Penúltimo ponto de conteúdo do retiro. É claramente o momento de fazer o balanço, recolher, partilhar experiências. Convencer a uma atitude aberta e ativa na própria vida, a sair do próprio "eu".
 
 Para o animador
 ================
 
-**A todo o custo** evitar qualquer mesmo aparente lavagem cerebral. Não somos uma unidade de recrutamento, e se estes retiros são bons ou não não depende de forma alguma de quantas pessoas se apaixonaram pela Oásis e querem vir para ela. O encontro de hoje é longo, e os participantes também já estarão cansados - é preciso vigiar a sua dinâmica.
+**A todo o custo** evitar até a mais leve aparência de lavagem cerebral. Não somos um centro de recrutamento, e se estes retiros são bons ou não, não depende de forma alguma de quantas pessoas se apaixonaram pelo Oásis e querem fazer parte dele. O encontro de hoje é longo, e os participantes também já estarão cansados - é preciso vigiar a sua dinâmica.
 
 Oração
 ======
 
-Estamos após a conferência (Binia - melhores cumprimentos :P) sobre coragem para decisões e responsabilidade, sobre não desperdiçar tempo. Vale a pena seguir o impulso e rezar para que saibamos tirar coisas boas destes três dias independentemente de termos querido envolver-nos mais numa comunidade ou não.
+Estamos após a conferência sobre a coragem de decidir e a responsabilidade, sobre não desperdiçar o tempo. Vale a pena aproveitar o balanço e rezar para que saibamos tirar coisas boas destes três dias, quer queiramos envolver-nos mais numa comunidade, quer não.
 
 Introdução ao encontro
 =======================
 
-No primeiro dia perguntámo-nos onde estamos e o que isso nos dá. No segundo dia prestámos mais atenção ao facto de que além de nós há também outros com quem estamos de alguma forma ligados. Temos muito conhecimento, porque vimos muito. Conseguimos agora fazer algo com isto? O que nos deu?
+No primeiro dia perguntámo-nos onde estamos e o que isso nos dá. No segundo dia prestámos mais atenção ao facto de que além de nós há também outros com quem estamos de alguma forma ligados. Temos muito conhecimento, porque vimos muito. Conseguimos agora fazer algo com isto? O que nos trouxe?
 
 Decisões-chave
 ==============
 
-Gostaríamos hoje de começar o encontro ouvindo ou lendo uma obra.
+Gostaríamos hoje de começar o encontro ouvindo ou lendo uma canção.
 
-   | O sol brilha entre o nascer e o pôr do sol
+   | O sol brilhará entre o nascente e o poente
    | De passagem contornará a cidade de nuvens
    | A uns alimentará o dia com alcatrão, a outros com mel
-   | A este erguerá a cabeça, a esse apertará a corda
+   | A este erguerá a cabeça, àquele esticará a corda
    | Um pouco mais velho se tornará o que é jovem
    | Como se o pássaro sacudisse mais uma gota das penas
    | De passagem, de passagem
    | Como se sacudisse uma gota das penas
    |
-   | A estes sob os pés tapete de rosas, àqueles tronco
-   | Aos restantes - de passagem - qualquer coisa
-   | O frustrado envia queixa, o laureado escreve ode
-   | Uma vez o bem aparece como mal, uma vez o mal como bem
+   | A estes, sob os pés, um tapete de rosas; àqueles, um tronco
+   | Aos restantes - de passagem - uma coisa qualquer
+   | O frustrado envia queixas, o laureado escreve odes
+   | Ora o bem parece mal, ora o mal parece bem
    | A palavra cai no mar de palavras, como pedra na água
-   | Deixa círculo de pensamento mergulhando no fundo
+   | Deixa um círculo de pensamento ao afundar-se
    | De passagem, de passagem
-   | Círculo de pensamento mergulhando no fundo
+   | Um círculo de pensamento ao afundar-se
    |
-   | O quente saciado - tomado por fome incompreensível
-   | O faminto - de passagem - sacia a raiva
-   | A este vão de ponte, àquele casa com jardim
-   | A alguém importa algo, atrás de alguém vai algo
-   | Para perdição, para proveito e para dano
+   | O quente e saciado - tomado por uma fome incompreensível
+   | O faminto - de passagem - sacia-se de raiva
+   | A este o vão de uma ponte, àquele uma casa com jardim
+   | Alguém anda atrás de algo, algo anda atrás de alguém
+   | Para a perdição, para proveito e para dano
    | Como osso maliciosamente atirado entre cães
    | De passagem, de passagem
-   | Entre cães atirado osso
+   | Osso atirado entre cães
    |
    | Dançam, lutam, cospem fogo, sopram frio
-   | De passagem queimam em pó, cortam em gelo
-   | Arrancam a barba de palha do seu deus
-   | Para lhes dar palha de esperança, onça de ordem
-   | Tomam sonho por realidade, castigo por recompensa
-   | Reproduzindo curto scherzo seu sem notas
+   | De passagem reduzem a pó, transformam em gelo
+   | Puxam ao seu deus a barba de palha
+   | Para que lhes dê um fio de esperança, um grão de ordem
+   | Tomam o sonho por realidade, o castigo por recompensa
+   | Tocando o seu breve scherzo sem partitura
    | De passagem, de passagem
-   | Curto scherzo - sem notas
+   | Breve scherzo - sem partitura
    |
-   | Não já mais deste rima não deduzirei
-   | De passagem compondo canção amarga
-   | Consolação apenas adicionarei para adoçar
-   | Que nela dorme de passagem conteúdo importante
-   | Momento de luz entre o nascer e o pôr do sol
-   | Perante o qual é difícil simplesmente passar
+   | Nada mais desta rima vou tirar
+   | De passagem compondo um canto amargo
+   | Só um consolo acrescento, para adoçar
+   | Que nele dorme, de passagem, um conteúdo importante
+   | Um momento de luz entre o nascente e o poente
+   | Diante do qual é difícil simplesmente passar
    | De passagem, de passagem
    | Difícil simplesmente passar
    | Cidade de nuvens, momentos de felicidade
 
    -- Jacek Kaczmarski -- De passagem
 
-A vida decorre de passagem. Quer queiramos quer não, desde o início deste encontro já passaram várias dezenas de segundos de tempo. Mesmo que nos fechemos no quarto, a terra continuará a girar, e as estações a mudar.
+A vida decorre de passagem. Quer queiramos quer não, desde o início deste encontro já passaram várias dezenas de segundos. Mesmo que nos fechemos no quarto, a terra continuará a girar, e as estações a mudar.
 
 * Que parte da vossa vida acontece de passagem? Tentam controlar cada acontecimento ou antes deixam as coisas acontecerem?
 
-* Que áreas da vida são para vós suficientemente importantes para nunca permitir que outra pessoa decidisse por vós?
+* Que áreas da vida são para vós tão importantes que nunca permitiriam que outra pessoa decidisse por vós?
 
 * De que forma "gerem" a vossa vida? Tomaram decisões independentes sobre a escolha da escola, profissão, etc.?
 
-É normal que certas coisas aconteçam na nossa vida de passagem. Ninguém de nós, por exemplo, gostaria de ter de pensar sobre respirar ;). De passagem podem acontecer-nos coisas fantásticas...mas serão apenas aquelas coisas que não requerem tempo. De passagem não construiremos a Torre Eiffel, nem conquistaremos o Monte Evereste, não alcançaremos os nossos sonhos.
+É normal que certas coisas aconteçam na nossa vida de passagem. Nenhum de nós, por exemplo, gostaria de ter de pensar em respirar ;). De passagem podem acontecer-nos coisas fantásticas...mas serão apenas aquelas coisas que não requerem tempo. De passagem não construiremos a Torre Eiffel, nem conquistaremos o Evereste, nem alcançaremos os nossos sonhos.
 
-Na comunidade pode-se encontrar de passagem. Pode-se até estar lá vários anos. (de certa forma nós mesmos "de passagem" nos tornámos membros da Igreja quando os nossos pais nos batizaram)
+Numa comunidade pode-se ir parar de passagem. Pode-se até estar lá vários anos. (de certa forma nós mesmos "de passagem" nos tornámos membros da Igreja quando os nossos pais nos batizaram)
 
 * Gostariam que a pessoa com quem vão passar toda a vida vos escolhesse precisamente assim de passagem? (se alguém gosta de exemplos extremos, imaginem que o rapaz pede a rapariga em casamento, e ela lança uma moeda antes de responder)
 
-Ninguém de nós gostaria. Sentimos no coração que algo assim não nos convém. Não se podem tomar decisões tão importantes com o lançamento de uma moeda.
+Nenhum de nós gostaria. Sentimos no coração que algo assim não é digno de nós. Não se podem tomar decisões tão importantes atirando uma moeda ao ar.
 
-Ouçam tal descrição:
+Ouçam esta descrição:
 
-   "O seu princípio fundamental de vida era o amor. Não queriam magoar ninguém, e ajudavam a todos. Pelo menos uma vez por semana encontravam-se juntos e eram muito hospitaleiros. Cada um deles executava o trabalho que descobriu ter maior talento para ele. Tinham tal princípio que quando conversavam sempre com sinceridade, por isso ninguém deles tinha de se preocupar que alguém às suas costas o criticasse."
+   "O seu princípio fundamental de vida era o amor. Não queriam fazer mal a ninguém e queriam ajudar todos. Pelo menos uma vez por semana encontravam-se e eram muito hospitaleiros. Cada um deles fazia o trabalho para o qual tinha descoberto ter mais talento. Tinham por princípio que, quando conversavam, era sempre com sinceridade, por isso nenhum deles tinha de se preocupar com que alguém falasse mal dele pelas costas."
 
 
 * Gostariam de estar num tal grupo de pessoas?
 
 * É possível que tal grupo exista?
 
-Tal grupo existe. Esta descrição é a descrição, por exemplo, da Igreja. Encontramo-nos uma vez por semana afinal na Missa, o nosso princípio fundamental é o amor, a Igreja tem ensinamentos que dizem para não mentir.
+Tal grupo existe. Esta descrição é a descrição, por exemplo, da Igreja. Afinal, encontramo-nos uma vez por semana na Missa, o nosso princípio fundamental é o amor, a Igreja tem mandamentos que dizem para não mentir.
 
 * Por que razão então a Igreja não é assim?
 
-Quantas pessoas na Igreja pensam que tomaram uma decisão de longo prazo sobre tentar construir juntos tal grupo?
+Quantas pessoas na Igreja, na vossa opinião, tomaram a decisão duradoura de tentar construir juntas um grupo assim?
 
 A comunidade não cai do céu. A comunidade constrói-se, e para isso são necessárias as nossas decisões corajosas.
 
-* Nós ao virmos para a Igreja não esperamos também uma comunidade pronta e maravilhosa, que nos possa oferecer algo?
+* Ao virmos à Igreja, não esperamos também nós uma comunidade pronta e maravilhosa, que nos possa oferecer algo?
 
 Decisão sobre agir
 ===================
 
-Leiamos a oração de São Francisco:
+Leiamos a oração atribuída a São Francisco:
 
    | Ó Senhor, fazei de nós instrumentos da vossa paz,
    |
    | Para que semeemos o amor onde reina o ódio;
    | O perdão onde reina a ofensa;
-   | A unidade onde reina a dúvida;
+   | A fé onde reina a dúvida;
    | A esperança onde reina o desespero;
    | A luz onde reina a escuridão;
    | A alegria onde reina a tristeza.
@@ -136,17 +136,17 @@ Leiamos a oração de São Francisco:
    |
    | Por Cristo Senhor nosso. Ámen.
 
-* O terceiro desejo da terceira parte desta oração é-nos próximo? Por quê?
+* O terceiro desejo da terceira parte desta oração é-nos próximo? Porquê?
 
-* O que testemunha que São Francisco rezou por isto?
+* O que revela o facto de alguém ter rezado por isto?
 
-* O que nós mesmos antes procuramos ou conseguimos agir?
+* Nós próprios tendemos mais a procurar ou sabemos agir?
 
-São Francisco nasceu em 1181/1182. Ainda sabemos mais do que conseguimos encarnar na vida. Pode-se olhar para isto de pelo menos duas formas. A primeira forma é frustração - há mais de 800 anos nada mudou! A segunda forma é esperança - ainda há tanto para fazer, ainda há tantas coisas à espera de pessoas que as assumam.
+Continuamos a saber mais do que conseguimos pôr em prática. Pode-se olhar para isto de pelo menos duas formas. A primeira é a frustração - nada muda! A segunda é a esperança - ainda há tanto para fazer, ainda há tantas coisas à espera de pessoas que as assumam.
 
-* Qual abordagem me é próxima? O que vejo à minha volta motiva-me para agir ou desencoraja?
+* Que atitude me é mais próxima? O que vejo à minha volta motiva-me a agir ou desencoraja-me?
 
-.. warning:: Este é o momento chave!
+.. warning:: Este é o momento-chave!
 
 Leiamos:
 
@@ -154,11 +154,11 @@ Leiamos:
    | Alguém deveria reagir, ponto de interrogação.
    | (...)
    | Eu também me fazia tais perguntas, sozinho.
-   | E encontrava tal resposta – se alguém, então por que não eu?"
+   | E encontrava esta resposta – se alguém, então porque não eu?"
 
    -- Władysław Bartoszewski
 
-Este é o momento em que aparece a fé. A fé capacita-nos para sair além do nosso mundo, para a atividade. Para o acordo com o encontro consciente e participação. Tanto nos encontros de passagem como nos encontros planeados - saio para outros e quero construir algo juntos com eles. É a minha **decisão**.
+Este é o momento em que aparece a fé. A fé torna-nos capazes de sair do nosso mundo e de agir. De aceitar o encontro consciente e a participação. Tanto nos encontros de passagem como nos encontros planeados - vou ao encontro dos outros e quero construir algo juntamente com eles. É a minha **decisão**.
 
 * O que pode acompanhar tal decisão? (medo? temor? curiosidade? fé de que vou conseguir?)
 
@@ -167,53 +167,53 @@ Este é o momento em que aparece a fé. A fé capacita-nos para sair além do no
 Abertura para o "sempre novo"
 =============================
 
-Deus por razões só a Ele conhecidas não age "magicamente" pronunciando uma palavra, para que tudo esteja arrumado. Ainda há séculos espera pelo homem, até que ele se assuma à ação.
+Deus, por razões só a Ele conhecidas, não age "magicamente", pronunciando uma só palavra para que tudo fique arrumado. Há séculos que continua à espera de que o homem se decida a agir.
 
 Leiamos:
 
-   Dou graças ao meu Deus sempre, sempre que me lembro de ti nas minhas orações, ouvindo falar do teu amor e fé, que tens para com o Senhor Jesus e para com todos os santos. Que a tua participação na fé se mostre criativa no conhecimento mais profundo de toda a boa obra, [que há para realizar] entre vós para Cristo. Irmão, tive grande alegria e consolação por causa do teu amor, que [nomeadamente] os corações dos santos receberam de ti conforto
+   Dou graças ao meu Deus, lembrando-me sempre de ti nas minhas orações, ao ouvir falar do amor e da fé que tens para com o Senhor Jesus e para com todos os santos. Que a tua participação na fé se mostre criativa, para um conhecimento mais profundo de todo o bem que há a realizar entre vós, para Cristo. Tive grande alegria e consolação por causa do teu amor, irmão, pois os corações dos santos foram por ti reconfortados.
 
    -- Flm 4-7
 
 * Como entendem a expressão "participação criativa na fé"?
 
-Criativa e não reprodutiva. Por isso Deus não nos puxa à força para o mundo, espera pela nossa decisão, pela nossa vontade, pela nossa escolha. Espera até que nós queiramos criar algo. Quando damos o primeiro passo, mostra-se que Deus o deu séculos antes de nós e está e espera por nós.
+Criativa e não reprodutiva. Por isso Deus não nos puxa à força para o mundo, espera pela nossa decisão, pela nossa vontade, pela nossa escolha. Espera até que nós queiramos criar algo. Quando damos o primeiro passo, descobrimos que Deus o deu séculos antes de nós e está ali à nossa espera.
 
-A comunidade é lugar de encontro de pessoas que decidiram desta forma "sair do seu quarto", para fazer algo, criar, mudar.
+A comunidade é o lugar de encontro de pessoas que decidiram desta forma "sair do seu quarto", para fazer algo, criar, mudar.
 
 * O que resulta do facto de se encontrarem duas pessoas das quais cada uma quer ter "participação criativa"?
 
-É imprevisível! Tal encontro em nada se assemelha ao mundo arrumado de uma pessoa única. O encontro tem sempre em si algo deste desassossego criativo - porque não sei em que humor estará a pessoa com quem me vou encontrar, não posso programar o decorrer do encontro, nem escrever um guião (esquema) que abranja todas as respostas possíveis. Decorre como que entre pessoas, por isso não está na posse de ninguém. No encontro com outros estamos prontos para que tudo seja "sempre novo".
+É imprevisível! Tal encontro em nada se assemelha ao mundo arrumado de uma só pessoa. O encontro tem sempre em si algo de inquietação criativa - porque não sei de que humor estará a pessoa com quem me vou encontrar, não posso programar o decorrer do encontro, nem escrever um guião (esquema) que abranja todas as respostas possíveis. Decorre como que entre pessoas, por isso não está na posse de ninguém. No encontro com outros estamos prontos para que tudo seja "sempre novo".
 
-Quão imprevisíveis podem ser as consequências dos encontros leiamos:
+Leiamos quão imprevisíveis podem ser as consequências dos encontros:
 
-   Um dos dois que ouviram isto de João e seguiram Jesus era André, irmão de Simão Pedro. Este encontrou primeiro o seu irmão e disse-lhe: «Encontrámos o Messias» - isto é: Cristo. E trouxe-o a Jesus. Jesus, olhando para ele, disse: «Tu és Simão, filho de João, chamar-te-ás Cefas»  - isto é: Pedro. No dia seguinte [Jesus] decidiu ir para a Galileia. E encontrou Filipe. Jesus disse-lhe: «Segue-Me!». Filipe, porém, era de Betsaida, da cidade de André e Pedro. Filipe encontrou Natanael e disse-lhe: «Encontrámos Aquele de quem escreveu Moisés na Lei e os Profetas - Jesus, filho de José de Nazaré».
+   André, irmão de Simão Pedro, era um dos dois que ouviram João e seguiram Jesus. Encontrou primeiro o seu irmão Simão e disse-lhe: «Encontrámos o Messias» - que quer dizer Cristo. E levou-o a Jesus. Fitando os olhos nele, Jesus disse-lhe: «Tu és Simão, filho de João. Chamar-te-ás Cefas»  - que quer dizer Pedro. No dia seguinte, Jesus decidiu partir para a Galileia. Encontrou Filipe e disse-lhe: «Segue-Me». Filipe era de Betsaida, a cidade de André e de Pedro. Filipe encontrou Natanael e disse-lhe: «Encontrámos Aquele de quem escreveram Moisés, na Lei, e os Profetas: Jesus, filho de José, de Nazaré».
 
    -- Jo 1,40-45
 
 Parece-nos então pertinente o comentário:
 
-   O encontro de duas personalidades assemelha-se ao contacto de duas substâncias químicas: se ocorrer qualquer reação, ambas sofrem mudança.
+   O encontro de duas personalidades assemelha-se ao contacto de duas substâncias químicas: se ocorrer qualquer reação, ambas se transformam.
 
    -- Carl Gustav Jung
 
-Saindo assim para o encontro posso desde já assumir que ele me mudará. Não sei, porém, quão muito, nem de que forma. É para mim no pleno sentido da palavra - Mistério.
+Assim, quando vou a um encontro, posso partir do princípio de que ele me mudará. Não sei, porém, quanto, nem de que forma. É para mim no pleno sentido da palavra - Mistério.
 
 * Sentimo-nos já suficientemente seguros de nós mesmos para conseguirmos corajosamente "arriscar mudanças"?
 
-Desta coragem depende quão muito conseguiremos encontrar-nos com outros. Quando as pessoas têm medo de algo, instintivamente fecham-se naquilo que lhes é conhecido. Tentemos interpretar algumas imagens de pessoas que tentam ser abertas e pensam que são...
+Desta coragem depende até que ponto conseguiremos encontrar-nos com os outros. Quando as pessoas têm medo de algo, instintivamente fecham-se naquilo que lhes é conhecido. Tentemos interpretar algumas imagens de pessoas que tentam ser abertas e pensam que são...
 
-1. **Abertura como panela exposta à chuva, mas com o fundo para cima** (Estou contigo numa sala, mas não quero realmente encontro contigo.)
+1. **Abertura como panela exposta à chuva, mas com o fundo para cima** (Estou contigo numa sala, mas não quero realmente encontrar-me contigo.)
 
-2. **Abertura como panela exposta à chuva, mas com fundo furado** (Com um ouvido ouço, mas pelo outro sai. Não dou importância ao que dizes, não considero valioso.)
+2. **Abertura como panela exposta à chuva, mas com fundo furado** (Entra-me por um ouvido e sai-me pelo outro. Não dou importância ao que dizes, não o considero valioso.)
 
-3. **Abertura como panela exposta à chuva, mas cheia de sumo de framboesa até à borda** (Desde logo assumo que não me podes dizer nada, porque sei tudo. Venho para te dizer as minhas sabedorias, porque considero que precisas disso.)
+3. **Abertura como panela exposta à chuva, mas cheia de sumo de framboesa até à borda** (Desde logo assumo que não me podes dizer nada, porque sei tudo. Venho para te transmitir a minha sabedoria, porque considero que precisas disso.)
 
 4. **Abertura como panela exposta à chuva, mas suja por dentro com fuligem** (Filtro tão fortemente o que dizes através do prisma das próprias experiências, que ouço de ti o que quero ouvir.)
 
 5. **Abertura como panela exposta à chuva, que recolhe água fresca** (Bingo! Encontrámo-nos :P )
 
-Façamo-nos ainda tal pergunta:
+Façamo-nos ainda esta pergunta:
 
 * Qual dos obstáculos na tua opinião mais frequentemente impede a abertura para o encontro?
 
@@ -222,25 +222,25 @@ Ser participante consciente da vida
 
 Leiamos:
 
-   Vós sois o sal da terra. Mas se o sal perder o sabor, com que se há de salgar? Não serve para mais nada, senão para ser lançado fora e ser pisado pelos homens. Vós sois a luz do mundo. Não se pode esconder uma cidade situada sobre um monte. Não se acende também uma lâmpada e se coloca debaixo do alqueire, mas sobre o candeeiro, para que ilumine todos os que estão em casa.
+   Vós sois o sal da terra. Mas se ele perder a força, com que há de salgar-se? Não serve para nada, senão para ser lançado fora e pisado pelos homens. Vós sois a luz do mundo. Não se pode esconder uma cidade situada sobre um monte; nem se acende uma lâmpada para a colocar debaixo do alqueire, mas sobre o candelabro, onde brilha para todos os que estão em casa.
 
    -- Mt 5,13-15
 
 * Onde se realiza este acontecimento?
 
-É o sermão da montanha. Fora da cidade. As pessoas que lá se encontram tiveram de sair das suas casas. Tiveram de sair, para se encontrarem com Jesus.
+É o Sermão da Montanha. Fora da cidade. As pessoas que lá se encontram tiveram de sair das suas casas. Tiveram de sair, para se encontrarem com Jesus.
 
-* O que diz Jesus às pessoas que saem além daquilo que conhecem e vão atrás d'Ele?
+* O que diz Jesus às pessoas que saem daquilo que conhecem e vão atrás d'Ele?
 
 * O que isto significa para nós?
 
-As pessoas que se conheceram suficientemente para encontrar em si coragem para sair corajosamente em viagem são chamadas sal da terra e luz do mundo. Não fizeram nada além disto afinal, não tinham "maiores méritos". Simplesmente - queriam encontrar-se, ouvir.
+As pessoas que se conheceram a si mesmas o suficiente para encontrar em si a coragem de partir corajosamente em viagem são chamadas sal da terra e luz do mundo. Afinal, não fizeram mais nada, não tinham "maiores méritos". Simplesmente - queriam encontrar-se, ouvir.
 
-Terminamos a conversa sobre o fragmento com resumo do animador mais ou menos neste espírito: Tais pessoas formam pequenos grupos, que são criativos, que animam o seu ambiente, que intrigam outros. Não se pode passar indiferente junto de tais pessoas. Tais eram os primeiros cristãos. São necessários, para tirar outros da rotina, para que outros se façam a pergunta "por que razão fazem isto?", "por que razão se mantêm juntos?", "O que os une se são tão diferentes?". A sua existência é para outros provocação para a pergunta sobre o sentido da própria vida.
+Terminamos a conversa sobre o fragmento com um resumo do animador mais ou menos neste espírito: Tais pessoas formam pequenos grupos, que são criativos, que dão vida ao seu ambiente, que intrigam os outros. Não se pode passar indiferente ao lado de tais pessoas. Tais eram os primeiros cristãos. São necessários, para tirar outros da rotina, para que outros se façam a pergunta "por que razão fazem isto?", "por que razão se mantêm juntos?", "O que os une se são tão diferentes?". A sua existência é, para os outros, uma provocação a perguntarem-se pelo sentido da própria vida.
 
 São sal da terra e lutam pelo sabor da vida....
 
 Oração
 ======
 
-Pedido por um bom encontro concreto, que sei que terei no futuro próximo.
+Pedido para que corra bem um encontro concreto que sei que vou ter em breve.

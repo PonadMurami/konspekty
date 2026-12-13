@@ -6,110 +6,110 @@ Encontro 4 - Luta com a palavra - pela palavra
 Objetivo do Encontro
 ====================
 
-1.  Conscientizar-se de que nos encontramos com uma palavra que é Viva e pela qual devemos lutar agora.
-2.  Refletir sobre como tenho que lutar concretamente.
-3.  Conscientizar-se de que depende precisamente de CADA UM DE NÓS o que acontecerá com a palavra.
+1.  Tomar consciência de que nos encontrámos com uma palavra que é Viva e pela qual temos agora de lutar.
+2.  Refletir sobre como hei de lutar concretamente.
+3.  Tomar consciência de que é precisamente de CADA UM DE NÓS que depende o que vai acontecer à palavra.
 
 Introdução para o animador
 ==========================
 
-Este já é o último encontro deste retiro. Compartilhemos nele o que experimentamos aqui e o que aprendemos. Depois deste encontro e depois de terminar o retiro resta apenas uma coisa: nunca esquecer que a palavra é vida (ou seja, o que os membros do movimento Luz-Vida mais gostam ;) ). E ter consciência de que a palavra não é "apenas uma palavra", mas "toda uma palavra". Neste encontro tentaremos nos preparar para a luta pela palavra. Porque quem senão nós?
+Este já é o último encontro deste retiro. Partilhemos nele o que vivemos aqui e o que aprendemos. Depois deste encontro e do fim do retiro, resta apenas uma coisa: nunca esquecer que a palavra é vida (ou seja, aquilo de que os membros do movimento Luz-Vida mais gostam ;) ). E ter consciência de que a palavra não é "apenas uma palavra", mas "nada menos do que uma palavra". Neste encontro vamos procurar preparar-nos para a luta pela palavra. Porque, se não formos nós, quem será?
 
 Oração
 ======
 
-Por coragem, por colocar em prática o que ouvimos, pela habilidade de dar testemunho e transmitir aos outros conteúdos importantes para nós, palavras.
+Pela coragem, por pôr em prática o que ouvimos, pela capacidade de dar testemunho e de transmitir aos outros conteúdos e palavras importantes para nós.
 
 Introdução ao encontro
 ======================
 
-Há pouco escrevíamos em folhas esgotadas. Cada um escrevia um fragmento. E depois da nossa criação surgiu um livro. E é um livro contendo as Palavras de Deus.
+Há pouco escrevemos em folhas de papel artesanal. Cada um escreveu um fragmento. E depois, daquilo que criámos, nasceu um livro. E é um livro que contém as Palavras de Deus.
 
-*   Já vi alguma vez uma Sagrada Escritura assim?
+*   Já alguma vez vi uma Sagrada Escritura assim?
 
-*   Que sentimentos desperta em mim este maço de folhas amarradas com uma fita? O que é para mim?
+*   Que sentimentos desperta em mim este maço de folhas atadas com uma fita? O que é ele para mim?
 
 *   E o que é para mim a Sagrada Escritura que está agora diante de mim?
 
-A palavra que não deixa igual
-=============================
+A palavra que não nos deixa iguais
+==================================
 
-Ontem à noite celebramos a Palavra de Deus. Ouvimos a Deus. Em cada Santa Missa ouvimos a Deus. Nós mesmos lemos a Sagrada Escritura e ouvimos a Deus.
+Ontem à noite celebrámos a Palavra de Deus. Escutámos Deus. Em cada Santa Missa escutamos Deus. Nós próprios lemos a Sagrada Escritura e escutamos Deus.
 
-*   Como isso influencia a Tua vida?
+*   Como é que isso influencia a tua vida?
 
-Mesmo se te parece que lês e não acontece nada espetacular, isso não significa que esta Palavra não atue em Ti.
-Podes compará-lo à música. Tu a ouves e depois de algum tempo vêm à tua cabeça seus fragmentos - mesmo se não tentavas lembrar sua letra ou melodia. Aquilo que ouves, te forma. Te cria por dentro.
+Mesmo que te pareça que lês e não acontece nada de espetacular, isso não significa que esta Palavra não atue em ti.
+Podes compará-lo à música. Ouve-la e, passado algum tempo, vêm-te à cabeça fragmentos dela - mesmo que não tenhas tentado decorar a letra ou a melodia. Aquilo que ouves forma-te. Cria-te por dentro.
 
-*   Tens tal experiência?
+*   Tens uma experiência assim?
 
-A palavra que vivifica
-======================
+A palavra que dá vida
+=====================
 
-Ouvimos ontem numa das leituras na celebração sobre Ezequiel, que profetizava sobre os ossos por ordem de Deus, e estes reviveram.
+Ouvimos ontem, numa das leituras da celebração, falar de Ezequiel, que, por ordem de Deus, profetizou sobre os ossos, e estes voltaram à vida.
 
-   A mão do Senhor estava sobre mim. Ele me levou em espírito e me depositou no meio do vale, que estava cheio de ossos. Fez-me andar em volta deles em todas as direções. Havia muitíssimos sobre a superfície do vale e estavam completamente secos. Disse-me: «Filho do homem, poderão reviver estes ossos?». Eu respondi: «Senhor Deus, tu o sabes». Ele me disse: «Profetiza sobre estes ossos e dize-lhes: "Ossos secos, ouvi a palavra do Senhor! Assim diz o Senhor Deus a estes ossos: Eis que eu vou fazer entrar o espírito em vós, e vivereis. Porei nervos sobre vós, farei crescer carne sobre vós, cobrir-vos-ei de pele, porei espírito em vós e vivereis; e sabereis que eu sou o Senhor"». Eu profetizei como me fora ordenado; e enquanto eu profetizava, produziu-se um ruído, e eis um terremoto, e os ossos se juntaram, cada osso com o seu osso. Olhei, e eis que havia nervos sobre eles, a carne havia crescido e a pele os havia recoberto por cima; mas não havia espírito neles. Ele me disse: «Profetiza ao espírito, profetiza, filho do homem, e dize ao espírito: "Assim diz o Senhor Deus: Vem dos quatro ventos, espírito! Sopra sobre estes mortos para que vivam!"». Profetizei como ele me havia ordenado, e o espírito entrou neles; reviveram e puseram-se de pé: era um exército imenso, muito grande. Disse-me: «Filho do homem, estes ossos são toda a casa de Israel. Eis que eles dizem: "Secaram-se os nossos ossos, desvaneceu-se a nossa esperança, perecemos". Por isso, profetiza e dize-lhes: "Assim diz o Senhor Deus: Eis que eu abro os vossos túmulos; far-vos-ei sair dos vossos túmulos, povo meu, e vos levarei para a terra de Israel. E sabereis que eu sou o Senhor, quando abrir os vossos túmulos e vos fizer sair dos vossos túmulos, povo meu. Infundirei o meu espírito em vós e vivereis; estabelecer-vos-ei no vosso solo, e sabereis que eu, o Senhor, o digo e o faço"» - oráculo do Senhor.
+   A mão do Senhor desceu sobre mim; o Senhor levou-me em espírito e colocou-me no meio de um vale que estava cheio de ossos. Fez-me passar à volta deles, e eram muitíssimos sobre a superfície do vale e estavam completamente secos. Disse-me então: «Filho do homem, poderão estes ossos voltar à vida?» Eu respondi: «Senhor Deus, Vós o sabeis». Ele disse-me: «Profetiza sobre estes ossos e diz-lhes: Ossos secos, escutai a palavra do Senhor! Assim fala o Senhor Deus a estes ossos: Vou introduzir em vós o espírito e revivereis. Vou cobrir-vos de nervos, fazer crescer sobre vós a carne e revestir-vos de pele; infundirei em vós o espírito e revivereis. Então sabereis que Eu sou o Senhor». Profetizei como me fora ordenado e, enquanto eu profetizava, ouviu-se um ruído, houve um estremecimento, e os ossos aproximaram-se uns dos outros. Olhei e vi que se tinham coberto de nervos, que a carne tinha crescido e que a pele os revestia por cima; mas não havia neles espírito. Disse-me então o Senhor: «Profetiza ao espírito, profetiza, filho do homem, e diz ao espírito: Assim fala o Senhor Deus: Espírito, vem dos quatro ventos e sopra sobre estes mortos, para que revivam». Profetizei como Ele me tinha ordenado, e o espírito entrou neles; reviveram e puseram-se de pé - um exército muito, muito numeroso. Disse-me então: «Filho do homem, estes ossos são toda a casa de Israel. Eles dizem: "Os nossos ossos estão secos, a nossa esperança desvaneceu-se, estamos perdidos". Por isso, profetiza e diz-lhes: Assim fala o Senhor Deus: Vou abrir os vossos túmulos e fazer-vos sair deles, ó meu povo, para vos reconduzir à terra de Israel. Haveis de reconhecer que Eu sou o Senhor, quando abrir os vossos túmulos e deles vos fizer ressuscitar, ó meu povo. Infundirei em vós o meu espírito e revivereis. Hei de fixar-vos na vossa terra e reconhecereis que Eu, o Senhor, o disse e o hei de fazer» - oráculo do Senhor Deus.
 
    -- Ez 37, 1-14
 
-A Palavra de Deus vivifica. Tira dos túmulos. Vence a morte. É Vida. A Palavra de Deus é Ele mesmo, que age.
+A Palavra de Deus dá vida. Tira dos túmulos. Vence a morte. É Vida. A Palavra de Deus é Ele próprio, que age.
 
-*   O que significa que algo/alguém vive? O que está relacionado com isso?
+*   O que significa que algo/alguém está vivo? O que está ligado a isso?
 
 Criemos um mapa mental com as nossas ideias, cujo centro será "Vivo, ou seja..."
 
-.. note:: não se limitem: pode ser filosoficamente, biologicamente, psicologicamente
+.. note:: não se limitem: pode ser do ponto de vista filosófico, biológico, psicológico
 
 *   Eu quero ser vivificado?
 
-*   Penso que o meu ambiente precisa de vivificação? Está morto em algum aspecto?
+*   Penso que o meu ambiente precisa de ser vivificado? Está morto em algum aspeto?
 
 Luta pela palavra e com a palavra
 =================================
 
-Quando a palavra me vivifica, quando realmente me conscientizo do seu poder e do seu valor, não me resta outra coisa senão assumir a responsabilidade pelo seu destino. Como TRATÁ-LA A SÉRIO.
+Quando a palavra me dá vida, quando tomo verdadeiramente consciência do seu poder e do seu valor, não me resta outra coisa senão assumir a responsabilidade pelo seu destino. Como TRATÁ-LA A SÉRIO?
 
-*   O que significa segundo Vocês "tratar a palavra a sério"?
+*   Na vossa opinião, o que significa "levar a palavra a sério"?
 
-*   O que temos que fazer exatamente?
+*   O que é que temos de fazer, exatamente?
 
 Escutemos:
 
-   Uma mulher sonhou que entrava numa loja novinha no mercado e para sua surpresa viu Deus atrás do balcão. "-Posso comprar o que quiser?". "Tudo o que quiseres", disse Deus. Mal ousando acreditar nos seus próprios ouvidos, a mulher decidiu pedir as melhores coisas com as quais o homem só pode sonhar. "Quero paz de espírito e amor, e felicidade, e sabedoria, e liberdade do medo". E depois, após refletir, acrescentou: "Não só para mim, para todos na Terra". Deus sorriu. "Acho que me entendeste mal, minha querida - disse - aqui não vendemos frutas, apenas sementes.
+   Uma mulher sonhou que entrava numa loja novinha em folha, na praça, e, para sua surpresa, viu Deus atrás do balcão. "-Posso comprar o que eu quiser?". "Tudo o que quiseres", disse Deus. Mal se atrevendo a acreditar no que ouvia, a mulher decidiu pedir as melhores coisas com que uma pessoa pode sonhar. "Quero paz de espírito e amor, e felicidade, e sabedoria, e libertação do medo". E depois, após pensar um pouco, acrescentou: "Não só para mim, para todas as pessoas da Terra". Deus sorriu. "Acho que me entendeste mal, minha querida - disse Ele - aqui não vendemos frutos, só sementes.
 
-A Palavra de Deus é como sementes que são semeadas em nós (ver a parábola do semeador, da qual falava ontem Ania S. na introdução à Escola Nova).
-Agora nós temos que permitir a Deus cultivar o nosso jardim. E temos que lutar para que a semente semeada em nós não morra - não podemos deixá-la e esperar de braços cruzados.
+A Palavra de Deus é como sementes que são semeadas em nós (ver a parábola do semeador, de que falou ontem a Ania S. na introdução à Tenda do Encontro).
+Agora temos de deixar que Deus cultive o nosso jardim. E temos de lutar para que a semente lançada em nós não morra - não a podemos abandonar e esperar de braços cruzados.
 
-Deus nos dá uma ferramenta com a qual temos que lutar:
+Deus dá-nos uma arma com que havemos de lutar:
 
-   No mais, fortalecei-vos no Senhor e na força do seu poder. Revesti-vos da armadura de Deus para poderdes resistir às ciladas do Diabo. Pois a nossa luta não é contra o sangue e a carne, mas contra os Principados, contra as Potestades, contra os Dominadores deste mundo tenebroso, contra os Espíritos do Mal que estão nas alturas. Por isso, tomai a armadura de Deus, para que possais resistir no dia mau e, depois de terdes vencido tudo, manter-vos firmes. De pé, pois; cingida a vossa cintura com a Verdade e revestidos da Justiça como couraça, calçados os pés com o Zelo pelo Evangelho da paz, empunhando sempre o escudo da Fé, para que possais apagar com ele todos os dardos inflamados do Maligno. Tomai, também, o capacete da salvação e a espada do Espírito, que é a Palavra de Deus; sempre em oração e súplica, orando em toda ocasião no Espírito, vigiando juntos com perseverança e intercedendo por todos os santos, e também por mim, para que me seja dada a Palavra ao abrir a minha boca e possa dar a conhecer com coragem o Mistério do Evangelho, do qual sou embaixador entre cadeias, e possa falar dele corajosamente como convém.
+   Finalmente, fortalecei-vos no Senhor, pela força do seu poder. Revesti-vos da armadura de Deus, para poderdes resistir às ciladas do diabo. Porque a nossa luta não é contra a carne e o sangue, mas contra os Principados, contra as Potestades, contra os Dominadores deste mundo de trevas, contra os espíritos do mal que estão nos espaços celestes. Portanto, tomai a armadura de Deus, para que possais resistir no dia mau e permanecer firmes, depois de terdes vencido tudo. Permanecei firmes, tendo cingido os rins com a verdade, revestido a couraça da justiça e calçado os pés com o zelo de anunciar o Evangelho da paz. Embraçai sempre o escudo da fé, com o qual podereis apagar todas as setas incendiadas do Maligno. Tomai também o capacete da salvação e a espada do Espírito, que é a palavra de Deus - com toda a espécie de orações e de súplicas. Orai em todo o tempo no Espírito! Vigiai para isso com toda a perseverança e orai por todos os santos e também por mim, para que me seja dada a palavra quando abrir a boca, para anunciar com desassombro e liberdade o mistério do Evangelho, do qual sou embaixador acorrentado, para que dele fale com desassombro, como devo.
 
    -- Ef 6, 10-20
 
-*   Que funções cumpre a Palavra de Deus neste fragmento? A que deve servir?
+*   Que funções cumpre a Palavra de Deus neste fragmento? Para que deve servir?
 
 *   A Palavra de Deus é para mim uma Boa Nova?
 
-*   Quero compartilhar com outras pessoas esta Palavra vivificante?
+*   Quero partilhar com outras pessoas esta Palavra que dá vida?
 
 Luta com a palavra
 ==================
 
-*   Aconteceu com vocês ler algo na Sagrada Escritura que não entendiam ou que era estranho?
+*   Já vos aconteceu ler algo na Sagrada Escritura que não entendestes ou que vos pareceu estranho?
 
-Acontecerá que não entenderemos a Palavra. Ficaremos indignados e não saberemos do que se trata. Ficaremos desorientados. Acontecerá que alguém nos pergunte pela Palavra, e não saberemos a resposta. Esse não é motivo para desistir, para deixar essa Palavra sem resposta. Temos que indagar, temos que buscar, temos que nos informar.
+Vai acontecer não compreendermos a Palavra. Vamos ficar chocados e não saber do que se trata. Vamos ficar desorientados. Vai acontecer que alguém nos pergunte sobre a Palavra e nós não saibamos a resposta. Isso não é razão para desistir, para deixar essa Palavra sem resposta. Temos de investigar, de procurar, de nos informar.
 
-A segunda questão da luta com a palavra é encarná-la na vida. De modo que seja realmente VIVA. Leiamos:
+A segunda dimensão da luta com a palavra é pô-la em prática na vida. De modo que ela seja realmente VIVA. Leiamos:
 
-   Sabei-o, meus queridos irmãos: que cada um seja pronto para ouvir, lento para falar, lento para a ira. Pois a ira do homem não realiza a justiça de Deus. Por isso, rejeitando toda imundície e abundância de mal, acolhei com docilidade a Palavra semeada em vós, que é capaz de salvar as vossas almas. Ponde em prática a Palavra e não vos contenteis apenas em ouvi-la, enganando-vos a vós mesmos. Pois se alguém se contenta em ouvir a Palavra sem a pôr em prática, esse assemelha-se ao homem que contempla a sua imagem nativa num espelho: contempla-se, mas, ao sair, esquece-se de como é. Ao contrário, aquele que considera atentamente a Lei perfeita, a da liberdade, e nela persevera, não como ouvinte esquecido, mas como cumpridor dela, esse, praticando-a, será feliz.
+   Sabei, meus caríssimos irmãos: todo o homem deve ser pronto para ouvir, lento para falar e lento para se irar, porque a ira do homem não realiza a justiça de Deus. Por isso, rejeitai toda a impureza e todo o excesso de maldade e acolhei com docilidade a palavra em vós plantada, que pode salvar as vossas almas. Sede cumpridores da palavra e não apenas ouvintes, que a si mesmos se enganam. Porque, se alguém ouve a palavra e não a cumpre, é como o homem que contempla num espelho o seu rosto natural: olhou-se, retirou-se e logo esqueceu como era. Mas aquele que medita atentamente na lei perfeita, a lei da liberdade, e nela persevera, não como ouvinte esquecido, mas como cumpridor da obra, esse será feliz no que fizer.
 
    -- Tg 1, 19-25
 
 Aplicação
 =========
 
-Tanto já dissemos sobre a Palavra... Leiamos então a Palavra que hoje Deus nos dirige. Leiamos as leituras de hoje, reflitamos o que o Senhor Deus quer me dizer hoje e compartilhemos isso.
+Já falámos tanto sobre a Palavra... Leiamos então a Palavra que Deus hoje nos dirige. Leiamos as leituras de hoje, pensemos no que o Senhor Deus me quer dizer hoje e partilhemos isso.
 
-.. warning:: Queridos Animadores - adaptem esta parte ao vosso grupo: compartilhem uma leitura ou todas - deixo isso convosco ;)
+.. warning:: Queridos Animadores - adaptem esta parte ao vosso grupo: partilhem uma leitura ou todas - deixo isso convosco ;)
 
-Oração pela perseverança na luta pela Palavra e por cuidar da nossa sensibilidade à Palavra.
+Oração pela perseverança na luta pela Palavra e pelo cuidado com a nossa sensibilidade à Palavra.

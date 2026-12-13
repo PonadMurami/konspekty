@@ -6,51 +6,51 @@ Encontro 1 - Tal como fui conhecido
 Introdução para o animador
 ==========================
 
-O primeiro encontro de grupo tem a função de apresentação e integração, é o elo entre os outros pontos da sexta-feira - aprofunda os conteúdos da conferência e conduz à oração da noite. Seu objetivo mais importante é confrontar os participantes com o que significa a abertura na prática e compartilhar quais desafios estão associados a tal abordagem.
+O primeiro encontro de grupo serve para os participantes se conhecerem e se integrarem; faz a ligação entre os outros pontos da sexta-feira - aprofunda os conteúdos da conferência e prepara para a oração da noite. O seu objetivo principal é confrontar os participantes com o que significa a abertura na prática e partilhar os desafios que esta atitude traz consigo.
 
-**No final deste esboço encontram-se os materiais para imprimir que serão necessários durante o encontro!**
+**No final deste esquema encontram-se os materiais para imprimir que serão necessários durante o encontro!**
 
 Introdução
 ==========
 
-Começamos com a oração - forma a critério do animador, com ênfase particular no pedido de abertura uns para com os outros. Se houver necessidade (participantes que não têm experiência de encontros de partilha em pequenos grupos), o animador apresenta brevemente o conceito dos encontros de grupo e discute as regras. Começamos compartilhando o que nasceu em nós ao ouvir a conferência, começamos imediatamente mergulhando e vivendo o conteúdo do retiro. A abertura está ligada ao desvelamento e à prontidão para ser ferido - é isso que acontece no espaço do pequeno grupo, ainda não nos conhecemos, não sabemos nada um do outro, mas queremos despertar em nós a abertura uns para com os outros. Ao responder às perguntas abaixo, pedimos que a pessoa se apresente, se alguém não quiser responder, que apenas se apresente.
+Começamos pela oração - a forma fica ao critério do animador, com especial ênfase no pedido de abertura uns aos outros. Se for necessário (participantes sem experiência de encontros de partilha em pequeno grupo), o animador apresenta brevemente a ideia dos encontros de grupo e explica as regras. Começamos por partilhar o que nasceu em nós ao ouvir a conferência; mergulhamos logo de início no conteúdo do retiro e vivemo-lo. A abertura implica expor-se e estar disposto a ser ferido - é precisamente isso que acontece no espaço do pequeno grupo: ainda não nos conhecemos, não sabemos nada uns dos outros, mas queremos despertar em nós a abertura uns aos outros. Ao responder às perguntas abaixo, pedimos a cada pessoa que se apresente; se alguém não quiser responder, basta que se apresente.
 
-* Que conteúdos da conferência ressoam mais com o que está acontecendo ultimamente na minha vida?
-* Que perspectiva sobre a vivência deste retiro o que ouvi traçou para mim?
-* Tenho no coração um desejo particular em relação a este retiro?
+* Que conteúdos da conferência mais ressoam com o que tem acontecido ultimamente na minha vida?
+* Que perspetiva para viver este retiro me abriu o que ouvi?
+* Trago no coração algum desejo especial em relação a este retiro?
 
 Fé aberta
 =========
 
-Maciej Biskup OP, em um de seus artigos, explicou a etimologia da palavra "Igreja" (em polonês "Kościół"):
+Maciej Biskup OP, num dos seus textos, explicou a etimologia da palavra "Igreja" (em polaco "Kościół"):
 
-    Uma Igreja sem coração é uma Igreja-fortaleza, um castelo fortificado. Literalmente, é isso que significa em polonês a palavra "kościół", que adotamos do tcheco (kostel), e o tcheco da palavra latina castellum (fortaleza). Enquanto isso, do grego (ekklesia), a Igreja significa a convocação do povo, que não se fecha em uma fortaleza, mas sai para o mundo com o coração aberto, para continuar a convocar, como ele mesmo foi convocado.
+    Uma Igreja sem coração é uma Igreja-fortaleza, um castelo fortificado. É isso que significa literalmente, em polaco, a palavra "kościół", que recebemos do checo (kostel), e o checo da palavra latina castellum (fortaleza). Já do grego (ekklesia), Igreja significa a convocação do povo, que não se fecha numa fortaleza, mas sai para o mundo de coração aberto, para continuar a convocar, tal como ele próprio foi convocado.
 
-    -- ”A Igreja que tem coração” de 24.06.2022
+    -- ”A Igreja que tem coração”, de 24.06.2022
 
 * Qual é a minha experiência de Igreja?
-* Que imagem me é mais próxima - a Igreja fortaleza ou a Igreja que é a convocação do povo saindo para o mundo?
+* Que imagem me é mais próxima - a da Igreja-fortaleza ou a da Igreja que é a convocação do povo que sai para o mundo?
 
-Quando a Igreja foi enviada por Cristo aos quatro cantos do mundo para convocar todos ao seu Nome (Mc 16,15), começou a entrar em contato com novos costumes, novas culturas, novas correntes de pensamento que ultrapassavam o mundo interior do judaísmo da época, no qual o cristianismo nasceu. Cada encontro era uma oportunidade de encontrar pontos em comum para mostrar da forma mais simples possível a universalidade de Jesus para todos (Discurso de Paulo no Areópago - At 17,16-34). O ambiente impregnava-se do ensinamento dos Apóstolos, enquanto os novos crentes combinavam em si sua herança com o acervo da Boa Nova. Vemos em nossos tempos que a inculturação, isto é, a entrada do Evangelho na vida de diferentes povos, deixa bons frutos, mas exige um trabalho intenso para "conectar mundos". Podemos citar como exemplo diferentes Igrejas que criaram seus próprios costumes ao longo dos séculos:
+Quando a Igreja foi enviada por Cristo aos quatro cantos do mundo para convocar todos em Seu Nome (Mc 16,15), começou a entrar em contacto com novos costumes, novas culturas, novas correntes de pensamento, que ultrapassavam o mundo interior do judaísmo da época, no qual o cristianismo nasceu. Cada encontro era uma oportunidade de encontrar pontos comuns, para mostrar da forma mais simples possível a universalidade de Jesus para todos (o discurso de Paulo no Areópago - At 17,16-34). O ambiente impregnava-se do ensinamento dos Apóstolos, e os novos crentes uniam em si a sua herança e o património da Boa Nova. Vemos nos nossos tempos que a inculturação, isto é, a entrada do Evangelho na vida dos diferentes povos, dá bons frutos, mas exige um trabalho intenso para "ligar mundos". Podemos dar como exemplo diferentes Igrejas que criaram os seus próprios costumes ao longo dos séculos:
 
 Japão
-    Os cristãos ocultos (Kakure-kirishitan) durante dois séculos de perseguições (séculos XVII-XVIII), para manter a tradição de viver a Eucaristia, apesar da falta de presbíteros, usavam arroz e saquê para celebrar a Ação de Graças em liturgias organizadas em comum. Atualmente, os padres, em vez de beijar o altar, curvam-se diante dele em sinal de maior respeito.
+    Os cristãos ocultos (Kakure-kirishitan), durante cerca de 250 anos de proibição do cristianismo (1614-1873), para manter a tradição de viver a Eucaristia apesar da falta de presbíteros, usavam arroz e saké para celebrar a Ação de Graças em liturgias organizadas em comunidade. Hoje, os padres, em vez de beijarem o altar, inclinam-se diante dele em sinal do mais profundo respeito.
 
 Egito
-    Os cristãos desde os primeiros séculos usam o símbolo ankh como sinal de vida, de ressurreição. Nos dias de hoje, ele aparece nas estolas dos presbíteros e nas mãos dos cristãos tatuados.
+    Os cristãos usam desde os primeiros séculos o símbolo ankh como sinal da vida e da ressurreição. Hoje aparece nas estolas dos presbíteros e tatuado nas mãos de cristãos.
 
-Vendo a beleza das diferentes Igrejas, podemos nos perguntar: onde estava o germe dessa riqueza? Um dos primeiros protagonistas da conquista das pessoas para Cristo foi São Paulo, chamado o Apóstolo das Nações. Ele ia a toda parte e a todos para ganhar o maior número possível para o Evangelho. Ele confessa que, para ganhar as pessoas, "fez-se tudo para todos" (1 Cor 9, 20-22). Para ser um com o outro, ele fazia conscientemente a escolha de se adaptar ao outro, para que ele tivesse uma sensação de proximidade e de vínculo sendo criado.
+Vendo a beleza das diferentes Igrejas, podemos perguntar-nos: onde estava o germe desta riqueza? Um dos primeiros protagonistas da conquista de pessoas para Cristo foi São Paulo, chamado o Apóstolo dos Gentios. Navegava para toda a parte e ia ao encontro de todos, para ganhar muitos para o Evangelho. Ele próprio confessa que, para ganhar as pessoas, "se fez tudo para todos" (1 Cor 9, 20-22). Para estar em comunhão com o outro, escolhia conscientemente adaptar-se a ele, para que este sentisse proximidade e um laço a criar-se entre ambos.
 
-* Com que frequência tento me colocar "no lugar de alguém" e ouvir o outro lado? O que é mais difícil para mim nisso?
-* Você já ouviu em sua vida que sabe ouvir ou que "ouviu alguém"?
-* Quando foi a última vez que você ficou mais tempo com alguém no ponto de ônibus, embora não conheça tão bem essa pessoa? Quando você fez por alguém 2000 passos em vez de 1000? (Mt 5,41)?
+* Com que frequência procuro "pôr-me no lugar" de alguém e ouvir o outro lado? O que é para mim mais difícil nisso?
+* Já te disseram alguma vez que sabes ouvir, ou que "ouviste mesmo" alguém?
+* Quando foi a última vez que ficaste mais tempo com alguém na paragem do autocarro, embora não conhecesses bem essa pessoa? Quando foi a última vez que deste por alguém 2000 passos em vez de 1000 (Mt 5,41)?
 
 Jesus como Aquele que é aberto
 ==============================
 
-Como vemos, a Igreja desde o início era mais diversa do que pode nos parecer. Diferentes movimentos, comunidades, carismas continuam a se interpenetrar e a se completar nela. No entanto, essa não é uma característica própria apenas da Igreja contemporânea, pois o mesmo acontecia com o judaísmo na época em que o Senhor Jesus ensinava. Olhemos agora brevemente para as diferentes facções judaicas que existiam então.
+Como vemos, a Igreja desde o início foi mais diversa do que nos pode parecer. Diferentes movimentos, comunidades e carismas continuam a interpenetrar-se e a completar-se nela. No entanto, isto não é uma característica exclusiva da Igreja de hoje, pois o mesmo acontecia com o judaísmo no tempo em que o Senhor Jesus ensinava. Olhemos agora brevemente para as diferentes correntes judaicas que então existiam.
 
-.. note:: O animador coloca as placas no meio, para que cada participante do encontro possa ver.
+.. note:: O animador coloca os cartazes no centro, de modo que todos os participantes os possam ver.
 
 .. image:: saduceusze.jpg
    :align: center
@@ -64,66 +64,68 @@ Como vemos, a Igreja desde o início era mais diversa do que pode nos parecer. D
 .. image:: zeloci.jpg
    :align: center
 
-Após ler cada uma das descrições, o animador faz perguntas:
+Depois da leitura de cada uma das descrições, o animador faz as perguntas:
 
-* Que reflexões nasceram em mim após ler as descrições das diferentes facções?
+* Que reflexões nasceram em mim depois de ler as descrições das diferentes correntes?
 
-* O que o cristianismo assumiu de cada uma delas?
+* O que é que o cristianismo recebeu de cada uma delas?
 
-Os primeiros cristãos, assim como os saduceus, celebravam eles mesmos a Eucaristia, acreditavam na imortalidade como os fariseus, criavam comunidades e uma mística a exemplo dos essênios, e reconheciam a essência da liberdade pessoal como os zelotes. A abertura e o fato de beber dos outros estão inscritos em nossa fé pelo próprio Jesus Cristo. Supõe-se que alguns apóstolos eram representantes de facções particulares - o Evangelho nos dá, por exemplo, a informação sobre Simão, que tinha o apelido de "zelote" - em grego zelotes, o que pode indicar uma pertença aos zelotes, da mesma forma Judas é às vezes contado neste grupo. João Batista, devido ao seu modo de vida eremítico, é considerado por algumas fontes como um essênio, assim como seus discípulos que depois seguiram Jesus. Sabemos também que Nicodemos era fariseu.
+Os primeiros cristãos, tal como os saduceus, prestavam culto no Templo, acreditavam na imortalidade como os fariseus, formavam comunidades e viviam uma mística à maneira dos essénios, e reconheciam a importância da liberdade pessoal como os zelotes. A abertura e o saber receber dos outros foram inscritos na nossa fé pelo próprio Jesus Cristo. Supõe-se que alguns apóstolos fossem representantes de diferentes correntes - o Evangelho fala-nos, por exemplo, de Simão, que tinha o cognome de "Zelote" - em grego zelotes, o que pode indicar que pertencia aos zelotes; também Judas é por vezes incluído neste grupo. João Batista, devido ao seu modo de vida eremítico, é considerado por algumas fontes um essénio, tal como os seus discípulos, que mais tarde seguiram Jesus. Sabemos também que Nicodemos era fariseu.
 
-* Que semelhanças vejo entre as facções da época e a Igreja de hoje?
+* Que semelhanças vejo entre as correntes daquele tempo e a Igreja de hoje?
 
-O Messias queria ter em seu círculo mais próximo representantes de diferentes opiniões! Sua abertura aos outros manifestava-se também durante muitos encontros descritos nas páginas do Evangelho.
+O Messias quis ter no Seu círculo mais próximo representantes de diferentes opiniões! A Sua abertura aos outros manifestava-se também em muitos encontros descritos nas páginas do Evangelho.
 
-Leiamos agora alguns fragmentos de exemplo.
+Leiamos agora alguns fragmentos como exemplo.
 
-.. note:: Os participantes do encontro se dividem em pares, cada dupla recebe um dos fragmentos abaixo e toma conhecimento dele em silêncio.
+.. note:: Os participantes do encontro juntam-se em pares; cada par recebe um dos fragmentos abaixo e lê-o em silêncio.
 
 Primeiro fragmento:
 
-    | Jesus veio a saber que os fariseus tinham ouvido dizer que ele reunia mais discípulos e batizava mais que João. (Na verdade, não era o próprio Jesus que batizava, mas os seus discípulos.) Então Jesus deixou a Judeia e voltou para a Galileia. Precisava atravessar a Samaria. Chegou, pois, a uma cidade da Samaria, chamada Sicar, perto da propriedade que Jacó tinha dado a seu filho José. Havia ali o poço de Jacó. Jesus, cansado da viagem, sentou-se junto ao poço. Era por volta do meio-dia.
-    | Veio uma mulher da Samaria tirar água. Jesus lhe disse: "Dá-me de beber". Os seus discípulos tinham ido à cidade comprar mantimentos. Disse-lhe a mulher samaritana: "Como é que tu, sendo judeu, pedes de beber a mim, que sou uma mulher samaritana?" (De fato, os judeus não se dão com os samaritanos.) Respondeu-lhe Jesus: "Se conhecesses o dom de Deus e quem é aquele que te diz: 'Dá-me de beber', tu lhe pedirias, e ele te daria água viva". Disse-lhe a mulher: "Senhor, não tens com que tirar água, e o poço é fundo. Onde tens, pois, essa água viva? Serás tu, porventura, maior que o nosso pai Jacó, que nos deu este poço, do qual ele mesmo bebeu e também os seus filhos e o seu gado?" Jesus lhe respondeu: "Todo aquele que bebe desta água terá sede de novo. Mas quem beber da água que eu lhe darei, esse nunca mais terá sede. E a água que eu lhe der se tornará nele uma fonte de água que jorra para a vida eterna". Disse-lhe a mulher: "Senhor, dá-me dessa água, para que eu não tenha mais sede, nem precise vir aqui tirá-la". Disse-lhe Jesus: "Vai chamar teu marido e volta aqui". A mulher respondeu: "Não tenho marido". Jesus lhe disse: "Disseste bem que não tens marido, pois tiveste cinco maridos, e o que tens agora não é teu marido; nisso falaste a verdade". Disse-lhe a mulher: "Senhor, vejo que és um profeta. Nossos pais adoraram neste monte, mas vós dizeis que é em Jerusalém o lugar onde se deve adorar". Jesus lhe disse: "Acredita-me, mulher: vem a hora em que nem neste monte, nem em Jerusalém adorareis o Pai. Vós adorais o que não conheceis; nós adoramos o que conhecemos, porque a salvação vem dos judeus. Mas vem a hora, e é agora, em que os verdadeiros adoradores adorarão o Pai em espírito e verdade; pois tais são os adoradores que o Pai procura. Deus é espírito, e aqueles que o adoram devem adorá-lo em espírito e verdade". A mulher lhe disse: "Sei que vem o Messias (que se chama Cristo). Quando ele vier, nos anunciará todas as coisas". Disse-lhe Jesus: "Sou eu, que falo contigo".
+    | Quando Jesus soube que os fariseus tinham ouvido dizer que Ele fazia mais discípulos e batizava mais do que João - embora não fosse o próprio Jesus que batizava, mas os seus discípulos -, deixou a Judeia e voltou de novo para a Galileia. Tinha de passar pela Samaria. Chegou, pois, a uma cidade da Samaria chamada Sicar, junto da propriedade que Jacob tinha dado a seu filho José. Ali estava o poço de Jacob. Jesus, cansado da caminhada, sentou-Se à beira do poço. Era por volta do meio-dia.
+    | Chegou entretanto uma mulher da Samaria para tirar água. Disse-lhe Jesus: «Dá-Me de beber». Os discípulos tinham ido à cidade comprar alimentos. Respondeu-Lhe a samaritana: «Como é que Tu, sendo judeu, me pedes de beber, a mim que sou samaritana?» De facto, os judeus não se dão com os samaritanos. Disse-lhe Jesus: «Se conhecesses o dom de Deus e quem é Aquele que te diz: 'Dá-Me de beber', tu é que Lhe pedirias e Ele te daria água viva». Respondeu-Lhe a mulher: «Senhor, Tu nem sequer tens um balde e o poço é fundo: donde Te vem a água viva? Serás Tu maior do que o nosso pai Jacob, que nos deu este poço, do qual ele mesmo bebeu, com os seus filhos e os seus rebanhos?» Disse-lhe Jesus: «Todo aquele que bebe desta água voltará a ter sede. Mas aquele que beber da água que Eu lhe der nunca mais terá sede: a água que Eu lhe der tornar-se-á nele uma nascente que jorra para a vida eterna». «Senhor, - suplicou a mulher - dá-me dessa água, para que eu não sinta mais sede e não tenha de vir aqui buscá-la». Disse-lhe Jesus: «Vai chamar o teu marido e volta aqui». A mulher respondeu: «Não tenho marido». Jesus replicou: «Disseste bem que não tens marido, pois tiveste cinco e aquele que tens agora não é teu marido. Neste ponto falaste verdade». Disse-Lhe a mulher: «Senhor, vejo que és profeta. Os nossos pais adoraram neste monte e vós dizeis que é em Jerusalém que se deve adorar». Disse-lhe Jesus: «Mulher, acredita em Mim: Vai chegar a hora em que nem neste monte nem em Jerusalém adorareis o Pai. Vós adorais o que não conheceis; nós adoramos o que conhecemos, porque a salvação vem dos judeus. Mas vai chegar a hora - e já chegou - em que os verdadeiros adoradores hão de adorar o Pai em espírito e verdade, pois são esses os adoradores que o Pai deseja. Deus é espírito e os seus adoradores devem adorá-l'O em espírito e verdade». Disse-Lhe a mulher: «Eu sei que há de vir o Messias, isto é, Aquele a quem chamam Cristo. Quando vier, há de anunciar-nos todas as coisas». Respondeu-lhe Jesus: «Sou Eu, que estou a falar contigo».
 
     -- Jo 4,1-26
 
 Segundo fragmento:
 
-    Tendo entrado em Jericó, Jesus atravessava a cidade. Havia ali um homem chamado Zaqueu, chefe de publicanos e rico. Procurava ver quem era Jesus, mas não podia por causa da multidão, pois era de pequena estatura. Correu então à frente e subiu num sicômoro para vê-lo, porque Jesus devia passar por ali. Quando Jesus chegou àquele lugar, levantou os olhos e disse-lhe: "Zaqueu, desce depressa, pois hoje devo ficar em tua casa". Ele desceu imediatamente e o recebeu com alegria. Aos verem isso, todos murmuravam, dizendo: "Ele foi hospedar-se na casa de um pecador!" Zaqueu, porém, de pé, disse ao Senhor: "Senhor, eis que eu dou a metade dos meus bens aos pobres, e se defraudei a alguém, restituo quatro vezes mais". Jesus lhe disse: "Hoje a salvação entrou nesta casa, porque também este é filho de Abraão. Pois o Filho do Homem veio procurar e salvar o que estava perdido".
+    Jesus entrou em Jericó e começou a atravessar a cidade. Vivia ali um homem rico chamado Zaqueu, que era chefe de publicanos. Procurava ver quem era Jesus, mas, devido à multidão, não podia vê-l'O, porque era de pequena estatura. Então correu mais à frente e subiu a um sicómoro, para ver Jesus, que havia de passar por ali. Quando Jesus chegou ao local, olhou para cima e disse-lhe: «Zaqueu, desce depressa, que Eu hoje devo ficar em tua casa». Ele desceu rapidamente e recebeu Jesus com alegria. Ao verem isto, todos murmuravam, dizendo: «Foi hospedar-Se em casa de um pecador». Entretanto, Zaqueu apresentou-se ao Senhor, dizendo: «Senhor, vou dar aos pobres metade dos meus bens e, se causei qualquer prejuízo a alguém, restituirei quatro vezes mais». Disse-lhe Jesus: «Hoje entrou a salvação nesta casa, porque Zaqueu também é filho de Abraão. Com efeito, o Filho do homem veio procurar e salvar o que estava perdido».
 
     -- Lc 19,1-10
 
 Terceiro fragmento:
 
-    Partindo dali, Jesus retirou-se para a região de Tiro e Sidônia. E eis que uma mulher cananéia, vinda daqueles arredores, gritava: "Senhor, Filho de Davi, tem piedade de mim! Minha filha é cruelmente atormentada por um demônio". Mas ele não lhe respondeu palavra. Seus discípulos aproximaram-se e lhe pediram: "Manda-a embora, pois vem gritando atrás de nós". Ele respondeu: "Não fui enviado senão às ovelhas perdidas da casa de Israel". Mas ela veio prostrar-se diante dele, dizendo: "Senhor, socorre-me!" Ele respondeu: "Não é bom pegar o pão dos filhos e jogá-lo aos cachorrinhos". Ela disse: "Sim, Senhor, mas também os cachorrinhos comem as migalhas que caem da mesa de seus donos". Então Jesus lhe disse: "Ó mulher, grande é a tua fé! Seja feito como queres". E a partir daquela hora, sua filha ficou curada.
+    Jesus partiu dali e retirou-Se para os lados de Tiro e Sidónia. Então, uma mulher cananeia, vinda daqueles arredores, começou a gritar: «Senhor, Filho de David, tem compaixão de mim. Minha filha está cruelmente atormentada por um demónio». Mas Jesus não lhe respondeu uma palavra. Os discípulos aproximaram-se e pediram-Lhe: «Atende-a, porque ela vem a gritar atrás de nós». Jesus respondeu: «Não fui enviado senão às ovelhas perdidas da casa de Israel». Mas a mulher veio prostrar-se diante d'Ele, dizendo: «Socorre-me, Senhor». Ele respondeu: «Não está certo tirar o pão dos filhos para o lançar aos cachorrinhos». Mas ela insistiu: «É verdade, Senhor; mas também os cachorrinhos comem das migalhas que caem da mesa de seus donos». Então Jesus respondeu-lhe: «Mulher, é grande a tua fé. Faça-se como desejas». E, a partir daquele momento, a sua filha ficou curada.
 
     -- Mt 15,21-28
 
 
-Após a leitura em silêncio, cada dupla conta brevemente do que tratava seu fragmento. Em seguida, o animador faz perguntas:
+Depois da leitura em silêncio, cada par conta brevemente de que tratava o seu fragmento. Em seguida, o animador faz as perguntas:
 
-* O que une todos esses encontros?
-* Em que se manifestava a abertura de Jesus para com essas pessoas?
+* O que une todos estes encontros?
+* Em que se manifestava a abertura de Jesus a estas pessoas?
 
-No contato com os outros, a origem, a profissão ou o sexo não tinham nenhuma importância para Jesus. Ele via antes de tudo o homem, não o que ele faz - não importa se alguém era pescador, cobrador de impostos, centurião. Cada um tinha em si um potencial, cada um era para Ele interessante de alguma maneira, Ele estava curioso por cada um.
+No contacto com os outros, a origem, a profissão ou o sexo não tinham para Jesus nenhuma importância. Via antes de mais a pessoa, e não aquilo de que se ocupava - fosse ela pescador, publicano ou centurião. Cada um tinha em si um potencial, cada um era para Ele, de algum modo, interessante; tinha curiosidade por cada um.
 
 Abertura e curiosidade
 ======================
 
-A curiosidade está indissociavelmente ligada à abertura. Deus não está apenas fascinado por cada um de nós, Ele mesmo é Aquele que intriga - aparece na sarça ardente, na coluna de fogo ou na nuvem, Jesus por sua pessoa desperta interesse e espanto.
+A curiosidade está indissociavelmente ligada à abertura. Deus não só está fascinado por cada um de nós, como Ele próprio é Aquele que intriga - manifesta-Se na sarça ardente, na coluna de fogo ou na nuvem; Jesus, com a Sua pessoa, desperta interesse e espanto.
 
-* O que me intriga pessoalmente mais em Deus?
-* Quanto há ainda em mim de curiosidade sobre como Ele é?
+* O que é que, pessoalmente, mais me intriga em Deus?
+* Quanta curiosidade ainda há em mim sobre como Ele é?
 * Qual é a minha experiência do mistério que atrai?
 
-Às vezes aceitamos em nossa fé que algo já é tão óbvio, tão ouvido, que a necessidade de fazer perguntas deixa de nascer em nós. Da mesma forma com a atitude em relação às pessoas ao redor, conhecemos alguém de cor e supomos que não nos surpreenderá mais com nada, ou reconhecemos de antemão o que podemos esperar de alguém. A chave para a abertura é a curiosidade pela outra pessoa e pelo que ela pode trazer por si mesma à nossa vida.
+Por vezes admitimos, na nossa fé, que algo já é tão óbvio, tão ouvido, que deixa de nascer em nós a necessidade de fazer perguntas. O mesmo acontece com a nossa atitude para com as pessoas à nossa volta: conhecemos alguém de trás para a frente e partimos do princípio de que já não nos vai surpreender com nada, ou decidimos de antemão o que podemos esperar de alguém. A chave da abertura é a curiosidade pela outra pessoa e pelo que ela pode trazer à nossa vida.
 
 * O que me ajuda a ser aberto?
-* Com que frequência mostro aos outros meu interesse?
-* O que me fascina mais frequentemente nas outras pessoas?
+* Com que frequência mostro aos outros o meu interesse por eles?
+* O que mais me fascina nas outras pessoas?
 
 Leiamos para terminar:
 
-    Este fragmento provém do final do Hino ao Amor de São Paulo - por enquanto não somos capazes nem de amar perfeitamente, nem de conhecer plenamente ou compreender o outro homem. No entanto, isso não significa que não devamos tentar. Daqui a pouco iremos para a oração da noite - não suponhamos imediatamente o que queremos que aconteça lá, na medida do possível tentemos nos livrar das expectativas e ter simplesmente em nós a abertura para o que Deus quer nos transmitir. Paremo-nos e despertemos em nós a curiosidade dirigida tanto Àquele diante de Quem estaremos, quanto às pessoas com quem rezaremos juntos. Deixemo-nos surpreender.
+    Agora vemos como num espelho, de maneira confusa; depois, veremos face a face. Agora conheço de modo imperfeito; depois, conhecerei como sou conhecido.
 
     -- 1 Cor 13,12
+
+Este fragmento vem do final do Hino à Caridade de São Paulo - por agora não somos capazes nem de amar perfeitamente, nem de conhecer ou compreender plenamente o outro. Isso não significa, porém, que não devamos tentar. Daqui a pouco iremos para a oração da noite - não decidamos de antemão o que queremos que aconteça nela; na medida do possível, procuremos libertar-nos das expectativas e ter simplesmente em nós abertura ao que Deus nos quer transmitir. Paremos e despertemos em nós a curiosidade, tanto por Aquele diante de Quem nos vamos colocar, como pelas pessoas com quem vamos rezar. Deixemo-nos surpreender.

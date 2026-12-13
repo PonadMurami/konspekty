@@ -6,31 +6,31 @@ Encontro 3 - O riso de Sara
 Objetivo do encontro - introdução para o animador
 =================================================
 
-Estamos após uma parte significativa do retiro, então podemos resumir certas coisas, enfatizando ao mesmo tempo que elas ainda não terminaram e encorajamos a tirar o máximo proveito no final. Olhamos de lado para Abraão, que já não acredita muito que sua esposa possa presenteá-lo com um filho. A história que apresentaremos em um momento é, na verdade, um belo conto sobre a fidelidade de Deus. Aqui estão os conteúdos mais importantes que queremos transmitir aos participantes:
+Já vivemos boa parte do retiro, por isso podemos resumir certas coisas, sublinhando ao mesmo tempo que ele ainda não terminou, e encorajar a tirar o máximo proveito do final. Olhamos de fora para Abraão, que já não acredita muito que a sua mulher lhe possa dar um filho. A história que vamos apresentar daqui a pouco é, na verdade, um belo relato sobre a fidelidade de Deus. Eis os conteúdos mais importantes que queremos transmitir aos participantes:
 
-* Se você quer ter um relacionamento verdadeiro com Deus - você deve ser você mesmo, não há outra opção. Com todas as suas ideias, com seu temperamento e caráter, com tristeza e decepções.
+* Se queres ter uma relação verdadeira com Deus - tens de ser tu mesmo, não há outra opção. Com todas as tuas ideias, com o teu temperamento e carácter, com a tristeza e as desilusões.
 
-* Fingir ser piedoso diante de Deus não faz sentido. Você é digno o suficiente para poder ser você mesmo diante d'Ele.
+* Fingir ser piedoso diante de Deus não faz sentido. És suficientemente digno para poderes ser tu mesmo diante d'Ele.
 
-* Um relacionamento baseado na verdade traz benefícios. Não vale a pena construí-lo sobre o medo.
+* Uma relação baseada na verdade traz benefícios. Não vale a pena construí-la sobre o medo.
 
 * Deus é fiel às promessas feitas.
 
 Oração
 ======
 
-Oração espontânea por abertura à ação do Espírito Santo.
+Oração espontânea pela abertura à ação do Espírito Santo.
 
 Introdução
 ==========
 
 * Como me sinto neste momento?
 
-* O que me causou a maior impressão até agora? Algo me surpreendeu?
+* O que me impressionou mais até agora? Houve algo que me surpreendeu?
 
 * Como vivi a oração da noite de ontem?
 
-* Sobre o que falamos no encontro de ontem?
+* Sobre o que falámos no encontro de ontem?
 
 * Em que momento da vida de Abraão nos encontramos atualmente?
 
@@ -40,80 +40,80 @@ A arte de rir diante de Deus
 
 Vamos ler:
 
-    Perguntaram-lhe eles: «Onde está a tua mulher Sara?» Abraão respondeu: «Está ali na tenda.» Disse um deles: «Passarei por aqui no próximo ano, por esta altura, e a tua mulher Sara já terá um filho.» Sara estava a escutar, à entrada da tenda, atrás de Abraão. Abraão e Sara eram velhos, de idade avançada, e Sara já não tinha o que costumam ter as mulheres. Riu-se, então, Sara consigo mesma, dizendo: «Velha como estou, poderei ainda ter prazer? E o meu senhor é também já velho!» O Senhor disse a Abraão: «Porque se riu Sara, dizendo: 'É verdade que hei-de dar à luz, velha como sou?' Haverá, porventura, alguma coisa impossível ao Senhor? No próximo ano, por esta época, voltarei a visitar-te e Sara terá um filho.» Sara protestou, dizendo: «Não me ri!» – pois estava com medo. Mas Ele respondeu: «Não digas isso, pois riste-te mesmo.»
+    Perguntaram-lhe eles: «Onde está Sara, tua mulher?» Abraão respondeu: «Está ali na tenda.» Disse um deles: «Passarei novamente por tua casa daqui a um ano, por esta altura, e Sara, tua mulher, terá um filho.» Sara estava a escutar à entrada da tenda, atrás dele. Abraão e Sara eram velhos, de idade avançada, e Sara já tinha deixado de ter o que costumam ter as mulheres. Sara riu-se consigo mesma, dizendo: «Velha como estou, poderei ainda ter prazer? E o meu senhor também já é velho!» O Senhor disse a Abraão: «Porque se riu Sara, dizendo: 'Será verdade que hei de ter um filho, velha como sou?' Haverá alguma coisa impossível para o Senhor? Daqui a um ano, por esta altura, voltarei a tua casa e Sara terá um filho.» Sara negou, dizendo: «Não me ri!» – porque teve medo. Mas Ele respondeu: «Não digas isso, porque tu riste-te.»
 
     -- Gn 18,9-15
 
-* Por que Sara se comportou assim? O que isso poderia significar para ela?
+* Porque é que Sara se comportou assim? O que podia isso significar para ela?
 
-* O que esse comportamento poderia significar para Deus? Como Ele reagiu?
+* O que podia esse comportamento significar para Deus? Como reagiu Ele?
 
-*"Haverá, porventura, alguma coisa impossível ao Senhor?"* Esta pergunta de Deus nos conscientiza de quão imensamente o Seu olhar supera o nosso e como a categoria do "impossível" está completamente ausente no plano de salvação de Deus. O caminho da fé, para o qual Deus convida os patriarcas, baseia-se não no homem, mas no Deus onipotente. É Ele quem "ri" por último.
+*"Haverá alguma coisa impossível para o Senhor?"* Esta pergunta de Deus faz-nos tomar consciência de quão imensamente o Seu olhar ultrapassa o nosso e de como a categoria do "impossível" está completamente ausente do plano de salvação de Deus. O caminho da fé, para o qual Deus convida os patriarcas, assenta não no homem, mas no Deus omnipotente. É Ele quem "ri" por último.
 
-* Às vezes me sinto divertido/confuso com as ideias de Deus? Por quê?
+* Às vezes acho graça/fico confuso com as ideias de Deus? Porquê?
 
-* Quando tenho esses momentos em que não sou capaz de acreditar n'Ele 100%?
+* Quando é que tenho aqueles momentos em que não sou capaz de acreditar n'Ele a 100%?
 
-Não importa quantos anos temos, quanto passamos com Deus e o quanto O conhecemos. Pode nos parecer que o nosso relacionamento, depois de ultrapassar um certo "grau de intimidade", permanecerá no mesmo nível estável e nada nos surpreenderá. E, no entanto, Deus gosta de surpreender e faz isso com muito estilo. Não há do que se defender, vale a pena ser surpreendido assim.
+Não importa quantos anos temos, quanto tempo já passámos com Deus e o quanto O conhecemos. Pode parecer-nos que a nossa relação, depois de ultrapassar um certo "grau de intimidade", permanecerá no mesmo nível estável e que nada nos surpreenderá. E, no entanto, Deus gosta de surpreender e fá-lo com muito estilo. Não há de que nos defendermos, vale a pena ser surpreendido assim.
 
 **Temperamento na fé**
 
-Falamos sobre identidade, desejos, busca de si mesmo. Tudo isso é muito influenciado pelo temperamento, que ao mesmo tempo molda nosso caráter. Vejamos qual é o papel do temperamento na fé.
+Falámos sobre identidade, desejos, procura de si mesmo. Tudo isso é muito influenciado pelo temperamento, que ao mesmo tempo molda o nosso carácter. Vejamos qual é o papel do temperamento na fé.
 
-* Qual é o meu caráter? Do que gosto, quais são as minhas características, etc.?
+* Qual é o meu carácter? Do que gosto, quais são as minhas características, etc.?
 
-* Qual é o meu temperamento? (Como reajo em certas situações, que emoções carrego então?)
+* Qual é o meu temperamento? (Como reajo em certas situações, que emoções trago comigo nesses momentos?)
 
-* Qual é a diferença entre caráter e temperamento?
+* Qual é a diferença entre carácter e temperamento?
 
-O caráter pode ser temperado, desenvolvido, etc. O temperamento é algo independente de nós, é uma questão genética (tipo emocional inato), que não está sujeita a avaliação moral (o caráter sim).
+O carácter pode ser temperado, desenvolvido, etc. O temperamento é algo que não depende de nós, é uma questão genética (tipo emocional inato), que não está sujeita a avaliação moral (o carácter sim).
 
-Pode-se fazer neste lugar uma pequena forma de atividade (se você se preocupa com o tempo, pode você mesmo apresentar brevemente esses quatro tipos), na qual o papel principal será desempenhado pelos 4 principais tipos de temperamento: colérico, melancólico, sanguíneo, fleumático. Pode-se dividir em 4 grupos, cada um tem um temperamento para caracterizar em uma folha. O animador confronta o nosso conhecimento com base em seu conhecimento extraído das informações atribuídas a cada temperamento nos materiais no final do roteiro.
+Pode-se fazer neste ponto uma pequena atividade (se o tempo for curto, podes tu mesmo apresentar brevemente estes quatro tipos), na qual o papel principal será desempenhado pelos 4 principais tipos de temperamento: colérico, melancólico, sanguíneo, fleumático. Pode-se dividir o grupo em 4 subgrupos, cada um caracteriza um temperamento numa folha. O animador confronta o que dissemos com as informações sobre cada temperamento que estão nos materiais no final do esquema.
 
-* Como o temperamento pode influenciar minha vida espiritual?
+* Como pode o temperamento influenciar a minha vida espiritual?
 
-* Como se reflete no relacionamento direto com Deus?
+* Como se reflete na relação direta com Deus?
 
-* Existe em mim tal tentação de fingir diante de Deus (por exemplo, na oração) ser mais "piedoso"? Fico na ponta dos pés, me exalto à força, apesar de cair, para me sentir mais "branqueado"?
+* Existe em mim a tentação de fingir diante de Deus (por exemplo, na oração) que sou mais "piedoso"? Ponho-me em bicos de pés, exalto-me à força, apesar de cair, para me sentir mais "branqueado"?
 
-Se eu não admitir diante de Deus minha pecaminosidade/fraqueza, nunca poderei experimentar verdadeiramente o Seu amor.
+Se eu não admitir diante de Deus a minha pecaminosidade/fraqueza, nunca poderei experimentar verdadeiramente o Seu amor.
 
-* Tenho às vezes a impressão de que não sei ser totalmente eu mesmo diante de Deus? Por quê?
+* Tenho às vezes a impressão de que não sei ser totalmente eu mesmo diante de Deus? Porquê?
 
-* Sinto-me digno o suficiente diante de Deus para falar com Ele totalmente sinceramente, ser eu mesmo com todos os meus defeitos e virtudes? Por que sim/não?
+* Sinto-me suficientemente digno diante de Deus para falar com Ele com toda a sinceridade, ser eu mesmo com todos os meus defeitos e virtudes? Porque sim/não?
 
-* Poderíamos até arriscar a afirmação de que Deus se importa mais com a verdade do que com a piedade? O que isso significa para mim?
+* Poderíamos até arriscar a afirmação de que Deus se importa mais com a verdade do que com a piedade? O que significa isso para mim?
 
-Sou assim e não de outro jeito não sem motivo. Ele não me criou assim para que eu fingisse ser outra pessoa diante d'Ele. Qual temperamento, caráter - tal relacionamento com Deus. Se sou muito sensível, qual é o sentido de fingir diante de Deus (o que não nos isenta, é claro, de trabalhar em nós mesmos, ela deve resultar dessa admissão) que nada me afeta? O relacionamento com Deus é um reflexo da verdade sobre nós.
+Não é sem motivo que sou assim, e não de outra maneira. Ele não me criou assim para que eu fingisse ser outra pessoa diante d'Ele. Tal temperamento, tal carácter - tal relação com Deus. Se sou muito sensível, que sentido tem fingir diante de Deus (o que, é claro, não nos dispensa de trabalhar em nós mesmos; esse trabalho deve nascer precisamente deste reconhecimento) que nada me afeta? A relação com Deus é um reflexo da verdade sobre nós.
 
 Sodoma e Gomorra
 ================
 
 Vamos ler:
 
-    Os homens levantaram-se e olharam para Sodoma. Abraão acompanhou-os para se despedir. O Senhor disse: «Ocultarei a Abraão o que vou fazer? Abraão há-de tornar-se uma nação grande e poderosa e nele serão abençoadas todas as nações da terra. Eu o escolhi para que ordene a seus filhos e à sua casa depois dele, que guardem o caminho do Senhor, praticando a justiça e o direito, a fim de que o Senhor cumpra em favor de Abraão o que lhe prometeu.» O Senhor disse, pois: «O clamor contra Sodoma e Gomorra é tão grande e o seu pecado tão grave, que descerei para ver se, de facto, o que fizeram corresponde ou não ao clamor que chegou até mim.» Os homens partiram dali e foram para Sodoma, enquanto Abraão continuava na presença do Senhor. Abraão aproximou-se e disse: «Será que vais exterminar o justo com o pecador? Se houver cinquenta justos na cidade, destruí-la-ás e não perdoarás à cidade por causa dos cinquenta justos que nela se encontram? Longe de Ti fazeres tal coisa: matar o justo com o pecador, tratando o justo como o pecador! Longe de Ti! O juiz de toda a terra não fará justiça?» O Senhor respondeu: «Se Eu encontrar em Sodoma cinquenta justos, perdoarei a toda a cidade por causa deles.» Abraão prosseguiu: «Atrevo-me a falar ao meu Senhor, eu que sou pó e cinza. Se aos cinquenta justos faltarem cinco, destruirás toda a cidade por causa desses cinco?» O Senhor respondeu: «Não a destruirei, se lá encontrar quarenta e cinco.» Abraão insistiu ainda: «Talvez não se encontrem lá mais do que quarenta.» O Senhor respondeu: «Em atenção a esses quarenta, não o farei.» Abraão disse: «Que o meu Senhor não Se irrite se eu falar. Talvez lá se encontrem apenas trinta.» O Senhor respondeu: «Não o farei se lá encontrar trinta.» Abraão disse: «Atrevo-me a falar ao meu Senhor. Talvez lá se encontrem apenas vinte.» O Senhor respondeu: «Não a destruirei, em atenção a esses vinte.» Abraão disse: «Que o Senhor não Se irrite se eu falar ainda uma vez. Talvez lá se encontrem apenas dez.» O Senhor respondeu: «Não a destruirei em atenção a esses dez.» Tendo acabado de falar a Abraão, o Senhor retirou-Se e Abraão voltou para a sua casa.
+    Os homens levantaram-se e olharam para Sodoma. Abraão acompanhou-os para se despedir. O Senhor disse: «Ocultarei a Abraão o que vou fazer? Abraão há de tornar-se uma nação grande e poderosa e nele serão abençoadas todas as nações da terra. Escolhi-o para que ordene aos seus filhos e à sua casa depois dele que guardem o caminho do Senhor, praticando a justiça e o direito, a fim de que o Senhor cumpra em favor de Abraão o que lhe prometeu.» O Senhor disse, pois: «O clamor contra Sodoma e Gomorra é tão grande e o seu pecado tão grave, que vou descer para ver se, de facto, o que fizeram corresponde ou não ao clamor que chegou até mim.» Os homens partiram dali e foram para Sodoma, enquanto Abraão continuava na presença do Senhor. Abraão aproximou-se e disse: «Será que vais exterminar o justo com o pecador? Se houver cinquenta justos na cidade, destruí-la-ás e não perdoarás à cidade por causa dos cinquenta justos que nela se encontram? Longe de Ti fazeres tal coisa: matar o justo com o pecador, tratando o justo como o pecador! Longe de Ti! O juiz de toda a terra não fará justiça?» O Senhor respondeu: «Se Eu encontrar em Sodoma cinquenta justos, perdoarei a toda a cidade por causa deles.» Abraão prosseguiu: «Atrevo-me a falar ao meu Senhor, eu que sou pó e cinza. Se aos cinquenta justos faltarem cinco, destruirás toda a cidade por causa desses cinco?» O Senhor respondeu: «Não a destruirei, se lá encontrar quarenta e cinco.» Abraão insistiu ainda: «Talvez não se encontrem lá mais do que quarenta.» O Senhor respondeu: «Em atenção a esses quarenta, não o farei.» Abraão disse: «Que o meu Senhor não Se irrite se eu falar. Talvez lá se encontrem apenas trinta.» O Senhor respondeu: «Não o farei se lá encontrar trinta.» Abraão disse: «Atrevo-me a falar ao meu Senhor. Talvez lá se encontrem apenas vinte.» O Senhor respondeu: «Não a destruirei, em atenção a esses vinte.» Abraão disse: «Que o Senhor não Se irrite se eu falar ainda uma vez. Talvez lá se encontrem apenas dez.» O Senhor respondeu: «Não a destruirei em atenção a esses dez.» Tendo acabado de falar a Abraão, o Senhor retirou-Se e Abraão voltou para a sua casa.
 
     -- Gn 18,16-33
 
-Vemos o que resulta de tal verdade. Deus e Abraão estão em tal grau de intimidade que é Ele quem vem a Abraão explicar-se sobre seus planos. Ao mesmo tempo, é uma conversa que ensina a Abraão a responsabilidade paterna. Deus conta com a opinião da criança. E ele não é irrefletido, tem sua opinião, é corajoso e sabe discutir com classe.
+Vemos o que resulta de tal verdade. Deus e Abraão estão num tal grau de intimidade que é Ele quem vem a Abraão explicar-se sobre os Seus planos. Ao mesmo tempo, é uma conversa que ensina a Abraão a responsabilidade paterna. Deus tem em conta a opinião do filho. E ele não é irrefletido, tem a sua opinião, é corajoso e sabe discutir com classe.
 
-* Qual foi a primeira frase que Deus disse para si mesmo? Por quê?
+* Qual foi a primeira frase que Deus disse para Si mesmo? Porquê?
 
-* Como foi a negociação por parte de Abraão? Por que ele fez isso? Algo nos choca nessa troca de opiniões? O quê?
+* Como foi a negociação por parte de Abraão? Porque o fez? Há algo que nos choque nesta troca de opiniões? O quê?
 
-* Como Deus se comporta em relação a ele?
+* Como se comporta Deus em relação a ele?
 
-* Consigo imaginar a mim mesmo em uma conversa semelhante com Deus? Com que frequência eu brigo/troco minha opinião diferente com Deus?
+* Consigo imaginar-me numa conversa semelhante com Deus? Com que frequência discuto/discordo de Deus?
 
 * Como são essas conversas?
 
-* Sei manter a classe em tais situações? (Classe é classe, mas às vezes realmente precisamos colocar algo para fora. E isso não é ruim.)
+* Sei manter a classe em tais situações? (Classe é classe, mas às vezes precisamos mesmo de pôr algo cá para fora. E isso não é mau.)
 
-* Como são as minhas brigas com outras pessoas? Como me comporto então?
+* Como são as minhas discussões com outras pessoas? Como me comporto nesses momentos?
 
-Deus cumpriu a palavra dada, porque, finalmente, Deus destrói a cidade, mas Ló, o único justo que lá vivia, deixa Sodoma e sobrevive.
+Deus cumpriu a palavra dada, porque, no fim, Deus destrói a cidade, mas Lot, o único justo que lá vivia, deixa Sodoma e sobrevive.
 
-Deus é fiel. Deixe-se surpreender por Deus.
+Deus é fiel. Deixa-te surpreender por Deus.
 ===========================================
 
 Vamos ler:
@@ -122,66 +122,66 @@ Vamos ler:
 
     -- Gn 21,1-7
 
-* Quanto tempo Abraão esperou pelo cumprimento da promessa? O que isso significou para ele?
+* Quanto tempo esperou Abraão pelo cumprimento da promessa? O que significou isso para ele?
 
 25 anos - a primeira promessa quando tinha 75, mas na verdade o desejo de ter um filho já estava enraizado nele antes. Neste momento tem 100 anos.
 
-* Qual foi o significado para Abraão do nascimento do filho?
+* Qual foi para Abraão o significado do nascimento do filho?
 
-* Por que deram o nome de Isaac à criança?
+* Porque deram à criança o nome de Isaac?
 
 .. note:: Isaac (Yitzhak) – nome masculino de origem hebraica. Deriva da palavra que significa "riso".
 
-Novamente aparece o motivo do riso. Sara refere-se a ele, mas desta vez é um riso de felicidade e alegria que experimentou ao dar à luz um filho. Sara dizia: *Deus deu-me motivo de riso e quem o souber rirá comigo* (Gn 21,6). Isaac é o "sorriso de Deus" para Sara.
+Volta a aparecer o motivo do riso. Sara refere-se a ele, mas desta vez é um riso de felicidade e de alegria, que experimentou ao dar à luz um filho. Sara dizia: *Deus deu-me motivo de riso e quem o souber rirá comigo* (Gn 21,6). Isaac é o "sorriso de Deus" para Sara.
 
-* De que maneira podemos descrever Deus cumprindo promessas?
+* De que maneira podemos descrever Deus a cumprir promessas?
 
-* Que promessas na minha vida se cumpriram?
+* Que promessas se cumpriram na minha vida?
 
-* Como é para mim o cumprimento de promessas em relação a Deus e ao próximo?
+* Como cumpro eu as promessas feitas a Deus e ao próximo?
 
-* Pelo que estou esperando neste momento? Pelo cumprimento de qual promessa?
+* Pelo que estou à espera neste momento? Pelo cumprimento de que promessa?
 
-Deus não é indiferente à palavra dada. Às vezes, por algum motivo, nos faz esperar um pouco mais (bem, por exemplo, 25 anos), mas quando promete, sempre cumpre. Confiamos e acreditamos que Ele fará isso no tempo mais adequado para nós (independentemente de quão absurdo tudo pareça). E graças a essa espera, temos a chance de aprender muitas coisas.
+Deus não é indiferente à palavra dada. Às vezes, por algum motivo, faz-nos esperar um pouco mais (bem, por exemplo, 25 anos), mas quando promete, cumpre sempre. Confiamos e acreditamos que Ele o fará no tempo mais adequado para nós (por mais absurdo que tudo pareça). E graças a essa espera, temos a oportunidade de aprender muitas coisas.
 
 **Sobre sabores, novidades e sair da zona de conforto.**
 
-* Estou aberto ao novo/desconhecido? Sim/não/por quê?
+* Estou aberto ao novo/desconhecido? Sim/não/porquê?
 
 * Gosto de surpresas?
 
 * Como entendo a frase "Às vezes é preciso deixar-se surpreender por Deus"?
 
-* Houve momentos em minha vida em que me senti surpreendido por Deus? Quais?
+* Houve momentos na minha vida em que me senti surpreendido por Deus? Quais?
 
-* Que espaços na minha vida estão excepcionalmente bloqueados? O que temo? (Pode-se neste momento usar a tabela para imprimir no final do roteiro e conversar sobre suas limitações.)
+* Que espaços da minha vida estão especialmente bloqueados? O que temo? (Pode-se neste momento usar a tabela para imprimir no final do esquema e conversar sobre as próprias limitações.)
 
-* Houve situações em que algo grande me escapou, apenas porque não consegui deixar o espaço/situação em que me sinto confortável? Como me senti então?
+* Houve situações em que algo grande me escapou, só porque não consegui deixar o espaço/situação em que me sinto confortável? Como me senti nesse momento?
 
-* Que limitações eu gostaria de superar? O que isso me daria?
+* Que limitações gostaria de superar? O que me daria isso?
 
-* O que de novo em questões de fé eu provei ultimamente? Como foi o sabor, o que isso me deu?
+* O que de novo provei ultimamente em questões de fé? Que sabor teve, o que me deu?
 
-* O que gosto de fazer? Quais são os espaços na minha vida que excepcionalmente me atraem/fascinam? De que maneira eu gostaria de desenvolvê-los?
+* O que gosto de fazer? Quais são os espaços da minha vida que especialmente me atraem/fascinam? De que maneira gostaria de os desenvolver?
 
-* O que faço torna a mim e as pessoas ao meu redor melhores?
+* O que faço torna-me melhor a mim e às pessoas à minha volta?
 
-* O que eu gostaria de mudar depois do retiro?
+* O que gostaria de mudar depois do retiro?
 
 Resumo
 ======
 
-Deixamos o resumo nas mãos dos participantes. Cada um pode escolher uma coisa que excepcionalmente o tocou/ficou na memória/gostou e explicá-la.
+Deixamos o resumo nas mãos dos participantes. Cada um pode escolher uma coisa que especialmente o tocou/lhe ficou na memória/de que gostou e explicá-la.
 
 Testemunhos
 ===========
 
-Esta parte do encontro é destinada a testemunhos pessoais do retiro do animador e dos participantes. Se quiser, pode estendê-la à custa de encurtar outras partes do roteiro.
+Esta parte do encontro destina-se a testemunhos pessoais do retiro, do animador e dos participantes. Se quiseres, podes alargá-la à custa de encurtar outras partes do esquema.
 
 Aplicação
 =========
 
-Inventar e escrever uma coisa que quero mudar/que gostaria de experimentar na próxima semana após o retiro.
+Pensar e escrever uma coisa que quero mudar/que gostaria de experimentar na semana a seguir ao retiro.
 
 Oração
 ======

@@ -6,7 +6,7 @@ Encontro 1. - Liberdade
 Introdução para o animador
 ==========================
 
-Os conteúdos deste encontro são chave para os objetivos da parte substantiva posterior do retiro. A realização correta do encontro permitirá aos participantes entrar no retiro de imediato: ver-se-ão obrigados a pensar. Proponho analisar cuidadosamente o esquema em função do seu grupo: se alguma pergunta pode revelar-se demasiado difícil, talvez algo seja demasiado trivial; aqui conto com uma espécie de "instinto de animador". Realizar o encontro "em cima do joelho" sem analisar o esquema pode ser bastante problemático, pelo que uma boa preparação é a chave para dirigir o encontro. Foram incluídos dois fragmentos importantes da Bíblia; proponho rezá-los durante a Tenda do Encontro. Isto deve-se ao facto de que as palavras que pronunciamos devem estar vivas, deve ser notável que do que falamos é o nosso caminho de vida ou o objetivo para o qual nos dirigimos. Ao mesmo tempo, não se deve temer expressar os próprios pontos fracos: aconselho evitar a atitude de "animador ideal". Esta atitude do animador é o fator básico para a abertura do grupo.
+Os conteúdos deste encontro são fundamentais para tudo o que o retiro vai tratar a seguir. A realização correta do encontro permitirá aos participantes entrar no retiro de imediato: ver-se-ão obrigados a pensar. Proponho analisar cuidadosamente o esquema em função do seu grupo: se alguma pergunta pode revelar-se demasiado difícil, talvez algo seja demasiado trivial; aqui conto com uma espécie de "instinto de animador". Realizar o encontro "em cima do joelho" sem analisar o esquema pode ser bastante problemático, pelo que uma boa preparação é a chave para conduzir o encontro. Foram incluídos dois fragmentos importantes da Bíblia; proponho rezá-los durante a Tenda do Encontro. Isto deve-se ao facto de que as palavras que pronunciamos devem estar vivas, deve notar-se que aquilo de que falamos é o nosso caminho de vida ou o objetivo para o qual nos dirigimos. Ao mesmo tempo, não se deve temer expressar os próprios pontos fracos: aconselho evitar a atitude de "animador ideal". É a atitude do animador o fator básico para a abertura do grupo.
 
 Oração
 ======
@@ -21,11 +21,11 @@ Deixo à discrição do animador, pode ser à base de perguntas de apresentaçã
 Introdução ao conteúdo puramente substantivo
 ============================================
 
-Aqui o animador não pode perder este momento: deve ser uma entrada forte no encontro. Sem isto, a realização do encontro pode revelar-se pouco efetiva.
+Aqui o animador não pode perder este momento: deve ser uma entrada forte no encontro. Sem isto, a realização do encontro pode revelar-se pouco eficaz.
 
 OBJETIVO: Mostrar o problema da liberdade
 
-Pôr a canção de Marek Grechuta intitulada "Wolność" (Liberdade). (Se não houver possibilidade de pôr, trabalhar apenas com o texto. Nota: Mantém-se o texto original em polaco por ser uma canção específica, mas pode-se procurar uma canção equivalente na língua de destino ou traduzir o sentido).
+Pôr a canção de Marek Grechuta intitulada "Wolność" (Liberdade). (Se não houver possibilidade de a pôr a tocar, trabalhar apenas com o texto.)
 
    | Quando vês um pássaro em voo quão livre é
    | Como flui, até ao fim do céu.
@@ -104,11 +104,11 @@ Definições de liberdade:
 
    5. A liberdade é a possibilidade, enraizada na razão e na vontade, de agir ou não agir, de fazer isto ou aquilo, e portanto de empreender ações voluntárias por si mesmo.
 
-   6. A liberdade é o direito permitido pela lei.
+   6. A liberdade é o direito de fazer tudo o que as leis permitem.
 
    7. A liberdade é o núcleo da dignidade inalienável de cada ser humano, uma vez que constitui o seu "eu" mais profundo.
 
-   8. A liberdade é a possibilidade, enraizada na razão e na vontade, de agir ou não agir, de fazer isto ou aquilo, e portanto de empreender ações voluntárias por si mesmo.
+   8. A liberdade consiste em poder fazer tudo o que não prejudica o outro.
 
 * Com qual das definições poderiam identificar-se mais? (Aqui pomos as definições de liberdade recortadas e encorajamos a escolher.)
 
@@ -117,7 +117,7 @@ Submeter a discussão a afirmação: "liberdade de... (falta de regras) vs. libe
 
 * O que entendem por isto?
 
-   * Liberdade para escolher escola, liberdade para escolher companhia, liberdade para escolher esposa (pode-se mencionar humoristicamente os mórmones onde a escolha se faz espontaneamente no estádio. O marido vê pela primeira vez a esposa precisamente neste lugar.)
+   * Liberdade para escolher escola, liberdade para escolher companhia, liberdade para escolher esposa (pode-se mencionar humoristicamente os membros da Igreja da Unificação de Moon, onde os casais eram escolhidos pelo próprio Moon, e no estádio realizava-se apenas o casamento em massa. Não raro, o marido via a esposa pela primeira vez só pouco antes dele.)
 
    * Liberdade da escola, liberdade das ordens da mãe, liberdade de ir à igreja (muitas vezes ir à igreja é uma ordem dos pais, há que olhar para isto sob esta luz!),
 
@@ -133,50 +133,50 @@ Lema para a discussão: "Cristianismo – fonte de liberdade ou limitação?" (A
 
 Quando os participantes já tiverem dito algo, pode-se tentar "apanhá-los" um pouco (aqui dependendo de quão seguro se sinta o animador) com afirmações (sobretudo forçar a pensar, aprender a rejeitar esquemas, tentativa de quebrar a direção de pensamento "digo sim, porque essa é a chave"):
 
-* Que classe de liberdade é a que limita?
+* Que liberdade é esta, que limita?
 * Como se pode chamar liberdade ao emaranhado de proibições e mandamentos presentes no cristianismo?
 * Por que a livre escolha, por exemplo, de uma vida cheia de sexo, álcool, etc., é supostamente escravidão, e a escolha de Jesus já é liberdade?
-* A fé em Jesus não funciona segundo o princípio do vício?
-* Acaso não se trata de "tornar dependente" a própria vida de Jesus?
+* A fé em Jesus não funciona segundo o princípio da dependência?
+* Afinal, não se trata precisamente de "tornar" a própria vida "dependente" de Jesus?
 * Por que então esta dependência há de ser liberdade e outras não?
 
-.. note:: Aqui tem a oportunidade de brilhar o animador. O mais importante é que se veja que os conteúdos que transmite o animador fluem da sua vida, que ele vive disto!
+.. note:: Aqui o animador tem a oportunidade de se destacar. O mais importante é que se veja que os conteúdos que o animador transmite brotam da sua vida, que ele vive disto!
 
 Proponho fazer antes a Tenda do Encontro baseando-se em dois fragmentos da Bíblia incluídos abaixo.
 
-   Dizendo ele estas coisas, muitos creram nele. Jesus dizia, pois, aos judeus que criam nele: Se vós permanecerdes na minha palavra, verdadeiramente sereis meus discípulos; E conhecereis a verdade, e a verdade vos libertará. Responderam-lhe: Somos descendência de Abraão, e nunca servimos a ninguém; como dizes tu: Sereis livres? Respondeu-lhes Jesus: Em verdade, em verdade vos digo que todo aquele que comete pecado é servo do pecado. Ora o servo não fica para sempre em casa; o Filho fica para sempre. Se, pois, o Filho vos libertar, verdadeiramente sereis livres. Bem sei que sois descendência de Abraão; contudo, procurais matar-me, porque a minha palavra não entra em vós. Eu falo do que vi junto de meu Pai, e vós fazeis o que também vistes junto de vosso pai. Responderam, e disseram-lhe: Nosso pai é Abraão. Jesus disse-lhes: Se fosseis filhos de Abraão, faríeis as obras de Abraão. Mas agora procurais matar-me, a mim, homem que vos tem dito a verdade que de Deus tem ouvido; Abraão não fez isto. Vós fazeis as obras de vosso pai. Disseram-lhe, pois: Nós não somos nascidos de fornicação; temos um Pai, que é Deus. Disse-lhes, pois, Jesus: Se Deus fosse o vosso Pai, certamente me amaríeis, pois que eu saí, e vim de Deus; não vim de mim mesmo, mas ele me enviou. Por que não entendeis a minha linguagem? Por não poderdes ouvir a minha palavra. Vós tendes por pai ao diabo, e quereis satisfazer os desejos de vosso pai. Ele foi homicida desde o princípio, e não se firmou na verdade, porque não há verdade nele. Quando ele profere mentira, fala do que lhe é próprio, porque é mentiroso, e pai da mentira. Mas, porque vos digo a verdade, não me credes. Quem de vós me convence de pecado? E se vos digo a verdade, por que não credes? Quem é de Deus escuta as palavras de Deus; por isso vós não as escutais, porque não sois de Deus.
+   Enquanto Ele assim falava, muitos acreditaram n'Ele. Jesus disse então aos judeus que n'Ele tinham acreditado: «Se permanecerdes na minha palavra, sereis verdadeiramente meus discípulos, conhecereis a verdade e a verdade vos tornará livres». Responderam-Lhe: «Somos descendentes de Abraão e nunca fomos escravos de ninguém. Como podes Tu dizer: 'Sereis livres'?» Jesus respondeu-lhes: «Em verdade, em verdade vos digo: todo aquele que comete o pecado é escravo do pecado. Ora o escravo não fica para sempre em casa; o filho, esse, fica para sempre. Se, pois, o Filho vos libertar, sereis realmente livres. Bem sei que sois descendentes de Abraão; mas procurais matar-Me, porque a minha palavra não penetra em vós. Eu digo o que vi junto de meu Pai, e vós fazeis o que ouvistes junto de vosso pai». Eles responderam-Lhe: «O nosso pai é Abraão». Disse-lhes Jesus: «Se fôsseis filhos de Abraão, faríeis as obras de Abraão. Mas agora procurais matar-Me, a Mim, que vos disse a verdade que ouvi de Deus. Abraão não fez isso. Vós fazeis as obras do vosso pai». Disseram-Lhe então: «Nós não nascemos da prostituição; temos um só Pai, que é Deus». Jesus disse-lhes: «Se Deus fosse vosso Pai, amar-Me-íeis, porque Eu saí de Deus e d'Ele venho. Não vim por Mim mesmo, mas foi Ele que Me enviou. Porque não compreendeis a minha linguagem? Porque não sois capazes de ouvir a minha palavra. Vós tendes por pai o diabo e quereis realizar os desejos do vosso pai. Ele foi assassino desde o princípio e não se manteve na verdade, porque nele não há verdade. Quando diz a mentira, fala do que lhe é próprio, porque é mentiroso e pai da mentira. Mas a Mim, porque digo a verdade, não Me acreditais. Quem de vós Me pode acusar de pecado? Se digo a verdade, porque não acreditais em Mim? Quem é de Deus escuta as palavras de Deus; vós não as escutais, porque não sois de Deus».
 
    -- Jo 8,30-47
 
 .. centered:: **Definição de liberdade de Jesus. Fragmento chave!**
 
-* Encontram neste fragmento respostas às perguntas colocadas anteriormente? (Esta parte pode ser relativamente difícil e pode requerer ler duas vezes e ajuda em forma de pistas por parte do animador.)
+* Encontram neste fragmento respostas às perguntas colocadas anteriormente? (Esta parte pode ser relativamente difícil e pode exigir uma segunda leitura e ajuda em forma de pistas por parte do animador.)
 
-Pode-se dizer: "Tentem imaginar a seguinte situação: vem ter convosco uma pessoa que não conhecem - sei lá... que seja o animador no primeiro dia do retiro e diz que o vosso comportamento é mau, que o que fazem na vossa vida não é de todo correto. No entanto, acrescenta que podem fazer algo a esse respeito, e até ele vos ajudará nisso. Qual é a vossa reação? Acaso as suas palavras não vos entrariam por um ouvido e sairiam pelo outro? " -> analogia com o fragmento, de maneira semelhante deviam sentir-se os que ouviam o ensinamento de Jesus. Não é um ensinamento fácil e simples de aceitar! "Vós tendes por pai ao diabo, e quereis satisfazer os desejos de vosso pai. Ele foi homicida desde o princípio, e não se firmou na verdade, porque não há verdade nele. Quando ele profere mentira, fala do que lhe é próprio, porque é mentiroso, e pai da mentira."
+Pode-se dizer: "Tentem imaginar a seguinte situação: vem ter convosco uma pessoa que não conhecem - sei lá... que seja o animador no primeiro dia do retiro e diz que o vosso comportamento é mau, que o que fazem na vossa vida não é de todo correto. No entanto, acrescenta que podem fazer algo a esse respeito, e até ele vos ajudará nisso. Qual é a vossa reação? Acaso as suas palavras não vos entrariam por um ouvido e sairiam pelo outro? " -> analogia com o fragmento, de maneira semelhante deviam sentir-se os que ouviam o ensinamento de Jesus. Não é um ensinamento fácil e simples de aceitar! "Vós tendes por pai o diabo e quereis realizar os desejos do vosso pai. Ele foi assassino desde o princípio e não se manteve na verdade, porque nele não há verdade. Quando diz a mentira, fala do que lhe é próprio, porque é mentiroso e pai da mentira."
 
-* Por que Jesus dizia aos judeus que viviam na escravidão? Afinal, ninguém os tinha acorrentados, podiam fazer o que quisessem. (->deveríamos chegar à resposta de que se trata do pecado.)
+* Por que Jesus dizia aos judeus que viviam na escravidão? Afinal, ninguém os tinha acorrentado, podiam fazer o que quisessem. (->deveríamos chegar à resposta de que se trata do pecado.)
 
 * Por que o pecado há de causar escravidão? Suponhamos que peco - não sei... respondo mal à mãe, bato num colega - afinal, não me acontece nada então, no dia seguinte ninguém se lembra disso.
 
 * O que significa que a Verdade liberta? O que é esta verdade? Em que consiste esta libertação? (pistas para o animador - apêndice: A Verdade que liberta.)
 
-"Se vos digo a verdade, por que não credes?" – muitas vezes mostramos desaprovação perante as palavras de Jesus, renegamos o Seu ensinamento falando disso diretamente ou simplesmente pecando.
+"Se digo a verdade, porque não acreditais em Mim?" – muitas vezes mostramos desaprovação perante as palavras de Jesus, renegamos o Seu ensinamento falando disso diretamente ou simplesmente pecando.
 
 * O que responderias a tal censura de Jesus?
 
 Leiamos:
 
-   Os céus e a terra tomo hoje por testemunhas contra vós, de que te tenho proposto a vida e a morte, a bênção e a maldição; escolhe pois a vida, para que vivas, tu e a tua descendência
+   Tomo hoje o céu e a terra como testemunhas contra vós: pus diante de ti a vida e a morte, a bênção e a maldição. Escolhe, pois, a vida, para que vivas, tu e a tua descendência
 
    -- Dt 30,19
 
 * De que vida se fala? - devemos interpretá-lo literalmente?
 
-Há que consciencializar o grupo de que cada um enfrenta uma escolha clara: Deus quer que tomemos tais decisões. Conhecemos o esquema do "caminho" para a liberdade e as suas certas consequências - realmente quero empreender o esforço de chegar à verdadeira liberdade, mais cruamente - escolho a vida (Também se pode usar esta pergunta na aplicação)?
+Há que consciencializar o grupo de que cada um enfrenta uma escolha clara: Deus quer que tomemos tais decisões. Conhecemos o esboço do "caminho" para a liberdade e algumas das suas consequências - quero realmente empreender o esforço de chegar à verdadeira liberdade, mais cruamente - escolho a vida (Também se pode usar esta pergunta na aplicação)?
 
 Como já perceberam, a liberdade de que vos falamos aqui pode-se alcançar em Jesus, na Verdade encarnada. Resumindo brevemente:
 
-* traz-te isto concretamente algum bem? Ou mais bem tens a impressão de que tens de o fazer assim porque é preciso, porque alguém o diz?
+* traz-te isto concretamente algum bem? Ou antes tens a impressão de que tens de o fazer assim porque é preciso, porque alguém o diz?
 
 O esforço da liberdade (superficialmente, porque o desenvolvimento deve ser na conferência da noite)
 
@@ -191,7 +191,7 @@ Conclusões
 
 Se o tempo permitir, pode-se lembrar brevemente a essência do encontro:
 
-O que é a liberdade – em que se diferencia da que podemos conhecer superficialmente, como alcançá-la (em Deus, na Verdade), esforço (não render-se) a liberdade não é escravidão (soa relativamente estranho, mas tem o seu sentido), mas é o nosso bem e o caminho para a verdadeira alegria.
+O que é a liberdade – em que se diferencia da que podemos conhecer superficialmente, como alcançá-la (em Deus, na Verdade), esforço (não desistir) a liberdade não é escravidão (soa relativamente estranho, mas tem o seu sentido), mas é o nosso bem e o caminho para a verdadeira alegria.
 
 Aplicação
 =========

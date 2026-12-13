@@ -8,13 +8,13 @@ Local dos primeiros retiros:
 Local de criação dos esquemas:
     Diocese de Gliwice
 Grupo-alvo:
-    Reuniões abertas para pessoas a partir de 16 anos
+    Encontros abertos para pessoas a partir de 16 anos
 Descrição do retiro:
-    A margem é um lugar onde diferentes mundos se entrelaçam. A margem nos convida a parar e refletir sobre para onde queremos ir. Temos aqui abrigo, tempo e espaço.
+    A margem é um lugar onde diferentes mundos se entrelaçam. A margem convida-nos a parar e refletir sobre para onde queremos ir. Temos aqui abrigo, tempo e espaço.
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de reuniões em grupo
+    .. rubric:: Lista de esquemas de encontros em grupos
 
 .. toctree::
    na-margem-do-misterio.rst

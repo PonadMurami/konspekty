@@ -6,42 +6,42 @@ Encontro 3. - Pesach
 Introdução para o animador
 ==========================
 
-O encontro trata de **presença**. O tema principal está dividido em três partes: peregrinação, ritual de passagem e presença. Queremos começar pela temporalidade e peregrinação, que experimentamos construindo as tendas. Em seguida, cada término de etapa e início de nova está relacionado ao ritual de passagem. Coloquialmente dizemos "algo termina e algo começa". Queremos conversar sobre isso. Por fim, queremos situar os participantes no seder e indicar onde estão atualmente.
+O encontro trata da **presença**. O tema principal divide-se em três partes: peregrinação, ritual de passagem e presença. Queremos começar pela provisoriedade e pela peregrinação, que experimentámos ao construir as tendas. Depois, o fim de cada etapa e o início de uma nova estão ligados a um ritual de passagem. Na linguagem corrente dizemos que "algo acaba e algo começa". Queremos falar sobre isso. Por fim, queremos situar os participantes no seder e mostrar-lhes onde se encontram neste momento.
 
 Introdução
 ==========
 
-Estamos nos aproximando do ponto culminante dos retiros, que será o Seder vivido em conexão com a Eucaristia. Começamos os retiros aprofundando a festa do Sukkot, e depois antes do almoço ouvimos uma conferência sobre o Pesach. Nosso encontro será um aprofundamento conjunto deste tema.
+Estamos a aproximar-nos do ponto culminante do retiro, que será o Seder vivido em ligação com a Eucaristia. Começámos o retiro aprofundando a festa do Sukkot e depois, antes do almoço, ouvimos uma conferência sobre o Pesach. O nosso encontro será um aprofundamento comum deste tema.
 
 - O que levei para mim da conferência?
-- O que descobri até agora nos retiros?
+- O que descobri até agora no retiro?
 
 Peregrinação
 ============
 
-Atualmente é difícil para nós pensar em temporalidade no contexto de habitação. Nossa cultura e costumes, bem como o clima, condicionam que nossos edifícios sejam construídos sobre fundações sólidas com materiais duráveis. Criamos cidades e aglomerações de concreto, aço e vidro.
+Hoje em dia é-nos difícil pensar na provisoriedade quando se trata da habitação. A nossa cultura e os nossos costumes, e também o clima, fazem com que os nossos edifícios sejam construídos sobre fundações sólidas, com materiais duradouros. Criamos cidades e aglomerações de betão, aço e vidro.
 
-A experiência do Sukkot - Festa das Tendas - nos mostra que nem sempre precisa ser assim. A tenda/tabernáculo, em sua construção, não é feita de materiais duráveis. Experimentamos isso nós mesmos construindo nossa tenda com madeira e tecidos. Sua constituição lembra aos judeus, e agora também a nós, a temporalidade.
+A experiência do Sukkot – a festa das Tendas – mostra-nos que nem sempre tem de ser assim. A tenda/cabana, pela sua construção, não é feita de materiais duradouros. Experimentámo-lo nós próprios, ao construir a nossa tenda de madeira e tecido. A sua estrutura recorda aos judeus, e agora também a nós, a provisoriedade.
 
-.. note:: Alguns de nós moram na Silésia - um lugar onde a consciência da fugacidade da vida estava presente no dia a dia. A maioria da sociedade sabia perfeitamente que a descida de alguém da família hoje poderia ser sua última. Experiência semelhante têm todos os socorristas. Essa experiência antes comum agora se torna mais distante.
+.. note:: Alguns de nós vivem na Silésia – uma região onde a consciência da fugacidade da vida estava presente no dia a dia. A maior parte das pessoas sabia perfeitamente que a descida de um familiar à mina nesse dia podia ser a última. Uma experiência semelhante têm todos os socorristas. Esta experiência, outrora comum, torna-se hoje mais distante.
 
-- Quais são minhas primeiras associações com a temporalidade?
+- Quais são as minhas primeiras associações com a provisoriedade?
 
-A temporalidade não precisa se referir à mediocridade ou a um produto com parâmetros "piores", mas pode falar de caminho, etapas, possibilidade de rápida mudança de lugar. Do ponto de vista da fé, essa temporalidade nos é próxima - é a **peregrinação**.
+A provisoriedade não tem de significar desleixo ou um produto de "pior" qualidade; pode falar de caminho, de etapas, da possibilidade de mudar rapidamente de lugar. Do ponto de vista da fé, esta provisoriedade é-nos próxima – é a **peregrinação**.
 
 Leiamos:
 
-    Vendo Jesus uma multidão ao redor de si, ordenou que passassem para a outra margem. Então um escriba aproximou-se e disse-lhe: "Mestre, seguir-te-ei para onde quer que fores". Jesus respondeu-lhe: "As raposas têm tocas e as aves do céu têm ninhos, mas o Filho do Homem não tem onde reclinar a cabeça". Outro dos discípulos disse-lhe: "Senhor, permite-me ir primeiro sepultar meu pai". Mas Jesus respondeu: "Segue-me e deixa que os mortos sepultem seus mortos!"
+    Vendo Jesus uma grande multidão à sua volta, mandou passar para a outra margem. Aproximou-se então um escriba e disse-Lhe: «Mestre, seguir-Te-ei para onde quer que fores». Jesus respondeu-lhe: «As raposas têm as suas tocas e as aves do céu os seus ninhos; mas o Filho do homem não tem onde reclinar a cabeça». Outro dos discípulos disse-Lhe: «Senhor, deixa-me ir primeiro sepultar meu pai». Jesus respondeu-lhe: «Segue-Me e deixa os mortos sepultar os seus mortos».
 
-    -- Mt 8,18-20
+    -- Mt 8,18-22
 
-- Como interpreto o fragmento "Jesus respondeu-lhe: «As raposas têm tocas e as aves do céu têm ninhos, mas o Filho do Homem não tem onde reclinar a cabeça»."?
+- Como interpreto o fragmento "Jesus respondeu-lhe: «As raposas têm as suas tocas e as aves do céu os seus ninhos; mas o Filho do homem não tem onde reclinar a cabeça»"?
 
-A peregrinação é uma característica da pessoa crente e diz respeito tanto à esfera física, social quanto espiritual. Aceitamos a frase sobre ser peregrinos geralmente sem resistência. Muitas vezes acontece, porém, que queremos peregrinar, ou seja, estar em movimento, mas ao mesmo tempo gostaríamos que nada mudasse.
+Ser peregrino é uma característica de quem crê e diz respeito tanto à esfera física como à social e à espiritual. Em geral aceitamos sem resistência a afirmação de que somos peregrinos. Mas muitas vezes acontece que queremos peregrinar, ou seja, estar em movimento, e ao mesmo tempo gostaríamos que nada mudasse.
 
-.. note:: Animador, vale a pena considerar se você não tem aqui um breve exemplo da sua vida.
+.. note:: Animador, vale a pena pensares se não tens aqui um breve exemplo da tua vida para contar.
 
-*O animador retira cartas de personagens. Conhecemos cada personagem, depois para cada uma delas fazemos uma pergunta, anotando mudanças diretamente na carta com um marcador.*
+*O animador tira os cartões das personagens. Conhecemos cada personagem e depois, para cada uma delas, fazemos uma pergunta, anotando as alterações diretamente no cartão com um marcador.*
 
 .. list-table::
    :widths: 40 60
@@ -52,8 +52,8 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
        Jan Nowak
        
        **Idade**: 15 anos
-       **Lema**: "muitas coisas me interessam..."
-       **Interesses**: um pouco de futebol e vôlei
+       **Lema**: "interessam-me muitas coisas..."
+       **Interesses**: um pouco de futebol e voleibol
        **Paróquia**: leitor desde o ano passado
 
      - ☑  Canal oração profunda
@@ -62,7 +62,7 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
 
        ☐  Viagens com São Paulo – cartas como guia
 
-       ☐  Carmelo e Você
+       ☐  O Carmelo e Tu
 
        ☑   Histórias bíblicas com a ovelhinha Ana
 
@@ -85,9 +85,9 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
        Elżbieta Wiśniewska
 
        **Idade**: 64 anos
-       **Lema**: "Estou aposentada, avó em tempo integral"
-       **Interesses**: jardim
-       **Paróquia**: Apostolado Margaretka, Rosa do Rosário,
+       **Lema**: "Estou reformada, sou avó a tempo inteiro"
+       **Interesses**: o quintal
+       **Paróquia**: Apostolado Margaretka, grupo do Rosário Vivo,
 
      - ☑  Canal oração profunda
 
@@ -95,7 +95,7 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
 
        ☑  Viagens com São Paulo – cartas como guia
 
-       ☑  Carmelo e Você
+       ☑  O Carmelo e Tu
 
        ☑   Histórias bíblicas com a ovelhinha Ana
 
@@ -118,9 +118,9 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
        Mateusz Nowakowski
 
        **Idade**: 31 anos
-       **Lema**: "Corporação é minha paixão"
-       **Interesses**: anime e mangá, RPG de mesa, correntes filosóficas orientais
-       **Paróquia**: Há uma semana pela primeira vez em anos fui à confissão por conta própria
+       **Lema**: "A vida numa multinacional é a minha praia"
+       **Interesses**: anime e manga, RPG de mesa, correntes filosóficas orientais
+       **Paróquia**: Há uma semana, pela primeira vez em anos, fui confessar-me por iniciativa própria
 
      - ☐  Canal oração profunda
 
@@ -128,7 +128,7 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
 
        ☐  Viagens com São Paulo – cartas como guia
 
-       ☐  Carmelo e Você
+       ☐  O Carmelo e Tu
 
        ☐  Histórias bíblicas com a ovelhinha Ana
 
@@ -151,8 +151,8 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
        Leon Jeziorański
 
        **Idade**: 45 anos
-       **Lema**: "Trabalho para a família, tenho esposa e dois filhos"
-       **Interesses**: carros esportivos
+       **Lema**: "Trabalho para a família, tenho mulher e dois filhos"
+       **Interesses**: carros desportivos
        **Paróquia**: ministro extraordinário da Comunhão há 10 anos
 
      - ☑  Canal oração profunda
@@ -161,7 +161,7 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
 
        ☐  Viagens com São Paulo – cartas como guia
 
-       ☐  Carmelo e Você
+       ☐  O Carmelo e Tu
 
        ☐  Histórias bíblicas com a ovelhinha Ana
 
@@ -175,101 +175,101 @@ A peregrinação é uma característica da pessoa crente e diz respeito tanto à
 
        ☐  Sw Szarbel_offical
 
-.. note:: Este exercício assume uma simplificação da complexidade dos caminhos do homem. Talvez valha a pena mencionar isso ao grupo se o animador considerar que nem todos podem entender isso e haverá preocupação com o "enquadramento" das pessoas. As pessoas no exercício são inventadas.
+.. note:: Este exercício simplifica a complexidade dos caminhos humanos. Talvez valha a pena dizê-lo ao grupo, se o animador achar que nem todos o vão compreender e que poderá haver receio de "rotular" as pessoas. As pessoas do exercício são inventadas.
 
-- Se essa pessoa perguntasse a você como mentor, que mudanças de assinatura você aconselharia a essa pessoa? (Importante: queremos aconselhar diretamente a pessoa. Não levamos em conta outros membros da família)
+- Se esta pessoa te pedisse conselho como mentor, que alterações nas subscrições lhe aconselharíeis? (Importante: queremos aconselhar diretamente esta pessoa. Não temos em conta os outros membros da família.)
 
-As assinaturas são uma bela imagem contemporânea do caminho (embora frequentemente anti-caminho, pois assinamos muitos, mas é mais difícil cancelar a assinatura). Talvez seja hora de abandonar alguma de suas assinaturas/tendas para seguir em frente?... Em qual tenda você ficou sentado por muito tempo?...
+As subscrições são uma bela imagem atual do caminho (embora muitas vezes de um anticaminho, porque subscrevemos muita coisa, mas é mais difícil cancelar a subscrição). Talvez seja altura de deixar alguma das tuas subscrições/tendas para seguires em frente?... Em que tenda ficaste instalado tempo demais?...
 
-- O que vem mais fácil para você na vida espiritual: entrar em algo ou sair?
-- Quando foi a última vez que você revisou suas assinaturas (literalmente e figurativamente)?
-- Do que você desistiu recentemente na vida espiritual?
-- Como se sentiu com isso?
+- O que te é mais fácil na vida espiritual: entrar em alguma coisa ou sair dela?
+- Quando foi a última vez que reviste as tuas subscrições (em sentido literal e figurado)?
+- De que desististe ultimamente na vida espiritual?
+- Como te sentiste com isso?
 
-A Páscoa de Jesus Cristo é o momento central de nossa fé. Segui-lo não pode ignorar esse aspecto - devemos ser "passantes". Deve ser tão próximo de nós que nos defina. Como cristãos, tornamo-nos em vida Homo Paschalis.
+A Páscoa de Jesus Cristo é o momento central da nossa fé. Segui-l'O não pode deixar de lado este aspeto – temos de ser "pessoas em passagem". Isto tem de nos ser tão próximo que nos defina. Como cristãos, tornamo-nos já nesta vida Homo Paschalis.
 
 Ritual de passagem
 ==================
 
-Olhando para as pessoas às quais propusemos encerrar a assinatura ou adicionar uma nova, através dessa ação, elas encerraram uma certa etapa em suas vidas. Agora, por nossa sugestão, terão acesso a outros conteúdos. A partir de então começou outra etapa em sua atividade no YouTube, e nós fomos participantes do ritual de passagem, no qual eles mesmos modificaram a lista de canais que assinam. É uma espécie de passagem - nova etapa.
+Olhando para as pessoas a quem propusemos cancelar uma subscrição ou acrescentar uma nova: com essa ação, encerraram uma etapa da sua vida. Agora, por sugestão nossa, terão acesso a outros conteúdos. A partir daí começou uma nova etapa da sua atividade no YouTube, e nós participámos no ritual de passagem em que elas próprias alteraram a lista de canais que subscrevem. É uma espécie de passagem – uma nova etapa.
 
-Nas tribos nativas o conceito de "ritual de passagem" está muito ligado à etapalidade, ou seja, ao término solene de uma certa etapa e ao início de uma nova. Em nossa cultura usamos mais frequentemente o termo "cerimônia". Não foi diferente com Jesus.
+Nas tribos indígenas, o conceito de "ritual de passagem" está muito ligado às etapas da vida, ou seja, ao encerramento solene de uma etapa e ao início de outra. Na nossa cultura usamos mais vezes o termo "cerimónia". Com Jesus não foi diferente.
 
 Leiamos:
 
-    Três dias depois, celebrava-se um casamento em Caná da Galileia, e estava ali a mãe de Jesus. Também foram convidados Jesus e seus discípulos para o casamento. Como o vinho tivesse acabado, a mãe de Jesus disse-lhe: "Eles não têm vinho". Jesus respondeu-lhe: "Mulher, que tenho eu contigo? Ainda não chegou a minha hora". Sua mãe disse aos serventes: "Fazei tudo o que ele vos disser". Estavam ali seis talhas de pedra, destinadas às purificações dos judeus, cada uma com capacidade para duas ou três medidas. Jesus disse aos serventes: "Enchei as talhas de água". Eles as encheram até a borda. Depois disse-lhes: "Tirai agora e levai ao mestre-sala". Eles levaram. O mestre-sala provou a água que se tinha transformado em vinho - não sabia de onde vinha, embora os serventes que tinham tirado a água o soubessem - chamou o noivo e disse-lhe: "Todo mundo serve primeiro o vinho bom e, quando já beberam bastante, serve o inferior. Tu guardaste o bom vinho até agora". Este foi o primeiro dos sinais que Jesus realizou em Caná da Galileia. Manifestou sua glória e seus discípulos creram nele.
+    Ao terceiro dia, realizou-se um casamento em Caná da Galileia e estava lá a Mãe de Jesus. Jesus e os seus discípulos foram também convidados para o casamento. Como viesse a faltar o vinho, a Mãe de Jesus disse-Lhe: «Não têm vinho». Jesus respondeu-Lhe: «Mulher, que temos nós com isso? Ainda não chegou a minha hora». Sua Mãe disse aos serventes: «Fazei tudo o que Ele vos disser». Havia ali seis talhas de pedra, destinadas à purificação dos judeus, levando cada uma de duas a três medidas. Disse-lhes Jesus: «Enchei essas talhas de água». Eles encheram-nas até acima. Depois disse-lhes: «Tirai agora e levai ao chefe de mesa». E eles levaram. Quando o chefe de mesa provou a água transformada em vinho – ele não sabia de onde viera, mas sabiam-no os serventes, que tinham tirado a água –, chamou o noivo e disse-lhe: «Toda a gente serve primeiro o vinho bom e, depois de os convidados terem bebido bem, serve o inferior. Mas tu guardaste o vinho bom até agora». Foi assim que, em Caná da Galileia, Jesus deu início aos seus sinais. Manifestou a sua glória e os discípulos acreditaram n'Ele.
 
     -- Jo 2,1-11
 
-Jesus diretamente se refere à "hora" que ainda não havia chegado - o momento de entrar no caminho de ser reconhecido como aquele que faz milagres, e consequentemente, também aquele que reúne multidões ao seu redor e ensina.
+Jesus refere-Se diretamente à "hora" que ainda não tinha chegado – o momento de entrar no caminho em que seria reconhecido como aquele que faz milagres e, por conseguinte, também como aquele que reúne multidões à sua volta e ensina.
 
-- Olhando para o grupo: Que etapas do caminho da vida provavelmente temos em comum em nosso grupo?
+- Olhando para o grupo: que etapas do caminho da vida teremos provavelmente em comum no nosso grupo?
 
-As cerimônias não são para nós pura teoria. As experimentamos. Quais de nossas cerimônias nos vêm à mente primeiro quando pensamos nisso? Compartilharemos isso.
+As cerimónias não são para nós pura teoria. Vivemo-las. Quais das nossas cerimónias nos vêm primeiro à cabeça quando pensamos nisto? Vamos partilhá-lo.
 
 - Que pensamentos acompanharam esse período e essa decisão?
 
-No entanto, isso não é tudo. Daí a pergunta, para a qual respondamos a nós mesmos.
+Mas isto não é tudo. Daí uma pergunta a que cada um responde para si.
 
-- Existe algum rito/cerimônia que realizo quando estou sozinho?
+- Há algum rito/cerimónia que eu realize quando estou sozinho?
 
-A ideia de cerimônia sem "plateia" à primeira vista parece não intuitiva - a maioria das cerimônias canônicas é um ato público. Por isso tentemos aprofundar:
+A ideia de uma cerimónia sem "público" parece, à primeira vista, pouco intuitiva – a maioria das cerimónias formais são atos públicos. Por isso, tentemos aprofundar:
 
-- Que cerimônia é essa? Qual é seu objetivo? Tem caráter religioso? Me aproxima de Deus, ou talvez tenha apenas caráter humano e me faça sentir melhor?
+- Que cerimónia é essa? Qual é o seu objetivo? Tem caráter religioso? Aproxima-me de Deus, ou tem apenas um caráter humano e faz-me sentir melhor?
 
-Para resumir esta parte e indicar que ambos os costumes são necessários, leiamos os fragmentos:
+Para resumir esta parte e mostrar que ambos os costumes são necessários, leiamos estes fragmentos:
 
-    Passando junto ao mar da Galileia, viu Simão e André, irmão de Simão, que lançavam a rede ao mar, pois eram pescadores. Jesus disse-lhes: "Vinde após mim, e farei que vos torneis pescadores de homens". Eles imediatamente deixaram as redes e o seguiram. Prosseguindo um pouco mais, viu Tiago, filho de Zebedeu, e João, seu irmão, que estavam no barco consertando as redes. Chamou-os imediatamente, e eles deixaram seu pai Zebedeu no barco com os empregados e o seguiram.
+    Caminhando junto ao mar da Galileia, viu Simão e seu irmão André, que lançavam as redes ao mar, porque eram pescadores. Disse-lhes Jesus: «Vinde comigo e farei de vós pescadores de homens». Eles deixaram logo as redes e seguiram-n'O. Um pouco mais adiante, viu Tiago, filho de Zebedeu, e seu irmão João, que estavam no barco a consertar as redes, e chamou-os logo. Eles deixaram seu pai Zebedeu no barco com os assalariados e seguiram-n'O.
 
     -- Mc 1,16-20
 
 e:
 
-    Depois subiu ao monte e chamou a si os que ele mesmo quis, e eles foram ter com ele. E constituiu doze para estarem com ele e para enviá-los a pregar.
+    Depois, subiu a um monte e chamou os que Ele quis, e eles foram ter com Ele. Estabeleceu doze, para estarem com Ele e para os enviar a pregar.
 
     -- Mc 3,13-14
 
-Os exemplos apresentados e a descrição da cena bíblica mostram as cerimônias como sinal externo, acentuado para a comunidade. No entanto, o cristão maduro não usa apenas esse modo. Através da realização de ritos/sinais e gestos individuais, ele mesmo estimula seu coração. O rito da cerimônia volta nossa mente/coração para Deus, e essa é a essência.
+Os exemplos apresentados e a descrição da cena bíblica mostram as cerimónias como um sinal exterior, destacado para a comunidade. No entanto, o cristão maduro não se serve só deste modo. Realizando ritos/sinais e gestos pessoais, ele próprio desperta o seu coração. O rito da cerimónia volta a nossa mente/o nosso coração para Deus, e isso é o essencial.
 
-.. note:: Se fosse necessário omitir a parte escolhida, o fragmento abaixo pode ser omitido. Este elemento tem caráter informativo (facilita a compreensão da parte do seder) e não de partilha
+.. note:: Se for necessário cortar alguma parte, o fragmento seguinte pode ser omitido. Este elemento tem caráter informativo (ajuda a compreender uma parte do seder) e não de partilha
 
-O ritual de passagem nos acompanhará durante a solene ceia do seder.
-Dos muitos ritos e rituais gostaríamos de indicar os 4 cálices que levantaremos.
+O ritual de passagem vai acompanhar-nos durante a ceia solene do seder.
+Dos muitos ritos e rituais, gostaríamos de destacar os 4 cálices que vamos erguer.
 
 
 Primeiro cálice – Kiddush
-    | bênção solene sobre a festa
-    | "Vou tirar vocês" – refere-se à saída dos israelitas
+    | bênção solene da festa
+    | "Far-vos-ei sair" – refere-se à saída dos israelitas
 
 Segundo cálice – Maggid
-    | bebido após contar a história da saída do Egito.
-    | "Vou libertar vocês" – simboliza a libertação do trabalho escravo.
+    | bebido depois de contada a história da saída do Egito.
+    | "Libertar-vos-ei" – simboliza a libertação dos trabalhos forçados.
 
 Terceiro cálice – Birkat ha-Mazon
-    | após o término da refeição, na oração de ação de graças.
-    | "Vou resgatar vocês" – indica o milagroso resgate do povo judeu.
+    | no fim da refeição, durante a oração de ação de graças.
+    | "Resgatar-vos-ei" – aponta para a salvação milagrosa do povo judeu.
 
 Quarto cálice – Hallel
-    | encerrando o seder, acompanhado de hinos e orações de ação de graças.
-    | "Vou tomar vocês" – enfatiza a conclusão da aliança entre Deus e Israel.
+    | encerra o seder, acompanhado de hinos e orações de ação de graças.
+    | "Tomar-vos-ei" – sublinha a aliança feita entre Deus e Israel.
 
-Os rituais de passagem nos permitirão dar o acento adequado e **permanecer na presença - aqui e agora.**
+Os rituais de passagem vão permitir-nos pôr a tónica certa e **permanecer na presença – aqui e agora.**
 
 Presença
 ========
 
-Hoje vamos viver a memória da Páscoa. Tradução literal é "passar sobre". Já conversamos bastante sobre "passar". Os judeus, porém, têm uma intuição maravilhosa - a festa de "passar sobre" celebram... sentados à mesa - poder-se-ia dizer "muito estaticamente" para "passar". Isso não é falta de coerência ou comodidade!
+Hoje vamos viver o memorial da Páscoa. À letra, a palavra significa "passar por cima". Já falámos bastante de "passar". Mas os judeus têm uma intuição maravilhosa – celebram a festa do "passar por cima"... sentados à mesa; poder-se-ia dizer que de forma "muito estática" para uma "passagem". Não é falta de coerência nem comodismo!
 
-A etapalidade não é uma "necessidade desagradável". A escolha consciente de onde se está agora nos permite dedicar a isso nosso coração, tempo, mente. Podemos estar presentes em nossa passagem. Isso é a mesa do seder.
+Viver por etapas não é uma "triste necessidade". Escolher conscientemente onde se está agora permite-nos dedicar-lhe o coração, o tempo e a mente. Podemos estar presentes na nossa passagem. É isso a mesa do seder.
 
-- O que me move a consciência de que a fé é muito concreta, e não simbólica: ao lado estão irmãos e irmãs, realmente comemos uma refeição, às vezes o vinho derrama na toalha, pedaços de matzá voam para o prato, e o rábano faz chorar?
-- De que maneira podemos estar melhor presentes em nossas mesas?
+- O que desperta em mim a consciência de que a fé é muito concreta, e não simbólica: ao meu lado estão irmãos e irmãs, comemos realmente uma refeição, às vezes o vinho entorna-se na toalha, caem migalhas de matzá no prato e o rábano faz vir as lágrimas aos olhos?
+- Como podemos estar mais presentes às nossas mesas?
 
-Com o coração estamos muitas vezes em outro lugar do que estamos com o corpo. A concretude da mesa, como lugar de vivência da fé, faz dela uma "escola de não-fuga". O lugar do qual nenhuma parte de nós quer fugir para outros, chama-se "casa espiritual".
+Com o coração estamos muitas vezes noutro lugar que não aquele em que estamos com o corpo. A concretude da mesa, enquanto lugar onde se vive a fé, faz dela uma "escola de não fugir". O lugar de onde nenhuma parte de nós quer fugir para outro chama-se "casa espiritual".
 
-.. note:: O animador distribui peões de pequenas casas/tendas, depois retira para a mesa um mapa. E dá um momento para conhecer o mapa
+.. note:: O animador distribui peões em forma de casinhas/tendas e depois põe um mapa em cima da mesa. Dá um momento para todos o observarem
 
-Preparamos para vocês um mapa da terra da espiritualidade. Não temos aspiração de capturar aqui todas as possíveis sutilezas da espiritualidade do homem. Pensamos, porém, que parte de nós já será capaz de se encontrar nela.
+Preparámos para vós um mapa da terra da espiritualidade. Não temos a pretensão de captar aqui todas as subtilezas possíveis da espiritualidade humana. Pensamos, no entanto, que alguns de nós já se vão conseguir encontrar nele.
 
 .. image:: mapa_duchowosci.jpg
    :align: center
@@ -277,63 +277,63 @@ Preparamos para vocês um mapa da terra da espiritualidade. Não temos aspiraç�
 
 Perguntemos:
 
-- Onde atualmente está "o lugar da sua habitação"? Coloque lá sua tenda
+- Onde é agora "o lugar onde habitas"? Põe lá a tua tenda
 
-.. note:: Cada lugar no mapa é bom - não apenas os "lugares fortes", que estão assinados.
+.. note:: Qualquer lugar do mapa é bom – não apenas os "lugares fortes", que têm legenda.
 
-*Quando todos realizaram os exercícios.*
+*Quando todos tiverem feito o exercício.*
 
-- Como se sente aqui? Há quanto tempo está aqui?
+- Como te sentes aqui? Há quanto tempo estás aqui?
 
-Se somos pessoas peregrinas, vamos verificar se sempre habitamos neste lugar, ou se antes era diferente.
+Se somos peregrinos, verifiquemos se sempre habitámos neste lugar ou se antes era diferente.
 
-- Em quais lugares você encontrou antes uma casa espiritual? Coloque lá sua tenda.
+- Em que lugares encontraste no passado uma casa espiritual? Põe lá a tua tenda.
 
-*Quando todos realizaram os exercícios.*
+*Quando todos tiverem feito o exercício.*
 
-- O que te deu realizar este exercício?
-- O que você vê olhando para o mapa?
+- O que te deu este exercício?
+- O que vês ao olhar para o mapa?
 
-Olhemos agora para onde antes tínhamos nossos abrigos espirituais e para onde agora habitamos. Olhemos onde os outros colocaram suas casinhas/tendas. Esse caminho e diversidade são **dom da comunidade**. Tendo em nós gratidão por isso e tomando esse fato como desafio, tentemos enfrentar a pergunta:
+Olhemos agora para os lugares onde antes tínhamos os nossos abrigos espirituais e para onde habitamos agora. Vejamos onde os outros puseram as suas casinhas/tendas. Este caminho e esta diversidade são um **dom da comunidade**. Agradecidos por isso e tomando-o como um desafio, procuremos responder à pergunta:
 
-- De que maneira podemos nos ajudar a viver bem o Seder e a Eucaristia estando próximos uns dos outros, presentes para uns aos outros?
+- Como podemos ajudar-nos uns aos outros a viver bem o Seder e a Eucaristia, estando próximos e presentes uns para os outros?
 
-.. centered:: **A peregrinação na vida espiritual não significa falta de casa ou lugar de parada. Na abordagem sobre a qual conversamos, é presença profunda e enraizamento nos lugares que não são nosso objetivo final.**
+.. centered:: **Peregrinar na vida espiritual não significa não ter casa nem lugar onde parar. No sentido de que falámos, é uma presença profunda e um enraizamento em lugares que não são a nossa meta final.**
 
 Haggadá
 =======
 
-Hoje vamos viver o Seder. Durante o Seder Ariel - nosso convidado de Israel - contará a Haggadá - a narrativa sobre como Deus nos conduz através da história. É o cumprimento de uma das tarefas mais importantes do crente piedoso de acordo com:
+Hoje vamos viver o Seder. Durante o Seder, o Ariel – o nosso convidado de Israel – vai contar a Haggadá – a narração de como Deus nos conduz através da história. É o cumprimento de uma das tarefas mais importantes do crente piedoso, segundo a palavra:
 
-    Neste dia contarás a teu filho: Isto acontece por causa do que o Senhor fez por mim quando saí do Egito.
+    Nesse dia, **contarás** a teu filho: 'É por causa do que o Senhor fez por mim, quando saí do Egito'.
 
     -- Ex 13,8
 
-Contar deve cada crente. Queremos aprender isso e tornar-nos parte disso. Por isso nos encontraremos após a Meditação da Palavra de Deus, para como grupo contar a Haggadá. Que cada um de nós escolha ou seu fragmento favorito da História da Salvação, ou uma das propostas abaixo. Tentemos fazer de forma que cada um tenha uma diferente.
+Contar cabe a cada crente. Queremos aprender a fazê-lo e tornar-nos parte disso. Por isso, vamos encontrar-nos depois da Meditação da Palavra de Deus para, como grupo, contarmos a Haggadá. Que cada um de nós escolha o seu fragmento preferido da História da Salvação ou uma das propostas abaixo. Procuremos que cada um tenha um fragmento diferente.
 
-#. Criação do mundo [Gn 1]
-#. Promessa de Deus para Abrão [Gn 15]
-#. História de Noé [Gn 6,9- 9,17]
-#. História de Moisés – alimento e água no deserto [Ex 15,22-17,7]
+#. A criação do mundo [Gn 1]
+#. A promessa de Deus a Abrão [Gn 15]
+#. A história de Noé [Gn 6,9- 9,17]
+#. A história de Moisés – alimento e água no deserto [Ex 15,22-17,7]
 #. Daniel na cova dos leões [Dn 6,1-28]
 #. Jesus encontrado no templo [Lc 2,41-52]
-#. Cura de 10 leprosos [Lc 17,11-19]
+#. A cura dos dez leprosos [Lc 17,11-19]
 #. Jesus encontra Zaqueu [Lc 19,1-10]
-#. Libertação milagrosa de Pedro da prisão [At 12,1-17]
+#. A libertação milagrosa de Pedro da prisão [At 12,1-17]
 
-- O que você escolheu?
+- O que escolheste?
 
-Vamos estabelecer agora a ordem das pessoas que contarão (de acordo com a ordem de aparecimento na Sagrada Escritura).
+Combinemos agora a ordem das pessoas que vão contar (segundo a ordem em que os textos aparecem na Sagrada Escritura).
 
-Vamos para a Meditação da Palavra de Deus com esse fragmento escolhido (cada um com um diferente). Queremos primeiro encontrar-nos com a Palavra com nosso coração. Nossa Haggadá posterior graças a isso não será uma narrativa técnica, mas uma proclamação. Proclamação não do que Deus fez uma vez, mas do que faz por nós.
+Vamos para a Meditação da Palavra de Deus com o fragmento escolhido (cada um com um diferente). Queremos primeiro encontrar-nos com a Palavra com o nosso coração. Graças a isso, a nossa Haggadá não será uma narração técnica, mas um anúncio. Um anúncio não do que Deus fez em tempos, mas do que faz por nós.
 
 Resumo
 ======
 
-Passamos hoje por 3 temas em nosso encontro: Peregrinação, Ritual e Presença. A Haggadá é a melhor aplicação possível desses conteúdos. Ela é:
+Hoje, no nosso encontro, percorremos 3 temas: a Peregrinação, o Ritual e a Presença. A Haggadá é a melhor aplicação possível destes conteúdos. Ela é:
 
 #. Mostrar aos outros as etapas da História da Salvação (Peregrinação)
-#. A narrativa não é "de passagem", mas tem forma oficial (Ritual)
-#. É encontro vivo e encontrar tempo para si mesmo (Presença)
+#. Uma narração que não é feita "de passagem", mas segue uma forma solene (Ritual)
+#. Um encontro vivo e tempo encontrado para nós (Presença)
 
-.. centered:: **Sejamos contadores!**
+.. centered:: **Sejamos narradores!**

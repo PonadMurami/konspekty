@@ -11,7 +11,7 @@ Consciencializar os participantes sobre o que é realmente a Nova Cultura, de on
 Introdução para o animador
 ==========================
 
-Embora "Tu também?" não seja um retiro estritamente de oásis, "Re-criação" refere-se à Nova Cultura e baseia-se no IX indicador do caminho para a maturidade cristã. Não é necessário lê-lo aos participantes na íntegra (embora um fragmento seja usado durante o encontro), mas vale a pena familiarizar-se com ele mais uma vez, lê-lo, pensá-lo:
+Embora "Tu também?" não seja, em sentido estrito, um retiro de Oásis, "Re-criação" refere-se à Nova Cultura e baseia-se no IX indicador do caminho para a maturidade cristã. Não é necessário lê-lo aos participantes na íntegra (embora um fragmento seja usado durante o encontro), mas vale a pena familiarizar-se com ele mais uma vez, lê-lo, pensá-lo:
 
    A NOVA CULTURA consiste em libertar o homem de tudo o que degrada a sua dignidade e em desenvolver o valor da pessoa e da comunidade em todos os âmbitos da vida; é hoje uma forma muito necessária de testemunho e evangelização; o meu testemunho neste âmbito será, portanto, o sacrifício da abstinência total de álcool, tabaco e qualquer droga, bem como a difusão da cultura da pureza e da modéstia como expressão de respeito pela pessoa.
 
@@ -22,7 +22,7 @@ Este encontro não fará sentido sem o testemunho pessoal do animador, sem como 
 MATERIAIS NECESSÁRIOS:
 
 * um pouco de sal – para que todos os participantes provem
-* cartões com inscrições "egoísta", "rabugento", "brincalhão", etc...
+* cartões com as inscrições "egoísta", "rabugento", "brincalhão", etc.
 * folha com a definição da Nova Cultura (última página)
 
 Introdução
@@ -41,7 +41,7 @@ Os exemplos abaixo servem apenas como ajuda para o animador – NÃO LER!. O obj
 5. tratamento superficial da religião (a avó ia à igreja, a mãe ia, então eu também vou)
 6. afinal eu creio, rezo, leio a Sagrada Escritura, então isso basta, realmente preciso de pouco para a salvação
 7. tento dar testemunho, mas muitas vezes falta-me coragem ou, pelo contrário, durante a "defesa da fé" sou agressivo/a, não respeito que alguém possa ter uma opinião diferente
-8. creio, mas há tantas proibições, escolherei as que me convêm
+8. creio, mas há tantas proibições que vou escolher as que me convêm
 9. hipocrisia – creio e professo a fé apenas em algumas situações, onde é conveniente, e onde não me convém, não admito Cristo...
 
 .. note:: Onde há lugar nesta vida para criar um mundo novo? Como fazê-lo? (ref. à conferência)
@@ -66,13 +66,13 @@ Texto do Indicador (primeira parte). O padre Franciszek Blachnicki definiu a Nov
 
 Através do pecado, o homem perde a capacidade de criar cultura segundo o desígnio de Deus. Quando o homem vive em pecado, separado de Deus, não pode criar coisas livres do mal e do sofrimento, mesmo que isso não se veja à primeira vista. Deus no paraíso ordenou aos homens submeter a terra, mas um momento depois pecaram, separaram-se de Deus, pelo que foram expulsos. A transformação da realidade circundante tornou-se uma maldição e, juntamente com o pecado, ficou marcada pelo estigma do sofrimento e da morte.
 
-   «Por teres dado ouvidos à voz de tua mulher e teres comido da árvore de que te ordenara que não comesses, maldita é a terra por tua causa. Com trabalhos penosos tirarás dela o alimento todos os dias da tua vida. Ela te produzirá espinhos e abrolhos, e comerás a erva do campo. No suor do teu rosto comerás o teu pão, até que tornes à terra, pois dela foste formado; porque tu és pó e ao pó tornarás.»
+   «Porque ouviste a voz da tua mulher e comeste da árvore da qual te tinha proibido de comer, maldita seja a terra por tua causa: com trabalho penoso tirarás dela o alimento todos os dias da tua vida. Ela produzirá para ti espinhos e cardos, e comerás a erva dos campos. Comerás o pão com o suor do teu rosto, até que voltes à terra de onde foste tirado; porque tu és pó e ao pó hás de voltar.»
 
    -- Gn 3, 17-19
 
 * Que impacto tem isto em nós?
 
-No fragmento do Evangelho de João, Jesus diz aos judeus que têm o diabo por pai. Satanás fará tudo para impedir a criação do mundo de Deus. Não há "terreno neutro". Tudo o que te rodeia, tudo o que te constitui, ou servirá a Deus e à Sua glória, ou Satanás mais cedo ou mais tarde apoderar-se-á disso. Não podes dizer que algo não é nem bom nem mau, indiferente, morno, porque és cristão e tudo o que fazes deve ser feito para o Senhor. Nem o teu tempo, nem o teu entretenimento, nem os teus amigos, nem as coisas que fazes, são indiferentes ao Senhor. Tudo serve, ou ao Senhor, ou Satanás, sob o manto da neutralidade, infiltrar-se-á no teu coração e escravizar-te-á, levará à degradação da tua dignidade e valor como Filho de Deus (encontro 2.).
+No fragmento do Evangelho de João, Jesus diz aos judeus que têm o diabo por pai. Satanás fará tudo para impedir a criação do mundo de Deus. Não há "terreno neutro". Tudo o que te rodeia, tudo o que te constitui, ou servirá a Deus e à Sua glória, ou Satanás mais cedo ou mais tarde apoderar-se-á disso. Não podes dizer que algo não é nem bom nem mau, indiferente, morno, porque és cristão e tudo o que fazes deve ser feito para o Senhor. Nem o teu tempo, nem o teu entretenimento, nem os teus amigos, nem as coisas que fazes, são indiferentes ao Senhor. Tudo serve, ou ao Senhor, ou Satanás, sob o manto da neutralidade, infiltrar-se-á no teu coração e escravizar-te-á, levará à degradação da tua dignidade e do teu valor como filho de Deus (encontro 2.).
 
 * Como contrariar isto? - Precisamente através da Nova Cultura!
 
@@ -82,7 +82,7 @@ Já sabemos que a Nova Cultura é para nós um apelo à criatividade, que cada a
 
 * Que manifestações CONCRETAS da Nova Cultura podemos pôr em prática?
 
-.. note:: Conversa. Ouvimos as respostas dos participantes, guiamo-los apoiando-nos nos seguintes pontos (não nos determos demasiado nisto! e absolutamente não lhes ler – ajuda para o animador):
+.. note:: Conversa. Ouvimos as respostas dos participantes, guiamo-los apoiando-nos nos seguintes pontos (não nos alongarmos nisto! e de modo nenhum lhes ler isto – ajuda para o animador):
 
 * **cultura da ordem** – sou cristão e na minha vida Deus está em primeiro lugar, onde estou, há sempre lugar para Ele
 * **cultura da pureza** – relação com os outros, vestuário, comportamento, evitar textos provocatórios, cuidar das relações puras com o namorado/namorada
@@ -90,7 +90,7 @@ Já sabemos que a Nova Cultura é para nós um apelo à criatividade, que cada a
 * **cultura doméstica** – como cuido da atmosfera, das relações, da celebração de festas e eventos importantes na minha casa
 * **cultura do encontro** – como são os meus encontros com os outros – encontramo-nos para falar, passar tempo juntos realmente, ou apenas para sair de casa, abafar tudo, ir ao pub ou à discoteca (cuidado – não queremos transmitir que as festas são más, apenas que se trata de um bom equilíbrio de proporções), divirto-me à custa de alguém? acho que "sem beber não há diversão"?
 * **cultura da palavra** – vocabulário vulgar, textos provocatórios, calúnias, mentiras, insolência, discussões, "humor negro", gozo com a religião, difamação, piadas à custa do outro, MAS TAMBÉM!: cuidar da língua, acentuação correta das palavras, distância face à novilíngua e palavras estrangeiras, correção gramatical das declarações
-* **cultura artística** – o que leio?, o que ouço?, que cultura propago? é compatível com os princípios do cristianismo? não prejudica os outros? (cuidado, especialmente ao falar de música, certamente haverá alguém que quererá discutir sobre metal, reggae, etc., não se perder neste tema!), imprensa, livros católicos, clássicos nacionais, conhecimento da cultura
+* **cultura artística** – o que leio?, o que ouço?, que cultura propago? é compatível com os princípios do cristianismo? não prejudica os outros? (cuidado, especialmente ao falar de música, certamente haverá alguém que quererá discutir sobre metal, reggae, etc., não se perder neste tema!), imprensa, livros católicos, clássicos nacionais, conhecimento da cultura (sei quem foi Mozart, conheço as grandes obras da literatura do meu país e as datas importantes da sua história)
 * **como pessoa crente represento todo o cristianismo** – que cartão de visita sou? o prisma através do qual a minha religião é percebida?
 
 
@@ -106,11 +106,11 @@ Damos aos participantes sal para provar. Perguntamos como é – o sal tem um sa
 
 * Mas o que aconteceria se de repente não houvesse sal?
 
-   Vós sois o sal da terra. Ora, se o sal se tornar insosso, com que se há de salgar? Para nada mais presta senão para ser lançado fora e pisado pelos homens. Vós sois a luz do mundo. Não se pode esconder uma cidade situada sobre um monte; nem se acende a candeia e se coloca debaixo do alqueire, mas no velador, e dá luz a todos que estão na casa. Assim resplandeça a vossa luz diante dos homens, para que vejam as vossas boas obras e glorifiquem a vosso Pai, que está nos céus.
+   Vós sois o sal da terra. Mas se o sal perder a força, com que se há de salgar? Não serve para mais nada, senão para ser lançado fora e pisado pelos homens. Vós sois a luz do mundo. Não se pode esconder uma cidade situada sobre um monte; nem se acende uma lâmpada para a colocar debaixo do alqueire, mas sobre o candelabro, onde brilha para todos os que estão em casa. Assim deve brilhar a vossa luz diante dos homens, para que, vendo as vossas boas obras, glorifiquem o vosso Pai que está nos Céus.
 
    -- Mt 5, 13-16
 
-A nossa luz deve brilhar diante dos homens, devemos estar no velador: a Nova Cultura é uma forma de testemunho e evangelização muito necessária hoje em dia, uma mudança do mundo para melhor. Para poder pôr em prática a Nova Cultura, ela primeiro deve estar em nós, devemos ter um fundamento. Devemos estar 100% convencidos da "justeza da causa", de que fazemos bem, de que isto é correto e de que queremos viver assim, caso contrário seremos inautênticos, e isso não atrai as pessoas, mas repele-as.
+A nossa luz deve brilhar diante dos homens, devemos estar sobre o candelabro: a Nova Cultura é uma forma de testemunho e evangelização muito necessária hoje em dia, uma mudança do mundo para melhor. Para poder pôr em prática a Nova Cultura, ela primeiro deve estar em nós, devemos ter um fundamento. Devemos estar 100% convencidos da "justeza da causa", de que fazemos bem, de que isto é correto e de que queremos viver assim, caso contrário seremos inautênticos, e isso não atrai as pessoas, mas repele-as.
 
 Pôr máscaras
 ============
@@ -149,7 +149,7 @@ Depois de terminar as cenas – partilha:
 
 União das duas partes da humanidade:
 
-   Lembrai-vos que, naquele tempo, estáveis sem Cristo, separados da comunidade de Israel, e estranhos às alianças da promessa, não tendo esperança, e sem Deus no mundo. Mas agora em Cristo Jesus, vós, que antes estáveis longe, já pelo sangue de Cristo chegastes perto. Porque ele é a nossa paz, **o qual de ambos os povos fez um; e, derrubando a parede de separação que estava no meio**, na sua carne desfez a inimizade, isto é, a lei dos mandamentos, que consistia em ordenanças, para criar em si mesmo dos dois um novo homem, fazendo a paz, e pela cruz reconciliar ambos com Deus em um corpo, matando com ela as inimizades. E, vindo, ele evangelizou a paz, a vós que estáveis longe, e aos que estavam perto; porque por ele ambos temos acesso ao Pai em um mesmo Espírito. Assim que já não sois estrangeiros, nem forasteiros, mas concidadãos dos santos, e da família de Deus; edificados sobre o fundamento dos apóstolos e dos profetas, de que Jesus Cristo é a principal pedra da esquina; no qual todo o edifício, bem ajustado, cresce para templo santo no Senhor. No qual também vós **juntamente sois edificados para morada de Deus** em Espírito.
+   Naquele tempo estáveis sem Cristo, excluídos da comunidade de Israel e alheios às alianças da promessa, sem esperança e sem Deus no mundo. Mas agora, em Cristo Jesus, vós, que outrora estáveis longe, fostes aproximados pelo sangue de Cristo. Porque Ele é a nossa paz, Ele, **que de dois povos fez um só e derrubou o muro de separação, a inimizade**. Na sua carne anulou a Lei dos mandamentos, expressa em preceitos, para fazer em Si mesmo dos dois um só homem novo, estabelecendo a paz, e para os reconciliar com Deus, a ambos, num só Corpo, por meio da cruz, matando em Si mesmo a inimizade. E veio anunciar a paz a vós que estáveis longe e a paz aos que estavam perto, porque por Ele, uns e outros, temos acesso ao Pai, num só Espírito. Assim, já não sois estrangeiros nem hóspedes, mas concidadãos dos santos e membros da casa de Deus, edificados sobre o alicerce dos apóstolos e dos profetas, tendo como pedra angular o próprio Cristo Jesus. N'Ele toda a construção, bem ajustada, cresce para formar um templo santo no Senhor; n'Ele também vós **sois integrados na construção**, para formardes uma habitação de Deus pelo Espírito.
 
    -- Ef 2, 12-22
 
@@ -163,7 +163,7 @@ O elemento mais importante do mundo que nos rodeia são as outras pessoas. Podem
 
 Deus dá-nos a resposta mais perfeita:
 
-   E os fariseus, ouvindo que ele fizera emudecer os saduceus, reuniram-se no mesmo lugar. E um deles, doutor da lei, interrogou-o para o experimentar, dizendo: Mestre, qual é o grande mandamento na lei? E Jesus disse-lhe: Amarás o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu pensamento. Este é o primeiro e grande mandamento. E o segundo, semelhante a este, é: Amarás o teu próximo como a ti mesmo. Destes dois mandamentos dependem toda a lei e os profetas.
+   Os fariseus, ao ouvirem que Jesus tinha feito calar os saduceus, reuniram-se em grupo, e um deles, doutor da Lei, perguntou-Lhe, para O experimentar: «Mestre, qual é o maior mandamento da Lei?». Jesus respondeu: «Amarás o Senhor teu Deus com todo o teu coração, com toda a tua alma e com todo o teu espírito. Este é o maior e o primeiro mandamento. O segundo é semelhante a este: Amarás o teu próximo como a ti mesmo. Nestes dois mandamentos se resumem toda a Lei e os Profetas».
 
    -- Mt 22, 34-40
 
@@ -171,7 +171,7 @@ Deus dá-nos a resposta mais perfeita:
 
 * A Deus devemos amá-Lo acima de tudo, com todo o nosso ser, com todos os elementos da nossa identidade. E ao homem?
 
-* Deus dá como modelo para amar as outras pessoas o amor-próprio, a si mesmo. Porquê?
+* Como modelo para amar as outras pessoas, Deus dá o amor a si mesmo. Porquê?
 
 Para poder desenvolver relações com outras pessoas, é preciso conhecer-se e aceitar-se a si mesmo, aceitar-se com as suas limitações, lados bons e maus. Caso contrário, sentir-nos-emos constantemente inseguros, como se estivéssemos a ser atacados e rejeitados o tempo todo. Isto funciona nos dois sentidos – é preciso aceitar a outra pessoa tal como ela é, distinguir o pecado da pessoa. As relações profundas só são possíveis com a aceitação mútua. Por isso é tão importante que nos amemos e aceitemos a nós mesmos, então poderemos amar também os outros. O maior testemunho de fé e a maior contribuição para a cultura que podemos dar contêm-se nestas duas frases – amar a Deus acima de tudo e confiar-Lhe toda a nossa vida, e aceitar-se a si mesmo e desenvolver relações com as outras pessoas.
 
@@ -179,5 +179,5 @@ Aplicação
 =========
 
 1. Encorajamento a confiar a vida a Deus (talvez mais uma vez, talvez pela primeira vez)
-2. Reflexão sobre as próprias "máscaras" (ainda sem introduzir no LM!)
+2. Reflexão sobre as próprias "máscaras" (ainda sem introduzir no leitmotiv!)
 3. Introdução à oração da noite
