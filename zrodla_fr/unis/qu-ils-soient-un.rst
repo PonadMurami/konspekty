@@ -1,14 +1,14 @@
-Reunión 2 - “Qu'ils soient un”
-******************************
+Rencontre 2. - “Qu'ils soient un”
+*********************************
 
 .. tags:: contenu|unite|Unité, contenu|eglise|Église, contenu|amour|Amour, methode|travail-sur-texte|Travail sur texte, methode|questions-de-partage|Questions de partage, type|de-priere|De prière
 
-Objectif de la réunion
-======================
+Objectif de la rencontre
+========================
 
-Lors de la réunion, nous voulons nous pencher sur les images de l'Église dans la Sainte Écriture. Au point 3, l'image de l'Église comme Épouse n'a intentionnellement pas été mentionnée. Après avoir partagé quelle image m'est la plus proche et présenté ma propre idée, nous passons fluidement à la prière écho de la parole. Nous présentons une image de plus - précisément celle dans laquelle Dieu révèle son amour à ses enfants, cet amour illimité et unique que Lui seul possède et avec cela nous voulons prier. Aujourd'hui nous proposons la prière avec un fragment concret et plus long de la Sainte Écriture - si quelqu'un ne veut pas "prier à l'écran", il vaut la peine d'utiliser sa propre Sainte Écriture en papier ;) Quant à la prière elle-même, aujourd'hui nous proposons une forme un peu "plus difficile" qu'hier. Cependant, son adaptation aux besoins du groupe reste à la discrétion de l'animateur - en cas de besoin on peut utiliser le texte de l'Écriture comme base de méditation, diriger la prière soi-même, et à la fin terminer simplement par un "Amen" commun.
+Lors de cette rencontre, nous voulons nous pencher sur les images de l'Église dans la Sainte Écriture. Au point 3, l'image de l'Église comme Épouse n'a volontairement pas été mentionnée. Après avoir partagé quelle image m'est la plus proche et présenté ma propre idée, nous passons naturellement à la prière de l'écho de la Parole. Nous présentons encore une image - précisément celle dans laquelle Dieu révèle son amour pour ses enfants, cet amour sans limites et unique que Lui seul possède, et c'est avec elle que nous voulons prier. Aujourd'hui, nous proposons de prier avec un passage précis et plus long de la Sainte Écriture - si quelqu'un ne veut pas "prier devant un écran", il vaut la peine de prendre sa propre Bible, en papier ;) Quant à la prière elle-même, aujourd'hui nous proposons une forme un peu "plus difficile" qu'hier. Cependant, son adaptation aux besoins du groupe reste à la discrétion de l'animateur - en cas de besoin on peut utiliser le texte de l'Écriture comme base de méditation, diriger la prière soi-même, et à la fin terminer simplement par un "Amen" commun.
 
-Objectifs de la réunion :
+Objectifs de la rencontre :
 
 - connaître les images bibliques de l'Église
 - partager - quelle image de l'Église je porte dans mon cœur ?
@@ -18,30 +18,30 @@ Objectifs de la réunion :
 Introduction + partage
 ======================
 
-Vérification rapide si techniquement tout fonctionne, rappelons brièvement les règles établies lors de la première réunion - une phrase suffit pour dire que les accords de la veille restent en vigueur. Référence à la conférence : nous proposons que l'animateur lui-même encourage le groupe à partager - cependant dans l'espace en ligne cela peut s'avérer difficile.
+Vérifions rapidement que tout fonctionne techniquement, rappelons brièvement les règles établies lors de la première rencontre - une phrase suffit pour dire que les accords de la veille restent valables. Retour sur la conférence : nous proposons que l'animateur encourage lui-même le groupe à partager - cependant dans l'espace en ligne cela peut s'avérer difficile.
 
-Ci-dessous des questions auxiliaires pour le partage :
+Voici quelques questions pour aider au partage :
 
 * Qu'est-ce qui m'a surpris dans la conférence ?
 
-* Quelles sont, à partir d'hier, mes pensées et mes sentiments sur l'unité en elle-même et l'unité dans l'Église ?
+* Quelles sont, depuis hier, mes pensées et mes sentiments sur l'unité en elle-même et l'unité dans l'Église ?
 
 Images de l'Église
 ==================
 
-L'unité en elle-même est difficile à saisir. Il est impossible de dire en une phrase ce qu'elle est. On peut l'observer dans nos déclarations ; nous le percevrons aussi probablement dans les récits de nos Voyageurs. C'est pourquoi nous voulons maintenant regarder les images de l'Église apparaissant dans la Sainte Écriture et partager nos sentiments à ce sujet.
+L'unité en elle-même est difficile à saisir. Il est impossible de dire en une phrase ce qu'elle est. On peut l'observer dans nos propos ; nous le remarquerons sans doute aussi dans les récits de nos Voyageurs. C'est pourquoi nous voulons maintenant regarder les images de l'Église présentes dans la Sainte Écriture et partager nos sentiments à ce sujet.
 
 BERCAIL
-    En vérité, en vérité, je vous le dis, celui qui n'entre pas par la porte dans la bergerie, mais qui y monte par ailleurs, est un voleur et un brigand. Mais celui qui entre par la porte est le berger des brebis. Le portier lui ouvre, et les brebis entendent sa voix ; il appelle par leur nom ses propres brebis, et il les mène dehors. Lorsqu'il a fait sortir toutes ses propres brebis, il marche devant elles ; et les brebis le suivent, parce qu'elles connaissent sa voix. /Jn 10, 1-4/
+    Amen, amen, je vous le dis : celui qui entre dans l’enclos des brebis sans passer par la porte, mais qui escalade par un autre endroit, celui-là est un voleur et un bandit. Celui qui entre par la porte, c’est le pasteur, le berger des brebis. Le portier lui ouvre, et les brebis écoutent sa voix. Ses brebis à lui, il les appelle chacune par son nom, et il les fait sortir. Quand il a poussé dehors toutes les siennes, il marche à leur tête, et les brebis le suivent, car elles connaissent sa voix. /Jn 10, 1-4/
 
 VIGNE
-    Demeurez en moi, et je demeurerai en vous. Comme le sarment ne peut porter du fruit de lui-même, s'il ne demeure attaché au cep, ainsi vous ne le pouvez non plus, si vous ne demeurez en moi. Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire. /Jn 15, 4-5/
+    Demeurez en moi, comme moi en vous. De même que le sarment ne peut pas porter de fruit par lui-même s’il ne demeure pas sur la vigne, de même vous non plus, si vous ne demeurez pas en moi. Moi, je suis la vigne, et vous, les sarments. Celui qui demeure en moi et en qui je demeure, celui-là porte beaucoup de fruit, car, en dehors de moi, vous ne pouvez rien faire. /Jn 15, 4-5/
 
 FAMILLE DE DIEU
-    Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors ; mais vous êtes concitoyens des saints, gens de la maison de Dieu. /Éph 2, 19/
+    Ainsi donc, vous n’êtes plus des étrangers ni des gens de passage, vous êtes concitoyens des saints, vous êtes membres de la famille de Dieu. /Ep 2, 19/
 
 TEMPLE DE DIEU
-    Ne savez-vous pas que vous êtes le temple de Dieu, et que l'Esprit de Dieu habite en vous ? Si quelqu'un détruit le temple de Dieu, Dieu le détruira ; car le temple de Dieu est saint, et c'est ce que vous êtes. /1 Co 3, 16-17/
+    Ne savez-vous pas que vous êtes un sanctuaire de Dieu, et que l’Esprit de Dieu habite en vous ? Si quelqu’un détruit le sanctuaire de Dieu, cet homme, Dieu le détruira, car le sanctuaire de Dieu est saint, et ce sanctuaire, c’est vous. /1 Co 3, 16-17/
 
 Demandons :
 
@@ -49,42 +49,42 @@ Demandons :
 
 * Si je devais comparer l'Église à quelque chose, qu'est-ce que ce serait ?
 
-La dernière question peut s'avérer difficile ou rester sans réponse de la part de certaines personnes (tout le monde ne sait pas utiliser des métaphores ou inventer quelque chose "vite fait"). Il vaut la peine ici de donner aux participants un moment plus long pour réfléchir. C'est aussi un bon moment pour les participants de saisir de quoi ils vivent et ce qui peut les aider à construire l'unité, comment chercher "le commun" avec les autres.
+La dernière question peut s'avérer difficile ou rester sans réponse de la part de certaines personnes (tout le monde ne sait pas manier les métaphores ou trouver quelque chose "au pied levé"). Il vaut la peine ici de laisser aux participants un moment plus long pour réfléchir. C'est aussi un bon moment pour que les participants saisissent ce qui les fait vivre, ce qui peut les aider à construire l'unité, et comment chercher ce qu'ils ont "en commun" avec les autres.
 
 Prière - écho de la Parole
 ==========================
 
-Nous avons vu l'Église présentée par différentes images, nous avons partagé notre propre idée de comment on peut la présenter. Il y a encore une image de l'Église - celle de l'Épouse, aimée de Dieu. Nous pouvons lire à ce sujet dans le fragment du livre d'Isaïe (Is 54, 4-10), avec lequel nous voulons prier maintenant :
+Nous avons vu l'Église présentée par différentes images, nous avons partagé notre propre idée de la manière dont on peut la représenter. Il y a encore une image de l'Église - celle de l'Épouse, aimée de Dieu. Nous pouvons la découvrir dans un passage du livre d'Isaïe (Is 54, 4-10), avec lequel nous voulons prier maintenant :
 
-    | Ne crains pas, car tu ne seras point confondue ;
-    | ne rougis pas, car tu ne seras pas déshonorée ;
-    | mais tu oublieras la honte de ta jeunesse,
-    | et tu ne te souviendras plus de l'opprobre de ton veuvage.
-    | Car ton créateur est ton époux :
-    | L'Éternel des armées est son nom ;
-    | et ton rédempteur est le Saint d'Israël :
-    | Il se nomme Dieu de toute la terre.
-    | Car l'Éternel te rappelle comme une femme délaissée et au cœur attristé,
-    | comme une épouse de la jeunesse qui a été répudiée,
-    | dit ton Dieu.
-    | Quelques instants je t'avais abandonnée,
-    | mais avec une grande affection je t'accueillerai.
-    | Dans un instant de colère, je t'avais dérobé ma face,
-    | mais avec un amour éternel j'aurai compassion de toi,
-    | dit ton rédempteur, l'Éternel.
-    | Il en sera pour moi comme des eaux de Noé :
-    | J'avais juré que les eaux de Noé ne se répandraient plus sur la terre ;
-    | je jure de même de ne plus m'irriter contre toi
+    | Ne crains pas, tu ne connaîtras plus la honte ;
+    | ne tiens pas compte des outrages, tu n’auras plus à rougir,
+    | tu oublieras la honte de ta jeunesse,
+    | tu ne te rappelleras plus le déshonneur de ton veuvage.
+    | Car ton époux, c’est Celui qui t’a faite,
+    | son nom est « Le Seigneur de l’univers ».
+    | Ton rédempteur, c’est le Saint d’Israël,
+    | il s’appelle « Dieu de toute la terre ».
+    | Oui, comme une femme abandonnée, accablée, le Seigneur te rappelle.
+    | Est-ce que l’on rejette la femme de sa jeunesse ?
+    | – dit ton Dieu.
+    | Un court instant, je t’avais abandonnée,
+    | mais dans ma grande tendresse, je te ramènerai.
+    | Quand ma colère a débordé, un instant, je t’avais caché ma face.
+    | Mais dans mon éternelle fidélité, je te montre ma tendresse,
+    | – dit le Seigneur, ton rédempteur.
+    | Je ferai comme au temps de Noé,
+    | quand j’ai juré que les eaux ne submergeraient plus la terre :
+    | de même, je jure de ne plus m’irriter contre toi,
     | et de ne plus te menacer.
-    | Quand les montagnes s'éloigneraient,
-    | quand les collines chancelleraient,
-    | mon amour ne s'éloignera point de toi,
-    | et mon alliance de paix ne chancellera point,
-    | dit l'Éternel, qui a compassion de toi.
+    | Même si les montagnes s’écartaient,
+    | si les collines s’ébranlaient,
+    | ma fidélité ne s’écarterait pas de toi,
+    | mon alliance de paix ne serait pas ébranlée,
+    | – dit le Seigneur, qui te montre sa tendresse.
 
     -- Is 54, 4-10
 
-Notes pratiques : Après la prière d'hier, un peu simplifiée, aujourd'hui nous voulons proposer l'"écho de la parole" sous forme de prière spontanée. Au début lisons tout le fragment, et ensuite laissons de l'espace pour que chacun à tout moment puisse (bien sûr en liberté) lire le verset (ou plusieurs) qui le touche particulièrement, et qu'il voudrait faire sa prière. Cette fois nous ne lisons plus par tour, mais nous prenons la parole spontanément. Par principe ce n'est pas une prière simultanée, mais bien sûr, si deux ou plusieurs personnes commencent à parler en même temps, ce n'est pas grave - chacun termine sa "déclaration" et nous continuons à prier.
+Notes pratiques : Après la prière d'hier, un peu simplifiée, nous voulons proposer aujourd'hui l'"écho de la Parole" sous forme de prière spontanée. Lisons d'abord tout le passage, puis laissons de l'espace pour que chacun, à tout moment, puisse (bien sûr en toute liberté) lire le verset (ou les versets) qui le touche particulièrement et dont il voudrait faire sa prière. Cette fois, nous ne lisons plus à tour de rôle, mais nous prenons la parole spontanément. En principe, ce n'est pas une prière simultanée, mais bien sûr, si deux personnes ou plus commencent à parler en même temps, ce n'est pas grave - chacun termine sa "prise de parole" et nous continuons à prier.
 
 Corps
 =====
@@ -93,25 +93,25 @@ Passons maintenant à l'image qui exprime le plus fortement l'essence de l'unit�
 
 Lisons :
 
-    Car le corps n'est pas un seul membre, mais il est formé de plusieurs membres. Si le pied disait : Parce que je ne suis pas une main, je ne suis pas du corps, ne serait-il pas du corps pour cela ? Et si l'oreille disait : Parce que je ne suis pas un œil, je ne suis pas du corps, ne serait-elle pas du corps pour cela ? Si tout le corps était œil, où serait l'ouïe ? S'il était tout ouïe, où serait l'odorat ? Maintenant Dieu a placé chacun des membres dans le corps comme il a voulu. Si tous étaient un seul membre, où serait le corps ? Maintenant donc il y a plusieurs membres, et un seul corps. L'œil ne peut pas dire à la main : Je n'ai pas besoin de toi ; ni la tête dire aux pieds : Je n'ai pas besoin de vous. Mais bien plutôt, les membres du corps qui paraissent être les plus faibles sont nécessaires ; et ceux que nous estimons être les moins honorables du corps, nous les entourons d'un plus grand honneur. Ainsi nos membres les moins honnêtes reçoivent le plus d'honneur, tandis que ceux qui sont honnêtes n'en ont pas besoin. Dieu a disposé le corps de manière à donner plus d'honneur à ce qui en manquait, afin qu'il n'y ait pas de division dans le corps, mais que les membres aient également soin les uns des autres. Et si un membre souffre, tous les membres souffrent avec lui ; si un membre est honoré, tous les membres se réjouissent avec lui. Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part.
+    Le corps humain se compose non pas d’un seul, mais de plusieurs membres. Le pied aurait beau dire : « Je ne suis pas la main, donc je ne fais pas partie du corps », il fait cependant partie du corps. L’oreille aurait beau dire : « Je ne suis pas l’œil, donc je ne fais pas partie du corps », elle fait cependant partie du corps. Si, dans le corps, il n’y avait que les yeux, comment pourrait-on entendre ? S’il n’y avait que les oreilles, comment pourrait-on sentir les odeurs ? Mais, dans le corps, Dieu a disposé les différents membres comme il l’a voulu. S’il n’y avait en tout qu’un seul membre, comment cela ferait-il un corps ? En fait, il y a plusieurs membres, et un seul corps. L’œil ne peut pas dire à la main : « Je n’ai pas besoin de toi » ; la tête ne peut pas dire aux pieds : « Je n’ai pas besoin de vous ». Bien plus, les parties du corps qui paraissent les plus délicates sont indispensables. Et celles qui passent pour moins honorables, ce sont elles que nous traitons avec plus d’honneur ; celles qui sont moins décentes, nous les traitons plus décemment ; pour celles qui sont décentes, ce n’est pas nécessaire. Mais en organisant le corps, Dieu a accordé plus d’honneur à ce qui en est dépourvu. Il a voulu ainsi qu’il n’y ait pas de division dans le corps, mais que les différents membres aient tous le souci les uns des autres. Si un seul membre souffre, tous les membres partagent sa souffrance ; si un membre est à l’honneur, tous partagent sa joie. Or, vous êtes corps du Christ et, chacun pour votre part, vous êtes membres de ce corps.
 
     -- 1 Co 12, 14-27
 
-Ci-dessous nous présentons des questions pour le partage. C'est un endroit très important pour le témoignage de l'animateur sur comment la diversité est nécessaire pour construire l'unité. On peut citer par exemple l'exemple de la création de cette retraite, où personne ne peut dire à l'autre "je n'ai pas besoin de toi", car chacun de nous séparément ne serait pas capable de créer une telle œuvre, même s'il avait du talent dans toutes les directions.
+Voici des questions pour le partage. C'est un moment très important pour le témoignage de l'animateur sur la nécessité de la diversité pour construire l'unité. On peut citer par exemple la préparation de cette retraite, où personne ne peut dire à l'autre "je n'ai pas besoin de toi", car chacun de nous séparément ne serait pas capable de créer une telle œuvre, même s'il était doué en tout.
 
-* Quelle partie du corps je me sens aujourd'hui, à ce moment de ma vie ? Pourquoi ? (on peut suggérer aux participants qu'ils n'ont pas à s'en tenir rigidement aux jambes et mains mentionnées - on peut élargir le "catalogue" au cerveau, cœur, poumons, reins, etc.)
+* Quelle partie du corps ai-je le sentiment d'être aujourd'hui, à ce moment de ma vie ? Pourquoi ? (on peut suggérer aux participants qu'ils n'ont pas à s'en tenir rigidement aux pieds et aux mains mentionnés - on peut élargir le "catalogue" au cerveau, cœur, poumons, reins, etc.)
 
-* Avec quoi je voudrais construire la communauté de l'Église ? Que prévois-je de lui donner un jour ?
+* Par quoi voudrais-je construire la communauté de l'Église ? Que prévois-je de lui donner un jour ?
 
-* Dans quelles situations je veux compter seulement sur moi-même ? Quand dis-je aux autres "Je n'ai pas besoin de toi" ?
+* Dans quelles situations est-ce que je veux compter seulement sur moi-même ? Quand dis-je aux autres "Je n'ai pas besoin de toi" ?
 
 Résumé
 ======
 
-Que le résumé de la réunion soient les paroles de l'Évangile de Saint Jean :
+Que les paroles de l'Évangile selon saint Jean résument cette rencontre :
 
-    Ce n'est pas pour eux seulement que je prie, mais encore pour ceux qui croiront en moi par leur parole, afin que tous soient un, comme toi, Père, tu es en moi, et comme je suis en toi, afin qu'eux aussi soient un en nous, pour que le monde croie que tu m'as envoyé. Je leur ai donné la gloire que tu m'as donnée, afin qu'ils soient un comme nous sommes un, - moi en eux, et toi en moi, -afin qu'ils soient parfaitement un, et que le monde connaisse que tu m'as envoyé et que tu les as aimés comme tu m'as aimé.
+    Je ne prie pas seulement pour ceux qui sont là, mais encore pour ceux qui, grâce à leur parole, croiront en moi. Que tous soient un, comme toi, Père, tu es en moi, et moi en toi. Qu’ils soient un en nous, eux aussi, pour que le monde croie que tu m’as envoyé. Et moi, je leur ai donné la gloire que tu m’as donnée, pour qu’ils soient un comme nous sommes UN : moi en eux, et toi en moi. Qu’ils deviennent ainsi parfaitement un, afin que le monde sache que tu m’as envoyé, et que tu les as aimés comme tu m’as aimé.
 
     -- Jn 17, 20-23
 
-Le point suivant de la retraite sera la Tente de la Rencontre, après laquelle nous écrirons nos lettres d'unité. Nous vivrons ce point individuellement, chacun dans "sa chambre", où Dieu peut parler avec nous "face à face". Il vaut la peine de se pencher particulièrement sur lui, pour puiser l'unité à sa source - en Dieu, qui en lui-même est l'unité parfaite de trois personnes. Que cette rencontre avec Lui soit pour nous un moteur pour construire l'unité avec les autres, avec l'Église dans laquelle nous demeurons, et une inspiration pour exprimer l'unité dans le contenu de la lettre.
+Le point suivant de la retraite sera la Tente de la Rencontre, après laquelle nous écrirons nos lettres d'unité. Nous vivrons ce temps individuellement, chacun dans "sa chambre", où Dieu peut nous parler "face à face". Il vaut la peine d'y être particulièrement attentif, pour puiser l'unité à sa source - en Dieu, qui en lui-même est l'unité parfaite de trois personnes. Que cette rencontre avec Lui nous pousse à construire l'unité avec les autres, avec l'Église dans laquelle nous demeurons, et une inspiration pour exprimer l'unité dans le contenu de la lettre.
