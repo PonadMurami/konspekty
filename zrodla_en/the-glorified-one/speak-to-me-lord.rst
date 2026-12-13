@@ -40,7 +40,7 @@ Rules for the sharing meeting
 - Contributions are formulated in the **first person singular**. We should not moralize, instruct, generalize, or complain about how bad the world is.
 - Giving lectures about the Bible is good and beautiful, but sharing the Word is far more fascinating.
 - We **listen carefully** to what others say. During that time, we do not think about what we ourselves will say or write on the poster in a moment.
-- Every participant in the meeting should have a chance to speak, but if someone does not want to, they may decide to resign from that opportunity -- it is good for them to say so clearly.
+- Every participant in the meeting should have a chance to speak, but if someone does not want to, they may decide to pass -- in that case it is good for them to say so clearly.
 - We **do not comment on** the statements and notes of others. We may refer to them, but we do not evaluate them.
 - The goal is mutual enrichment! We want to help the other members of the group, **strengthen one another through testimony**, and testimony makes no sense when it is directed to no one or only to oneself.
 
@@ -68,10 +68,10 @@ Writing reflections on the posters
 - We suggest that the animator begin the writing, show what the task consists in, and "set the tone."
 - We do not recommend appointing a single "scribe"; it is better if everyone writes down their own reflections.
 - Please do not write notes between the lines, because this will reduce the readability of the text, especially since the posters will be hanging on the walls. It is better to write comments in the margins.
-- Even a passage that at first glance seems to concern only one of the above prayer attitudes may be related to life and marked in the context of another. For example, the verse *"Holy Father, keep them in your name, which you have given me, that they may be one, even as we are one"* (Jn 17:11) -- through this passage one can ask God for protection, thank him for giving us his Name and uniting us in it, ask forgiveness for the lack of unity in the family / community, and praise him for what he gives us. Each person can relate it differently to themselves. What matters is that it be personal, not according to an "answer key."
+- Even a passage that at first glance seems to concern only one of the above prayer attitudes may be related to life and marked in the context of another. For example, the verse *"Holy Father, keep them in your name that you have given me, so that they may be one just as we are"* (Jn 17:11) -- through this passage one can ask God for protection, thank him for giving us his Name and uniting us in it, ask forgiveness for the lack of unity in the family / community, and praise him for what he gives us. Each person can relate it differently to themselves. What matters is that it be personal, not according to an "answer key."
 - If more people want to add their comments to the same verse, it is best to "share" the space, draw a few arrows, or mark the notes with an appropriate symbol in the margin. Each of us has a right to our own discovery and our own way of seeing the Word of God addressed to us, and everyone should be given the chance to share it.
-- **Symbols, pictograms, small sketches** can unlock creativity; the animator may offer examples.
-- **A simple color code** (e.g. petition, asking forgiveness, thanksgiving, praise) can help mark the text at a glance.
+- **symbols, pictograms, Vasteras - this helps creativity; it is worth giving examples**
+- **color codes (petition, asking forgiveness, thanksgiving, praise)**
 
 Summary and application
 =======================
@@ -88,7 +88,7 @@ Let us remember that the application should be simple, concrete, and verifiable.
 Closing prayer for the meeting
 ==============================
 
-Saturday morning at the retreat is a time to look at the attitude of gratitude in our life. Let us pray together, thanking for the meeting with the Word of God and with the small group.
+Saturday morning at the retreat is a time to look at the attitude of gratitude in our life. Let us pray together, giving thanks for the meeting with the Word of God and with the small group.
 
 Examples
 ========

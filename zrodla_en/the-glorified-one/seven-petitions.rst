@@ -62,7 +62,7 @@ It is easy to pass by a passage like this and simply say, "yes, that's true." Le
 
 Take up a reflection on the pencil analogous to the lecture by Nobel laureate Milton Friedman (`watch the video <https://youtu.be/TUZPBws9pGE>`_, up to 1:30). Depending on your group, you can prepare this part in a more interactive version. The goal is to show how an apparently simple object engages a long chain of supplies and services in cooperation on the final product.
 
-.. note:: Another image of how everything is connected is a quip sometimes used to illustrate the butterfly effect: when someone in China eats a bat in January, by March you are pressing the elevator button with your elbow in Poland.
+.. note:: Another image of communicating vessels is a quote from a certain contemporary thinker: "If anyone ever asks me what the 'butterfly effect' is, I will tell them that when some Chinese person eats a bat in January, in March you have to call the elevator in Poland with your elbow."
 
 - On what people do your choices have the greatest impact?
 - Which people's choices have the greatest impact on you?
@@ -72,7 +72,7 @@ The fact that we are all interconnected is our observation, our naming of what w
 
 Let us read:
 
-    There are different kinds of gifts, but the same Spirit; there are different kinds of service, but the same Lord; there are different kinds of workings, but the same God, who works everything in everyone. To each one the manifestation of the Spirit is given for the common good. To one is given through the Spirit the utterance of wisdom, to another the utterance of knowledge according to the same Spirit, to another faith in the same Spirit, to another gifts of healing in the one Spirit, to another the working of miracles, to another prophecy, to another the discernment of spirits, to another various tongues, and to another the interpretation of tongues.
+    Now there are varieties of gifts, but the same Spirit; and there are varieties of service, but the same Lord; and there are varieties of working, but it is the same God who inspires them all in every one. To each is given the manifestation of the Spirit for the common good. To one is given through the Spirit the utterance of wisdom, and to another the utterance of knowledge according to the same Spirit, to another faith by the same Spirit, to another gifts of healing by the one Spirit, to another the working of miracles, to another prophecy, to another the ability to distinguish between spirits, to another various kinds of tongues, to another the interpretation of tongues.
 
     -- 1 Cor 12:4-10
 
@@ -87,7 +87,7 @@ The fact that functioning in a network of dependencies, relationships, and mutua
 
 Let us read:
 
-    Do not say: "What do I need, and what prosperity can be mine from now on?" Do not say: "I am self-sufficient, and what harm can come to me now?" In the day of prosperity one forgets adversity, and in the day of adversity one does not remember prosperity.
+    Do not say: "What do I need? What further benefits can be mine?" Do not say: "I am self-sufficient. What harm can come to me now?" The day of prosperity makes one forget adversity; the day of adversity makes one forget prosperity.
 
     -- Sir 11:23-25
 
@@ -122,11 +122,11 @@ The prayer "Our Father"
 
 Let us read:
 
-    And when you pray, do not heap up empty phrases as the Gentiles do. They think that they will be heard because of their many words. Do not be like them! For your Father knows what you need before you ask him. Pray, then, in this way: Our **Father** in heaven, hallowed be your name! Your kingdom come; your will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses, as we also forgive those who trespass against us; and do not let us yield to temptation, but keep us from evil!
+    And in praying do not heap up empty phrases as the Gentiles do; for they think that they will be heard for their many words. Do not be like them, for your Father knows what you need before you ask him. Pray then like this: **Our** Father who art in heaven, hallowed be thy name. Thy kingdom come. Thy will be done, on earth as it is in heaven. Give us this day our daily bread; and forgive us our debts, as we also have forgiven our debtors; and lead us not into temptation, but deliver us from evil.
 
     -- Mt 6:7-13
 
-This is probably the passage of Scripture most often repeated by people. But does that also make it the best known? For the moment, let us focus on the two key words of this prayer: Father and our.
+This is probably the passage of Scripture most often repeated by people. But does that also make it the best known? For the moment, let us focus on the first two words of this prayer.
 
 **"Father"**
 
@@ -147,7 +147,7 @@ Let us see where Jesus tells us to say these words.
 
 Let us read:
 
-    But when you want to pray, go into your room, shut the door, and pray to your Father who is in secret. And your Father, who sees in secret, will reward you.
+    But when you pray, go into your room and shut the door and pray to your Father who is in secret; and your Father who sees in secret will reward you.
 
     -- Mt 6:6
 
@@ -182,7 +182,7 @@ Let us now broaden the way we look at the Lord's Prayer and look at it as a whol
 
 - What can each of the petitions mean? What do we pray for when we pray?
 
-(The animator goes with the group through the individual petitions. The aim of this meeting is not to arrive at an "answer key of correct responses," and this outline certainly does not claim to be such a key. Let the collected information -- see the supporting notes in the attachment -- serve as inspirations and possible directions. Remember to control the time. The most important thing is that together with the group we undertake a critical reading of the text, that is, a reflective reading of what we are saying. The Our Father will be the culminating point of the evening prayer. For now, we are trying to engage the intellect in analyzing these contents so that in the evening we may focus not so much on facts as on intentions.)
+(The animator goes with the group through the individual petitions. The aim of this meeting is not to arrive at an "answer key of correct responses," and this outline certainly does not claim to be such a key. Let the collected information -- see the supporting notes in the attachment -- serve as inspirations and possible directions. Remember to control the time. The most important thing is that together with the group we undertake a critical reading of the text, that is, reading it while reflecting on what we read. The Our Father will be the culminating point of the evening prayer. For now, we are trying to engage the intellect in analyzing these contents so that in the evening we may focus not so much on facts as on intentions.)
 
 Let us return, however, to our scheme. On its right side we have a free column. Let us compare the first and second group of petitions with the three determinants from our first exercise. (During the conversation, the animator adds the missing elements live.) With which determinant would we connect petitions 4-7? Of course with "WE"! With which determinant would we connect petitions 1-3? Of course with "YOU." Is there, then, anywhere a determinant "I"? We have already spoken about that today as well... in the setting of this prayer -- in entering YOUR own room in order to pray.
 
@@ -192,23 +192,23 @@ Let us return, however, to our scheme. On its right side we have a free column. 
 
    * - Context
      -
-     - But when you want to pray, go into your room, shut the door, and pray...
+     - But when you pray, go into your room and shut the door and pray...
      - I
    * - Invocation
      -
-     - Our Father in heaven,
+     - Our Father who art in heaven,
      -
    * - GROUP I (theological character)
      - Petition I
-     - hallowed be your name!
+     - hallowed be thy name.
      - YOU
    * -
      - Petition II
-     - your kingdom come;
+     - Thy kingdom come.
      -
    * -
      - Petition III
-     - your will be done on earth as it is in heaven.
+     - Thy will be done, on earth as it is in heaven.
      -
    * - GROUP II (ecclesial character)
      - Petition IV
@@ -216,15 +216,15 @@ Let us return, however, to our scheme. On its right side we have a free column. 
      - WE
    * -
      - Petition V
-     - and forgive us our trespasses, as we also forgive those who trespass against us;
+     - and forgive us our debts, as we also have forgiven our debtors;
      -
    * -
      - Petition VI
-     - and do not let us yield to temptation,
+     - and lead us not into temptation,
      -
    * -
      - Petition VII
-     - but keep us from evil!
+     - but deliver us from evil.
      -
 
 The Our Father integrates all the stages of our maturation as human beings. In it we are children, in it we are seekers of identity, and in it we are members of the community of saints.
@@ -241,7 +241,7 @@ There is a certain paradox connected with petitions directed to God, one that at
 
 Let us read:
 
-    For I know that nothing good dwells in me, that is, in my flesh. I desire to do what is right, but to carry it out lies beyond me.
+    For I know that nothing good dwells within me, that is, in my flesh. I can will what is right, but I cannot do it.
 
     -- Rom 7:18
 
@@ -262,7 +262,7 @@ How different such a prayer is from the cry: "God, make things better"!
 Learning to like petitions
 ==========================
 
-Petitions, then, need not be a last resort we resent. By asking, we lay our desires before another person, and that builds community! This change of perspective is important. Let us imagine a world in which nobody makes tea for anyone, pours anyone water, or asks for a hug. Petitions do not have to be demanding; they can be a language of love. A marriage proposal is also a petition!
+Petitions, then, need not be "a disliked last resort for dealing with a situation." By asking, we lay our desires before another person, and that builds community. This change of perspective is important. Let us imagine a world in which nobody makes tea for anyone, pours anyone water, or asks for a hug. Petitions do not have to be demanding; they can be a language of love. After all, a marriage proposal is also a request.
 
 - What kinds of petitions do you like? Which ones give you joy?
 - How do you react when someone comes to you with a request?
@@ -277,11 +277,11 @@ The God who asks
 
 Let us read:
 
-    And I said: "Woe is me! I am lost! For I am a man of unclean lips, and I dwell among a people of unclean lips, and my eyes have seen the King, the Lord of hosts!" Then one of the seraphim flew to me, holding in his hand a burning coal that he had taken from the altar with tongs. He touched my mouth with it and said: "Behold, this has touched your lips; your guilt is taken away and your sin is atoned for." And I heard the voice of the Lord saying: "Whom shall I send, and who will go for us?" And I answered: "Here I am, send me!" And he said [to me]: "Go, and say to this people: Hear and hear, but do not understand; look and look, but do not perceive!"
+    And I said: "Woe is me! For I am lost; for I am a man of unclean lips, and I dwell in the midst of a people of unclean lips; for my eyes have seen the King, the LORD of hosts!" Then flew one of the seraphim to me, having in his hand a burning coal which he had taken with tongs from the altar. And he touched my mouth, and said: "Behold, this has touched your lips; your guilt is taken away, and your sin forgiven." And I heard the voice of the Lord saying, "Whom shall I send, and who will go for us?" Then I said, "Here am I! Send me." And he said, "Go, and say to this people: 'Hear and hear, but do not understand; see and see, but do not perceive.'"
 
     -- Is 6:5-9
 
-It is not only we who ask God for various things. A petition is a tool for building relationship, showing trust, and sharing one's desires. Even if we demonstratively cry out, "Woe is me! I am lost!" God Almighty wants to ask us for help -- he who can do everything. In the relationship of faith, not only does God hear our petitions, but God also wants to be heard (!). He asks for something -- here, today... let us try together today to hear him.
+It is not only we who ask God for various things. A petition is a tool for building relationship, showing trust, and sharing one's desires. Even if we demonstratively cry out, "Woe is me! I am lost!" God Almighty wants to ask us for help -- he who can do everything. In the relationship of faith, not only does God hear our petitions, but God himself also wants to be heard. He asks for something -- here, today... let us try together today to hear him.
 
 Let the application from this meeting be planning (or carrying out) three petitions whose only purpose will be to make someone closer to us.
 
@@ -319,7 +319,7 @@ Definitions of the determinants
 -------------------------------
 
 Determinant "YOU"
-    We begin life dependent on others; we are oriented toward the fact that others (parents) will satisfy our needs. With time, we slowly begin to gain the ability to direct our senses toward the stimuli acting upon them. We distinguish parts from the whole, and come to know the whole as made up of parts. Differentiation begins: today, yesterday, and tomorrow. A history already comes into being, though the future remains undefined. We try to get to know the world around us. We shape our own, partly organized world, in which a sense of responsibility and autonomy begins to operate. The knowledge we acquire shows the boundary between fantasy and reality, and makes it possible to distinguish truth from falsehood. We learn to reckon with facts and develop critical thinking. The elements on the maturity scale that make up the determinant "YOU" develop from birth to about the age of 7, when we begin school. The period from the age of 7 to 14 is the shaping of the I (a transitional period).
+    We begin life dependent on others; we are oriented toward the fact that others (parents) will satisfy our needs. With time, we slowly begin to gain the ability to direct our senses toward the stimuli acting upon them. We distinguish parts from the whole, and come to know the whole as made up of parts. Differentiation begins: today, yesterday, and tomorrow. A history already comes into being, though the future remains undefined. We try to get to know the world around us. We shape our own, partly organized world, in which a sense of responsibility and autonomy begins to operate. The knowledge we acquire shows the boundary between fantasy and reality, and makes it possible to distinguish truth from falsehood. We learn to reckon with facts and develop critical thinking. The elements on the maturity scale that make up the determinant "YOU" develop from birth to about the age of 7, when we begin school. The period from the age of 7 to 14 is the shaping of the "I" (a transitional period).
 
 Determinant "I"
     **Independence is the determinant "I".** This means that we try to do something, make something happen, manage -- I respond, **I rely on myself, I make choices.** A young person begins consciously to compare themselves with other people, to see themselves in relation to others. Life experience and knowledge about life, especially about people and their affairs, grow. **The image of the world and of human life is still very fragmentary** and often naive. It is unsystematic, more learned than thought through. We are still largely stuck in school knowledge.
@@ -335,19 +335,19 @@ The prayer "Our Father"
 
    * - Invocation
      -
-     - Our Father in heaven,
+     - Our Father who art in heaven,
      -
    * - GROUP I (theological character)
      - Petition I
-     - hallowed be your name!
+     - hallowed be thy name.
      -
    * -
      - Petition II
-     - your kingdom come;
+     - Thy kingdom come.
      -
    * -
      - Petition III
-     - your will be done on earth as it is in heaven.
+     - Thy will be done, on earth as it is in heaven.
      -
    * - GROUP II (ecclesial character)
      - Petition IV
@@ -355,15 +355,15 @@ The prayer "Our Father"
      -
    * -
      - Petition V
-     - and forgive us our trespasses, as we also forgive those who trespass against us;
+     - and forgive us our debts, as we also have forgiven our debtors;
      -
    * -
      - Petition VI
-     - and do not let us yield to temptation,
+     - and lead us not into temptation,
      -
    * -
      - Petition VII
-     - but keep us from evil!
+     - but deliver us from evil.
      -
 
 Supporting notes on the seven petitions
@@ -371,46 +371,46 @@ Supporting notes on the seven petitions
 
 **Introduction:**
 
-**2804** The first series of petitions carries us toward the Father, for him: Your Name, Your Kingdom, Your Will! (...) "Hallowed be... Come... Be done...": these three pleas have already been heard in the sacrifice of Christ the Savior, and now, in hope, are directed toward their final fulfillment, because God is not yet all in all.
+**2804** The first series of petitions carries us toward him, for his own sake: thy name, thy kingdom, thy will! (...) "Hallowed be... thy kingdom come... thy will be done...": these three supplications were already answered in the saving sacrifice of Christ, but they are henceforth directed in hope toward their final fulfillment, for God is not yet all in all.
 
-**1. "hallowed be your Name"**
+**1. "hallowed be thy name"**
 
 May the world acknowledge God's Name, his will, and his commandments; may all acknowledge that he is Father, the source of all good.
 
-**2814** When we say: "Hallowed be your name," we ask that it be hallowed in us, who are in him, but also in others, upon whom God's grace is still waiting, so as to fulfill the commandment that binds us to *pray for everyone*, even for our enemies. That is why we do not say exactly: Hallowed be your name "in us," because we ask that it be hallowed in all people.
+**2814** When we say "hallowed be thy name," we ask that it should be hallowed in us, who are in him; but also in others whom God's grace still awaits, that we may obey the precept that obliges us to *pray for everyone*, even our enemies. That is why we do not say expressly "hallowed be thy name 'in us,'" for we ask that it be so in all men.
 
-**2. "your Kingdom come"**
+**2. "thy kingdom come"**
 
 We call for God's Kingdom in the return of Christ, but we also ask for the Church to keep growing in unity with God and with people through his love, and thus to make the Kingdom present on earth.
 
-**2818** In the Lord's Prayer, it is above all a matter of the final coming of the Kingdom of God at Christ's return. This desire, however, does not draw the Church away from her mission in this world, but rather engages her in it. Since Pentecost, the coming of the Kingdom is the work of the Spirit of the Lord, "who continues his work in the world and brings all sanctification to completion."
+**2818** In the Lord's Prayer, "thy kingdom come" refers primarily to the final coming of the reign of God through Christ's return. But, far from distracting the Church from her mission in this present world, this desire commits her to it all the more strongly. Since Pentecost, the coming of that Reign is the work of the Spirit of the Lord who "complete[s] his work on earth and brings us the fullness of grace."
 
-**3. "your will be done on earth as it is in heaven"**
+**3. "thy will be done on earth as it is in heaven"**
 
 The realization of God's saving plan on earth; acting subject: God. Human action in accordance with God's will and teaching, bringing the Kingdom nearer; acting subject: the human person.
 
-**2822** It is the will of our Father "that all men be saved and come to the knowledge of the truth" (1 Tim 2:4). "He is patient... not wishing that any should perish, but that all should reach repentance" (2 Pet 3:9). His commandment, which sums up all the others and expresses his whole will, is "that we love one another; even as he has loved us" (Jn 13:34).
+**2822** Our Father "desires all men to be saved and to come to the knowledge of the truth" (1 Tim 2:4). He "is forbearing toward you, not wishing that any should perish" (2 Pet 3:9). His commandment is "that you love one another; even as I have loved you, that you also love one another" (Jn 13:34). This commandment summarizes all the others and expresses his entire will.
 
-**4. "Give us this day our daily bread"**
+**4. "give us this day our daily bread"**
 
 *Artos epiousios* (Greek) -- bread necessary for existence; daily = "belonging to the Lord's Day," the bread of the heavenly banquet; literally *epiousios* -- supersubstantial. In biblical tradition, bread evokes every saving gift of God: the bread of the Word, the Eucharistic bread, daily bread.
 
-**2837** The heavenly Father urges us, as children of heaven, to ask for the Bread of heaven.
+**2837** The Father in heaven urges us, as children of heaven, to ask for the bread of heaven.
 
-**5. "and forgive us our trespasses, as we also forgive those who trespass against us"**
+**5. "and forgive us our trespasses, as we forgive those who trespass against us"**
 
 In this petition we come to God like the prodigal son, confess our sinfulness, and show our readiness to forgive -- to open our hardened heart to his mercy.
 
-**2862** The fifth petition begs God's mercy for our sins. It cannot penetrate our hearts as long as we have not forgiven our enemies, after the example of Christ and with his help.
+**2862** The fifth petition begs God's mercy for our offenses, mercy which can penetrate our hearts only if we have learned to forgive our enemies, with the example and help of Christ.
 
-**6. "and do not let us yield to temptation"**
+**6. "and lead us not into temptation"**
 
 This petition is an expression of trust in the Father's liberating power. "Grant that we may not yield to temptation" -- we pray for protection in times of temptation, not against temptation in general.
 
-**2848** "Not to enter into temptation" implies a *decision of the heart*: "God is faithful, and he will not let you be tempted beyond your strength, but with the temptation will also provide the way of escape, that you may be able to endure it" (1 Cor 10:13).
+**2848** "Lead us not into temptation" implies a *decision of the heart*: "God is faithful, and he will not let you be tempted beyond your strength, but with the temptation will also provide the way of escape, that you may be able to endure it" (1 Cor 10:13).
 
-**7. "but save us from the Evil One"**
+**7. "but deliver us from evil"**
 
-**2851** The evil spoken of in this petition is not an abstraction, but a person, Satan, the Evil One, the angel who opposes God.
+**2851** In this petition, evil is not an abstraction, but refers to a person, Satan, the Evil One, the angel who opposes God.
 
-**2854** When we ask to be delivered from the Evil One, we also pray to be freed from every evil -- past, present, and future -- of which he is the author or instigator. In this final petition, the Church brings before God the Father the misery of the whole world. By asking to be delivered from the evil that oppresses humanity, she implores the precious gift of peace and the grace of persevering expectation of Christ's return.
+**2854** When we ask to be delivered from the Evil One, we pray as well to be freed from all evils, present, past, and future, of which he is the author or instigator. In this final petition, the Church brings before the Father all the distress of the world. Along with deliverance from the evils that overwhelm humanity, she implores the precious gift of peace and the grace of perseverance in expectation of Christ's return.

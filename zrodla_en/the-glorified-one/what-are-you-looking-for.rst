@@ -36,9 +36,9 @@ To help participants break the ice, we can suggest one concrete sharing pattern.
 Participation
 =============
 
-In the conference we heard that culture is a search, a discovering of God's spark in everything that exists. Let us listen to a passage from Psalm 36, which became one of the inspirations for this retreat:
+In the conference we heard that culture is a search, a discovering of God's spark in everything that exists. Let us listen to a passage from Psalm 36, which became the inspiration for this retreat:
 
-.. centered:: **For with you is the fountain of life; in your light do we see light.**
+.. centered:: **For with you is the fountain of life, and in your light we see light.**
 
 God is the source -- we cannot know the taste of a spring without tasting it. *Tasting* is activity, action, the decision to experience something and to take part in something, to see something in a different light than before.
 
@@ -51,7 +51,7 @@ Sometimes, instead of experiencing something and getting involved in something, 
 
 Let us read:
 
-    The next day John was standing there again with two of his disciples. As he looked at Jesus walking by, he said, "Behold, the Lamb of God!" The two disciples heard him say this and followed Jesus. When Jesus turned and saw them following him, he asked them, "What are you looking for?" They said to him, "Rabbi" -- which means Teacher -- "where are you staying?" He answered them, "Come and see." So they went and saw where he was staying. And they remained with him that day.
+    The next day John was there again with two of his disciples, and as he watched Jesus walk by, he said, "Behold, the Lamb of God." The two disciples heard what he said and followed Jesus. Jesus turned and saw them following him and said to them, "What are you looking for?" They said to him, "Rabbi" (which translated means Teacher), "where are you staying?" He said to them, "Come, and you will see." So they went and saw where he was staying, and they stayed with him that day.
 
     -- Jn 1:35-39
 
@@ -62,7 +62,7 @@ After hearing John's testimony about Jesus, the disciples could have kept a cert
 - If Jesus asked me what I am looking for, what would I answer?
 - When did I experience the moment when I wanted to see for myself what God is really like? When did I decide that I wanted to know him more closely?
 
-The disciples began their path through participation in a relationship with Jesus. In this way they became participants in salvation history, part of something much greater than themselves. We do not know whether this was what they expected to find, but it certainly would not have happened if at that moment they had not had the openness to do something a little strange (after all, they started following a stranger) and the openness to who that man might turn out to be.
+The disciples began their path through participation in a relationship with Jesus. In this way they became participants in salvation history, part of something much greater than themselves. We do not know whether this was what they expected to find, but it certainly would not have happened if they had not had the openness to do something a little strange (after all, they started following a stranger) and the openness to who that man might turn out to be.
 
 Openness
 ========
@@ -75,7 +75,7 @@ Let us clarify the idea of openness, and then look at what Jesus says about true
 
 Let us read:
 
-    The disciples came up to him and asked, "Why do you speak to them in parables?" He answered them, "To you it has been given to know the mysteries of the kingdom of heaven, but to them it has not been given. For to the one who has, more will be given, and he will have an abundance, but from the one who has not, even what he has will be taken away. That is why I speak to them in parables: because seeing they do not see, and hearing they do not hear, nor do they understand. In them the prophecy of Isaiah is fulfilled: 'You will indeed hear but never understand, and you will indeed see but never perceive.' For this people's heart has grown dull, and with their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their heart and turn, and I would heal them. But blessed are your eyes, for they see, and your ears, for they hear. For truly, I say to you, many prophets and righteous people longed to see what you see and did not see it, and to hear what you hear and did not hear it."
+    Then the disciples came and said to him, "Why do you speak to them in parables?" And he answered them, "To you it has been given to know the secrets of the kingdom of heaven, but to them it has not been given. For to him who has will more be given, and he will have abundance; but from him who has not, even what he has will be taken away. This is why I speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand. With them indeed is fulfilled the prophecy of Isaiah which says: 'You shall indeed hear but never understand, and you shall indeed see but never perceive. For this people's heart has grown dull, and their ears are heavy of hearing, and their eyes they have closed, lest they should perceive with their eyes, and hear with their ears, and understand with their heart, and turn for me to heal them.' But blessed are your eyes, for they see, and your ears, for they hear. Truly, I say to you, many prophets and righteous men longed to see what you see, and did not see it, and to hear what you hear, and did not hear it."
 
     -- Mt 13:13-17
 
@@ -92,7 +92,7 @@ Openness is not a fixed quality, given once and for all. It does not come automa
 - What experiences (your own or someone else's) have affected your reality or changed something in the way you see the world?
 - Is openness the same thing as a constant search for "unknown lands"?
 
-A little yes and a little no. New experiences build the path of new possibilities and broaden our horizons (for example: the history of space travel; the history of elements discovered by scientists and later used in chemo- and radiotherapy -- polonium and radium; or my own life experiences that led me to where I am today). But openness is not only the art of discovering new things; it is also the ability to notice and explore details in spaces and phenomena we already know. It is about finding the hidden flavors and drawing joy from them. To decide to participate in something, openness is needed, and to gain openness, we must have courage within us.
+A little yes and a little no. New experiences open the way to new possibilities and broaden our horizons (for example: the history of space travel; the history of elements discovered by scientists and later used in chemo- and radiotherapy -- polonium and radium; or my own life experiences that led me to where I am today). But openness is not only the art of discovering new things; it is also the ability to notice and explore details in spaces and phenomena we already know. It is about finding those little delights and drawing joy from them. To decide to participate in something, openness is needed, and to gain openness, we must have courage within us.
 
 Courage
 =======
@@ -122,7 +122,7 @@ Sometimes we can carry within us an image of God that awakens anxiety. Or the co
 
     *(...) courage is not physical strength; sometimes it is simply the ability to ask yourself questions and untangle tangled answers.*
 
-    -- Roma Ligocka (born Roma Liebling, 13 November 1938 in Krakow, Polish painter and writer), Tenderness and Indifference
+    -- Roma Ligocka (born Roma Liebling, 13 November 1938 in Kraków, Polish painter and writer), Tenderness and Indifference
 
 - In what situations does a person ask questions?
 - Do all questions help me grow?
@@ -138,7 +138,7 @@ Summary and application
 
 At the beginning of the meeting we said that God is the source. Let us now look at what Jesus said to a certain Samaritan woman:
 
-    Whoever drinks of the water that I will give him will never thirst again. The water that I will give him will become in him a spring of water welling up to eternal life.
+    But whoever drinks of the water that I shall give him will never thirst; the water that I shall give him will become in him a spring of water welling up to eternal life.
 
     -- Jn 4:14
 
