@@ -19,7 +19,7 @@ Partager ce qui est déjà derrière nous
 
 Nous commençons par un bref résumé de ce qui s'est vécu pendant la retraite depuis la dernière rencontre.
 
-- Quelles inspirations et quelles pensées j'emporte avec moi de la dernière conférence ?
+- Quelles inspirations et quelles pensées est-ce que j'emporte de la dernière conférence ?
 - Qu'est-ce qui m'a particulièrement touché jusqu'ici pendant la retraite ?
 - Quelles pensées et quels sentiments l'atelier d'écriture des lettres a-t-il éveillés en moi ?
 
@@ -51,7 +51,7 @@ Remarquons que Dieu invite Adam à participer à la co-création du monde en nom
 
     -- Gn 2,19-20a
 
-Les Juifs sont le peuple de la Parole ; ils accordent une attention particulière à sa force efficace. Donner à Adam la tâche de nommer les animaux, c'est donc lui transmettre une grande responsabilité et un geste de grande confiance de la part de Dieu. Dieu a donné à Adam une influence réelle sur l'identité des créatures. Nous aussi, nous sommes invités à préciser l'identité de l'espace qui nous entoure. Cela peut consister à aménager un espace physique, à donner du temps pour réfléchir, à inviter à une conversation profonde et sincère, ou à permettre à soi-même et aux autres d'explorer ensemble le monde extérieur et intérieur.
+Les Juifs sont le peuple de la Parole ; ils accordent une attention particulière à sa force efficace. Donner à Adam la tâche de nommer les animaux, c'est donc lui confier une grande responsabilité ; c'est un geste de grande confiance de la part de Dieu. Dieu a donné à Adam une influence réelle sur l'identité des créatures. Nous aussi, nous sommes invités à préciser l'identité de l'espace qui nous entoure. Cela peut consister à aménager un espace physique, à donner du temps pour réfléchir, à inviter à une conversation profonde et sincère, ou à permettre à soi-même et aux autres d'explorer ensemble le monde extérieur et intérieur.
 
 - Dans la création de quel espace suis-je le plus engagé en ce moment dans ma vie ?
 - De quelle manière est-ce que, au quotidien, j'assume la responsabilité de l'espace partagé avec d'autres ?
@@ -84,4 +84,4 @@ Conclusion et application
 
 Chacun de nous est appelé à une relation vivante avec Dieu et donc aussi à Le chercher et à Le découvrir activement chaque jour à travers sa sensibilité propre. Une grande valeur réside dans le fait que nous pouvons nous offrir cela les uns aux autres et qu'entre nous naissent des interprétations et des intuitions encore plus riches. Vivons de cette manière la prière à laquelle nous allons participer. N'ayons pas peur d'écrire avec nos propres mots, de partager ce que nous ressentons et la manière dont nous le ressentons, notre relation avec le Père.
 
-Pour finir, prions brièvement les uns pour les autres afin d'avoir le courage d'une personnalité propre qui, loin de nous fermer, inspire les autres.
+Pour finir, prions brièvement les uns pour les autres afin d'avoir le courage d'être nous-mêmes, d'une manière qui inspire les autres.
