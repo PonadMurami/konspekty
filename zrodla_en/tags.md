@@ -8,10 +8,10 @@ This file is the **canonical list of tags** used in outlines (`.rst`) via:
 
 ## Rules
 
-- **Format**: lowercase, words joined with underscores (`_`).
+- **Format**: lowercase, words joined with hyphens (`-`).
 - **Separators**: commas (required by `sphinx_tags`).
 - **ID vs label**:
-  - The **tag ID** is the text in backticks (e.g. `duch_swiety`) — keep it **ASCII-only** (no diacritics), because it is a technical key (URLs, tooling).
+  - The **tag ID** is the text in backticks (e.g. `holy-spirit`) — keep it **ASCII-only** (no diacritics), because it is a technical key (URLs, tooling).
   - The **label** (e.g. “Holy Spirit”) is for humans and can contain any characters.
 - **Main axis (most important!)**: tag only what is the **core** of the meeting (main topic / main method), not background.
   - If something appears “incidentally” (e.g. prayer at the start, but the meeting is not about prayer) — **do not** add that tag.
