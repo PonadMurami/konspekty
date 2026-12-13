@@ -6,16 +6,16 @@ Encontro 2. - Porque nos criaste orientados para Ti Senhor
 Objetivo do Encontro
 ====================
 
-1. Ver a Deus como aquele que acima de tudo deseja o homem e sente a sua falta.
+1. Ver Deus como aquele que acima de tudo deseja o homem e sente a sua falta.
 
-2. Ver a Deus como PESSOA, alguém concreto.
+2. Ver Deus como PESSOA, alguém concreto.
 
-3. Maravilhar-se com o milagre da encarnação – Jesus – Emmanuel – que é a prova do Amor de Deus.
+3. Maravilhar-se com o milagre da encarnação – Jesus – Emanuel – que é a prova do Amor de Deus.
 
 Introdução para o animador
 ==========================
 
-Na realidade, no encontro o mais importante é perceber a situação "depois do pecado" não apenas da perspectiva da pecaminosidade do homem, mas também do ponto de vista do Deus "solitário", que ao criar o homem revelou o seu enorme Amor por ele. Este problema resolve-se de certo modo em Cristo e isso deve ser apresentado muito claramente. Proponho também algumas questões mais fortemente "filosóficas" (segundo os meus gostos pessoais), coloco-as entre parênteses, são claro não obrigatórias, mas encorajo a elas, mesmo com um grupo menos ambicioso, porque estimulam a pensar.
+Na realidade, no encontro o mais importante é perceber a situação "depois do pecado" não apenas da perspetiva da pecaminosidade do homem, mas também do ponto de vista do Deus "solitário", que ao criar o homem revelou o seu enorme Amor por ele. Este problema resolve-se de certo modo em Cristo e isso deve ser apresentado muito claramente. Proponho também algumas questões mais fortemente "filosóficas" (segundo os meus gostos pessoais), coloco-as entre parênteses, são, claro, facultativas, mas encorajo a usá-las, mesmo com um grupo menos ambicioso, porque estimulam a pensar.
 
 O encontro tem bastantes "aplicações" - o animador deve escolher algumas delas segundo o bom senso para não sobrecarregar o grupo e para que no final não aconteça que nenhuma tarefa seja realizada.
 
@@ -54,29 +54,29 @@ Conversa livre sobre a saudade na nossa vida, a sua experiência, o que é.
 
 * Como se reconhece?
 
-* Por que estados emocionais?
+* Por que estados emocionais se manifesta?
 
 * É uma experiência positiva ou mais negativa?
 
 | **Como nasce a saudade**
-| Escrevemos numa folha os elementos que deve cumprir uma relação dada, uma pessoa dada, uma situação para que experimentemos saudade (ex. relação próxima com alguém, distância, ausência dessa pessoa, etc.) /folha nº 1/
+| Escrevemos numa folha os elementos que uma relação, uma pessoa, uma situação devem reunir para que experimentemos saudade (ex. relação próxima com alguém, distância, ausência dessa pessoa, etc.) /folha nº 1/
 
 | **Carta (muito importante)**
 | Em alguns minutos os participantes devem escrever uma carta à pessoa de quem sentem saudade. Se não houver tal pessoa, fica a imaginação. A carta deve ser curta e conter umas 8 frases e cada uma delas deve referir-se à minha saudade por esse alguém – como me sinto sem essa pessoa, etc. A carta é privada, ninguém TEM que a ler – claro que encorajamos a isso.
 
 | **Saudade de Deus**
-| olhando para a folha nº 1 perguntamo-nos por que o homem DEVE experimentar saudade de Deus? De onde provém? Quando apareceu? (é importante levar à observação de que é o pecado e a expulsão do paraíso o começo da saudade de Deus)
+| olhando para a folha nº 1 perguntamo-nos por que o homem TEM DE experimentar saudade de Deus? De onde provém? Quando apareceu? (é importante levar à observação de que é o pecado e a expulsão do paraíso o começo da saudade de Deus)
 
 * Tal experiência de saudade de Deus diz-me respeito pessoalmente?
 
-Mudança de perspectiva
+Mudança de perspetiva
 ======================
 
 .. note:: Exercício de imaginação
 
-Fechamos os olhos e tentamos imaginar a cena da expulsão do paraíso, acompanhando com o olhar os primeiros pais, e quando saem do paraíso, tentamos perceber a DEUS que passeia solitário pelo Éden.
+Fechamos os olhos e tentamos imaginar a cena da expulsão do paraíso, acompanhando com o olhar os primeiros pais, e quando saem do paraíso, tentamos ver DEUS que passeia solitário pelo Éden.
 
-(este exercício, talvez soando ingénuo, graças ao maravilhoso dom da empatia, deveria fazer com que por um momento comecemos a pensar no pecado também da perspectiva de Deus. De fundo o animador pode ler o fragmento Gn 3, 21-24, embora temesse um pouco em relação a este fragmento perguntas difíceis de natureza teológico-exegética e desviar-se para uma discussão fora do tema)
+(este exercício, talvez soando ingénuo, graças ao maravilhoso dom da empatia, deveria fazer com que por um momento comecemos a pensar no pecado também da perspetiva de Deus. De fundo o animador pode ler o fragmento Gn 3, 21-24, embora eu receie um pouco que este fragmento suscite perguntas difíceis de natureza teológico-exegética e que a discussão se desvie do tema)
 
 * Como imaginamos os "sentimentos" de Deus?
 
@@ -87,24 +87,24 @@ Fechamos os olhos e tentamos imaginar a cena da expulsão do paraíso, acompanha
 
 * quais destes fragmentos nos tocam especialmente? O que nos comove neles?
 
-Lemos o seguinte fragmento e iniciamos discussões sobre como o entendemos:
+Lemos o seguinte fragmento e iniciamos uma discussão sobre como o entendemos:
 
    Talvez Deus pudesse ser Deus sem nós. Mas Jesus revelou-nos um Deus que quer ser Deus connosco
 
    -- pe. Tomasz Jaklewicz
 
-Jesus – Emmanuel – Deus connosco
+Jesus – Emanuel – Deus connosco
 ================================
 
 Lemos Jo 3,16 – apontando ao mesmo tempo com toda a força para JESUS como PROVA DO AMOR de Deus
 
 * o que significa que Deus decidiu tornar-se homem? De que testemunha isso?
 
-* que consequências fluem disto para a minha saudade de Deus, é uma oportunidade para satisfazer essa necessidade?
+* que consequências decorrem disto para a minha saudade de Deus, é uma oportunidade para satisfazer essa necessidade?
 
-.. note:: ATENÇÃO! tentamos levar nesta parte a que os participantes percebam que o fenómeno da ENCARNAÇÃO é algo incrivelmente distintivo do cristianismo, que graças a este mistério tornamo-nos pessoas que podem lidar com o próprio Deus, que a encarnação muda literalmente TUDO no nosso olhar para o mundo e a vida!
+.. note:: ATENÇÃO! tentamos levar nesta parte a que os participantes percebam que o fenómeno da ENCARNAÇÃO é algo incrivelmente distintivo do cristianismo, que graças a este mistério tornamo-nos pessoas que podem estar em comunhão com o próprio Deus, que a encarnação muda literalmente TUDO no nosso olhar para o mundo e a vida!
 
-JESUS é homem, mostramo-lo então na perspectiva dos Seus desejos. Nestas três imagens tentamos primeiro perceber desejos puramente humanos físico-espirituais (fazendo referência ao encontro de ontem). Depois tentamos perceber neles os desejos de DEUS. Deus deseja o homem.
+JESUS é homem, mostramo-lo então na perspetiva dos Seus desejos. Nestas três imagens tentamos primeiro perceber desejos puramente humanos físico-espirituais (fazendo referência ao encontro de ontem). Depois tentamos perceber neles os desejos de DEUS. Deus deseja o homem.
 
 * Jo 4,7 (Samaritana)
 * Lc 22,15 (ceia)
@@ -119,12 +119,12 @@ Para reflexão e ev. aplicação na conversa:
 Deus é uma Pessoa! - ou seja, aplicação
 =======================================
 
-Deus mostra muito concretamente os seus sentimentos, a sua saudade do homem, tem um desejo muito concreto (deseja-me a mim), tornou-se um homem concreto, Jesus, Emmanuel. Muitas vezes não aproveitamos esta verdade de que o nosso Deus é Deus connosco e fazemos d'Ele um Deus fechado num paraíso vazio, cercado pelas espadas brilhantes dos querubins. Esquecemos a Sua PRESENÇA REAL entre o seu povo. Tratamo-Lo IMPESSOALMENTE, como uma força, energia. Por isso:
+Deus mostra muito concretamente os seus sentimentos, a sua saudade do homem, tem um desejo muito concreto (deseja-me a mim), tornou-se um homem concreto, Jesus, Emanuel. Muitas vezes não aproveitamos esta verdade de que o nosso Deus é Deus connosco e fazemos d'Ele um Deus fechado num paraíso vazio, cercado pelas espadas brilhantes dos querubins. Esquecemos a Sua PRESENÇA REAL entre o seu povo. Tratamo-Lo IMPESSOALMENTE, como uma força, energia. Por isso:
 
-1. Saímos com a proposta de fazer um breve EXAME DE CONSCIÊNCIA, sobre se na minha vida tento tratar a Deus como um parceiro, se sou consciente da Sua PERSONALIDADE MUITO CONCRETA. O que posso mudar neste assunto?
+1. Propomos fazer um breve EXAME DE CONSCIÊNCIA sobre se na minha vida tento tratar Deus como um parceiro, se sou consciente da Sua PERSONALIDADE MUITO CONCRETA. O que posso mudar neste assunto?
 
-2. Deve facilitar-nos isto a carta escrita à pessoa de quem sinto falta. No final do encontro encorajamos todos a que risquem o nome da pessoa a quem a dirigiam e escrevam o seu próprio, e no lugar da assinatura escrevam: DEUS e desta maneira a leiam para si mesmos na oração.
+2. Ajuda-nos nisso a carta escrita à pessoa de quem sinto falta. No final do encontro encorajamos todos a que risquem o nome da pessoa a quem a dirigiam e escrevam o seu próprio, e no lugar da assinatura escrevam: DEUS e desta maneira a leiam para si mesmos na oração.
 
-3. Que cada um pense num momento de silêncio sobre um desejo que parece na sua vida tão "secular" e notou que pode levá-lo para além do temporal. Num momento durante a oração final cada um de nós agradecerá diretamente a Deus por essa coisa (pode explicar por que precisamente por essa). Partilharemos de tal maneira muito concretamente os frutos da adoração noturna. Se alguém "não vê nada" ou não quer falar no fórum, que simplesmente diga a Deus "obrigado" - certamente que há por quê.
+3. Que cada um pense num momento de silêncio sobre um desejo que na sua vida parece tão "secular", mas que, como notou, pode levá-lo para além do temporal. Daqui a pouco, durante a oração final, cada um de nós agradecerá diretamente a Deus por essa coisa (pode explicar por que precisamente por essa). Partilharemos de tal maneira muito concretamente os frutos da adoração noturna. Se alguém "não vê nada" ou não quer falar no fórum, que simplesmente diga a Deus "obrigado" - certamente há motivos para isso.
 
-Exemplo (mais para o animador do que para os participantes, para não assustar :D): "Senhor Deus, agradeço-Te de todo o coração por infundires no meu coração o desejo de ser valorizada, admirada e respeitada, porque me permites através disso perceber que sou a Tua obra, digna de respeito e atenção, que sou ALGUÉM e não ninguém, e permite-me confiar que Tu me olhas assim precisamente - com atenção e admiração amorosa."
+Exemplo (mais para o animador do que para os participantes, para não assustar :D): "Senhor Deus, agradeço-Te de todo o coração por infundires no meu coração o desejo de ser valorizada, admirada e respeitada, porque me permites através disso perceber que sou a Tua obra, digna de respeito e atenção, que sou ALGUÉM e não ninguém, e isso permite-me confiar que Tu me olhas assim precisamente - com atenção e admiração amorosa."
