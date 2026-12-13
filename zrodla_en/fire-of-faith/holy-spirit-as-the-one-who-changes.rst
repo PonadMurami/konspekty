@@ -11,7 +11,7 @@ Texts of the "Akathist to the Holy Spirit" for each participant.
 Goals of the meeting
 ====================
 
-Sharing experiences related to the Saturday prayer for the outpouring of the gifts of the Holy Spirit and Sunday Matins at sunrise (with particular emphasis on the CHANGES that took place, big, small and even smaller changes, but also those that remain unnoticed e.g. "Matins made no impression on me - okay, but you experienced it, you were there, you took part in it. This is already a different reality even if you don't feel it now, you don't understand").
+Sharing experiences related to the Saturday prayer for the outpouring of the gifts of the Holy Spirit and Sunday Matins at sunrise (with particular emphasis on the CHANGES that took place, big, small and even smaller changes, but also those that remain unnoticed e.g. "Matins made no impression on me - okay, but you experienced it, you were there, you took part in it. This is already a different reality, even if you don't feel it or understand it now").
 
 Introduction for the animator (and not only!)
 =============================================
@@ -23,7 +23,7 @@ During the evening prayer we experienced an extraordinary Meeting with Him. We h
 Sharing what is behind us
 =========================
 
-Sharing experiences of the previous evening and morning, consistent with the suggestion given in the goal of the meeting - feelings and elations are important and valuable, but if they are absent it does not mean that everything was pointless and gave me nothing. It could have been stupid, cold and boring, but IT WAS, it is a fact and not playback. Since there was a lot of it (prayer and matins!) this part of the meeting may take more time.
+Sharing experiences of the previous evening and morning, consistent with the suggestion given in the goal of the meeting - feelings and emotional highs are important and valuable, but if they are absent it does not mean that everything was pointless and gave me nothing. It could have felt silly, cold and boring, but IT HAPPENED, it is a fact and not a recording. Since there was a lot of it (prayer and matins!) this part of the meeting may take more time.
 
 We try to find a deeper meaning in "normal" observations:
 	* before the light we saw shapes, but they were gray, as if lifeless. Only the Light allowed us to see life as it is.
@@ -47,17 +47,17 @@ Division of participants into pairs, assigning each pair 2 kontakia and ikoi for
 
 In younger groups let's give an example of using these markings, with humor and not entirely seriously:
 
-	What a coincidence! A left sandwich and a humid environment favors the formation of mold. Undoubtedly, it is worth that the occurrence of such a situation motivates me to go outside with the garbage"
+	What a coincidence! A sandwich left behind and a humid environment favor the formation of mold. Undoubtedly, it would be worthwhile for the occurrence of such a situation to motivate me to take the garbage out"
 
 * I mark with a question mark: "coincidence" - WHAT IS THIS WORD?!
 * I mark with an exclamation mark: "sandwich and humid environment favors the formation of mold" - Oh yes, that's what they said in biology once. A truth worth remembering.
-* I mark with an arrow: "going outside with the garbage" - oh yes... this is a sentence definitely addressed to me.
+* I mark with an arrow: "take the garbage out" - oh yes... this is a sentence definitely addressed to me.
 
 Everyone reads the text individually and then shares with a person from the group and discusses what they marked. At the end, pairs present the effects of their work to the group. Note: it is important that during sharing participants quote the marked fragment of text literally, and then justify why they chose it (because the others do not know the text!). In this way everyone will become familiar with fragments from the whole text.
 
 It is worth gathering everyone after individual work with general questions introducing detailed analysis:
 
-* How did you read this text? What are your feelings?
+* What was it like reading this text? How do you feel about it?
 
 * How would you describe it? What is it like? Boring? Difficult? Sublime? Long? Joyful? Strong?
 
@@ -74,9 +74,9 @@ Sharing marked fragments in a specific order:
 Summary
 =======
 
-One can live stronger and more! However, it is a pity for us to try to penetrate the depths of the world without the Holy Spirit. It is the Spirit who searches the depths of God Himself. He has been given to us! He wants to act and acts. Two thousand years of the Church's existence is His doing. The Spirit who hovers over the waters before the creation of the world, who anoints kings, who is the inspiration of prophets and poets, who is the cause of all movement and life, the same Spirit, wants to constantly start cooperation with You. Do not ignore Him! Let yourself be carried away by Him.
+One can live more intensely and more fully! However, it would be a pity for us to try to penetrate the depths of the world without the Holy Spirit. It is the Spirit who searches the depths of God Himself. He has been given to us! He wants to act and acts. Two thousand years of the Church's existence is His doing. The Spirit who hovers over the waters before the creation of the world, who anoints kings, who is the inspiration of prophets and poets, who is the cause of all movement and life, the same Spirit, wants to keep beginning to work together with you. Do not ignore Him! Let yourself be swept up by Him.
 
 Application and prayer
 ======================
 
-Prayer of the group for each other for good preparation for the Solemnity of Pentecost!
+Group members pray for one another for a good preparation for the Solemnity of Pentecost!
