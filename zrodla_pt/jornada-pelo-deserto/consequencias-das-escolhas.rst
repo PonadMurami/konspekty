@@ -6,7 +6,7 @@ Encontro 3. - "CONSEQUÊNCIAS!!!" ou simplesmente "Consequências"?
 Objetivo do Encontro
 ====================
 
-Levar ao desejo das consequências das próprias decisões na plena responsabilidade de tomá-las. Ver de onde nasce a incerteza. Tocar as boas consequências das próprias escolhas.
+Levar a desejar as consequências das próprias decisões, assumindo plena responsabilidade ao tomá-las. Ver de onde nasce a incerteza. Tocar as boas consequências das próprias escolhas.
 
 Oração
 ======
@@ -16,101 +16,101 @@ Adaptada às possibilidades do grupo.
 Introdução
 ==========
 
-Ontem com tanta alegria dizíamos – queremos tomar decisões, queremos decidir! O dia de hoje começamos a falar das consequências das escolhas. Por um lado, graças a escolher podemos "tornar valioso" algo nesta terra, por outro... pois é – expomo-nos a perdas, escárnio, fracasso.
+Ontem dizíamos com tanta alegria – queremos tomar decisões, queremos decidir! Hoje começámos a falar das consequências das escolhas. Por um lado, graças às escolhas podemos "tornar valioso" algo nesta terra; por outro... pois é – expomo-nos a perdas, à troça, ao fracasso.
 
-Um exemplo clássico aqui é a tomada de decisões, por exemplo, na política. É muito mais fácil não ter que decidir sobre reformas importantes do país, permitir que o façam outros, e a si mesmo sentar-se na cómoda posição da crítica. Para decidir é preciso ter coragem para enfrentar as consequências.
+Um exemplo clássico é a tomada de decisões, por exemplo, na política. É muito mais fácil não ter de decidir sobre reformas importantes do país, deixar que outros o façam e instalar-se na cómoda posição de crítico. Para decidir, é preciso ter a coragem de enfrentar as consequências.
 
-* Tiveste alguma vez que enfrentar "desgostos" causados pelo facto de que tomaste alguma decisão, quando poderias "igualmente bem" ignorar todo o assunto e não te envolveres? (e então serias "fixe")
+* Já alguma vez tiveste de enfrentar "dissabores" por teres tomado uma decisão, quando podias "perfeitamente" ter ignorado o assunto e não te ter envolvido? (e assim terias ficado "fixe")
 
-* Tens tais decisões na vida, de cuja forma de realização estás tão seguro que não temes nenhuma crítica, porque Tu **sabes** que então foi o melhor movimento?
+* Tens na vida decisões em que estás tão seguro da forma como as tomaste que não temes nenhuma crítica, porque **sabes** que, naquele momento, foi o melhor passo?
 
 Certeza, incerteza
 ==================
 
-Provavelmente concordaremos que tais decisões na nossa vida são mais bem menos do que mais. Normalmente a incerteza acompanha-nos mais ou menos, mas incessantemente. Sempre podemos fazer-nos essa pergunta: "e se no entanto...?" e começar de novo a análise da situação. A incerteza às vezes é insuportável, estamos fartos dela, tentamos a todo o custo eliminá-la.
+Provavelmente concordaremos que decisões assim são, na nossa vida, antes poucas do que muitas. Normalmente, a incerteza acompanha-nos, com mais ou menos intensidade, mas sem cessar. Podemos sempre fazer a nós próprios a pergunta: "e se afinal...?" e recomeçar a análise da situação. A incerteza é por vezes insuportável, estamos fartos dela, tentamos eliminá-la a todo o custo.
 
-* Que tipo de decisões causam as maiores dúvidas? Como me arranjo (reajo a elas) com estes assuntos?
+* Que tipo de decisões causam mais dúvidas? Como lido com estas situações (como reajo a elas)?
 
-* Conheço a experiência do "aumento da incerteza" depois da escolha já realizada?
+* Conheço a experiência de a incerteza "aumentar" depois de a escolha já estar feita?
 
-Por que aparece esta incerteza não só no momento da escolha mesma, mas "arrasta-se" mais tarde atrás de nós? Porque se aproximam as consequências. Quanto mais perto das consequências, maior a incerteza. É assim devido ao fragmento do Evangelho perfeitamente conhecido por nós – "pelos seus frutos os conhecereis", assim é também com as nossas decisões. As consequências que vêm são o "momento de prova" se fizemos algo bem ou mal. Um mecanismo normal é então a inquietação.
+Porque é que esta incerteza aparece não só no momento da escolha, mas "se arrasta" atrás de nós depois? Porque as consequências se aproximam. Quanto mais perto das consequências, maior a incerteza. É assim por causa de um fragmento do Evangelho que conhecemos muito bem – "pelos seus frutos os conhecereis"; o mesmo acontece com as nossas decisões. As consequências que se aproximam são o "momento da prova" que mostra se fizemos algo bem ou mal. A inquietação é, pois, um mecanismo normal.
 
-* De que maneira associam a palavra consequências? ("lembra-te das consequências", "sê consequente", "terás que carregar com as consequências o resto da tua vida", etc.).
+* Que vos sugere a palavra "consequências"? ("lembra-te das consequências", "sê consequente", "vais ter de arcar com as consequências o resto da vida", etc.).
 
-Em tal entendimento as consequências são um "exame desagradável", uma "perspetiva ameaçadora de desnudar os nossos erros", uma "advertência que apela à razão", etc. Não é de admirar, portanto, que abusemos da formulação que é uma fuga das consequências:
+Entendidas assim, as consequências são um "exame desagradável", uma "perspetiva ameaçadora de os nossos erros ficarem à vista", uma "advertência que apela ao bom senso", etc. Não admira, portanto, que abusemos de uma expressão que é uma fuga às consequências:
 
-.. centered:: **"o que tiver que ser, será"**
+.. centered:: **"o que tiver de ser, será"**
 
-* O que significa tal formulação?
+* O que significa esta expressão?
 
-* Veem nela a humildade do que fala, que reconhece a dependência de algo/alguém maior ou mais bem um homem que não acredita que possa influenciar o destino do mundo?
+* Veem nela a humildade de quem fala, que reconhece depender de algo/alguém maior, ou antes um homem que não acredita que pode influenciar o destino do mundo?
 
-Tal formulação não tem muito em comum com o cristianismo. Deus não quer que vivamos no mundo e nos adaptemos humildemente ao que traz o "destino" e quanto melhor o fazemos mais se alegra Deus. Pelo contrário, talvez valha a pena lembrar estes fragmentos:
+Esta expressão não tem muito a ver com o cristianismo. Deus não quer que vivamos no mundo a adaptar-nos humildemente ao que o "destino" traz, como se, quanto melhor o fizéssemos, mais Deus se alegrasse. Pelo contrário, talvez valha a pena recordar estes fragmentos:
 
 Leiamos:
 
-   E criou Deus o homem à sua imagem; à imagem de Deus o criou; homem e mulher os criou. E Deus os abençoou, e Deus lhes disse: «Frutificai e multiplicai-vos, e enchei a terra, e sujeitai-a; e dominai sobre os peixes do mar e sobre as aves dos céus, e sobre todo o animal que se move sobre a terra.»
+   Deus criou o ser humano à sua imagem, criou-o à imagem de Deus; Ele os criou homem e mulher. Abençoando-os, Deus disse-lhes: «Crescei, multiplicai-vos, enchei e submetei a terra. Dominai sobre os peixes do mar, sobre as aves dos céus e sobre todos os animais que se movem na terra»
 
    -- Gn 1,27-28
 
-   Porque isto é também como um homem que, partindo para fora da terra, chamou os seus servos, e entregou-lhes os seus bens. E a um deu cinco talentos, e a outro dois, e a outro um, a cada um segundo a sua capacidade, e ausentou-se logo para longe. E, tendo ele partido, o que recebera cinco talentos negociou com eles, e granjeou outros cinco talentos. Da mesma sorte, o que recebera dois, granjeou também outros dois. Mas o que recebera um, foi e cavou na terra e escondeu o dinheiro do seu senhor. E muito tempo depois veio o senhor daqueles servos, e fez contas com eles. Então aproximou-se o que recebera cinco talentos, e trouxe outros cinco talentos, dizendo: "Senhor, entregaste-me cinco talentos; eis aqui outros cinco talentos que granjeei com eles." E o seu senhor lhe disse: "Bem está, servo bom e fiel. Sobre o pouco foste fiel, sobre muito te colocarei; entra no gozo do teu senhor." E, chegando também o que tinha recebido dois talentos, disse: "Senhor, entregaste-me dois talentos; eis aqui outros dois talentos que granjeei com eles." Disse-lhe o seu senhor: "Bem está, bom e fiel servo. Sobre o pouco foste fiel, sobre muito te colocarei; entra no gozo do teu senhor." Mas, chegando também o que recebera um talento, disse: "Senhor, eu conhecia-te, que és um homem duro, que ceifas onde não semeaste e ajuntas onde não espalhaste; E, atemorizado, escondi na terra o teu talento; aqui tens o que é teu." Respondendo, porém, o seu senhor, disse-lhe: "Mau e negligente servo; sabias que ceifo onde não semeei e ajunto onde não espalhei? Devias então ter dado o meu dinheiro aos banqueiros e, quando eu viesse, receberia o meu com os juros. Tirai-lhe pois o talento, e dai-o ao que tem os dez talentos. Porque a qualquer que tiver será dado, e terá em abundância; mas ao que não tiver até o que tem ser-lhe-á tirado. Lançai, pois, o servo inútil nas trevas exteriores; ali haverá pranto e ranger de dentes."
+   É também como um homem que, ao partir de viagem, chamou os seus servos e lhes confiou os seus bens. A um entregou cinco talentos, a outro dois e a outro um, conforme a capacidade de cada qual; e depois partiu. O que tinha recebido cinco talentos foi logo fazê-los render e ganhou outros cinco. Do mesmo modo, o que recebera dois talentos ganhou outros dois. Mas o que recebera um só talento foi escavar na terra e escondeu o dinheiro do seu senhor. Muito tempo depois, chegou o senhor daqueles servos e foi ajustar contas com eles. O que recebera cinco talentos aproximou-se e apresentou outros cinco, dizendo: "Senhor, confiaste-me cinco talentos: aqui estão outros cinco que eu ganhei". Respondeu-lhe o senhor: "Muito bem, servo bom e fiel. Porque foste fiel em coisas pequenas, confiar-te-ei as grandes. Vem tomar parte na alegria do teu senhor". Aproximou-se também o que recebera dois talentos e disse: "Senhor, confiaste-me dois talentos: aqui estão outros dois que eu ganhei". Respondeu-lhe o senhor: "Muito bem, servo bom e fiel. Porque foste fiel em coisas pequenas, confiar-te-ei as grandes. Vem tomar parte na alegria do teu senhor". Aproximou-se também o que recebera um só talento e disse: "Senhor, eu sabia que és um homem severo, que colhes onde não semeaste e recolhes onde nada lançaste. Por isso, tive medo e escondi o teu talento na terra. Aqui tens o que te pertence". O senhor respondeu-lhe: "Servo mau e preguiçoso, sabias que ceifo onde não semeei e recolho onde nada lancei; devias, portanto, depositar no banco o meu dinheiro e eu, ao voltar, teria recebido com juro o que era meu. Tirai-lhe então o talento e dai-o àquele que tem dez. Porque, a todo aquele que tem, dar-se-á mais e terá em abundância; mas, àquele que não tem, até o pouco que tem lhe será tirado. Quanto ao servo inútil, lançai-o às trevas exteriores. Aí haverá choro e ranger de dentes".
 
    -- Mt 25,14-30
 
-* Por que o servo que enterrou o talento revelou-se ser um mau servo?
+* Porque é que o servo que enterrou o talento se revelou um mau servo?
 
-(porque não tomou uma decisão, e fugiu perante ela – não quis arriscar e "ocupar-se" do movimento de capital e escolheu a evasão)
+(porque não tomou uma decisão, antes fugiu dela – não quis arriscar e "ocupar-se" de pôr o capital a render, e preferiu esquivar-se)
 
-O cristão não diz "o que tiver que ser, será", mas entra no mundo e com as suas decisões assume a responsabilidade pelo que será! Este é o nosso dever dado por Deus já no livro do Génesis.
+O cristão não diz "o que tiver de ser, será", mas entra no mundo e, com as suas decisões, assume a responsabilidade por aquilo que há de vir! É um dever que Deus nos deu já no livro do Génesis.
 
-* Como entendes então as palavras "Jesus Cristo é o meu Senhor"?
+* Como entendes, então, as palavras "Jesus Cristo é o meu Senhor"?
 
-.. note:: captar e discutir o "slogan de oásis" – "Deus mais de uma vez me mostrou que Ele é o Senhor da minha vida e eu com as minhas decisões posso...". Esta frase é pronunciada com a melhor intenção, mas no fundo passa para o outro lado e pode ser entendida como uma espécie de incapacitação!
+.. note:: identificar e discutir o "slogan oasista" – "Deus mostrou-me mais de uma vez que é Ele o Senhor da minha vida, e eu, com as minhas decisões, posso...". Esta frase é dita com a melhor das intenções, mas, no fundo, cai no extremo oposto e pode ser entendida como uma espécie de renúncia à própria autonomia!
 
 Consequências – o outro lado da medalha
 =======================================
 
-Por um lado, então, as consequências aparecem-nos como algo "ameaçador", por outro somos chamados a causá-las. As consequências não são uma "maldição", mas um dom graças ao qual precisamente podemos construir algo na terra (porque posso mudar algo!). Os efeitos da decisão são uma força real e poder para mudar o mundo. Associa-se aqui um poema conhecido talvez por alguns de vós da Sociedade dos Poetas Mortos:
+Por um lado, portanto, as consequências aparecem-nos como algo "ameaçador"; por outro, somos chamados a provocá-las. As consequências não são uma "maldição", mas um dom graças ao qual podemos precisamente construir algo na terra (porque posso mudar alguma coisa!). Os efeitos das decisões são uma força real e um poder para mudar o mundo. Vem aqui à memória um poema que alguns de vós talvez conheçam do filme "O Clube dos Poetas Mortos":
 
-   | (...) Que tu estás aqui — que existe a vida e a identidade,
-   | Que prossegue o poderoso drama, e que tu podes contribuir com um verso.
+   | (...) Resposta: que tu estás aqui — que existe a vida e a identidade,
+   | que prossegue o poderoso drama, e que tu podes contribuir com um verso.
 
    -- W. Whitman
 
-* Alguma vez antes de tomar uma decisão pensaste que as suas consequências são o Teu verso adicionado?
+* Alguma vez, antes de tomares uma decisão, pensaste que as suas consequências são o verso que tu acrescentas?
 
-* Olhas assim para as consequências? Como algo bom que te dá possibilidades?
+* Olhas assim para as consequências? Como algo bom, que te dá possibilidades?
 
-* Sabes enumerar as consequências das tuas escolhas das quais estás orgulhoso?
+* Consegues indicar consequências das tuas escolhas de que te orgulhas?
 
-.. note:: esta pergunta é também um desafio puramente psicológico – um teste se sabemos ver pequenas coisas boas na nossa vida e referi-las a "grandes assuntos e conteúdos". Os animadores têm o dever de guiar os participantes para que encontrem algo assim. É um objetivo importante do encontro.
+.. note:: esta pergunta é também um desafio puramente psicológico – um teste para ver se sabemos reconhecer as pequenas coisas boas da nossa vida e relacioná-las com "grandes assuntos e conteúdos". Os animadores têm o dever de orientar os participantes para que encontrem algo assim. É um objetivo importante do encontro.
 
-As consequências são um assunto forte que pode apavorar, mas dá também um horizonte de possibilidades.
+As consequências são uma realidade forte, que pode assustar, mas também abre um horizonte de possibilidades.
 
 Consequência – atitude de vida
 ==============================
 
-Além das consequências das escolhas podemos falar da consequência como atitude de vida. Esta palavra de novo tem uma conotação positiva. "Ser uma pessoa consequente" – soa genial e todos gostariam de ouvir isto dirigido a eles.
+Além das consequências das escolhas, podemos falar da consequência como atitude de vida. Aqui a palavra volta a ter uma conotação positiva. "Ser uma pessoa consequente" – soa muito bem e todos gostariam de ouvir isto a seu respeito.
 
-* Como se relaciona a atitude consequente com as consequências das escolhas?
+* Que relação há entre a atitude consequente e as consequências das escolhas?
 
-A atitude consequente leva a sério os efeitos das suas escolhas anteriores, e não as trata como "atuais só no momento de tomá-las".
+Quem tem uma atitude consequente leva a sério os efeitos das suas escolhas anteriores, e não os trata como "válidos só no momento em que as fez".
 
-A consequência (como atitude) é outra etapa que atesta a maturidade. Quando já:
+A consequência (como atitude) é mais uma etapa que dá provas de maturidade. Quando já:
 
-1. de maneira responsável e honesta buscamos e encontramos (retiro de advento)
-2. temos diante de nós várias possibilidades e tomamos uma decisão pensada e baseada em muitas premissas (retiro atual)
-3. então não deitamos tudo isso a que chegamos tão cuidadosamente ao esquecimento depois de 3 dias, mas tentamos manter esse bem o mais tempo possível
+1. procuramos e encontramos de forma responsável e séria (retiro do Advento)
+2. temos diante de nós várias possibilidades e tomamos uma decisão ponderada e baseada em muitas razões (o retiro atual)
+3. então não deitamos ao esquecimento, passados 3 dias, tudo aquilo a que chegámos com tanto cuidado, mas tentamos conservar esse bem o mais tempo possível
 
 * Sabemos ser consequentes?
 
-* Temos a experiência de que quando alguma decisão está bem preparada no ponto 1 e 2, perseverar nela consequentemente não vem mais tarde com tanta dificuldade?
+* Temos a experiência de que, quando uma decisão é bem preparada nos pontos 1 e 2, perseverar nela de forma consequente já não custa tanto depois?
 
-.. warning:: Animador: este é o momento para o Teu testemunho da decisão de perseverar na Igreja de Cristo como servo depois de uma preparação e discernimento de muitos anos! Não falamos aqui de metafísica, mas do que cada um de nós conhece perfeitamente. Eles esperam isto.
+.. warning:: Animador: é o momento para o teu testemunho sobre a decisão de permanecer na Igreja de Cristo como servo, depois de muitos anos de preparação e discernimento! Não falamos aqui de metafísica, mas daquilo que cada um de nós conhece perfeitamente. Eles estão à espera disso.
 
 Resumo
 ======
 
-Tomar decisões, assumir as suas consequências é o quotidiano de uma pessoa adulta. O cristão não só não foge disto, mas é a realização da sua vocação e uma oportunidade de santificar a sua vida. Sou responsável por cada ato e palavra minha e as suas consequências são para mim imprevisíveis (efeito borboleta). Quando me dou conta de tudo isto deveria fechar-me no meu quarto e ter medo de influenciar de qualquer maneira o mundo. Como pessoa crente, no entanto, sei que as minhas decisões não são indiferentes a Deus e ele as abençoa e guia. Quando agora leio estas palavras do esquema confio em que Deus não permitirá que por esta razão ninguém sofra perda na sua alma já que comecei este encontro com o sinal da Cruz. Isto mo dá a fé, por isso não me retirarei do mundo! – pelo contrário - como ninguém mais tenho predisposições para entrar nele e transformá-lo. Não posso desperdiçar um bem potencial tão grande que alguém me confiou.
+Tomar decisões e assumir as suas consequências é o dia a dia de um adulto. O cristão não só não foge disso, como isso é a realização da sua vocação e uma oportunidade de santificar a sua vida. Sou responsável por cada ato e cada palavra meus, e as suas consequências são para mim imprevisíveis (efeito borboleta). Ao tomar consciência de tudo isto, deveria fechar-me no meu quarto e ter medo de influenciar o mundo de qualquer forma. Mas, como crente, sei que as minhas decisões não são indiferentes a Deus e que Ele as abençoa e guia. Agora, ao ler estas palavras do esquema, confio que Deus não permitirá que alguém sofra dano na sua alma por causa disso, já que comecei este encontro com o sinal da Cruz. É a fé que me dá esta confiança; por isso não me retirarei do mundo! – pelo contrário - como mais ninguém, tenho condições para entrar nele e o transformar. Não posso desperdiçar um bem potencial tão grande que alguém me confiou.
 
-.. note:: como animador saberás melhor de que maneira apresentar isto ao grupo. Toma pois uma boa decisão e eu já dou graças a Deus pelas suas boas consequências.
+.. note:: como animador, saberás melhor do que ninguém de que maneira apresentar isto ao grupo. Toma, pois, uma boa decisão, e eu já dou graças a Deus pelas suas boas consequências.

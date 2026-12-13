@@ -16,17 +16,17 @@ Adaptada às possibilidades do grupo.
 Introdução
 ==========
 
-O encontro de hoje é o primeiro ponto de conteúdo do retiro. É, portanto, uma introdução aos temas abordados durante os pontos seguintes. Durante este encontro, vamos querer, acima de tudo, definir o deserto do qual nos ocuparemos. Refletiremos sobre com o que o deserto está associado, quais associações temos com ele. Não desenvolvemos todos os tópicos. Não queremos conhecer durante este encontro as respostas para todas as perguntas, especialmente do ponto de vista do "Porquê"! Queremos apenas abrir a porta pela qual passaremos durante os pontos seguintes do retiro. Se o encontro terminar antes do tempo, não haverá nada de errado nisso. O mais importante é que os participantes conheçam o objeto das reflexões.
+O encontro de hoje é o primeiro ponto de conteúdo do retiro. É, portanto, uma introdução aos temas abordados nos pontos seguintes. Neste encontro queremos, acima de tudo, definir o deserto de que nos vamos ocupar. Vamos refletir sobre aquilo a que o deserto está ligado e que associações temos com ele. Não desenvolvemos todos os temas. Não queremos obter neste encontro as respostas a todas as perguntas, sobretudo às do ponto "Porquê"! Queremos apenas abrir a porta pela qual passaremos nos pontos seguintes do retiro. Se o encontro terminar antes do tempo, não haverá nada de mal nisso. O mais importante é que os participantes fiquem a conhecer o objeto das reflexões.
 
-No início, perguntemos aos participantes quais 5 objetos eles levariam para o deserto. Também se pode inventar exemplos próprios.
+Para começar, perguntemos aos participantes que 5 objetos levariam para o deserto. Também se podem inventar outros exemplos.
 
 .. hlist::
    :columns: 3
 
    * Trilogia de Tolkien
-   * Internet sem fio
-   * Saco de dormir de penas
-   * Livro de orações
+   * Internet sem fios
+   * Saco-cama de penas
+   * Livrinho das Lamentações Amargas
    * Vela
    * 5 litros de água
    * ábaco
@@ -42,52 +42,52 @@ No início, perguntemos aos participantes quais 5 objetos eles levariam para o d
    * leitor de mp3
    * tenda
    * quadro favorito
-   * calção de banho
+   * calções de banho
 
-A saída dos Israelitas
+A saída dos israelitas
 ======================
 
-No início de nossas reflexões sobre o deserto, olhemos para a situação dos Israelitas saindo do Egito:
+No início das nossas reflexões sobre o deserto, olhemos para a situação dos israelitas a sair do Egito:
 
-   O Senhor disse a Moisés: «Por que clamas a mim? Dize aos filhos de Israel que se ponham em marcha. Tu, porém, levanta a tua vara, estende a tua mão sobre o mar e divide-o, para que os filhos de Israel passem pelo meio do mar em seco. E eu endurecerei o coração dos egípcios, para que entrem atrás deles; e serei glorificado em Faraó e em todo o seu exército, nos seus carros e nos seus cavaleiros. E os egípcios saberão que eu sou o Senhor, quando for glorificado em Faraó, nos seus carros e nos seus cavaleiros.» E o anjo de Deus, que ia adiante do exército de Israel, se retirou, e ia atrás deles; também a coluna de nuvem se retirou de diante deles, e se pôs atrás deles. E ia entre o campo dos egípcios e o campo de Israel; e a nuvem era trevas para aqueles, e para estes iluminava a noite; de maneira que em toda a noite não se aproximou um do outro. Então Moisés estendeu a sua mão sobre o mar, e o Senhor fez retirar o mar por um forte vento oriental toda aquela noite; e o mar tornou-se em seco, e as águas foram partidas. E os filhos de Israel entraram pelo meio do mar em seco; e as águas foram-lhes como muro à sua direita e à sua esquerda. E os egípcios os seguiram, e entraram atrás deles todos os cavalos de Faraó, os seus carros e os seus cavaleiros, até ao meio do mar. E aconteceu que, na vigília daquela manhã, o Senhor, na coluna do fogo e da nuvem, viu o campo dos egípcios; e alvoroçou o campo dos egípcios. E tirou-lhes as rodas dos seus carros, e fê-los andar dificultosamente. Então disseram os egípcios: «Fujamos da face de Israel, porque o Senhor peleja por eles contra os egípcios.» E disse o Senhor a Moisés: «Estende a tua mão sobre o mar, para que as águas tornem sobre os egípcios, sobre os seus carros e sobre os seus cavaleiros.» Então Moisés estendeu a sua mão sobre o mar, e o mar retomou a sua força ao amanhecer, e os egípcios fugiram ao seu encontro; e o Senhor derrubou os egípcios no meio do mar. Porque as águas, tornando, cobriram os carros e os cavaleiros de todo o exército de Faraó, que os haviam seguido no mar; nem ainda um deles ficou. Mas os filhos de Israel caminharam em seco pelo meio do mar; e as águas foram-lhes como muro à sua direita e à sua esquerda. Assim o Senhor salvou Israel naquele dia da mão dos egípcios; e Israel viu os egípcios mortos na praia do mar. E viu Israel a grande mão que o Senhor mostrara aos egípcios; e temeu o povo ao Senhor, e creu no Senhor e em Moisés, seu servo.
+   O Senhor disse a Moisés: «Porque clamas por Mim? Diz aos filhos de Israel que se ponham em marcha. E tu, levanta a tua vara, estende a mão sobre o mar e divide-o, para que os filhos de Israel possam passar pelo meio dele a pé enxuto. Eu vou endurecer o coração dos egípcios, para que os persigam; e serei glorificado à custa do Faraó e de todo o seu exército, dos seus carros e dos seus cavaleiros. Os egípcios hão de saber que Eu sou o Senhor, quando Eu for glorificado à custa do Faraó, dos seus carros e dos seus cavaleiros». O Anjo de Deus, que seguia à frente do acampamento de Israel, mudou de posição e passou para a retaguarda. A coluna de nuvem deixou também a frente e colocou-se atrás, entre o acampamento dos egípcios e o acampamento de Israel. A nuvem era tenebrosa de um lado, enquanto do outro iluminava a noite; e durante a noite inteira não puderam aproximar-se uns dos outros. Moisés estendeu a mão sobre o mar e o Senhor fez soprar a noite inteira um forte vento de leste, que afastou o mar e o deixou a seco. As águas dividiram-se e os filhos de Israel entraram pelo meio do mar a pé enxuto, enquanto as águas formavam uma muralha à sua direita e à sua esquerda. Os egípcios perseguiram-nos e entraram atrás deles até ao meio do mar, com todos os cavalos do Faraó, os seus carros e os seus cavaleiros. Na vigília da manhã, o Senhor, da coluna de fogo e de nuvem, olhou para o acampamento dos egípcios e lançou nele a confusão. Travou as rodas dos seus carros, que só a custo conseguiam avançar. Então os egípcios disseram: «Fujamos de Israel, porque o Senhor combate por ele contra o Egito». O Senhor disse a Moisés: «Estende a mão sobre o mar, para que as águas se voltem contra os egípcios, contra os seus carros e os seus cavaleiros». Moisés estendeu a mão sobre o mar e, ao romper da manhã, o mar voltou ao seu leito habitual. Os egípcios, em fuga, foram ao encontro das águas, e o Senhor precipitou-os no meio do mar. As águas, voltando ao seu lugar, cobriram os carros e os cavaleiros de todo o exército do Faraó, que tinham entrado no mar em perseguição de Israel; e não escapou um só deles. Mas os filhos de Israel passaram a pé enxuto pelo meio do mar, enquanto as águas formavam uma muralha à sua direita e à sua esquerda. Naquele dia, o Senhor salvou Israel das mãos dos egípcios, e Israel viu os egípcios mortos na praia do mar. Israel viu a mão poderosa que o Senhor estendera contra os egípcios; o povo temeu o Senhor e acreditou no Senhor e em Moisés, seu servo.
 
    -- Êx 14,15-31
 
-No início do caminho dos Israelitas para a Terra Prometida, vemo-los cheios de alegria, louvando a Deus pelas grandes obras que fez com eles. Pode-se ler também o fragmento seguinte com o cântico. Se o grupo não estiver orientado no assunto (isso pode acontecer), vale a pena contar brevemente a história da estadia dos israelitas no Egito.
+No início do caminho dos israelitas para a Terra Prometida, vemo-los cheios de alegria, a louvar a Deus pelas grandes obras que fez em seu favor. Pode-se ler também o fragmento seguinte, com o cântico. Se o grupo não conhecer bem o tema (pode acontecer), vale a pena contar brevemente a história da permanência dos israelitas no Egito.
 
-Em seguida, leiamos o seguinte fragmento do Livro do Êxodo. Claro, não é o animador que faz agora um sermão explicando o sentido deste fragmento, mas tentamos discuti-lo junto com o grupo!
+Em seguida, leiamos outro fragmento do Livro do Êxodo. Claro que não é agora o animador que faz um sermão a explicar o sentido deste fragmento; tentamos, sim, analisá-lo juntamente com o grupo!
 
-   Toda a congregação dos filhos de Israel partiu do deserto de Sim, fazendo as suas paradas, segundo o mandamento do Senhor, e acamparam em Refidim; e não havia ali água para o povo beber. Então contendeu o povo com Moisés, e disse: «Dá-nos água para beber.» E Moisés lhes disse: «Por que contendeis comigo? Por que tentais ao Senhor?» Tendo pois ali o povo sede de água, o povo murmurou contra Moisés, e disse: «Por que nos fizeste subir do Egito, para nos matares de sede, a nós e aos nossos filhos, e ao nosso gado?» E clamou Moisés ao Senhor, dizendo: «Que farei a este povo? Daqui a pouco me apedrejará.» Então disse o Senhor a Moisés: «Passa diante do povo, e toma contigo alguns dos anciãos de Israel; e toma na tua mão a tua vara, com que feriste o rio, e vai. Eis que eu estarei ali diante de ti sobre a rocha, em Horebe, e tu ferirás a rocha, e dela sairão águas e o povo beberá.» E Moisés assim o fez, diante dos olhos dos anciãos de Israel. E chamou o nome daquele lugar Massá e Meribá, por causa da contenda dos filhos de Israel, e porque tentaram ao Senhor, dizendo: «Está o Senhor no meio de nós, ou não?»
+   Toda a comunidade dos filhos de Israel partiu do deserto de Sin, por etapas, segundo a ordem do Senhor, e acampou em Refidim, onde não havia água para o povo beber. O povo discutiu com Moisés, dizendo: «Dá-nos água para bebermos!» Moisés respondeu-lhes: «Porque discutis comigo? Porque tentais o Senhor?» Mas o povo, atormentado pela sede, murmurou contra Moisés, dizendo: «Porque nos tiraste do Egito? Para nos deixares morrer à sede, a nós, aos nossos filhos e aos nossos rebanhos?» Então Moisés clamou ao Senhor, dizendo: «Que hei de fazer a este povo? Pouco falta para me apedrejarem!» O Senhor respondeu a Moisés: «Passa para a frente do povo e leva contigo alguns anciãos de Israel. Toma na mão a vara com que feriste o Nilo e põe-te a caminho. Eu estarei diante de ti, além, sobre o rochedo, no Horeb. Baterás no rochedo e dele sairá água, e o povo poderá beber». Moisés assim fez, à vista dos anciãos de Israel. E chamou àquele lugar Massa e Meriba, por causa da contenda dos filhos de Israel e por terem tentado o Senhor, ao dizerem: «O Senhor está ou não está no meio de nós?»
 
    -- Êx 17,1-7
 
-Após um curto período de tempo, os Israelitas mudam sua visão sobre a passagem pelo mar. O evento, que era motivo para louvar a Deus, alegria, etc., tornou-se o início de infortúnios, motivo de descontentamento e reclamações. Querem voltar para o Egito, preferem estar lá – na casa da escravidão – do que morrer livres no deserto.
+Pouco tempo depois, os israelitas mudam a sua maneira de ver a passagem pelo mar. O acontecimento que tinha sido motivo para louvar a Deus, para alegria, etc., tornou-se o início das desgraças, motivo de descontentamento e de queixas. Querem voltar para o Egito, preferem estar lá – na casa da escravidão – a morrer livres no deserto.
 
 Vida no deserto
 ===============
 
-Tentemos agora olhar para o lugar que os Israelitas tanto não gostavam e descrevê-lo. Talvez alguém tenha tido a oportunidade de estar num deserto real. Dado que vivemos numa zona climática assim e não noutra, provavelmente poucos de nós puderam estar no deserto. Por isso teremos que recorrer fortemente à nossa imaginação. Abaixo cito memórias de pessoas que tiveram a oportunidade de estar no deserto.
+Tentemos agora observar e descrever o lugar de que os israelitas tanto desgostavam. Talvez alguém tenha tido a oportunidade de estar num verdadeiro deserto. Como vivemos na zona climática em que vivemos, provavelmente poucos de nós terão estado num deserto. Por isso teremos de recorrer muito à nossa imaginação. Abaixo cito recordações de pessoas que tiveram a oportunidade de estar no deserto.
 
-   O deserto egípcio não é apenas um lugar no mapa; é uma sensação e há que admitir que difere um pouco do nosso quotidiano; o sol, a areia omnipresente (quase se diria omnipoeirenta), o calor abrasador, a secura na garganta provocam o desejo não só de ansiar por um copo de água, aprofundam o desejo interior de infinito. É interessante que o suor não tenha tempo de humedecer a roupa – evapora tão rápido. Nada se desperdiça aqui - literalmente nada; cada pequeno resíduo contendo qualquer composto orgânico mineral é imediatamente processado num pedaço estrutural da cadeia alimentar pelos seus participantes: escaravelhos, lagartos verde-pálido e raposas do deserto chamadas estranhamente fenecos.
-
-   -- Anónimo
-
-   Primeiro apareceu como uma leve névoa, que piorou decididamente a visibilidade. Levantou-se um vento que lutava literalmente minuto a minuto. Levantava cada vez mais poeira. Mas ainda não parecia especialmente perigoso, especialmente de trás do vidro do jipe. Só quando pedi ao motorista que parasse, porque queria fotografar camelos selvagens atravessando a estrada – convenci-me de que não eram brincadeiras. Ainda consegui abrir a porta do jipe, descer também, mas já tive problemas para dar um passo. O vento era tão forte que não podia pôr-me de frente na sua direção, e mesmo quando me pus de costas, a sua força dobrava-me para o chão. Encontrei-me num mar de areia giratória. Não supunha que grãos tão pequenos pudessem atacar tão desagradavelmente – sentia os seus golpes nas pernas nuas como picadas de alfinetes. Com dificuldade, cambaleando sobre as pernas, escondi-me no carro. Estava toda coberta por uma grossa camada de poeira avermelhada. Tinha-a em toda a parte, também nos olhos e na boca.
+   O deserto egípcio não é apenas um lugar no mapa; é uma experiência, e há que admitir que um pouco diferente do nosso quotidiano; o sol, a areia omnipresente (apetecia dizer omnipoeirenta), o calor abrasador, a secura na garganta provocam uma sede que não é só ânsia de um copo de água: aprofundam a sede interior de infinito. É curioso que o suor não chega a humedecer a roupa – evapora-se tão depressa. Aqui nada se desperdiça - literalmente nada; o mais pequeno resíduo que contenha quaisquer compostos orgânicos é imediatamente transformado num elo da cadeia alimentar pelos seus participantes: escaravelhos, lagartos verde-claros e raposas do deserto com o estranho nome de fenecos.
 
    -- Anónimo
 
-   O deserto é duro, impiedoso. Podes morrer nele de sede. Mas também arriscas a morte de um afogado, se por acaso começar a chover. [...] Podes esperar durante anos por uma gota de chuva e quando de repente chega o dilúvio, os "wadi" (leito seco de rios) mudam tudo de maneira assustadora.
+   Primeiro apareceu uma espécie de névoa leve, que piorou bastante a visibilidade. Levantou-se um vento que se intensificava literalmente de minuto para minuto. Levantava cada vez mais poeira. Mas ainda não parecia especialmente perigoso, sobretudo visto de dentro do jipe. Só quando pedi ao motorista que parasse, porque queria fotografar uns camelos selvagens que atravessavam a estrada – percebi que aquilo não era brincadeira. Ainda consegui abrir a porta do jipe e sair, mas dar um passo já foi difícil. O vento era tão forte que não conseguia pôr-me de frente para ele, e mesmo de costas a sua força dobrava-me até ao chão. Encontrei-me num mar de areia em turbilhão. Nunca pensei que grãos tão pequenos pudessem atacar de forma tão desagradável – sentia os seus golpes nas pernas nuas como picadas de alfinetes. A custo, cambaleante, refugiei-me no carro. Estava toda coberta por uma grossa camada de poeira avermelhada. Tinha-a em toda a parte, também nos olhos e na boca.
 
    -- Anónimo
 
-Tentemos aqui junto com os participantes descrever as condições que reinam no deserto, como se deve preparar para uma viagem pelo deserto. Alguns exemplos:
+   O deserto é duro, impiedoso. Podes morrer nele de sede. Mas também arriscas morrer afogado, se por acaso começar a chover. [...] Podes esperar anos a fio por uma gota de chuva e, quando de repente chega o dilúvio, os "wadis" (leitos secos dos rios) mudam tudo de forma assustadora.
+
+   -- Anónimo
+
+Tentemos aqui, juntamente com os participantes, descrever as condições que se vivem no deserto e como nos devemos preparar para uma viagem através dele. Alguns exemplos:
 
 * falta de comida e bebida;
-* problemas para se mover;
+* dificuldade em deslocar-se;
 * grande diferença de temperatura entre o dia e a noite;
 * areia;
 * imensidão;
-* lembrete da morte, etc.
+* a lembrança da morte, etc.
 
 .. note:: Esta parte do encontro pode ser ampliada em grupos mais jovens
 
@@ -96,22 +96,22 @@ Porquê
 
 Na parte seguinte do encontro tentemos refletir sobre a pergunta:
 
-* Por que Deus, depois de mostrar a sua grandeza diante dos egípcios, guia os Israelitas por um caminho mais longo e perigoso para a Terra Prometida?
+* Porque é que Deus, depois de mostrar a sua grandeza diante dos egípcios, conduz os israelitas para a Terra Prometida por um caminho mais longo e mais perigoso?
 
-* Por que os Israelitas não podiam continuar a sua viagem alegremente, sem maiores problemas, etc.?
+* Porque é que os israelitas não podiam continuar a sua viagem alegremente, sem grandes problemas, etc.?
 
-* Por que, se tudo ia tão bem, se Deus mostrou o seu poder, teve que vir a experiência do deserto?
+* Porque é que, se tudo ia tão bem, se Deus tinha mostrado o seu poder, teve de vir a experiência do deserto?
 
 
-Um motivo semelhante pode ser encontrado também na vida dos profetas e de Jesus. Depois do batismo, quando Deus revela que Jesus é o seu Filho Amado, Jesus é atirado – como se pode traduzir literalmente o fragmento do Evangelho segundo São Marcos – pelo mesmo Espírito que antes desceu sobre Ele.
+Um motivo semelhante pode encontrar-se também na vida dos profetas e de Jesus. Depois do batismo, quando Deus revela que Jesus é o seu Filho muito amado, Jesus é "expulso" – como se pode traduzir literalmente o fragmento do Evangelho segundo São Marcos – pelo mesmo Espírito que antes descera sobre Ele.
 
-   E aconteceu naqueles dias que Jesus, tendo ido de Nazaré da Galileia, foi batizado por João, no Jordão. E, logo que saiu da água, viu os céus abertos, e o Espírito, que como pomba descia sobre ele. E ouviu-se uma voz dos céus, que dizia: «Tu és o meu Filho amado em quem me comprazo.» E logo o Espírito o impeliu para o deserto. E ali esteve no deserto quarenta dias, tentado por Satanás. E vivia entre as feras, e os anjos o serviam.
+   Naqueles dias, Jesus veio de Nazaré da Galileia e foi batizado por João no rio Jordão. Ao sair da água, viu os céus rasgarem-se e o Espírito, como uma pomba, descer sobre Ele. E dos céus ouviu-se uma voz: «Tu és o meu Filho muito amado, em Ti pus toda a minha complacência». Logo o Espírito O impeliu para o deserto. Jesus esteve no deserto quarenta dias e era tentado por Satanás. Vivia com os animais selvagens e os anjos serviam-n'O.
 
    -- Mc 1,9-13
 
-Não analisemos profundamente este fragmento. Trata-se mais de acentuar o paradoxo de que ao lado das grandes obras de Deus vizinham eventos que nos apavoram, ameaçadores e perigosos.
+Não analisemos este fragmento a fundo. Trata-se sobretudo de sublinhar o paradoxo de que, ao lado das grandes obras de Deus, surgem acontecimentos que nos assustam, ameaçadores e perigosos.
 
 Resumo
 ======
 
-No final, recolhamos mais uma vez todas as coisas que foram ditas durante este encontro. Queremos que no final os participantes pensem no deserto como algo ameaçador, perigoso para nós.
+No final, reunamos mais uma vez tudo o que foi dito durante este encontro. Queremos que, no fim, os participantes pensem no deserto como algo ameaçador, perigoso para nós.
