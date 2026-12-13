@@ -24,9 +24,9 @@ content to the role of one who proclaims the Gospel.
           years. That only makes it better. You do not have to change
           this goal. Treat it then as a renewal of zeal, fervor, and
           passion. Even if someone is an animator by function
-          (a ministry in the community or parish), there is never enough
-          integrity in extending animation from the meeting room to an
-          ordinary shared coffee. And if you have someone in the group
+          (a ministry in the community or parish), one can never have too
+          much integrity - extending one's being an animator from the
+          parish meeting rooms to ordinary coffee together. And if you have someone in the group
           who has long been a fully integrated animator who takes the
           Gospel as daily bread, that person will not only have nothing
           against such a goal, but will even support you in it.
@@ -36,8 +36,8 @@ incidentally, in a discreet and natural way. It is made up of the
 following stages:
 
 #. Participants themselves share their experience of the retreat and
-   their prayer of Our Father. Function: faith is in your heart, not only
-   in your head.
+   their own Our Father. Function: faith is to be in the heart, not only
+   in the head.
 #. Participants receive worksheets and openly step into facilitating the
    meeting. Function: blurring the distinction between participant and
    animator.
@@ -45,7 +45,8 @@ following stages:
    and ready-made outlines. Function: equipping them with concrete tools
    (which are not just theory, because we have just worked with them),
    creating the sense that they are prepared, and lowering the entry
-   threshold.
+   threshold (it is enough to open the notebook or pick up a sheet; there
+   is no need to start by reading an encyclopedia of Catholic theology).
 #. Shared intercessory prayer. Function: because 'our gospel came to you
    not only in word, but also in power and in the Holy Spirit and with
    full conviction' (1 Thess 1:5). We give one another support.
@@ -53,8 +54,8 @@ following stages:
 **Bring with you to this meeting** the 'Awinu worksheets.'
 You need 5 sheets for each participant in your group.
 
-.. note:: The sheets will most likely be picked up from the printing team
-          during the retreat itself. They will contain what appears in
+.. note:: The sheets can be collected from the printing team, most likely
+          at the retreat itself. They will contain what appears in
           point 4 of this outline.
 
 Stop and name the good
@@ -116,7 +117,7 @@ This is the point of departure for what we are about to do.
 We are called to receive one another kindly -- without disputes and
 without contempt. As believers, we are meant to create such an
 atmosphere that **no one is afraid to enter the community with their own
-individual spirituality. Such a space in which no one has to switch
+individual spirituality. A space in which no one has to switch
 their heart into a communal mode.**
 
 Let us read:
@@ -140,11 +141,11 @@ With such an attitude, let us enter the next point of our meeting.
 *The animator takes out the printed versions of the Lord's Prayer;
 each participant finds their own and takes it.*
 
-.. note:: The printed versions of the prayers will be received from the
+.. note:: You will receive the printed versions of the prayers from the
           printing team before the meeting. It may happen that someone,
           for various reasons, did not hand in their prayer at all
-          (they did not want to because a child was crying, they felt
-          uncomfortable with it, and so on). That is OK. Try to
+          (e.g. they did not want to hand it in, the child was crying,
+          they felt uncomfortable about it, and so on). That is OK. Try to
           encourage such a person to share their reflections.
 
 - How did I feel while writing this prayer?
@@ -159,7 +160,7 @@ Awinu
 =====
 
 *The animator hands out one worksheet to each participant.
-The cards contain the content below.*
+The sheets contain the content below.*
 
 .. note:: One each. You have 5 per participant, but at this stage give
           out only one and do not show that you have more.
@@ -196,7 +197,7 @@ Now this experience passes through your words.
 
 **Alef** (head, beginning)
 
-- If I were telling someone about Meaning, where would I begin?
+- If I were telling someone about the meaning of life, where would I begin?
 - When did I come to know the Alef of life? When did I understand that
   this was it?
 - What is my spirituality or faith rooted in?
@@ -210,9 +211,9 @@ Now this experience passes through your words.
   in Hebrew, I am drawing a house on the page?
 - For whom am I Father or Mother, that is, a creator of home?
 
-**Avi** (I standing next to the father, daddy)
+**Avi** (me standing next to the father; daddy)
 
-- What changes in me when I add myself next to the father -- when the
+- What changes in me when I add myself, the letter Yod, next to the father -- when the
   Father becomes personal and not anonymous?
 - When and in what way did my religious experience allow closeness in?
 - Where in the experience of faith do I most clearly see the relational
@@ -242,8 +243,9 @@ As a summary, let us read:
 
    -- Rom 8:14-17
 
-- How do you feel about the Apostle calling us 'children of God,' knowing
-  whom we normally call the Son of God?
+- How do you feel about the Apostle calling us 'sons of God,' knowing
+  whom we normally call the Son of God ('The beginning of the gospel of
+  Jesus Christ, the Son of God.' Mk 1:1)?
 - With whom do we cry, 'Abba! Father!'?
 
 Let us be animators!
@@ -259,7 +261,7 @@ in which others can feel safe, free, and true. Space does not arise from
 a ready-made plan, but from our presence, attentiveness, and kindness
 toward one another.
 
-Take this meeting with you into your home, your environments,
+Take this meeting with you into your homes, your circles,
 your acquaintances, and your friends. Talk with them about
 'my Father, who is ours,' about what you lived through here,
 and about what they are living in faith.

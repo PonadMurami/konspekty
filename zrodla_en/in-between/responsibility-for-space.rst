@@ -26,8 +26,8 @@ Materials for the meeting:
 - one of the multimedia options, selected in advance and downloaded to a phone or computer
 - recordings ready to play: musical interpretations or a film clip --
   choose among three options: the monologue from *Hamlet*
-  (in English; fairly long, over four minutes), *Dziwny jest ten świat*,
-  and *Nic dwa razy się nie zdarza*; each set contains several interpretations
+  (in English; fairly long, over four minutes), *Dziwny jest ten świat* ("Strange Is This World"),
+  and *Nic dwa razy się nie zdarza* ("Nothing Twice"); each set contains several interpretations
   of the same piece
 - sheets from the workshop 'Letters of the First Covenant'
   with the letters Alef and Bet written side by side
@@ -57,7 +57,7 @@ and points us toward openness.
           House' contain passages concerning the letters Alef and Bet.
 
 House and infinity together form the word 'AW' -- **Father.**
-Let us not remain closed only to the literal meaning of this word,
+Let us not limit ourselves to the literal meaning of this word,
 but look a little more broadly. The word 'parent' can help here,
 but also 'teacher' and 'friend.' Each of us carries within ourselves
 the identity of a father-parent whose task is to make a home for, and
@@ -99,7 +99,7 @@ animals. Let us read a passage from the Book of Genesis:
    -- Gen 2:19-20a
 
 The Jews are a people of the Word and pay special attention to its
-effectiveness. So giving Adam the task of naming the animals is handing
+power to bring things about. So giving Adam the task of naming the animals is handing
 over great responsibility and is a gesture of great trust from God.
 God gave Adam real influence over what the identity of the created beings
 would be. We too are invited to define the identity of the space around
@@ -142,13 +142,13 @@ classics and standards and the constant reinterpreting of them is the
 way later artists bring their own sensitivity, aesthetics, and sound.
 
 Spirituality is also a sharing of space, a creating of it for one
-another. In the same way, we process through ourselves different
-contents: Sacred Scripture, prayers, conferences, podcasts, and so on.
+another. In the same way, we process various content through
+ourselves: Sacred Scripture, prayers, conferences, podcasts, and so on.
 Sometimes we simply reproduce a certain content, for example prayers,
-but it has ceased to have flavor for us or to inspire us.
+but it has lost its flavor for us, or has simply stopped inspiring us.
 
-- What has been such a stage in my spiritual development and no longer
-  speaks to me?
+- What was a stage like that in my spiritual development - something
+  that no longer speaks to me?
 
 Let us put ourselves in a place similar to artists who reinterpret and
 rediscover some previously known work or text.
