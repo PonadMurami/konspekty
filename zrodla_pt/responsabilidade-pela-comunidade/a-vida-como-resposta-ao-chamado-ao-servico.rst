@@ -98,7 +98,7 @@ A vocação ao serviço como consequência do dom da vida
 
 Pôr-se à total disposição de Jesus não é outra coisa senão tornar-se Seu instrumento e servo do próximo.
 
-No entanto, não é verdade que saibamos logo estar à *"total disposição"*. Durante toda a nossa vida lutamos para que assim seja. Ao decidirmo-nos, portanto, a servir o outro, devemos estar conscientes de que não saberemos servi-lo perfeitamente! Feriremos com o nosso próprio egoísmo, com a nossa própria cortesia, dececionaremos!
+No entanto, não é verdade que saibamos logo estar à *"total disposição"*. Durante toda a nossa vida lutamos para que assim seja. Ao decidirmo-nos, portanto, a servir o outro, devemos estar conscientes de que não saberemos servi-lo perfeitamente! Feriremos com o nosso próprio egoísmo, com a nossa própria pecaminosidade, dececionaremos!
 
 Aqui esconde-se uma armadilha perigosa de renunciar ao serviço por um bem aparentemente maior do próximo!
 
