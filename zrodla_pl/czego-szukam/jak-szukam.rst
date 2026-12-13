@@ -6,7 +6,7 @@ Spotkanie 3. - Jak szukam?
 Cel spotkania
 =============
 
-Podzielenie się doświadczeniem własnego poszukiwania. Odkrycie iluzji pomiędzy deklaracją szukania a~faktycznym szukaniem. Celem wychowawczym jest postawienie każdemu z~uczestników podstawowego pytania: czego szukasz?
+Odkrycie wartości samego poszukiwania, także wtedy, gdy towarzyszą mu trudne emocje i~brak odpowiedzi. Zastanowienie się, gdzie i~jak szukamy odpowiedzi na pytania wiary, w~szczególności jakie miejsce zajmuje w~tym Duch Święty. Celem wychowawczym jest przekonanie uczestników, że nieustanne poszukiwanie, otwarte na zaskoczenie, jest normalną drogą człowieka wiary.
 
 Uwagi dla animatora
 ===================
@@ -73,7 +73,7 @@ Nasze poszukiwania wzbudzają wiele różnych emocji – mówiliśmy o~tym wczor
 
 * Który przykład było wam łatwiej znaleźć w~swojej pamięci? Dlaczego?
 
-Tak naprawdę odpowiedź na to pytanie odkrywa przed nami to, na ile potrafimy przeżywać nasze poszukiwanie jako coś wartościowego samo w~sobie. Nie da się ukryć, że jest to trudne. Nie należy się dołować, gdy nam to nie wychodzi. Postawmy pewne pytanie poprzez analogię (Artur: która do mnie osobiście trafia):
+Tak naprawdę odpowiedź na to pytanie odkrywa przed nami to, na ile potrafimy przeżywać nasze poszukiwanie jako coś wartościowego samo w~sobie. Nie da się ukryć, że jest to trudne. Nie należy się dołować, gdy nam to nie wychodzi. Postawmy pewne pytanie poprzez analogię:
 
 * Czy potrafimy cieszyć się z~samej wędrówki na szczyt góry oraz widoku na końcu, czy może uznajemy wędrówkę za "zło konieczne", które jednak warto podjąć z~powodu pięknego widoku?
 
@@ -83,7 +83,7 @@ Spróbujmy dotrzeć do "piękna szukania/poszukiwania/oczekiwania". Wyobraźmy s
 
 * Co szukanie daje osobie szukającej? Co szukanie daje osobie poszukiwanej?
 
-Zauważmy, że to całe dobro ma miejsce mimo emocji negatywnych: strachu, lęku, niepokoju, złości, że nas jeszcze nie ma itd.! Są to jednak emocje, one nie mają wartości moralnej. Inaczej mówiąc – mogą dziać się dobre rzeczy mimo niefajnych emocji. Tak samo jest w~naszych poszukiwaniach! (Artur: to nie ma być zachęta do późnego wracania do domu uczestników! ;))
+Zauważmy, że to całe dobro ma miejsce mimo emocji negatywnych: strachu, lęku, niepokoju, złości, że nas jeszcze nie ma itd.! Są to jednak emocje, one nie mają wartości moralnej. Inaczej mówiąc – mogą dziać się dobre rzeczy mimo niefajnych emocji. Tak samo jest w~naszych poszukiwaniach!
 
 Każdy z~nas czegoś szuka – uświadamialiśmy sobie od początku tych rekolekcji. Bez mówienia o~tym, czego szukamy (jeżeli nie chcemy) odpowiedzmy sobie na pytanie, które pokaże nam, jak można wykorzystać ten nasz czas "szukania":
 
@@ -120,7 +120,7 @@ Mówiliśmy wczoraj na spotkaniu o~pewnej dynamice poszukiwania. Jeżeli cały c
 
    -- Łk 24,13-21
 
-* Dlaczego apostołowie wypowiedzieli takie zdanie? (bo przestali szukać)
+* Dlaczego uczniowie wypowiedzieli takie zdanie? (bo przestali szukać)
 
 * Czy doświadczyliście czegoś podobnego, że coś sobie zaszufladkowaliście i~potem szczerze byliście zdziwieni, jak się okazało, że zrobiliście to błędnie?
 

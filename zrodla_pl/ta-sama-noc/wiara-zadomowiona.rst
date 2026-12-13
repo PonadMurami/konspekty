@@ -111,7 +111,7 @@ Szukając uporządkowania, a~więc i~profesjonalizacji, oddajemy sukcesywnie pos
 
 Tylko zdaje się, że nie taki był “zamysł” Boga wobec Kościoła. Katechizm uczy nas, że Chrzest Święty włącza każdego ucznia Jezusa w~Jego potrójną misję: kapłańską, królewską i~prorocką. Jako prorocy chwalimy Boga słowem i~przede wszystkim naszym życiem (por. Mt 5,16). Jako kapłani czcimy Go, czyniąc z~naszego życia liturgię (por. 1 Kor 10, 31). Misja królewska (i tu jest wielki paradoks Ewangelii) oznacza służbę (Mt 20, 26-28).
 
-    Ochrzczeni stali się "żywymi kamieniami", "budowani jako duchowa świątynia, by stanowić święte kapłaństwo" (1 P 2, 5). **Przez chrzest uczestniczą oni w~kapłaństwie Chrystusa, w~Jego misji prorockiej i~królewskiej**; są "plemieniem, królewskim kapłaństwem, narodem świętym, ludem Bogu na własność przeznaczonym", aby ogłaszać "dzieła potęgi Tego, który (ich) wezwał z~ciemności do przedziwnego swojego światła" (1 P 2, 9). Chrzest daje udział w~kapłaństwie wspólnym wiernych.
+    Ochrzczeni stali się "żywymi kamieniami", "budowani jako duchowa świątynia, by stanowić święte kapłaństwo" (1 P 2, 5). **Przez chrzest uczestniczą oni w~kapłaństwie Chrystusa, w~Jego misji prorockiej i~królewskiej**; są "wybranym plemieniem, królewskim kapłaństwem, narodem świętym, ludem Bogu na własność przeznaczonym", aby ogłaszać "dzieła potęgi Tego, który (ich) wezwał z~ciemności do przedziwnego swojego światła" (1 P 2, 9). Chrzest daje udział w~kapłaństwie wspólnym wiernych.
 
     -- KKK 1268
 
@@ -142,7 +142,7 @@ Oraz:
 
 .. note:: Warto dodać, że jest to mówione po dołączeniu do wojska, już po info, że to dzisiaj będzie walka, po mowie, że mają się nie bać, bo Bóg będzie z~nimi i~komuś nagle jakby się przypomina, że ważniejsze od tego jest poświęcenie domu.
 
-W Mezuzach żydzi umieszczali modlitwę, która brzmi:
+W mezuzach Żydzi umieszczają zwitek z~tekstem modlitwy Szema Izrael (Pwt 6,4-9; 11,13-21). Sens tego zwyczaju dobrze oddają słowa:
 
     „Niech się święci twój dom! Niech twój dom nie będzie tylko dachem, ani też twoim znakiem: niech będzie twoją świątynią!”
 

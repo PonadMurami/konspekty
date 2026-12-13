@@ -105,7 +105,7 @@ Przeczytajmy:
 
 * Co jest najtrudniej w~tym połączyć? Dlaczego to czasami wręcz iskrzy?
 
-Zobaczmy świadectwo życia osoby żyjącej w~Polsce w~czasach obecnych:
+Zobaczmy świadectwo życia osoby, która żyła w~Polsce w~czasach nam bliskich:
 
    Tak z~perspektywy czasu bo ostatecznie zaangażowany byłem w~różne sprawy, które powodowały ryzyko nie tylko dla mnie ale i~dla mojego otoczenia no...ja bym powiedział od 1940 aż do powstania Polski Niepodległej...prawie pół wieku. Zastanowić by się można jak to się odbijało na mojej rodzinie, na moim życiu osobistym, na moim otoczeniu....trzeba sobie powiedzieć w~otwartą brutalną szczerością - to się oczywiście odbijało ŹLE. Moi bliscy odczuwali skutki różnego typu szykan i~muszę powiedzieć, że ich pełna aprobata i~ich zachowanie afirmatywne, ich solidarność ze mną, ich życzliwość wobec drogi którą wybrałem...no...niesłychanie mi pomagały...no...dodawały mi siły, a~w~każdym bądź razie...powiedzmy sobie szczerze..... uwalniały mnie od pewnych dodatkowych problemów moralnych - że ja tutaj prawda jestem katem dla własnej rodziny.
 

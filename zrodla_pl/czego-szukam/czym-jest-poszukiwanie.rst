@@ -48,7 +48,7 @@ Podróżnicy - poszukiwacze
 
 Przeczytam wam teraz tekst bardziej poważny. Jest to pewien życiorys, zgadnijcie, kogo dotyczy:
 
-   Urodzony 25 sierpnia lub 31 października 1451 w~Genui, zm. 20 maja 1506 w~Valladolid. Europejski żeglarz i~nawigator.
+   Urodzony między 25 sierpnia a~31 października 1451 w~Genui, zm. 20 maja 1506 w~Valladolid. Europejski żeglarz i~nawigator.
 
    Kapitan wyprawy, która jako pierwsza wyprawa w~historii nowożytnej pokonała zwrotnikowy Ocean Atlantycki w~1492.
 

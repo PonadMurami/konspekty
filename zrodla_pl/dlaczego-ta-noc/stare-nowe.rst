@@ -56,7 +56,7 @@ Otwórzcie notatnik na wstępie. Znajduje się tam deklaracja diakonii Ponad Mur
 
 W ostatnim wierszu pierwszego akapitu brakuje kropki, prawda? To nasz celowy zabieg. Jeśli chcesz, to dopisz tam po przecinku teraz swoje imię i/lub zakończ kropką.
 
-.. note:: Można nawiązać do zaproszeń na rekolekcje. Umieszczaliśmy cytaty, pytając, czy powiedział to ktoś z~diakonii czy ktoś “mądry i~sławny” (jak Benedykt XVI czy św. Teresa od Krzyża). Było to trudne doświadczenie dla wielu z~nas, aby “pozwolić sobie” nawet na możliwość pomyślenia, że ktoś może pomylić nasze słowa z~“kimś tak wielkim”.
+.. note:: Można nawiązać do zaproszeń na rekolekcje. Umieszczaliśmy cytaty, pytając, czy powiedział to ktoś z~diakonii czy ktoś “mądry i~sławny” (jak Benedykt XVI czy św. Teresa Benedykta od Krzyża). Było to trudne doświadczenie dla wielu z~nas, aby “pozwolić sobie” nawet na możliwość pomyślenia, że ktoś może pomylić nasze słowa z~“kimś tak wielkim”.
 
 - [dla tych, którzy wpisali] Jak się czujesz, wpisując siebie w~takie grono?
 - [dla tych, którzy nie wpisali] Co by się musiało wydarzyć, abyś umiała/umiał się tam wpisać?
@@ -132,7 +132,7 @@ Triduum
 
 Niedawno zmarł człowiek, który napisał ponad 60 książek, 3 encykliki i~4 adhortacje. Był czas, gdy prawdopodobnie miał największą wiedzę teologiczną wśród żyjących na ziemi. Jego ostatnie słowa to:
 
-    Kocham Cię, Jezu!
+    Signore, ti amo! (Panie, kocham Cię!)
 
     -- Benedykt XVI
 

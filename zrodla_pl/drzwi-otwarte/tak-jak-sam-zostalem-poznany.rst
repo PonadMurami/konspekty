@@ -70,7 +70,7 @@ Po przeczytaniu każdego z~opisów animator zadaje pytania:
 
 * Co chrześcijaństwo przejęło od każdego z~nich?
 
-Pierwsi chrześcijanie podobnie jak saduceusze sami sprawowali Eucharystię, wierzyli w~nieśmiertelność jak faryzeusze, tworzyli wspólnoty i~mistykę na wzór esseńczyków oraz uznawali istotę wolności osobistej jak zeloci. Otwartość i~czerpanie od innych są wpisane w~naszą wiarę przez samego Jezusa Chrystusa. Przypuszcza się, że niektórzy apostołowie byli przedstawicielami poszczególnych stronnictw - Ewangelia podaje nam na przykład informację o~Szymonie, który miał przydomek “gorliwy” - po grecku zelotes, co może wskazywać na przynależność do zelotów, podobnie Judasz bywa zaliczany do tego grona. Jan Chrzciciel ze względu na pustelniczy sposób życia przez niektóre źródła uznawany jest za esseńczyka, tak samo jego uczniowie, którzy później poszli za Jezusem. Wiemy również, że Nikodem był faryzeuszem.
+Pierwsi chrześcijanie podobnie jak saduceusze sprawowali kult w~świątyni, wierzyli w~nieśmiertelność jak faryzeusze, tworzyli wspólnoty i~mistykę na wzór esseńczyków oraz uznawali istotę wolności osobistej jak zeloci. Otwartość i~czerpanie od innych są wpisane w~naszą wiarę przez samego Jezusa Chrystusa. Przypuszcza się, że niektórzy apostołowie byli przedstawicielami poszczególnych stronnictw - Ewangelia podaje nam na przykład informację o~Szymonie, który miał przydomek “gorliwy” - po grecku zelotes, co może wskazywać na przynależność do zelotów, podobnie Judasz bywa zaliczany do tego grona. Jan Chrzciciel ze względu na pustelniczy sposób życia przez niektóre źródła uznawany jest za esseńczyka, tak samo jego uczniowie, którzy później poszli za Jezusem. Wiemy również, że Nikodem był faryzeuszem.
 
 * Jakie widzę podobieństwa pomiędzy ówczesnymi stronnictwami a~dzisiejszym Kościołem?
 
@@ -124,7 +124,7 @@ Czasami przyjmujemy w~naszej wierze, że coś już jest na tyle oczywiste, osłu
 
 Przeczytajmy na koniec:
 
-    Teraz widzimy jakby w~zwierciadle, niejasno; wtedy zaś [zobaczymy] twarzą w~twarz. Teraz poznaję po części, wtedy zaś poznam tak, jak i~zostałem poznany.
+    Teraz widzimy jakby w~zwierciadle, niejasno; wtedy zaś [zobaczymy] twarzą w~twarz: Teraz poznaję po części, wtedy zaś poznam tak, jak i~zostałem poznany.
 
     -- 1 Kor 13,12
 

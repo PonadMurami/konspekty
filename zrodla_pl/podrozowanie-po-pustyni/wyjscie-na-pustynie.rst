@@ -23,7 +23,7 @@ Na początku zapytajmy uczestników, jakie 5 przedmiotów wzięliby na pustynię
 .. hlist::
    :columns: 3
 
-   * Trylogię Tolkiena
+   * "Władcę Pierścieni" Tolkiena
    * Internet bezprzewodowy
    * Puchowy śpiwór
    * Książeczkę do Gorzkich żali

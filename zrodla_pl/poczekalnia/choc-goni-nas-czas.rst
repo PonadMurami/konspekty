@@ -75,7 +75,7 @@ Czas umożliwia zmianę
 
     - Gnomon. Wynaleziony prawdopodobnie przez Chińczyków. Ok. 2500 r. p.n.e. Stanowił pionowo ustawiony słup lub pręt, u~podstawy którego oznaczano godziny. Przesuwający się w~ciągu dnia cień pełnił rolę wskazówki.
     - Zegar wodny. Skonstruowany przez Egipcjan. Był urządzeniem prostym, a~zarazem niedokładnym. Składał się z~naczynia napełnionego wodą, z~którego poprzez otwór denny wyciekała woda.
-    - Klepsydra. Wynaleźli Grecy. Była oparta na tej samej zasadzie, co zegar wodny, w~którym miejsce wody zajął piasek. Odznaczała się ona większą precyzją.
+    - Klepsydra piaskowa. Upowszechniła się w~średniowieczu (Grecy klepsydrą nazywali zegar wodny). Była oparta na tej samej zasadzie, co zegar wodny, w~którym miejsce wody zajął piasek. Odznaczała się ona większą precyzją.
 
 * Na podstawie czego był mierzony? Co umożliwia czas? (Zmianę)
 

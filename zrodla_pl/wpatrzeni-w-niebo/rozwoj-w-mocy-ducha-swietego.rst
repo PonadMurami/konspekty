@@ -156,7 +156,7 @@ Warto nadmienić, że takich fragmentów jest dużo więcej, np. Mt 10,19-20 (�
 
 * Jak się zachowujesz, gdy otrzymujesz za coś odpowiedzialność?
 
-Analizowaliśmy przed chwilą Wniebowstąpienie i~Zesłanie Ducha Świętego. Świadomie pominęliśmy jedno wydarzenie, które miało miejsce pomiędzy nimi. To pierwsze wielkie wyzwanie dla apostołów, ich pierwsza decyzja, którą muszą podjąć bez obecności Jezusa. Już nie mogą fizycznie podejść i~go zapytać, co On uważa. Jest ich 11 i~chcą uzupełnić swoje grono. Muszą wybrać biskupa.
+Analizowaliśmy przed chwilą Wniebowstąpienie i~Zesłanie Ducha Świętego. Świadomie pominęliśmy jedno wydarzenie, które miało miejsce pomiędzy nimi. To pierwsze wielkie wyzwanie dla apostołów, ich pierwsza decyzja, którą muszą podjąć bez obecności Jezusa. Już nie mogą fizycznie podejść i~go zapytać, co On uważa. Jest ich 11 i~chcą uzupełnić swoje grono. Muszą wybrać dwunastego apostoła.
 
 Przeczytajmy:
 

@@ -95,7 +95,7 @@ Przeczytajmy:
 
 Przypis mówi, że: Wobec nieznajomości nagrody i~kary po śmierci, pomyślność oceniano jako główną zapłatę za dobre życie.
 
-My znamy już (mniej więcej) karę i~nagrodę, jaką możemy otrzymać po śmierci, co nie wyklucza tego, że Bóg, dając nam pragnienia, pozwalając nam rozwijać swoje pasje, sprawia, że wzrasta w~nas życie, że dzięki tym sprawom jesteśmy radośni, pełni energii i~zapału. Zachęca nas do tego, byśmy w~sobie te pasje rozwijali i~ich strzegli (np. w~przypowieści o~talentach). Bóg wie, co jest dla nas i~w nas najważniejsze: Pan jednak rzekł do Samuela: «Nie zważaj ani na jego wygląd, ani na wysoki wzrost, gdyż nie wybrałem go, nie tak bowiem człowiek widzi <jak widzi Bóg>, bo człowiek patrzy na to, co widoczne dla oczu, Pan natomiast patrzy na serce» (1 Sm 16,7). Jeśli więc by nasze serce było "rynkiem" - tym, czym możemy się szczycić, a~przede wszystkim cieszyć.
+My znamy już (mniej więcej) karę i~nagrodę, jaką możemy otrzymać po śmierci, co nie wyklucza tego, że Bóg, dając nam pragnienia, pozwalając nam rozwijać swoje pasje, sprawia, że wzrasta w~nas życie, że dzięki tym sprawom jesteśmy radośni, pełni energii i~zapału. Zachęca nas do tego, byśmy w~sobie te pasje rozwijali i~ich strzegli (np. w~przypowieści o~talentach). Bóg wie, co jest dla nas i~w nas najważniejsze: Pan jednak rzekł do Samuela: «Nie zważaj ani na jego wygląd, ani na wysoki wzrost, gdyż nie wybrałem go, nie tak bowiem człowiek widzi <jak widzi Bóg>, bo człowiek patrzy na to, co widoczne dla oczu, Pan natomiast patrzy na serce» (1 Sm 16,7). Jeśli więc nasze serce jest "rynkiem" - tym, czym możemy się szczycić, a~przede wszystkim cieszyć - to właśnie na nie patrzy Bóg.
 
 Podsumowanie
 ============

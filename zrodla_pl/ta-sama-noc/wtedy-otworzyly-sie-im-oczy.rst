@@ -110,7 +110,7 @@ Kiedy wszyscy podzielą się swoją odpowiedzią, zadajemy pytania pogłębiają
 - Co poszczególne z~nich zmieniają w~moim patrzeniu na Boga?
 - Jakie pytania zrodziły się we mnie po zapoznaniu się z~tymi interpretacjami?
 
-Istnieje jeszcze jedna możliwa interpretacja tego fragmentu, mówiąca o~tym, że Bóg ma na myśli przede wszystkim Jezusa - który już przy stwarzaniu świata istniał jako człowiek, z~ludzką naturą. To patrząc na Niego, Ojciec stworzył nas. Jezus jest więc nie tyle Nowym Adamem, co tak naprawdę pierwotnym Adamem, wzorem całej ludzkości. Jednak jesteśmy w~stanie to sobie uświadomić dopiero patrząc na Biblię i~historię zbawienia z~perspektywy czasu.
+Istnieje jeszcze jedna możliwa interpretacja tego fragmentu, mówiąca o~tym, że Bóg ma na myśli przede wszystkim Jezusa - który już przy stwarzaniu świata istniał jako odwieczne Słowo. To patrząc na Niego, Ojciec stworzył nas. Jezus jest więc nie tyle Nowym Adamem, co tak naprawdę pierwotnym Adamem, wzorem całej ludzkości. Jednak jesteśmy w~stanie to sobie uświadomić dopiero patrząc na Biblię i~historię zbawienia z~perspektywy czasu.
 
 Interpretowanie Słowa Bożego
 ============================

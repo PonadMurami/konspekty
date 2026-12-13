@@ -75,7 +75,7 @@ Przeczytajmy:
 
    -- J 1,1-14
 
-W Ewangelii Janowej użyte jest greckie logos (λόγος) oznaczające słowo. Jest to słowo pochodzące od stoików i~nie jest łatwo je przetłumaczyć na język polski. Posiada trzy znaczenia:
+W Ewangelii Janowej użyte jest greckie logos (λόγος) oznaczające słowo. Jest to słowo używane w~filozofii greckiej od Heraklita po stoików i~nie jest łatwo je przetłumaczyć na język polski. Posiada trzy znaczenia:
 
 1.	Logosu się słucha, bo jest on słowem;
 2.	Logos obdarza zrozumieniem, gdyż jest rozumem;
@@ -348,7 +348,7 @@ Jezus jest wybrańcem. Zapowiedzianym Mesjaszem.
 
 * O~czym mówi drugie skrzydło?
 
-Jezus jest kimś, kto odczuwa głód i~pragnienie, kusi go szatan. Jezus jest człowiekiem!
+Jezus jest kimś, kogo kusi szatan, kto przebywa na pustyni wśród zwierząt. Jezus jest człowiekiem!
 
 * Czym jest oś symetrii?
 

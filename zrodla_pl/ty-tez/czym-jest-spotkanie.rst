@@ -165,13 +165,13 @@ Cała ta sytuacja wynikła z~tego, że "wyszła" z~apostołów chęć dominowani
 
    -- Ga 2,11-15
 
-Paweł ostro wypowiada się w~liście. Jest bardzo wkurzony na Piotra - na tego, który został przecież wybrany, wyróżniony z~grona dwunastu. Co mógł pomyśleć sobie Piotr - że oto ten, który dopiero niedawno się nawrócił, będzie go pouczał? Jego, który znał osobiście Jezusa i, żeby tego było mało, został wybrany przez niego na przewodnika Kościoła? O~nie! Ale...przyjął te zarzuty, okazało się, że Paweł miał rację, na soborze przychylono się do jego stanowiska. Potrafił przyjąć krytykę.
+Paweł ostro wypowiada się w~liście. Jest bardzo wkurzony na Piotra - na tego, który został przecież wybrany, wyróżniony z~grona dwunastu. Co mógł pomyśleć sobie Piotr - że oto ten, który dopiero niedawno się nawrócił, będzie go pouczał? Jego, który znał osobiście Jezusa i, żeby tego było mało, został wybrany przez niego na przewodnika Kościoła? O~nie! Ale...przyjął te zarzuty, okazało się, że Paweł miał rację - przecież już na soborze jerozolimskim (Dz 15) przychylono się do jego stanowiska. Potrafił przyjąć krytykę.
 
    Po pewnym czasie powiedział Paweł do Barnaby: Wróćmy już i~zobaczmy, jak się mają bracia we wszystkich miastach, w~których głosiliśmy słowo Pańskie. Barnaba chciał również zabrać Jana, zwanego Markiem; ale Paweł prosił, aby nie zabierał z~sobą tego, który odszedł od nich w~Pamfilii i~nie brał udziału w~ich pracy. Doszło do ostrego starcia, tak że się rozdzielili: Barnaba zabrał Marka i~popłynął na Cypr, a~Paweł dobrał sobie za towarzysza Sylasa i~wyszedł, polecony przez braci łasce Pana.
 
    -- Dz 15,36-41
 
-Prozaiczny spór. Ale warto podkreślić tutaj, jak Paweł i~Barnaba z~tego wybrnęli - czasem jest tak, że lepiej się rozejść, żeby nie zaogniać sytuacji. Był konflikt, "spór się zaostrzył", ale nie pozabijali się ze złości - znaleźli rozwiązanie.
+Prozaiczny spór. Ale warto podkreślić tutaj, jak Paweł i~Barnaba z~tego wybrnęli - czasem jest tak, że lepiej się rozejść, żeby nie zaogniać sytuacji. Był konflikt, "doszło do ostrego starcia", ale nie pozabijali się ze złości - znaleźli rozwiązanie.
 
 ZMIERZAMY KU KONKLUZJI...
    * Te sytuacje uzmysławiają nam, że Apostołowie nie byli idealni. Ale też to, że my dziś jako członkowie czy przyszli członkowie wspólnot także tacy nie będziemy. I~wcale nie o~to chodzi. Grunt to ZDAĆ SOBIE Z~TEGO SPRAWĘ I~ZAAKCEPTOWAĆ TO. Konflikty i~trudności owszem powodują różne bolesne sprawy, obrażanie się, przekonanie, że już nie jestem w~stanie z~kimś znaleźć wspólnego języka. Ale w~tych historiach Jezus zostawia nam też wskazówki, jak radzić sobie z~tym, co jest przecież nieuchronnym elementem naszych spotkań.

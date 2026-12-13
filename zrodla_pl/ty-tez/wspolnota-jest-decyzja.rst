@@ -120,7 +120,7 @@ Przeczytajmy modlitwę św. Franciszka:
    |
    | Abyśmy siali miłość tam, gdzie panuje nienawiść;
    | Wybaczenie tam, gdzie panuje krzywda;
-   | Jedność tam, gdzie panuje zwątpienie;
+   | Wiarę tam, gdzie panuje zwątpienie;
    | Nadzieję tam, gdzie panuje rozpacz;
    | Światło tam, gdzie panuje mrok;
    | Radość tam, gdzie panuje smutek.

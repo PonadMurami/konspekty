@@ -17,7 +17,7 @@ Na początek warto przytoczyć kilka fragmentów, które rozjaśnią nam nieco, 
     * **"Częścią kultury powołaniowej jest: zdolność snucia marzeń i~wielkich pragnień; zdumienie, które pozwala docenić piękno i~wybrać je dla samej jego wewnętrznej wartości, ponieważ czyni życie pięknym i~prawdziwym; altruizm, który jest nie tylko solidarnością w~potrzebie, lecz rodzi się z~odkrycia godności kogokolwiek z~sióstr i~braci**. Kulturze przyjemności, która ryzykuje straceniem z~pola widzenia i~unicestwieniem poważnych pytań, przeciwstawia się kultura zdolna do znalezienia odwagi i~upodobania w~wielkich pytaniach człowieka, odnoszących się do jego przyszłości. **W rzeczywistości są wielkimi te pytania, które czynią wielkimi również małe odpowiedzi**. Nic i~nikt nie może zdławić w~człowieku pytania o~sens i~pragnienia prawdy." (Dokument końcowy Kongresu Powołań w~Rzymie)
 
 | *Uwagi:*
-| Ks. dr Marek Dziewiecki od kwietnia 1999 jest krajowym duszpasterzem powołań. Dlatego często tutaj padają jego słowa, gdyż zakładam, że jest to jedna z~najbardziej kompetentnych osób piszących w~języku polskim na ten temat.
+| Ks. dr Marek Dziewiecki to psycholog i~duszpasterz, autor wielu publikacji o~powołaniu. Dlatego często tutaj padają jego słowa, gdyż zakładam, że jest to jedna z~najbardziej kompetentnych osób piszących w~języku polskim na ten temat.
 | *Przypomnienie:*
 | **Spotkania Ruchu Światło-Życie mają charakter dzieleniowy, nie wykładowy. Mamy sami siebie ubogacać. Wartością spotkania nie ma być treść konspektu, tylko spotkanie z~drugim człowiekiem w~duchu zaufania oraz podzielenie się samym sobą.**
 
@@ -97,7 +97,7 @@ Powołanie do służby konsekwencją daru życia
 
 Oddanie Jezusowi samego siebie do całkowitej dyspozycji to nic innego jak stanie się Jego narzędziem, a~sługą dla bliźniego.
 
-Nie jest jednak tak, że od razu będziemy umieli do *"całkowitej dyspozycji"*. Przez całe nasze życie walczymy o~to, aby tak było. Decydując się zatem na służbę drugiemu, musimy zdawać sobie sprawę z~tego, że nie będziemy potrafili mu służyć doskonale! Będziemy ranić własnym egoizmem, własną grzesznością, będziemy rozczarowywać!
+Nie jest jednak tak, że od razu będziemy umieli oddać się do *"całkowitej dyspozycji"*. Przez całe nasze życie walczymy o~to, aby tak było. Decydując się zatem na służbę drugiemu, musimy zdawać sobie sprawę z~tego, że nie będziemy potrafili mu służyć doskonale! Będziemy ranić własnym egoizmem, własną grzesznością, będziemy rozczarowywać!
 
 Kryje się tutaj niebezpieczna pułapka rezygnacji ze służby dla pozornie większego dobra bliźniego!
 

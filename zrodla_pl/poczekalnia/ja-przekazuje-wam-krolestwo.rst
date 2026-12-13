@@ -109,7 +109,7 @@ Podsumowując spotkanie, trzeba zauważyć, że skoro już teraz budujemy to Now
     | O~Panie, uczyń z~nas narzędzia Twego pokoju;
     | abyśmy siali miłość, tam gdzie panuje nienawiść;
     | wybaczenie, tam, gdzie panuje krzywda,
-    | jedność, tam gdzie panuje zwątpienie;
+    | wiarę, tam gdzie panuje zwątpienie;
     | nadzieję, tam gdzie panuje rozpacz;
     | światło, tam gdzie panuje mrok;
     | radość, tam gdzie panuje smutek.

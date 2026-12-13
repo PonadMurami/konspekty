@@ -57,8 +57,7 @@ Jeżeli coś otrzymujemy, to źle byłoby nawet tego nie zauważać – wtedy ni
 
 Wspólnota jest dużo większą wartością niż plan rekolekcji/ ten konspekt. To my sami sobie najwięcej możemy dać. Chcielibyśmy teraz to sobie "udowodnić".
 
-Od tej pory spotkanie nie będzie nawet merytorycznie prowadzone przez animatora. Bez sensu jest Oaza, jeżeli słów nie wypowiadamy dla zbudowania drugich. Przede
-wszystkim, na samym początku, w~tym pierwszym dniu chcemy sobie to uświadomić.
+Od tej pory spotkanie nie będzie nawet merytorycznie prowadzone przez animatora. Bez sensu jest Oaza, jeżeli słów nie wypowiadamy dla zbudowania drugich. Przede wszystkim, na samym początku, w~tym pierwszym dniu chcemy sobie to uświadomić.
 
 * *Każdy niech zapisze jedno pytanie, które chce zadać całej grupie (włącznie z~sobą). Nie jest to łatwe zadanie – musimy rozeznać, o~co zapytać, abyśmy dzięki niemu wszyscy wyszli z~tego spotkania bogatsi (co nie oznacza, że musi to być zakręcone pytanie filozoficzne!)*
 

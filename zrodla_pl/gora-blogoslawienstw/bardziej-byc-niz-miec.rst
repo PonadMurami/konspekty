@@ -158,7 +158,7 @@ Przeczytajmy: (lub J 13,1-17 (obmywanie nóg))
 
 * Jak się czujesz, gdy wyobrażasz sobie, że inni nazywają Cię np. “Kamil sługa ludzi”? Dlaczego?
 
-Przeczytajmy fragment Homilii Jana Pawła II z~1987 r. z~Westerplatte, dzieląc ją na dwa etapy:
+Przeczytajmy fragment przemówienia Jana Pawła II z~1987 r. z~Westerplatte, dzieląc go na dwa etapy:
 
     | **[1]** Aktualne są tu słowa kardynała Newmana, że potrzeba „ludzi, którzy znają swoją religię i~którzy ją zgłębiają; którzy dokładnie wiedzą, jaka jest ich pozycja; którzy są świadomi tego, w~co wierzą, a~w co nie; którzy tak dobrze znają swoje Credo, że potrafią z~niego zdać sprawę; którzy do tego stopnia poznali historię, że umieją jej bronić” (John Henry Newman, On Consulting the Faithful in Matters of Doctrine).
     | **[2]** Młodzieniec z~Ewangelii miał bardzo jasny pogląd na zasady, wedle których winno się budować ludzkie życie. A~jednak i~on w~pewnym momencie nie zdołał przekroczyć progu swoich uwarunkowań. Kiedy Chrystus, zwracając się do niego z~miłością, powiedział: „pójdź za Mną” (por. Mk 10, 21) - nie poszedł. Nie poszedł, ponieważ „miał majętności wiele” (por. Mk 10, 22). Pragnienie, aby zachować to wszystko, co miał, przeszkodziło mu. Pragnienie, ażeby „mieć”, ażeby „więcej mieć”, przeszkodziło mu w~tym, aby „bardziej być”.

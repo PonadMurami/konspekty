@@ -143,7 +143,7 @@ Za chwilę każdy z~nas dostanie swój tekst, z~miejscami do uzupełnienia oraz 
 
        **Kim był Jezus dla ludu w~tej scenie?**
 
-       Pośrednikiem między Bogiem a~Ojcem.
+       Pośrednikiem między Bogiem a~ludźmi.
 
 .. list-table::
    :widths: 50 50

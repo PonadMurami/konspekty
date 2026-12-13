@@ -43,7 +43,7 @@ Podsumowaniem powyższej wymiany zdań jest fragment z~Ewangelii:
 
 * Co rozumiem pod pojęciem talent?
 
-Talent to starożytna jednostka monetarna używana na terenach Bliskiego Wschodu i~Grecji. Czy kiedykolwiek zastanawiałem się, jaką wartość ma ta moneta? Tutaj następuje "trik" z~Biblią Tysiąclecia. Otwieramy na słowie Talent i~czytamy definicję. Pokazujemy, że jeden talent miał ogromną wartość. Żeby bardziej uświadomić sobie wartość tej monety, podkreślamy: 1 talent = 6000 dniówek (32 kilogramy złota, 1 TALENT). Podkreślić ten fakt można jeszcze tym, że przy normalnej pracy w~ciągu roku (tj. 46 tyg. w~roku, odliczając przy tym dni świąteczne oraz czas urlopu) i~5 dniach roboczych z~8 godzinami pracy 46*5=230 dniówek rocznie, co daje 26 lat pracy->po tylu latach dostalibyśmy zapłatę w~wysokości 1 talentu.
+Talent to starożytna jednostka wagi, używana też jako miara wartości pieniężnej na terenach Bliskiego Wschodu i~Grecji. Czy kiedykolwiek zastanawiałem się, jaką wartość miał talent? Tutaj następuje "trik" z~Biblią Tysiąclecia. Otwieramy na słowie Talent i~czytamy definicję. Pokazujemy, że jeden talent miał ogromną wartość. Żeby bardziej uświadomić sobie wartość talentu, podkreślamy: 1 talent = 6000 dniówek (ok. 32 kilogramy srebra, 1 TALENT). Podkreślić ten fakt można jeszcze tym, że przy normalnej pracy w~ciągu roku (tj. 46 tyg. w~roku, odliczając przy tym dni świąteczne oraz czas urlopu) i~5 dniach roboczych z~8 godzinami pracy 46*5=230 dniówek rocznie, co daje 26 lat pracy->po tylu latach dostalibyśmy zapłatę w~wysokości 1 talentu.
 
 Dla porównania można przeczytać tekst o~wdowim groszu:
 

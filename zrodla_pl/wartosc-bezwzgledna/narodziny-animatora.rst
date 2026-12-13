@@ -218,7 +218,7 @@ Na zakończenie pomódlmy się modlitwą św. Franciszka z~Asyżu, prosząc o~to
    | O~Panie, uczyń z~nas narzędzia Twojego pokoju,
    | Abyśmy siali miłość tam, gdzie panuje nienawiść;
    | Wybaczenie tam, gdzie panuje krzywda;
-   | Jedność tam, gdzie panuje zwątpienie;
+   | Wiarę tam, gdzie panuje zwątpienie;
    | Nadzieję tam, gdzie panuje rozpacz;
    | Światło tam, gdzie panuje mrok;
    | Radość tam, gdzie panuje smutek.

@@ -33,7 +33,7 @@ Zostaliśmy posłani. Zostaliśmy powołani. To jedna z~podstawowych prawd wiary
 
 .. note:: Można jeszcze nie wiedzieć!
 
-Na przełomie 1997 i~1998 roku odbył się w~Rzymie kongres poświęcony powołaniom. Spróbujemy teraz sięgnąć do tego oficjalnego tekstu Kościoła i~zmierzymy się z~nim.
+W~maju 1997 roku odbył się w~Rzymie kongres poświęcony powołaniom. Spróbujemy teraz sięgnąć do tego oficjalnego tekstu Kościoła i~zmierzymy się z~nim.
 
 Przeczytajmy:
 
@@ -143,7 +143,7 @@ Kluczem jest właśnie zmiana perspektywy z~piątku. Ktoś z~pracy mi kiedyś po
 Posługiwać we wspólnocie, do końca i… od teraz
 ==============================================
 
-W Orędziu na tegoroczny Wielki Post Franciszek przypomniał: „Jakże pragnę, aby **miejsca, w~których wyraża się Kościół, w~szczególności nasze parafie i~nasze wspólnoty, stały się wyspami miłosierdzia na morzu obojętności!**”
+W Orędziu na Wielki Post 2015 roku Franciszek przypomniał: „Jakże pragnę, aby **miejsca, w~których wyraża się Kościół, w~szczególności nasze parafie i~nasze wspólnoty, stały się wyspami miłosierdzia na morzu obojętności!**”
 
 * Papież mówi o~wspólnotach, grupach. Dlaczego?
 
@@ -161,14 +161,14 @@ Jak mawiał klasyk “do tanga trzeba dwojga”. Sam fakt, że my chcemy być we
 
 Posługa miłosierdzia to coś, co wybiera się na stałe. Jeżeli zobaczy się tę perspektywę ewangeliczną, o~której cały czas tutaj mówimy, to zostawia to już trwały ślad. Dlatego w~takim przypadku “wraca się z~góry błogosławieństw już innym człowiekiem”.
 
-Przeczytajmy dalszy fragment homilii, której fragmenty czytaliśmy wczoraj na spotkaniu:
+Przeczytajmy dalszy fragment przemówienia, którego fragmenty czytaliśmy wczoraj na spotkaniu:
 
     | “Wiemy, że tu, na tym miejscu, na Westerplatte, we wrześniu 1939 roku, grupa młodych Polaków, żołnierzy, pod dowództwem majora Henryka Sucharskiego, trwała ze szlachetnym uporem, podejmując nierówną walkę z~najeźdźcą. Walkę bohaterską.
     | Pozostali w~pamięci narodu jako wymowny symbol. Trzeba, ażeby ten symbol wciąż przemawiał, ażeby stanowił wyzwanie dla coraz nowych ludzi i~pokoleń Polaków.
     | **Każdy z~was, młodzi przyjaciele, znajduje też w~życiu jakieś swoje „Westerplatte”. Jakiś wymiar zadań, które musi podjąć i~wypełnić. Jakąś słuszną sprawę, o~którą nie można nie walczyć. Jakiś obowiązek, powinność, od której nie można się uchylić. Nie można „zdezerterować”.**
     | Wreszcie — jakiś porządek prawd i~wartości, które trzeba „utrzymać” i~„obronić”, tak jak to Westerplatte, w~sobie i~wokół siebie. Tak, obronić — dla siebie i~dla innych.”
 
-    -- Homilia w~czasie liturgii słowa skierowana do młodzieży zgromadzonej na Westerplatte -- 12 czerwca 1987
+    -- Przemówienie w~czasie liturgii słowa skierowane do młodzieży zgromadzonej na Westerplatte -- 12 czerwca 1987
 
 Mimo że jesteśmy ze sobą niecałe dwa dni, spróbujemy w~duchu chrześcijańskiego zaufania otworzyć się na siebie. Zmierzmy się z~takimi pytaniami.
 
@@ -195,7 +195,7 @@ Każdy z~uczestników stara się pełnić dojrzałą służbę miłosierdzia wzg
 Podsumowanie + Zastosowanie
 ===========================
 
-11 stycznia 2016 r. podczas modlitwy Anioł Pański Franciszek mówił: “Potrzeba dziś miłosierdzia i~istotne jest, aby wierni świeccy żyli nim i~zanieśli je do różnych sfer społecznych. Naprzód! Przeżywamy czas miłosierdzia, to jest właśnie czas miłosierdzia.”
+11 stycznia 2015 r. podczas modlitwy Anioł Pański Franciszek mówił: “Potrzeba dziś miłosierdzia i~istotne jest, aby wierni świeccy żyli nim i~zanieśli je do różnych sfer społecznych. Naprzód! Przeżywamy czas miłosierdzia, to jest właśnie czas miłosierdzia.”
 
 Wybierzmy sobie po jednej rzeczy, którą zrobimy w~czynie miłosierdzia:
 

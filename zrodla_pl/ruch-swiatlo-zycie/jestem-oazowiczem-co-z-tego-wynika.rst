@@ -108,9 +108,11 @@ Jak już wspomniałem wcześniej, animator może uznać niektóre sprawy za wyma
 
 * **1 Kor 11, 17–20**	Ważność Eucharystii i~unikanie sporów.
 * **Ef 5, 17–20**	Rozeznawanie woli Bożej; wspólna modlitwa uwielbienia, w~szczególności modlitwa śpiewem.
-* **1 Tm 2, 1–4**	Wspólnotowa modlitwa wstawiennicza za świat. Jk~2,14–19	Uczynki miłosierdzia.
+* **1 Tm 2, 1–4**	Wspólnotowa modlitwa wstawiennicza za świat.
+* **Jk 2, 14–19**	Uczynki miłosierdzia.
 * **Ef 5, 3–4**	Kultura słowa.
-* **Ga 6, 1–3**	Wzajemne wsparcie i~odpowiedzialność za drugiego. Flp~2,1–5; Ef~4,1–3 Jednomyślność i~pokora.
+* **Ga 6, 1–3**	Wzajemne wsparcie i~odpowiedzialność za drugiego.
+* **Flp 2, 1–5; Ef 4, 1–3**	Jednomyślność i~pokora.
 
 Działać
 =======
