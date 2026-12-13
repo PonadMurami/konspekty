@@ -6,9 +6,9 @@ Encontro 2 - "Ó Senhor meu Deus, para que me serve a recompensa?"
 Objetivo do encontro + introdução para o animador
 =================================================
 
-O objetivo do encontro é convencer-se de que os meus desejos são importantes e não preciso escondê-los de ninguém. Queremos ver na atitude de Abrão, que diz a Deus com pretensão "Ó Senhor Deus, para que me serve a recompensa?", algo bom e belo, porque verdadeiro. Nossos desejos nos dizem muito sobre nós mesmos. São importantes para os outros, importantes para Deus. O encontro requer que você encontre neste tema suas próprias experiências e a convicção de que a fé é viva quando não tentamos fingir na oração ser diferentes do que somos fora dela - desta forma você conduz o seu grupo para o conteúdo do encontro de domingo. Uma linha forte é a história de Abrão - não pule os fragmentos do Livro do Gênesis. O roteiro possui muitas perguntas para partilha e tal caráter dá também a todo o encontro.
+O objetivo do encontro é convencer-se de que os meus desejos são importantes e não preciso escondê-los de ninguém. Queremos ver na atitude de Abrão, que diz a Deus em tom de queixa "Ó Senhor Deus, para que me serve a recompensa?", algo bom e belo, porque verdadeiro. Nossos desejos nos dizem muito sobre nós mesmos. São importantes para os outros, importantes para Deus. O encontro requer que você encontre neste tema suas próprias experiências e a convicção de que a fé é viva quando não tentamos fingir na oração ser diferentes do que somos fora dela - desta forma você conduz o seu grupo para o conteúdo do encontro de domingo. Uma linha forte é a história de Abrão - não pule os fragmentos do Livro do Gênesis. O roteiro tem muitas perguntas para partilha, o que dá esse caráter também a todo o encontro.
 
-.. note::  Se no encontro participam 7 pessoas com o animador, isso significa que a tentativa de realizar o roteiro de cabo a rabo conterá 210 declarações das pessoas. Supondo que cada uma dure um minuto, isso excederá o tempo do encontro em duas vezes. Abordem isso com sensatez!
+.. note::  Se no encontro participam 7 pessoas com o animador, isso significa que a tentativa de realizar o roteiro de cabo a rabo significará 210 falas. Supondo que cada uma dure um minuto, isso excederá o tempo do encontro em duas vezes. Abordem isso com sensatez!
 
 
 Introdução
@@ -18,7 +18,7 @@ Abrão decidiu deixar sua terra e peregrinar. Às vezes reduzimos a escolha a um
 
 Vamos ler:
 
-    Todo este país não está diante de ti? Peço-te que te apartes de mim. Se fores para a esquerda, irei para a direita; se fores para a direita, irei para a esquerda.
+    Não tens toda a terra diante de ti? Separa-te de mim. Se fores para a esquerda, eu irei para a direita; se fores para a direita, eu irei para a esquerda.
 
     -- Gn 13,9
 
@@ -39,10 +39,10 @@ Vamos ler:
    | O Senhor é o meu pastor:
    | nada me falta.
    | Em verdes prados me faz descansar
-   | e conduz-me às águas refrescantes.
+   | e **conduz-me** às águas refrescantes.
    |
-   | **Reconforta** a minha alma
-   | e **guia-me por caminhos rectos**,
+   | Reconforta a minha alma
+   | e **guia-me por caminhos retos**,
    | por amor do seu nome.
    |
    | **Ainda que atravesse vales tenebrosos**,
@@ -54,17 +54,17 @@ Vamos ler:
 
 * O que é o vale tenebroso?
 
-* Deus guia por "caminhos rectos", mas, apesar disso, logo na linha seguinte fala-se de "vale tenebroso". O que tal justaposição no salmo sugere?
+* Deus guia por "caminhos retos", mas, apesar disso, logo na linha seguinte fala-se de "vale tenebroso". O que tal justaposição no salmo sugere?
 
-O vale tenebroso pode ser parte do caminho do Senhor. Mais ainda, pode ser o caminho certo. Instintivamente, muitas vezes quando o experimentamos, atribuímos isso à culpa de alguém (nossa - porque rezamos pouco, de satanás - porque quer nos atacar). Claro que também pode ser assim. Mas o vale tenebroso pode ser simplesmente um vale tenebroso - um lugar menos sereno pelo qual queremos passar. O importante é que com o nosso Pastor.
+O vale tenebroso pode ser parte do caminho do Senhor. Mais ainda, pode ser o caminho certo. Instintivamente, muitas vezes quando o experimentamos, atribuímos isso à culpa de alguém (nossa - porque rezamos pouco, de Satanás - porque quer nos atacar). Claro que também pode ser assim. Mas o vale tenebroso pode ser simplesmente um vale tenebroso - um lugar menos sereno pelo qual queremos passar. O importante é que seja com o nosso Pastor.
 
 Vamos ler:
 
-    Procurai o Senhor, enquanto se pode encontrar, invocai-O, enquanto está perto.
+    Buscai o Senhor enquanto se deixa encontrar, invocai-O enquanto está perto.
 
     -- Is 55,6
 
-* Se permite, isso significa que às vezes não permite?
+* Se Ele "se deixa" encontrar, isso significa que às vezes não se deixa?
 
 * Deus quer estar "perto e longe", quer "falar e calar" - como você entende isso?
 
@@ -106,11 +106,11 @@ Abrão recebe a garantia de uma "recompensa muito grande". Normalmente, quando o
 
 * Se tal situação ocorresse entre pessoas, que alguém dá a alguém um presente caro, e o receptor em vez de agradecer reclama da falta de outro presente - como avaliaríamos isso?
 
-* Abrão "não faz cerimônia" em sua pretensão - o que isso demonstra?
+* Abrão "não faz cerimônia" em sua queixa - o que isso demonstra?
 
 Abrão sente-se tão próximo de Deus que "se permite" expressar seus sentimentos sem filtrá-los pelo que "convém" e o que não. Permite que fale através dele o que está no fundo do seu coração.
 
-.. note:: Para conhecimento: Pensaremos em algo semelhante amanhã, mas em outra versão - positiva. Ser "íntimo" de Deus não é apenas a capacidade de ficar bravo com ele, mas também o riso de Sara às Suas palavras.
+.. note:: Para conhecimento: Pensaremos em algo semelhante amanhã, mas em outra versão - positiva. Ser "íntimo" de Deus não é apenas a capacidade de ficar bravo com Ele, mas também o riso de Sara às Suas palavras.
 
 * O que é para Abrão o desejo de ter um descendente?
 
@@ -126,13 +126,13 @@ Vamos ler:
 
 * Quando ocorre este fragmento em relação à repreensão de Abrão sobre a falta de descendente? (antes)
 
-Abrão conhecia as promessas dadas por Deus. No entanto, isso não o impediu de "gritar" para Deus que ele espera por ela, e até teme que não seja cumprida.
+Abrão conhecia a promessa dada por Deus. No entanto, isso não o impediu de "gritar" para Deus que ele espera por ela, e até teme que não seja cumprida.
 
 * Há em mim a tentação de fingir diante de Deus na desolação que está tudo bem? De onde ela vem?
 
 * Você já disse alguma vez a Deus o que está no fundo do seu coração? O que há de difícil nisso?
 
-Abrão decidiu-se, dirigiu-se espontaneamente a Deus com o que ele é e o que carregava em si. Não pensou se Deus não o repreenderia "afinal faço tanto por você Abrão!". Esta é a melhor maneira possível de aproveitar o tempo de desolação. Os desejos podem ser sussurrados a Deus, podem ser gritados - não vale a pena guardá-los para si.
+Abrão venceu a resistência e dirigiu-se espontaneamente a Deus com o que ele é e o que carregava em si. Não pensou se Deus não o repreenderia "afinal faço tanto por você Abrão!". Esta é a melhor maneira possível de aproveitar o tempo de desolação. Os desejos podem ser sussurrados a Deus, podem ser gritados - não vale a pena guardá-los para si.
 
 
 Meus desejos
@@ -148,9 +148,9 @@ Vamos ler:
 
 * Você tem em si essa inquietação do coração? Como você a reconhece?
 
-O nosso desejo final é conhecer Deus face a face. Esse será o lugar onde encontraremos a paz. Como será o nosso caminho para esse lugar já é uma questão extremamente mais individual. A peregrinação de Abrão é um tempo no qual ele pôde conhecer o que para ele é realmente importante. Experimentou muito - viu uma terra distante da qual antes apenas ouvia falar, acumulou enorme riqueza, cercou-se de uma família amorosa. Algo, no entanto, permanecia nele ainda insatisfeito - o desejo de ter um filho.
+O nosso desejo final é conhecer Deus face a face. Esse será o lugar onde encontraremos a paz. Como será o nosso caminho para esse lugar já é uma questão muito mais individual. A peregrinação de Abrão é um tempo no qual ele pôde conhecer o que para ele é realmente importante. Experimentou muito - viu uma terra distante da qual antes apenas ouvia falar, acumulou enorme riqueza, cercou-se de uma família amorosa. Algo, no entanto, permanecia nele ainda insatisfeito - o desejo de ter um filho.
 
-A desolação nos move a partir - é a experiência de alguma falta que queremos satisfazer. Dá-nos coragem, faz com que queiramos mudança, e a mudança são oportunidades. Santo Agostinho vê precisamente nessa inquietação a nossa dinâmica de fé.
+A desolação nos move a partir - é a experiência de alguma falta que queremos satisfazer. Dá-nos coragem, faz com que queiramos mudança, e a mudança traz oportunidades. Santo Agostinho vê precisamente nessa inquietação a nossa dinâmica de fé.
 
 A peregrinação cria espaço para encontrar a resposta à pergunta o que é importante para mim. O homem de fé é um homem que busca.
 
@@ -188,9 +188,9 @@ Vamos ler:
 
 * Por que Jesus lhe pergunta sobre algo "óbvio"?
 
-* Alguém já alcançou os seus desejos profundos alguma vez? Quem?
+* Alguém já tocou alguma vez os seus desejos mais profundos? Quem?
 
-Seus desejos são importantes. São importantes para Deus, são importantes para a Igreja, devem ser importantes para você e seus entes queridos. Mas para que sejam importantes em todos esses espaços, você deve dar a chance de conhecê-los. Isso significa que você mesmo/a deve saber nomeá-los.
+Seus desejos são importantes. São importantes para Deus, são importantes para a Igreja, devem ser importantes para você e seus entes queridos. Mas para que sejam importantes em todos esses espaços, você precisa dar a eles a chance de serem conhecidos. Isso significa que você mesmo/a deve saber nomeá-los.
 
 .. note:: Animador, este é o lugar onde esperamos pelo seu testemunho, por exemplo, sobre o fato de que a Igreja não lhe impõe como você serve nela, mas ouve os seus desejos e permite que você discirna de acordo com eles e seus talentos.
 
@@ -211,7 +211,7 @@ Promessa - nossa reação
 
 Vamos ler:
 
-     A palavra do Senhor foi-lhe dirigida nestes termos: «Não será esse o teu herdeiro, mas alguém saído do teu sangue». Levou-o para fora e disse-lhe: «Olha para o céu e conta as estrelas, se as podes contar.» E acrescentou: «Assim será a tua descendência.» Abrão acreditou no Senhor, e o Senhor considerou-o justo. Disse-lhe ainda: «Eu sou o Senhor que te fez sair de Ur dos caldeus, para te dar esta terra em propriedade.» Abrão perguntou: «Senhor Deus, como saberei que hei-de possuí-la?»
+     A palavra do Senhor foi-lhe dirigida nestes termos: «Não será esse o teu herdeiro, mas alguém saído do teu sangue». Levou-o para fora e disse-lhe: «Olha para o céu e conta as estrelas, se as podes contar.» E acrescentou: «Assim será a tua descendência.» Abrão acreditou no Senhor, e o Senhor considerou-o justo. Disse-lhe ainda: «Eu sou o Senhor que te fez sair de Ur dos caldeus, para te dar esta terra em propriedade.» Abrão perguntou: «Senhor Deus, como saberei que hei de possuí-la?»
 
     -- Gn 15,4-8
 
@@ -219,7 +219,7 @@ Vamos ler:
 
 * Como Abrão reagiu às palavras de Deus? O que isso significa para você?
 
-Lemos que "Abrão acreditou", mas um momento depois vemos sua pergunta "como saberei que hei-de possuí-la". Abrão continua sendo ele mesmo! Acredita que terá um filho, mas quer firmemente saber o que acontece com o próximo contrato. Não tem a atitude "de alguma forma vai ser" ou "não sei do que se trata, mas vou". Trata a promessa de Deus a sério, então quer saber o quê e como.
+Lemos que "Abrão acreditou", mas um momento depois vemos sua pergunta "como saberei que hei de possuí-la". Abrão continua sendo ele mesmo! Acredita que terá um filho, mas quer saber com firmeza o que será da outra parte do acordo. Não tem a atitude "de alguma forma vai ser" ou "não sei do que se trata, mas vou". Trata a promessa de Deus a sério, então quer saber o quê e como.
 
 * Como você reconhece que está no caminho que realiza os seus desejos?
 
@@ -228,15 +228,15 @@ Lemos que "Abrão acreditou", mas um momento depois vemos sua pergunta "como sab
 Aplicação
 =========
 
-Para muitos de nós, tal atitude de fazer perguntas concretas, vitais e pragmáticas a Deus está continuamente na esfera de algum "rompimento para elas". Talvez apenas Abrão, que é um "cara de carne e osso", tivesse tal abordagem, mas outros personagens bíblicos já não tiveram tal coragem?
+Para muitos de nós, tal atitude de fazer perguntas concretas, vitais e pragmáticas a Deus ainda exige de nós um esforço para "vencer a resistência". Talvez apenas Abrão, que é um "cara de carne e osso", tivesse tal abordagem, mas outros personagens bíblicos já não tiveram tal coragem?
 
 Vamos ler:
 
-    O anjo disse-lhe: «Não temas, Maria, pois achaste graça diante de Deus. Eis que conceberás e darás à luz um filho, ao qual darás o nome de Jesus. Ele será grande e chamar-se-á Filho do Altíssimo. O Senhor Deus dar-lhe-á o trono de seu pai David, reinará eternamente sobre a casa de Jacob e o seu reinado não terá fim.» Maria disse ao anjo: «**Como será isto, se eu não conheço homem?**» O anjo respondeu-lhe: «O Espírito Santo virá sobre ti e a força do Altíssimo estenderá a sua sombra sobre ti. Por isso, aquele que vai nascer é Santo e será chamado Filho de Deus.
+    O anjo disse-lhe: «Não temas, Maria, pois achaste graça diante de Deus. Eis que conceberás e darás à luz um filho, ao qual darás o nome de Jesus. Ele será grande e chamar-se-á Filho do Altíssimo. O Senhor Deus dar-lhe-á o trono de seu pai Davi, reinará eternamente sobre a casa de Jacó e o seu reinado não terá fim.» Maria disse ao anjo: «**Como será isto, se eu não conheço homem?**» O anjo respondeu-lhe: «O Espírito Santo virá sobre ti e a força do Altíssimo estenderá a sua sombra sobre ti. Por isso, aquele que vai nascer é Santo e será chamado Filho de Deus.
 
     -- Lc 1,30-35
 
-Que estas perguntas "*Senhor Deus, como saberei que hei-de possuí-la?*" e "*Como será isto, se eu não conheço homem?*" fiquem em nosso coração após este encontro. Que nos inspirem.
+Que estas perguntas "*Senhor Deus, como saberei que hei de possuí-la?*" e "*Como será isto, se eu não conheço homem?*" fiquem em nosso coração após este encontro. Que nos inspirem.
 
 Duas aplicações:
 
@@ -244,7 +244,7 @@ Duas aplicações:
 
 * Nomeie um momento em sua vida onde faltou essa pergunta
 
-.. note:: Animador, prepare-se para dizer um testemunho sobre isso neste lugar. Talvez você tenha experiência em sua vida de momentos em que caminhou na fé "pela força da inércia". O autor deste roteiro perguntou a Deus por várias semanas se deveria aceitar ser padrinho e não ouvia resposta. Tudo mudou quando perguntou a Deus: "supondo que eu concorde - como você vai me ajudar para que isso seja para a Tua glória?".
+.. note:: Animador, prepare-se para dizer um testemunho sobre isso neste lugar. Talvez você tenha experiência em sua vida de momentos em que caminhou na fé "pela força da inércia". O autor deste roteiro perguntou a Deus por várias semanas se deveria aceitar ser padrinho e não ouvia resposta. Tudo mudou quando perguntou a Deus: "supondo que eu concorde - como Tu vais me ajudar para que isso seja para a Tua glória?".
 
 Resumo e aplicação
 ==================
@@ -255,7 +255,7 @@ Vamos ler:
 
     Redemptor Hominis
 
-Na oração da noite haverá hoje a oportunidade de tal dirigir-se a Deus. Rezemos uns pelos outros, para que não escondamos nossa inquietação, incerteza, fraqueza e pecaminosidade, mas para que digamos a Jesus diretamente sobre os nossos desejos.
+Na oração da noite haverá hoje a oportunidade de tal dirigir-se a Deus. Rezemos uns pelos outros, para que não escondamos nossa inquietação, incerteza, fraqueza e pecaminosidade, mas para que falemos a Jesus abertamente dos nossos desejos.
 
 Que a aplicação deste encontro seja escrever no caderno desejos concretos.
 

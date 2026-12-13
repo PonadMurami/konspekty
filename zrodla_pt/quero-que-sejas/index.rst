@@ -10,11 +10,11 @@ Local de criação dos roteiros:
 Grupo-alvo:
     Retiro aberto para pessoas de 13 a 32 anos
 Descrição do retiro:
-    NENHUMA.
+    O retiro segue os passos de Abraão e Sara: a partida para o desconhecido, os desejos sinceros ditos a Deus e os momentos de consolo e de silêncio no caminho da fé. Quer dar a experiência de ser para o outro e de ouvir: "quero que sejas" -- diante de Deus e nas relações com as pessoas.
 
 .. only:: html
 
-    .. rubric:: Lista de roteiros das reuniões em grupos
+    .. rubric:: Lista de roteiros dos encontros em grupo
 
 .. toctree::
    o-inicio-da-viagem.rst

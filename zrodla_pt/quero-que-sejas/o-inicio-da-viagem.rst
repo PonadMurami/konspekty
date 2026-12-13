@@ -15,7 +15,7 @@ Cuide do seu grupo, seja para eles pai, mãe e guia neste retiro. Passe tempo co
 Oração e apresentação do grupo
 ==============================
 
-O objetivo deste ponto é conhecer-se e criar uma "pequena comunidade". O retiro é muito curto para uma longa integração, por isso é preciso aproveitar cada momento. Pode-se enfatizar que no grupo pode-se sentir à vontade, que o conteúdo da partilha não sai para fora.
+O objetivo deste ponto é conhecer-se e criar uma "pequena comunidade". O retiro é muito curto para uma longa integração, por isso é preciso aproveitar cada momento. Pode-se enfatizar que no grupo todos podem se sentir à vontade e que o conteúdo da partilha não sai do grupo.
 
 * Oração ao Espírito Santo por uma vivência frutífera do retiro (forma livre – adaptada ao grupo);
 
@@ -48,7 +48,7 @@ Certamente cada um de nós já ouviu falar de Abraão. Sua história está descr
 
 **Brainstorming: o que sabemos sobre Abraão?**
 
-.. note:: Os participantes dizem o que sabem, o animador complementa. ATENÇÃO! Falamos de alguns eventos mais importantes, não de todos e absolutamente não de sua interpretação, para não dar *spoiler* de todo o retiro :)
+.. note:: Os participantes dizem o que sabem, o animador complementa; pode-se usar a história descrita no material da reunião de preparação – anexo. ATENÇÃO! Falamos de alguns eventos mais importantes, não de todos e absolutamente não de sua interpretação, para não dar *spoiler* de todo o retiro :)
 
 Abrão parte em uma viagem para o desconhecido – tinha uma vida organizada, casa, esposa, riqueza, reputação, mas tinha em si o desejo de algo mais.
 
@@ -58,7 +58,7 @@ Vamos ler um trecho pouco antes do início da nossa história:
 
     -- Gn 11,31-32
 
-Canaã é a "Terra Prometida" bíblica. O pai de Abrão também queria chegar lá, mas não conseguiu, porque ao chegar a Harã decidiu que ali estava "bom o suficiente". Ele se contentou com um meio-termo, mas em Abrão permaneceu o desejo de chegar ao destino original da viagem, sonhou com isso ainda muito tempo depois. A vocação de Deus não surge do nada, baseia-se sempre em algum desejo que já está em nós há muito tempo, mas talvez nem sempre percebamos isso.
+Canaã é a "Terra Prometida" bíblica. O pai de Abrão também queria chegar lá, mas não conseguiu, porque ao chegar a Harã decidiu que ali estava "bom o suficiente". Ele se contentou com um meio-termo, mas em Abrão permaneceu o desejo de chegar ao destino original da viagem, sonhou com isso ainda muito tempo depois. O chamado de Deus não surge do nada, baseia-se sempre em algum desejo que já está em nós há muito tempo, mas talvez nem sempre percebamos isso.
 
 Embora Abrão tenha vivido há cerca de 3800 anos, ele nos é mais próximo do que parece. Caminhamos sobre a mesma terra, temos sobre a cabeça as mesmas estrelas e no coração os mesmos sonhos, medos e esperanças.
 
@@ -67,7 +67,7 @@ A fé é uma aventura
 
 Vamos ler:
 
-    O Senhor disse a Abrão: «Deixa a tua terra, a tua família e a casa do teu pai, e vai para a terra que Eu te indicar. Farei de ti uma grande nação; abençoar-te-ei e engrandecerei o teu nome. Sê uma bênção! Abençoarei quem te abençoar, e amaldiçoarei quem te amaldiçoar. Por ti serão abençoadas todas as famílias da terra». Abrão partiu, como o Senhor lhe ordenara, e Ló foi com ele. Abrão tinha setenta e cinco anos quando saiu de Harã. Abrão levou consigo a sua mulher Sarai, o seu sobrinho Ló, todos os bens que tinham adquirido e os escravos que tinham comprado em Harã. Partiram em direção à terra de Canaã e lá chegaram. Abrão atravessou o país até ao lugar de Siquém, até ao Carvalho de Moré.
+    O Senhor disse a Abrão: «Deixa a tua terra, a tua família e a casa do teu pai, e vai para a terra que Eu te indicar. Farei de ti uma grande nação; abençoar-te-ei e engrandecerei o teu nome. Sê uma bênção! Abençoarei quem te abençoar, e amaldiçoarei quem te amaldiçoar. Por ti serão abençoadas todas as famílias da terra». Abrão partiu, como o Senhor lhe ordenara, e Ló foi com ele. Abrão tinha setenta e cinco anos quando saiu de Harã. Abrão levou consigo a sua mulher Sarai, o seu sobrinho Ló, todos os bens que tinham adquirido e os escravos que tinham comprado em Harã. Partiram em direção à terra de Canaã e lá chegaram. Abrão atravessou o país até o lugar de Siquém, até o Carvalho de Moré.
 
     -- Gn 12,1-6a
 
@@ -79,24 +79,24 @@ Vamos perguntar:
 
 * O que poderia ganhar, o que perder?
 
-Imaginemos Abrão antes do início da nossa história. Tem 75 anos, uma vida organizada, esposa, mora entre a família, é rico. Por outro lado, nunca lhe foi dado ver Canaã, a terra prometida, aonde o seu pai queria chegar. Também não tem descendente, com o qual sempre sonhou, sua vida é incompleta.
+Imaginemos Abrão antes do início da nossa história. Tem 75 anos, uma vida organizada, esposa, mora entre a família, é rico. Por outro lado, nunca lhe foi dado ver Canaã, a terra prometida, aonde o seu pai queria chegar. Também não tem o descendente com que sempre sonhou; sua vida é incompleta.
 
 Ao contrário do que parece, Deus não exige o impossível. Abrão estava acostumado a viajar, seu povo estava frequentemente a caminho, ele mesmo já havia viajado de Ur dos caldeus para Harã com seu pai. Além disso, Deus não manda deixar sua família, nem seus bens, apenas permite que leve tudo consigo. Não quer tirar nada dele, não manda renunciar a quem ele é, as mudanças são graduais, o importante é o momento de partir.
 
-Deus baseia-se em nossos sonhos. Abrão sonhava com um filho e com a terra prometida. Como sabemos, ambas as coisas se realizariam em sua vida, mas não imediatamente. Deus sai com uma proposta e espera pelo nosso movimento. Nós devemos decidir se queremos responder a Ele e partir para o caminho para o qual nos convida.
+Deus baseia-se em nossos sonhos. Abrão sonhava com um filho e com a terra prometida. Como sabemos, ambas as coisas se realizariam em sua vida, mas não imediatamente. Deus vem com uma proposta e espera o nosso movimento. Nós devemos decidir se queremos responder a Ele e partir para o caminho para o qual nos convida.
 
 Para viver uma aventura, é preciso primeiro se mexer, correr o risco, tomar a decisão de sair de casa, da "zona de conforto".
 
 A fé é uma decisão
 ==================
 
-Tomamos muitas decisões na vida com diferentes consequências. De algumas ficamos mais satisfeitos, de outras menos, mas elas nos movem para frente em nossa jornada.
+Tomamos muitas decisões na vida com diferentes consequências. Com algumas ficamos mais satisfeitos, com outras menos, mas elas nos movem para frente em nossa jornada.
 
 * Que decisões tive que tomar recentemente? O que mudou como resultado delas? Foi uma escolha fácil ou difícil?
 
 * Que decisões tenho para tomar num futuro próximo? O que está ligado a elas? Que esperanças e medos tenho relacionados a elas?
 
-Abraão tomou a decisão de partir para Canaã, mas descobriu que em sua terra prometida sonhada reina a fome, que não é tão bonito lá, e foi forçado a continuar a jornada:
+Abraão tomou a decisão de partir para Canaã, mas descobriu que na terra prometida dos seus sonhos reinava a fome, que lá não era nada tão bonito, e foi forçado a continuar a jornada:
 
     Abrão ia acampando de lugar em lugar, em direção ao Negueb. Houve fome naquela terra. Abrão desceu ao Egito para aí ficar algum tempo, pois a fome assolava a terra.
 
