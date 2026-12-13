@@ -1,103 +1,103 @@
-Rencontre 3. - À toi, Adam, j'ordonne: Éveille-toi, toi qui dors!
-******************************************************************
+Rencontre 3. - À toi, Adam, j'ordonne : Éveille-toi, toi qui dors !
+*******************************************************************
 
 .. tags:: contenu|croix|Croix, contenu|conversion|Conversion, contenu|temps|Temps, methode|travail-sur-texte|Travail sur texte, methode|questions-de-partage|Questions de partage, type|de-priere|De prière
 
 Objectif
 ========
 
-La rencontre est une soupape de sécurité. L'après-midi d'aujourd'hui abonde en "calibre lourd" – Chemin de Croix, examen de conscience, témoignage, confession, prière. L'être humain malgré les efforts sincères de bien vivre ce temps a sa capacité de concentration. Cette rencontre n'a pas à introduire de contenus nouveaux. **Son objectif est de partager ce que nous avons vécu**. C'est aussi le moment pour **se préparer au sacrement de pénitence**. C'est le moment où nous luttons pour nous approcher de lui le plus profondément que nous pouvons.
+La rencontre est une soupape de sécurité. L'après-midi d'aujourd'hui est riche en "gros calibre" – chemin de croix, examen de conscience, témoignage, confession, prière. Malgré ses efforts sincères pour bien vivre ce temps, l'être humain a une capacité de concentration limitée. Cette rencontre ne doit pas apporter de contenus nouveaux. **Son objectif est de partager ce que nous avons vécu**. C'est aussi le moment de **se préparer au sacrement de pénitence**. C'est le moment où nous nous battons pour nous en approcher aussi profondément que nous le pouvons.
 
 Prière
 ======
 
-Je propose plutôt bref. On peut diriger les pensées vers la lumière, pour qu'à la rencontre nous parlions de ce que nous avons vraiment vécu, et non de ce que nous voudrions vivre.
+Je propose de faire plutôt court. On peut orienter les pensées vers la lumière, pour qu'à la rencontre nous parlions de ce que nous avons vraiment vécu, et non de ce que nous voudrions vivre.
 
 Introduction
 ============
 
-Devant nous est la possibilité de confession. Bien sûr il ne faut pas y aller.... mais on peut. Nous nous sommes déjà demandés aujourd'hui si et comment nous allons. Maintenant la retraite met devant nous la possibilité concrète d'"aller à confession". Voulons-nous aller quelque part ou sommes-nous bien ici?
+La possibilité de se confesser est devant nous. Bien sûr, on n'est pas obligé d'y aller.... mais on peut. Nous nous sommes déjà demandé aujourd'hui si nous avançons, et comment. Maintenant, la retraite nous offre une possibilité concrète : "aller se confesser". Voulons-nous vraiment aller quelque part, ou sommes-nous bien ici ?
 
 Chemin de Croix
 ===============
 
 .. note:: nous nous concentrons sur le **Chemin** de Croix
 
-* As-tu accompagné Jésus dans le chemin de croix... qu'est-ce qui a attiré ton attention?
+* Tu as accompagné Jésus sur le chemin de croix... qu'est-ce qui a attiré ton attention ?
 
-* Comment décrirais-tu ce voyage commun? Pas comment était Jésus... comment était le **chemin**?
+* Comment décrirais-tu ce chemin parcouru ensemble ? Pas comment était Jésus... comment était le **chemin** ?
 
-Le chemin par exemple était long, clairement déterminé, ayant un objectif concret. Il fut choisi par Jésus malgré qu'Il n'ait pas planifié chaque détail. Il n'était pas libre d'erreurs, mais elles n'ont jamais mené à la renonciation. Il était brutal, mais pas solitaire. Il conduisait à la montagne donc par nature on ne pouvait pas compter qu'il ne coûterait pas d'effort.
+Le chemin était par exemple long, clairement tracé, avec un but concret. Jésus l'a choisi, même s'il n'en a pas planifié chaque détail. Il n'était pas exempt de chutes, mais elles n'ont jamais conduit à l'abandon. Il était brutal, mais pas solitaire. Il menait sur une montagne, donc par nature on ne pouvait pas espérer qu'il ne coûterait aucun effort.
 
-Cependant, nous serons tous d'accord qu'il était si rempli de désagrément et de douleur, que si seulement nous pensions que nous-mêmes devrions l'entreprendre nous le considérerions comme une folie.
+Nous serons pourtant tous d'accord : il était si rempli de souffrance et de douleur que, si nous devions seulement penser à l'entreprendre nous-mêmes, nous trouverions cela fou.
 
-Pourquoi dois-je aller?
-========================
+Pourquoi dois-je y aller ?
+==========================
 
-   | Ce n'est rien! Ce n'est rien! Ce n'est rien!
+   | Ce n'est rien ! Ce n'est rien ! Ce n'est rien !
    | Tant qu'il y a des forces,
-   | Cependant aller! Après tout aller!
-   | J'irai!
+   | Cependant aller ! Après tout aller !
+   | J'irai !
 
    -- Edward Stachura
 
-Si entreprendre un tel chemin est une folie.... Pourquoi l'a-t-Il entrepris? La réponse évidente surgit "parce qu'il aimait". Eh bien oui... L'amour suffit pour être d'accord avec n'importe quel chemin. Il nous vient facilement une telle justification quand nous parlons de Jésus, et de nous?
+Si entreprendre un tel chemin est une folie.... pourquoi l'a-t-Il entrepris ? La réponse évidente s'impose : "parce qu'il aimait". Eh oui... L'amour suffit pour accepter n'importe quel chemin. Cette justification nous vient facilement quand nous parlons de Jésus, mais quand il s'agit de nous ?
 
-* Quand je regarde mon chemin est-ce que le plus important pour moi est ce qui était Bon ou ce qui était mauvais?
+* Quand je regarde mon chemin, qu'est-ce qui compte le plus pour moi : ce qui était Bon, ou ce qui était mauvais ?
 
-* Est-ce que je me réjouis plus de ce qui est bon ou est-ce que je me lamente sur ce qui n'est pas sorti?
+* Est-ce que je me réjouis davantage de ce qui est bon, ou est-ce que je me lamente sur ce qui a raté ?
 
-Nous avons tendance à faire les comptes du mal et à passer complètement outre le bien. Nous l'ignorons comme s'il était si naturel qu'il soit même transparent. Nous assumons que si quelque part il n'y a pas "d'action mauvaise" alors il doit y avoir le bien. Eh bien oui "quand nous allons en avant nous n'allons pas en arrière" est vrai. La phrase "quand nous allons en arrière nous n'allons pas en avant" est aussi vraie.
+Nous avons tendance à faire les comptes du mal et à passer complètement sous silence le bien. Nous l'ignorons, comme s'il était si naturel qu'il en devient transparent. Nous partons du principe que s'il n'y a pas de "mauvaise action", il y a forcément du bien. Bien sûr, "quand nous avançons, nous ne reculons pas" est vrai. La phrase "quand nous reculons, nous n'avançons pas" est vraie aussi.
 
-Où est le problème?... on peut ni aller en avant ni en arrière. L'état de stagnation, manque de mouvement, nous échappe dans cette notre pensée sur le chemin. Et souvent il remplit une énorme partie de notre temps.
+Où est le problème ?... on peut n'aller ni en avant, ni en arrière. L'état de stagnation, d'immobilité, échappe à notre façon de penser le chemin. Et souvent, il occupe une part énorme de notre temps.
 
-* Qu'est-ce que l'"état d'immobilité" pour moi?
+* Qu'est-ce que l'"état d'immobilité" pour moi ?
 
-* Si nous sommes en immobilité alors notre direction est complètement indéterminée (physique). Qu'est-ce que cela signifie pour moi? Est-ce aussi ainsi dans la vie spirituelle?
+* Si nous sommes immobiles, notre direction est complètement indéterminée (physique). Qu'est-ce que cela signifie pour moi ? En est-il de même dans la vie spirituelle ?
 
-Cela s'applique aussi à notre examen de conscience. Est-ce que nous nous demandons aussi "sur ce temps au milieu", qu'à première vue ni comme "bonne action" ni comme "péché" nous ne savons reconnaître?
+Cela vaut aussi pour notre examen de conscience. Est-ce que nous nous interrogeons aussi sur "ce temps entre les deux", que nous ne savons reconnaître à première vue ni comme "bonne action", ni comme "péché" ?
 
-* Est-ce que je traite mon temps libre comme un bien potentiel que je peux gaspiller sur quelque chose d'inutile?
+* Est-ce que je considère mon temps libre comme un bien potentiel, que je peux gaspiller dans quelque chose d'inutile ?
 
-* Quel pourcentage de ma vie est le temps "impossible à évaluer" c'est-à-dire généralement ignoré pendant la confession?
+* Quel pourcentage de ma vie est fait de ce temps "impossible à évaluer", c'est-à-dire en général ignoré pendant la confession ?
 
-Nous sommes debout, nous attendons, nous dormons...
-====================================================
+Nous faisons du surplace, nous attendons, nous dormons...
+=========================================================
 
-Nous avons besoin que quelqu'un vienne à nous et nous sorte de notre "temps quelconque" aux tâches qui sont devant nous. À quelqu'un qui détermine notre objectif et identité. De l'état de stagnation on ne peut jamais sortir seul. La vie ne peut pas être dormie.... et facilement il nous vient de le faire.
+Nous avons besoin que quelqu'un vienne nous chercher et nous tire de notre "temps n'importe comment" vers les tâches qui nous attendent. De quelqu'un qui définisse notre but et notre identité. On ne peut jamais sortir seul de cet état d'engourdissement. On ne peut pas passer sa vie à dormir.... et pourtant, cela nous vient facilement.
 
-C'est le Carême, temps de préparation. Dans quelques jours l'Église depuis la Liturgie des Heures nous lira de telles paroles de grande espérance et appel. Une fois de plus et comme chaque année.... car continuellement elles nous sont nécessaires.
+C'est le Carême, temps de préparation. Dans une quinzaine de jours, l'Église nous lira dans la Liturgie des Heures ces paroles de grande espérance et d'appel. Une fois de plus, comme chaque année.... car nous en avons sans cesse besoin.
 
-   Vint alors le Seigneur à eux, portant dans la main l'arme victorieuse de la croix. En le voyant le premier père Adam, plein d'étonnement, se frappa la poitrine et cria à tous: "Mon Seigneur est avec nous tous!" Et répondit le Christ à Adam: "Et avec ton esprit!" Et le prenant par la main, il le releva en disant: "Éveille-toi, ô toi qui dors, et lève-toi d'entre les morts, et le Christ t'illuminera. Voici Moi, ton Dieu, qui pour toi suis devenu ton fils. Voici maintenant je te dis à toi et à tous, qui seront tes fils, et par mon autorité j'ordonne à tous, qui sont dans les chaînes: Sortez! Et à ceux qui sont dans les ténèbres, je dis: Que la lumière vous illumine! Et à ceux qui se sont endormis, j'ordonne: Levez-vous! À toi, Adam, j'ordonne: Éveille-toi, toi qui dors! Car je ne t'ai pas créé pour que tu restes lié dans l'Abîme. Lève-toi d'entre les morts, car Moi je suis la vie des morts. Lève-toi toi, qui es l'œuvre de mes mains. Lève-toi toi, qui es mon image faite à ma ressemblance. Lève-toi, sortons d'ici! Car tu es en Moi, et Moi en toi, comme une seule et indivisible personne.
+   Le Seigneur entra chez eux, portant l'arme victorieuse de la croix. Lorsqu'il le vit, Adam, le premier homme, se frappant la poitrine dans sa stupeur, s'écria vers tous les autres : "Mon Seigneur avec nous tous !" Et le Christ répondit à Adam : "Et avec ton esprit." Il le prend par la main et le relève en disant : "Éveille-toi, ô toi qui dors, relève-toi d'entre les morts, et le Christ t'illuminera. C'est moi ton Dieu, qui pour toi suis devenu ton fils ; c'est moi qui, pour toi et pour tes descendants, te parle maintenant et qui, par ma puissance, ordonne à ceux qui sont dans les chaînes : Sortez. À ceux qui sont dans les ténèbres : Soyez illuminés. À ceux qui sont endormis : Relevez-vous. Je te l'ordonne : Éveille-toi, ô toi qui dors, je ne t'ai pas créé pour que tu demeures captif du séjour des morts. Relève-toi d'entre les morts : moi, je suis la vie des morts. Lève-toi, œuvre de mes mains ; lève-toi, mon semblable qui as été créé à mon image. Éveille-toi, sortons d'ici. Car tu es en moi, et moi en toi, nous sommes une seule personne indivisible.
 
-   -- Liturgie des Heures -- Heure de Lectures du Samedi Saint
+   -- Liturgie des Heures -- Office des lectures du Samedi saint
 
-Lisons calmement le texte avec la méthode Västerås. Je propose la version simplifiée à deux marquages – ce qui est particulièrement important et ce qui me pose des questions.
+Lisons calmement le texte selon la méthode de Västerås. Je propose une version simplifiée avec deux signes – ce qui est particulièrement important et ce qui me pose question.
 
-.. note:: Chaque participant doit posséder sa propre copie du texte
+.. note:: Chaque participant doit avoir sa propre copie du texte
 
-* Qu'est-ce que j'ai marqué comme particulier pour moi dans ce texte et pourquoi?
+* Qu'est-ce que j'ai marqué dans ce texte comme particulièrement important pour moi, et pourquoi ?
 
-* Quel fragment me pose quelque question? Laquelle?
+* Quel passage me pose question ? Laquelle ?
 
-* Me suis-je préparé pour qu'après ce Carême de plus dans ma vie je puisse mieux répondre à l'appel du Ressuscité?
+* Me suis-je préparé, pour qu'après ce nouveau Carême de ma vie, je sache mieux répondre à l'appel du Ressuscité ?
 
-* "Car je ne t'ai pas créé pour que tu restes lié dans l'Abîme" – pour quoi suis-je ici sur la terre? Le sais-je?
+* "Je ne t'ai pas créé pour que tu demeures captif du séjour des morts" – pourquoi suis-je ici sur la terre ? Le sais-je ?
 
-* Suis-je endormi? Est-ce que je veux prendre le défi et sortir du sommeil? Recommencer?
+* Suis-je endormi ? Est-ce que je veux relever le défi et sortir du sommeil ? Recommencer ?
 
-* **Est-ce que je vois la place de cela dans le temps du sacrement de pénitence et réconciliation?**
+* **Est-ce que je vois la place de tout cela dans le sacrement de pénitence et de réconciliation ?**
 
-* Ai-je autour de moi quelqu'un qui ne se détourne pas, malgré mes échecs?
+* Ai-je autour de moi quelqu'un qui ne se détourne pas, malgré mes échecs ?
 
 Résumé et application
 ======================
 
-Prière commune pour l'intention des confesseurs, qui serviront dans la retraite. Prière pour l'intention de tous, qui s'approcheront du sacrement de pénitence et réconciliation.
+Prière commune aux intentions des confesseurs qui serviront pendant la retraite. Prière pour tous ceux qui s'approcheront du sacrement de pénitence et de réconciliation.
 
-Demain matin pendant les premières 45 secondes après le réveil je ne me lèverai pas du lit, seulement je me poserai la question: Pour quoi veux-je me lever du lit? Comment veux-je utiliser ce jour?
+Demain matin, pendant les 45 premières secondes après mon réveil, je ne sauterai pas du lit, mais je me poserai la question : pourquoi est-ce que je veux me lever ? Comment est-ce que je veux utiliser cette journée ?
 
-On peut terminer en lisant:
+On peut terminer en lisant :
 
    | C'est
    | mon temps. À ma mesure et échelle.
