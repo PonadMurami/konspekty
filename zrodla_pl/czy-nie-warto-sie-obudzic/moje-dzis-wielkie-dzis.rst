@@ -123,7 +123,7 @@ Odczytajmy fragment:
 
 * Czy jestem pogodzony z~przeszłością?
 
-* Czy myśl o~mojej przyszłości budzi w~mnie lęk?
+* Czy myśl o~mojej przyszłości budzi we mnie lęk?
 
 * Co przeszkadza mi w~patrzeniu "teraz"?
 
