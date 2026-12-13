@@ -11,7 +11,7 @@ El cuarto encuentro es uno de los últimos puntos del retiro, por lo tanto, cons
 Introducción
 ============
 
-Detrás de nosotros está la noche del Séder, el punto culminante del retiro. ¡Queríamos experimentar a través de la cena del Séder la profunda conexión entre la Eucaristía y el Séder! Sin embargo, ¡esa no fue la única "conexión" que queríamos vivir! Todo nuestro retiro orbita alrededor de tres espacios.
+Hemos dejado atrás la noche del Séder, el punto culminante del retiro. Queríamos experimentar a través de la cena del Séder la profunda conexión entre la Eucaristía y el Séder. Sin embargo, ¡esa no fue la única "conexión" que queríamos vivir! Todo nuestro retiro orbita alrededor de tres espacios.
 
 .. note:: El animador saca sobre la mesa tarjetas con las palabras escritas: Antiguo Testamento, Nuevo Testamento, Séder, Eucaristía, Profetas y Apóstoles.
 
@@ -37,7 +37,7 @@ Detrás de nosotros está la noche del Séder, el punto culminante del retiro. �
 
 Entramos en este retiro despertando en nosotros la atención y la curiosidad. Intentemos entonces en este encuentro "recoger" lo que yace ante nosotros. El primer espacio que queremos considerar es Séder-Eucaristía.
 
-- ¿Qué fue vivo para mí en el propio Séder?
+- ¿Qué estuvo vivo para mí en el Séder mismo?
 - ¿Qué valor fluye para mí de la conexión Séder-Eucaristía?
 
 No peor que...
@@ -47,16 +47,16 @@ El segundo espacio que queremos considerar son Profetas-Apóstoles.
 
 - [Pregunta para todos] ¿Dónde fue notable este espacio en el retiro?
 
-Es la Hagadá: ¡nos contábamos mutuamente las grandes obras de nuestro Dios! Eso es precisamente ser un Apóstol. Nos paramos todos juntos junto a Isaías, Jeremías, Ezequiel, Daniel, Oseas, Joel, Amós, Abdías, Jonás, Miqueas, Nahum, Habacuc, Sofonías, Hageo, Zacarías y Malaquías... junto a Simón Pedro, Andrés, Santiago, Juan, Felipe, Bartolomé, Tomás, Mateo, Simón el Zelote, Santiago hijo de Alfeo y Judas... ¡para decir que Dios es bueno!
+Es la Hagadá: ¡nos contábamos mutuamente las grandes obras de nuestro Dios! Eso es precisamente ser un Apóstol. Nos pusimos todos juntos al lado de Isaías, Jeremías, Ezequiel, Daniel, Oseas, Joel, Amós, Abdías, Jonás, Miqueas, Nahum, Habacuc, Sofonías, Hageo, Zacarías y Malaquías... junto a Simón Pedro, Andrés, Santiago, Juan, Felipe, Bartolomé, Tomás, Mateo, Simón el Zelote, Santiago hijo de Alfeo y Judas... ¡para decir que Dios es bueno!
 
 - ¿Cómo me sentí en el papel de contar la Historia de la Salvación?
-- ¿En qué se diferencia para mí la situación de que contábamos con nuestras propias palabras de leer de la Sagrada Escritura?
+- ¿Qué diferencia hay para mí entre contar con nuestras propias palabras y leer de la Sagrada Escritura?
 
 Abrid el cuaderno en la introducción. Allí se encuentra la declaración de la diaconía Ponad Murami de que creamos estos retiros con la profunda esperanza de que el Buen Dios nos permita aquí conectar la escucha atenta a los profetas y apóstoles, y que solo a través del acto de conectar podemos acercarnos a Dios-Comunidad.
 
-En la última línea del primer párrafo falta un punto, ¿verdad? Es nuestro procedimiento deliberado. Si quieres, escribe allí después de la coma ahora tu nombre y/o termina con un punto.
+En la última línea del primer párrafo falta un punto, ¿verdad? Lo hemos hecho a propósito. Si quieres, escribe ahora allí, después de la coma, tu nombre y/o pon el punto final.
 
-.. note:: Se puede hacer referencia a las invitaciones al retiro. Colocábamos citas, preguntando si lo dijo alguien de la diaconía o alguien "sabio y famoso" (como Benedicto XVI o Santa Teresa de la Cruz). Fue una experiencia difícil para muchos de nosotros "permitirnos" incluso la posibilidad de pensar que alguien puede confundir nuestras palabras con "alguien tan grande".
+.. note:: Se puede hacer referencia a las invitaciones al retiro. Colocábamos citas, preguntando si lo dijo alguien de la diaconía o alguien "sabio y famoso" (como Benedicto XVI o santa Teresa Benedicta de la Cruz). Fue una experiencia difícil para muchos de nosotros "permitirnos" incluso la posibilidad de pensar que alguien puede confundir nuestras palabras con las de "alguien tan grande".
 
 - [para los que escribieron] ¿Cómo te sientes inscribiéndote en tal grupo?
 - [para los que no escribieron] ¿Qué tendría que pasar para que pudieras inscribirte allí?
@@ -64,24 +64,24 @@ En la última línea del primer párrafo falta un punto, ¿verdad? Es nuestro pr
 Pegamento
 =========
 
-El tercer espacio es el Antiguo Testamento y el Nuevo Testamento. Meditamos hoy la imagen del anciano y el joven. La relación Viejo-Nuevo es muy importante para nosotros. Hay en ella una tentación de reconocer reflexivamente que "¡lo nuevo es mejor! ¿Para qué ocuparse de lo que es viejo?".
+El tercer espacio es el Antiguo Testamento y el Nuevo Testamento. Meditamos hoy la imagen del anciano y el joven. La relación Viejo-Nuevo es muy importante para nosotros. Existe en ella la tentación de pensar automáticamente que "¡lo nuevo es mejor! ¿Para qué ocuparse de lo que es viejo?".
 
 Leamos:
 
-    Porque en parte conocemos, y en parte profetizamos; mas cuando venga lo perfecto, entonces lo que es en parte se acabará. Cuando yo era niño, hablaba como niño, pensaba como niño, juzgaba como niño; mas cuando ya fui hombre, dejé lo que era de niño. Ahora vemos por espejo, oscuramente; mas entonces veremos cara a cara. Ahora conozco en parte; pero entonces conoceré como fui conocido. Y ahora permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor.
+    Porque conocemos imperfectamente e imperfectamente profetizamos; mas, cuando venga lo perfecto, lo imperfecto se desvanecerá. Cuando yo era niño, hablaba como un niño, sentía como un niño, razonaba como un niño. Cuando me hice un hombre, acabé con las cosas de niño. Ahora vemos como en un espejo, en enigma. Entonces veremos cara a cara. Mi conocer es ahora limitado. Entonces conoceré como he sido conocido por Dios. En una palabra, quedan estas tres: la fe, la esperanza y el amor. La más grande es el amor.
 
     -- 1 Cor 13,9-13
 
 - [A todos] ¿Sugiere San Pablo que estando en el NT todo está ya descubierto?
 - ¿Qué me dice esto?
 
-El Antiguo Testamento no trata sobre algo completamente diferente del Nuevo Testamento. ¡De manera similar, la vida en la tierra como pueblo peregrino no consiste en algo drásticamente diferente que estar en el cielo! Hay diferencias importantes de las que vale la pena darse cuenta: ¿no es cierto, sin embargo, que hay muchas más similitudes que se nos "escapan"? Vemos y miramos lo mismo, solo que el grado en que somos capaces de hacerlo es diferente (vemos oscuramente).
+El Antiguo Testamento no trata sobre algo completamente diferente del Nuevo Testamento. ¡De manera similar, la vida en la tierra como pueblo peregrino no consiste en algo drásticamente diferente que estar en el cielo! Hay diferencias importantes de las que vale la pena darse cuenta: ¿no es cierto, sin embargo, que hay muchas más similitudes que se nos "escapan"? Vemos y miramos lo mismo, solo que el grado en que somos capaces de hacerlo es diferente (vemos como en un espejo, en enigma).
 
 - ¿Qué significado tiene para mí la continuidad en la fe?
 
 Leamos:
 
-    Vino a Nazaret, donde se había criado; y en el día de reposo entró en la sinagoga, conforme a su costumbre, y se levantó a leer. Y se le dio el libro del profeta Isaías; y habiendo abierto el libro, halló el lugar donde estaba escrito: El Espíritu del Señor está sobre mí, Por cuanto me ha ungido para dar buenas nuevas a los pobres; Me ha enviado a sanar a los quebrantados de corazón; A pregonar libertad a los cautivos, Y vista a los ciegos; A poner en libertad a los oprimidos; A predicar el año agradable del Señor. Y enrollando el libro, lo dio al ministro, y se sentó; y los ojos de todos en la sinagoga estaban fijos en él. Y comenzó a decirles: Hoy se ha cumplido esta Escritura delante de vosotros.
+    Fue a Nazaret, donde se había criado, entró en la sinagoga, como era su costumbre los sábados, y se puso en pie para hacer la lectura. Le entregaron el rollo del profeta Isaías y, desenrollándolo, encontró el pasaje donde estaba escrito: «El Espíritu del Señor está sobre mí, porque él me ha ungido. Me ha enviado a evangelizar a los pobres, a proclamar a los cautivos la libertad, y a los ciegos, la vista; a poner en libertad a los oprimidos; a proclamar el año de gracia del Señor». Y, enrollando el rollo y devolviéndolo al que lo ayudaba, se sentó. Toda la sinagoga tenía los ojos clavados en él. Y él comenzó a decirles: «Hoy se ha cumplido esta Escritura que acabáis de oír».
 
     -- Lc 4,16-21
 
@@ -89,11 +89,11 @@ Leamos:
 
 .. note:: El animador saca un clip grande y toma 6 tarjetas de la mesa juntándolas en pares de tal manera que se forme un "folleto" que consta de 6 tarjetas. Juntamos dos tarjetas "con las inscripciones hacia sí" - "Antiguo Testamento" y "Nuevo Testamento", luego "Séder" y "Eucaristía" y al final "Profetas" "Apóstoles". Colocamos tales tres pares uno tras otro y con el clip grande ["Jesús"] los conectamos a lo largo del borde más largo.
 
-- ¿Qué en mi fe "se separa" y me gustaría que fuera conectado por Jesús?
+- ¿Qué hay en mi fe que "se separa" y me gustaría que Jesús lo uniera?
 
 Leamos:
 
-    Cristo es la luz de los pueblos. Por ello, este sacrosanto Sínodo, reunido en el Espíritu Santo, desea ardientemente iluminar a todos los hombres, anunciando el Evangelio a toda criatura con la claridad de Cristo, que resplandece sobre la faz de la Iglesia. Y porque la Iglesia es en Cristo como un sacramento, o sea signo e instrumento de la unión íntima con Dios y de la unidad de todo el género humano, ella se propone presentar a sus fieles y a todo el mundo con mayor precisión su naturaleza y su misión universal, abundando en la doctrina de los concilios precedentes. Las condiciones de nuestra época hacen más urgente este deber de la Iglesia, a saber, el que todos los hombres, que hoy están más íntimamente unidos por múltiples vínculos sociales, técnicos y culturales, consigan también la plena unidad en Cristo.
+    Cristo es la luz de los pueblos. Por ello este sacrosanto Sínodo, reunido en el Espíritu Santo, desea vehementemente iluminar a todos los hombres con su claridad, que resplandece sobre la faz de la Iglesia, anunciando el Evangelio a toda criatura. Y porque la Iglesia es en Cristo como un sacramento, o sea signo e instrumento de la unión íntima con Dios y de la unidad de todo el género humano, ella se propone presentar a sus fieles y a todo el mundo con mayor precisión su naturaleza y su misión universal, abundando en la doctrina de los concilios precedentes. Las condiciones de estos tiempos añaden a este deber de la Iglesia una mayor urgencia, para que todos los hombres, unidos hoy más íntimamente con toda clase de relaciones sociales, técnicas y culturales, consigan también la plena unidad en Cristo.
 
     -- Lumen Gentium 1
 
@@ -111,7 +111,7 @@ Leamos:
 Sumergirse en la muerte
 =======================
 
-¡Conectar es difícil! Es difícil deshacerse del juicio, de la tentación de elegir y promover. Es difícil para mí verme a mí mismo tanto en el joven como en el sabio **a la vez**. Quizás todo el tiempo sentimos en algún lugar el imperativo de "tomar partido". ¿Qué dice Jesús a esto?
+¡Conectar es difícil! Es difícil dejar de juzgar, librarse de la tentación de elegir y promover. Es difícil para mí verme a mí mismo tanto en el joven como en el sabio **a la vez**. Quizás todo el tiempo sentimos en algún lugar el imperativo de "tomar partido". ¿Qué dice Jesús a esto?
 
 Miremos el icono:
 
@@ -125,7 +125,7 @@ Cristo durante el bautismo en el Jordán conecta la historia del diluvio [el agu
 
 - ¿Qué significa para mí sumergirme en la muerte de Jesús?
 
-Necesitamos esta inmersión. Solo ella puede darnos la oportunidad de "ver el mundo de otra manera". Alejará la tentación de "organizar el mundo desde el principio" y puede despertar el deseo de comprender por qué es así y no de otra manera. ¡Debemos morir y resucitar a la vida con Cristo! "Despiértate, tú que duermes, y levántate de los muertos, y te alumbrará Cristo" (Ef 5, 14). En esta pobreza espiritual parece que está la capacidad de conectar.
+Necesitamos esta inmersión. Solo ella puede darnos la oportunidad de "ver el mundo de otra manera". Alejará la tentación de "organizar el mundo desde cero" y puede despertar el deseo de comprender por qué es así y no de otra manera. ¡Debemos morir y resucitar a la vida con Cristo! "Despierta, tú que duermes, levántate de entre los muertos, y Cristo te iluminará" (Ef 5,14). En esta pobreza espiritual parece que está la capacidad de conectar.
 
 Triduo
 ======
@@ -136,12 +136,12 @@ Recientemente murió un hombre que escribió más de 60 libros, 3 encíclicas y 
 
     -- Benedicto XVI
 
-Esta capacidad de simplificar, de extraer la esencia es indispensable para nosotros. No nos importa que te vayas de este retiro con 20 páginas de notas. Nos importa que te lleves una frase, pero una que hayas escuchado de Dios.
+Esta capacidad de simplificar, de extraer la esencia es indispensable para nosotros. No buscamos que te vayas de este retiro con 20 páginas de notas. Buscamos que te lleves una frase, pero una que hayas escuchado de Dios.
 
-Ante nosotros está el Triduo Pascual. Un tiempo donde habrá inimaginablemente más contenido que durante nuestro encuentro.
+Ante nosotros está el Triduo Pascual. Un tiempo en el que habrá muchísimo más contenido que durante nuestro encuentro.
 
 - ¿Es el Triduo todavía una fuente de preguntas para nosotros?
 - ¿A qué pregunta mía es respuesta el Triduo?
-- ¿Cómo a través de mi vivencia del Triduo puedo amar más fuertemente a la persona a mi lado?
+- ¿Cómo a través de mi vivencia del Triduo puedo amar más a la persona que tengo al lado?
 
-Que la aplicación de este encuentro sea una frase anotada hoy en el cuaderno. El autor puede ser Isaías, Jeremías, Jesús - por supuesto... también puedes ser Tú. No firmes de quién es la frase. ¡Eso no tiene tanta importancia!
+Que la aplicación de este encuentro sea una frase anotada hoy en el cuaderno. El autor puede ser Isaías, Jeremías, Jesús - por supuesto... también puedes ser tú. No firmes de quién es la frase. ¡Eso no tiene tanta importancia!
