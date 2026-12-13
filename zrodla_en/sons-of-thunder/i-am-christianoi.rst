@@ -116,7 +116,7 @@ Let's do an exercise (everyone on their own). Let's write down on a sheet of pap
 2. There is no divorce in the Church
 3. God is omniscient
 4. There are feasts, memorials and solemnities
-5. Great solemnities are followed by an octave
+5. Christmas and Easter are followed by an octave
 6. In Lent we do not sing the Alleluia
 7. ...
 

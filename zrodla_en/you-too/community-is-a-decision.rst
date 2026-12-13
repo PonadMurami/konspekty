@@ -16,7 +16,7 @@ For the animator
 Prayer
 ======
 
-We've just had the conference (Binia - best regards :P) about the courage to make decisions and about responsibility, about not wasting time. It's worth building on that and praying that we'll be able to take good things from these three days, regardless of whether or not we've decided to get more involved in some community.
+We've just had the conference about the courage to make decisions and about responsibility, about not wasting time. It's worth building on that and praying that we'll be able to take good things from these three days, regardless of whether or not we've decided to get more involved in some community.
 
 Introduction to the meeting
 ===========================
@@ -114,7 +114,7 @@ Community doesn't fall from the sky. Community is built, and that takes our cour
 Decision to act
 ===============
 
-Let's read the prayer of St. Francis:
+Let's read the prayer attributed to St. Francis:
 
    | O Lord, make us instruments of your peace,
    |
@@ -138,11 +138,11 @@ Let's read the prayer of St. Francis:
 
 * Is the third wish in the third part of this prayer close to us? Why?
 
-* What does it tell us that St. Francis prayed for this?
+* What does it tell us that someone prayed for this?
 
 * Do we ourselves tend to seek, or are we able to act?
 
-St. Francis was born in 1181/1182. We still know more than we manage to put into practice. You can look at this in at least two ways. The first way is frustration - nothing has changed in over 800 years! The second way is hope - there's still so much to do, so many things are still waiting for people who will take them on.
+We still know more than we manage to put into practice. You can look at this in at least two ways. The first way is frustration - nothing has changed! The second way is hope - there's still so much to do, so many things are still waiting for people who will take them on.
 
 * Which approach is closer to me? Does what I see around me motivate me to act or discourage me?
 

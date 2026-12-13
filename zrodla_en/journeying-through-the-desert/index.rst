@@ -19,4 +19,3 @@ Retreat description:
 .. toctree::
    going-out-into-the-desert.rst
    desert-shapes-us.rst
-   consequences-of-choices.rst

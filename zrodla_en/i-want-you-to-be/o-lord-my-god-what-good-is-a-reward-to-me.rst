@@ -257,7 +257,7 @@ Let's read:
 
     “The man who wishes to understand himself thoroughly — and not just in accordance with immediate, partial, often superficial, and even illusory standards and measures of his being — must with his unrest, uncertainty and even his weakness and sinfulness, with his life and death, draw near to Christ. He must, so to speak, enter into him with all his own self, he must ‘appropriate’ and assimilate the whole of the reality of the Incarnation and Redemption in order to find himself. If this profound process takes place within him, he then bears fruit not only of adoration of God but also of deep wonder at himself. How precious must man be in the eyes of the Creator, if he ‘gained so great a Redeemer’.”
 
-    -- Redemptor Hominis
+    -- Redemptor Hominis 10
 
 Tonight's evening prayer will give us a chance to turn to God like this. Let us pray for each other, so that we do not hide our unrest, uncertainty, weakness and sinfulness but tell Jesus directly about our desires.
 

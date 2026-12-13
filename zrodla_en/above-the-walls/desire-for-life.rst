@@ -204,7 +204,7 @@ St. John in his Gospel describes a similar situation, where one person's decisio
 
 Let's look at the place itself where the action takes place. The pool at the Sheep Gate is completely real, details about five porticoes were confirmed by archaeological discoveries. The Sheep Gate took its name from tradition - animals passed through this gate before being offered on the altar. Let's pay attention to the legend about the Angel moving the water, which was to heal the first one who enters it. We consider this fragment more from the angle of biblical analysis (we can allow ourselves more words of our own). We want to identify with the main character, to "put ourselves in his shoes".
 
-* Let's characterize our hero (He's been lying there for 38 years, a long time, lying in one place, waiting for a miracle and nothing.)
+* Let's characterize our hero (He has been ill for 38 years, a long time, lying in one place, waiting for a miracle and nothing.)
 
 * Why doesn't anything happen? (Loose discussion on this topic "Maybe the Angel didn't come", "He was late", "He was too slow to run" etc. so that in the following points we arrive at the fact that he simply had no one to bring him there.)
 
@@ -220,13 +220,13 @@ Jesus is actually asking: Do you want this, do you really desire this, do you se
 
 We come to the fact that desire obliges us to make a decision - I want to fulfill this desire, I want to follow it or not. **Most important question: What do you really want? Is this what you desire? We'll return to these questions in the application.**
 
-* With what two words does Jesus act in this situation? (Rise and walk. What do we think hearing such words? The immediate thought is: 'but where? what for?')
+* With what three commands does Jesus act in this situation? (Rise, take up your mat, and walk. What do we think hearing such words? The immediate thought is: 'but where? what for?')
 
 * Can one decision transform a person's life; in what way, give examples? (E.g. saying 'yes' at the altar, medical decisions saving life etc.)
 
 * Have you ever experienced such a situation? In what way? What happened then?
 
-* What would have happened if the man hadn't listened to Jesus? (He would probably have sat by that pool for another 38 years, counting on a miracle.)
+* What would have happened if the man hadn't listened to Jesus? (He would probably have sat by that pool for many more years, counting on a miracle.)
 
 * What does Jesus want to say by this? How does this relate to our life? (Rise, move. This place where you currently are is not for you.)
 

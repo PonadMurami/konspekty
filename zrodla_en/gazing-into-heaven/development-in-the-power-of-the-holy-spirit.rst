@@ -105,7 +105,7 @@ Let's ask:
 
 * What step forward in their faith do the apostles take as a result?
 
-This is not a step forward - this is a breakthrough! **The apostles do not take a "step forward", they let themselves be carried away by the power of the Holy Spirit**. They have no doubt that this is not happening by their own power (they had been hiding in the Upper Room, not knowing what to do with themselves) - now, through the fulfilled promise of Jesus, everything changes in a single evening.
+This is not a step forward - this is a breakthrough! **The apostles do not take a "step forward", they let themselves be carried away by the power of the Holy Spirit**. They have no doubt that this is not happening by their own power (they had been hiding in the Upper Room, not knowing what to do with themselves) - now, through the fulfilled promise of Jesus, everything changes in a single day.
 
 * When is the Holy Spirit closest to you? What is your Upper Room?
 

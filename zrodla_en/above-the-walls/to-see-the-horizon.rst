@@ -145,11 +145,11 @@ It's worth doing some brainstorming or a mind map here and writing down everythi
 2. "I'll never learn to play the guitar." => "If I practice systematically, I'll soon learn to play the guitar."
 3. "I'm not an interesting person, so I'd better not speak up." => "I'm a unique and unrepeatable person, if I dare to speak up more often among other people, I'll be able to show the interesting person I am inside."
 
-It's impossible to rise above the walls without Jesus - only He is able not only to overcome each of our weaknesses, but also to transform it into something good. It's He who today stands by me and says that He wants to have dinner with me in my house. Jesus doesn't want to snatch us from this world - He wants to enter our world, stay in it and remain in it with us. St. Mother Teresa of Calcutta expressed this perfectly (this text is in the notebook):
+It's impossible to rise above the walls without Jesus - only He is able not only to overcome each of our weaknesses, but also to transform it into something good. It's He who today stands by me and says that He wants to have dinner with me in my house. Jesus doesn't want to snatch us from this world - He wants to enter our world, stay in it and remain in it with us. St. Francis de Sales expressed this perfectly (this text is in the notebook):
 
    The same infinitely good and merciful God who takes care of you today will take care of you tomorrow and every following day. Either He will turn suffering away from you, or He will give you strength to endure it. Therefore keep calm and cast away all fear, dread and anxiety that your imagination suggests to you.
 
-   -- St. Mother Teresa of Calcutta
+   -- St. Francis de Sales
 
 To see the horizon
 ==================
@@ -166,7 +166,7 @@ Let's use our imagination for a moment. Let's close our eyes and try to recall a
    | At an arbitrarily chosen time.
    |
    | Distance from the horizon,
-   | Inert due to assumptions,
+   | Chaotic due to assumptions,
    | Allows observers,
    | To acquire further illusions,
    | And change them into convictions,
@@ -266,7 +266,7 @@ Notes on self-limiting beliefs - for the animator to read before the meeting, so
 
    The second element of self-esteem is awareness that I deserve. People who know that they deserve happiness in life, and believe that they deserve rewards for their action, usually gain these rewards. People who are internally convinced of their small value don't have faith in themselves and automatically place themselves in a losing position from the start. This aspect of self-esteem was in history often used to manipulate people. Persuading people that they are wretched and imperfect creatures develops in them the conviction that they don't deserve the rewards of their work. They are then expected to hand over the fruits of their work to those who manipulate them (and who are only waiting for that).
 
-   Externally controlled people, discussed in chapter 5, voluntarily give others the right to assess to what extent they deserve rewards offered by life. Regaining this right can occur through raising self-esteem. Reprogramming to "I deserve" cannot however be effectively done with ordinary propaganda, as is often observed in America. Learning to say "I'm brilliant" doesn't in itself solve the problem if there are no real abilities, that is "I can", behind it. There must be a balance between "I can" and "I deserve".
+   Externally controlled people voluntarily give others the right to assess to what extent they deserve rewards offered by life. Regaining this right can occur through raising self-esteem. Reprogramming to "I deserve" cannot however be effectively done with ordinary propaganda, as is often observed in America. Learning to say "I'm brilliant" doesn't in itself solve the problem if there are no real abilities, that is "I can", behind it. There must be a balance between "I can" and "I deserve".
 
    It should be emphasized here that high self-esteem doesn't mean conceit, on the contrary, conceit and superiority complexes are symptoms of low self-esteem and an attempt to compensate for its lack. Doctor Nathaniel Branden discovered that self-esteem isn't an innate and unchangeable trait of man. It can be perfected and exercised, just as physical exercise develops muscles. Just as practically there's no limit to developing one's physical abilities, so the process of raising self-esteem has no limits. Each of us can constantly develop self-esteem, discovering increasingly interesting and beautiful aspects of our SELF. There's no person who couldn't benefit from developing "intellectual muscles", it's enough to understand what this phenomenon consists of and learn exercises that serve developing these "muscles".
 

@@ -104,7 +104,7 @@ The application of this meeting could be, e.g., drawing up and putting into prac
 For behold, the kingdom of God is in the midst of you
 =====================================================
 
-To sum up the meeting, we should note that since we are already building this New Kingdom now, we are changing the world around us. We are fully aware of the evil in this world (conflicts, wars, etc.), but we still go out into this world and want to make it better and better. Let this thought be present in the prayer at the end of the meeting. You can also use the Franciscan prayer here, in which the theme of changing the world is very strong.
+To sum up the meeting, we should note that since we are already building this New Kingdom now, we are changing the world around us. We are fully aware of the evil in this world (conflicts, wars, etc.), but we still go out into this world and want to make it better and better. Let this thought be present in the prayer at the end of the meeting. You can also use the prayer attributed to St. Francis here, in which the theme of changing the world is very strong.
 
     | Lord, make us instruments of your peace:
     | where there is hatred, let us sow love;

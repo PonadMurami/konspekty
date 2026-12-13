@@ -73,7 +73,7 @@ Time enables change
 
 * How was time measured in the past?
 
-    - Gnomon. Probably invented by the Chinese, c. 2500 BC. It was an upright pole or rod with the hours marked around its base. The shadow moving across it during the day served as the clock hand.
+    - Gnomon. Known in ancient Babylonia, Egypt and China. It was an upright pole or rod with the hours marked around its base. The shadow moving across it during the day served as the clock hand.
     - Water clock. Built by the Egyptians. It was a simple but inaccurate device. It consisted of a vessel filled with water, which leaked out through a hole in the bottom.
     - Sand hourglass. It became widespread in the Middle Ages (the Greeks used the word clepsydra for a water clock). It worked on the same principle as the water clock, with sand in place of water. It was more precise.
 
@@ -97,7 +97,7 @@ Let's read:
 
     -- Eccl 3:1-11
 
-We ask participants to write down/name all the pairs of opposite times in the text (the first is the one we want to change). Then we ask them to explain what steps must be taken, what has to happen, for such a change to come about.
+We ask participants to write down/name all the pairs of opposite times in the text and choose from each pair the time we want to change. Then we ask them to explain what steps must be taken, what has to happen, for such a change to come about.
 
 e.g. a time to die → a time to be born (e.g. leave an old way of thinking behind for a new idea - make a decision)
 

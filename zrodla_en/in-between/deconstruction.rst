@@ -112,7 +112,7 @@ For example:
    Promised Land.
 #. **[national scale]** Many cities and settlements bring joy and peace,
    but God awakens the desire for identification with a nation.
-   Therefore David and Solomon build the temple.
+   Therefore David prepares and Solomon builds the temple.
 #. **[scale of humanity]** The Chosen People are a blessing for the
    world, but God wants people of every language to be united.
    Therefore Jesus founds the Church.
@@ -132,7 +132,7 @@ of each believer.
           the ecumenical movement widens our thinking about the Church,
           and so on. The animator should choose examples closest to them.
 
-- What do you learn from the person who widened their heart?
+- What do you learn from this example of the widening of the heart?
 
 Let us read:
 
@@ -181,10 +181,12 @@ Let us read:
     of you a great nation, and I will bless you and make your name great,
     so that you will be a blessing. I will bless those who bless you,
     and him who dishonors you I will curse, and in you all the families
-    of the earth shall be blessed.' And Abram was very rich in livestock,
-    in silver, and in gold.
+    of the earth shall be blessed.' (...) And Abram took Sarai his wife,
+    and Lot his brother's son, and all their possessions that they had
+    gathered, and the people that they had acquired in Haran, and they
+    set out to go to the land of Canaan.
 
-   -- Gen 12:1-3; 13:2
+   -- Gen 12:1-3, 5
 
 *The animator opens 'box 4' and inside there is peat.
 On it is a covered label: 'Hope'.*

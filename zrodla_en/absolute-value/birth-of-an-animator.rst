@@ -17,7 +17,7 @@ Materials needed for the meeting:
 
 1. small blank slips of paper (5 per participant)
 2. slips cut out with 20 values written on them (1 "set" per group)
-3. the text of the prayer of St. Francis for each participant
+3. the text of the prayer attributed to St. Francis for each participant
 
 Prayer
 ======
@@ -213,7 +213,7 @@ The application of this meeting will be concrete involvement in preparing the sp
 Prayer
 ======
 
-To close, let us pray the prayer of St. Francis of Assisi, asking that we may always, whatever we do, be those who "possess themselves by giving themselves".
+To close, let us pray the prayer attributed to St. Francis of Assisi, asking that we may always, whatever we do, be those who "possess themselves by giving themselves".
 
    | Lord, make me an instrument of your peace:
    | where there is hatred, let me sow love;

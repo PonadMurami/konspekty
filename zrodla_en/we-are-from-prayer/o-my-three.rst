@@ -19,7 +19,7 @@ It may be that everyone in the group already knows each other. Regardless of whe
 
 During our retreat we want to listen to the voice of other communities/people from the Church. We will try to receive the words of the Other with warmth and kindness. God speaks to us not only directly in prayer, in the Liturgy, through the Holy Scripture or the Magisterium of the Church - His voice also sounds in the Mystical Body.
 
-Today's meeting is inspired by the Lectio Divina of a Salvatorian retreat director, texts of St. Augustine and the prayer of Bl. Elizabeth of the Trinity.
+Today's meeting is inspired by the Lectio Divina of a Salvatorian retreat director, texts of St. Augustine and the prayer of St. Elizabeth of the Trinity.
 
 .. note:: In essence the outline is built on the Lectio Divina pattern, though interpreted quite freely. The individual parts are: Lectio (Gospel), Meditatio (going deeper: St. Augustine), Contemplatio (Prayer, poetry, mysticism), Actio (Application), Oratio (Evening prayer)
 
@@ -60,11 +60,18 @@ For St. Augustine, love and knowledge are intertwined, inseparable.
 Prayer
 ======
 
-Wanting to start from love, we run into an obvious obstacle: love is hard to describe. However, we do not want to dodge it; we will try to face it. Let's enter the experience of loving and expressing love, inspired by how Bl. Elizabeth did it.
+Wanting to start from love, we run into an obvious obstacle: love is hard to describe. However, we do not want to dodge it; we will try to face it. Let's enter the experience of loving and expressing love, inspired by how St. Elizabeth did it.
 
 Let's read:
 
-    | O my eternal God,
+    | O my God, Trinity whom I adore,
+    | help me to forget myself entirely
+    | so as to establish myself in You,
+    | unmovable and peaceful
+    | as if my soul were already in eternity.
+    | May nothing trouble my peace
+    | or make me leave You,
+    | O my Unchanging One,
     | but may each minute carry me
     | further into the depths of Your Mystery.
     | Give peace to my soul.
@@ -87,7 +94,7 @@ Let's read:
     | as I wait to enter into Your light
     | and into the abyss of Your immensity.
 
-    -- Bl. Elizabeth of the Trinity
+    -- St. Elizabeth of the Trinity
 
 - Which part of this prayer is closest to me at this point in my life? Why?
 

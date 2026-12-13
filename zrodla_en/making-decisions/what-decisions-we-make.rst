@@ -12,9 +12,7 @@ Showing the following kinds of decisions:
 
 * material
 * moral
-* spiritual (why did you go to this retreat?)
 * tactical (why did you choose this place where you are sitting now?)
-* sentimental
 
 All these types of decisions can be further divided into personal and communal.
 

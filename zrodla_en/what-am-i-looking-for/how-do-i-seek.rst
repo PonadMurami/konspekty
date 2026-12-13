@@ -63,7 +63,7 @@ A lukewarm person is someone who tries to hide their doubts and questions. Someo
 The value of seeking
 ==========================
 
-Our searching stirs up many different emotions – we talked about this yesterday. Often it is impatience, worry, maybe even anger, sometimes joy. These emotions don't depend on whether we are looking for something material or spiritual. You can enjoy taking part in a treasure hunt in an outdoor game, and you can enjoy figuring out Holy Scripture. You can also get extremely frustrated when you can't find an important document at home, or when you have no idea how to answer the question of your own vocation.
+Our searching stirs up many different emotions. Often it is impatience, worry, maybe even anger, sometimes joy. These emotions don't depend on whether we are looking for something material or spiritual. You can enjoy taking part in a treasure hunt in an outdoor game, and you can enjoy figuring out Holy Scripture. You can also get extremely frustrated when you can't find an important document at home, or when you have no idea how to answer the question of your own vocation.
 
 *We must clearly distinguish the joy of seeking from the joy of finding! They are completely different things.*
 

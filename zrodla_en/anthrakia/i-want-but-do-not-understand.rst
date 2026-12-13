@@ -53,6 +53,8 @@ This is a strong warning never to let our guard down. St. Peter - although he wa
 Sharing the Text
 ================
 
+First, let everyone read the text of St. Cyprian on their own using the Västerås method, marking: with an underline - what seems important; with an arrow - what concerns me personally; with a question mark - what I do not understand or what raises questions.
+
 Probably due to time constraints, we will be able to choose only one of the following questions:
 
 - What did I mark with an underline? Why?

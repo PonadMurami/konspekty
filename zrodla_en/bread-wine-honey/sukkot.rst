@@ -148,7 +148,7 @@ Let us read:
      - **Zacchaeus** - a tax collector despised by everyone, rich, short.
 
        Jesus did not reject people whom others despised.
-       Jesus' openness led Zacchaeus to invite him to his house, which ultimately brought about Zacchaeus' conversion.
+       Jesus' openness led Zacchaeus to welcome him into his house, which ultimately brought about Zacchaeus' conversion.
 
        Being short, he used what he could (a tree) to see Jesus, whom he had heard about. He did not care that people would see him sitting in a tree and might make fun of him.
 

@@ -78,7 +78,7 @@ Participants can expand this list!!!
 
     * In human relationships today an analytical, reductive and deductive view dominates. It is analytical – or rather pseudo-analytical – because it treats the whole bodily-spiritual being as composite and therefore capable of being taken apart;(...) The view is reductive because it wants to reduce the diversity of the person (...) to schematic structures that repeat themselves everywhere.
 
-**The animator ABSOLUTELY MUST rephrase these last TWO quotes if he finds it appropriate for the group!!!**
+**The animator may simplify these last TWO quotes if he finds it appropriate for the group.**
 
 In Search of a Meeting
 ======================

@@ -39,7 +39,7 @@ Let us read:
 
     “The simple fact of being should fill all of us with wonder and great thanksgiving towards Him who, in total freedom, created us from nothing by speaking our name. **And then the perception that life is a gift should not only give rise to a thankful attitude, but should slowly suggest the first big response to the fundamental question of meaning**: life is the masterpiece of the creative love of God and is in itself a call to love. **A gift received which, by its nature, tends to become a good given.** Love is the full meaning of life. God has so loved man as to give him his very life and to make him capable of living and loving in the divine manner.”
 
-    -- Congress on Vocations to the Priesthood and to Consecrated Life in Europe
+    -- *New Vocations for a New Europe* (final document of the Congress on Vocations in Europe, Rome 1997)
 
 * To serving whom or what would you like to devote your life at present? Why?
 
@@ -49,7 +49,7 @@ Let us read:
 
     “Just as holiness is for all the baptised in Christ, so **there exists a specific vocation for every living person;** and just as the first is rooted in Baptism, so is the second connected to the simple fact of existing. The vocation is the providential thought of the Creator for each creature, it is his idea-plan, like a dream found in God's heart, because the creature is found in his heart. **God the Father wants this to be different and specific for each living person. The human being, in fact, is «called» to life, and how he comes to life, carries and finds in itself the image of He who called him.**”
 
-    -- Congress on Vocations to the Priesthood and to Consecrated Life in Europe
+    -- *New Vocations for a New Europe* (final document of the Congress on Vocations in Europe, Rome 1997)
 
 .. note:: Let's not miss this moment - this is where we get down to something concrete. The whole value of this retreat may depend on it. It is a moment of verification of sorts and the "last call" for us to try once more to help the participants live the retreat fully.
 
@@ -112,7 +112,7 @@ Let us read the last passage:
 
     “**The ability to dream and think big is also part of this vocational culture,** that wonder that allows the appreciation of beauty and the choosing of it for its intrinsic worth, so that it might make life beautiful and true, that altruism which is not only an emergency solidarity, but which is born of the discovery of the dignity of every brother and sister. In opposition to the culture of distraction, which risks losing sight of and annulling the serious questions in the pulping of words, there is a culture which can once more find courage and zest for the big questions, those related to one's future.”
 
-    -- Congress on Vocations to the Priesthood and to Consecrated Life in Europe
+    -- *New Vocations for a New Europe* (final document of the Congress on Vocations in Europe, Rome 1997)
 
 * What fears do you have about "being for others"?
 

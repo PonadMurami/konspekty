@@ -75,7 +75,7 @@ If you see a need to emphasize this issue (e.g. because it did not come across c
 As an introduction, to stimulate the imagination, you can also bring up V. Frankl and his idea for the Statue of Responsibility:
 
     Viktor Frankl - a psychotherapist who, as a prisoner in a concentration camp during the Second World War, closely observed how human freedom behaves in extreme situations - stressed that the essence of human existence is taking responsibility and making decisions, because leaving things to chance threatens the key value of human existence – freedom.
-    Frankl even appealed to the authorities of the United States, where he was held in high public esteem, to erect a Statue of Responsibility on the west coast as a counterpart to the Statue of Liberty on the eastern edge of the continent. "Freedom is only half the truth" - he wrote.
+    In his book "Man's Search for Meaning", Frankl proposed erecting a Statue of Responsibility on the west coast as a counterpart to the Statue of Liberty on the eastern edge of the continent. "Freedom is only half the truth" - he wrote.
 
 
 The choice of faith, if it is a responsible and conscious decision, leads us all the more to take an active part in the world, as the hands and feet of the Church in its mission of carrying the Good News to the world.

@@ -19,3 +19,4 @@ Retreat description:
 .. toctree::
    what-decisions-we-make.rst
    stages-of-making-decisions-what-guides-me.rst
+   consequences-of-choices.rst

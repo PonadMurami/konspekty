@@ -117,7 +117,7 @@ Put the following up for discussion: "freedom from... (lack of principles) vs. f
 
 * What do you understand by this?
 
-   * Freedom to choose a school, freedom to choose company, freedom to choose a wife (you can make a humorous reference to the followers of the Moon Unification Church, where the choice is supposedly made for you at a stadium, and the husband sees his wife for the first time right there.)
+   * Freedom to choose a school, freedom to choose company, freedom to choose a wife (you can make a humorous reference to the followers of the Moon Unification Church, where couples were matched by Moon himself and then married en masse at a stadium, and the husband sometimes saw his wife for the first time right there.)
 
    * Freedom from school, freedom from mom's commands, freedom from going to church (often going to church is a command from parents - this should be considered in that light!),
 

@@ -24,7 +24,7 @@ The Our Father prayer for us, as Christians, is a special prayer. It is the firs
 
 Many titles are given to God: Almighty, King, Most High, etc. Some of them are simpler and more appealing to our human mind, others less so. Jesus starts as simply as possible "Our Father". Simply and humanly. After all, "dad" is one of the first words we utter in life.
 
-Even more - Jesus calls Him 'Abba' - which means "loving Father". At this moment, all boundaries, stiffness, distance disappear. The Father is someone good, close, NOT a stranger. Someone we want to talk to. We want to, not have to. To speak, not to recite.
+Even more - Jesus calls Him 'Abba' - which means "Father", "Dad". At this moment, all boundaries, stiffness, distance disappear. The Father is someone good, close, NOT a stranger. Someone we want to talk to. We want to, not have to. To speak, not to recite.
 
 In reflecting on the Lord's Prayer, this is the first thing we need to pay attention to. When I talk to dad [father, as one prefers], when I tell him something, ask for something - I speak with my whole being, I speak to someone close, and above all I think about what I'm saying. I think, that is, I am fully aware and I mean what I say. We need to translate this into our relationship with the Father. We need to remember this.
 
@@ -90,17 +90,17 @@ Let's summarize:
 
 Ok... I ask but I don't receive...
 
-   You ask and do not receive, because you ask wrongly
+   You ask and do not receive, because you ask wrongly, to spend it on your passions.
 
    -- Jas 4:3
 
-What does "wrongly" mean? Jesus gives the answer:
+What does "wrongly" mean? The verse itself gives the answer: when we ask only to satisfy our own desires. Jesus adds one more thought:
 
    Be it done for you as you have believed
 
    -- Mt 8:13
 
-Faith is needed for the request to be heard.
+Faith is also needed for the request to be heard.
 
    And this is the confidence which we have in him, that if we ask anything according to his will he hears us.
 

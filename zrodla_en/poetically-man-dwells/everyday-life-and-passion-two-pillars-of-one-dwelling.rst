@@ -101,7 +101,7 @@ Jesus says that we are to become like children.
 
    There are only two ways to live your life: as though nothing is a miracle, or as though everything is a miracle.
 
-   -- Albert Einstein
+   -- (attributed to Albert Einstein)
 
    To see mountains as mountains and water as water. There is nothing extraordinary about it, and that is why it is so extraordinary. To call something ordinary is blasphemy against the Absolute
 

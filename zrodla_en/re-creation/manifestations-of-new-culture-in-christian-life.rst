@@ -179,5 +179,5 @@ Application
 ===========
 
 1. Encouragement to entrust one's life to God (maybe once again, maybe for the first time)
-2. Reflection on one's "masks" (still without introducing LM!)
+2. Reflection on one's "masks" (still without introducing the leitmotif!)
 3. Introduction to evening prayer

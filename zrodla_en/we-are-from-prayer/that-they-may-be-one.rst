@@ -13,7 +13,7 @@ The most important moment of the meeting is its application - an attempt to actu
 Prayer
 ======
 
-As for the content of the prayer before the meeting, we leave it to the discernment of the group's animator. We started previous meetings by lighting a candle. At today's meeting we do not introduce this element. The candle is a sign of the presence of the Holy Spirit among us. Today this role will be played by the Holy Scripture.
+As for the content of the prayer before the meeting, we leave it to the discernment of the group's animator. We usually start meetings by lighting a candle. At today's meeting we do not introduce this element. The candle is a sign of the presence of the Holy Spirit among us. Today this role will be played by the Holy Scripture.
 
 To begin the prayer, let's read the passage Jn 17:20-26, and then place the Holy Scripture in the middle of the table (just as we would with a candle).
 

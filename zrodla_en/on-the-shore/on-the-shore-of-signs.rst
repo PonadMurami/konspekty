@@ -49,7 +49,7 @@ When we are children, we perceive reality in a childlike way. As we grow up, we 
 
 And what does my faith look like over a shorter span of time? What is at work in me now? What is changing now, or has changed recently? In what areas is it "changing"?
 
-.. note:: Animator's testimony: about seeing in one's own life the role of "light" and its growth, as well as of "life". Faith grows on both these wings. When there is too much light and life is limping, I am closer to the Pharisees. When I neglect the growth of conversation, my faith is in danger of stagnating.
+.. note:: Animator's testimony: about seeing in one's own life the role of "light" and its growth, as well as of "life". Faith grows on both these wings. When there is too much light and life is limping, I am closer to the Pharisees. When I neglect the growth of light, my faith is in danger of stagnating.
 
 Decision-making in faith
 ========================

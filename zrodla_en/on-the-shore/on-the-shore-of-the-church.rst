@@ -63,7 +63,7 @@ We can live out love in things as simple as reading what people post on the inte
 .. image:: wyp2.*
    :align: center
 
-[TRANSLATION] Although we don't have all the necessary tools, the ones we have will allow us to reduce global warming by 2 degrees Celsius. If we want to avoid a catastrophe on a global scale, we must make this task our priority.
+[TRANSLATION] We have some, but not all, of the tools needed to limit global warming to less than 2 degrees Celsius. We must prioritize closing this gap.
 
 **Statement number 3**
 

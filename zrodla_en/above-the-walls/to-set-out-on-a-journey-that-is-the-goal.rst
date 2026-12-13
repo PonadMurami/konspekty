@@ -111,7 +111,7 @@ If we accept Jesus our life must change. We can't live as if God didn't exist! T
 
 * What change am I most afraid of? Do I have the courage to take up the challenge?
 
-Jesus also gives promises to those who live according to His teaching, by the standards He has set. Let's look:
+God also gives promises to those who live according to His teaching, by the standards He has set. Let's look:
 
    | Light rises in the darkness for the upright;
    | the LORD is gracious, merciful, and righteous.
@@ -145,7 +145,7 @@ Each of you will get a pencil/crayon from me. Please try to break it (they break
 
 * Can it be done? Why?
 
-Now I'll ask one strong volunteer to break a bundle of pencils. (presumably they won't manage; if they do, we focus on the fact that it was much harder - and imagine 1.2 billion pencils [number of Catholics in the world])
+Now I'll ask one strong volunteer to break a bundle of pencils. (presumably they won't manage; if they do, we focus on the fact that it was much harder - and imagine 1.4 billion pencils [number of Catholics in the world])
 
 * Why didn't it work?
 
@@ -225,6 +225,9 @@ Hints for the animator:
 
 **Sheepfold:**
    we have one Shepherd, who cares for us, and when we go astray welcomes us back with joy. The sheep trust the Shepherd, because He knows where the lush pastures are. Sheep know their Shepherd and are faithful. The Shepherd knows His sheep and is ready to risk His life for them.
+
+**Vine:**
+   Jesus is the vine, and we are the branches (Jn 15:1-5). A branch lives only as long as it remains in the vine - from it comes all the sap that gives it life. Apart from Him we can do nothing; whoever remains in Him bears much fruit. The Father, the vinedresser, prunes the branches so that they bear even more fruit.
 
 **New Jerusalem:**
    a city that will gather all the just of the world. A city is a place of life, something "permanent". A city is built around something - a market/cathedral that unites it. At the same time its "building material" is not monuments but family homes - the monuments in a city affirm what happens in the homes of its residents. A city is open to travelers and welcomes them, letting them marvel at it and "read" its history and heritage.
@@ -311,7 +314,7 @@ Do you need to read 1000 books? Do you need to buy special clothes for prayer? D
 Application
 ===========
 
-Write in your notebook 3 things you would like to take away from these retreats (now, if there's time) and not forget in six months' time. Set an alarm/reminder on your phone for September 1, 2014 with the message "look into the notebook from retreats <Above the Walls> and check what you wrote there!".
+Write in your notebook 3 things you would like to take away from these retreats (now, if there's time) and not forget in six months' time. Set an alarm/reminder on your phone for about six months from now with the message "look into the notebook from retreats <Above the Walls> and check what you wrote there!".
 
 Additionally each participant can of course add something personal of their own to the application and share it with others.
 

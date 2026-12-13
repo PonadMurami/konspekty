@@ -113,9 +113,9 @@ At this point it's worth **touching on the topic of meetings and Meetings**
 
 After everything we've said, can we establish some definition of these two words, seemingly similar, yet different? How does a meeting differ from a Meeting? What will help us here is...
 
-...presenting the definition of meeting from an online dictionary (http://www.sjp.pl/spotkanie) given in 4 points:
+...presenting the definitions of the verb "to meet", from which the word "meeting" comes, from an online dictionary (http://www.sjp.pl/spotkanie) given in 4 points:
 
-   | meeting
+   | to meet
    | 1. to come across someone or something, to see someone;
    | 2. to get to know someone;
    | 3. to find something somewhere;
@@ -165,7 +165,7 @@ This whole situation arose because the apostles' desire to dominate, to be notic
 
    -- Gal 2:11-15
 
-Paul speaks sharply in the letter. He's really angry with Peter - with the one who, after all, was chosen and singled out from among the Twelve. What might Peter have thought - that this man, only recently converted, was going to lecture him? Him, who had known Jesus personally and, on top of that, had been chosen by him to lead the Church? Oh no! But... he accepted these reproaches; it turned out Paul was right - after all, the Council of Jerusalem (Acts 15) had already come round to his position. He was able to accept criticism.
+Paul speaks sharply in the letter. He's really angry with Peter - with the one who, after all, was chosen and singled out from among the Twelve. What might Peter have thought - that this man, who had once persecuted the Church, was going to lecture him? Him, who had known Jesus personally and, on top of that, had been chosen by him to lead the Church? Oh no! But... he accepted these reproaches; it turned out Paul was right - after all, the Council of Jerusalem (Acts 15) had already come round to his position. He was able to accept criticism.
 
    And after some days Paul said to Barnabas, "Come, let us return and visit the brethren in every city where we proclaimed the word of the Lord, and see how they are." And Barnabas wanted to take with them John called Mark. But Paul thought best not to take with them one who had withdrawn from them in Pamphylia, and had not gone with them to the work. And there arose a sharp contention, so that they separated from each other; Barnabas took Mark with him and sailed away to Cyprus, but Paul chose Silas and departed, being commended by the brethren to the grace of the Lord.
 
@@ -174,7 +174,7 @@ Paul speaks sharply in the letter. He's really angry with Peter - with the one w
 A mundane dispute. But it's worth stressing here how Paul and Barnabas got out of it - sometimes it's better to part ways so as not to inflame the situation. There was a conflict, "a sharp contention" arose, but they didn't kill each other in anger - they found a solution.
 
 WE'RE HEADING TOWARDS A CONCLUSION...
-   * These situations make us aware that the Apostles were not perfect. But also that we today, as members or future members of communities, won't be perfect either. And that's not the point at all. What matters is TO REALIZE THIS AND ACCEPT IT. Conflicts and difficulties do cause various painful things: taking offence, the conviction that I can no longer find common ground with someone. But in these stories Jesus also leaves us hints on how to deal with what is, after all, an inevitable part of our meetings.
+   * These situations make us aware that the Apostles were not perfect. But also that we today, as members or future members of communities, won't be perfect either. And that's not the point at all. What matters is TO REALIZE THIS AND ACCEPT IT. Conflicts and difficulties do cause various painful things: taking offence, the conviction that I can no longer find common ground with someone. But these stories also leave us hints on how to deal with what is, after all, an inevitable part of our meetings.
    * And really, **paradoxically, we need to rejoice that something is happening, that things are good, but also that they are sometimes difficult and painful - Why? - Because that's where life is, real life, not a sugar-coated one**. Sometimes you need to quarrel in order to really meet, to learn something about yourself and others. Sometimes it has to hurt - because after all power is made perfect in weakness, although in human terms that sounds strange. But to learn such joy you need to convince yourself that difficult meetings, also in community, are not a punishment from God, but a lesson for each of us and a step towards maturity - both human and Christian.
 
 We bring together everything from the whole meeting (you can use the earlier summary and look at the goals of the meeting and, based on them, formulate a few closing words). I recommend ending with a round, spoken or written, encouraging participants to answer the question "What am I leaving this meeting with?"

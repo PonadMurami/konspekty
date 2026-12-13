@@ -105,7 +105,7 @@ The Eucharist cannot be the source and summit of a Christian's life, his most im
 
     In the Eucharist, unlike any other sacrament, the mystery [of communion] is so perfect that it brings us to the heights of every good thing: here is the ultimate goal of every human desire, because here we attain God and God joins himself to us in the most perfect union.
 
-    -- John Paul II
+    -- Nicholas Cabasilas (quoted in: John Paul II, Ecclesia de Eucharistia, 34)
 
 **This is precisely why the Eucharist is the summit of the Christian life: in it the Christian's greatest desire is fulfilled - he is united with God.**
 

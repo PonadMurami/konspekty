@@ -31,7 +31,7 @@ During our retreat we have been searching for our Christian roots. We have done 
 
 In a moment each of us will get a text with gaps to fill in and a covered passage. Before we work on it, we will listen to a piece of music together. When each group has finished its task, it puts its sheets in the middle and briefly says which passage it got and what it filled in.
 
-.. note:: We have 4 music clips. The first three are the individual voices, one after another, of the same piece, "Ubi Caritas" by Ola Gjeilo. Clip 4 shows how they all sound together. This illustrates the change in quality when we see things as connected. Cut the tables horizontally into 8 pairs of passages, and cover the passages on the right with post-it notes so that participants cannot see them during the first part of the task. Remove the notes at the moment indicated in the outline.
+.. note:: We have 4 music clips. The first three are the individual voices, one after another, of the same piece, "Ubi Caritas" by Ola Gjeilo. Clip 4 shows how they all sound together. This illustrates the change in quality when we see things as connected. Cut the tables horizontally into 7 pairs of passages, and cover the passages on the right with post-it notes so that participants cannot see them during the first part of the task. Remove the notes at the moment indicated in the outline.
 
 .. important:: this is based on Dan Stevers' “True and Better”
 
@@ -257,7 +257,7 @@ After spontaneously reading for a moment what we have uncovered on the sheets, w
 - When and where was my Emmaus, the moment my "eyes were opened" and certain things came together?
 - What makes it hard to see things as connected?
 
-In Hamlet, William Shakespeare shows a scene in which the hero confides to Horatio that he sees the ghost of his dead father. Asked "Where?", he answers: **"In my mind's eye"**. To perceive the reality hidden in the depths we need spiritual sight. This is a key intuition in the spiritual life. Though the poet expressed it in a completely different context, this intuition applies to our faith:
+In Hamlet, William Shakespeare shows a scene in which the hero tells Horatio that he sees his dead father. Asked "Where?", he answers: **"In my mind's eye"**. To perceive the reality hidden in the depths we need spiritual sight. This is a key intuition in the spiritual life. Though the poet expressed it in a completely different context, this intuition applies to our faith:
 
     At every celebration of the Eucharist, we are spiritually brought back to the paschal Triduum.
 
@@ -348,7 +348,7 @@ Once the map is put together and we can see the whole picture, let us read this 
 
     There are two seas in Israel: the Sea of Galilee (Kinneret) and the Dead Sea. They are as different as can be imagined. The Sea of Galilee is full of life, while the Dead Sea, as its name suggests, has no life at all. The strange thing is that both seas are fed by the same river – the Jordan. What is the difference between these two seas? The answer is that the Sea of Galilee receives water but also gives it out at the other end, whereas the Dead Sea receives water but does not give it out.
 
-    -- excerpt - Rabbi Lord Jonathan Sacks: To heal a fractured world, Sinai Indaba Conference 2015.
+    -- excerpt - Rabbi Lord Jonathan Sacks: To heal a fractured world, Sinai Indaba Conference 2013, Johannesburg.
 
 We have already pointed out that we are all called to a fruitful faith, so that our spiritual life bears fruit worth sharing with others. The two seas are an image showing that it is a faith which receives and passes on that is alive and builds up; but when we only receive and nothing flows on from us, we can fall into stagnation.
 

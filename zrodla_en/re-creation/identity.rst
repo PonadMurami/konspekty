@@ -98,7 +98,7 @@ The weight of a name:
 God is also the one who knows me best and who (attention!) has a name for me - unique, intended only for me.
 
 It's worth recalling here:
-1. the weight of names given by the Lord God to various people, e.g. Peter=Rock, Abraham=father of a multitude, change of name Saul->Paul; each means something and somehow defines a given person, their mission or task.
+1. the weight of names given by the Lord God to various people, e.g. Peter=Rock, Abraham=father of a multitude, change of name Jacob->Israel (Genesis 32:29); each means something and somehow defines a given person, their mission or task.
 2. how the Lord God addressed people in the OT, i.e. directly, BY NAME, e.g. "Samuel, Samuel...", "Moses...". This testifies to a real, direct bond between God and those people.
 
 Deepening - the meaning of our names - questions:

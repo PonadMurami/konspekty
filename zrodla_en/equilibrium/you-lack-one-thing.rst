@@ -6,7 +6,7 @@ Meeting 2 - "One thing you lack..."
 Meeting Goal + Introduction for the Animator
 ============================================
 
-The meeting is long. To keep the questions and answers from becoming tiring, there is a workshop halfway through, designed to get people actively involved. **Do not try to ask all the questions from the outline (there are 35 of them!)**, because time will not allow you to do so - treat them as guidelines for leading the meeting. Remember that the most important thing is meeting God in Scripture and meeting each other, not getting through every sentence of the outline.
+The meeting is long. To keep the questions and answers from becoming tiring, there is a workshop halfway through, designed to get people actively involved. **Do not try to ask all the questions from the outline (there are 38 of them!)**, because time will not allow you to do so - treat them as guidelines for leading the meeting. Remember that the most important thing is meeting God in Scripture and meeting each other, not getting through every sentence of the outline.
 
 Goals:
     - Getting to know the teaching of the CCC on the subject of freedom.

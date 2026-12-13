@@ -11,7 +11,7 @@ A review of our doubts - an analysis of their structure. To show that bold decis
 Introduction for the animator
 =============================
 
-This meeting is very much centered on sharing. Keep a very conscious eye on the time - **it is more important that people really share their lives than that you get through even ½ of this outline**. The outline is long - it has 39 sharing questions (!); choose those that will be most valuable for your group - do not try to ask them all. Some of this content may already have come up earlier in talks/testimonies - we cannot predict how the Holy Spirit will blow - this outline is a buffer that allows the program to be adjusted.
+This meeting is very much centered on sharing. Keep a very conscious eye on the time - **it is more important that people really share their lives than that you get through even ½ of this outline**. The outline is long - it has about 41 sharing questions (!); choose those that will be most valuable for your group - do not try to ask them all. Some of this content may already have come up earlier in talks/testimonies - we cannot predict how the Holy Spirit will blow - this outline is a buffer that allows the program to be adjusted.
 
 Opening prayer
 ===================
@@ -239,7 +239,7 @@ Jesus “is not bothered” that the disciples will be waiting. But what was hap
 
 * How do you react when, after you have made a decision, things don't go the way you planned?
 
-The apostles decided boldly (chosen = valuable) and, moreover, despite the difficulty and the unexpected turn of events (they had cast out evil spirits before!), they were able to wait! They did not run away, did not try to hide the “failure”, did not try to talk their way out of it with words like: “actually it did work, but it will only take effect when Jesus comes”. Even though they may have been hurt that they were not chosen to go up the mountain with Jesus, this did not stop them from acting. They waited in faith and saw a good ending (waited for = valuable). They accepted that it was not yet their time, that there was still something they did not know - Jesus gives them very precise guidance for the future: “But this kind never comes out except by prayer and fasting”. So he changes their level of knowledge, the spiritual stage they are at.
+The apostles decided boldly (chosen = valuable) and, moreover, despite the difficulty and the unexpected turn of events (they had cast out evil spirits before!), they were able to wait! They did not run away, did not try to hide the “failure”, did not try to talk their way out of it with words like: “actually it did work, but it will only take effect when Jesus comes”. Even though they may have been hurt that they were not chosen to go up the mountain with Jesus, this did not stop them from acting. They waited - although Jesus rebuked them for their little faith - and saw a good ending (waited for = valuable). They accepted that it was not yet their time, that there was still something they did not know - Jesus gives them very precise guidance for the future: “But this kind never comes out except by prayer and fasting”. So he changes their level of knowledge, the spiritual stage they are at.
 
 .. centered:: Both they and the situation they were in changed
 

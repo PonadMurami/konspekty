@@ -191,7 +191,7 @@ Let's read:
    |
    | Patiently tempting from afar those who would like to wade through
    | The distance eternal in its own scale and extent
-   | Horizon tender emotion in the defenseless pupil of the eye
+   | Horizon stands unmoved in the defenseless pupil of the eye
    | Leaving hope too great for one life
    |
    | Footprints lead on further than thought can reach

@@ -8,7 +8,7 @@ Introduction (not) only for the animator
 
     Every creature expresses and is called to express a particular aspect of the thought of God. There he finds his name and his identity; he affirms and ensures his freedom and originality.
 
-    --  John Paul II -- *Final Document of the Congress on Vocations in Rome*
+    -- *New Vocations for a New Europe* (final document of the Congress on Vocations in Europe, Rome 1997)
 
 To begin with, it is worth quoting a few passages that will clarify somewhat what we will be dealing with. It is, of course, worth using them during the meeting. The animator should reflect on them beforehand; they are the foundation that will give us confidence in the topic.
 

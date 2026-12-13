@@ -149,7 +149,7 @@ a call:
 
    -- 1 Kgs 19:7-8
 
-**The Apostles (Mt 4:18-22)**
+**The Apostles (Mt 4:18-20)**
 
     While walking by the Sea of Galilee, Jesus saw two brothers,
     Simon, who is called Peter, and Andrew his brother, casting a net
@@ -157,7 +157,7 @@ a call:
     'Follow me, and I will make you fishers of men.'
     Immediately they left their nets and followed him.
 
-   -- Mt 4:18-22
+   -- Mt 4:18-20
 
 Let us reflect together:
 

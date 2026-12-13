@@ -93,7 +93,7 @@ We can do more than desire it! It has in fact been promised to us, and not by ju
 
 * How do we feel about such a promise from Jesus? What does it mean to me?
 
-What does "greater works" mean? Is the Lord Jesus encouraging the nearly 7 billion people alive to all start moving mountains at the same time? That would cause a bit of chaos.
+What does "greater works" mean? Is the Lord Jesus encouraging the over 7 billion people alive to all start moving mountains at the same time? That would cause a bit of chaos.
 
 * So what might these "greater works" that Jesus speaks of be?
 

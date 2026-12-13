@@ -104,6 +104,12 @@ Let us read:
 
     -- 1 Thess 5:11-13
 
+Let us also recall the words addressed to the Church in Philadelphia:
+
+    I know your works. Behold, I have set before you an open door, which no one is able to shut; I know that you have but little power, and yet you have kept my word and have not denied my name.
+
+    -- Rev 3:8
+
 * What in me is "strong despite little strength"?
 * Who "climbs up" by leaning on me?
 

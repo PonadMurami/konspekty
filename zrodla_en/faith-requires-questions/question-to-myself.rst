@@ -38,7 +38,7 @@ This should lead to the statement:
 
    One can accept the existence of God without any reservations, and at the same time be a non-believer.
 
-   -- St. Thomas Aquinas
+   -- Fr. Jacek Salij (after St. Thomas Aquinas)
 
 As an aid, here is a reflection by Fr. Jacek Salij.
 
@@ -50,8 +50,8 @@ One can of course give other examples, it is important that the participants the
 
    -- Fr. Jacek Salij
 
-Living Faith. Paradoxes of Atheism.
-===================================
+Features of a True Encounter
+============================
 
 First, let's read this passage. We may or may not agree with it – it will serve as an introduction to our further conversation.
 
@@ -77,8 +77,8 @@ An encounter is a gift. Something absolutely amazing. If we have few entries on 
 
 Resolution: tomorrow's Eucharist is a great opportunity to "give thanks" for the people who have come into our lives, for this "miracle of encounter"! Let this be the first fruit of this meeting (for those who wish) – to offer tomorrow's Eucharist for them.
 
-Features of a True Encounter
-============================
+Living Faith. Paradoxes of Atheism.
+===================================
 
 *(This point, like the next one, can just be touched on; it does not need to be discussed in full. However, it is worth the participants getting to know the "paradoxes" of atheism, even if the animator has to give a mini-lecture.)*
 

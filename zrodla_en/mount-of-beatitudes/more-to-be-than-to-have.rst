@@ -55,7 +55,7 @@ Our task is to arrange them in order, from those that influence me least (on the
 
 * What was the easiest?
 
-Then it is worth showing that we sometimes associate the value of something with something acquired, with something a thing has had from the start, whereas it is worth changing the perspective:
+Then it is worth showing that we sometimes associate the value of something with something innate, with something a thing has had from the start, whereas it is worth changing the perspective:
 
 The value something has depends on the value we give it. Examples:
 
@@ -114,7 +114,7 @@ Let us read:
 
 * Do you often hear about Christ the Servant? Why do you think that is? (You can find the answer by checking whether you wrote down such a title during the exercise a moment ago)
 
-Peter let Jesus wash his feet. At the wedding, water was brought to Jesus so that he could resolve their crisis. How do you let Jesus serve you too?
+Peter let Jesus wash his feet. At the wedding in Cana, at His command the servants filled the jars with water so that He could resolve their crisis. How do you let Jesus serve you too?
 
 A digression here: the words "to be a servant" can have very negative connotations today. Our culture has shaped our language that way. After all, a servant is not a free person. Sometimes the very language we hear in the Church can put us off simply because we find it hard to understand today. This retreat is about having the courage to change perspective. With some effort of our own we can become familiar with this language and reach the meaning behind it.
 

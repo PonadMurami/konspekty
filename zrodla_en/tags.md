@@ -1,9 +1,9 @@
 # Outline tags (`sphinx_tags`)
 
-This file is the **canonical list of tags** used in outlines (`.rst`) via:
+This file is the **canonical list of tags** used in outlines (`.rst`) via the directive below; each tag has the form `category|id|Label`, where the category is `content`, `method` or `type`:
 
 ```rst
-.. tags:: tag1, tag2, tag3
+.. tags:: content|holy-spirit|Holy Spirit, method|discussion|Discussion, type|formative|Formative
 ```
 
 ## Rules

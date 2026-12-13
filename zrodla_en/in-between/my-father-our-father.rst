@@ -56,7 +56,7 @@ You need 5 sheets for each participant in your group.
 
 .. note:: The sheets can be collected from the printing team, most likely
           at the retreat itself. They will contain what appears in
-          point 4 of this outline.
+          the 'Awinu' part of this outline.
 
 Stop and name the good
 ======================

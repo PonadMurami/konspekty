@@ -37,7 +37,7 @@ The whole conversation begins with water—an elementary need to satisfy physica
 
     For the same God who declares that He has no need to tell us whether He is hungry did not hesitate to beg the Samaritan woman for a little water. He was thirsty… But by saying, “Give Me a drink,” the Creator was asking for love from His poor creature. He was thirsty for love… Ah! I feel it more than ever: Jesus is thirsty.
 
-    -- St. Mother Teresa of Calcutta
+    -- St. Thérèse of the Child Jesus
 
 Christ shows the human person His desires. Just as He did with the Samaritan woman, He approaches each of us and says what He desires. In this way, He provokes important questions in us about what we ourselves desire.
 

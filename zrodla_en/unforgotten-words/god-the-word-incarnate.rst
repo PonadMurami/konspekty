@@ -27,7 +27,7 @@ A moment ago we were making paper from a pulp made of "ordinary words". Let's st
 
 * How did you feel while making the paper? Can you think of another situation in your life when you "rebuilt" something?
 
-During this retreat we are trying to fight for the word. There are a great many words in our lives -- we talked about this yesterday. Trying to find "the words we are waiting for" by adding another 200 sentences to what we hear every day would achieve nothing. Such a tactic would only make the thicket of words we move through even denser. We do not want to add more. We want to change what is already there. That is what we will fight for at this meeting.
+During this retreat we are trying to fight for the word. There are a great many words in our lives -- we talked about this at the first meeting. Trying to find "the words we are waiting for" by adding another 200 sentences to what we hear every day would achieve nothing. Such a tactic would only make the thicket of words we move through even denser. We do not want to add more. We want to change what is already there. That is what we will fight for at this meeting.
 
 God Became the Word
 ===================
@@ -283,7 +283,7 @@ We are reading a prologue, that is, an important part in which the author presen
 
 * What does this account look like in the other evangelists?
 
-Luke 4:1-13 -- a long account. Detailed descriptions of the temptations. Little attention is given to the baptism scene itself.
+Luke 3:21-22; 4:1-13 -- a long account. Detailed descriptions of the temptations. Little attention is given to the baptism scene itself.
 
 Matt 3:13 - 4:11 -- a long account. Similar to Luke. A developed account of the baptism.
 

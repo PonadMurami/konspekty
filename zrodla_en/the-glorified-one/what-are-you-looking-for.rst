@@ -142,7 +142,7 @@ At the beginning of the meeting we said that God is the source. Let us now look 
 
     -- Jn 4:14
 
-We are called to become a source ourselves! Being close to God bears fruit in the fact that we no longer merely seek, but give of ourselves -- this is how our participation is expressed, thanks to openness and through courage. The prayer of St. Francis speaks beautifully about this -- let us pray it together at the end.
+We are called to become a source ourselves! Being close to God bears fruit in the fact that we no longer merely seek, but give of ourselves -- this is how our participation is expressed, thanks to openness and through courage. The prayer attributed to St. Francis speaks beautifully about this -- let us pray it together at the end.
 
 Prayer
 ======

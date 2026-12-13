@@ -31,7 +31,7 @@ Jesus could have chosen any image of an ideal community that he would have left 
 
 In our notebooks, we have a list of 75 values. We will now do individual work. It is important to complete the task according to the following three steps:
 
-1. From the above list, cross out 30 values that are least important to you
+1. From the list below, cross out 30 values that are least important to you
 2. From the remaining 45, cross out another 20 that are less important than the rest
 3. In the table, 25 values remain; cross out 19 of them so that the 6 most important to you remain
 
@@ -97,7 +97,7 @@ Simplicity is not just an aesthetic category or preference. The more complicated
 - In which experience of faith do I think it will be easiest to find a "common language" with the person next to me?
 - What, in my own subjective view, do we share in faith in Above the Walls?
 
-The Creed is the expression of seeking what we share in faith. That is why today, during the Tent of Meeting, we will meditate on this text.
+The Creed is the expression of seeking what we share in faith. That is why tomorrow, during the Tent of Meeting, we will meditate on this text.
 
 Application
 ===========

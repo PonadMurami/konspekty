@@ -25,7 +25,7 @@ Prayer to the Holy Spirit for the grace to understand His word, for the gift of 
 Text Analysis
 =============
 
-The first part of the meeting looks similar to yesterday. We read chapters 6 to 8 and try to imagine individual scenes one by one. It is worth paying attention to the scene where, after seeking, they find each other at the end of chapter 5, and analyzing the words the lovers speak to each other. Especially the bridegroom, who does not rebuke his chosen one for not opening the door to him the previous day. He finds her beaten, dirty, without clothing (because she sought her beloved at night – see Song 5:7). The second element worth devoting more attention to is the wedding itself (the sixth song – from Song 8:5), in which the spouses praise love. A love that has completely consumed them. (It is worth pointing out, for example, that the words "Set me as a seal upon your heart, as a seal upon your arm" were not written by Rubik at all – I hope this will not come as a surprise to anyone.)
+The first part of the meeting looks similar to yesterday. We read chapters 6 to 8 and try to imagine individual scenes one by one. It is worth paying attention to the scene where, after seeking, they find each other at the end of chapter 5, and analyzing the words the lovers speak to each other. Especially the bridegroom, who does not rebuke his chosen one for not opening the door to him the previous day. He finds her beaten, with her mantle taken away (because she sought her beloved at night – see Song 5:7). The second element worth devoting more attention to is the wedding itself (the sixth song – from Song 8:5), in which the spouses praise love. A love that has completely consumed them. (It is worth pointing out, for example, that the words "Set me as a seal upon your heart, as a seal upon your arm" were not written by Rubik at all – I hope this will not come as a surprise to anyone.)
 
 Characteristics of Love
 =======================
@@ -38,7 +38,7 @@ Next, let us try together with participants to list, based on the entire text, t
 
 * If not, why? What else does it encompass?
 
-Starting from these questions, let us try together with participants to determine whether love in the Song of Songs divides a person into parts that can love and are worth loving, or whether it treats the human being, the person, as a whole. Let the conclusion be the words of John Paul II from a homily on the Song of Songs:
+Starting from these questions, let us try together with participants to determine whether love in the Song of Songs divides a person into parts that can love and are worth loving, or whether it treats the human being, the person, as a whole. Let the conclusion be the words of John Paul II from his Wednesday catecheses on the Song of Songs (1984):
 
    The striving of love is a search for the perfection of life that would synthetically encompass the whole beauty of man, the beauty of soul and body.
 
@@ -76,7 +76,7 @@ One can also say that the Song of Songs is an extraordinary book in the Jewish t
 
    -- Gen 2:22-24
 
-Adam's admiration for the woman is the same admiration that the bridegroom expresses in the Song of Songs. In Genesis, moreover, it is not the woman who goes to live with her husband, but the man goes to the woman's house. In the earliest cultures, it was women who played dominant roles in social life and intrigued men, attracted them, were a mystery to them. In the Song of Songs, we already see a change in tradition regarding the place of residence after marriage, but the woman is still treated as the crown of creation.
+Adam's admiration for the woman is the same admiration that the bridegroom expresses in the Song of Songs. In Genesis, moreover, it is not the woman who goes to live with her husband, but the man goes to the woman's house. In some ancient cultures, women played important roles in social life and intrigued men, attracted them, were a mystery to them. In the Song of Songs, we already see a change in tradition regarding the place of residence after marriage, but the woman is still treated as the crown of creation.
 
 Closing Prayer
 ===============

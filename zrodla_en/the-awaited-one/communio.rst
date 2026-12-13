@@ -87,7 +87,7 @@ Communion unites us not only with Jesus but also with one another. We are bound 
 
 Let us read a passage from the Dogmatic Constitution on the Church, Lumen Gentium:
 
-    “God, however, does not make men holy and save them merely as individuals, without bond or link between one another. Rather has it pleased Him to bring men together as one people, a people which acknowledges Him in truth and serves Him in holiness.”
+    “God, however, does not make men holy and save them merely as individuals, without bond or link between one another. Rather has it pleased Him to bring men together as one people, a people which acknowledges Him in truth and serves Him in holiness.” (LG 9)
 
 * Why did it please God to sanctify and save us in a community?
 

@@ -393,7 +393,7 @@ The realization of God's saving plan on earth; acting subject: God. Human action
 
 **4. "give us this day our daily bread"**
 
-*Artos epiousios* (Greek) -- bread necessary for existence; daily = "belonging to the Lord's Day," the bread of the heavenly banquet; literally *epiousios* -- supersubstantial. In biblical tradition, bread evokes every saving gift of God: the bread of the Word, the Eucharistic bread, daily bread.
+*Artos epiousios* (Greek) -- bread necessary for existence; daily = "belonging to the Lord's Day," the bread of the heavenly banquet; literally *epi-ousios* -- 'super-essential' (CCC 2837). In biblical tradition, bread evokes every saving gift of God: the bread of the Word, the Eucharistic bread, daily bread.
 
 **2837** The Father in heaven urges us, as children of heaven, to ask for the bread of heaven.
 

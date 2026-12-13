@@ -103,6 +103,8 @@ Doubts are a "gift"! When God gives us doubts, He surely has a purpose in it, an
 
    We must constantly question our faith, ask whether we entrust it to the true God or to idols we create for ourselves.
 
+   -- Tomáš Halík
+
 **"Constantly"**! It is a normal, everyday element of faith. To run away from it means running away from mature faith (often under the pretext of looking for "true" faith...).
 
 .. centered:: THERE IS NO faith without doubts.

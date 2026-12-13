@@ -47,11 +47,11 @@ Lay out on the table slips with examples of what one can mention when saying “
 +------------------+------------------------+----------------+
 | WHATSAPP         | YOUTUBE                | INSTAGRAM      |
 +------------------+------------------------+----------------+
-| FACEBOOK         | FACEBOOK               | COOKING        |
+| FACEBOOK         | TIKTOK                 | COOKING        |
 +------------------+------------------------+----------------+
 | SNOWBOARD        | COMPUTER SCIENCE       | FLOWERS        |
 +------------------+------------------------+----------------+
-| THE BIBLE        | LITURGY                | LITURGY        |
+| THE BIBLE        | LITURGY                | PRAYER         |
 +------------------+------------------------+----------------+
 | SILENTIUM SACRUM | RETREAT                | BOWLING        |
 +------------------+------------------------+----------------+
@@ -137,7 +137,7 @@ Remaining in silence gives rise to a desire for the Word. This is the attitude o
 Summary
 =======
 
-Jesus suffered on the cross—He suffered tremendously (sometimes I feel this word has become worn out, as if it were “obvious” to us). His Passion lasted (on the cross itself) three hours. Discovering Jesus’ humanity helps us see that being God did not make it easier at all. He felt every wound exactly as any one of us would have felt it. Many would probably have fainted already on the way to Golgotha. Since Jesus experienced all desires and needs as we do, He also experienced pain as we do—the same… or perhaps even more intensely? As God He did it consciously, fully agreeing with the Father’s will; He knew that in every wound there is sin—our sin. 180 minutes of torment, and only about one minute of spoken words. How important the words Jesus left us must be. (Here we refer to the idea from the introductory conference.) They are important: just as He consciously walked to the cross, so He also knew what He wanted to tell us; He knew what He wanted to leave us with—and that is what we want to discover in the time ahead. Yet just as Jesus remained silent far more than He spoke during the crucifixion, so we too must fall silent; we must enter the silence that is necessary in order to hear what the Cross says to me—because, as Benedict XVI says:
+Jesus suffered on the cross—He suffered tremendously (sometimes I feel this word has become worn out, as if it were “obvious” to us). His Passion lasted (on the cross itself), according to tradition, about three hours. Discovering Jesus’ humanity helps us see that being God did not make it easier at all. He felt every wound exactly as any one of us would have felt it. Many would probably have fainted already on the way to Golgotha. Since Jesus experienced all desires and needs as we do, He also experienced pain as we do—the same… or perhaps even more intensely? As God He did it consciously, fully agreeing with the Father’s will; He knew that in every wound there is sin—our sin. 180 minutes of torment, and only about one minute of spoken words. How important the words Jesus left us must be. (Here we refer to the idea from the introductory conference.) They are important: just as He consciously walked to the cross, so He also knew what He wanted to tell us; He knew what He wanted to leave us with—and that is what we want to discover in the time ahead. Yet just as Jesus remained silent far more than He spoke during the crucifixion, so we too must fall silent; we must enter the silence that is necessary in order to hear what the Cross says to me—because, as Benedict XVI says:
 
     In the end you feel that in all the excess of words, something essential is lacking: entrance into Jesus’s silence, from which his word is born. If we cannot enter into this silence, we will always hear the word only on its surface and thus not really understand it.
 

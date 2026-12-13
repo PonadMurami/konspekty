@@ -138,7 +138,7 @@ We put a card on the table with the words "RESURRECTION IS MUCH ADO ABOUT NOTHIN
 Conclusions
 ===========
 
-It is difficult for us to deal with the resurrection. We are aware of the momentousness of this event, someone is constantly quoting St. Paul that "if Christ has not been raised, your faith is futile"; someone is constantly repeating that Easter is the most important feast for Christians... but do I shoulder it? Do I accept it? Is it actually important to me? Do I want it? And it is not about answering yes to all these questions now, but about wanting to stand in the truth and realize that I MAY not understand, not accept, not shoulder it, but I should not give up or be indifferent. Each of us feels that his personal faith is something important to him. And important things are worth fighting for - indeed, we must fight for them.
+It is difficult for us to deal with the resurrection. We are aware of the momentousness of this event, someone is constantly quoting St. Paul that "if Christ has not been raised, your faith is futile" (1 Cor 15:17); someone is constantly repeating that Easter is the most important feast for Christians... but do I shoulder it? Do I accept it? Is it actually important to me? Do I want it? And it is not about answering yes to all these questions now, but about wanting to stand in the truth and realize that I MAY not understand, not accept, not shoulder it, but I should not give up or be indifferent. Each of us feels that his personal faith is something important to him. And important things are worth fighting for - indeed, we must fight for them.
 
 * Would you like it to look different? Would you like more?
 

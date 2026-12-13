@@ -66,11 +66,11 @@ Today we associate the Pharisees mainly with something negative. As in any commu
 
 Let us read:
 
-    The Pharisees were **experts in understanding and interpreting Sacred Scripture**. They were essentially a party of lay people, in contrast to the priestly aristocracy of the Sadducees, yet in their conduct they tried to observe the purity rules of the Temple. The Pharisees came from the poorer strata of Jewish society and represented Jewish popular piety. **They set up schools and synagogues everywhere**. They also urged fathers of families to make sure that their **sons received an education in the Law**. The daily recitation of the "Hear, O Israel" and other parts of synagogue worship are also owed to the Pharisees. They believed in the coming of the Messiah. **Messianic hopes -- unlike the views of the Sadducees, to whom they were foreign -- were the most important part of their teaching**, visible in every part of the synagogue liturgy. This meant awaiting the kingdom of God. The Pharisaic movement developed from the end of the 3rd century BC.
+    The Pharisees were **experts in understanding and interpreting Sacred Scripture**. They were essentially a party of lay people, in contrast to the priestly aristocracy of the Sadducees, yet in their conduct they tried to observe the purity rules of the Temple. The Pharisees came from the poorer strata of Jewish society and represented Jewish popular piety. **They set up schools and synagogues everywhere**. They also urged fathers of families to make sure that their **sons received an education in the Law**. The daily recitation of the "Hear, O Israel" and other parts of synagogue worship are also owed to the Pharisees. They believed in the coming of the Messiah. **Messianic hopes -- unlike the views of the Sadducees, to whom they were foreign -- were the most important part of their teaching**, visible in every part of the synagogue liturgy. This meant awaiting the kingdom of God. The Pharisaic movement developed from the 2nd century BC.
 
-    (based on "Flavius Josephus: Antiquities of the Jews". Zygmunt Kubiak, Jan Radożycki)
+    (partly based on "Flavius Josephus: Antiquities of the Jews". Zygmunt Kubiak, Jan Radożycki, and on general studies of the period)
 
-Who on earth, then, was better prepared intellectually and spiritually to recognize the Messiah than the Pharisees? For over 200 years, several generations had read the Scriptures to prepare for his coming. They did it zealously, spreading the teaching among ordinary people with conviction and devotion. They were experts.
+Who on earth, then, was better prepared intellectually and spiritually to recognize the Messiah than the Pharisees? For about 150 years, several generations had read the Scriptures to prepare for his coming. They did it zealously, spreading the teaching among ordinary people with conviction and devotion. They were experts.
 
 * How might the Pharisees have felt when they heard St. John announce that they had not recognized the Messiah, who was not so much coming as already among them?
 
@@ -78,7 +78,7 @@ Who on earth, then, was better prepared intellectually and spiritually to recogn
 
 * What does the example described in the Gospel mean for us today?
 
-You can found a Movement that lasts 200 years and build hundreds of schools. You can express hope for the coming of the Messiah in your prayers every day. You can keep many rules. You can do all this and miss Jesus...
+You can found a Movement that lasts 150 years and build hundreds of schools. You can express hope for the coming of the Messiah in your prayers every day. You can keep many rules. You can do all this and miss Jesus...
 
 Spiritual tuning
 ================

@@ -6,7 +6,7 @@ Meeting 4. - Masks
 Notes for the animator
 =======================
 
-For this meeting we only have about 40 minutes. We don't want to bombard participants with new content here anymore, but rather focus on sharing what we have experienced. This should be a meeting where you simply talk in the group about this retreat. The outline contains questions that can help with this. A brief sharing of God's Word should also serve to summarize the retreat. A very important element of the meeting is for participants to write on the masks they have just made at LM words reflecting what, for them, is a mask that keeps them from being themselves. This is very important - participants won't have time to do it later, and each of them will need their inscribed mask for the Lightmotiv summary.
+For this meeting we only have about 40 minutes. We don't want to bombard participants with new content here anymore, but rather focus on sharing what we have experienced. This should be a meeting where you simply talk in the group about this retreat. The outline contains questions that can help with this. A brief sharing of God's Word should also serve to summarize the retreat. A very important element of the meeting is for participants to write on the masks they have just made during the leitmotif words reflecting what, for them, is a mask that keeps them from being themselves. This is very important - participants won't have time to do it later, and each of them will need their inscribed mask for the leitmotif summary.
 
 Inscriptions on masks
 =====================

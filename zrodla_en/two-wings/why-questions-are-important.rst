@@ -150,7 +150,7 @@ Let's read another text, by an observer from 1800 years ago:
 
 Faith is always a mystery hidden in the hearts of believers. We know for sure that the first Christians took faith very seriously (they faced death for confessing it). We also know that they asked a great many questions and searched for answers. We are sure that such faith is possible today too. We have no doubts, however, that "it won't do itself".
 
-.. note:: from 325 to 787, 7 ecumenical councils took place. That is one every 66 years on average.
+.. note:: from 325 to 787, 7 ecumenical councils took place. That is one every 77 years on average.
 
 The question keeps coming back: **why did they live like this, what was their motivation?** Christians are people who discovered something very important. This discovery has such power that it transforms their life and their whole surroundings. Christians are people who discovered the truth about God and themselves. We are seekers, people asking questions and listening to answers. This search itself is an experience of faith.
 
@@ -347,7 +347,7 @@ Why does the altar server strike the gong during the consecration?
     Imagine long churches in which Mass is celebrated in Latin. Meanwhile the faithful, not understanding much, pray in their own way as best they can. In a long church with poor lighting, not everyone always knew what point the liturgy had reached. Bells or a gong made it easier. We liked it and kept it, even though nowadays we could really do without it. To be blunt: sometimes we like the gong ourselves, because when our thoughts drift off (yes! Committed Christians are not always fully focused at Mass), a gong like that brings us back in an instant :).
 
 Why can't I go to heaven with my dog?
-    Because a dog does not have a soul and is not a person.
+    Because a dog does not have an immortal soul and is not a person.
 
 What does God need our ornate churches for, if heaven is probably infinitely more beautiful?
     He does not need them. Jesus clearly presented His view of splendor in the human sense in chapter 6 of the Gospel of St. Matthew: “Consider the lilies of the field, how they grow; they neither toil nor spin; yet I tell you, even Solomon in all his glory was not arrayed like one of these.“ We build churches this way because there are believers whom it helps. In our own understanding, we want to give God what is best and noblest (Cf. Jn 12:1-8). We have no doubt, however, that God does not really want anything from us - He wants us.

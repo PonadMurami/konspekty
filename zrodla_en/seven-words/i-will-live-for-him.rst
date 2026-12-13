@@ -39,9 +39,9 @@ Although it was written many centuries before Christ’s birth, the psalm contai
 
 Compare this with:
 
-    | But the others said, “Wait, let us see whether Elijah will come to save him.”
+    | He trusts in God; let God deliver him now, if he desires him; for he said, ‘I am the Son of God.’
 
-    -- Mt 27:49
+    -- Mt 27:43
 
 Also note:
 
@@ -73,7 +73,7 @@ Three attitudes
 - How does the psalmist’s attitude change throughout the whole psalm?
 - What parts can we distinguish in this psalm? Is there a visible boundary between them?
 
-We can observe three parts in this psalm, and at the same time three kinds of prayer: lament (verses 1–19), supplication (verses 20–23), and thanksgiving/praise (verses 24–32).
+We can observe three parts in this psalm, and at the same time three kinds of prayer: lament (verses 2–19), supplication (verses 20–22), and thanksgiving/praise (verses 23–32).
 
 - In what proportions are they described? What might that mean?
 - What distinguishes the parts from one another? What is characteristic of each?
