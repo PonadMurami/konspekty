@@ -3,18 +3,18 @@ Anthrakia
 
 Date de création des schémas :
     Été 2021
-Lieu des premières retraites :
+Lieu de la première retraite :
     Racibórz-Miedonia, diocèse d'Opole
 Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Retraites propres à la communauté "Ponad Murami" (Au-delà des Murs)
-Description des retraites :
-    MANQUANTE.
+    Retraite propre à la communauté Ponad Murami
+Description de la retraite :
+    La retraite accompagne saint Pierre, de la reconnaissance du Messie, à travers ses erreurs et ses chutes, jusqu'à l'amour simple de l'Eucharistie et à l'envoi : "Sois le berger de mes brebis". Elle s'inspire de l'enseignement de Mgr Grzegorz Ryś et invite à découvrir la foi comme un chemin de croissance, et non comme une suite d'examens réussis une fois pour toutes.
 
 .. only:: html
 
-    .. rubric:: Liste des schémas de réunions de groupe
+    .. rubric:: Liste des schémas de réunions en groupes
 
 .. toctree::
    je-veux-mais-je-ne-comprends-pas.rst
