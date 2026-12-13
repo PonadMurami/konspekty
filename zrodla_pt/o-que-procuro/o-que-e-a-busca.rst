@@ -6,16 +6,16 @@ Encontro 1. - O que é a busca?
 Introdução
 ==========
 
-Permitam que comece menos piedosamente:
+Permitam que comecemos de forma menos piedosa:
 
    | Corre, grita o senhor Hilário:
    | "Onde estão os meus óculos?"
    |
-   | Procura nas calças e no casaco,
+   | Procura nas calças e na sobrecasaca,
    | No sapato direito, no sapato esquerdo.
    |
-   | Tudo nas gavetas virou,
-   | Apalpa o roupão, apalpa o casaco.
+   | Revirou tudo nos armários,
+   | Apalpa o roupão, apalpa o sobretudo.
    |
    | "Escândalo! - grita - não acredito!
    | Alguém me roubou os óculos!"
@@ -32,10 +32,10 @@ Permitam que comece menos piedosamente:
    | De repente olhou para o espelho...
    | Não quer acreditar... Olha de novo.
    |
-   | Encontrou! Estão! Aconteceu que,
-   | Que os tem no próprio nariz
+   | Encontrou! Cá estão! Afinal,
+   | Tinha-os no próprio nariz
 
-   -- Julian Tuwim -- "Óculos"
+   -- Julian Tuwim -- "Os óculos"
 
 * Quem escreveu isto?
 
@@ -44,57 +44,57 @@ Permitam que comece menos piedosamente:
 Viajantes - buscadores
 ======================
 
-.. note:: ler lentamente parágrafo por parágrafo, caso adivinhem antes
+.. note:: ler devagar, parágrafo a parágrafo, para o caso de adivinharem antes do fim
 
-Vou ler-vos agora um texto mais sério. É uma certa biografia, adivinhem de quem se trata:
+Vou ler-vos agora um texto mais sério. É uma biografia; adivinhem de quem:
 
-   Nascido a 25 de agosto ou 31 de outubro de 1451 em Génova, faleceu a 20 de maio de 1506 em Valladolid. Navegador e explorador europeu.
+   Nasceu a 25 de agosto ou a 31 de outubro de 1451 em Génova e morreu a 20 de maio de 1506 em Valladolid. Navegador e explorador europeu.
 
-   Capitão da expedição que como primeira expedição na história moderna atravessou o Oceano Atlântico tropical em 1492.
+   Capitão da expedição que, pela primeira vez na história moderna, atravessou o Oceano Atlântico tropical, em 1492.
 
-   Foi nomeado almirante e primeiro vice-rei das colónias espanholas pelos seus feitos.
+   Pelos seus feitos, foi nomeado almirante e primeiro vice-rei das colónias espanholas.
 
-   Organizador e capitão de quatro expedições transatlânticas exploratórias de Espanha.
+   Organizador e capitão de quatro expedições transatlânticas de descoberta, partidas de Espanha.
 
-   A primeira navegou em três navios Santa María, Niña e Pinta sob a bandeira de Castela em busca da rota marítima ocidental para as Índias.
+   A primeira partiu em três navios, a Santa María, a Niña e a Pinta, sob a bandeira de Castela, em busca da rota marítima ocidental para as Índias.
 
    -- biografia de Cristóvão Colombo
 
-* Pelo que conhecemos mais Cristóvão Colombo? [descoberta da América]
+* Por que razão é Cristóvão Colombo mais conhecido? [pela descoberta da América]
 
-* O que procurava? [nova rota comercial para as Índias]
+* O que procurava? [uma nova rota comercial para as Índias]
 
-* Por que procurava nova rota? [na esperança de que seria mais simples e rápida]
+* Porque procurava uma nova rota? [na esperança de que fosse mais simples e mais rápida]
 
-Escrevamos as nossas descobertas [escrita no mapa do mundo preparado]
+Anotemos as nossas descobertas [registo no mapa-múndi preparado]
 
 Motivos de busca na literatura
 ================================
 
-* Conhecem alguma obra literária em que os heróis procuram algo? [ex. "Odisseia" de Homero]
+* Conhecem alguma obra literária em que os heróis procurem alguma coisa? [p. ex. a "Odisseia" de Homero]
 
-* Enumerar. Conta, para todos saberem. O que procurava o herói?
+* Digam quais. Conta-a, para que todos a conheçam. O que procurava o herói?
 
-* Como achas, por que razão o herói procurava isso?
+* Na tua opinião, porque procurava o herói aquilo?
 
-Escrevamos as nossas descobertas [escrita no mapa do mundo preparado]
+Anotemos as nossas descobertas [registo no mapa-múndi preparado]
 
 Motivos de busca no cinema
 ===========================
 
-* E conhecem algum filme em que os heróis procuram algo? [ex. "Os Caçadores da Arca Perdida", "Taken", "Identidade Bourne" - toda a trilogia]
+* E conhecem algum filme em que os heróis procurem alguma coisa? [p. ex. "Os Salteadores da Arca Perdida", "Busca Implacável", "Identidade Desconhecida" - toda a trilogia Bourne]
 
-* Enumerar. Conta, para todos saberem, do que se trata. O que procurava o herói?
+* Digam quais. Conta, para que todos saibam, de que trata o filme. O que procurava o herói?
 
-* Como achas, por que razão o herói procurava isso?
+* Na tua opinião, porque procurava o herói aquilo?
 
-Escrevamos as nossas descobertas [escrita no mapa do mundo preparado]
+Anotemos as nossas descobertas [registo no mapa-múndi preparado]
 
-Escutem agora um texto:
+Escutem agora este texto:
 
-   Era uma vez um pastor que não possuía nada além de algumas ovelhas e uma flauta feita de um ramo de sabugueiro. Não havia dia em que não tocasse nela, às vezes baixo, às vezes alto, e às vezes triste; dependendo do humor em que estava. Quando tocava as suas melodias, apoderava-se dele a saudade de algo perfeito. E as novas canções davam-lhe esperança de que isso encontraria um dia. Certo dia, quando voltou a tocar na sua flauta, notou um pássaro. Estava sentado numa árvore de sabugueiro e escutava. As suas penas brilhavam com todas as cores do arco-íris. "Oh - pensou o pastor apavorado - este é finalmente a perfeição, pela qual sempre tive saudade".
-   Escapou-se até à árvore para capturar o pássaro. Mas quando já o tinha quase nas mãos, o pássaro bateu as asas, levantou-se no ar e sentou-se nos ramos de um abeto. O desejo do pastor, que queria possuir aquele pássaro, era tão enorme que decidiu segui-lo. Quando se aproximou do abeto, o pássaro voou de novo. Nesse lugar o pastor encontrou um melro ferido, que estava em perigo, porque um gato o espreitava. Afastou então o gato e no mesmo momento avistou o pássaro colorido à beira de um tanque. Quando o pastor lá chegou, o pássaro voou. No seu lugar encontrou apenas um peixe emaranhado nas redes, que lhe pediu ajuda. Quando já libertou o peixe, avistou o pássaro no cimo de uma elevação. Correu para lá, e quando já estava muito perto, o pássaro voou novamente. No seu lugar o pastor encontrou uma flor seca pela seca, que lhe pediu ajuda. Regou-a e ao fim de um momento avistou o pássaro à beira do mar. Mas quando o pastor lá chegou, o pássaro levantou-se e voou sobre a água na direção do sol poente.
-   "Ah - pensou o pastor - este pássaro fez de mim um tolo". Desiludido partiu de regresso para as suas ovelhas. Quando caminhava pela elevação, apareceu aos seus olhos uma flor lindíssima. À beira do tanque esperava por ele o peixe, que se alegrava por poder continuar a viver. E na copa do abeto o melro cumprimentou-o com canto alegre. Então o pastor compreendeu que sentido tem a saudade que dura toda a vida pela perfeição, mesmo que não se possa capturá-la nas mãos.
+   Era uma vez um pastor que não possuía nada além de algumas ovelhas e de uma flauta feita de um ramo de sabugueiro. Não havia dia em que não a tocasse, umas vezes baixinho, outras alto, outras tristemente, conforme o seu estado de espírito. Quando tocava as suas melodias, apoderava-se dele o anseio por algo perfeito. E as novas canções davam-lhe esperança de um dia o encontrar. Certo dia, enquanto tocava de novo a sua flauta, reparou num pássaro. Estava pousado num sabugueiro e escutava. As suas penas brilhavam com todas as cores do arco-íris. "Oh - pensou o pastor, assustado - eis finalmente a perfeição por que sempre ansiei".
+   Aproximou-se da árvore às escondidas para apanhar o pássaro. Mas, quando já o tinha quase nas mãos, o pássaro bateu as asas, elevou-se no ar e pousou nos ramos de um abeto. O desejo do pastor de possuir aquele pássaro era tão grande que decidiu segui-lo. Quando se aproximou do abeto, o pássaro voou de novo. Ali o pastor encontrou um melro ferido, que estava em perigo, porque um gato o espreitava. Enxotou o gato e, nesse mesmo momento, avistou o pássaro colorido à beira de um lago. Quando o pastor lá chegou, o pássaro voou. No seu lugar encontrou apenas um peixe preso numa rede, que lhe pediu ajuda. Depois de libertar o peixe, avistou o pássaro no cimo de uma colina. Correu para lá e, quando já estava muito perto, o pássaro voou novamente. No seu lugar, o pastor encontrou uma flor ressequida pela seca, que lhe pediu ajuda. Regou-a e, pouco depois, avistou o pássaro à beira-mar. Mas, quando o pastor lá chegou, o pássaro levantou voo e afastou-se por cima da água, na direção do sol poente.
+   "Ah - pensou o pastor - este pássaro fez de mim um tolo". Desiludido, fez o caminho de volta para as suas ovelhas. Ao passar pela colina, apareceu-lhe diante dos olhos uma flor lindíssima. À beira do lago esperava-o o peixe, feliz por poder continuar a viver. E na copa do abeto o melro saudou-o com um canto alegre. Então o pastor compreendeu o sentido do anseio pela perfeição que dura a vida inteira, mesmo que não se possa agarrá-la com as mãos.
 
    -- Willi Hoffsümmer -- Desejo de perfeição
 
@@ -102,43 +102,43 @@ Escutem agora um texto:
 
 * Por que razão empreendeu a sua busca?
 
-Escrevamos as nossas descobertas [escrita no mapa do mundo preparado]
+Anotemos as nossas descobertas [registo no mapa-múndi preparado]
 
 Desejo infantil de conhecer o mundo
 ====================================
 
-* Alguém de vós tem irmãos mais novos ou tem ocasião de observar uma criança de poucos anos? [Se não houver tais pessoas é preciso partilhar a própria experiência ou opinião comum nesta área]
+* Algum de vós tem irmãos mais novos ou tem ocasião de observar uma criança pequena, de poucos anos? [Se não houver ninguém assim, é preciso partilhar a própria experiência ou o que geralmente se diz sobre o assunto]
 
-* O que é importante no cuidado de tal criança? [é preciso proteger as gavetas à altura das mãos, porque quer espreitar para todas, tirar objetos menores da boca, etc.]
+* O que é importante quando se cuida de uma criança assim? [é preciso trancar as gavetas que estão ao seu alcance, porque quer espreitar para dentro de todas, tirar-lhe da boca objetos pequenos, etc.]
 
-* Por que razão a criança assim procede? [Deseja conhecer o mundo que a rodeia]
+* Porque é que a criança se comporta assim? [Quer conhecer o mundo que a rodeia]
 
 Sagrada Escritura
 =================
 
-* E conhecem algum fragmento da Sagrada Escritura que fale de busca? Quem, o quê e por que procura?
+* E conhecem algum fragmento da Sagrada Escritura que fale de procurar? Quem procura, o quê e porquê?
 
-   * Gn 3,9-10 [O Senhor Deus chamou o homem e perguntou-lhe: "Onde estás?" Ele respondeu "Ouvi a tua voz no jardim, tive medo, porque estou nu, e escondi-me".] – Deus que procura o homem.
+   * Gn 3,9-10 [O Senhor Deus chamou o homem e disse-lhe: «Onde estás?» Ele respondeu: «Ouvi a tua voz no jardim e, cheio de medo, porque estou nu, escondi-me».] – Deus que procura o homem.
 
-   * Lc 2,41-50 [Os seus pais iam todos os anos a Jerusalém para a festa da Páscoa. Quando tinha doze anos, foram lá segundo o costume da festa. Quando regressavam após terminadas as solenidades, ficou Jesus em Jerusalém, e os seus pais não o notaram. Supondo que estava na companhia dos peregrinos, fizeram um dia de caminho e procuravam-no entre os parentes e conhecidos. Quando não o encontraram, voltaram a Jerusalém procurando-o. Apenas após três dias encontraram-no no templo, onde estava sentado entre os mestres, escutava-os e fazia perguntas. Todos os que o escutavam estavam admirados com a perspicácia da sua mente e respostas. À vista disto ficaram muito surpreendidos, e a sua Mãe disse-lhe: Filho, por que nos fizeste isto? Eis que o teu pai e eu com dor de coração te procurávamos. Mas Ele respondeu-lhes: Por que me procuráveis? Não sabíeis que devo estar naquilo que pertence ao meu Pai?] – busca do Jesus de doze anos.
+   * Lc 2,41-50 [Os pais de Jesus iam todos os anos a Jerusalém, pela festa da Páscoa. Quando Ele fez doze anos, subiram até lá, como era costume nessa festa. Ao regressarem, passados os dias festivos, o Menino Jesus ficou em Jerusalém, sem que os seus pais o soubessem. Julgando que Ele vinha na caravana, fizeram um dia de viagem e começaram a procurá-l'O entre os parentes e conhecidos. Não O encontrando, voltaram a Jerusalém, à sua procura. Passados três dias, encontraram-n'O no templo, sentado no meio dos doutores, a ouvi-los e a fazer-lhes perguntas. Todos os que O ouviam estavam maravilhados com a sua inteligência e as suas respostas. Ao vê-l'O, seus pais ficaram admirados, e sua Mãe disse-Lhe: «Filho, porque procedeste assim connosco? Teu pai e eu andávamos aflitos à tua procura». Jesus respondeu-lhes: «Porque Me procuráveis? Não sabíeis que Eu devia estar na casa de meu Pai?»] – a busca de Jesus aos doze anos.
 
-   * Mt 18,12-14 [Que vos parece? Se alguém possui cem ovelhas e uma delas se perde: não deixará as noventa e nove nas montanhas e não irá procurar aquela que se perdeu? E se conseguir encontrá-la, em verdade vos digo: alegra-se mais com ela do que com as noventa e nove que não se perderam. Assim também não é vontade do vosso Pai que está nos céus que se perca um destes pequeninos.] – busca da ovelha
+   * Mt 18,12-14 [Que vos parece? Se um homem tiver cem ovelhas e uma delas se tresmalhar, não deixará as noventa e nove nos montes, para ir à procura da que anda tresmalhada? E, se a encontrar, em verdade vos digo que se alegra mais por ela do que pelas noventa e nove que não se tresmalharam. Assim também não é da vontade de vosso Pai que está nos Céus que se perca um só destes pequeninos.] – a procura da ovelha
 
-   * Lc 19,1-10 [Depois entrou em Jericó e atravessava a cidade. E /estava ali/ certo homem, de nome Zaqueu, chefe dos publicanos e muito rico. Queria ele necessariamente ver Jesus, quem era, mas não podia devido à multidão, porque era de baixa estatura. Correu então à frente e subiu a um sicómoro, para poder vê-lo, porque por ali tinha de passar. Quando Jesus chegou àquele lugar, olhou para cima e disse-lhe: Zaqueu, desce depressa, porque hoje tenho de ficar em tua casa. Desceu então com pressa e recebeu-o cheio de alegria. E todos, vendo isto, murmuravam: Foi hospedar-se com um pecador. Mas Zaqueu levantou-se e disse ao Senhor: Senhor, eis que metade dos meus bens dou aos pobres, e se alguém prejudiquei em algo, restituo quatro vezes mais. Disse-lhe então Jesus: Hoje a salvação chegou a esta casa, porque também ele é filho de Abraão. Pois o Filho do Homem veio procurar e salvar o que estava perdido.] – Jesus veio procurar o que estava perdido
+   * Lc 19,1-10 [Jesus entrou em Jericó e começou a atravessar a cidade. Vivia ali um homem rico chamado Zaqueu, que era chefe de publicanos. Procurava ver quem era Jesus, mas, devido à multidão, não podia vê-l'O, porque era de pequena estatura. Então correu mais à frente e subiu a um sicómoro, para ver Jesus, que havia de passar por ali. Quando Jesus chegou ao local, olhou para cima e disse-lhe: «Zaqueu, desce depressa, que Eu hoje devo ficar em tua casa». Ele desceu rapidamente e recebeu Jesus com alegria. Ao verem isto, todos murmuravam, dizendo: «Foi hospedar-Se em casa de um pecador». Entretanto, Zaqueu apresentou-se ao Senhor, dizendo: «Senhor, vou dar aos pobres metade dos meus bens e, se causei qualquer prejuízo a alguém, restituirei quatro vezes mais». Disse-lhe Jesus: «Hoje entrou a salvação nesta casa, porque Zaqueu também é filho de Abraão. Com efeito, o Filho do homem veio procurar e salvar o que estava perdido».] – Jesus veio procurar o que estava perdido
 
-   * Mt 28,1-8 [Após o sábado, ao amanhecer do primeiro dia da semana veio Maria Madalena e a outra Maria ver o túmulo. E eis que houve um grande terramoto. Pois o anjo do Senhor desceu do céu, aproximou-se, afastou a pedra e sentou-se nela. A sua figura brilhava como relâmpago, e as suas vestes eram brancas como neve. De medo dele tremeram os guardas e ficaram como mortos. O anjo então falou às mulheres: Vós não temais! Pois sei que procurais Jesus Crucificado. Não está aqui, porque ressuscitou, como disse. Vinde, vede o lugar onde jazia. E ide depressa e dizei aos seus discípulos: Ressuscitou dos mortos e eis que vai à vossa frente para a Galileia. Lá o vereis. Eis o que vos disse.] – busca do ressuscitado
+   * Mt 28,1-8 [Depois do sábado, ao romper do primeiro dia da semana, Maria Madalena e a outra Maria foram visitar o sepulcro. De repente, houve um grande terramoto: o Anjo do Senhor desceu do Céu e, aproximando-se, removeu a pedra e sentou-se sobre ela. O seu aspeto era como um relâmpago e as suas vestes brancas como a neve. Os guardas, com medo dele, puseram-se a tremer e ficaram como mortos. O Anjo tomou a palavra e disse às mulheres: «Não tenhais medo; sei que buscais Jesus, o Crucificado. Não está aqui: ressuscitou, como tinha dito. Vinde ver o lugar onde jazia. Ide depressa dizer aos seus discípulos: Ele ressuscitou dos mortos e vai adiante de vós para a Galileia. Lá O vereis. Era o que tinha para vos dizer».] – a procura do Ressuscitado
 
-Escrevamos as nossas descobertas [escrita no mapa do mundo preparado]
+Anotemos as nossas descobertas [registo no mapa-múndi preparado]
 
 Resumo
 ======
 
 Reunamos as nossas descobertas.
 
-* O que procuram as pessoas de coisas materiais?
+* Que coisas materiais procuram as pessoas?
 
 * O que classificámos como objeto de buscas espirituais?
 
-* De que motivações as pessoas empreendem buscas?
+* Por que motivos as pessoas se lançam em buscas?
 
-O que descobrimos, levemo-lo connosco para a oração da noite. Para terminar oremos com oração espontânea recomendando aqueles que experimentam várias carências não por culpa própria.
+Levemos o que descobrimos para a oração da noite. Para terminar, rezemos espontaneamente, confiando a Deus aqueles que sofrem diversas carências sem culpa própria.

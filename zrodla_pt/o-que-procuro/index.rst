@@ -1,20 +1,20 @@
 O que procuro?
 ##############
 
-Tempo de criação dos conspectos:
+Tempo de criação dos esquemas:
     Outono de 2008
-Lugar dos primeiros retiros:
+Local dos primeiros retiros:
     Babice, diocese de Gliwice
-Lugar de criação dos conspectos:
+Local de criação dos esquemas:
     Diocese de Gliwice
 Grupo-alvo:
     Retiros abertos para pessoas dos 13 aos 23 anos
 Descrição dos retiros:
-    A Diaconia discerniu que são necessários retiros sobre discernimento do próprio caminho de vida. Reconhecemos que dividiríamos o tema em duas etapas - retiros "O que procuro?" e "Tomada de decisões". Antes de tomarmos decisões sobre a nossa vida devemos saber entre o quê temos escolha, devemos refletir se vemos todas as possibilidades e conseguimos encontrá-las bem - caso contrário a nossa tomada de decisões será por definição defeituosa. Estes retiros concentram-se em torno do tema do valor da busca em si mesma, tentam convencer os participantes de que não apenas o objetivo mas a própria viagem é um valor. O seu objetivo é encontrar as verdadeiras motivações e intenções por detrás das nossas escolhas. Finalmente abre a perspetiva de que somos pessoas que sempre procurarão algo, porque enquanto isso "vemos obscuramente, como que num espelho" - não é então nada de mal se procuramos, nem sempre também encontraremos.
+    A diaconia discerniu que eram necessários retiros sobre o discernimento do próprio caminho de vida. Decidimos dividir o tema em duas etapas - os retiros "O que procuro?" e "Tomada de decisões". Antes de tomarmos decisões sobre a nossa vida, temos de saber entre que opções podemos escolher, temos de refletir se vemos todas as possibilidades e se as sabemos procurar bem - caso contrário, a nossa tomada de decisões será, por definição, deficiente. Estes retiros centram-se no valor da busca em si mesma e procuram convencer os participantes de que não só a meta, mas também a própria viagem é um valor. O seu objetivo é descobrir as verdadeiras motivações e intenções que estão por detrás das nossas escolhas. Por fim, abrem a perspetiva de que somos pessoas que hão de andar sempre à procura de alguma coisa, porque, por agora, "vemos como num espelho, de maneira confusa" - não há, pois, nada de mal em procurarmos, e nem sempre havemos de encontrar.
 
 .. only:: html
 
-    .. rubric:: Índice dos conspectos de encontros em grupos
+    .. rubric:: Lista de esquemas de encontros em grupos
 
 .. toctree::
    o-que-e-a-busca.rst
