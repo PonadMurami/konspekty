@@ -33,7 +33,7 @@ Leamos:
 
     Donde no hay griego y judío, circunciso e incircunciso, bárbaro, escita, esclavo y libre, sino Cristo, que lo es todo, y en todos. Como elegidos de Dios, santos y amados, revestíos de compasión entrañable, bondad, humildad, mansedumbre, paciencia. Sobrellevaos mutuamente y perdonaos, cuando alguno tenga quejas contra otro. El Señor os ha perdonado: haced vosotros lo mismo. Y por encima de todo esto, el amor, que es el vínculo de la unidad perfecta. Que la paz de Cristo reine en vuestro corazón: a ella habéis sido convocados, en un solo cuerpo. Sed también agradecidos.
 
-    -- Col 3,11-14
+    -- Col 3,11-15
 
 * ¿Con qué frecuencia me pasa que pongo etiquetas a los demás, que los encasillo?
 

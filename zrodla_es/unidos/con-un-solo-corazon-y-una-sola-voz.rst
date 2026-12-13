@@ -84,7 +84,7 @@ Notas prácticas: Vale la pena invitar a los participantes a que adopten una pos
 
     Para que el Dios de nuestro Señor Jesucristo, el Padre de la gloria, os dé espíritu de sabiduría y revelación para conocerle plenamente.
 
-    -- Ef 1,17-18
+    -- Ef 1,17
 
     El Señor es el Espíritu; y donde está el Espíritu del Señor, hay libertad. Y todos nosotros, con el rostro descubierto, reflejamos la gloria del Señor y nos vamos transformando en su imagen con resplandor creciente, por la acción del Espíritu del Señor.
 

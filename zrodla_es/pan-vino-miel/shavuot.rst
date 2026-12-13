@@ -191,7 +191,7 @@ Dentro de un momento cada uno de nosotros recibirá su texto, con lugares para c
 
        Tened entre vosotros los sentimientos propios de Cristo Jesús. El cual, siendo de condición divina, no retuvo ávidamente el ser igual a Dios; al contrario, se despojó de sí mismo tomando la condición de esclavo, hecho semejante a los hombres. Y así, reconocido como hombre por su presencia, se humilló a sí mismo, hecho obediente hasta la muerte, y una muerte de cruz.
 
-       -- Flp 2,1-8
+       -- Flp 2,5-8
 
 
        **¿Cómo cumplió Jesús la orden de Dios?**

@@ -157,13 +157,13 @@ Leamos:
 
    Llegaron a Cafarnaún, y una vez en casa, les preguntó: «¿De qué discutíais por el camino?». Ellos callaban, pues por el camino habían discutido quién era el más importante. Se sentó, llamó a los Doce y les dijo: «Quien quiera ser el primero, que sea el último de todos y el servidor de todos».
 
-   -- Mc 9,33-34
+   -- Mc 9,33-35
 
 Toda esta situación resultó de que "salió" de los apóstoles el deseo de dominar, de ser notado o apreciado por Jesús, de ganar reconocimiento también tal vez a los ojos de otros apóstoles. Notemos qué humano es esto, qué cercano también a nosotros - ¿quién de nosotros no tiene tales necesidades, de ser elogiado, notado, de ser distinguido entre otros? Los Apóstoles eran personas comunes...y tampoco les eran ajenos conflictos de este tipo. Pero leemos que "callaban", sabían que se habían comportado de forma tonta, inmadura, insensata, y Jesús también lo sabe, pues después los instruye. Reconocieron su debilidad y dejaron de discutir.
 
    Ahora bien, cuando llegó Cefas a Antioquía, tuve que encararme con él, porque era reprensible. En efecto, antes de que llegaran algunos de parte de Santiago, comía con los gentiles; pero cuando llegaron aquellos, se fue retirando y apartando por miedo a los de la circuncisión. Los demás judíos comenzaron a simular con él, hasta el punto de que incluso Bernabé se vio arrastrado a su simulación. Pero cuando vi que no se comportaban correctamente, según la verdad del Evangelio, le dije a Pedro delante de todos: Si tú, siendo judío, vives como los gentiles y no como los judíos, ¿cómo fuerzas a los gentiles a judaizar? Nosotros somos judíos de nacimiento, no pecadores de entre los gentiles.
 
-   -- Gal 2,11-14
+   -- Gal 2,11-15
 
 Pablo habla con dureza en la carta. Está muy enfadado con Pedro - con aquel que, después de todo, fue elegido, distinguido del grupo de los doce. ¿Qué podría pensar Pedro? ¿Que este, que se ha convertido hace nada, lo va a instruir? ¿A él, que conoció personalmente a Jesús y, por si fuera poco, fue elegido por él como guía de la Iglesia? ¡Ah, no! Pero...aceptó estos reproches; resultó que Pablo tenía razón: ya en el concilio de Jerusalén (Hch 15) se había aceptado su postura. Supo aceptar la crítica.
 

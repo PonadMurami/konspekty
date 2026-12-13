@@ -33,7 +33,7 @@ Leamos:
 
     Viendo Jesús que lo rodeaba mucha gente, dio orden de cruzar a la otra orilla. Se le acercó un escriba y le dijo: «Maestro, te seguiré adonde vayas». Jesús le respondió: «Las zorras tienen madrigueras y los pájaros nidos, pero el Hijo del hombre no tiene donde reclinar la cabeza». Otro, que era de los discípulos, le dijo: «Señor, déjame ir primero a enterrar a mi padre». Jesús le replicó: «Tú, sígueme y deja que los muertos entierren a sus muertos».
 
-    -- Mt 8,18-20
+    -- Mt 8,18-22
 
 - ¿Cómo interpreto el fragmento "Jesús le respondió: «Las zorras tienen madrigueras y los pájaros nidos, pero el Hijo del hombre no tiene donde reclinar la cabeza»"?
 

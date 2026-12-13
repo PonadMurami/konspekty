@@ -132,7 +132,7 @@ Leamos:
     | Sino que acallo y modero mis deseos,
     | como un niño en brazos de su madre.
     |
-    | -- Sal 131
+    | -- Sal 131,1-2
 
 * ¿De qué manera encuentro a Dios en mi cotidianidad?
 

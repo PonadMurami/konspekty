@@ -174,7 +174,7 @@ En el Evangelio según san Marcos leemos la historia de alguien que se enfrentó
 
     -- Mc 10,17-22
 
-Interpretemos este fragmento ayudándonos de la imagen pintada por Heinrich Hoffmann.
+Interpretemos este fragmento ayudándonos de la imagen pintada por Heinrich Hofmann.
 
 .. image:: bogaty.jpg
    :align: center
@@ -217,7 +217,7 @@ Leamos:
     | Bienaventurados los perseguidos por causa de la justicia, porque de ellos es el reino de los cielos.
     | Bienaventurados vosotros cuando os insulten y os persigan y os calumnien de cualquier modo por mi causa. Alegraos y regocijaos, porque vuestra recompensa será grande en el cielo, porque de la misma manera persiguieron a los profetas anteriores a vosotros.
 
-    -- Mt 5,3-11
+    -- Mt 5,3-12
 
 Si te unes a algún club, aceptas todas sus reglas, y no eliges solo las que más te convienen (nada de religión a la carta).
 En la oración vespertina de hoy pediremos la gracia de lograr llevar a la vida aquello de lo que hemos hablado en el encuentro. La referencia más básica de un compromiso radical y serio con la fe son los 10 mandamientos. La oración de hoy será la entrega a Dios de nuestro propósito de vivir el Evangelio de forma radical.

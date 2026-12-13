@@ -122,7 +122,7 @@ Leamos:
 
     Entonces dirá el rey a los de su derecha: “Venid vosotros, benditos de mi Padre; heredad el reino preparado para vosotros desde la creación del mundo. Porque tuve hambre y me disteis de comer, tuve sed y me disteis de beber, fui forastero y me hospedasteis, estuve desnudo y me vestisteis, enfermo y me visitasteis, en la cárcel y vinisteis a verme”. Entonces los justos le contestarán: “Señor, ¿cuándo te vimos con hambre y te alimentamos, o con sed y te dimos de beber?; ¿cuándo te vimos forastero y te hospedamos, o desnudo y te vestimos?; ¿cuándo te vimos enfermo o en la cárcel y fuimos a verte?”. Y el rey les dirá: “En verdad os digo que cada vez que lo hicisteis con uno de estos, mis hermanos más pequeños, conmigo lo hicisteis”.
 
-    -- Mt 25,34-37
+    -- Mt 25,34-40
 
 * ¿En qué medida eres capaz de vivir en la perspectiva de que en cada ser humano podemos encontrar a Cristo?
 

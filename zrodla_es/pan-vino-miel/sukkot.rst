@@ -130,7 +130,7 @@ Leamos:
 
     Se alzó y fue a Sarepta. Traspasaba la puerta de la ciudad en el momento en el que una mujer viuda recogía por allí leña. Elías la llamó y le dijo: «Tráeme un poco de agua en el jarro, por favor, y beberé». Cuando ella fue a traérsela, él volvió a gritarle: «Tráeme, por favor, en tu mano un trozo de pan». Ella respondió: «Vive el Señor, tu Dios, que no me queda pan cocido; solo un puñado de harina en la orza y un poco de aceite en la alcuza. Estoy recogiendo un par de palos, entraré y prepararé el pan para mí y mi hijo, lo comeremos y luego moriremos». Pero Elías le dijo: «No temas. Entra y haz como has dicho, pero antes prepárame con la harina una pequeña torta y tráemela. Para ti y tu hijo la harás después. Porque así dice el Señor, Dios de Israel: “La orza de harina no se vaciará la alcuza de aceite no se agotará hasta el día en que el Señor conceda lluvias sobre la tierra”». Ella se fue y obró según la palabra de Elías, y comieron él, ella y su familia. Por mucho tiempo la orza de harina no se vació ni la alcuza de aceite se agotó, según la palabra que había pronunciado el Señor por boca de Elías.
 
-    -- 1 Re 17,8-16
+    -- 1 Re 17,10-16
 
 - ¿Cuál fue el resultado de su hospitalidad?
 

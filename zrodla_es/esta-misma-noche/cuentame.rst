@@ -92,7 +92,7 @@ Ez 16,8
 Ez 37,14
     Pondré mi espíritu en vosotros y viviréis; os estableceré en vuestra tierra y comprenderéis que yo, el Señor, lo digo y lo hago —oráculo del Señor—.
 
-Eclo 4,29
+Is 40,31
     Pero los que esperan en el Señor renuevan sus fuerzas, echan alas como las águilas, corren y no se fatigan, caminan y no se cansan.
 
 Lv 19,10

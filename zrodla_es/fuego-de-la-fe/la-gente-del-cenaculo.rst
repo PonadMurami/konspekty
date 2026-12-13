@@ -169,7 +169,7 @@ Leamos cierta historia conocida:
 
 	Estaban hablando de estas cosas, cuando él se presentó en medio de ellos y les dice: «Paz a vosotros». Pero ellos, aterrorizados y llenos de miedo, creían ver un espíritu. Y él les dijo: «¿Por qué os alarmáis?, ¿por qué surgen dudas en vuestro corazón? Mirad mis manos y mis pies: soy yo en persona. Palpadme y daos cuenta de que un espíritu no tiene carne y huesos, como veis que yo tengo». Dicho esto, les mostró las manos y los pies. **Pero como no acababan de creer por la alegría, y seguían atónitos**, les dijo: «¿Tenéis ahí algo de comer?». Ellos le ofrecieron un trozo de pez asado. Él lo tomó y comió delante de ellos. (...) Ellos se postraron ante él y se volvieron a Jerusalén **con gran alegría**; y estaban siempre en el templo bendiciendo a Dios.
 
-	-- Lc 24,36-42.52-53
+	-- Lc 24,36-43.52-53
 
 Recordamos en qué situación están los apóstoles después de la muerte del Maestro. Saben que debería ser diferente, pero se sienten impotentes. No ven sentido en lo que ha sucedido.
 

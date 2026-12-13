@@ -101,7 +101,7 @@ Leamos:
 
     "Si permanecéis en mi palabra, seréis verdaderamente mis discípulos, y conoceréis la verdad, y la verdad os hará libres."
 
-    -- J 8,32
+    -- J 8,31-32
 
 * ¿Cuál es la condición básica que debe cumplir cada una de nuestras elecciones?
 

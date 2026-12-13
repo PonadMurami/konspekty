@@ -57,7 +57,7 @@ Espacios dedicados
 
 Los judíos unieron, pues, el ritual ordenado de comer la comida del séder con una historia que debe despertar asombro. Intentemos mirar esta idea desde nuestra perspectiva y ver si resuena con cómo vivimos.
 
-.. note:: El animador saca el panel con el esquema de la Basílica de San Clemente en una hoja grande. San Clemente se convierte en una especie de leitmotiv de los encuentros grupales. Aparece por primera vez en la conferencia del sábado por la mañana. Luego en el encuentro grupal. Ahora aparece en este encuentro en relación con la casa. Aparecerá por última vez en el encuentro grupal del domingo. Material visual: https://ta-sama-noc.ponadmurami.pl/symbol/
+.. note:: El animador saca el panel con el esquema de la Basílica de San Clemente en una hoja grande. La Basílica de San Clemente se convierte en una especie de leitmotiv de los encuentros grupales. Aparece por primera vez en la conferencia del sábado por la mañana. Luego en el encuentro grupal. Ahora aparece en este encuentro en relación con la casa. Aparecerá por última vez en el encuentro grupal del domingo. Material visual: https://ta-sama-noc.ponadmurami.pl/symbol/
 
 .. image:: bazylika_dom-01.jpg
    :align: center

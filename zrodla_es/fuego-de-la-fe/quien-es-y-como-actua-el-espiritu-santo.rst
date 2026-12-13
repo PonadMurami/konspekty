@@ -36,7 +36,7 @@ El Espíritu Santo en el AT:
 
    El Señor dijo: «Levántate y úngelo, porque es este». Samuel tomó el cuerno de aceite y lo ungió en medio de sus hermanos. Y el espíritu del Señor vino sobre David desde aquel día en adelante. Samuel emprendió luego el camino de Ramá.
 
-   -- 1 Sm 16,13
+   -- 1 Sm 16,12-13
 
 El Espíritu en el NT:
 

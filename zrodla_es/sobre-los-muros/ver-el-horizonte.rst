@@ -225,7 +225,7 @@ Jesús durante toda su vida terrenal encontró a muchas personas - convivió con
 
    Mientras les decía esto, se acercó un jefe [de sinagoga] y, postrándose, le dijo: «Mi hija acaba de morir, pero ven, pon tu mano sobre ella y vivirá». Jesús se levantó y le siguió con sus discípulos. En esto, una mujer que padecía flujo de sangre desde hacía doce años se le acercó por detrás y tocó el borde de su manto. Pues se decía: «Con solo tocar su manto, me salvaré». Jesús se volvió y, al verla, le dijo: «¡Ánimo, hija! Tu fe te ha salvado». Y desde aquel momento quedó curada la mujer. Al llegar Jesús a casa del jefe y ver a los flautistas y el alboroto de la gente, dijo: «¡Retiraos! La niña no ha muerto, está dormida». Y se burlaban de él. Cuando echaron fuera a la gente, entró, tomó a la niña de la mano, y ella se levantó. Y se divulgó la noticia por toda aquella comarca.
 
-   -- Mt 9,18-25
+   -- Mt 9,18-26
 
 * ¿Qué sucedió durante este encuentro?
 

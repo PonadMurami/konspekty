@@ -7,7 +7,7 @@ Objetivos
 =========
 
 1. Estamos hoy en la parte "actuar" de nuestra Revisión Evangélica de la Vida. El encuentro **debe terminar con resoluciones o decisiones concretas**. De lo contrario nuestro esfuerzo no dará frutos.
-2. Los participantes **deben ver que la comunidad de la Iglesia es real** y al alcance de la mano. Debo ver la realidad concreta en la que se realiza mi camino de Hijo del Trueno.
+2. Los participantes **deben ver que la comunidad de la Iglesia es real** y al alcance de la mano. Deben ver la realidad concreta en la que se realiza su camino de Hijo del Trueno.
 3. Vencer la resistencia a anunciar el Evangelio - **cada uno de los participantes intenta dar testimonio ante el grupo**. Para quienes lo hagan por primera vez en la vida, esta será la vivencia principal del encuentro.
 
 Observaciones para el animador
@@ -213,7 +213,7 @@ Leamos:
 
     Y les dijo: «Id al mundo entero y proclamad el Evangelio a toda la creación. El que crea y sea bautizado se salvará; el que no crea será condenado. A los que crean, les acompañarán estos signos: echarán demonios en mi nombre, hablarán lenguas nuevas, cogerán serpientes en sus manos y, si beben un veneno mortal, no les hará daño. Impondrán las manos a los enfermos, y quedarán sanos».
 
-    -- Mc 16,15-20
+    -- Mc 16,15-18
 
 * ¿Cuándo fue la última vez que contaste a alguien sobre Jesús?
 

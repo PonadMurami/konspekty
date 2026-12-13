@@ -43,7 +43,7 @@ Leamos:
 
     Se acercaba la Pascua de los judíos y Jesús subió a Jerusalén. Y encontró en el templo a los vendedores de bueyes, ovejas y palomas, y a los cambistas sentados; y, haciendo un azote de cordeles, los echó a todos del templo, ovejas y bueyes; y a los cambistas les esparció las monedas y les volcó las mesas; y a los que vendían palomas les dijo: «Quitad esto de aquí: no convirtáis en un mercado la casa de mi Padre». Sus discípulos se acordaron de lo que está escrito: «El celo de tu casa me devora». Entonces intervinieron los judíos y le preguntaron: «¿Qué signos nos muestras para obrar así?». Jesús contestó: «Destruid este templo, y en tres días lo levantaré». Los judíos replicaron: «Cuarenta y seis años ha costado construir este templo, ¿y tú lo vas a levantar en tres días?». Pero él hablaba del templo de su cuerpo. Y cuando resucitó de entre los muertos, los discípulos se acordaron de que lo había dicho, y creyeron a la Escritura y a la palabra que había dicho Jesús.
 
-    -- Jn 2,13-21
+    -- Jn 2,13-22
 
 La expulsión de los vendedores del templo es una de esas escenas del Evangelio en las que conocemos un rostro un poco "diferente" del Maestro. Tratemos primero de profundizar lo más posible en el significado de su comportamiento y de sus palabras en este fragmento:
 

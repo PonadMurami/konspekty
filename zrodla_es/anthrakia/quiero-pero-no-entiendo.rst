@@ -26,7 +26,7 @@ Leamos:
 
     Él les preguntó: «Y vosotros, ¿quién decís que soy yo?». Simón Pedro tomó la palabra y dijo: «Tú eres el Mesías, el Hijo de Dios vivo». Jesús le respondió: «¡Dichoso tú, Simón, hijo de Jonás!, porque eso no te lo ha revelado nadie de carne y hueso, sino mi Padre que está en el cielo. Ahora yo te digo: tú eres Pedro, y sobre esta piedra edificaré mi Iglesia, y el poder del infierno no la derrotará. Te daré las llaves del reino de los cielos; lo que ates en la tierra quedará atado en los cielos, y lo que desates en la tierra quedará desatado en los cielos». [...] Pedro se lo llevó aparte y se puso a reprenderlo: «¡No lo permita Dios, Señor! Eso no te puede pasar». Jesús se volvió y dijo a Pedro: «¡Quítate de mi vista, Satanás! ¡Escándalo eres para mí, porque tus pensamientos no son los de Dios, sino los de los hombres!».
 
-    -- Mt 16, 13-23
+    -- Mt 16, 15-23
 
 - ¿Con qué me sorprende actualmente el Incomprensible en mi vida?
 

@@ -62,7 +62,7 @@ Hemos hablado de lo que hoy es nuestro espacio conocido y familiar. Pero así co
 
     Atenienses —dijo Pablo, de pie en medio del Areópago—, veo que sois, en todo, muy religiosos. Porque, al pasar y contemplar vuestros santuarios, encontré incluso un altar con esta inscripción: "Al Dios desconocido". Pues bien, yo os anuncio aquello que veneráis sin conocerlo. El Dios que hizo el mundo y todo lo que hay en él, el Señor del cielo y de la tierra, no habita en templos construidos por manos humanas, ni recibe culto de manos humanas como si necesitara de algo, pues Él mismo da a todos la vida, el aliento y todo. De un solo hombre hizo nacer a todo el género humano para que habitara sobre toda la superficie de la tierra. Determinó los tiempos fijados y los límites de su habitación, para que buscaran a Dios y, si era posible, lo encontraran a tientas. Pero, en realidad, no está lejos de ninguno de nosotros. Porque en Él vivimos, nos movemos y existimos, como dijeron también algunos de vuestros poetas: "Porque de su linaje somos".
 
-    -- Hch 17,22-27
+    -- Hch 17,22-28
 
 - ¿Cuándo experimento con más fuerza que existe algo más de lo que he conocido hasta ahora?
 - ¿Qué es lo que más anhelo?
@@ -108,7 +108,7 @@ A veces decimos que la fe es un camino: no estamos llamados a quedarnos quietos,
 
     Por eso doblo mis rodillas ante el Padre, de quien toma nombre toda familia en el cielo y en la tierra, para que, según la riqueza de su gloria, os conceda ser fortalecidos con poder por su Espíritu en el hombre interior; que Cristo habite por la fe en vuestros corazones, para que, arraigados y cimentados en el amor, podáis comprender con todos los santos cuál es la anchura, la longitud, la altura y la profundidad, y conocer el amor de Cristo, que supera todo conocimiento, para que quedéis llenos de toda la plenitud de Dios. Y a Aquel que puede hacer infinitamente más de lo que pedimos o entendemos, según el poder que actúa en nosotros, a Él la gloria en la Iglesia y en Cristo Jesús por todas las generaciones y por los siglos de los siglos. Amén.
 
-    -- Ef 3,14-20
+    -- Ef 3,14-21
 
 - ¿Cómo suelo viajar: planificándolo todo de principio a fin o dejando también espacio para la espontaneidad?
 - ¿Qué me guía más: la intuición o las indicaciones precisas? ¿De dónde nace eso?

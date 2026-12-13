@@ -68,7 +68,7 @@ La vida espiritual consiste en ambos aspectos, vale la pena que este taller nos 
 Leamos:
     Naamán, general del ejército del rey de Siria, era un hombre que gozaba de la estima y del favor de su señor, pues por su medio el Señor había concedido la victoria a Siria. Pero, siendo un gran militar, era leproso. Unas bandas de arameos habían hecho una incursión y habían traído de la tierra de Israel a una muchacha, que pasó al servicio de la mujer de Naamán. Dijo ella a su señora: «Ah, si mi señor pudiera presentarse ante el profeta que hay en Samaría. Él lo curaría de su lepra». Llegó Naamán con sus caballos y su carro y se detuvo a la entrada de la casa de Eliseo. Envió este un mensajero a decirle: «Ve y lávate siete veces en el Jordán. Tu carne renacerá y quedarás limpio». Naamán se puso furioso y se marchó diciendo: «Yo me había dicho: "Saldrá seguramente, se detendrá, invocará el nombre del Señor su Dios, frotará con su mano mi parte enferma y sanaré de la lepra". ¿Acaso el Abaná y el Farfar, los ríos de Damasco, no son mejores que todas las aguas de Israel? ¿No podría bañarme en ellos y quedar limpio?». Dándose la vuelta, se marchó furioso. Sus servidores se le acercaron para decirle: «Padre mío, si el profeta te hubiese mandado algo difícil, ¿no lo habrías hecho? ¡Cuánto más si te ha dicho: "Lávate y quedarás limpio"!». Bajó, pues, y se bañó en el Jordán siete veces, conforme a la palabra del hombre de Dios. Y su carne volvió a ser como la de un niño pequeño: quedó limpio.
 
-    -- 2 Re 5,1-4.9-14
+    -- 2 Re 5,1-3.9-14
 
 * ¿Qué manifestaciones de la gracia de Dios son para mí "demasiado comunes"? ¿Dónde me ocurre esperar fuegos artificiales?
 * ¿Cómo es mi apertura hacia las cosas que ya conozco espiritualmente?

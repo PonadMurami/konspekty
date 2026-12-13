@@ -35,7 +35,7 @@ Responder a la última pregunta es muy difícil. Sin embargo, podemos buscar alg
 
    Así quedaron concluidos el cielo, la tierra y todo el universo. Y habiendo concluido el día séptimo la obra que había hecho, descansó el día séptimo de toda la obra que había hecho. Y bendijo Dios el día séptimo y lo consagró, porque en él descansó de toda la obra que Dios había hecho cuando creó. Esta es la historia del cielo y de la tierra cuando fueron creados.
 
-   -- Gn 2,1-4
+   -- Gn 2,1-4a
 
 .. note:: No se puede ocultar que la creación del mundo indudablemente no fue una "ocupación cotidiana y gris" :) - sin embargo, referimos este fragmento a la división de nuestra semana.
 
