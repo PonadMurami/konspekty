@@ -6,12 +6,12 @@ Encontro 2. - Se quisermos alcançar a meta – alcançaremos?
 Objetivo
 ========
 
-Mostrar a vida como uma jornada. Minha motivação para despertar e partir em caminho.
+Mostrar a vida como uma jornada. Minha motivação para despertar e pôr-me a caminho.
 
 Oração
 ======
 
-Brevemente, espontaneamente. Proponho louvor, ação de graças pelo dom de "este tempo", pela possibilidade de **despertar**, "abrir os olhos".
+Brevemente, espontaneamente. Proponho louvor, ação de graças pelo dom "deste tempo", pela possibilidade de **despertar**, "abrir os olhos".
 
 "Os mapas não nos são necessários"
 ====================================
@@ -21,9 +21,9 @@ Brevemente, espontaneamente. Proponho louvor, ação de graças pelo dom de "est
 Leiamos certo poema:
 
    | Os mapas não nos são necessários
-   | Os guias de lado ponham
+   | Deixa de lado os guias
    | Levaremos apenas confiança em nossa viagem
-   | Nesta viagem os equipamentos não nos são necessários
+   | Nesta viagem a bagagem não nos é necessária
    | Levaremos apenas conosco alguns sonhos
    | Os mapas não nos são necessários
    | Quando a meta atrai
@@ -34,9 +34,9 @@ Leiamos certo poema:
    | Só é preciso, só é preciso, só é preciso encontrá-la!
    |
    | Os mapas não nos são necessários
-   | Os guias de lado ponham
+   | Deixa de lado os guias
    | Levaremos apenas a nós mesmos em uma bela viagem
-   | Nesta viagem os equipamentos não nos são necessários
+   | Nesta viagem a bagagem não nos é necessária
    | Nos bastam nossas mãos, nossos rostos
    | Os mapas não nos são necessários
    | Quando queremos ir
@@ -51,7 +51,7 @@ Leiamos certo poema:
 Façamo-nos perguntas sobre este poema:
 
    | Os mapas não nos são necessários
-   | Os guias de lado ponham
+   | Deixa de lado os guias
 
 * De quais "mapas" disponho em minha vida? No que me guio nas escolhas importantes?
 
@@ -62,7 +62,7 @@ Façamo-nos perguntas sobre este poema:
 Leiamos o fragmento:
 
    | Levaremos apenas confiança em nossa viagem
-   | Nesta viagem os equipamentos não nos são necessários
+   | Nesta viagem a bagagem não nos é necessária
    | Levaremos apenas conosco alguns sonhos
 
 * "Meu mundo" é digno de confiança? Quanto há de confiança em minha vida, e quanto de medo e suspeita? De onde isso vem?
@@ -73,7 +73,7 @@ Leiamos o fragmento da Sagrada Escritura:
 
    -- Mt 19,16-22
 
-* Com que "equipamento" vou? Quais experiências, lembranças me ajudam a "estar no caminho", e quais me "retêm" no lugar?
+* Com que "bagagem" vou? Quais experiências, lembranças me ajudam a "estar no caminho", e quais me "retêm" no lugar?
 
 * Como entendo os sonhos? São fantasias agradáveis, planos concretos, desejos...?
 
@@ -118,9 +118,9 @@ Leiamos o fragmento:
 Leiamos o fragmento:
 
    | Os mapas não nos são necessários
-   | Os guias de lado ponham
+   | Deixa de lado os guias
    | Levaremos apenas a nós mesmos em uma bela viagem
-   | Nesta viagem os equipamentos não nos são necessários
+   | Nesta viagem a bagagem não nos é necessária
    | Nos bastam nossas mãos, nossos rostos
 
 * Quem está ao meu lado no meu caminho? Com quem vou?
@@ -139,7 +139,7 @@ Leiamos o fragmento:
 
 * Há em mim desejo, anseio de "ouvir a voz", "partir em viagem"?
 
-* O que fazer se não há tal desejo, se me invade uma sensação de inércia, de sem sentido?
+* O que fazer se não há tal desejo, se me invade uma sensação de inércia, de falta de sentido?
 
 * Realmente depende de nós "alcançar a meta"?
 

@@ -16,7 +16,7 @@ Invocação ao Espírito Santo. Oração de súplica para abrir-nos à sua açã
 Introdução
 ==========
 
-   "[...] precisamos de fé na força dos encantos que podem nos encontrar, se apenas estivermos dispostos a nos submeter a eles. Nos momentos mais pequenos, em lugares bem conhecidos, entre aqueles que estão conosco há anos..., está escondido o fenômeno da vida, seu sabor. E tudo realmente se decide não nos gabinetes dos políticos, mas durante a escolha de um livro, um filme no cinema ou um programa de televisão. Tudo se decide no momento em que decidimos fazer uma visita ao teatro ou à filarmônica, quando planejamos um passeio, férias ou uma noite com amigos. Estas são as coisas mais simples, mais pequenas e mais cotidianas, mas é precisamente destes momentos e destas coisas mais simples que mais depende. E por isso certamente não vivemos em tempos piores que outros. Ao contrário, vivemos no momento mais maravilhoso de nossa vida, porque é nosso »agora« e nele podemos escolher a beleza, o bem e a verdade
+   "[...] precisamos de fé na força dos encantos que podem nos acontecer, se apenas estivermos dispostos a nos submeter a eles. Nos menores momentos, em lugares bem conhecidos, entre aqueles que estão conosco há anos..., está escondido o fenômeno da vida, seu sabor. E tudo realmente se decide não nos gabinetes dos políticos, mas durante a escolha de um livro, um filme no cinema ou um programa de televisão. Tudo se decide no momento em que decidimos fazer uma visita ao teatro ou à filarmônica, quando planejamos um passeio, férias ou uma noite com amigos. Estas são as coisas mais simples, menores e mais cotidianas, mas é precisamente destes momentos e destas coisas mais simples que mais depende. E por isso certamente não vivemos em tempos piores que outros. Ao contrário, vivemos no momento mais maravilhoso de nossa vida, porque é nosso »agora« e nele podemos escolher a beleza, o bem e a verdade
 
    -- Jacek Kurek -- No momento mais maravilhoso de nossa vida. Pensamentos sobre a Silésia.
 
@@ -32,7 +32,7 @@ Leiamos certo poema:
    | não tenha acontecido
    | que envie a boa sorte,
    | quando não pode dar o golpe
-   | embora seja complicado
+   | ao menos uma complicação
    | E enquanto isso me protege
    | tanto do bem quanto do mal
    | E na oferta tem há anos
@@ -43,12 +43,12 @@ Leiamos certo poema:
    | e fascinar, que sou eu
    | Meu hoje, grande hoje
    | o mais belo de todos os dias
-   | E assim me desperto há anos
+   | E assim acordo há anos
    | para dar-lhe uma nova chance
    | Manhãs com café tête-à-tête
    | para dar impulso à vida
    | antes que passe
-   | Enquanto não incomoda a falta
+   | Enquanto ainda me inquieta a falta
    | de mudanças de repertório
    | no cinema da vida
    | Embora raramente haja sorte
@@ -56,7 +56,7 @@ Leiamos certo poema:
    | Embora ontem, amanhã, hoje
    | notório déjà vu
    | Creio que me encontrará
-   | diferente de todos os dias um dia
+   | um dia diferente de todos os outros
    | Meu hoje, grande hoje
    | deve finalmente chegar
    | Parar de repente na porta
@@ -81,9 +81,9 @@ Leiamos o fragmento:
 
    | que envie a boa sorte,
    | quando não pode dar o golpe
-   | embora seja complicado
+   | ao menos uma complicação
 
-* As complicações dos planos podem ser positivas, de desenvolvimento?
+* As complicações dos planos podem ser positivas, fazer-nos crescer?
 
 Leiamos:
 
@@ -112,7 +112,7 @@ Leiamos o fragmento:
    | e fascinar, que sou eu
    | Meu hoje, grande hoje
    | o mais belo de todos os dias
-   | E assim me desperto há anos
+   | E assim acordo há anos
    | para dar-lhe uma nova chance
 
 * O que é este "meu hoje, grande hoje"?
@@ -144,7 +144,7 @@ Leiamos o fragmento:
 Leiamos o fragmento:
 
    | Creio que me encontrará
-   | diferente de todos os dias um dia
+   | um dia diferente de todos os outros
    | Meu hoje, grande hoje
    | deve finalmente chegar
    | Parar de repente na porta
@@ -153,7 +153,7 @@ Leiamos o fragmento:
 
 * "Ser eu mesmo" – o que significa para mim?
 
-* Tens experiência de fascinação de que "és tu"?
+* Você já teve a experiência de se encantar por "ser você"?
 
 Leiamos:
 
@@ -161,7 +161,7 @@ Leiamos:
 
    -- Mt 5,13-16
 
-* O que é para mim a "autenticidade vital"?
+* O que é para mim a "autenticidade de vida"?
 
 * Há em mim abertura ao tempo que me é dado, à diferença deste tempo?
 
