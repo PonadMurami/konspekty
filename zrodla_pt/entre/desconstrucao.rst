@@ -6,7 +6,7 @@ Encontro 2. - Desconstrução
 Introdução para o animador e objetivos
 ======================================
 
-Este encontro tem como objetivo despertar e~reativar a~fé através de um convite a~deixar, de forma controlada, aquilo que é conhecido e~familiar. Isso não nos acontece com facilidade -- mesmo quando sabemos que vale a~pena. No entanto, não é possível desenhar este encontro de tal forma que tenhamos a~certeza de alcançar esse objetivo. O~fato de alguém decidir ou não dar esse passo não depende de nós.
+Este encontro tem como objetivo despertar e~reativar a~fé através de um convite a~deixar, de forma controlada, aquilo que é conhecido e~familiar. Isso não nos acontece com facilidade -- mesmo quando sabemos que vale a~pena. No entanto, não é possível desenhar este encontro de tal forma que tenhamos a~certeza de alcançar esse objetivo. O~facto de alguém decidir ou não dar esse passo não depende de nós.
 
 Concentra-te naquilo que realmente está ao teu alcance. Vem para este encontro com uma convicção pessoal e~com disponibilidade para a~desconstrução e~reconstrução da tua própria fé. O~teu exemplo, a~tua atitude e~a~tua liberdade interior podem tornar-se para alguém um convite para "juntar-se" a~este caminho.
 

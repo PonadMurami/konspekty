@@ -7,7 +7,7 @@ Objetivo do encontro + introdução para o animador
 =================================================
 
 Após a oração de sábado, amadurece em nós o desejo de permanecer junto de Cristo e, ao mesmo tempo, de aguardar com alegria a sua vinda. Sabemos que em muitos aspectos da vida precisamos de conversão.
-Durante este encontro queremos conversar sobre o fato de que a conversão não é apenas um ponto de virada em nossa vida, mas um processo que, conduzido conscientemente, nos preparará para a vinda do Reino. Falamos sobre o fato de que "ficar cego" é um processo e por isso é traiçoeiro. Recuperar a visão espiritual na vida cotidiana também requer tempo - é uma boa notícia! Diariamente temos infinitas oportunidades para isso.
+Durante este encontro queremos conversar sobre o facto de que a conversão não é apenas um ponto de virada em nossa vida, mas um processo que, conduzido conscientemente, nos preparará para a vinda do Reino. Falamos sobre o facto de que "ficar cego" é um processo e por isso é traiçoeiro. Recuperar a visão espiritual na vida cotidiana também requer tempo - é uma boa notícia! Diariamente temos infinitas oportunidades para isso.
 
 Que através deste encontro se entrelace o pensamento de que podemos viver de maneira semelhante a como vivíamos até agora, mas mais conscientemente, e que é precisamente isso a metanoia - a transformação gradual do pensamento, a orientação da nossa motivação para o Reino: aquele que já está entre nós e aquele cuja chegada esperamos.
 
