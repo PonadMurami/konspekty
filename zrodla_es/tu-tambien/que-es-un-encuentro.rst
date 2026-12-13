@@ -6,8 +6,8 @@ Encuentro 2. - ¿Qué es un encuentro?
 Objetivo
 ========
 
-1. hacer conscientes a los participantes de que existen encuentros y Encuentros (con E mayúscula) y que nosotros, siendo creadores y creatores de nuestros encuentros vitales, decidimos cuáles predominarán
-2. dejarlos salir del encuentro con un intento de definir qué es un Encuentro
+1. hacer conscientes a los participantes de que existen encuentros y Encuentros (con E mayúscula) y que somos nosotros, como autores y creadores de los encuentros de nuestra vida, quienes decidimos cuáles predominarán
+2. que salgan del encuentro habiendo intentado definir qué es un Encuentro
 3. llamar la atención sobre las dificultades y sombras de los encuentros con otros
 4. mostrar la comunidad como espacio de encuentros, no siempre fáciles
 
@@ -33,13 +33,13 @@ Conversación relajada pero breve con los participantes sobre los encuentros en 
 Encuentros en la realidad vs. encuentros en lo virtual
 =======================================================
 
-Un tipo específico de encuentro, típico para nosotros, que vivimos en la era de internet, son los encuentros en la red: en chats, mensajeros, portales de redes sociales, etc.
+Un tipo específico de encuentro, típico para nosotros, que vivimos en la era de internet, son los encuentros en la red: en chats, aplicaciones de mensajería, redes sociales, etc.
 
 * Pregunta provocadora: ¿Son valiosos los encuentros en la red?
 
-Probablemente habrá alguien que responda que no o al menos estará dispuesto a polemizar con que sean encuentros valiosos. Y si no, siempre se puede recurrir a la afirmación de que "a menudo se critica Internet porque allí la gente oculta su verdadero yo, no dice la verdad, habla de tonterías porque bueno 'la juventud de hoy...' etc.). Nos dirigimos hacia iniciar la conversación en este tema no desde el clásico 'Internet superficializa las relaciones' (aunque es verdad...), lo virtual es malo, etc., sino de manera positiva, diciendo que los encuentros en la red pueden ser buenos y valiosos porque al fin y al cabo nosotros decidimos cómo se ven. PERO...
+Probablemente habrá alguien que responda que no o al menos estará dispuesto a polemizar con que sean encuentros valiosos. Y si no, siempre se puede recurrir a la afirmación de que "a menudo se critica Internet porque allí la gente oculta su verdadero yo, no dice la verdad, habla de tonterías porque bueno 'la juventud de hoy...' etc.). Queremos empezar la conversación sobre este tema no con el clásico 'Internet empobrece las relaciones' (aunque es verdad...), lo virtual es malo, etc., sino de manera positiva, diciendo que los encuentros en la red pueden ser buenos y valiosos porque, al fin y al cabo, somos nosotros quienes decidimos cómo son. PERO...
 
-...que puedan ser así no significa que siempre lo sean. Sin embargo, generalmente las leyes que rigen la red (anonimato, falta de contacto directo, emoticonos en lugar de emociones, etc., facilidad de malentendidos) llevan a que estos ENCUENTROS SON BASTANTE ESTÉRILES, NO APORTAN NADA A NUESTRA VIDA, Y SU MULTITUD LLEVA A QUE RÁPIDAMENTE OLVIDEMOS QUE FUERON.
+...que puedan ser así no significa que siempre lo sean. Sin embargo, generalmente las leyes que rigen la red (anonimato, falta de contacto directo, emoticonos en lugar de emociones, etc., facilidad de malentendidos) hacen que estos ENCUENTROS SEAN BASTANTE ESTÉRILES, NO APORTEN NADA A NUESTRA VIDA, Y QUE, AL SER TANTOS, OLVIDEMOS ENSEGUIDA QUE EXISTIERON.
 
 Visualicémoslo – elegimos dos personas, cada una recibe una hoja con un ejemplo de diálogo frecuente en internet. Las sentamos una frente a la otra y pedimos que lean el diálogo. Y segundo ejemplo – cortamos la historia del anexo en pedazos, los participantes la arman juntos. O simplemente la presentamos completa – como prefiera cada uno.
 
@@ -57,35 +57,35 @@ Visualicémoslo – elegimos dos personas, cada una recibe una hoja con un ejemp
 | -*Sabes, ya me voy.*
 | -Ok. Adiós.
 
-Luego preguntamos a los participantes sobre sus experiencias relacionadas con este tipo de "encuentros" (sospecho que pueden querer polemizar, entonces hay que tomarlo con valentía y por Dios no negar, sino solo dar a entender suavemente que el encuentro en la red no es la cumbre de los encuentros interpersonales en general). Preguntas:
+Luego preguntamos a los participantes sobre sus experiencias relacionadas con este tipo de "encuentros" (sospecho que pueden querer polemizar, entonces hay que afrontarlo con valentía y, por Dios, no negarlo, sino solo dar a entender suavemente que el encuentro en la red no es la cumbre de los encuentros interpersonales en general). Preguntas:
 
 * ¿Cuántas conversaciones mantuve en la red la semana pasada?
 
-* ¿A cuántas de ellas podría darles un tema, por ejemplo "conversación sobre la película XYZ"?, "hola, ¿qué tal en la escuela?" etc.?
+* ¿A cuántas de ellas podría ponerles un título, por ejemplo "conversación sobre la película XYZ"?, "hola, ¿qué tal en la escuela?" etc.?
 
 * ¿Con qué frecuencia me ocurren "conversaciones" al estilo de las presentadas anteriormente?
 
 Realizamos una breve comparación de encuentros en la realidad y encuentros en lo virtual. Lo haremos en 2 etapas:
 
 ETAPA 1: - Preparación para estos encuentros:
-   * ¿Cómo nos preparamos para un encuentro en la realidad y cómo para un encuentro en la red y cómo transcurre? - se puede escribir en una hoja durante la conversación con los participantes (encuentro en la realidad - cuidado del vestido, maquillaje, (¿quién de nosotros no se mira al espejo cuando sale a un encuentro con otra persona?), importancia de los gestos (¿alguna vez practicaste ante el espejo antes de un encuentro importante para ti, tal vez una cita?), contacto visual, certeza de que vamos a un encuentro con una persona viva; tal vez intentar darle a esa persona algún pequeño placer, por ejemplo flores o algún regalo? encuentro en lo virtual – puedo verme como quiero, puedo escribir lo que quiero, puedo salir cuando quiero y escribir ya vuelvo, puede caer el silencio y a nadie le molestará, no tengo que concentrarme en este encuentro - puedo escribir simultáneamente con alguien y leer información en la red)
-   * ¿Cómo vemos en relación con esto el valor de estos encuentros? ¿Cómo resulta su comparación?
+   * ¿Cómo nos preparamos para un encuentro en la realidad y cómo para un encuentro en la red y cómo transcurre? - se puede escribir en una hoja durante la conversación con los participantes (encuentro en la realidad - cuidado de la ropa, maquillaje, (¿quién de nosotros no se mira al espejo cuando sale a un encuentro con otra persona?), importancia de los gestos (¿alguna vez practicaste ante el espejo antes de un encuentro importante para ti, tal vez una cita?), contacto visual, certeza de que vamos a un encuentro con una persona viva; tal vez intentar darle a esa persona algún pequeño placer, por ejemplo flores o algún regalo? encuentro en lo virtual – puedo tener el aspecto que quiera, puedo escribir lo que quiero, puedo salir cuando quiero y escribir ya vuelvo, puede caer el silencio y a nadie le molestará, no tengo que concentrarme en este encuentro - puedo escribir simultáneamente con alguien y leer información en la red)
+   * En relación con esto, ¿cómo vemos el valor de estos encuentros? ¿Qué sale de compararlos?
 
 .. image:: komiks.*
    :align: center
 
 ETAPA 2 – Transcurso de estos encuentros:
    * Cómic - El cómic ilustra cómo en la red es fácil que haya malentendidos, cómo se pueden leer erróneamente las palabras de alguien, el comportamiento de alguien o precisamente su ausencia
-   * Se puede llevar el tema un momento con los participantes: ¿Lo conocen de algún lado, están de acuerdo? etc. Pero principalmente se trata de hacerlos reflexionar ahora sobre cómo podría verse este encuentro si estuvieran sentados uno frente al otro, si no los separara esa pantalla. Se les puede proponer preparar breves escenas que ilustren tal encuentro, por ejemplo en diferentes lugares (cafetería, parque, parada de autobús) – y animarlos a pensar en lo que ciertamente no podrían experimentar en la red. Conclusión - LOS ENCUENTROS EN LA REALIDAD PORQUE PROPORCIONAN CONTACTO DIRECTO CON EL OTRO PUEDEN PROPORCIONARNOS MÁS EXPERIENCIAS, QUEDAR MÁS EN NUESTRA MEMORIA Y POR LO TANTO TENER MAYOR SIGNIFICADO PARA NOSOTROS. PERMITEN EVITAR DECEPCIONES CAUSADAS POR LA INCERTIDUMBRE DE INTERNET Y LA NECESIDAD DE SUPOSICIONES ASÍ COMO MALENTENDIDOS RELACIONADOS CON LA LECTURA INCORRECTA DE LAS PALABRAS O INTENCIONES DE ALGUIEN.
+   * Se puede seguir un momento con el tema con los participantes: ¿les resulta familiar?, ¿están de acuerdo?, etc. Pero principalmente se trata de hacerles reflexionar ahora sobre cómo podría ser este encuentro si estuvieran sentados uno frente al otro, si no los separara esa pantalla. Se les puede proponer preparar breves escenas que ilustren tal encuentro, por ejemplo en diferentes lugares (cafetería, parque, parada de autobús) – y animarlos a pensar en lo que ciertamente no podrían experimentar en la red. Conclusión - LOS ENCUENTROS EN LA REALIDAD, AL OFRECER CONTACTO DIRECTO CON EL OTRO, PUEDEN PROPORCIONARNOS MÁS EXPERIENCIAS, QUEDAR MÁS EN NUESTRA MEMORIA Y POR LO TANTO TENER MAYOR SIGNIFICADO PARA NOSOTROS. PERMITEN EVITAR DECEPCIONES CAUSADAS POR LA INCERTIDUMBRE DE INTERNET Y LA NECESIDAD DE SUPOSICIONES ASÍ COMO MALENTENDIDOS RELACIONADOS CON LA LECTURA INCORRECTA DE LAS PALABRAS O INTENCIONES DE ALGUIEN.
 
 Calidad de los encuentros en la realidad
 =========================================
 
-Vale la pena ahora hacerse la pregunta sobre la calidad de nuestros encuentros en la realidad - cómo los vivimos, cómo se ven, etc.
+Vale la pena ahora hacerse la pregunta sobre la calidad de nuestros encuentros en la realidad - cómo los vivimos, cómo son, etc.
 
 * ¿Qué hacéis cuando os encontráis con amigos - escribid 3 actividades que siempre ocurren, sin importar qué amigo sea, qué lugar sea, etc. (sospecho que muchas veces se repetirá la actividad "hablar"...)
 
-...continuamos el tema considerando esta cuestión - cómo se relacionan las palabras "encuentro" y "charla" (¡riman! :D).
+...continuamos el tema considerando esta cuestión - cómo se relacionan las palabras "encuentro" y "charla" (¡en polaco riman! :D).
 
 * ¿Nos resulta más fácil hablar o escuchar?
 
@@ -95,16 +95,16 @@ Vale la pena ahora hacerse la pregunta sobre la calidad de nuestros encuentros e
 
 * ¿Pierde por eso valor? ¿Por qué sí/no?
 
-Búsqueda de encuentros donde no hay charla (ejemplos: dos pescadores en la pesca, velar junto a una persona inconsciente). ¿Tal vez los participantes ya tienen en su acervo de experiencias tal encuentro?
+Búsqueda de encuentros donde no hay charla (ejemplos: dos pescadores pescando, velar junto a una persona inconsciente). ¿Tal vez los participantes ya tienen en su acervo de experiencias tal encuentro?
 
-Curiosidad - sentencia: Señor, líbrame del hábito pernicioso de pensar que debo decir algo sobre cada tema y en cada ocasión.
+Como curiosidad, una sentencia: Señor, líbrame del hábito pernicioso de pensar que debo decir algo sobre cada tema y en cada ocasión.
 
-...y continuando el tema sobre la calidad de los encuentros, otra cuestión: ¿En nombre de qué nos encontramos? (por nosotros mismos, por ejemplo para no sentirnos solos, por otros - para que no se sientan solos, porque tenemos algún interés) - se pueden utilizar las fotos del inicio del encuentro. ¿Cuáles encuentros predominan? ¿Cómo siento – cuáles de ellos aportan más a mi vida? ¿Por qué?
+...y continuando el tema sobre la calidad de los encuentros, otra cuestión: ¿En nombre de qué nos encontramos? (por nosotros mismos, por ejemplo para no sentirnos solos, por otros - para que no se sientan solos, porque tenemos algún interés) - se pueden utilizar las fotos del inicio del encuentro. ¿Qué encuentros predominan? Según lo que siento, ¿cuáles de ellos aportan más a mi vida? ¿Por qué?
 
 Cuestión de encuentros y Encuentros
 ====================================
 
-En este lugar vale la pena **abordar el tema de encuentros y Encuentros**
+En este momento vale la pena **abordar el tema de encuentros y Encuentros**
 
 .. image:: spotkanie.*
    :align: center
@@ -126,7 +126,7 @@ Esta definición es interesante porque presenta cierto camino que separa encuent
 
 * ¿Sin embargo, el hecho de que un encuentro pueda tener estas 2 dimensiones significa que deberíamos esperar solo los segundos, objetivamente más valiosos? ¿Cómo se relacionan unos con otros?
 
-Se trata de que los encuentros son camino hacia los Encuentros, arena entre granos en la que buscamos perlas. Ejemplos: Venimos cada semana a la Santa Misa para una vez cada medio año vivir una experiencia mística....Bebemos después del trabajo una cerveza con los colegas, para entre otras cosas cuando llegue ESE MOMENTO detenerlo con conversación masculina antes de romper la propia familia, etc.
+Se trata de que los encuentros son camino hacia los Encuentros, la arena entre cuyos granos buscamos perlas. Ejemplos: Venimos cada semana a la Santa Misa para una vez cada medio año vivir una experiencia mística....Tomamos una cerveza con los amigos después del trabajo para, entre otras cosas, cuando llegue ESE MOMENTO, impedir con una conversación de hombre a hombre que uno de ellos rompa su propia familia, etc.
 
 Resumen de esta parte:
    **Los encuentros son diferentes, es un hecho que llenan nuestra vida. Tengo una enorme influencia sobre la calidad y forma de mis encuentros con otros. De la decisión sobre el hecho del encuentro puede depender mucho, hay Encuentros que pueden cambiar mucho.**
@@ -141,40 +141,40 @@ Después de dividir las fotos sale básicamente mitad y mitad; el encuentro de n
 La comunidad como encuentro
 ============================
 
-Ahora pasaremos a considerar la cuestión "La comunidad como espacio de encuentro" (porque nuestros retiros son sobre la comunidad)- ¿con qué encuentros tenemos que ver en la comunidad? ¿qué podemos decir sobre ellos? tal vez algunos ya tienen alguna experiencia - que cuenten sobre sus encuentros en el terreno comunitario.
+Ahora pasaremos a considerar la cuestión "La comunidad como espacio de encuentro" (porque nuestro retiro trata sobre la comunidad)- ¿con qué encuentros nos topamos en la comunidad? ¿qué podemos decir sobre ellos? tal vez algunos ya tienen alguna experiencia - que cuenten sobre sus encuentros en el terreno comunitario.
 
 .. warning:: ¡Aquí es necesario el testimonio del animador!
 
-¿Cuál es la característica más importante de los encuentros en la comunidad, qué los diferencia de los encuentros en otros espacios (en la escuela, en el lugar de trabajo) - NO HAY COMUNIDAD SIN ENCUENTROS CON E MAYÚSCULA. Si no los hay entonces tenemos que ver con un grupo, donde sí ocurren muchos encuentros, tal vez valiosos a los ojos de quienes participan en ellos...Pero en la comunidad es diferente - con el tiempo percibes que este lugar lo llenan Encuentros - que cambian, que construyen, por mucho tiempo y me atrevo a afirmar que incluso para siempre.
+¿Cuál es la característica más importante de los encuentros en la comunidad, qué los diferencia de los encuentros en otros espacios (en la escuela, en el lugar de trabajo) - NO HAY COMUNIDAD SIN ENCUENTROS CON E MAYÚSCULA. Si no los hay, estamos ante un grupo, donde sí ocurren muchos encuentros, tal vez valiosos a los ojos de quienes participan en ellos...Pero en la comunidad es diferente - con el tiempo percibes que este lugar lo llenan Encuentros - que cambian, que construyen, por mucho tiempo y me atrevo a afirmar que incluso para siempre.
 
-Pero dejemos por ahora estas comunidades nuestras, presentes, y pensemos en las comunidades de los tiempos de Jesús. ¿Cuál de ellas nos viene primero a la mente? (se trata por supuesto de los Apóstoles). ¿Cuál es nuestro conocimiento ahora sobre esta comunidad - qué comunidad eran los Apóstoles?(supongo que la mayoría de las respuestas serán determinaciones positivas...y si no, nosotros mismos dirijámonos hacia presentarlos más bien en esa luz. Los Apóstoles como comunidad de personas concordes, ¡personas santas después de todo!, que emprenden esfuerzo común y cooperación para alcanzar objetivos comunes, personas profundamente creyentes, etc.)
+Pero dejemos por ahora estas comunidades nuestras, presentes, y pensemos en las comunidades de los tiempos de Jesús. ¿Cuál de ellas nos viene primero a la mente? (se trata por supuesto de los Apóstoles). ¿Cuál es nuestro conocimiento ahora sobre esta comunidad - qué comunidad eran los Apóstoles?(supongo que la mayoría de las respuestas serán calificativos positivos...y si no, procuremos nosotros mismos presentarlos más bien bajo esa luz. Los Apóstoles como comunidad de personas que vivían en armonía, ¡personas santas después de todo!, que emprenden esfuerzo común y cooperación para alcanzar objetivos comunes, personas profundamente creyentes, etc.)
 
-Y luego poco a poco...¿pero con toda certeza podemos decir que eran una comunidad a la que solo le corresponden determinaciones positivas? ¿les iba bien y concordemente, en todo momento? ¿La cercanía de Jesús entre ellos actuaba como protección contra el pecado, la duda? Pues Jesús sabía que entre los apóstoles no siempre iba bien y concordemente, sabía también que después de Su muerte tampoco sería así, ¡y a pesar de eso deseaba esta comunidad!
+Y luego poco a poco...¿pero con toda certeza podemos decir que eran una comunidad a la que solo le corresponden calificativos positivos? ¿Vivían siempre en paz y armonía? ¿La cercanía de Jesús entre ellos actuaba como protección contra el pecado, la duda? Pues bien, Jesús sabía que entre los apóstoles no siempre había paz y armonía, sabía también que después de su muerte tampoco sería así, ¡y a pesar de eso deseaba esta comunidad!
 
-Para confirmar que en la comunidad de los apóstoles las cosas eran variadas, observemos 3 historias. TIENE UN DOBLE PROPÓSITO - LLAMAR LA ATENCIÓN SOBRE SITUACIONES CONFLICTIVAS Y DIFICULTADES, PERO AL MISMO TIEMPO MOSTRAR FORMAS DE AFRONTARLAS, FORMAS DE FUNCIONAMIENTO DE LOS PARTICIPANTES DE LA DISPUTA - el conflicto en estas historias es un aporte para mostrar formas de afrontarlo.(la forma de "observar" estas historias es para reflexionar - o todos trabajamos sobre un texto o nos dividimos en grupos y cada uno trabaja sobre uno. Pero me parece que sin embargo todos deberían trabajar sobre uno....)
+Para confirmar que en la comunidad de los apóstoles no siempre todo iba bien, observemos 3 historias. TIENE UN DOBLE PROPÓSITO - LLAMAR LA ATENCIÓN SOBRE SITUACIONES CONFLICTIVAS Y DIFICULTADES, PERO AL MISMO TIEMPO MOSTRAR FORMAS DE AFRONTARLAS, FORMAS DE FUNCIONAMIENTO DE LOS PARTICIPANTES DE LA DISPUTA - el conflicto en estas historias es un pretexto para mostrar formas de afrontarlo.(la forma de "observar" estas historias queda por pensar - o todos trabajamos sobre un texto o nos dividimos en grupos y cada uno trabaja sobre uno. Pero me parece que sin embargo todos deberían trabajar sobre uno....)
 
 Leamos:
 
-   Llegaron a Cafarnaúm. Estando en casa, les preguntó: «¿De qué discutíais por el camino?» Pero ellos callaban, porque en el camino habían discutido entre sí quién era el mayor. Se sentó, llamó a los Doce y les dijo: «Si alguno quiere ser el primero, que sea el último de todos y el servidor de todos.»
+   Llegaron a Cafarnaún, y una vez en casa, les preguntó: «¿De qué discutíais por el camino?». Ellos callaban, pues por el camino habían discutido quién era el más importante. Se sentó, llamó a los Doce y les dijo: «Quien quiera ser el primero, que sea el último de todos y el servidor de todos».
 
    -- Mc 9,33-34
 
-Toda esta situación resultó de que "salió" de los apóstoles el deseo de dominar, de ser notado o apreciado por Jesús, de ganar reconocimiento también tal vez a los ojos de otros apóstoles. Notemos qué humano es esto, qué cercano también a nosotros - ¿quién de nosotros no tiene tales necesidades, de ser elogiado, notado, de ser distinguido entre otros? Los Apóstoles eran personas comunes...y tampoco les eran ajenos conflictos de este tipo. Pero leemos que "callaban", sabían que se habían comportado tontamente, inmaduramente, no sabiamente y Jesús también lo sabe instruyéndolos después. Conocieron su debilidad y cesaron la pelea.
+Toda esta situación resultó de que "salió" de los apóstoles el deseo de dominar, de ser notado o apreciado por Jesús, de ganar reconocimiento también tal vez a los ojos de otros apóstoles. Notemos qué humano es esto, qué cercano también a nosotros - ¿quién de nosotros no tiene tales necesidades, de ser elogiado, notado, de ser distinguido entre otros? Los Apóstoles eran personas comunes...y tampoco les eran ajenos conflictos de este tipo. Pero leemos que "callaban", sabían que se habían comportado de forma tonta, inmadura, insensata, y Jesús también lo sabe, pues después los instruye. Reconocieron su debilidad y dejaron de discutir.
 
-   Cuando Pedro llegó a Antioquía, me opuse abiertamente, porque se había hecho merecedor de reproche. Pues antes de que llegaran algunos del grupo de Santiago, comía con los gentiles; pero cuando llegaron, empezó a retirarse y a separarse, por temor a los que eran de la circuncisión. Los demás judíos lo imitaron en su simulación, de manera que hasta Bernabé se dejó arrastrar por esa simulación. Cuando vi que no procedían rectamente según la verdad del Evangelio, dije a Pedro delante de todos: «Si tú, que eres judío, vives como los gentiles y no como los judíos, ¿cómo obligas a los gentiles a vivir como judíos?»
+   Ahora bien, cuando llegó Cefas a Antioquía, tuve que encararme con él, porque era reprensible. En efecto, antes de que llegaran algunos de parte de Santiago, comía con los gentiles; pero cuando llegaron aquellos, se fue retirando y apartando por miedo a los de la circuncisión. Los demás judíos comenzaron a simular con él, hasta el punto de que incluso Bernabé se vio arrastrado a su simulación. Pero cuando vi que no se comportaban correctamente, según la verdad del Evangelio, le dije a Pedro delante de todos: Si tú, siendo judío, vives como los gentiles y no como los judíos, ¿cómo fuerzas a los gentiles a judaizar? Nosotros somos judíos de nacimiento, no pecadores de entre los gentiles.
 
-   -- Gál 2,11-14
+   -- Gal 2,11-14
 
-Pablo habla con dureza en la carta. Está muy molesto con Pedro - con aquel que después de todo fue elegido, distinguido del grupo de los doce. ¿Qué podría pensar Pedro - que este que solo hace poco se convirtió lo va a instruir? ¿A él, que conoció personalmente a Jesús y para que fuera poco fue elegido por Él como guía de la Iglesia? ¡Oh no! Pero...aceptó estas acusaciones, resultó que Pablo tenía razón, en el concilio se inclinaron hacia su posición. Supo aceptar la crítica.
+Pablo habla con dureza en la carta. Está muy enfadado con Pedro - con aquel que, después de todo, fue elegido, distinguido del grupo de los doce. ¿Qué podría pensar Pedro? ¿Que este, que se ha convertido hace nada, lo va a instruir? ¿A él, que conoció personalmente a Jesús y, por si fuera poco, fue elegido por él como guía de la Iglesia? ¡Ah, no! Pero...aceptó estos reproches; resultó que Pablo tenía razón, y en el concilio se aceptó su postura. Supo aceptar la crítica.
 
-   Después de algún tiempo, Pablo dijo a Bernabé: «Volvamos ya a ver cómo están los hermanos en todas las ciudades donde hemos anunciado la palabra del Señor.» Bernabé quería llevar también a Juan, llamado Marcos; pero Pablo pedía que no llevaran consigo a aquel que los había abandonado en Panfilia y no había participado en su trabajo. Se produjo una discusión tan fuerte que se separaron: Bernabé tomó a Marcos y navegó hacia Chipre, mientras que Pablo eligió a Silas como compañero y salió, encomendado por los hermanos a la gracia del Señor.
+   Unos días más tarde, dijo Pablo a Bernabé: «Vayamos de nuevo y visitemos a los hermanos en todas las ciudades en que hemos predicado la palabra de Dios para ver cómo están». Bernabé quería llevar con ellos a Juan, llamado Marcos, pero Pablo opinaba que no debían tomar consigo al que se había separado de ellos en Panfilia y no les había acompañado en la obra. Se produjo una gran tensión, hasta el punto de que se separaron el uno del otro: Bernabé, tomando a Marcos, se embarcó para Chipre; por su parte, Pablo, eligiendo como compañero a Silas, y encomendado por los hermanos a la gracia del Señor, partió.
 
    -- Hch 15,36-41
 
-Disputa prosaica. Pero vale la pena subrayar aquí cómo Pablo y Bernabé salieron de esto - a veces es así, que es mejor separarse, para no agravar la situación. Hubo conflicto, "la disputa se agudizó" pero no se mataron de rabia - encontraron una solución.
+Disputa prosaica. Pero vale la pena subrayar aquí cómo Pablo y Bernabé salieron de esto - a veces es mejor separarse, para no agravar la situación. Hubo conflicto, "se produjo una gran tensión", pero no se mataron de rabia - encontraron una solución.
 
 NOS DIRIGIMOS HACIA LA CONCLUSIÓN...
-   * Estas situaciones nos hacen conscientes de que los Apóstoles no eran perfectos. Pero también de que nosotros hoy como miembros o futuros miembros de comunidades tampoco lo seremos. Y de eso no se trata en absoluto. Lo importante es DARSE CUENTA DE ESTO Y ACEPTARLO. Los conflictos y dificultades sí causan varios asuntos dolorosos, ofenderse, la convicción de que ya no soy capaz de encontrar un lenguaje común con alguien. Pero en estas historias Jesús también nos deja indicaciones de cómo afrontar lo que es después de todo un elemento inevitable de nuestros encuentros.
-   * Y en realidad, **paradójicamente, hay que alegrarse de que algo sucede, de que está bien, pero también de que a veces es difícil y doloroso - ¿Por qué? - Porque allí hay vida, verdadera, no de azúcar**. A veces hay que pelearse para encontrarse realmente, para enterarse de algo sobre uno mismo y sobre otros. A veces debe doler - porque después de todo el poder se perfecciona en la debilidad, aunque humanamente suene extraño. Pero para aprender tal alegría hay que convencerse a uno mismo de que los encuentros difíciles, también en la comunidad, no son un castigo del Señor Dios, sino enseñanza para cada uno de nosotros y paso hacia la madurez - vital y cristiana.
+   * Estas situaciones nos hacen ver que los Apóstoles no eran perfectos. Pero también de que nosotros hoy como miembros o futuros miembros de comunidades tampoco lo seremos. Y de eso no se trata en absoluto. Lo importante es DARSE CUENTA DE ESTO Y ACEPTARLO. Es cierto que los conflictos y las dificultades provocan cosas dolorosas: enfados, la convicción de que ya no soy capaz de encontrar un lenguaje común con alguien. Pero en estas historias Jesús también nos deja indicaciones de cómo afrontar lo que es después de todo un elemento inevitable de nuestros encuentros.
+   * Y en realidad, **paradójicamente, hay que alegrarse de que algo sucede, de que está bien, pero también de que a veces es difícil y doloroso - ¿Por qué? - Porque allí hay vida, verdadera, no edulcorada**. A veces hay que pelearse para encontrarse realmente, para enterarse de algo sobre uno mismo y sobre otros. A veces debe doler - porque, después de todo, la fuerza se realiza en la debilidad, aunque humanamente suene extraño. Pero para aprender tal alegría hay que convencerse a uno mismo de que los encuentros difíciles, también en la comunidad, no son un castigo del Señor Dios, sino enseñanza para cada uno de nosotros y paso hacia la madurez - vital y cristiana.
 
-Recopilamos los contenidos de todo el encuentro en conjunto (se puede aprovechar el resumen anterior y echar un vistazo a los objetivos del encuentro y según ellos formular algunas palabras para el cierre). Recomiendo terminar con una ronda, oral o escrita, animando a los participantes a responder a la pregunta "¿Con qué termino este encuentro?"
+Reunimos en un todo los contenidos de todo el encuentro (se puede aprovechar el resumen anterior y echar un vistazo a los objetivos del encuentro y según ellos formular algunas palabras para el cierre). Recomiendo terminar con una ronda, oral o escrita, animando a los participantes a responder a la pregunta "¿Con qué termino este encuentro?"
