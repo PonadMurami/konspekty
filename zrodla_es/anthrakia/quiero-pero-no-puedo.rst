@@ -22,12 +22,12 @@ Leamos:
 
     -- Lc 22, 31-34
 
-El tiempo de encarnar la luz en la vida por parte de San Pedro comienza con la experiencia de la sinceridad desarmante de Jesús hacia nosotros. Jesús sabe que el amor nos supera y que nos superará. Dios sabe que lo negaremos, y al mismo tiempo nos da la tarea de fortalecer la fe de los hermanos.
+El tiempo en que San Pedro lleva la luz a la vida comienza con la experiencia de la sinceridad desarmante de Jesús hacia nosotros. Jesús sabe que el amor nos supera y que nos superará. Dios sabe que lo negaremos, y al mismo tiempo nos da la tarea de fortalecer la fe de los hermanos.
 
 - ¿Qué elementos de la vida espiritual puede purificar este fragmento de una comprensión errónea?
-- ¿En qué medida en cuestiones de fe tengo en mí el consentimiento para "no estar a la altura" del amor?
+- ¿En qué medida, en cuestiones de fe, acepto en mí "no estar a la altura" del amor?
 
-Jardín
+Huerto
 ======
 
 .. note:: Durante este punto del encuentro, tengamos ante los ojos la imagen de la conferencia.
@@ -44,11 +44,11 @@ Leamos:
 
     -- Mc 14, 32-42
 
-- ¿Qué en esta imagen resuena más actualmente con mi vida?
+- ¿Qué es lo que, en esta imagen, más resuena ahora con mi vida?
 
-Muy a menudo, el fragmento anterior se interpreta en clave de perseverancia en la oración. Sin embargo, intentemos mirarlo a través del prisma de la relación con Jesús. Sabemos que Jesús sentía una enorme angustia en el Huerto. ¡Esto significa que los discípulos "no percibieron" en absoluto la tensión de Jesús, con quien después de todo compartieron la mayoría de los momentos de su vida y a quien amaban sinceramente!
+Muy a menudo, el fragmento anterior se interpreta en clave de perseverancia en la oración. Sin embargo, intentemos mirarlo a través del prisma de la relación con Jesús. Sabemos que Jesús sentía una enorme angustia en el Huerto. ¡Esto significa que los discípulos "no percibieron" en absoluto la tensión de Jesús, con quien después de todo compartían la mayoría de los momentos de su vida y a quien amaban sinceramente!
 
-- ¿Con qué frecuencia me siento "solo entre los cercanos"?
+- ¿Con qué frecuencia me siento "solo entre los míos"?
 
 Espada
 ======
@@ -61,9 +61,9 @@ Leamos:
 
 Si hace un momento San Pedro cometió un "pecado de omisión" por falta de actividad, ahora cae en el otro extremo: actividad demasiado violenta y desordenada. San Pedro claramente quiere llenar el espacio que crean para él los eventos de la historia de la salvación, pero continuamente "aplica el cincel en el lugar equivocado".
 
-- ¿Qué ideas para mi actividad en la vida he extinguido con razón, porque consideré que no era mi camino?
+- ¿Qué ideas para mi actividad en la vida he descartado con razón, porque consideré que no era mi camino?
 - ¿Qué me gustaría hacer ahora en la Iglesia para que esté en armonía conmigo?
-- ¿Cómo podemos ayudarnos a evaluar si mi elección no es demasiado violenta (espada) ni demasiado pasiva ("permanecer junto a Jesús como dormir")?
+- ¿Cómo podemos ayudarnos a evaluar si mi elección no es demasiado violenta (espada) ni demasiado pasiva ("permanecer junto a Jesús" entendido como dormir)?
 
 Hoguera
 =======
@@ -74,14 +74,14 @@ Leamos:
 
     -- Lc 22, 54-62
 
-- ¿De qué tengo miedo en la pertenencia a la comunidad de creyentes?
+- ¿Qué miedo me da pertenecer a la comunidad de creyentes?
 
-San Pedro una vez más "quiere amar, pero no puede". Esta vez no se equivoca "un poco" eligiendo el método equivocado, sino que niega directamente todo en lo que creía. Se ve toda la escena con pesar, porque casi se ve que San Pedro "no tiene oportunidad" y en un momento será hundido. Todo se desmorona.
+San Pedro una vez más "quiere amar, pero no puede". Esta vez no se equivoca "un poco" eligiendo el método equivocado, sino que niega directamente todo en lo que creía. Toda la escena se contempla con pesar, porque casi se nota que San Pedro "no tiene ninguna posibilidad" y que en un momento se hundirá. Todo se desmorona.
 
-San Pedro está solo. Separado del Maestro, separado de los discípulos. En la noche. ¿Tengo la expectativa a nivel emocional de que "mi primer papa" incluso en tales condiciones resulte ser un héroe? La tengo. Sin embargo, no sucede un "milagro de fe" sino que sucede la "consecuencia de la situación". Dios no da un Ángel de Fuego que disipe la oscuridad alrededor de San Pedro dándole una fe sobrehumana. Hay lógica, consecuencia, hay vida.
+San Pedro está solo. Separado del Maestro, separado de los discípulos. En la noche. ¿Tengo la expectativa a nivel emocional de que "mi primer papa" incluso en tales condiciones resulte ser un héroe? La tengo. Sin embargo, no sucede un "milagro de fe" sino que sucede la "consecuencia de la situación". Dios no envía un Ángel de Fuego que disipe la oscuridad alrededor de San Pedro dándole una fe sobrehumana. Hay lógica, consecuencia, hay vida.
 
 - ¿De qué manera concreta podemos ayudarnos a no encontrarnos a menudo en una situación tan difícil como San Pedro?
-- ¿La fe, el amor y la luz de quién rodeo con mi cuidado en mi vida? (¡eso no significa que asuma la responsabilidad por ella!)
+- ¿De quién son la fe, el amor y la luz que rodeo con mi cuidado en la vida? (¡eso no significa que asuma la responsabilidad por ella!)
 
 Notemos el extravío cada vez más profundo de San Pedro:
 
@@ -89,10 +89,10 @@ Notemos el extravío cada vez más profundo de San Pedro:
 2. Quiso luchar en lugar de perdonar
 3. Quiso ser creyente, y al mismo tiempo mintió
 
-Si como dijimos al principio, el cenáculo fue un lugar de "aprendizaje" y el Huerto de los Olivos y la casa del sumo sacerdote un lugar de "examen práctico", entonces San Pedro no aprobó este examen. Esta experiencia de no estar a la altura, de romper la imagen sobre uno mismo es una experiencia clave en la fe.
+Si como dijimos al principio, el cenáculo fue un lugar de "aprendizaje" y el Huerto de los Olivos y la casa del sumo sacerdote un lugar de "examen práctico", entonces San Pedro no aprobó este examen. Esta experiencia de no estar a la altura, de que se quiebre la imagen que uno tiene de sí mismo es una experiencia clave en la fe.
 
-Tumba vacía
-===========
+El sepulcro vacío
+=================
 
 Leamos:
 
@@ -100,21 +100,21 @@ Leamos:
 
     -- Jn 20, 1-10
 
-No somos creyentes porque aprobamos el examen de Dios con honores. El cristianismo es un encuentro con el Resucitado.
+No somos creyentes porque hayamos aprobado con matrícula de honor el examen de Dios. El cristianismo es un encuentro con el Resucitado.
 
-- ¿Qué me sorprendió últimamente en la fe, superó el horizonte de mis imaginaciones?
+- ¿Qué me sorprendió últimamente en la fe, superó el horizonte de lo que imaginaba?
 
-La tumba vacía es confrontativa, pero de tal manera que obliga a San Pedro a unir todo lo que escuchó de Jesús en un todo. Es una apertura a la fe, que pone patas arriba la forma de pensar actual, y por lo tanto cambia el corazón.
+El sepulcro vacío confronta, pero de tal manera que obliga a San Pedro a unir en un todo lo que había escuchado de Jesús. Es una apertura a la fe que pone patas arriba la forma de pensar que se tenía hasta entonces, y por lo tanto cambia el corazón.
 
-- ¿Qué experiencia en mi espiritualidad podría ser el equivalente de la "tumba vacía"?
+- ¿Qué experiencia en mi espiritualidad podría ser el equivalente del "sepulcro vacío"?
 
-Esta noche compartiremos la experiencia del encuentro con el Resucitado. Por definición, trataremos de contar algo que es difícil de captar y que supera nuestras imaginaciones.
+Esta noche compartiremos la experiencia del encuentro con el Resucitado. Por definición, trataremos de contar algo que es difícil de captar y que supera lo que podemos imaginar.
 
 - ¿Por qué compartimos mutuamente la fe en Jesucristo? ¿Qué aporta eso?
 
 Aplicación
 ==========
 
-No queremos imponer a los participantes una aplicación de este encuentro. **Sin embargo, tenemos esta vez una petición: que durante el relato de hoy sobre el encuentro con Jesucristo por parte de cada uno de nosotros, tratemos este tiempo como un tiempo de Anuncio, y por lo tanto un tiempo espiritual/de oración. Esto significa, por ejemplo, que mientras escuchamos a alguien que cuenta, al mismo tiempo somos benévolos con él y lo encomendamos al Altísimo**.
+No queremos imponer a los participantes una aplicación de este encuentro. **Sin embargo, tenemos esta vez una petición: que, cuando hoy cada uno de nosotros cuente su encuentro con Jesucristo, vivamos este tiempo como un tiempo de Anuncio, y por lo tanto un tiempo espiritual/de oración. Esto significa, por ejemplo, que mientras escuchamos a alguien que cuenta, al mismo tiempo somos benévolos con él y lo encomendamos al Altísimo**.
 
-El autor del esquema nota al mismo tiempo beneficios significativos de buscar una aplicación posible de realizar en las próximas 48 horas.
+El autor del esquema señala a la vez que es muy provechoso buscar una aplicación realizable en las próximas 48 horas.

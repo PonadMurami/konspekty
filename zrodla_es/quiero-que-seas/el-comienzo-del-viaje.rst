@@ -37,7 +37,7 @@ El objetivo de este punto es conocerse y crear una "pequeña comunidad". El reti
 
 El viaje tiene valor en sí mismo, no siempre el destino del viaje es lo más importante (caminar por la montaña, viajar haciendo autostop, kayak, etc.).
 
-Cada uno de nosotros es diferente, tiene diferentes experiencias, sueños, intereses, pero nos une el hecho de que todos estamos constantemente en viaje. Vamos a la escuela, a la universidad, al trabajo, a la familia, en coche, en autobús, en tren. A unos les gusta más viajar, a otros menos. A unos les encanta volar en avión, a otros les da miedo. Queremos vivir el tiempo de retiro basándonos en la descripción de la vida de uno de los viajeros del Antiguo Testamento.
+Cada uno de nosotros es diferente, tiene diferentes experiencias, sueños, intereses, pero nos une el hecho de que todos estamos constantemente de viaje. Vamos a la escuela, a la universidad, al trabajo, a la familia, en coche, en autobús, en tren. A unos les gusta más viajar, a otros menos. A unos les encanta volar en avión, a otros les da miedo. Queremos vivir el tiempo de retiro basándonos en la descripción de la vida de uno de los viajeros del Antiguo Testamento.
 
 Introducción al Libro del Génesis
 =================================
@@ -49,7 +49,7 @@ Cada uno de nosotros seguro que ha oído hablar de Abraham. Su historia se descr
 
 **Lluvia de ideas: ¿qué sabemos sobre Abraham?**
 
-.. note:: Los participantes dicen lo que saben, el animador complementa, se puede apoyar en la historia escrita de la reunión informativa – anexo. ¡ATENCIÓN! Hablamos de algunos eventos más importantes, no de todos y absolutamente no de su interpretación, porque haremos spoiler de todo el retiro :)
+.. note:: Los participantes dicen lo que saben, el animador complementa, se puede apoyar en la historia escrita del material de la reunión de animadores – anexo. ¡ATENCIÓN! Hablamos de algunos eventos más importantes, no de todos y absolutamente no de su interpretación, porque haremos spoiler de todo el retiro :)
 
 Abram sale de viaje a lo desconocido – tenía una vida ordenada, casa, esposa, riqueza, reputación, pero tenía en sí el deseo de algo más.
 
@@ -59,7 +59,7 @@ Leamos un fragmento un momento antes del comienzo de nuestra historia:
 
     -- Gn 11,31-32
 
-Canaán es la bíblica "Tierra Prometida". El padre de Abram también quería llegar allí, pero no lo logró, porque al llegar a Harán decidió que allí estaba "suficientemente bien". Se conformó con una medida a medias, pero en Abram todavía permanecía el deseo de llegar al destino original del viaje, soñaba con ello mucho tiempo después. La vocación de Dios no surge de la nada, siempre se basa en algún deseo que está en nosotros desde hace mucho tiempo, pero quizás no siempre nos damos cuenta de ello.
+Canaán es la bíblica "Tierra Prometida". El padre de Abram también quería llegar allí, pero no lo logró, porque al llegar a Harán decidió que allí estaba "suficientemente bien". Se conformó con una solución a medias, pero en Abram todavía permanecía el deseo de llegar al destino original del viaje, soñaba con ello mucho tiempo después. La vocación de Dios no surge de la nada, siempre se basa en algún deseo que está en nosotros desde hace mucho tiempo, pero quizás no siempre nos damos cuenta de ello.
 
 Aunque Abram vivió hace unos 3800 años, nos es más cercano de lo que parece. Caminamos por la misma tierra, sobre la cabeza tenemos las mismas estrellas, y en el corazón los mismos sueños, temores, esperanzas.
 
@@ -80,11 +80,11 @@ Preguntemos:
 
 * ¿Qué podía ganar, qué perder?
 
-Imaginemos a Abram antes del comienzo de nuestra historia. Tiene 75 años, una vida ordenada, esposa, vive entre su familia, es rico. Por otro lado, nunca se le dio ver Canaán, la tierra prometida, a la que quería llegar su padre. Tampoco tiene descendiente, con el que siempre soñó, su vida está incompleta.
+Imaginemos a Abram antes del comienzo de nuestra historia. Tiene 75 años, una vida ordenada, esposa, vive entre su familia, es rico. Por otro lado, nunca se le dio ver Canaán, la tierra prometida, a la que quería llegar su padre. Tampoco tiene el descendiente con el que siempre soñó; su vida está incompleta.
 
-A pesar de las apariencias, Dios no exige no se sabe qué. Abram estaba acostumbrado a viajar, su pueblo a menudo estaba en camino, él mismo ya había viajado antes de Ur de los caldeos a Harán junto con su padre. Además, Dios no le manda dejar a su familia, ni sus bienes, solo le permite llevarse todo consigo. No quiere quitarle nada, no le manda renunciar a quien es, los cambios son graduales, es importante el momento de salir al camino.
+A pesar de las apariencias, Dios no exige nada del otro mundo. Abram estaba acostumbrado a viajar, su pueblo a menudo estaba en camino, él mismo ya había viajado antes de Ur de los caldeos a Harán junto con su padre. Además, Dios no le manda dejar a su familia, ni sus bienes, solo le permite llevarse todo consigo. No quiere quitarle nada, no le manda renunciar a quien es, los cambios son graduales, es importante el momento de salir al camino.
 
-Dios se basa en nuestros sueños. Abram soñaba con un hijo y con la tierra prometida. Como sabemos, ambas cosas se cumplirían en su vida, pero no de inmediato. Dios sale con una propuesta y espera nuestro movimiento. Nosotros debemos decidir si queremos responderle y salir al camino al que nos invita.
+Dios se basa en nuestros sueños. Abram soñaba con un hijo y con la tierra prometida. Como sabemos, ambas cosas se cumplirían en su vida, pero no de inmediato. Dios nos hace una propuesta y espera nuestro movimiento. Nosotros debemos decidir si queremos responderle y salir al camino al que nos invita.
 
 Para vivir una aventura, primero hay que moverse, asumir el riesgo, la decisión de salir de casa, de la "zona de confort".
 
@@ -97,7 +97,7 @@ Tomamos muchas decisiones en la vida con diferentes consecuencias. De algunas es
 
 * ¿Qué decisiones tengo que tomar en el futuro cercano? ¿Qué conlleva? ¿Qué esperanzas y temores tengo relacionados con ellas?
 
-Abraham tomó la decisión de salir hacia Canaán, pero resultó que en su soñada tierra prometida hay hambre, que en absoluto es tan bonito allí y se vio obligado a seguir viajando:
+Abraham tomó la decisión de salir hacia Canaán, pero resultó que en su soñada tierra prometida hay hambre, que allí no era todo tan bonito y se vio obligado a seguir viajando:
 
     Y continuó Abram el viaje, yendo hacia el Neguev. Hubo hambre en el país, y Abram descendió a Egipto para residir allí, porque el hambre era grave en el país.
 

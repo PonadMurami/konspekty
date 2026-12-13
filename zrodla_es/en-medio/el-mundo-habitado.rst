@@ -17,7 +17,7 @@ En cuanto encontremos la sala (física) para nuestros encuentros, animemos a com
 - evitar comentar: no comentamos las reflexiones o experiencias de los demás
 - evitar dar consejos: no nos aconsejamos mutuamente
 
-**Como primera dinámica hemos preparado fotografías** (no hace falta imprimirlas por cuenta propia; se entregarán antes del encuentro durante el retiro) con distintos paisajes. Pedimos a los participantes que elijan una de ellas y que expliquen brevemente por qué precisamente esa, entre todas las demás. La clave no es conocer solo a los participantes, sino algún rasgo suyo, por ejemplo: "Elegí un paisaje de montaña porque me encanta caminar por la montaña. Soy Alina".
+**Como primera dinámica hemos preparado fotografías** (no hace falta imprimirlas por cuenta propia; se entregarán antes del encuentro durante el retiro) con distintos paisajes. Pedimos a los participantes que elijan una de ellas y que expliquen brevemente por qué precisamente esa, entre todas las demás. La clave no es tanto conocer a los participantes como sus rasgos de carácter, por ejemplo: "Elegí un paisaje de montaña porque me encanta caminar por la montaña. Soy Alina".
 
 Espacio conocido
 ================
@@ -58,18 +58,18 @@ Preguntas que apuntan a la esencia (libres para el grupo):
 Espacio desconocido
 ===================
 
-Hemos hablado de lo que hoy es nuestro espacio conocido y familiar. Pero así como el niño descubre con el tiempo que el mundo es más grande que el vientre materno, el cuarto que le tocó o la casa, también en nosotros aparece a menudo la sensación de que hay algo más allá de lo conocido hasta ahora. Desde hace siglos el ser humano, mirando al cielo, se hace preguntas sobre los límites del mundo conocido y sobre lo que hay mucho más allá del horizonte. San Agustín dijo: "Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti". Hay en nosotros una nostalgia a veces innombrable. Leamos:
+Hemos hablado de lo que hoy es nuestro espacio conocido y familiar. Pero así como el niño descubre con el tiempo que el mundo es más grande que el vientre materno, su habitación o la casa, también en nosotros aparece a menudo la sensación de que hay algo más allá de lo conocido hasta ahora. Desde hace siglos el ser humano, mirando al cielo, se hace preguntas sobre los límites del mundo conocido y sobre lo que hay mucho más allá del horizonte. San Agustín dijo: "Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti". Hay en nosotros una cierta nostalgia sin nombre. Leamos:
 
-    Atenienses, veo que sois, en todo, muy religiosos. Porque, al pasar y contemplar vuestros santuarios, encontré incluso un altar con esta inscripción: "Al Dios desconocido". Pues bien, yo os anuncio aquello que veneráis sin conocerlo. El Dios que hizo el mundo y todo lo que hay en él, el Señor del cielo y de la tierra, no habita en templos construidos por manos humanas, ni recibe culto de manos humanas como si necesitara de algo, pues Él mismo da a todos la vida, el aliento y todo. De un solo hombre hizo nacer a todo el género humano para que habitara sobre toda la superficie de la tierra. Determinó los tiempos fijados y los límites de su habitación, para que buscaran a Dios y, si era posible, lo encontraran a tientas. Pero, en realidad, no está lejos de ninguno de nosotros. Porque en Él vivimos, nos movemos y existimos, como dijeron también algunos de vuestros poetas: "Porque de su linaje somos".
+    Atenienses —dijo Pablo, de pie en medio del Areópago—, veo que sois, en todo, muy religiosos. Porque, al pasar y contemplar vuestros santuarios, encontré incluso un altar con esta inscripción: "Al Dios desconocido". Pues bien, yo os anuncio aquello que veneráis sin conocerlo. El Dios que hizo el mundo y todo lo que hay en él, el Señor del cielo y de la tierra, no habita en templos construidos por manos humanas, ni recibe culto de manos humanas como si necesitara de algo, pues Él mismo da a todos la vida, el aliento y todo. De un solo hombre hizo nacer a todo el género humano para que habitara sobre toda la superficie de la tierra. Determinó los tiempos fijados y los límites de su habitación, para que buscaran a Dios y, si era posible, lo encontraran a tientas. Pero, en realidad, no está lejos de ninguno de nosotros. Porque en Él vivimos, nos movemos y existimos, como dijeron también algunos de vuestros poetas: "Porque de su linaje somos".
 
-    -- Hch 17,22-27
+    -- Hch 17,22-28
 
 - ¿Cuándo experimento con más fuerza que existe algo más de lo que he conocido hasta ahora?
 - ¿Qué es lo que más anhelo?
 - ¿Cómo reconozco que en mi vida se acerca algo nuevo?
 - ¿Cuánto hay en mí de explorador? ¿Qué es lo que más me gusta explorar?
 
-Con mucha frecuencia sentimos la necesidad de nombrar de algún modo lo que todavía no tiene nombre, de definirlo: es completamente normal. Sin embargo, a veces vale la pena permanecer en ese estado en el que todavía "no sabemos de qué se trata, pero sabemos que nos importa mucho". Los griegos de Atenas levantaron un altar a una divinidad desconocida; no les molestaba rendir culto a algo que aún no habían captado del todo. En cierto modo se adelantaron al conocimiento del Evangelio. A veces también nosotros tenemos que esperar el momento adecuado, porque la fe va por delante de nuestro conocimiento. La llamada a descubrir algo nuevo puede nacer en nosotros, pero también puede ser una invitación de Dios. A lo largo de toda la historia de la salvación, el Creador llamó a personas concretas a salir de lo familiar y ponerse en camino: Abraham, Moisés, los apóstoles. Miremos ahora algunos ejemplos de esa llamada:
+Con mucha frecuencia sentimos la necesidad de nombrar de algún modo lo que todavía no tiene nombre, de definirlo: es completamente normal. Sin embargo, a veces vale la pena permanecer en ese estado en el que todavía "no sabemos de qué se trata, pero sabemos que nos importa mucho". Los griegos de Atenas levantaron un altar al Dios desconocido; no les molestaba rendir culto a algo que aún no habían captado del todo. En cierto modo se adelantaron al conocimiento del Evangelio. A veces también nosotros tenemos que esperar el momento adecuado, porque la fe va por delante de nuestro conocimiento. La llamada a descubrir algo nuevo puede nacer en nosotros, pero también puede ser una invitación de Dios. A lo largo de toda la historia de la salvación, el Creador llamó a personas concretas a salir de lo familiar y ponerse en camino: Abraham, Moisés, Elías, los apóstoles. Miremos ahora algunos ejemplos de esa llamada:
 
 .. note:: Los fragmentos los lee solo el animador de manera orientativa; no queremos profundizar en su contenido.
 
@@ -91,11 +91,11 @@ Con mucha frecuencia sentimos la necesidad de nombrar de algún modo lo que toda
 
     -- 1 Re 19,7-8
 
-**Los apóstoles (Mt 4,18-22)**
+**Los apóstoles (Mt 4,18-20)**
 
     "Mientras [Jesús] caminaba junto al mar de Galilea, vio a dos hermanos, Simón, llamado Pedro, y su hermano Andrés, que echaban la red en el lago, pues eran pescadores. Y les dijo: 'Venid en pos de mí y os haré pescadores de hombres'. Ellos, dejando al instante las redes, lo siguieron".
 
-    -- Mt 4,18-22
+    -- Mt 4,18-20
 
 Pensemos juntos:
 
@@ -108,7 +108,7 @@ A veces decimos que la fe es un camino: no estamos llamados a quedarnos quietos,
 
     Por eso doblo mis rodillas ante el Padre, de quien toma nombre toda familia en el cielo y en la tierra, para que, según la riqueza de su gloria, os conceda ser fortalecidos con poder por su Espíritu en el hombre interior; que Cristo habite por la fe en vuestros corazones, para que, arraigados y cimentados en el amor, podáis comprender con todos los santos cuál es la anchura, la longitud, la altura y la profundidad, y conocer el amor de Cristo, que supera todo conocimiento, para que quedéis llenos de toda la plenitud de Dios. Y a Aquel que puede hacer infinitamente más de lo que pedimos o entendemos, según el poder que actúa en nosotros, a Él la gloria en la Iglesia y en Cristo Jesús por todas las generaciones y por los siglos de los siglos. Amén.
 
-    -- Ef 3,14-20
+    -- Ef 3,14-21
 
 - ¿Cómo suelo viajar: planificándolo todo de principio a fin o dejando también espacio para la espontaneidad?
 - ¿Qué me guía más: la intuición o las indicaciones precisas? ¿De dónde nace eso?
@@ -120,9 +120,9 @@ Es bueno saber hacia dónde uno va, pero a veces, soltando el control y saliénd
 El Creador que se hizo habitante
 ================================
 
-El lugar originario de habitación del ser humano fue el paraíso. Desde que lo dejó, sentimos una falta dolorosa. En cierto sentido, toda nuestra vida es un viaje que puede describirse como una especie de regreso a casa. Pero Dios no sigue siendo para nosotros solo Aquel que nos creó un lugar para vivir. Leamos:
+El lugar originario de habitación del ser humano fue el paraíso. Desde que lo dejó, sentimos una falta dolorosa. En cierto sentido, toda nuestra vida es un viaje que puede describirse como una especie de regreso a casa. Pero Dios es para nosotros algo más que Aquel que nos creó un lugar para vivir. Leamos:
 
-    En el mundo estaba [la Palabra],
+    En el mundo estaba [el Verbo]; el mundo se hizo por medio de él, y el mundo no lo conoció. Vino a su casa, y los suyos no lo recibieron. Pero a cuantos lo recibieron, les dio poder de ser hijos de Dios, a los que creen en su nombre. Estos no han nacido de sangre, ni de deseo de carne, ni de deseo de varón, sino que han nacido de Dios. Y el Verbo se hizo carne y habitó entre nosotros, y hemos contemplado su gloria: gloria como del Unigénito del Padre, lleno de gracia y de verdad.
 
     -- Jn 1,10-14
 
@@ -133,4 +133,4 @@ Tratamos de volver al paraíso, pero en realidad fue el paraíso el que vino a n
 Conclusión y aplicación
 =======================
 
-Vayamos ahora a la oración de la tarde con todo nuestro sentimiento de falta, de nostalgia, con todo aquello que en nosotros todavía no tiene nombre, y entreguémoselo a Dios, que quiere estar tan cerca de nosotros como solo Él puede estar.
+Vayamos ahora a la oración de la tarde con todo nuestro sentimiento de falta, de nostalgia, con todo aquello que en nosotros todavía no tiene nombre, y entreguémoselo a Dios, que quiere estar tan cerca de nosotros como sea posible.

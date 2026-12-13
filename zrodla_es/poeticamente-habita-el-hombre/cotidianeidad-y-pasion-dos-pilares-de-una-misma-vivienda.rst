@@ -6,7 +6,7 @@ Encuentro 3. - Cotidianeidad y pasión - dos pilares de una misma vivienda
 Objetivo del Encuentro
 ======================
 
-Mostrar la armonía entre la vida cotidiana y lo extraordinario, que estas dos realidades se compenetran, y no están una al lado de la otra, encontrar un lugar de deleite en la vida cotidiana, mostrar que en gran medida nosotros decidimos cómo se verá nuestra vida.
+Mostrar la armonía entre la vida cotidiana y lo extraordinario: que estas dos realidades se compenetran, y no están simplemente una al lado de la otra; encontrar un lugar para el deleite en la vida cotidiana; mostrar que en gran medida somos nosotros quienes decidimos cómo será nuestra vida.
 
 Oración
 =======
@@ -16,54 +16,54 @@ Adaptada a las posibilidades del grupo.
 Introducción
 ============
 
-El viernes buscábamos cosas extraordinarias, lugares en nuestra vida, lo que forma nuestra identidad, nos distingue. Ayer nos preguntábamos si la rutina y la vida cotidiana son seguramente necesarias. Llegamos a la conclusión de que la vida cotidiana también es necesaria y también es un don. Pero bueno, ¿tienen que estar estas dos realidades una al lado de la otra? ¿Ahora tengo un tiempo asignado para cosas extraordinarias, pasiones, celebraciones, y en un momento volveré a esas ocupaciones grises, cotidianas y ordinarias? Queremos reflexionar sobre cómo unir estas realidades.
+El viernes buscábamos cosas extraordinarias, lugares en nuestra vida, lo que forma nuestra identidad, nos distingue. Ayer nos preguntábamos si la rutina y la vida cotidiana son de verdad necesarias. Llegamos a la conclusión de que la vida cotidiana también es necesaria y también es un don. Pero bueno, ¿tienen que estar estas dos realidades una al lado de la otra? ¿Ahora tengo un tiempo reservado para las cosas extraordinarias, las pasiones, la fiesta, y dentro de un momento volveré a las ocupaciones ordinarias, cotidianas y grises? Queremos reflexionar sobre cómo unir estas realidades.
 
 Aceptación de la vida cotidiana, santificación a través de la vida cotidiana
 ============================================================================
 
-Entregamos a Dios lo que es extraordinario y lo que es cotidiano. Para Él no hace falta separar algunas esferas de la vida mejores, más nobles, sino entregarle todo, porque Él quiere estar presente en nuestra vida cotidiana. Él está presente en ella desde el principio.
+Hemos entregado a Dios lo extraordinario y lo cotidiano. Para Él no hace falta apartar algunas esferas de la vida mejores, más nobles, sino entregarle todo, porque Él quiere estar presente en nuestra vida cotidiana. Él está presente en ella desde el principio.
 
 Leamos:
 
-   | Oh Jehová, tú me has examinado y conocido.
-   | Tú has conocido mi sentarme y mi levantarme;
-   | Has entendido desde lejos mis pensamientos.
-   | Has escudriñado mi andar y mi reposo,
-   | Y todos mis caminos te son conocidos.
-   | Pues aún no está la palabra en mi lengua,
-   | Y he aquí, oh Jehová, tú la sabes toda.
-   | Detrás y delante me rodeaste,
-   | Y sobre mí pusiste tu mano.
-   | Tal conocimiento es demasiado maravilloso para mí;
-   | Alto es, no lo puedo comprender.
+   | Señor, tú me sondeas y me conoces.
+   | Me conoces cuando me siento o me levanto,
+   | de lejos penetras mis pensamientos;
+   | distingues mi camino y mi descanso,
+   | todas mis sendas te son familiares.
+   | No ha llegado la palabra a mi lengua,
+   | y ya, Señor, te la sabes toda.
+   | Me estrechas detrás y delante,
+   | me cubres con tu palma.
+   | Tanto saber me sobrepasa,
+   | es sublime, y no lo abarco.
 
    -- Sal 139,1-6
 
-Dios sabe cuándo me siento y me levanto, ve mi acción y reposo; en esta descripción se ve la manera semítica (llamada "polarismo") de abarcar toda la realidad y la vida contenida entre dos polos extremos.
+Dios sabe cuándo me siento y me levanto, distingue mi camino y mi descanso; en esta expresión se ve la manera semítica (llamada "polarismo") de abarcar toda la realidad y toda la vida comprendida entre dos polos extremos.
 
-* ¿Elige Dios alguna parte de mi vida y actúa en ella y en otras no?
+* ¿Elige Dios alguna parte de mi vida y actúa en ella, y en otras no?
 
-* ¿Qué significa que Dios pone su mano sobre mí?
+* ¿Qué significa que Dios me cubre con su palma, que pone su mano sobre mí?
 
-* ¿Cómo Dios nos da gracias a diario, son a pesar de esta vida cotidiana o tal vez están en ella?
+* Cuando Dios nos da sus gracias a diario, ¿llegan a pesar de la vida cotidiana o quizá están en ella?
 
-Tal gracia, don de Dios, está contenida en los eventos más ordinarios de la vida gris, que dura mientras dura su ordinariedad y grisura.
+Esa gracia, don de Dios, está contenida en los acontecimientos más corrientes de la vida gris, y dura mientras duran su normalidad y su grisura.
 
-* ¿Cómo puede Dios actuar a través de la vida cotidiana? ¿Pone Él en esta vida cotidiana algunas cosas que son inusuales, tan maravillosas y por eso nos conmueven o precisamente actúa sirviéndose de esta vida cotidiana?
+* ¿Cómo puede Dios actuar a través de la vida cotidiana? ¿Pone Él en la vida cotidiana cosas fuera de lo común, maravillosas, que por eso nos conmueven, o actúa precisamente sirviéndose de la vida cotidiana?
 
-   Dios nos dirige mediante el día cotidiano con una puntería inusual
+   Dios nos guía por medio del día a día con una precisión extraordinaria
 
    -- Karl Rahner
 
-* ¿Alguna vez lavaron los platos, pelaron papas, etc.? Creo que sí...
+* ¿Habéis fregado alguna vez los platos, pelado patatas, etc.? Creo que sí...
 
-* ¿Entonces qué les parece, esta actividad pertenece a la esfera de lo sagrado o de lo profano?
+* Entonces, ¿qué os parece?, ¿esta actividad pertenece a la esfera de lo sagrado o de lo profano?
 
-* ¿No es así que cada actividad debe acercarnos a Dios?
+* ¿No es cierto que cada actividad debe acercarnos a Dios?
 
-* ¿Puede la vida cotidiana ser un medio para la santificación? Pero en tal sentido, que mientras realizamos alguna actividad rezamos u ofrecemos por alguien ¿o ya esa misma actividad puede santificar?
+* ¿Puede la vida cotidiana ser un medio para la santificación? Pero ¿en el sentido de que, mientras realizamos alguna actividad, rezamos o la ofrecemos por alguien, o en el de que la propia actividad ya puede santificar?
 
-Para un cristiano que vive en estado de gracia todo puede convertirse en un evento de esta gracia.
+Para un cristiano que vive en estado de gracia todo puede convertirse en acontecimiento de esa gracia.
 
    La ordinariedad de las cosas cotidianas es la morada del misterio silencioso de Dios y de Su gracia
 
@@ -73,18 +73,18 @@ Si hago algo con amor, entonces incluso la cosa más pequeña me santifica.
 
 * ¿Pueden tales cosas desarrollarme como persona?
 
-* ¿Si huyo de esta vida cotidiana entonces solo no cumplo la voluntad de Dios?
+* Si huyo de la vida cotidiana, ¿lo único que pasa es que no cumplo la voluntad de Dios?
 
-Huir de la vida cotidiana es huir de uno mismo, de la propia humanidad, que inseparablemente está llena también de elementos de rutina cotidiana, aburrimiento, repetibilidad.
+Huir de la vida cotidiana es huir de uno mismo, de la propia humanidad, que inseparablemente está llena también de elementos de rutina cotidiana, aburrimiento, repetición.
 
-   No podemos escapar de la vida cotidiana, ya que la llevamos con nosotros, dondequiera que vayamos, pues es nosotros – nuestro corazón cotidiano, espíritu perezoso, pequeño amor, que hace pobre y ordinario incluso lo que es grande
+   No podemos escapar de la vida cotidiana, ya que la llevamos con nosotros, dondequiera que vayamos, pues la vida cotidiana somos nosotros – nuestro corazón cotidiano, nuestro espíritu perezoso, nuestro amor pequeño, que hace mezquino y ordinario incluso lo que es grande
 
    -- Karl Rahner
 
 ¿Dónde hay lugar para el deleite?
 =================================
 
-Si la vida cotidiana es tan súper, ¿entonces para qué realmente este deleite? ¿Dónde hay lugar para él?
+Si la vida cotidiana es tan estupenda, ¿para qué sirve entonces el deleite? ¿Dónde hay lugar para él?
 
   El deleite es el comienzo de la vivencia plenamente cristiana de la vida cotidiana
 
@@ -96,26 +96,26 @@ Jesús dice que tenemos que hacernos como niños.
 
 "Solo un niño puede tomar un palo, clavarlo en la tierra y llamarlo su amigo"
 
-* ¿Están de acuerdo con esto? ¿Así tiene que verse nuestra vida?
+* ¿Estáis de acuerdo? ¿Así debe ser nuestra vida?
 
    La vida solo se puede vivir de dos maneras: o como si nada fuera un milagro, o como si todo fuera un milagro.
 
-   -- Albert Einstein
+   -- (atribuido a Albert Einstein)
 
    Ver las montañas como montañas y el agua como agua. No hay en ello nada extraordinario y por eso es tan extraordinario. Decir que algo es ordinario es una blasfemia contra el Absoluto
 
    -- John Ching-Hsiung Wu
 
-* ¿En su vida experimentan tales lugares que son al mismo tiempo ordinarios y extraordinarios? ¿Tales donde el deleite y la vida cotidiana están reconciliados entre sí?
+* ¿Encontráis en vuestra vida lugares que son a la vez ordinarios y extraordinarios? ¿Lugares donde el deleite y la vida cotidiana están reconciliados?
 
-* ¿Y tienen así que hay algunas dos esferas en general no relacionadas entre sí, pero que entre ellas hay armonía? (por ejemplo, tienes una pasión, pero no libras continuamente una batalla por ello con los padres, sino que tienes una vida familiar unida con aquello que te apasiona)
+* ¿Y os pasa que tenéis dos esferas sin ninguna relación entre sí, pero entre las que hay armonía? (por ejemplo, tienes una pasión, pero no libras continuamente una batalla por ello con los padres, sino que tienes una vida familiar unida con aquello que te apasiona)
 
-* ¿O tal vez es así que no se puede reconciliar en su caso y punto?
+* ¿O quizá en vuestro caso no hay manera de conciliarlo, y punto?
 
 La Eucaristía sacramento de la vida cotidiana
 =============================================
 
-* ¿Qué realidad es tal unión perfecta de la vida cotidiana y lo extraordinario?
+* ¿Qué realidad es esa unión perfecta de la vida cotidiana y lo extraordinario?
 
 Diariamente en cada iglesia se celebra la Eucaristía. Precisamente a la Eucaristía Karl Rahner la llama el sacramento de la vida cotidiana.
 
@@ -126,7 +126,7 @@ Creo que no se puede llamar cosa ordinaria al hecho de que Dios desciende a la t
 En los momentos más pequeños está oculto el sabor de la vida
 ============================================================
 
-* ¿Qué piensan, se pueden unir tales cosas extraordinarias - como lo es cada Eucaristía - y ordinarias - como el hecho de que es diariamente?
+* ¿Qué pensáis, se pueden unir cosas tan extraordinarias - como lo es cada Eucaristía - y tan ordinarias - como el hecho de que se celebre a diario?
 
 * ¿Es fácil vivir de tal manera que estén unidas otras realidades extremas, por ejemplo nuestra pasión y el plan rutinario del día?
 
@@ -136,23 +136,23 @@ Tenemos que hacer el esfuerzo de hacer preguntas, de buscar. Nuestras pasiones n
 
 * ¿Lucho yo por darle sabor a mi vida?
 
-* ¿Qué elecciones hago así a diario (porque estas elecciones también tienen influencia en la forma de mi vida)? ¿Elijo cosas de nivel, que me desarrollarán o tales de "cultura inferior"? (¿Una película valiosa o alguna tonta o tal vez teatro o filarmónica?)
+* ¿Qué elecciones hago en el día a día (porque también estas elecciones influyen en la forma de mi vida)? ¿Elijo cosas de calidad, que me hagan crecer, o de "cultura de bajo nivel"? (¿Una película valiosa o una tonta, o tal vez el teatro o la filarmónica?)
 
-.. note:: No se trata aquí de imponer que el teatro es mejor que el cine, si alguien se fascina con el cine, entonces este será mejor para él. Ir a una película tonta tampoco es nada malo
+.. note:: No se trata aquí de imponer que el teatro es mejor que el cine, si a alguien le apasiona el cine, para él será mejor el cine. Ir a una película tonta tampoco es nada malo
 
-De estos asuntos y elecciones más simples, más pequeños y más cotidianos depende lo más. En cada momento, en cada instante de nuestra vida podemos elegir el bien, la belleza y la verdad.
+De los asuntos y las elecciones más simples, más pequeños y más cotidianos es de lo que más depende todo. En cada momento, en cada instante de nuestra vida podemos elegir el bien, la belleza y la verdad.
 
 Resumen
 =======
 
-   Creo que la manera más hermosa de conocerse a uno mismo y los lugares alrededor es despertar en uno mismo el deleite. Deleite por el hombre qué difícil arte, por la puesta de sol, por la esbeltez de la torre, por el sueño, por el invierno, por el nacimiento y ojalá nos fuera dado por la muerte este deleite es nuestra oportunidad de supervivencia en el mundo. Y es un mundo de arrogancia, indiferencia, rugido furioso de anuncios, comidas baratas y rápidas, prisa asesina. Confío en que esto caracteriza al hombre precisamente, que es capaz de sucumbir al deleite.
+   Creo que la manera más hermosa de conocerse a uno mismo y los lugares alrededor es despertar en uno mismo el deleite. El deleite ante el hombre – qué arte tan difícil –, ante la puesta de sol, ante la esbeltez de una torre, ante el sueño, el invierno, el nacimiento y, ojalá nos fuera dado, ante la muerte: este deleite es nuestra oportunidad de sobrevivir en el mundo. Y es un mundo de arrogancia, de indiferencia, del rugido furioso de los anuncios, de comidas baratas y rápidas, de prisa asesina. Confío en que es precisamente esto lo que distingue al hombre: que es capaz de rendirse al deleite.
 
    -- Jacek Kurek
 
 Aplicación
 ==========
 
-Que la aplicación de este encuentro sea la oración unos por otros. Es así que no tenemos reconciliada hasta el final esta vida cotidiana con lo extraordinario. Que cada uno reflexione sobre qué cosa concreta, esfera le importa más en este momento para reconciliarlo y en esta intención rezaremos por él durante la próxima semana.
-(el animador debe discernir si el grupo es lo suficientemente abierto para decirlo en el foro, o si cada uno le dice a una persona solo)
+Que la aplicación de este encuentro sea la oración unos por otros. Lo cierto es que no tenemos del todo reconciliada la vida cotidiana con lo extraordinario. Que cada uno piense en qué cosa o esfera concreta le importa más ahora mismo conciliarlas, y por esa intención rezaremos por él durante la próxima semana.
+(el animador debe discernir si el grupo es lo bastante abierto para decirlo delante de todos, o si cada uno se lo dice solo a una persona)
 
-En la oración: agradecimiento a Dios por habernos dado la capacidad de deleitarnos, que en la vida cotidiana podemos realizar lo que nos deleita, petición de fuerzas, para que sepamos hacer el esfuerzo y tomemos buenas elecciones.
+En la oración: dar gracias a Dios por habernos dado la capacidad de deleitarnos y porque en la vida cotidiana podemos realizar lo que nos deleita; pedir fuerzas para saber hacer el esfuerzo y tomar buenas decisiones.

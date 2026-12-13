@@ -22,9 +22,9 @@ Alef
 Los retiros tienen sus puntos culminantes. En nuestros retiros el primero ya ha quedado atrás: la adoración de la noche.
 
 - ¿Qué te llevas personalmente de esa experiencia?
-- ¿Cómo te encontraste en una "etapización" tan explícita de la vigilia, en la que tú mismo decidías avanzar? (Alef)
+- ¿Cómo te encontraste en una vigilia dividida tan claramente en "etapas", en la que tú mismo decidías avanzar? (Alef)
 
-¿No debería un momento culminante estar "construido", "preparado" y acompañado durante muchas horas? No necesariamente. No necesitábamos una larga preparación. A veces incluso es más fácil entrar en profundidad "ad hoc" que construyendo expectativas.
+¿No debería un momento culminante estar "construido", "preparado" y "precedido" de muchas horas de introducción al tema? No necesariamente. No necesitábamos una larga preparación. A veces incluso es más fácil entrar en profundidad "ad hoc" que construyendo expectativas.
 
 *El animador abre la "caja 1" y saca un juego de tazas y té. Sobre ellos hay un rótulo cubierto: "Encuentro Alef".*
 
@@ -62,7 +62,7 @@ Por ejemplo:
 
 #. **[escala de la familia]** Abram debe salir de Ur de los caldeos y ensanchar su mundo.
 #. **[escala de la tribu]** Egipto, aunque al principio dio muchos bienes a los judíos, con el tiempo se vuelve demasiado limitante, y por eso con Moisés van hacia la Tierra Prometida.
-#. **[escala de la nación]** Muchas ciudades y asentamientos alegran y dan paz, pero Dios suscita el deseo de identificarse con un pueblo. Por eso David y Salomón construyen el templo.
+#. **[escala de la nación]** Muchas ciudades y asentamientos alegran y dan paz, pero Dios suscita el deseo de identificarse con un pueblo. Por eso David prepara la construcción del templo y Salomón lo construye.
 #. **[escala de la humanidad]** El Pueblo Elegido es bendición para el mundo, pero Dios quiere que personas de toda lengua estén unidas. Por eso Jesús funda la Iglesia.
 
 El ensanchamiento del corazón ocurre en dos escalas: macro y micro. La escala macro es la historia de la salvación. Dios nos enseña gradualmente una "capacidad del corazón" cada vez mayor. La escala micro es lo que sucede en el corazón de cada creyente.
@@ -71,7 +71,7 @@ El ensanchamiento del corazón ocurre en dos escalas: macro y micro. La escala m
 
 .. note:: Hay muchos más: el Concilio Vaticano II amplió el acceso a la liturgia en las lenguas vernáculas; desde hace décadas se ordenan diáconos permanentes, lo que amplía el abanico de quienes predican; el movimiento ecuménico ensancha nuestra mirada sobre la Iglesia, etc. Conviene que el animador elija ejemplos cercanos a su propia experiencia.
 
-- ¿Qué aprendes de esa persona que ensanchó su corazón?
+- ¿Quién en tu entorno ensanchó su corazón? ¿Qué aprendes de esa persona?
 
 Leamos:
 
@@ -106,9 +106,9 @@ Volvamos al ejemplo de Abram.
 
 Leamos:
 
-    El Señor dijo a Abram: «Sal de tu tierra, de tu patria y de la casa de tu padre, hacia la tierra que yo te mostraré. Haré de ti una gran nación, te bendeciré y haré famoso tu nombre; y serás una bendición. Bendeciré a los que te bendigan y maldeciré a los que te maldigan. Por ti serán bendecidas todas las familias de la tierra». Y Abram era ya muy rico en ganados, plata y oro.
+    El Señor dijo a Abram: «Sal de tu tierra, de tu patria y de la casa de tu padre, hacia la tierra que yo te mostraré. Haré de ti una gran nación, te bendeciré y haré famoso tu nombre; y serás una bendición. Bendeciré a los que te bendigan y maldeciré a los que te maldigan. Por ti serán bendecidas todas las familias de la tierra». (...) Abram tomó consigo a Saray, su mujer, a Lot, hijo de su hermano, todos los bienes que poseían y la servidumbre que habían adquirido en Jarán, y partieron hacia la tierra de Canaán.
 
-    -- Gn 12,1-3; 13,2
+    -- Gn 12,1-3.5
 
 *El animador abre la "caja 4" y dentro hay turba. Sobre ella hay un rótulo cubierto: "Esperanza".*
 
@@ -176,14 +176,14 @@ Cada uno de nosotros ha dibujado el camino de ampliación de la comprensión de 
 
 - ¿Qué sacas para ti mismo de lo que ves delante de ti al mirar el eje?
 - ¿Cómo reaccionabas en el pasado a los cambios en la imagen de Dios?
-- ¿Qué podemos hacer para no hormigonar nuestra espiritualidad, considerándola "terminada"?
+- ¿Qué podemos hacer para que nuestra espiritualidad no se fosilice, considerándola "terminada"?
 
 Cuidado del espacio
 ===================
 
 *El animador arranca de los objetos que están sobre la mesa las pequeñas notas, todas salvo tres. Deja algo de tiempo para que el grupo reaccione espontáneamente. Si alguien despega por sí mismo las tres notas que faltan, que así sea.*
 
-No renunciemos a preocuparnos por el espacio que nos rodea, tanto por el que ya se nos ha confiado como por el que todavía se nos confiará. No nos quedemos sentados en nuestro Ur de los caldeos. Dejémonos conducir hacia nuevos ámbitos que nos están esperando. El espacio no son solo metros cuadrados. Son relaciones. Es una manera de pensar. Son los límites que nosotros mismos nos hemos puesto. Son nuestras convicciones sobre quién está "dentro" y quién está "fuera".
+No abdiquemos de la responsabilidad por el espacio que nos rodea, tanto por el que ya se nos ha confiado como por el que todavía se nos confiará. No nos quedemos sentados en nuestro Ur de los caldeos. Dejémonos conducir hacia nuevos ámbitos que nos están esperando. El espacio no son solo metros cuadrados. Son relaciones. Es una manera de pensar. Son los límites que nosotros mismos nos hemos puesto. Son nuestras convicciones sobre quién está "dentro" y quién está "fuera".
 
 Toda oración que invoca al Espíritu Santo lleva consigo un cierto "riesgo": el riesgo de que el Espíritu venga y empiece a ensanchar nuestro corazón más allá de lo que habíamos planeado. Que empiece a cuestionar nuestras fronteras. Que nos muestre personas a las que hasta ahora evitábamos. Que sacuda lo que hemos construido durante años.
 
@@ -211,6 +211,6 @@ Pedro llega con dudas, empieza una larga explicación, se prepara a sí mismo y 
 Aplicación
 ==========
 
-Busca a alguien con quien darse la mano y dar juntos un paso hacia adelante.
+Busca a alguien con quien darte la mano y dar juntos un paso adelante.
 
 No es una broma. ¡Hacia el horizonte!

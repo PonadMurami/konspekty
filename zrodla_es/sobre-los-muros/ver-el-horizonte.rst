@@ -15,14 +15,14 @@ Educativo:
 Introducción para el animador
 ==============================
 
-El encuentro de hoy tiene dos dimensiones. Por un lado es una especie de resumen de lo que ya ha sucedido en los retiros - y ha sucedido mucho, constituye cierta sistematización de eventos, vivencias y contenidos. Por otro lado es preparación directa para la oración vespertina, durante la cual tendrá lugar un encuentro excepcional - si lo vivimos bien, puede convertirse en el más importante de nuestra vida. Un papel muy importante durante este encuentro grupal lo desempeña el testimonio del animador. Si sientes en el corazón que necesitas oración para dar testimonio de esta manera directa, acude a la diaconía de oración - seguro que no te negarán ;). Queremos animar a los participantes a la apertura, a que con humildad y valentía se enfrenten a sus propias limitaciones - primero nombrándolas, y luego entregándolas a Jesús. Es importante llamar la atención sobre que ponemos el acento en las limitaciones y debilidades no para detenernos en ellas, rascar las heridas y concentrarnos en nuestra pequeñez. Las nombramos para confiarlas a Dios e ir adelante. El kerygma no termina en la segunda ley de la vida espiritual. Queremos dar testimonio de que en la vida no hay atajos - Jesús viene a nuestra vida, pero de nosotros depende si saldremos a su encuentro, a nosotros nos corresponde dar el paso adelante, subirnos al sicómoro a pesar de nuestra baja estatura para ver más y mejor, para encontrarnos a tal altura que seremos capaces de percibir el horizonte, admirarnos con él y con esa experiencia seguir adelante.
+El encuentro de hoy tiene dos dimensiones. Por un lado es una especie de resumen de lo que ya ha sucedido en los retiros - y ha sucedido mucho, constituye cierta sistematización de eventos, vivencias y contenidos. Por otro lado es preparación directa para la oración vespertina, durante la cual tendrá lugar un encuentro excepcional - si lo vivimos bien, puede convertirse en el más importante de nuestra vida. Un papel muy importante durante este encuentro grupal lo desempeña el testimonio del animador. Si sientes en el corazón que necesitas oración para dar testimonio de esta manera directa, acude a la diaconía de oración - seguro que no te negarán ;). Queremos animar a los participantes a la apertura, a que con humildad y valentía se enfrenten a sus propias limitaciones - primero nombrándolas, y luego entregándolas a Jesús. Es importante subrayar que ponemos el acento en las limitaciones y debilidades no para detenernos en ellas, hurgar en las heridas y concentrarnos en nuestra pequeñez. Las nombramos para confiarlas a Dios e ir adelante. El kerygma no termina en la segunda ley de la vida espiritual. Queremos dar testimonio de que en la vida no hay atajos - Jesús viene a nuestra vida, pero de nosotros depende si saldremos a su encuentro, a nosotros nos corresponde dar el paso adelante, subirnos al sicómoro a pesar de nuestra baja estatura para ver más y mejor, para encontrarnos a tal altura que seremos capaces de percibir el horizonte, maravillarnos ante él y con esa experiencia seguir adelante.
 
-En los materiales para animadores que se encuentran al final del esquema **está colocado un texto más largo sobre las creencias auto-limitantes. Vale la pena familiarizarse con él antes de los retiros, para que te sea más fácil explicar este concepto a los participantes**. Este material es bastante extenso, así que no lo dejes para el último momento antes de los retiros - es bueno detenerse un momento en él. Recuerda también que el esquema es una ayuda, no un esquema rígido al que hay que seguirse absolutamente. **Analízalo con calma y selecciona** esos contenidos, esas preguntas para compartir, esos materiales, que según tu discernimiento serán los más apropiados para tu grupo (si no lo haces, tu encuentro de repente puede cortarse en el punto tercero por falta de tiempo).
+En los materiales para animadores que se encuentran al final del esquema **hay un texto más largo sobre las creencias auto-limitantes. Vale la pena familiarizarse con él antes de los retiros, para que te sea más fácil explicar este concepto a los participantes**. Este material es bastante extenso, así que no lo dejes para el último momento antes de los retiros - es bueno detenerse un momento en él. Recuerda también que el esquema es una ayuda, no un patrón rígido al que haya que ceñirse a toda costa. **Analízalo con calma y selecciona** esos contenidos, esas preguntas para compartir, esos materiales, que según tu discernimiento serán los más apropiados para tu grupo (si no lo haces, tu encuentro de repente puede cortarse en el punto tercero por falta de tiempo).
 
 Oración
 =======
 
-Espontánea al Espíritu Santo - invocación por Su luz, que necesitamos para estar en verdad ante Dios y entre nosotros, por la valentía para enfrentarnos a nuestras propias limitaciones y apertura de sentidos y corazones, para que podamos admirarnos con el paisaje que se extenderá ante nosotros cuando ya nos hayamos elevado por encima de nuestros muros.
+Espontánea al Espíritu Santo - invocación por Su luz, que necesitamos para estar en verdad ante Dios y entre nosotros, por la valentía para enfrentarnos a nuestras propias limitaciones y apertura de sentidos y corazones, para que podamos maravillarnos ante el paisaje que se extenderá ante nosotros cuando ya nos hayamos elevado por encima de nuestros muros.
 
 Introducción al encuentro
 ==========================
@@ -35,15 +35,15 @@ Gran parte de los retiros ya está detrás de nosotros. Mucho ha sucedido, mucho
 
 * ¿Descubrí algo nuevo? ¿Algo me movió especialmente?
 
-* ¿Hay algo que me bloquea en el vivir pleno de este tiempo? Si es así, compartámoslo y pensemos juntos qué podemos hacer para cambiarlo.
+* ¿Hay algo que me impide vivir plenamente este tiempo? Si es así, compartámoslo y pensemos juntos qué podemos hacer para cambiarlo.
 
 * ¿Cómo cumplí la aplicación del último encuentro grupal?
 
 * ¿Cómo viví la Tienda del Encuentro de hoy? ¿Qué Palabra llegó especialmente a mi corazón?
 
-La oración vespertina de ayer fue el momento en que tomamos la decisión de que queremos abrirnos al amor de Dios y aceptarlo en nuestra vida. Sin embargo hay espacios en nuestra vida que no permiten realizar este deseo plenamente, aceptar todas las consecuencias de esta decisión. Por eso hoy queremos reflexionar y nombrar concretamente todo lo que nos bloquea, limita, hace que tengamos el deseo de salir más allá de nuestras cuatro paredes, pero no nos viene fácil. A pesar de nuestro "bajo crecimiento" queremos intentar subirnos por encima de nuestros muros.
+La oración vespertina de ayer fue el momento en que tomamos la decisión de que queremos abrirnos al amor de Dios y aceptarlo en nuestra vida. Sin embargo hay espacios en nuestra vida que no permiten realizar este deseo plenamente, aceptar todas las consecuencias de esta decisión. Por eso hoy queremos reflexionar y nombrar concretamente todo lo que nos bloquea, limita, hace que tengamos el deseo de salir más allá de nuestras cuatro paredes, pero no nos resulta fácil. A pesar de nuestra "baja estatura" queremos intentar elevarnos por encima de nuestros muros.
 
-* ¿Podemos recordar situaciones de nuestra vida en las que muy queríamos hacer algo, sentíamos que si no lo hacíamos perderíamos alguna gran y buena oportunidad, pero algo nos detuvo?
+* ¿Podemos recordar situaciones de nuestra vida en las que queríamos mucho hacer algo, sentíamos que si no lo hacíamos perderíamos una gran oportunidad, pero algo nos detenía?
 
 * ¿Qué situaciones fueron esas? ¿Qué era lo que nos limitaba? ¿Cómo nos sentimos entonces?
 
@@ -56,17 +56,17 @@ Imaginemos la siguiente situación. En la escuela / en la universidad se organiz
 
 * ¿Son estas situaciones algo real para nosotros? ¿Nos hemos encontrado con ellas? Compartámoslo.
 
-* ¿Por qué en nuestra vida tienen lugar tales situaciones? ¿Por qué nos es tan fácil estar al lado y observar, evaluar y criticar, cuando nosotros mismos no somos capaces de atrevernos a hacer algo arriesgado?
+* ¿Por qué en nuestra vida tienen lugar tales situaciones? ¿Por qué nos es tan fácil quedarnos al margen y observar, evaluar y criticar, cuando nosotros mismos no somos capaces de atrevernos a hacer algo arriesgado?
 
-Las razones de tal actitud pueden ser muchas. A menudo a las personas las guía el miedo, temen salir al frente, hacer algo que puede no salir, encontrarse con la crítica. Además la actitud evaluadora, criticadora es muy fácil, cómoda y segura. Mucha valentía, trabajo y esfuerzo requiere salir al frente junto con aceptar todas sus consecuencias.
+Las razones de tal actitud pueden ser muchas. A menudo a las personas las guía el miedo, temen dar un paso al frente, hacer algo que puede salir mal, encontrarse con la crítica. Además, la actitud de juzgar y criticar es muy fácil, cómoda y segura. Dar un paso al frente y aceptar todas sus consecuencias requiere mucha valentía, trabajo y esfuerzo.
 
 * ¿Podemos mencionar otras situaciones en las que las personas prefieren ser espectadores que participantes?
 
-Si el grupo no tuviera muchas ideas, es bueno sugerirles algunas: las personas adoran las películas románticas, pero para ellas mismas la cumbre del romanticismo es llevar a su pareja a tal película; las personas se quejan de la selección polaca de fútbol, pero ellos mismos no se atreverían a salir al campo; las personas se quejan de que se hace daño, pero ellos mismos no harían nada para ayudar a otros etc.
+Si el grupo no tuviera muchas ideas, es bueno sugerirles algunas: las personas adoran las películas románticas, pero para ellas mismas la cumbre del romanticismo es llevar a su pareja a tal película; las personas se quejan de la selección polaca de fútbol, pero ellos mismos no se atreverían a salir al campo; las personas se quejan de las injusticias, pero ellos mismos no harían nada para ayudar a otros etc.
 
 * ¿Qué actitud adopto yo en la vida?
 
-* ¿En qué medida se puede llamarme persona que toma la iniciativa, que cuando ve que algo no está bien, no espera con los brazos cruzados a que se haga solo, sino que toma el desafío?
+* ¿En qué medida se me puede llamar una persona que toma la iniciativa, que cuando ve que algo no está bien, no espera con los brazos cruzados a que se arregle solo, sino que acepta el desafío?
 
 Miremos qué actitud adoptó Zaqueo. Leamos una vez más el fragmento del Evangelio:
 
@@ -84,18 +84,18 @@ El sicómoro es un árbol enorme (se puede mostrar una foto para ilustrar). La v
 
 * ¿Por qué Zaqueo a pesar de todo se decidió a hacerlo?
 
-Aquí podemos basarnos en nuestras intuiciones - debió estar muy determinado, tanto quería ver a Jesús (aunque solo lo guiara la curiosidad), que arriesgó, o lo guiaban tales emociones que no alcanzó a "calcular" las consecuencias.
+Aquí podemos basarnos en nuestras intuiciones - debió estar muy determinado, tanto quería ver a Jesús (aunque solo lo guiara la curiosidad), que se arriesgó, o lo guiaban tales emociones que no alcanzó a "calcular" las consecuencias.
 
 * ¿Cuáles fueron las consecuencias de esto? ("Ha ido a hospedarse en casa de un pecador.")
 
-* ¿Podemos señalar ejemplos de otras personas que en su vida no temieron salir al frente, exponerse al ridículo, porque querían algo más?
+* ¿Podemos señalar ejemplos de otras personas que en su vida no temieron dar un paso al frente, exponerse al ridículo, porque querían algo más?
 
 Aquí se pueden dar varios ejemplos - personajes bíblicos (san Pedro, san Pablo...), misioneros, testigos especiales de la fe, personas que realizan sueños no comunes, pasiones. Sería ideal si lográramos encontrar tales personas en nuestro entorno más cercano.
 
 Por encima de los muros
 =======================
 
-Cada uno de nosotros tiene su "bajo crecimiento", espacios en la vida que lo bloquean, limitan, no le permiten ir adelante, aunque muy quisiera. Intentemos por un momento observar nuestros muros, barreras - es muy importante, porque solo cuando percibamos algo, seremos capaces de subirnos por encima de ello.
+Cada uno de nosotros tiene su "baja estatura", espacios en la vida que lo bloquean, limitan, no le permiten ir adelante, aunque lo desee mucho. Intentemos por un momento observar nuestros muros, barreras - es muy importante, porque solo cuando percibamos algo, seremos capaces de elevarnos por encima de ello.
 
 El animador presenta el tema de las creencias auto-limitantes basándose en los textos adjuntos en los materiales para animadores (al final del esquema), que estudió antes del encuentro - se puede elegir uno o dos de los ejemplos presentados y contar brevemente sobre ellos al grupo:
 
@@ -107,7 +107,7 @@ El animador pide a los participantes que creen una lista de creencias sobre sí 
 
 .. note:: Recomienda para esto que doblen una hoja A4 por la mitad y escriban solo en su lado izquierdo.
 
-El ser humano posee diversas barreras y limitaciones - físicas, psíquicas, tales que él mismo se impuso, o tales que le fueron de alguna manera impuestas por otros. Sin embargo hay para todas las personas una limitación que realmente es lo que más nos paraliza y a menudo es fuente de otras debilidades. Leamos el fragmento de la carta a los Romanos:
+El ser humano posee diversas barreras y limitaciones - físicas, psíquicas, las que él mismo se ha impuesto o las que de algún modo le han impuesto otros. Sin embargo hay para todas las personas una limitación que realmente es lo que más nos paraliza y a menudo es fuente de otras debilidades. Leamos el fragmento de la carta a los Romanos:
 
    Pero ahora, independientemente de la Ley, se ha manifestado la justicia de Dios, atestiguada por la Ley y los Profetas: la justicia de Dios por la fe en Jesucristo para todos los que creen. Pues no hay diferencia: todos pecaron y están privados de la gloria de Dios, y son justificados gratuitamente por su gracia, mediante la redención que realizó Cristo Jesús.
 
@@ -125,7 +125,7 @@ El ser humano posee diversas barreras y limitaciones - físicas, psíquicas, tal
 
 El pecado es ese elemento de nuestra vida con el que lucharemos hasta el final de nuestra permanencia en la tierra. Es importante aceptar nuestra naturaleza pecadora, pero al mismo tiempo seguir haciendo todo para combatir esas tendencias concretas en nosotros. Sin embargo nosotros solos no seremos capaces de enfrentarnos a esto.
 
-.. warning:: Es muy importante la explicación apropiada de este concepto, para que no sea mal entendido por los participantes. La tendencia al pecado el CIC lo describe de la siguiente manera: "El hombre... instigado por el Maligno, ya desde el comienzo de la historia abusó de su libertad". Cayó en la tentación y cometió el mal. Conserva el deseo del bien, pero su naturaleza lleva la herida del pecado original. Se hizo inclinado al mal y propenso al error: El hombre está interiormente dividido. Por eso también toda la vida de las personas, ya sea individual o colectiva, se presenta como lucha, y lucha dramática, entre el bien y el mal, entre la luz y las tinieblas." (CIC 1707). Aceptar nuestra naturaleza pecadora significa estar de acuerdo en que toda mi vida es lucha entre el bien y el mal, en que en la tierra debe seguir ocurriendo en nosotros el proceso de conversión. Acepto que no soy ideal, al mismo tiempo siguiendo aspirando a ese ideal y confiándome en este camino a Dios. Debo recordar que cometo pecados, el pecado es parte de mi identidad, pero no la llena completamente.
+.. warning:: Es muy importante explicar bien este concepto, para que los participantes no lo entiendan mal. El CEC describe la inclinación al pecado de la siguiente manera: "El hombre, persuadido por el Maligno, abusó de su libertad, desde el comienzo de la historia". Sucumbió a la tentación y cometió el mal. Conserva el deseo del bien, pero su naturaleza lleva la herida del pecado original. Ha quedado inclinado al mal y sujeto al error: El hombre está dividido en su interior. Por esto, toda vida humana, singular o colectiva, aparece como una lucha, ciertamente dramática, entre el bien y el mal, entre la luz y las tinieblas." (CEC 1707). Aceptar nuestra naturaleza pecadora significa estar de acuerdo en que toda mi vida es lucha entre el bien y el mal, en que en la tierra debe seguir ocurriendo en nosotros el proceso de conversión. Acepto que no soy perfecto, aunque sigo aspirando a ese ideal y confiándome a Dios en este camino. Debo recordar que cometo pecados, el pecado es parte de mi identidad, pero no la llena completamente.
 
 Leamos:
 
@@ -133,23 +133,23 @@ Leamos:
 
    -- 2 Co 12,8-10
 
-* ¿Tengo alguna experiencia fuerte de superación de mi propia debilidad? ¿Lucha después de la cual me sentí vencedor?
+* ¿Tengo alguna experiencia fuerte de superación de mi propia debilidad? ¿Alguna lucha tras la cual me sentí vencedor?
 
-* ¿En qué situación tuvo lugar? ¿Cómo se veía esa lucha?
+* ¿En qué situación tuvo lugar? ¿Cómo fue esa lucha?
 
 * ¿Qué me es necesario para elevarme por encima de mis propias limitaciones?
 
-Vale la pena hacer aquí alguna lluvia de ideas, mapa mental y anotar todo lo que se mencione. En este lugar hay que volver al ejercicio sobre las creencias auto-limitantes - el animador recomienda a los participantes que intenten reformular cada una de ellas de tal manera que muestre posibilidades y escriban su idea en el lado derecho de la hoja antes llenada, por ej.
+Vale la pena hacer aquí alguna lluvia de ideas, mapa mental y anotar todo lo que se mencione. En este momento hay que volver al ejercicio sobre las creencias auto-limitantes - el animador recomienda a los participantes que intenten reformular cada una de ellas de tal manera que muestre posibilidades y escriban su idea en el lado derecho de la hoja que rellenaron antes, por ej.
 
 1. "No puedo impresionar a nadie, porque siempre hago todo demasiado lento." => "Realizo mis tareas con calma y gracias a esto puedo evitar errores y ser preciso."
 2. "Nunca aprenderé a tocar la guitarra." => "Si practico sistemáticamente, pronto aprenderé a tocar la guitarra."
 3. "No soy una persona interesante, así que mejor no hablaré." => "Soy una persona única e irrepetible, si me atrevo a hablar más a menudo ante otras personas, podré mostrar mi interior interesante."
 
-Es imposible elevarse por encima de los muros sin Jesús - solo Él es capaz no solo de vencer cada una de nuestras debilidades, sino transformarlas en algo bueno. Él hoy se pone junto a mí y dice que quiere cenar conmigo en mi casa. Jesús no quiere arrebatarnos de este mundo - quiere entrar en nuestro mundo, detenerse en él y permanecer en él con nosotros. De manera perfecta lo expresó la beata Madre Teresa de Calcuta (este texto está en el cuaderno):
+Es imposible elevarse por encima de los muros sin Jesús - solo Él es capaz no solo de vencer cada una de nuestras debilidades, sino transformarlas en algo bueno. Él hoy se pone junto a mí y dice que quiere cenar conmigo en mi casa. Jesús no quiere arrebatarnos de este mundo - quiere entrar en nuestro mundo, detenerse en él y permanecer en él con nosotros. De manera perfecta lo expresó san Francisco de Sales (este texto está en el cuaderno):
 
    El mismo Dios infinitamente bueno y misericordioso que te cuida hoy, también te cuidará mañana y cada día siguiente. O apartará de ti el sufrimiento, o te dará fuerza para soportarlo. Por eso mantén la calma y rechaza de ti todo miedo, temor e inquietud que te sugiere tu imaginación.
 
-   -- beata Madre Teresa de Calcuta
+   -- san Francisco de Sales
 
 Percibir el horizonte
 ======================
@@ -166,39 +166,39 @@ Intentemos por un momento activar la imaginación. Cerremos los ojos e intentemo
    | En el tiempo libremente elegido.
    |
    | La distancia del horizonte,
-   | Inerte por razón de suposiciones,
+   | Desordenada por razón de suposiciones,
    | Permite a los observadores,
    | Adquirir nuevas ilusiones,
-   | Y cambiarlas en convicciones,
-   | Que ese lugar es tangente,
-   | Cuanto más confiar en él,
+   | Y convertirlas en la convicción
+   | De que ese lugar es tangente,
+   | Cuanto más se confía en él,
    | Más cercano se vuelve.
    |
-   | Estribillo: Más lejos que alcanza el pensamiento,
+   | Estribillo: Más allá de donde llega el pensamiento,
    | Guían adelante, las huellas de los pies.
    |
    | Pacientemente tentando desde lejos,
    | A aquellos que quisieran atravesar,
    | La distancia eterna en su propia escala,
-   | Y extensión de distancia,
+   | Y extensión, la distancia,
    | El horizonte permanece inmóvil,
    | En la indefensa pupila del ojo,
    | Dejando esperanza,
    | Demasiado grande para una sola vida.
 
-   -- Raz, dwa, trzy -- Más lejos que alcanza el pensamiento
+   -- Raz, dwa, trzy -- Más allá de donde llega el pensamiento
 
 * ¿Cómo es esta imagen?
 
 * ¿Qué emociones despierta en mí?
 
-* ¿Es esto para mí algo no común, excepcional, valioso?
+* ¿Es esto para mí algo poco común, excepcional, valioso?
 
 * ¿Qué caracteriza al horizonte?
 
-El horizonte es el "lugar" donde el cielo se une con la tierra - imagen hermosa y excepcional. Se puede tratar como alegoría de nuestra vida, que debemos vivir pisando fuerte la tierra al mismo tiempo teniendo siempre ante los ojos la perspectiva del cielo. Es una visión que constantemente debería generar en nosotros admiración.
+El horizonte es el "lugar" donde el cielo se une con la tierra - imagen hermosa y excepcional. Se puede tratar como alegoría de nuestra vida, que debemos vivir con los pies bien puestos en la tierra y, al mismo tiempo, teniendo siempre ante los ojos la perspectiva del cielo. Es una visión que constantemente debería generar en nosotros admiración.
 
-* ¿Tengo experiencia de una situación en la que las dificultades iniciales, sufrimientos se transformaron en algo bueno, que percibo como fruto de la intervención de Dios?
+* ¿He vivido alguna situación en la que las dificultades iniciales, sufrimientos se transformaron en algo bueno, que percibo como fruto de la intervención de Dios?
 
 * ¿Qué situación fue esa?
 
@@ -225,7 +225,7 @@ Jesús durante toda su vida terrenal encontró a muchas personas - convivió con
 
    Mientras les decía esto, se acercó un jefe [de sinagoga] y, postrándose, le dijo: «Mi hija acaba de morir, pero ven, pon tu mano sobre ella y vivirá». Jesús se levantó y le siguió con sus discípulos. En esto, una mujer que padecía flujo de sangre desde hacía doce años se le acercó por detrás y tocó el borde de su manto. Pues se decía: «Con solo tocar su manto, me salvaré». Jesús se volvió y, al verla, le dijo: «¡Ánimo, hija! Tu fe te ha salvado». Y desde aquel momento quedó curada la mujer. Al llegar Jesús a casa del jefe y ver a los flautistas y el alboroto de la gente, dijo: «¡Retiraos! La niña no ha muerto, está dormida». Y se burlaban de él. Cuando echaron fuera a la gente, entró, tomó a la niña de la mano, y ella se levantó. Y se divulgó la noticia por toda aquella comarca.
 
-   -- Mt 9,18-25
+   -- Mt 9,18-26
 
 * ¿Qué sucedió durante este encuentro?
 
@@ -235,17 +235,17 @@ Jesús durante toda su vida terrenal encontró a muchas personas - convivió con
 
 * ¿Veo alguna relación de este encuentro con otros que mencionamos hace un momento?
 
-Cada encuentro de Jesús con el ser humano es excepcional - cada uno transcurre diferente, cada uno tiene un efecto diferente. Jesús trata a cada uno individualmente (incluso cuando sana, a cada uno de manera diferente). Exactamente lo mismo sucede en nuestra vida. Mi relación con Jesús es tal como no tiene nadie más, mis encuentros con Él son únicos e irrepetibles. La aventura con Jesús siempre comienza desde un encuentro, diálogo. Exactamente esto tendrá lugar en la oración vespertina de hoy. Es bueno prepararse para este encuentro, darse cuenta de qué limitaciones, qué pequeñeces y debilidades quiero confiarle para que Él las transforme en posibilidades ilimitadas.
+Cada encuentro de Jesús con el ser humano es excepcional - cada uno transcurre diferente, cada uno tiene un efecto diferente. Jesús trata a cada uno individualmente (incluso cuando sana, a cada uno de manera diferente). Exactamente lo mismo sucede en nuestra vida. Mi relación con Jesús no la tiene nadie más, mis encuentros con Él son únicos e irrepetibles. La aventura con Jesús siempre comienza con un encuentro, con un diálogo. Exactamente esto tendrá lugar en la oración vespertina de hoy. Es bueno prepararse para este encuentro, darse cuenta de qué limitaciones, qué pequeñeces y debilidades quiero confiarle para que Él las transforme en posibilidades ilimitadas.
 
 Aplicación
 ==========
 
-Lo único que se puede hacer con nuestras limitaciones es entregarlas muy concretamente a Jesús. Que esto sea la aplicación del encuentro de hoy. Hagámoslo en oración individual (se puede durante la adoración de hoy) comenzando cada vez con las palabras: "En el nombre de Jesús, renuncio a aceptar como verdad que...", y luego confiándole nuestras posibilidades mediante la expresión: "Jesucristo, contigo y para ti quiero aceptar que..." Esto es por supuesto una propuesta (porque ya llegamos a que cada encuentro con Jesús, cada oración es excepcional e irrepetible).
+Lo único que se puede hacer con nuestras limitaciones es entregarlas muy concretamente a Jesús. Que esto sea la aplicación del encuentro de hoy. Hagámoslo en oración individual (puede ser durante la adoración de hoy) comenzando cada vez con las palabras: "En el nombre de Jesús, renuncio a aceptar como verdad que...", y luego confiándole nuestras posibilidades mediante la expresión: "Jesucristo, contigo y para ti quiero aceptar que..." Esto es por supuesto una propuesta (porque ya llegamos a que cada encuentro con Jesús, cada oración es excepcional e irrepetible).
 
 Oración
 =======
 
-Alabanza a Dios en todo lo que obra en nosotros - en este tiempo que por Su gracia podemos vivir, en todo lo que ya en estos retiros experimentamos y ante todo en todas esas limitaciones, sobre las que nos abrió los ojos y que con Su poder quiere transformar.
+Alabanza a Dios en todo lo que obra en nosotros - en este tiempo que por Su gracia podemos vivir, en todo lo que ya en estos retiros experimentamos y ante todo en todas esas limitaciones, ante las que nos abrió los ojos y que con Su poder quiere transformar.
 
 Materiales para animadores
 ===========================
@@ -266,7 +266,7 @@ Guión sobre creencias auto-limitantes - para familiarizarse para el animador an
 
    El segundo elemento de la autoestima es la conciencia de que merezco. Las personas que saben que merecen felicidad en la vida, y creen que merecen recompensas por su acción, estas recompensas generalmente las obtienen. Las personas que interiormente están convencidas de su pequeño valor no tienen fe en sí mismas y automáticamente desde el principio se colocan en posición de perdedores. Este aspecto de la autoestima fue en la historia a menudo utilizado para manipular a las personas. Mediante convencer a la persona de cuán miserable e imperfecta es como criatura, se desarrolla la convicción de que no merece las recompensas resultantes de su trabajo. Por eso se espera de él que entregue los frutos de su trabajo a quienes lo manipulan (y que solo esperan eso).
 
-   Las personas controladas externamente, de las que se habló en el capítulo 5, voluntariamente entregan a otros el derecho de evaluar en qué medida merecen las recompensas ofrecidas por la vida. La recuperación de este derecho puede ocurrir mediante el aumento de la autoestima. Sin embargo la reprogramación a "merezco" no puede ser efectivamente ejecutada mediante propaganda común, como se observa a menudo en América. Aprender a decir "soy genial" solo no resuelve el problema, si no se ocultan detrás habilidades reales, es decir "puedo". Debe haber equilibrio entre "puedo" y "merezco".
+   Las personas controladas externamente voluntariamente entregan a otros el derecho de evaluar en qué medida merecen las recompensas ofrecidas por la vida. La recuperación de este derecho puede ocurrir mediante el aumento de la autoestima. Sin embargo la reprogramación a "merezco" no puede ser efectivamente ejecutada mediante propaganda común, como se observa a menudo en América. Aprender a decir "soy genial" solo no resuelve el problema, si no se ocultan detrás habilidades reales, es decir "puedo". Debe haber equilibrio entre "puedo" y "merezco".
 
    Debe subrayarse aquí que alta autoestima no significa presunción, y al contrario, la presunción y los complejos de superioridad son síntomas de baja autoestima e intento de compensar su falta. El doctor Nathaniel Branden descubrió que la autoestima no es una característica innata e inmutable del ser humano. Se puede perfeccionar y ejercitar, similar a como ejecutando ejercicios físicos se desarrollan los músculos. Así como prácticamente no hay límite para desarrollar sus capacidades físicas, el proceso de aumentar la autoestima no tiene límites. Cada uno de nosotros puede desarrollar constantemente la autoestima, descubriendo aspectos cada vez más interesantes y hermosos de su YO. No hay persona que no pueda beneficiarse del desarrollo de los "músculos intelectuales", basta solo entender en qué consiste este fenómeno y conocer los ejercicios que sirven al desarrollo de estos "músculos".
 

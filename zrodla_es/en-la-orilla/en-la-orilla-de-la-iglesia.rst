@@ -63,7 +63,7 @@ Podemos realizar el amor en cosas tan simples como leer diferentes declaraciones
 .. image:: wyp2.*
    :align: center
 
-[TRADUCCIÓN] Aunque no tenemos todas las herramientas necesarias, las que tenemos nos permitirán reducir el calentamiento global en 2 grados Celsius. Si queremos evitar una catástrofe a escala mundial, debemos hacer de esta tarea nuestra prioridad.
+[TRADUCCIÓN] Tenemos algunas, pero no todas las herramientas necesarias para limitar el calentamiento global a menos de 2 grados. Debemos dar prioridad a cubrir esta brecha.
 
 **Declaración número 3**
 
@@ -105,7 +105,7 @@ Leamos:
 
     Porque este mandato que yo te prescribo hoy no es superior a tus fuerzas ni está lejos de ti. No está en el cielo, para que digas: «¿Quién subirá por nosotros al cielo a buscárnoslo para que lo oigamos y lo cumplamos?». Ni está al otro lado del mar, para que digas: «¿Quién irá por nosotros al otro lado del mar a buscárnoslo para que lo oigamos y lo cumplamos?». Sino que la palabra está bien cerca de ti, está en tu boca y en tu corazón para que la cumplas.
 
-    -- Dt 30, 11-16
+    -- Dt 30, 11-14
 
 * ¿Cuál es la causa de mi felicidad en la Iglesia?
 
@@ -133,7 +133,7 @@ Leamos:
     | porque de ellos es el reino de los cielos.
     | Bienaventurados vosotros cuando os insulten y os persigan y os calumnien de cualquier modo por mi causa. Alegraos y regocijaos, porque vuestra recompensa será grande en el cielo».
     |
-    | -- Mt 5, 3-12
+    | -- Mt 5, 2-12
 
 Jesús inmediatamente después habla a los discípulos sobre su tarea:
 

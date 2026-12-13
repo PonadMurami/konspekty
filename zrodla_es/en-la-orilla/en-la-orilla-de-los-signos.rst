@@ -49,7 +49,7 @@ Cuando somos niños, nuestra forma de percibir la realidad es infantil. Cuando m
 
 ¿Y cómo se ve mi fe en un horizonte temporal más estrecho? ¿Qué está trabajando en mí ahora? ¿Qué está cambiando ahora/ha cambiado recientemente? ¿En qué planos está “cambiando”?
 
-.. note:: Testimonio del animador: sobre ver en su vida el papel de la “luz” y su desarrollo al igual que el de la “vida”. El desarrollo de la fe se eleva sobre estas dos alas. Cuando hay demasiada luz y la vida cojea, estoy más cerca de los fariseos. Cuando descuido el desarrollo de la conversación, mi fe estará amenazada por el estancamiento.
+.. note:: Testimonio del animador: sobre ver en su vida el papel de la “luz” y su desarrollo al igual que el de la “vida”. El desarrollo de la fe se eleva sobre estas dos alas. Cuando hay demasiada luz y la vida cojea, estoy más cerca de los fariseos. Cuando descuido el desarrollo de la luz, mi fe estará amenazada por el estancamiento.
 
 Toma de decisiones en la fe
 ===========================

@@ -11,12 +11,12 @@ Reflexión que introduce el tema y la atmósfera del retiro. Intentemos responde
 Oración
 =======
 
-Invocación al Espíritu Santo. Oración de petición para abrirnos a su acción, abrir mis ojos, pensamientos y corazón, sabiduría de juicio.
+Invocación al Espíritu Santo. Oración de petición para abrirnos a su acción, que abra mis ojos, mis pensamientos y mi corazón, y por la sabiduría para juzgar.
 
 Introducción
 =============
 
-   "[...] necesitamos fe en la fuerza de los encantos que pueden encontrarnos, si solo estamos dispuestos a someternos a ellos. En los momentos más pequeños, en lugares bien conocidos, entre aquellos que están con nosotros desde hace años..., está oculto el fenómeno de la vida, su sabor. Y todo realmente se decide no en los gabinetes de los políticos, sino durante la elección de un libro, una película en el cine o un programa de televisión. Todo se decide en el momento en que decidimos hacer una visita al teatro o a la filarmónica, cuando planeamos un paseo, vacaciones o una velada con amigos. Estas son las cosas más simples, más pequeñas y más cotidianas, pero es precisamente de estos momentos y de estas cosas más simples de lo que más depende. Y por eso ciertamente no vivimos en tiempos peores que otros. Al contrario, vivimos en el momento más maravilloso de nuestra vida, porque es nuestro »ahora« y en él podemos elegir la belleza, el bien y la verdad
+   "[...] necesitamos fe en la fuerza de los encantos que pueden sobrevenirnos, con tal de que estemos dispuestos a entregarnos a ellos. En los momentos más pequeños, en lugares bien conocidos, entre aquellos que están con nosotros desde hace años..., está oculto el fenómeno de la vida, su sabor. Y todo realmente se decide no en los despachos de los políticos, sino durante la elección de un libro, una película en el cine o un programa de televisión. Todo se decide en el momento en que decidimos hacer una visita al teatro o a la filarmónica, cuando planeamos un paseo, vacaciones o una velada con amigos. Estas son las cosas más simples, más pequeñas y más cotidianas, pero es precisamente de estos momentos y de estas cosas más simples de lo que más depende. Y por eso ciertamente no vivimos en tiempos peores que otros. Al contrario, vivimos en el momento más maravilloso de nuestra vida, porque es nuestro «ahora» y en él podemos elegir la belleza, el bien y la verdad
 
    -- Jacek Kurek -- En el momento más maravilloso de nuestra vida. Pensamientos sobre Silesia.
 
@@ -27,20 +27,20 @@ Introducción
 
 Leamos cierto poema:
 
-   | Mi mañana por qué sé
-   | todo sobre ella, aunque
-   | no haya sucedido
-   | que envíe la buena suerte,
-   | cuando no puede darse el golpe
-   | aunque sea complicado
+   | Mi mañana, ¿por qué sé
+   | todo sobre él, aunque
+   | no haya sucedido?
+   | Ojalá trajera buena suerte;
+   | ya que no le alcanza para un golpe,
+   | al menos un enredo
    | Y mientras tanto me protege
    | tanto del bien como del mal
    | Y en la oferta tiene desde hace años
-   | una novedad cambio de fecha
+   | una sola novedad: el cambio de fecha
    | Mi hoy, gran hoy
    | debe finalmente llegar
    | Detenerse de repente en la puerta
-   | y fascinar, que soy yo
+   | y maravillarse de que soy yo
    | Mi hoy, gran hoy
    | el más hermoso de todos los días
    | Y así me despierto desde hace años
@@ -48,7 +48,7 @@ Leamos cierto poema:
    | Mañanas con café tête-à-tête
    | para darle impulso a la vida
    | antes de que pase
-   | Mientras no molesta la falta
+   | Mientras me inquieta la falta
    | de cambios de repertorio
    | en el cine de la vida
    | Aunque rara vez hay suerte
@@ -56,20 +56,20 @@ Leamos cierto poema:
    | Aunque ayer, mañana, hoy
    | notorio déjà vu
    | Creo que me encontrará
-   | diferente de todos los días un día
+   | un día distinto de todos los días
    | Mi hoy, gran hoy
    | debe finalmente llegar
    | Detenerse de repente en la puerta
-   | y fascinar, que soy yo
+   | y maravillarse de que soy yo
    | Mi hoy, gran hoy
 
    -- Mi hoy -- Basia Stępniak-Wilk
 
 Hagámonos preguntas sobre este poema:
 
-   | Mi mañana por qué sé
-   | todo sobre ella, aunque
-   | no haya sucedido
+   | Mi mañana, ¿por qué sé
+   | todo sobre él, aunque
+   | no haya sucedido?
 
 * ¿Sé qué sucederá mañana en mi vida? ¿Cuánto depende de mí?
 
@@ -79,15 +79,15 @@ Hagámonos preguntas sobre este poema:
 
 Leamos el fragmento:
 
-   | que envíe la buena suerte,
-   | cuando no puede darse el golpe
-   | aunque sea complicado
+   | Ojalá trajera buena suerte;
+   | ya que no le alcanza para un golpe,
+   | al menos un enredo
 
-* ¿Pueden las complicaciones de los planes ser positivas, de desarrollo?
+* ¿Pueden las complicaciones de los planes ser positivas, ayudarnos a crecer?
 
 Leamos:
 
-   ¡Entrad por la puerta estrecha! Porque ancha es la puerta y espacioso el camino que lleva a la perdición, y muchos son los que entran por ella. ¡Qué estrecha es la puerta y qué angosto el camino que lleva a la vida! Y pocos son los que la encuentran.
+   Entrad por la puerta estrecha. Porque ancha es la puerta y espaciosa la senda que conduce a la perdición, y muchos entran por ella. ¡Qué estrecha es la puerta y qué angosta la senda que conduce a la vida! Y pocos dan con ella.
 
    -- Mt 7,13-14
 
@@ -98,7 +98,7 @@ Leamos el fragmento:
    | Y mientras tanto me protege
    | tanto del bien como del mal
    | Y en la oferta tiene desde hace años
-   | una novedad cambio de fecha
+   | una sola novedad: el cambio de fecha
 
 * ¿Estoy abierto a los cambios de vida?
 
@@ -109,7 +109,7 @@ Leamos el fragmento:
    | Mi hoy, gran hoy
    | debe finalmente llegar
    | Detenerse de repente en la puerta
-   | y fascinar, que soy yo
+   | y maravillarse de que soy yo
    | Mi hoy, gran hoy
    | el más hermoso de todos los días
    | Y así me despierto desde hace años
@@ -144,16 +144,16 @@ Leamos el fragmento:
 Leamos el fragmento:
 
    | Creo que me encontrará
-   | diferente de todos los días un día
+   | un día distinto de todos los días
    | Mi hoy, gran hoy
    | debe finalmente llegar
    | Detenerse de repente en la puerta
-   | y fascinar, que soy yo
+   | y maravillarse de que soy yo
    | Mi hoy, gran hoy
 
 * "Ser uno mismo" – ¿qué significa para mí?
 
-* ¿Tienes experiencia de fascinación de que "eres tú"?
+* ¿Has experimentado el asombro maravillado de que "eres tú"?
 
 Leamos:
 
@@ -161,9 +161,9 @@ Leamos:
 
    -- Mt 5,13-16
 
-* ¿Qué es para mí la "autenticidad vital"?
+* ¿Qué es para mí la "autenticidad en la vida"?
 
-* ¿Hay en mí apertura al tiempo que me es regalado, a la diferencia de este tiempo?
+* ¿Hay en mí apertura al tiempo que me es regalado, a que este tiempo sea distinto?
 
 * ¿Hay en mí apertura a ser encontrado por el Señor Dios, a escuchar su voz?
 

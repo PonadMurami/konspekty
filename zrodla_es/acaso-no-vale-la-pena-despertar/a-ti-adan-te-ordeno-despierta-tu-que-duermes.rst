@@ -6,56 +6,56 @@ Encuentro 3. - A ti, Adán, te ordeno: ¡Despierta, tú que duermes!
 Objetivo
 ========
 
-El encuentro es una válvula de seguridad. La tarde de hoy abunda en "calibre pesado" – Vía Crucis, examen de conciencia, testimonio, confesión, oración. El ser humano a pesar de los esfuerzos sinceros de vivir bien este tiempo tiene su capacidad de concentración. Este encuentro no tiene que introducir contenidos nuevos. **Su objetivo es compartir lo que hemos vivido**. También es el momento para **prepararse para el sacramento de la penitencia**. Es el momento en el que luchamos para acercarnos a él lo más profundamente que podamos.
+El encuentro es una válvula de seguridad. La tarde de hoy abunda en "calibre pesado" – Vía Crucis, examen de conciencia, testimonio, confesión, oración. El ser humano, a pesar de sus esfuerzos sinceros por vivir bien este tiempo, tiene una capacidad de concentración limitada. Este encuentro no pretende introducir contenidos nuevos. **Su objetivo es compartir lo que hemos vivido**. También es el momento para **prepararse para el sacramento de la penitencia**. Es el momento en el que luchamos para acercarnos a él lo más profundamente que podamos.
 
 Oración
 =======
 
-Propongo más bien breve. Se puede dirigir los pensamientos hacia la luz, para que en el encuentro hablemos de lo que realmente experimentamos, y no de lo que querríamos experimentar.
+Propongo que sea más bien breve. Se pueden dirigir los pensamientos hacia la luz, para que en el encuentro hablemos de lo que realmente experimentamos, y no de lo que querríamos experimentar.
 
 Introducción
 ============
 
-Ante nosotros está la posibilidad de confesión. Por supuesto no hay que ir.... pero se puede. Ya nos preguntamos hoy si y cómo vamos. Ahora el retiro pone ante nosotros la posibilidad concreta de "ir a confesión". ¿Queremos ir a algún lugar o estamos bien aquí?
+Ante nosotros está la posibilidad de confesarnos. Por supuesto no hay obligación de ir.... pero se puede. Ya nos hemos preguntado hoy si vamos y cómo. Ahora el retiro pone ante nosotros la posibilidad concreta de "ir a confesarse". ¿Queremos ir a algún lugar o estamos bien aquí?
 
 Vía Crucis
 ==========
 
-.. note:: nos concentramos en la **Vía** Crucis
+.. note:: nos concentramos en el **camino** del Vía Crucis
 
-* ¿Acompañaste a Jesús en la vía crucis... qué llamó tu atención?
+* Acompañaste a Jesús en el Vía Crucis... ¿qué llamó tu atención?
 
 * ¿Cómo describirías este viaje común? No cómo era Jesús... ¿cómo era el **camino**?
 
-El camino por ejemplo era largo, claramente determinado, teniendo un objetivo concreto. Fue elegido por Jesús a pesar de que Él no planificó cada detalle. No estaba libre de errores, pero nunca llevaron a la renuncia. Era brutal, pero no solitario. Conducía a la montaña así que por naturaleza no se podía contar con que no costaría esfuerzo.
+El camino por ejemplo era largo, claramente determinado, con un objetivo concreto. Fue elegido por Jesús a pesar de que no fue Él quien planificó cada detalle. No estuvo libre de errores, pero estos nunca llevaron a la renuncia. Era brutal, pero no solitario. Conducía a la montaña así que por naturaleza no se podía contar con que no costaría esfuerzo.
 
-Sin embargo, todos estaremos de acuerdo en que estaba tan lleno de desagrado y dolor, que si solo pensáramos que nosotros mismos tendríamos que emprenderlo lo consideraríamos una locura.
+Sin embargo, todos estaremos de acuerdo en que estaba tan lleno de penalidades y dolor, que si solo pensáramos que nosotros mismos tendríamos que emprenderlo lo consideraríamos una locura.
 
 ¿Por qué debo ir?
 =================
 
    | ¡No es nada! ¡No es nada! ¡No es nada!
    | Mientras haya fuerzas,
-   | ¡Sin embargo ir! ¡Después de todo ir!
-   | ¡Iré!
+   | ¡Y aun así, caminar! ¡Hay que caminar!
+   | ¡Caminaré!
 
    -- Edward Stachura
 
-Si emprender tal camino es una locura.... ¿Por qué Él lo emprendió? Surge la respuesta obvia "porque amaba". Bueno sí... El amor basta para estar de acuerdo con cualquier camino. Nos viene fácil tal justificación cuando hablamos de Jesús, ¿y de nosotros?
+Si emprender tal camino es una locura.... ¿Por qué Él lo emprendió? Surge la respuesta obvia "porque amaba". Pues sí... El amor basta para aceptar cualquier camino. Esta justificación nos resulta fácil cuando hablamos de Jesús, ¿y de nosotros?
 
 * Cuando miro mi camino ¿lo más importante para mí es lo que fue Bueno o lo que fue malo?
 
 * ¿Me alegro más por lo bueno o me lamento por lo que no salió?
 
-Tenemos tendencia a hacer cuentas del mal y a pasar por alto completamente el bien. Lo ignoramos como si fuera tan natural que hasta transparente. Asumimos que si en algún lugar no hay "acción mala" entonces debe haber bien. Bueno sí "cuando vamos adelante no vamos atrás" es verdad. La frase "cuando vamos atrás no vamos adelante" también es verdad.
+Tenemos tendencia a hacer cuentas del mal y a pasar por alto completamente el bien. Lo ignoramos como si fuera tan natural que resulta transparente. Asumimos que si en algún lugar no hay "acción mala" entonces debe haber bien. Pues sí, "cuando vamos adelante no vamos atrás" es verdad. La frase "cuando vamos atrás no vamos adelante" también es verdad.
 
-¿Dónde está el problema?... se puede ni ir adelante ni atrás. El estado de estancamiento, falta de movimiento, se nos escapa en este nuestro pensamiento sobre el camino. Y a menudo llena una enorme parte de nuestro tiempo.
+¿Dónde está el problema?... se puede no ir ni adelante ni atrás. El estado de estancamiento, falta de movimiento, se nos escapa en este nuestro pensamiento sobre el camino. Y a menudo llena una enorme parte de nuestro tiempo.
 
 * ¿Qué es para mí el "estado de inmovilidad"?
 
-* Si estamos en inmovilidad entonces nuestra dirección está completamente indeterminada (física). ¿Qué significa esto para mí? ¿También es así en la vida espiritual?
+* Si estamos inmóviles, entonces nuestra dirección está completamente indeterminada (física). ¿Qué significa esto para mí? ¿También es así en la vida espiritual?
 
-Esto también se aplica a nuestro examen de conciencia. ¿También nos preguntamos "sobre este tiempo en el medio", que a primera vista ni como "buena acción" ni como "pecado" sabemos reconocer?
+Esto también se aplica a nuestro examen de conciencia. ¿Nos preguntamos también por "ese tiempo intermedio", que a primera vista no sabemos calificar ni de "buena acción" ni de "pecado"?
 
 * ¿Trato mi tiempo libre como un bien potencial que puedo desperdiciar en algo inútil?
 
@@ -64,53 +64,53 @@ Esto también se aplica a nuestro examen de conciencia. ¿También nos preguntam
 Estamos parados, esperamos, dormimos...
 ========================================
 
-Necesitamos que alguien venga a nosotros y nos saque de nuestro "tiempo cualquiera" a las tareas que están ante nosotros. A alguien que determine nuestro objetivo e identidad. Del estado de estancamiento nunca se puede salir solo. La vida no se puede dormir.... y fácilmente nos viene hacerlo.
+Necesitamos que alguien venga a nosotros y nos saque de nuestro "tiempo cualquiera" a las tareas que están ante nosotros. Alguien que determine nuestro objetivo e identidad. Del estancamiento nunca se puede salir solo. No se puede pasar la vida durmiendo.... y sin embargo nos resulta fácil hacerlo.
 
-Es Cuaresma, tiempo de preparación. Dentro de unos días la Iglesia desde la Liturgia de las Horas nos leerá tales palabras de gran esperanza y llamamiento. Una vez más y como cada año.... porque continuamente nos son necesarias.
+Es Cuaresma, tiempo de preparación. Dentro de unos días la Iglesia nos leerá en la Liturgia de las Horas estas palabras de gran esperanza y de llamada. Una vez más, como cada año.... porque siempre las necesitamos.
 
-   Vino entonces el Señor a ellos, llevando en la mano el arma victoriosa de la cruz. Al verlo el primer padre Adán, lleno de asombro, se golpeó el pecho y gritó a todos: "¡Mi Señor está con todos nosotros!" Y respondió Cristo a Adán: "¡Y con tu espíritu!" Y tomándolo de la mano, lo levantó diciendo: "Despierta, oh tú que duermes, y levántate de entre los muertos, y te iluminará Cristo. He aquí Yo, tu Dios, que por ti me hice tu hijo. He aquí ahora te digo a ti y a todos, que serán tus hijos, y con mi autoridad ordeno a todos, que están en las cadenas: ¡Salid! Y a los que están en las tinieblas, les digo: ¡Que os ilumine la luz! Y a los que se durmieron, ordeno: ¡Levantaos! A ti, Adán, ordeno: ¡Despierta, tú que duermes! Pues no te creé para que permanecieras atado en el Abismo. Levántate de entre los muertos, porque Yo soy la vida de los muertos. Levántate tú, que eres obra de mis manos. Levántate tú, que eres mi imagen hecha a mi semejanza. Levántate, salgamos de aquí! Pues tú estás en Mí, y Yo en ti, como una sola e indivisible persona.
+   El Señor, teniendo en sus manos las armas vencedoras de la cruz, se acerca a ellos. Al verlo, nuestro primer padre Adán, asombrado, se golpea el pecho y dice a todos: "Mi Señor esté con todos". Y Cristo, respondiendo, dice a Adán: "Y con tu espíritu". Y, tomándolo por la mano, lo levanta, diciéndole: "Despierta, tú que duermes, levántate de entre los muertos y Cristo será tu luz. Yo soy tu Dios, que por ti me hice hijo tuyo; por ti y por todos estos que habían de nacer de ti, digo ahora, y ordeno con toda mi autoridad a los que estaban en cadenas: ¡Salid!; y a los que estaban en tinieblas: ¡Sed iluminados!; y a los que estaban adormilados: ¡Levantaos! A ti, Adán, te lo mando: ¡Despierta, tú que duermes!, porque yo no te he creado para que estuvieras preso en la región de los muertos. Levántate de entre los muertos; yo soy la vida de los muertos. Levántate, obra de mis manos; levántate, imagen mía, creada a mi semejanza. Levántate, salgamos de aquí; porque tú en mí y yo en ti somos una sola e indivisible persona.
 
    -- Liturgia de las Horas -- Hora de Lecturas del Sábado Santo
 
-Leamos con calma el texto con el método Västerås. Propongo la versión simplificada a dos marcaciones – lo que es particularmente importante y lo que me plantea preguntas.
+Leamos con calma el texto con el método Västerås. Propongo una versión simplificada con dos signos: lo que es especialmente importante y lo que me plantea preguntas.
 
 .. note:: Cada participante debe poseer su propia copia del texto
 
-* ¿Qué marqué como particular para mí en este texto y por qué?
+* ¿Qué marqué en este texto como especialmente importante para mí y por qué?
 
 * ¿Qué fragmento me plantea alguna pregunta? ¿Cuál?
 
-* ¿Me preparé para que después de esta otra Cuaresma en mi vida pueda responder mejor al llamamiento del Resucitado?
+* ¿Me he preparado para saber responder mejor a la llamada del Resucitado después de una Cuaresma más en mi vida?
 
-* "Pues no te creé para que permanecieras atado en el Abismo" – ¿para qué estoy aquí en la tierra? ¿Lo sé?
+* "Yo no te he creado para que estuvieras preso en la región de los muertos" – ¿para qué estoy aquí en la tierra? ¿Lo sé?
 
-* ¿Estoy dormido? ¿Quiero tomar el desafío y salir del sueño? ¿Empezar de nuevo?
+* ¿Estoy dormido? ¿Quiero aceptar el desafío y salir del sueño? ¿Empezar de nuevo?
 
-* **¿Veo el lugar de esto en el tiempo del sacramento de penitencia y reconciliación?**
+* **¿Veo que esto tiene su lugar en el sacramento de la penitencia y la reconciliación?**
 
 * ¿Tengo a mi alrededor a alguien que no se aleja, a pesar de mis fracasos?
 
 Resumen y aplicación
 =====================
 
-Oración común por la intención de los confesores, que servirán en el retiro. Oración por la intención de todos, que se acercarán al sacramento de penitencia y reconciliación.
+Oración en común por los confesores que servirán en el retiro. Oración por todos los que se acercarán al sacramento de la penitencia y la reconciliación.
 
-Mañana por la mañana durante los primeros 45 segundos después de despertar no me levantaré de la cama, solo me haré la pregunta: ¿Para qué quiero levantarme de la cama? ¿Cómo quiero aprovechar este día?
+Mañana por la mañana durante los primeros 45 segundos después de despertar no saltaré de la cama, sino que me haré la pregunta: ¿Para qué quiero levantarme de la cama? ¿Cómo quiero aprovechar este día?
 
 Se puede terminar leyendo:
 
    | Este es
    | mi tiempo. A mi medida y escala.
    | Mi tiempo. No tendré otro.
-   | Está bien no tener rencor a mis tiempos.
+   | Está bien no guardar rencor a los propios tiempos.
    | Está bien vivir de acuerdo con la idea del Altísimo.
    | No se equivoca seguramente en el reparto de coordenadas
-   | y época más apropiada
+   | y de la época más apropiada
    |
-   | Qué bien que somos.
+   | Qué bien que existimos.
    | Precisamente ahora.
    | No estuvimos ayer, no estaremos mañana.
    | Estamos hoy.
-   | Esto y aquello está aquí para hacer
+   | Aquí hay cosas que hacer
 
    -- ks. Jerzy Szymik

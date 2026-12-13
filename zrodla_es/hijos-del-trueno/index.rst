@@ -7,7 +7,7 @@ Lugar de los primeros retiros:
     Babice, diócesis de Gliwice
 Lugar de creación de los esquemas:
     Diócesis de Gliwice
-Grupo objetivo:
+Grupo destinatario:
     Retiros abiertos para personas de 13 a 23 años
 Descripción del retiro:
     Retiros de Pascua sobre el radicalismo evangélico

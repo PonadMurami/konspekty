@@ -3,13 +3,14 @@
 Este archivo es una **lista de etiquetas canónicas** usadas en los esquemas (`.rst`) mediante la directiva:
 
 ```rst
-.. tags:: etiqueta1, etiqueta2, etiqueta3
+.. tags:: categoria|identificador|Etiqueta, categoria|identificador|Etiqueta
 ```
 
 ## Reglas
 
 - **Formato**: minúsculas, palabras unidas por guiones (`-`).
 - **Separación**: por comas (formato requerido por `sphinx_tags`).
+- **Sintaxis de una etiqueta**: `categoria|identificador|Etiqueta`, donde la categoría es `contenido`, `metodo` o `tipo` (ej. `contenido|espiritu-santo|Espíritu Santo`).
 - **Identificador vs etiqueta**:
   - **Identificador** de la etiqueta es el texto entre backticks (ej. `espiritu-santo`) — mantengámoslo en **ASCII** (sin caracteres especiales), ya que es una clave técnica (enlaces/URL, compatibilidad de herramientas).
   - **Etiqueta** (ej. "Espíritu Santo") es solo para humanos — puede contener caracteres especiales.
@@ -21,7 +22,7 @@ Este archivo es una **lista de etiquetas canónicas** usadas en los esquemas (`.
   - 1–3 etiquetas de método (cómo trabajamos)
   - 0–2 etiquetas de tipo/carácter
   - (opcional) 1 etiqueta auxiliar
-- **No etiquetamos nombres de ciclos de retiro** (esto ya se deduce de la estructura de directorios en `zrodla/`).
+- **No etiquetamos nombres de ciclos de retiro** (esto ya se deduce de la estructura de directorios en `zrodla_es/`).
 
 ## Contenido (de qué trata)
 

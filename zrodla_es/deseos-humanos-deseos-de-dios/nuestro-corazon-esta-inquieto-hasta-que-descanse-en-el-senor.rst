@@ -21,7 +21,7 @@ Objetivo del Encuentro
 Introducción para el animador
 =============================
 
-El último día del retiro tiene una tendencia natural a "relajarse". El día de hoy el encuentro grupal juega el papel más importante en mantener el retiro en la temática que proponemos. Si aquí no mantenemos un análisis concreto del problema, el día de hoy a los ojos de los participantes perderá "su rasgo" y se convertirá simplemente en el "último día".
+El último día del retiro tiene una tendencia natural a "relajarse". El día de hoy el encuentro grupal juega el papel más importante en mantener el retiro en la temática que proponemos. Si aquí no mantenemos un análisis concreto del problema, el día de hoy a los ojos de los participantes perderá "su carácter propio" y se convertirá simplemente en el "último día".
 
 Oración inicial
 ===============
@@ -31,16 +31,16 @@ Adaptada a las posibilidades del grupo.
 Compartir la experiencia del día anterior
 =========================================
 
-* ¿Se alegran de haber podido confiar ayer a Jesús sus deseos? ¿Por qué motivo concretamente?
+* ¿Os alegráis de haber podido confiar ayer a Jesús vuestros deseos? ¿Por qué motivo concretamente?
 
-* ¿Creen que tal oración puede cambiar algo realmente en la vida? ¿De qué manera? ¿O tal vez ya cambió algo?
+* ¿Creéis que tal oración puede cambiar algo realmente en la vida? ¿De qué manera? ¿O tal vez ya cambió algo?
 
 Introducción - ¿acaso San Agustín no exageró sobre Dios?
 ========================================================
 
 Recordemos:
 
-   Nos has creado, Señor, orientados hacia Ti. Y nuestro corazón está inquieto hasta que descanse en el Señor
+   Nos has creado, Señor, orientados hacia Ti. Y nuestro corazón está inquieto hasta que descanse en Ti
 
    -- San Agustín
 
@@ -53,7 +53,7 @@ Las cruces que aparecieron en el laberinto son en realidad la esencia del encuen
 La acción de Dios es sabia
 ==========================
 
-Imaginen que un niño pequeño les pide muchas cosas (desea algo). Ustedes pueden responder a esos deseos o según el pensamiento del niño o no. Intentemos crear una lista de razones por las cuales podríamos hacer algo no según los deseos de ese niño y demos un ejemplo. (creamos juntos una lista que se vea más o menos así):
+Imaginad que un niño pequeño os pide muchas cosas (desea algo). Vosotros podéis responder a esos deseos como el niño quiere o no. Intentemos crear una lista de razones por las cuales podríamos no actuar según los deseos de ese niño y demos un ejemplo. (creamos juntos una lista que se vea más o menos así):
 
 +-------------------------+-----------------------------+
 | Deseo del niño          | Razón del rechazo           |
@@ -82,7 +82,7 @@ Imaginen que un niño pequeño les pide muchas cosas (desea algo). Ustedes puede
 
 **El grupo intenta por sí mismo traducir estas razones de rechazo a la vida espiritual. TAMBIÉN dando ejemplos.**
 
-Conclusión: Dios como infinito en su sabiduría sabe mejor qué es mejor para nosotros.
+Conclusión: Dios, infinito en su sabiduría, sabe mejor qué es lo mejor para nosotros.
 
 Surge la pregunta:
 
@@ -91,31 +91,31 @@ Surge la pregunta:
 La acción de Dios quiere transformar
 ====================================
 
-El hombre posee deseos porque somos creados a imagen de Dios, que deseó (aunque sea crear al hombre). ¿Cuál es entonces el papel de nuestros deseos actualmente? ¡Dios mismo responde a esto!
+El hombre tiene deseos porque hemos sido creados a imagen de Dios, que deseó (aunque solo sea crear al hombre). ¿Cuál es entonces el papel de nuestros deseos ahora? ¡Dios mismo responde a esto!
 
-   | Deléitate en el Señor, y Él te concederá las peticiones de tu corazón.
-   | **Encomienda al Señor tu camino** y confía en Él: **Él mismo actuará**.
+   | Sea el Señor tu delicia, y él te dará lo que pide tu corazón.
+   | **Encomienda tu camino al Señor**, confía en él, y **él actuará**.
 
    -- Sal 37,4-5
 
-Para que Dios actúe hay que primero encomendarle su camino. Muy a menudo preguntamos sobre esto en la Iglesia de manera general – si has entregado tu vida a Jesús, etc. Hoy en el contexto de este retiro queremos preguntar muy precisamente:
+Para que Dios actúe, primero hay que encomendarle el propio camino. Muy a menudo preguntamos sobre esto en la Iglesia de manera general – si has entregado tu vida a Jesús, etc. Hoy en el contexto de este retiro queremos preguntar muy precisamente:
 
 * ¿Permito a Dios **transformar mis propios deseos**?
 
 * ¿Por qué precisamente entregarle estas cuestiones es tan difícil?
 
-* ¿Qué te parece – entregar qué deseos a Dios es lo más difícil?
+* ¿Qué te parece: qué deseos es más difícil entregar a Dios?
 
 * ¿Creo que si todos mis deseos fueran formados por Dios sería un hombre feliz?
 
 (Quizás alguien del grupo tenga experiencia de tal "trabajo con Dios" referente a alguno de sus deseos. ¡Si es así, sería un enorme enriquecimiento de este encuentro que lo compartiera con el grupo!)
 
-La acción de Dios es en respuesta al diálogo
+La acción de Dios responde al diálogo
 ============================================
 
-En el asunto de los deseos vale la pena contar en este lugar tal (conocida) historia.
+En el asunto de los deseos vale la pena contar aquí esta (conocida) historia.
 
-   Durante un desayuno solemne con motivo de las bodas de oro matrimoniales, la esposa pensó: "Desde hace cincuenta años cedo siempre a mi marido la parte superior y crujiente del bollo, hoy tengo derecho a hacerme un festín con este manjar favorito". Y tomó la parte superior del bollo, la parte inferior se la dio al marido. Ante esto el anciano besó con alegría la mano de su esposa y confesó: "Cariño, me has dado la alegría del día. Cincuenta años no comí la parte inferior del bollo, aunque es lo que más me gusta. Todo el tiempo pensé que como a ti te gusta tanto, tú tienes prioridad sobre ella".
+   Durante un desayuno solemne con motivo de sus bodas de oro, la esposa pensó: "Desde hace cincuenta años cedo siempre a mi marido la parte superior y crujiente del bollo, hoy tengo derecho a hacerme un festín con este manjar favorito". Y tomó la parte superior del bollo, la parte inferior se la dio al marido. Ante esto el anciano besó con alegría la mano de su esposa y confesó: "Cariño, me has dado la alegría del día. Llevo cincuenta años sin comer la parte inferior del bollo, aunque es lo que más me gusta. Todo este tiempo pensé que, como a ti te gustaba tanto, tú tenías preferencia".
 
    -- Anónimo
 
@@ -131,30 +131,30 @@ Tal oración es también "natural". Hablamos en ella sobre lo que sucede ahora e
 
 .. note:: **¡momento difícil del encuentro!**
 
-Escribamos cada uno en nuestras hojas 3-5 de nuestros deseos, que según discernimos requieren en nuestra vida ser "hablados" más urgentemente con Jesús. Luego intentemos compartir esto mutuamente – leyendo en voz alta. Por supuesto no hay obligación – se puede NO leer.
+Escribamos cada uno en nuestras hojas 3-5 de nuestros deseos, que, según discernimos, más urgentemente necesitamos "hablar" con Jesús en nuestra vida. Luego intentemos compartir esto mutuamente – leyendo en voz alta. Por supuesto no hay obligación – se puede NO leer.
 
 La insatisfacción en la tierra es natural y buena
 =================================================
 
 Leamos:
 
-   | Y uno de los Ancianos habló diciéndome:
-   | «Estos que están vestidos con vestiduras blancas, ¿quiénes son y de dónde han venido?»
-   | Y yo le dije:
-   | «Señor mío, tú lo sabes». Y él me dijo:
-   | «Estos son los que vienen de la gran tribulación, y han lavado sus vestiduras
-   | y las han blanqueado en la sangre del Cordero. Por eso están delante del trono de Dios
-   | y le sirven día y noche en su templo;
-   | y el que está sentado en el trono extenderá su tabernáculo sobre ellos.
-   | Ya no tendrán hambre ni sed, ni el sol los herirá, ni ningún calor;
-   | porque el Cordero que está en medio del trono los pastoreará, y los guiará a fuentes de aguas de vida;
-   | y Dios enjugará toda lágrima de sus ojos».
+   | Y uno de los ancianos me dijo:
+   | «Estos que están vestidos con vestiduras blancas, ¿quiénes son y de dónde han venido?».
+   | Yo le respondí:
+   | «Señor mío, tú lo sabrás». Él me respondió:
+   | «Estos son los que vienen de la gran tribulación: han lavado
+   | y blanqueado sus vestiduras en la sangre del Cordero. Por eso están ante el trono de Dios,
+   | dándole culto día y noche en su templo.
+   | El que se sienta en el trono acampará entre ellos.
+   | Ya no pasarán hambre ni sed, no les hará daño el sol ni bochorno alguno.
+   | Porque el Cordero que está delante del trono los apacentará y los conducirá hacia fuentes de aguas vivas.
+   | Y Dios enjugará las lágrimas de sus ojos».
 
    -- Ap 7,13-17
 
 Dios nos garantiza que en el cielo en comunión con él ya no desearemos nada – lo tendremos todo. Por eso son verdaderas las palabras de San Agustín.
 
-* ¿A qué bien puede servir la no satisfacción de todos los deseos en la tierra?
+* ¿A qué bien puede servir que no se cumplan todos los deseos en la tierra?
 
 * ¿Puedes dar algún ejemplo de tu vida de que un deseo no cumplido sirve al bien?
 
@@ -163,7 +163,7 @@ Dios nos garantiza que en el cielo en comunión con él ya no desearemos nada �
 Aplicación – papel de la comunidad
 ==================================
 
-De hecho – emprender el esfuerzo de tal vida con Dios "al 100%" es muy difícil. Pero literalmente no estamos solos en esta dificultad – nos tenemos a nosotros. Quisiéramos aquí en este retiro "tocar" lo que es nuestra comunidad.
+De hecho – emprender el esfuerzo de tal vida con Dios "al 100%" es muy difícil. Pero literalmente no estamos solos en esta dificultad – nos tenemos unos a otros. Quisiéramos aquí en este retiro "tocar" lo que es nuestra comunidad.
 
 **Los participantes se dan a sí mismos tareas para el día de hoy, cada uno dos – una muy práctica, una espiritual. Las tareas deben tener relación con el tema del retiro. Cuando invente las tareas, pido que las acepten dos personas del grupo (el animador cuida que la gente reciba "por igual"). Objetivo de este punto – ayuda mutua (en responsabilidad) para conocer cada vez mejor a Cristo.**
 
@@ -172,7 +172,7 @@ De hecho – emprender el esfuerzo de tal vida con Dios "al 100%" es muy difíci
 Ejemplo:
 
 **Práctica:**
-    En el momento en que quieras hacer algo mucho el día de hoy, lo pospondrás en el tiempo 2 minutos e irás a la capilla a rezar por los testimonios que están ante nosotros (fuerza de voluntad)
+    En el momento en que hoy tengas muchas ganas de hacer algo, lo pospondrás 2 minutos e irás a la capilla a rezar por los testimonios que están ante nosotros (fuerza de voluntad)
 
 **Espiritual:**
     durante 3 días después de Babice abrirás el NT y leerás durante un mínimo de 10 minutos.
