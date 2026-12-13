@@ -146,7 +146,7 @@ How can one recognize the charism of life? - exercise.
 * Whoever hasn't fought for relationships is a scoundrel. (Fr. Jan Kaczkowski)
 * If you comprehend him, he is not God (St. Augustine)
 * Don't be a Christian because you have to. Because you were raised that way. Because others are. Because such is the tradition. Be a Christian because you choose to be. (Adam Szustak OP)
-* God has divided our life very well, intertwining periods of joy with times of seriousness. (Bl. Pierre-Giorgio Frassati)
+* God has divided our life very well, intertwining periods of joy with times of seriousness. (Bl. Pier Giorgio Frassati)
 * And we, overcome with love and full of great fear, let us beg the Lord for help when a hostile blow threatens us. (Liturgy of the Hours)
 * O Jesus, be for the soul the joy of the eternal Passover, and join us, raised by your power, to your company. (Liturgy of the Hours)
 * Mighty Ruler, faithful God, in your hand you hold the fate of the world, you adorn the morning with the splendor of the sun and give warmth in the middle of the day. (Liturgy of the Hours)

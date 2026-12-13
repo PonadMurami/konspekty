@@ -84,7 +84,7 @@ Practical notes: It is worth inviting the participants to adopt a comfortable po
 
     That the God of our Lord Jesus Christ, the Father of glory, may give you a spirit of wisdom and of revelation in the knowledge of him.
 
-    -- Eph 1:17-18
+    -- Eph 1:17
 
     Now the Lord is the Spirit, and where the Spirit of the Lord is, there is freedom. And we all, with unveiled face, beholding the glory of the Lord, are being changed into his likeness from one degree of glory to another; for this comes from the Lord who is the Spirit.
 

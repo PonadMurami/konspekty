@@ -35,7 +35,7 @@ The last question is very hard to answer. But we can look for a clue. Let's read
 
    Thus the heavens and the earth were finished, and all the host of them. And on the seventh day God finished his work which he had done, and he rested on the seventh day from all his work which he had done. So God blessed the seventh day and hallowed it, because on it God rested from all his work which he had done in creation. These are the generations of the heavens and the earth when they were created.
 
-   -- Gen 2:1-4
+   -- Gen 2:1-4a
 
 .. note:: There is no denying that creating the world was certainly not an "everyday, humdrum job" :) - but we apply this passage to the way our week is divided.
 

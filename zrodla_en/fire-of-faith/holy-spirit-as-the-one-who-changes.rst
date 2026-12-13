@@ -33,7 +33,7 @@ Akathist to the Holy Spirit
 ===========================
 
 Theoretical explanation:
-	Akathist (from Greek akatihstos – not-sitting) – is a type of liturgical hymn... (see: inside cover)
+	Akathist (from Greek akathistos – not-sitting) – is a type of liturgical hymn... (see: inside cover)
 
 Division of participants into pairs, assigning each pair 2 kontakia and ikoi for analysis, explaining the rules of text analysis using the Västerås method
 

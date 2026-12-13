@@ -77,7 +77,7 @@ My doubts, or maybe simply a lack of decision?
 
 Let's read this quotation:
 
-    Paul Tilisch held that the most important dividing line runs not between those who consider themselves believers and those who regard themselves as atheists, but between those who are indifferent to the questions that faith raises – whether conventional atheists or conventional believers – and those who engage with these questions – whether believers for whom faith never ceases to be an "extraordinary adventure of seeking", or atheists who in one way or another "wrestle with God".
+    Paul Tillich held that the most important dividing line runs not between those who consider themselves believers and those who regard themselves as atheists, but between those who are indifferent to the questions that faith raises – whether conventional atheists or conventional believers – and those who engage with these questions – whether believers for whom faith never ceases to be an "extraordinary adventure of seeking", or atheists who in one way or another "wrestle with God".
 
     -- Fr. Tomasz Halik
 

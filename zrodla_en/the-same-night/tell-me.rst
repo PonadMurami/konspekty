@@ -92,7 +92,7 @@ Ezek 16:8
 Ezek 37:14
    And I will put my Spirit within you, and you shall live, and I will place you in your own land; then you shall know that I, the Lord, have spoken, and I have done it, says the Lord.
 
-Sir 4:29
+Isa 40:31
    but they who wait for the Lord shall renew their strength, they shall mount up with wings like eagles, they shall run and not be weary, they shall walk and not faint.
 
 Lev 19:10

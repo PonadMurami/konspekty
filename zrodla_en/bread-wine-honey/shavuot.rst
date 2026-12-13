@@ -191,7 +191,7 @@ In a moment each of us will get a text with gaps to fill in and a covered passag
 
        Have this mind among yourselves, which is yours in Christ Jesus, who, though he was in the form of God, did not count equality with God a thing to be grasped, but emptied himself, taking the form of a servant, being born in the likeness of men. And being found in human form he humbled himself and became obedient unto death, even death on a cross.
 
-       -- Phil 2:1-8
+       -- Phil 2:5-8
 
 
        **How did Jesus fulfill God's command?**

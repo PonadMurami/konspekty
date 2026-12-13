@@ -232,7 +232,7 @@ Let us read:
 
     So if there is any encouragement in Christ, any incentive of love, any participation in the Spirit, any affection and sympathy, complete my joy by being of the same mind, having the same love, being in full accord and of one mind. Do nothing from selfishness or conceit, but in humility count others better than yourselves. (...) Have this mind among yourselves, which is yours in Christ Jesus, who, though he was in the form of God, did not count equality with God a thing to be grasped, but emptied himself, taking the form of a servant, being born in the likeness of men. And being found in human form he humbled himself and became obedient unto death, even death on a cross.
 
-    -- Phil 2:2-8
+    -- Phil 2:1-8
 
 - What is the “completion” of St. Paul’s joy?
 - How often do you look at others in the Church as people who desire the same thing as you?

@@ -75,7 +75,7 @@ Let's read:
 
    -- John 1:1-14
 
-John's Gospel uses the Greek word logos (λoγοσ), meaning "word". The term was used in Greek philosophy from Heraclitus to the Stoics and is not easy to translate. It has three meanings:
+John's Gospel uses the Greek word logos (λόγος), meaning "word". The term was used in Greek philosophy from Heraclitus to the Stoics and is not easy to translate. It has three meanings:
 
 1. We listen to the Logos, because it is word;
 2. The Logos gives understanding, because it is reason;

@@ -95,7 +95,7 @@ longing. Let us read:
     and move and have our being'; as even some of your own poets have said,
     'For we are indeed his offspring.'"
 
-   -- Acts 17:22-27
+   -- Acts 17:22-28
 
 - When do I experience most strongly the sense that there is something
   more than what I have known so far?
@@ -188,7 +188,7 @@ more than we ask or imagine:
     glory in the Church and in Christ Jesus throughout all generations,
     forever and ever. Amen.
 
-   -- Eph 3:14-20
+   -- Eph 3:14-21
 
 - How do I travel most often? By planning everything from beginning to
   end, or by leaving space for spontaneity?

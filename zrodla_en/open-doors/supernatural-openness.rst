@@ -68,7 +68,7 @@ The spiritual life is made up of both these aspects, and it is good if this work
 Let us read:
     Naaman, commander of the army of the king of Syria, was a great man with his master and in high favor, because by him the Lord had given victory to Syria. He was a mighty man of valor, but he was a leper. Now the Syrians on one of their raids had carried off a little maid from the land of Israel, and she waited on Naaman’s wife. She said to her mistress, “Would that my lord were with the prophet who is in Samaria! He would cure him of his leprosy.” So Naaman came with his horses and chariots, and halted at the door of Elisha’s house. And Elisha sent a messenger to him, saying, “Go and wash in the Jordan seven times, and your flesh shall be restored, and you shall be clean.” But Naaman was angry, and went away, saying, “Behold, I thought that he would surely come out to me, and stand, and call on the name of the Lord his God, and wave his hand over the place, and cure the leper. Are not Abana and Pharpar, the rivers of Damascus, better than all the waters of Israel? Could I not wash in them, and be clean?” So he turned and went away in a rage. But his servants came near and said to him, “My father, if the prophet had commanded you to do some great thing, would you not have done it? How much rather, then, when he says to you, ‘Wash, and be clean’?” So he went down and dipped himself seven times in the Jordan, according to the word of the man of God; and his flesh was restored like the flesh of a little child, and he was clean.
 
-    -- 2 Kgs 5:1-4.9-14
+    -- 2 Kgs 5:1-3.9-14
 
 * Which signs of God's grace are "too ordinary" for me? Where do I find myself expecting fireworks?
 * How open am I to things I already know spiritually?

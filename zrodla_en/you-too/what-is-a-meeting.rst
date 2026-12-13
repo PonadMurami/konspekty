@@ -157,13 +157,13 @@ Let's read:
 
    And they came to Capernaum; and when he was in the house he asked them, "What were you discussing on the way?" But they were silent; for on the way they had discussed with one another who was the greatest. And he sat down and called the twelve; and he said to them, "If any one would be first, he must be last of all and servant of all."
 
-   -- Mk 9:33-34
+   -- Mk 9:33-35
 
 This whole situation arose because the apostles' desire to dominate, to be noticed or appreciated by Jesus, perhaps also to gain recognition in the eyes of the other apostles, "came out". Notice how human this is, and how familiar to us too - who among us doesn't have such needs: to be praised, noticed, singled out from among others? The Apostles were ordinary people... and conflicts of this kind were not foreign to them either. But we read that they "were silent"; they knew they had behaved stupidly, immaturely, foolishly, and Jesus knows it too, as he later teaches them. They recognized their weakness and stopped quarrelling.
 
    But when Cephas came to Antioch I opposed him to his face, because he stood condemned. For before certain men came from James, he ate with the Gentiles; but when they came he drew back and separated himself, fearing the circumcision party. And with him the rest of the Jews acted insincerely, so that even Barnabas was carried away by their insincerity. But when I saw that they were not straightforward about the truth of the gospel, I said to Cephas before them all, "If you, though a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?" We ourselves, who are Jews by birth and not Gentile sinners...
 
-   -- Gal 2:11-14
+   -- Gal 2:11-15
 
 Paul speaks sharply in the letter. He's really angry with Peter - with the one who, after all, was chosen and singled out from among the Twelve. What might Peter have thought - that this man, only recently converted, was going to lecture him? Him, who had known Jesus personally and, on top of that, had been chosen by him to lead the Church? Oh no! But... he accepted these reproaches; it turned out Paul was right - after all, the Council of Jerusalem (Acts 15) had already come round to his position. He was able to accept criticism.
 

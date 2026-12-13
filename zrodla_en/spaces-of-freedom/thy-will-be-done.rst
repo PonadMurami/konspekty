@@ -106,6 +106,6 @@ Faith is needed for the request to be heard.
 
    -- 1 Jn 5:14
 
-Our requests are not needed by God. They are needed by us. By asking, I invite God into my life. And everything now comes down to trust. Jesus said that all requests are heard by God (Mt 11:24). So, if I BELIEVE these words, it means there is no unanswered prayer. Why do I so often have a completely different impression? Because we receive, but differently than we imagine it ourselves. We must leave God the freedom [just as He gave it to us] to decide what to give us. "Thy will be done, God" means: God, give me what I ask for, but in the way You want, not the way I want. On Your terms, not mine.
+Our requests are not needed by God. They are needed by us. By asking, I invite God into my life. And everything now comes down to trust. Jesus said that all requests are heard by God (Mk 11:24). So, if I BELIEVE these words, it means there is no unanswered prayer. Why do I so often have a completely different impression? Because we receive, but differently than we imagine it ourselves. We must leave God the freedom [just as He gave it to us] to decide what to give us. "Thy will be done, God" means: God, give me what I ask for, but in the way You want, not the way I want. On Your terms, not mine.
 
 .. centered:: **To ask with faith = to ask according to God's will**

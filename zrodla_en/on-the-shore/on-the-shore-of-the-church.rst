@@ -131,7 +131,7 @@ Let's read:
     | Blessed are those who are persecuted for righteousness’ sake, for theirs is the kingdom of heaven.
     | Blessed are you when men revile you and persecute you and utter all kinds of evil against you falsely on my account. Rejoice and be glad, for your reward is great in heaven.”
     |
-    | -- Matt 5:3-12
+    | -- Matt 5:2-12
 
 Straight afterwards Jesus tells the disciples what their task is:
 

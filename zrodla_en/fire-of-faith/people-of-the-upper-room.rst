@@ -169,7 +169,7 @@ Let's read a certain well-known story:
 
 	As they were saying this, Jesus himself stood among them, and said to them, “Peace to you!” But they were startled and frightened, and supposed that they saw a spirit. And he said to them, “Why are you troubled, and why do questionings rise in your hearts? See my hands and my feet, that it is I myself; handle me, and see; for a spirit has not flesh and bones as you see that I have.” And when he had said this he showed them his hands and his feet. **And while they still disbelieved for joy, and wondered**, he said to them, “Have you anything here to eat?” They gave him a piece of broiled fish, and he took it and ate before them. (...) And they worshiped him, and returned to Jerusalem **with great joy**, and were continually in the temple blessing God.
 
-	-- Luke 24:36-42,52-53
+	-- Luke 24:36-43,52-53
 
 We remember the situation the apostles are in after the Master's death. They know it should be different, but they are helpless. They see no meaning in the events.
 

@@ -225,7 +225,7 @@ Jesus during His whole earthly life met many people - He stayed with them, talke
 
    While he was saying these things to them, an official came forward, knelt down before him, and said, "My daughter has just died. But come, lay your hand on her, and she will live." Jesus rose and followed him, and his disciples followed him. A woman suffering hemorrhages for twelve years came up behind him and touched the tassel on his cloak. She said to herself, "If only I can touch his cloak, I shall be cured." Jesus turned around and saw her, and said, "Courage, daughter! Your faith has saved you." And from that hour the woman was cured. When Jesus arrived at the official's house and saw the flute players and the crowd making a commotion, he said, "Go away! The girl is not dead but sleeping." And they ridiculed him. When the crowd was put out, he came and took her by the hand, and the little girl arose. And news of this spread throughout all that land.
 
-   -- Mt 9:18-25
+   -- Mt 9:18-26
 
 * What happened during this encounter?
 

@@ -131,7 +131,7 @@ Let's read:
     | like a child quieted at its mother’s breast;
     | like a child that is quieted is my soul.
     |
-    | -- Ps 131
+    | -- Ps 131:1-2
 
 * How do I meet God in my ordinary life?
 

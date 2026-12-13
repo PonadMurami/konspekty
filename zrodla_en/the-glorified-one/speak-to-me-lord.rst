@@ -70,7 +70,7 @@ Writing reflections on the posters
 - Please do not write notes between the lines, because this will reduce the readability of the text, especially since the posters will be hanging on the walls. It is better to write comments in the margins.
 - Even a passage that at first glance seems to concern only one of the above prayer attitudes may be related to life and marked in the context of another. For example, the verse *"Holy Father, keep them in your name that you have given me, so that they may be one just as we are"* (Jn 17:11) -- through this passage one can ask God for protection, thank him for giving us his Name and uniting us in it, ask forgiveness for the lack of unity in the family / community, and praise him for what he gives us. Each person can relate it differently to themselves. What matters is that it be personal, not according to an "answer key."
 - If more people want to add their comments to the same verse, it is best to "share" the space, draw a few arrows, or mark the notes with an appropriate symbol in the margin. Each of us has a right to our own discovery and our own way of seeing the Word of God addressed to us, and everyone should be given the chance to share it.
-- **symbols, pictograms, Vasteras - this helps creativity; it is worth giving examples**
+- **symbols, pictograms, Västerås - this helps creativity; it is worth giving examples**
 - **color codes (petition, asking forgiveness, thanksgiving, praise)**
 
 Summary and application

@@ -109,7 +109,7 @@ Below are a few more fragments from the New Testament on freedom and slavery.
 
     We know that our old self was crucified with him so that the sinful body might be destroyed, and we might no longer be enslaved to sin. [...] Let not sin therefore reign in your mortal bodies, to make you obey their passions. [...] For sin will have no dominion over you. [...] When you were slaves of sin, you were free in regard to righteousness. But then what return did you get from the things of which you are now ashamed? The end of those things is death.
 
-    -- Rom 6:7.12.14.20
+    -- Rom 6:6.12.14.20-21
 
 * Have I ever looked at my own freedom this way?
 
@@ -143,7 +143,7 @@ Let us read:
 
     If you continue in my word, you are truly my disciples, and you will know the truth, and the truth will make you free.
 
-    -- Jn 8:31
+    -- Jn 8:31-32
 
 * Do I try to know the truth about God and about myself?
 

@@ -26,7 +26,7 @@ Let us read:
 
     He said to them, “But who do you say that I am?” Simon Peter replied, “You are the Christ, the Son of the living God.” And Jesus answered him, “Blessed are you, Simon Bar-Jona! For flesh and blood has not revealed this to you, but my Father who is in heaven. And I tell you, you are Peter, and on this rock I will build my church, and the powers of death shall not prevail against it. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven.” (...) And Peter took him and began to rebuke him, saying, “God forbid, Lord! This shall never happen to you.” But he turned and said to Peter, “Get behind me, Satan! You are a hindrance to me; for you are not on the side of God, but of men.”
 
-    -- Mt 16:13-27
+    -- Mt 16:15-23
 
 - How is the Incomprehensible One surprising me in my life right now?
 
