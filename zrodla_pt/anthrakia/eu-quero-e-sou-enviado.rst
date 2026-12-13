@@ -11,14 +11,14 @@ Introdução
 Comecemos por partilhar o que vivemos.
 
 - O que daquilo que me aconteceu ontem foi a experiência mais agradável?
-- Pelo que estou grato/grata neste tempo de retiros?
+- Pelo que estou grato/grata neste tempo de retiro?
 
 A fé como semente
 =================
 
 O que tiro da homilia do arcebispo Ryś para mim mesmo?
 
-    Os dons de Deus não os recebemos prontos. Recebemo-los como um certo potencial inaudito, como uma oportunidade extraordinária que se pode desenvolver, que pode ser multiplicada. Mas isto é muito importante, que quando aceitamos os dons de Deus, decidimos entrar num processo muito dinâmico. Precisamente não é dado tudo de imediato na sua totalidade, mas é dado para algum caminho, precisamente para algum processo mais longo, de toda a vida na realidade, de cooperação.
+    Os dons de Deus não os recebemos prontos. Recebemo-los como um certo potencial inaudito, como uma oportunidade extraordinária que se pode desenvolver, que pode ser multiplicada. Mas isto é muito importante, que quando aceitamos os dons de Deus, decidimos entrar num processo muito dinâmico. Precisamente não nos é dado tudo de imediato na sua totalidade, mas é-nos confiado como tarefa para um caminho, precisamente para algum processo mais longo, de toda a vida na realidade, de cooperação.
 
     -- Arcebispo Ryś
 
@@ -38,7 +38,7 @@ A intenção de Jesus de uma maneira muito clara é que São Pedro se ocupe da f
 
 O texto foi muitas vezes referido na história da Igreja aos hierarcas, responsáveis pela pastoral das almas. Não há nele, no entanto, uma mensagem universal?
 
-- O que significa para mim ouvir o mandamento "apascenta as minhas ovelhas"?
+- O que significa para mim ouvir a ordem "apascenta as minhas ovelhas"?
 - O que é difícil para mim ao assumir a responsabilidade pelos outros no espaço da espiritualidade?
 
 "Segue-me!"
@@ -46,7 +46,7 @@ O texto foi muitas vezes referido na história da Igreja aos hierarcas, respons�
 
 Leiamos:
 
-    Caminhando ao longo do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André, que lançavam as redes ao mar, pois eram pescadores. Disse-lhes: «**Vinde comigo** e Eu farei de vós pescadores de homens.» E eles deixaram as redes imediatamente e seguiram-no.
+    Caminhando ao longo do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André, que lançavam as redes ao mar, pois eram pescadores. Disse-lhes: «**Vinde e segui-Me** e Eu farei de vós pescadores de homens.» E eles deixaram as redes imediatamente e seguiram-no.
 
     -- Mt 4, 18-20
 
@@ -58,7 +58,7 @@ A simetria dos acontecimentos deve ter impressionado o próprio São Pedro. As m
 O que tenho? Para onde vou?
 ===========================
 
-Um método normal nas reuniões de grupo é a pergunta "como é que isto se relaciona com a nossa vida?". Tentemos agora não tanto perguntar sobre isto, mas relacionar diretamente os nossos retiros com a vida.
+Um método normal nos encontros de grupo é a pergunta "como é que isto se relaciona com a nossa vida?". Tentemos agora não tanto perguntar sobre isto, mas relacionar diretamente os nossos retiros com a vida.
 
 Jesus juntamente com São Pedro asseguram-se mutuamente do amor antes da continuação da viagem. Este assegurar do amor é-lhes necessário para fazer face aos desafios. No fundo, de que mais precisamos senão que amamos e somos amados? E isso por Deus!
 
@@ -87,7 +87,7 @@ Que não sejam apenas comparações românticas e impressionantes. Ajudemo-nos p
 Oração
 ======
 
-Se houver tempo, rezemos no final com o eco da palavra da história de São Pedro anotada nos nossos cadernos.
+Se houver tempo, rezemos no final em forma de eco da Palavra, com as palavras da história de São Pedro anotadas nos nossos cadernos.
 
 Rezemos também na intenção de todos os membros da nossa comunidade.
 

@@ -10,11 +10,11 @@ Local de criação dos esquemas:
 Grupo alvo:
     Retiros próprios para a comunidade "Ponad Murami" (Acima dos Muros)
 Descrição dos retiros:
-    O retiro acompanha São Pedro desde o reconhecimento do Messias, passando por erros e quedas, até ao amor simples da Eucaristia e ao envio: «apascenta as minhas ovelhas». Inspirado no ensinamento do arcebispo Grzegorz Rys, convida a descobrir a fé como caminho de crescimento, e não como um exame aprovado de uma vez para sempre.
+    O retiro acompanha São Pedro desde o reconhecimento do Messias, passando por erros e quedas, até ao amor simples da Eucaristia e ao envio: «apascenta as minhas ovelhas». Inspirado no ensinamento do arcebispo Grzegorz Ryś, convida a descobrir a fé como caminho de crescimento, e não como um exame aprovado de uma vez para sempre.
 
 .. only:: html
 
-    .. rubric:: Índice de esquemas de encontros em grupos
+    .. rubric:: Índice de esquemas de encontros em grupo
 
 .. toctree::
    eu-quero-mas-nao-entendo.rst

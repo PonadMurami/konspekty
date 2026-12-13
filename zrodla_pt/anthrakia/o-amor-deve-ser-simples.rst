@@ -17,7 +17,7 @@ Antes de entrarmos na meditação do caminho de São Pedro, paremos um momento e
 A única ordem sensata?
 ======================
 
-O arcebispo Ryś adverte-nos contra a inversão das ordens no nosso olhar sobre o serviço na fé. Se houver distorções ao nível da própria ótica, então, apesar das melhores intenções, da energia dedicada, do esforço, muito provavelmente perderemos a essência.
+O arcebispo Ryś adverte-nos contra a inversão da ordem no nosso olhar sobre o serviço na fé. Se houver distorções ao nível da própria ótica, então, apesar das melhores intenções, da energia dedicada, do esforço, muito provavelmente perderemos a essência.
 
 - Como é a minha imagem do amor ideal?
 - Como é a minha imagem da comunidade ideal?
@@ -25,20 +25,20 @@ O arcebispo Ryś adverte-nos contra a inversão das ordens no nosso olhar sobre 
 "O que fazeis não é a Eucaristia"
 =================================
 
-Jesus, durante a Última Ceia, apresenta-nos a resposta à pergunta de qual é a sua imagem do amor ideal e da comunidade. O arcebispo Ryś chamou a atenção enfaticamente para o fato de que já no tempo de São Paulo alguém na Igreja teve a coragem de dizer: "o que fazeis não é a Eucaristia". Infelizmente, pode-se facilmente deixar a forma inalterada com a perda simultânea do conteúdo, do valor interno.
+Jesus, durante a Última Ceia, apresenta-nos a resposta à pergunta de qual é a sua imagem do amor ideal e da comunidade. O arcebispo Ryś chamou a atenção enfaticamente para o facto de que já no tempo de São Paulo alguém na Igreja teve a coragem de dizer: "o que fazeis não é a Eucaristia". Infelizmente, pode-se facilmente deixar a forma inalterada com a perda simultânea do conteúdo, do valor interno.
 
-Jesus poderia ter escolhido qualquer imagem de comunidade ideal para nos deixar como exemplo. Posso imaginar que os Apóstolos subiram às colinas do Líbano e plantaram juntos 12 árvores jovens como sinal de amor aos outros. Ele escolheu partir o pão por alguma razão. Tentemos refletir sobre os nossos valores mais do que sobre a forma com a qual estão associados.
+Jesus poderia ter escolhido qualquer imagem de comunidade ideal para nos deixar como exemplo. Posso imaginar que os Apóstolos subiram às colinas do Líbano e plantaram juntos 12 árvores jovens como sinal de amor aos outros. Ele escolheu partir o pão por alguma razão. Tentemos refletir sobre os nossos valores mais do que sobre a forma a que estão associados.
 
 Nos nossos cadernos temos uma lista de 75 valores. Vamos agora fazer um trabalho individual. É importante realizar a tarefa segundo os seguintes três passos:
 
-1. Da lista abaixo, risca 30 valores que são menos importantes para ti.
+1. Da lista abaixo, risca os 30 valores menos importantes para ti.
 2. Dos 45 restantes, risca outros 20 que são menos importantes que os outros.
 3. Ficam 25 valores na tabela, risca 19 deles, de modo que fiquem os 6 mais importantes para ti.
 
 +------------------+---------------+---------------+-----------------+----------------+
 | Independência    | Abertura      | Desenv.       | Atratividade    | Segurança      |
 +------------------+---------------+---------------+-----------------+----------------+
-| Tolerância       | Reconhecim.   | Criatividade  | Desinteresse    | Descoberta     |
+| Tolerância       | Reconhecim.   | Criatividade  | Abnegação       | Descoberta     |
 +------------------+---------------+---------------+-----------------+----------------+
 | Responsabilidade | Paz           | Autenticidade | Sucesso         | Originalidade  |
 +------------------+---------------+---------------+-----------------+----------------+
@@ -50,13 +50,13 @@ Nos nossos cadernos temos uma lista de 75 valores. Vamos agora fazer um trabalho
 +------------------+---------------+---------------+-----------------+----------------+
 | Carreira         | Empatia       | Sabedoria     | Coragem         | Beleza         |
 +------------------+---------------+---------------+-----------------+----------------+
-| Riqueza          | Sensibilidade | Aceitação     | Serenidade      | Relax          |
+| Riqueza          | Sensibilidade | Aceitação     | Serenidade      | Descanso       |
 +------------------+---------------+---------------+-----------------+----------------+
 | Confiança        | Alegria       | Realização    | Desenv. pessoal | Ordem          |
 +------------------+---------------+---------------+-----------------+----------------+
 | Felicidade       | Modéstia      | Entusiasmo    | Educação        | Diversão       |
 +------------------+---------------+---------------+-----------------+----------------+
-| Liberdade        | Aventura      | Pertença      | Paternidade     | Bem            |
+| Liberdade        | Aventura      | Pertença      | Parentalidade   | Bem            |
 +------------------+---------------+---------------+-----------------+----------------+
 | Fama             | Amizade       | Consciência   | Dinheiro        | Trabalho       |
 +------------------+---------------+---------------+-----------------+----------------+
@@ -71,7 +71,7 @@ Nos nossos cadernos temos uma lista de 75 valores. Vamos agora fazer um trabalho
 Após 10-15 minutos de trabalho próprio, façamos as perguntas:
 
 - [Para voluntários] Que valores deixaram?
-- Estás surpreendido/surpreendida por que valores ficaram sem riscar?
+- Estás surpreendido/surpreendida com os valores que ficaram por riscar?
 - O que levas deste exercício para ti mesmo?
 
 A difícil "simplificação"
@@ -90,14 +90,14 @@ Fé simples
 
 Jesus escolheu pão simples, a atividade mais comum na terra que é comer. Reuniu os discípulos e depois de 3 anos de ensinamentos complicados disse-lhes: isto fareis.
 
-- O que na minha experiência de fé é "pão", algo do mais básico?
+- O que na minha experiência de fé é "pão", o mais básico de tudo?
 
-A simplicidade não é apenas uma categoria estética ou uma preferência. Quanto mais complicados sistemas criamos, mais difícil nos será verificar entre eles o que é comum. Simplificar a fé é o caminho (e na prática a única possibilidade) para procurar o que é comum (!). Provavelmente ser-me-á muito difícil concordar com cada um do grupo sobre como se lê a vontade de Deus, mas felizmente não temos que ter essa visão coerente. No entanto, concordaremos facilmente que lavar os pés uns aos outros é amor.
+A simplicidade não é apenas uma categoria estética ou uma preferência. Quanto mais complicados forem os sistemas que criamos, mais difícil nos será encontrar entre eles o que é comum. Simplificar a fé é o caminho (e na prática a única possibilidade) para procurar o que é comum (!). Provavelmente ser-me-á muito difícil concordar com cada um do grupo sobre como se lê a vontade de Deus, mas felizmente não temos que ter essa visão coerente. No entanto, concordaremos facilmente que lavar os pés uns aos outros é amor.
 
 - Em que experiência de fé me parece que me será mais fácil encontrar uma "linguagem comum" com a pessoa ao meu lado?
 - O que partilhamos entre nós em "Ponad Murami" segundo a minha visão subjetiva na fé?
 
-Uma expressão de procurar na fé o que partilhamos é o Credo. Por isso hoje, no âmbito da Tenda do Encontro, meditaremos este texto.
+A expressão desta procura, na fé, do que partilhamos é o Credo. Por isso hoje, no âmbito da Tenda do Encontro, meditaremos este texto.
 
 Aplicação
 =========
