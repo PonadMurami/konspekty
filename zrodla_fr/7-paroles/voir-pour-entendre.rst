@@ -50,7 +50,7 @@ Disposer sur la table des fiches avec des exemples de ce que l'on peut dire "sur
 +------------------+------------------------+------------+
 | SNOWBOARD        | INFORMATIQUE           | FLEURS     |
 +------------------+------------------------+------------+
-| ÉCRITURE SAINTE  | LITURGIE               | MUSIQUE    |
+| ÉCRITURE SAINTE  | LITURGIE               | PRIÈRE     |
 +------------------+------------------------+------------+
 | SILENTIUM SACRUM | RETRAITES              | BOWLING    |
 +------------------+------------------------+------------+
