@@ -6,119 +6,119 @@ Meeting 3. - I Hand Over the Kingdom to You
 Goals
 =====
 
-The goal of this meeting is to convey to participants that the Church (so also every member of it) goes towards the Kingdom of God, which we create bit by bit throughout our lives, ending with the fullness of glory in eternity. We also want to show participants that this path (after all, the Church is pilgrim) is equal to the decisions and choices of each of us. As a result, the Kingdom of God is the work of each of us. It is the sum of all our aspirations towards greater glory of God.
+The aim of this meeting is to convey to the participants that the Church (and so each of its members) is journeying towards the Kingdom of God, which we build little by little throughout our lives, culminating in the fullness of glory in eternity. We also want to show participants that this journey (the Church is, after all, a pilgrim Church) amounts to the decisions and choices of each of us. As a result, the Kingdom of God is the work of each of us. It is the sum of all our striving for the greater glory of God.
 
 Notes for the animator
 ======================
 
-The Kingdom of Heaven is a quite distant issue for the average mortal. Most people know little about it. The level of abstractness of these concepts may be so high for participants that they may simply not assimilate this news (“not get” the topic). Therefore, the animator should as much as possible bring closer (preferably as workshop-like as possible) the topic of this meeting. Activating, movement exercises, etc. will work. The more creatively, the better. The outline is only a sketch of the meeting. The animator creates it. Therefore, one does not have to use all the author's proposals (including questions).
+The Kingdom of Heaven is a rather remote matter for the average mortal. Most people know little about it. These concepts may be so abstract for participants that they simply won't take them in (won't “get” the topic). That is why the animator should, as far as possible, make the topic of this meeting accessible (ideally in as hands-on, workshop-like a way as possible). Activities that get people involved and moving, etc., will work well. The more creative, the better. The outline is only a sketch of the meeting. It is the animator who creates the meeting. So there is no need to use all of the author's suggestions (including the questions).
 
 Prayer
 ========
 
-Let the prayer already introduce into the theme of building the New Jerusalem. You can ask the Holy Spirit for the gift of unity and drawing from each other (from the experience of the whole Church), to be able to build on already established foundations. You can also use the “Our Father” prayer (note: “(...) hallowed be Thy name, **Thy Kingdom come** ”). This will be an appropriate introduction to the meeting: you can later ask participants how they understand these words and whether they are aware of what they ask God for.
+Let the prayer already lead into the theme of building the New Jerusalem. You can ask the Holy Spirit for the gift of unity and of drawing on one another (on the experience of the whole Church), so that we can build on the foundations already laid. You can also use the “Our Father” (note: “(...) hallowed be thy name; **thy kingdom come** ”). This will be a fitting introduction to the meeting: later you can ask participants how they understand these words and whether they are aware of what they are asking God for.
 
 Sharing
 =============
 
-This time is intended for sharing previous experiences, Tent of Meeting, etc. It is worth asking about the most important moment for this time of retreat, about reflections in connection with one's life. If the group does not show a desire to share, the animator can encourage with his example.
+This time is for sharing what we have experienced so far, the Tent of Meeting, etc. It is worth asking about the most important moment of the retreat so far, and about reflections related to one's own life. If the group is reluctant to share, the animator can encourage them by his own example.
 
 Introduction to the meeting
 ===========================
 
-We already know that each of us lives in time and this forces changes, and making decisions. This “compulsion” of the temporal world has its goal. At this meeting we want to get to what this goal is.
+We already know that each of us lives in time, and this forces us to change and to make decisions. This “compulsion” of the temporal world has a purpose. In this meeting we want to discover what that purpose is.
 
 How do we wait?
 ===============
 
-Making decisions by us is unavoidable. However, what happens next? The period of waiting for effects begins. Time of doubts, about which we spoke recently. It is worth noting that this is exactly what connects us. The animator can now ask participants questions:
+We cannot avoid making decisions. But what happens next? A period of waiting for the results begins. A time of the doubts we talked about last time. It is worth noting that this is precisely what unites us. The animator can now ask the participants:
 
-* What do you do among other people when you wait?
+* What do you do among other people when you are waiting?
 
-* How can you expect the effects of your / your (plural) decisions together with others?
+* How can you, together with others, wait for the results of your own / your group's decisions?
 
-* How important is it to You that you can share with others your doubts, feelings related to waiting?
+* How important is it to you that you can share with others your doubts and the feelings that come with waiting?
 
-Let's look for similarities in our waiting in the group.
+Let's look for similarities in the way we wait within the group.
 
-This point can be realized by a scheme on a common sheet of paper; create sets with our answers and check if we form some whole; if no one is separate. You can do the same using other methods, e.g.: Who answered the same as another person from the group takes a candy of the same color. At the end we check which persons have candies. This exercise will show us our similarities.
+This point can be done as a diagram on a shared sheet of paper: make sets out of our answers and check whether we form a whole, whether anyone is left on their own. You can do the same in other ways, e.g.: anyone whose answer is the same as someone else's in the group takes a candy of the same color. At the end we check who has candies. This exercise will show us our similarities.
 
 How does the Church wait?
 =========================
 
-It is worth noting that the Church waits similarly to “ordinary people” (lay people). Every common prayer, sacraments, reading the Word of God, Advent, Eucharist and many others serve this purpose. At the previous meeting it was mentioned that the Church waits for various things.
+It is worth noting that the Church waits in a similar way to “ordinary people” (lay people). All shared prayer, the sacraments, reading the Word of God, Advent, the Eucharist and much else serve this purpose. In the previous meeting we said that the Church waits for various things.
 
-* How, according to me, does the Church wait for the Parousia?
+* How do I think the Church waits for the Parousia?
 
-* How do I participate in this waiting?
+* How do I take part in this waiting?
 
-* Do I see a similarity in “pious” and “secular” waiting?
+* Do I see a similarity between “pious” and “secular” waiting?
 
 So what are we waiting for?
 ===========================
 
-Present in time, we wait for the end of this time. This answer should already slowly come to mind for the group. Do we know, however, what it means? What is the Kingdom of God?
+Living in time, we are waiting for the end of this time. The group should already be slowly arriving at this answer. But do we know what it means? What is the Kingdom of God?
 
-To illustrate this, let's first find differences between persons in the group. So let the animator ask questions, e.g.: Are you a humanist or a science person? Are you for Real Madrid or FC Barcelona? Do you prefer PS or Xbox? Dress or trousers? Coffee or tea? etc.
+To illustrate this, let's first find differences between people in the group. So let the animator ask questions, e.g.: Are you more of a humanities or a science person? Real Madrid or FC Barcelona? Do you prefer PS or Xbox? Dress or trousers? Coffee or tea? etc.
 
-When we are already divided and a small antagonism wakes up between participants, we read a fragment of Scripture:
+Once we are divided and a little rivalry has sprung up among the participants, we read a passage from Scripture:
 
-    | The wolf shall live with the lamb,
-    | the leopard shall lie down with the kid,
-    | the calf and the lion and the fatling together,
+    | The wolf shall dwell with the lamb,
+    | and the leopard shall lie down with the kid,
+    | and the calf and the lion and the fatling together,
     | and a little child shall lead them.
-    | The cow and the bear shall graze,
+    | The cow and the bear shall feed;
     | their young shall lie down together;
     | and the lion shall eat straw like the ox.
-    | The nursing child shall play over the hole of the asp,
-    | and the weaned child shall put its hand on the adder’s den.
+    | The sucking child shall play over the hole of the asp,
+    | and the weaned child shall put his hand on the adder's den.
 
     -- Isa 11:6-8
 
-Let's notice that what divides us now will not take place in the New Jerusalem. There, ideal peace will prevail. You can ask participants how they perceive such a vision.
+Let's note that what divides us now will have no place in the New Jerusalem. There, perfect peace will reign. You can ask participants how they respond to such a vision.
 
 How to build? - application
 ===========================
 
 Of course, we will not wait passively until the Parousia “comes” by itself.
 
-.. note:: This is what the Thessalonians wanted to do. They abandoned all duties and only prayed waiting for the Parousia to come. Saint Paul admonishes them in the fragment (2 Thess 3:10-11): "For even when we were with you, we gave you this command: Anyone unwilling to work should not eat. For we hear that some of you are living in idleness, mere busybodies, not doing any work."
+.. note:: This is what the Thessalonians wanted to do. They abandoned all their duties and only prayed, waiting for the Parousia that was to come. Saint Paul admonishes them in this passage (2 Thess 3:10-11): "For even when we were with you, we gave you this command: If any one will not work, let him not eat. For we hear that some of you are living in idleness, mere busybodies, not doing any work."
 
-We want to wait actively. How can this be done? A great example is Jesuit spirituality: this typically “scientific” order has a custom of including the abbreviation A.M.D.G. (Ad Maiorem Dei Gloriam - For the greater glory of God) in its scientific publications. This shows that we create the Kingdom of Heaven already today; in our everyday life. Close to this is the approach of Jews. They believe in „perfecting the world through the Kingdom of the Almighty" („L’takken olam b’malkut Shaddai"). So let's consider now:
+We want to wait actively. How can this be done? A great example is Jesuit spirituality: this typically “scholarly” order has the custom of putting the abbreviation A.M.D.G. (Ad Maiorem Dei Gloriam - For the greater glory of God) in its academic publications. This shows that we are building the Kingdom of Heaven already today, in our everyday life. The Jewish approach is close to this. Jews believe in “perfecting the world under the Kingdom of the Almighty” (“L’takken olam b’malkut Shaddai”). So let's now consider:
 
 * How can I build the Kingdom of God?
 
 * Am I already doing something in this direction?
 
-The application from this meeting can be e.g. creating and implementing a SMART plan regarding building the New Jerusalem, i.e. changing the world around oneself. This action can take place right away at the meeting, immediately after the retreat. The sooner we start acting, the more we will do.
+The application of this meeting could be, e.g., drawing up and putting into practice a SMART plan for building the New Jerusalem, that is, for changing the world around you. This can start right away at the meeting, straight after the retreat. The sooner we start acting, the more we will get done.
 
 .. note::
-    | SMART is an acronym expanding in the following way:
+    | SMART is an acronym that stands for:
     |
     | **Specific** – containing a concrete message;
-    | **Measurable** – so that it can be measured, i.e. numerically express its realization;
-    | **Attractive** – so that it is not boring and arouses curiosity and willingness to act;
-    | **Realistic** – so that it is possible to achieve;
-    | **Time-bound** – so that it is defined in time (set time of achieving the goal mobilizes)
+    | **Measurable** – so that it can be measured, i.e. its achievement can be expressed in numbers;
+    | **Attractive** – so that it is not boring and arouses curiosity and a desire to act;
+    | **Realistic** – so that it can be achieved;
+    | **Time-bound** – so that it has a set time frame (a deadline for reaching the goal is motivating)
 
-For behold, the kingdom of God is among you
-===========================================
+For behold, the kingdom of God is in the midst of you
+=====================================================
 
-Summarizing the meeting, it must be noted that since we are already building this New Kingdom now, we are changing the world around us. We are fully aware of the evil of this world (conflicts, wars, etc.), but we still go into this world and want to make it better and better. Let this thought be present in the prayer at the end of the meeting. You can also use the Franciscan prayer here, in which the motif of changing the world is very strong.
+To sum up the meeting, we should note that since we are already building this New Kingdom now, we are changing the world around us. We are fully aware of the evil in this world (conflicts, wars, etc.), but we still go out into this world and want to make it better and better. Let this thought be present in the prayer at the end of the meeting. You can also use the Franciscan prayer here, in which the theme of changing the world is very strong.
 
-    | Lord, make me an instrument of your peace:
-    | where there is hatred, let me sow love;
+    | Lord, make us instruments of your peace:
+    | where there is hatred, let us sow love;
     | where there is injury, pardon;
     | where there is doubt, faith;
     | where there is despair, hope;
     | where there is darkness, light;
     | where there is sadness, joy.
-    |
-    | O divine Master, grant that I may not so much seek
-    | to be consoled as to console,
-    | to be understood as to understand,
-    | to be loved as to love.
-    | For it is in giving that we receive,
+    | Grant that we may
+    | not so much seek to be consoled
+    | as to console;
+    | to be understood, as to understand;
+    | to be loved, as to love;
+    | for it is in giving that we receive,
     | it is in pardoning that we are pardoned,
     | and it is in dying that we are born to eternal life.
-    | Through Jesus Christ. Our Lord.
+    | Through Jesus Christ our Lord.
