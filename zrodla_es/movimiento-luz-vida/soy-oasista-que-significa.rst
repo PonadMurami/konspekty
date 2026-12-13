@@ -6,9 +6,9 @@ Encuentro 2. - Soy Oasista - ¿qué significa?
 Objetivo del Encuentro
 ======================
 
-No hacer de esto una lista de principios a realizar, sino un encuentro de compartir. Asumir la reflexión sobre la calidad de nuestro ser en el Movimiento.
+No hacer de esto una lista de principios a realizar, sino un encuentro de compartir. Emprender una reflexión sobre la calidad de nuestro ser en el Movimiento.
 
-Reflexionar sobre la base de qué fundamentamos nuestra propia identidad.
+Reflexionar sobre qué base fundamentamos nuestra propia identidad.
 
 Analogía: Nuestro regalo consta de varias partes. Hay que intentar entender cada una de ellas, su papel, para conocer lo que hemos recibido. Cuando cesa la primera alegría relacionada con el hecho de recibir algo, preguntamos: ¿para qué este regalo?
 
@@ -41,9 +41,9 @@ El animador en un lugar apropiado (previamente elegido) extiende en el suelo una
 Reflexión sobre la calidad de la propia vivencia del Movimiento
 ================================================================
 
-*Reflexionemos si nos sentimos peor teniendo que colocarnos más cerca del "menos" (individualmente, no en el foro)*
+*Reflexionemos si nos sentimos peor teniendo que colocarnos más cerca del "menos" (cada uno para sí, no en voz alta ante el grupo)*
 
-A veces simplemente es así. Es importante distinguir las cosas que son "facultativas" de las que son básicas. Otra cosa es que probablemente no se puede evitar que en ciertos momentos de nuestra vida (más cortos o más largos) ciertas cosas serán para nosotros "indiferentes". ¡Lo más importante es sin embargo nuestra actitud! Si intentamos hacer algo con esto, si nos esforzamos por perseverar.
+A veces simplemente es así. Es importante distinguir las cosas que son "facultativas" de las que son básicas. Otra cosa es que probablemente no se puede evitar que en ciertos momentos de nuestra vida (más cortos o más largos) ciertas cosas serán para nosotros "indiferentes". ¡Lo más importante es sin embargo nuestra actitud! ¿Intentamos hacer algo al respecto, nos esforzamos por perseverar?
 
 Hipótesis:
     *"Mucho peor sería si en lugar de admitir ante nosotros mismos que algo está "en menos" elimináramos esas cosas de la conciencia intentando engañarnos de que todo está en más"*
@@ -56,7 +56,7 @@ Creemos juntos en alguna hoja una lista. He aquí ejemplos de cosas que pueden e
 2. la eliminación tarde o temprano regresa (porque otros no eliminaron), lo que puede provocar vivir en el engaño (sí, sí... hago la Tienda del Encuentro todos los días hora y media)
 3. Sin conciencia de las cosas en las que debemos trabajar prácticamente no hay posibilidad de que no caigamos en la Soberbia
 
-Parábola del elefante y los ciegos (origen 2000 años antes de Cristo) que nos enseña sobre las consecuencias de "elegirse" elementos de la totalidad:
+Parábola del elefante y los ciegos (origen 2000 años antes de Cristo) que nos enseña sobre las consecuencias de "escoger a nuestro antojo" elementos de un todo:
 
     Tres ciegos querían saber qué es un elefante. Uno agarró la oreja y afirmó: "el elefante es como una hoja de col". El segundo abrazó con las manos su pata y dijo: "el elefante es como un tronco de árbol". El tercero agarró al elefante por la cola y dijo: "el elefante es como una cuerda". Entonces, como dice la parábola, comenzaron a discutir, y gritando "el elefante es así y así", se lanzaron unos contra otros y comenzaron a darse puñetazos.
 
@@ -67,9 +67,9 @@ Preguntemos:
 
 * ¿De dónde tomamos esos elementos que escribimos al principio? ¿De Internet? ¿Recordamos lo que decían nuestros animadores alguna vez? ¿De libros? **¿De la experiencia?**
 
-La identidad es un asunto importante. Por lo tanto, debemos "prestar atención" a la base sobre la cual la construimos. Es el momento de compartir qué tan ampliamente (y por tanto de manera segura) llegamos a las fuentes.
+La identidad es un asunto importante. Por lo tanto, debemos "prestar atención" a la base sobre la cual la construimos. Es el momento de compartir con qué amplitud (y, por tanto, con qué seguridad) acudimos a las fuentes.
 
-* ¿Hay en nosotros el deseo de descubrir quiénes debemos ser? ¿Nos esforzamos por profundizar esta nuestra identidad o asumimos "que de todos modos es mejor que los demás"?
+* ¿Hay en nosotros el deseo de descubrir quiénes debemos ser? ¿Nos esforzamos por profundizar en nuestra identidad o asumimos "que de todos modos es mejor que los demás"?
 
 * ¿Nos damos cuenta de que hay que descubrir? ¿Que no todo está dado en papel? ¿Que "no está creado hasta el final" y muchas cosas esperan nuestra cooperación?
 
