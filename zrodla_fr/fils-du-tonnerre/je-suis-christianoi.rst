@@ -213,7 +213,7 @@ Lisons :
 
     Puis il leur dit : « Allez dans le monde entier. Proclamez l'Évangile à toute la création. Celui qui croira et sera baptisé sera sauvé ; celui qui refusera de croire sera condamné. Voici les signes qui accompagneront ceux qui deviendront croyants : en mon nom, ils expulseront les démons ; ils parleront en langues nouvelles ; ils prendront des serpents dans leurs mains et, s'ils boivent un poison mortel, il ne leur fera pas de mal ; ils imposeront les mains aux malades, et les malades s'en trouveront bien. »
 
-    -- Mc 16,15-20
+    -- Mc 16,15-18
 
 * Quand as-tu parlé de Jésus à quelqu'un pour la dernière fois ?
 

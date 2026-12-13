@@ -33,7 +33,7 @@ Lisons :
 
     Jésus, voyant une foule autour de lui, donna l'ordre de partir vers l'autre rive. Un scribe s'approcha et lui dit : « Maître, je te suivrai partout où tu iras. » Mais Jésus lui dit : « Les renards ont des terriers, les oiseaux du ciel ont des nids ; mais le Fils de l'homme n'a pas d'endroit où reposer la tête. » Un autre de ses disciples lui dit : « Seigneur, permets-moi d'aller d'abord enterrer mon père. » Jésus lui dit : « Suis-moi, et laisse les morts enterrer leurs morts. »
 
-    -- Mt 8,18-20
+    -- Mt 8,18-22
 
 - Comment est-ce que je comprends ce passage : « Mais Jésus lui dit : “Les renards ont des terriers, les oiseaux du ciel ont des nids ; mais le Fils de l'homme n'a pas d'endroit où reposer la tête.” » ?
 

@@ -36,7 +36,7 @@ Le Saint-Esprit dans l'AT :
 
    Le Seigneur dit : « Lève-toi, donne-lui l’onction : c’est lui ! » Samuel prit la corne pleine d’huile, et lui donna l’onction au milieu de ses frères. L’esprit du Seigneur s’empara de David à partir de ce jour-là. Quant à Samuel, il se mit en route et s’en retourna à Rama.
 
-   -- 1 S 16, 13
+   -- 1 S 16, 12-13
 
 L'Esprit dans le NT :
 

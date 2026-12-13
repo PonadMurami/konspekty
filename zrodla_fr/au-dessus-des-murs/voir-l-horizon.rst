@@ -225,7 +225,7 @@ Tout au long de sa vie terrestre, Jésus a rencontré beaucoup de gens - il pass
 
    Comme il leur parlait ainsi, voici qu'un chef [de synagogue] s'approcha, se prosterna devant lui et dit : « Ma fille vient de mourir ; mais viens, impose-lui les mains, et elle vivra ». Jésus se leva et le suivit ainsi que ses disciples. Et voici qu'une femme, qui souffrait d'hémorragies depuis douze ans, s'approcha par-derrière et toucha la frange de son manteau. Car elle se disait : « Si seulement je touche son manteau, je serai sauvée ». Jésus se retourna et, la voyant, lui dit : « Confiance, ma fille ! Ta foi t'a sauvée ». Et de ce moment la femme fut sauvée. Jésus arriva à la maison du chef et vit les joueurs de flûte et la foule qui faisait du bruit. Il dit : « Retirez-vous, car la jeune fille n'est pas morte, elle dort ». Et on se moquait de lui. Mais quand on eut fait sortir la foule, il entra, prit la jeune fille par la main, et elle se leva. Le bruit s'en répandit dans toute cette région.
 
-   -- Mt 9,18-25
+   -- Mt 9,18-26
 
 * Qu'est-ce qui s'est passé au cours de cette rencontre ?
 

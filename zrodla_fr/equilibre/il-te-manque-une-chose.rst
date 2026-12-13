@@ -101,7 +101,7 @@ Lisons :
 
     "Si vous demeurez dans ma parole, vous êtes vraiment mes disciples ; vous connaîtrez la vérité, et la vérité vous rendra libres."
 
-    -- Jn 8,32
+    -- Jn 8,31-32
 
 * Quelle est la condition fondamentale que doit remplir chacun de nos choix ?
 

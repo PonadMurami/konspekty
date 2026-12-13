@@ -35,7 +35,7 @@ Répondre à la dernière question est très difficile. Nous pouvons cependant c
 
    Ainsi furent achevés le ciel et la terre, et tout leur déploiement. Le septième jour, Dieu avait achevé l'œuvre qu'il avait faite. Il se reposa le septième jour, de toute l'œuvre qu'il avait faite. Et Dieu bénit le septième jour : il le sanctifia puisque, ce jour-là, il se reposa de toute l'œuvre de création qu'il avait faite. Telle fut l'origine du ciel et de la terre lorsqu'ils furent créés.
 
-   -- Gn 2,1-4
+   -- Gn 2,1-4a
 
 .. note:: Il faut reconnaître que la création du monde n'était certainement pas une "occupation quotidienne et grise" :) - nous appliquons cependant ce passage à la répartition de notre semaine.
 

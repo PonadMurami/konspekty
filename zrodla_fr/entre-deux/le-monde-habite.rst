@@ -62,7 +62,7 @@ Nous venons de parler de ce qui constitue aujourd'hui notre espace connu et appr
 
     « Athéniens, je vois que vous êtes, en toutes choses, des hommes particulièrement religieux. En me promenant et en observant vos monuments sacrés, j'ai même trouvé un autel portant cette inscription : “Au dieu inconnu”. Or, ce que vous vénérez sans le connaître, voilà ce que, moi, je viens vous annoncer. Le Dieu qui a fait le monde et tout ce qu'il contient, lui qui est le Seigneur du ciel et de la terre, n'habite pas dans des sanctuaires faits de main d'homme et il n'est pas servi par des mains humaines, comme s'il avait besoin de quoi que ce soit, lui qui donne à tous la vie, le souffle et toutes choses. À partir d'un seul homme, il a fait toute l'humanité pour qu'elle habite sur toute la face de la terre ; il a fixé les temps déterminés et les limites de leur habitation, afin que les hommes cherchent Dieu, pour voir s'ils peuvent le trouver à tâtons. Or il n'est pas loin de chacun de nous. En lui nous avons la vie, le mouvement et l'être, comme l'ont dit certains de vos poètes : “Oui, nous sommes de sa race.” »
 
-    -- Ac 17,22-27
+    -- Ac 17,22-28
 
 - Quand est-ce que j'éprouve le plus fortement qu'il existe quelque chose de plus que ce que j'ai connu jusqu'ici ?
 - De quoi ai-je le plus la nostalgie ?
@@ -108,7 +108,7 @@ Nous employons souvent l'expression selon laquelle la foi est un chemin - nous n
 
     C'est pourquoi je tombe à genoux devant le Père, de qui toute paternité au ciel et sur la terre reçoit son nom. Qu'il daigne, selon la richesse de sa gloire, vous armer de puissance par son Esprit pour que se fortifie en vous l'homme intérieur. Que le Christ habite en vos cœurs par la foi ; demeurez enracinés et fondés dans l'amour. Ainsi vous serez capables de comprendre avec tous les saints quelle est la largeur, la longueur, la hauteur et la profondeur ; vous connaîtrez l'amour du Christ qui surpasse toute connaissance, et vous entrerez par votre plénitude dans toute la Plénitude de Dieu. À Celui qui peut réaliser, par la puissance qui agit en nous, infiniment au-delà de tout ce que nous demandons ou même concevons, à lui la gloire dans l'Église et dans le Christ Jésus pour toutes les générations, dans les siècles des siècles. Amen.
 
-    -- Ep 3,14-20
+    -- Ep 3,14-21
 
 - De quelle manière est-ce que je voyage le plus souvent ? En planifiant tout du début à la fin, ou en laissant aussi de la place à la spontanéité ?
 - Qu'est-ce qui me guide plus souvent - l'intuition ou des indications très précises ? D'où cela vient-il ?

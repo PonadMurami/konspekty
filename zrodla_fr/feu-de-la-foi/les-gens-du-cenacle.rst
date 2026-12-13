@@ -169,7 +169,7 @@ Lisons une certaine histoire connue :
 
 	Comme ils en parlaient encore, lui-même fut présent au milieu d’eux, et leur dit : « La paix soit avec vous ! » Saisis de frayeur et de crainte, ils croyaient voir un esprit. Jésus leur dit : « Pourquoi êtes-vous bouleversés ? Et pourquoi ces pensées qui surgissent dans votre cœur ? Voyez mes mains et mes pieds : c’est bien moi ! Touchez-moi, regardez : un esprit n’a pas de chair ni d’os comme vous constatez que j’en ai. » Après cette parole, il leur montra ses mains et ses pieds. **Dans leur joie, ils n’osaient pas encore y croire, et restaient saisis d’étonnement**. Jésus leur dit : « Avez-vous ici quelque chose à manger ? » Ils lui présentèrent une part de poisson grillé qu’il prit et mangea devant eux. (...) Alors, après s’être prosternés devant lui, ils retournèrent à Jérusalem, **en grande joie**. Et ils étaient sans cesse dans le Temple à bénir Dieu.
 
-	-- Lc 24, 36-42.52-53
+	-- Lc 24, 36-43.52-53
 
 Nous nous rappelons dans quelle situation sont les apôtres après la mort du Maître. Ils savent que cela devrait être autrement, mais ils sont impuissants. Ils ne voient pas de sens dans les événements.
 

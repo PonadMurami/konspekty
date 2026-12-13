@@ -84,7 +84,7 @@ Notes pratiques : Il vaut la peine d'inviter les participants à adopter une pos
 
     Que le Dieu de notre Seigneur Jésus Christ, le Père dans sa gloire, vous donne un esprit de sagesse qui vous le révèle et vous le fasse vraiment connaître.
 
-    -- Ep 1, 17-18
+    -- Ep 1, 17
 
     Or, le Seigneur, c’est l’Esprit, et là où l’Esprit du Seigneur est présent, là est la liberté. Et nous tous qui n’avons pas de voile sur le visage, nous reflétons la gloire du Seigneur, et nous sommes transformés en son image avec une gloire de plus en plus grande, par l’action du Seigneur qui est Esprit.
 

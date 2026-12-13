@@ -217,7 +217,7 @@ Lisons :
     | Heureux ceux qui sont persécutés pour la justice, car le royaume des Cieux est à eux.
     | Heureux êtes-vous si l'on vous insulte, si l'on vous persécute et si l'on dit faussement toute sorte de mal contre vous, à cause de moi. Réjouissez-vous, soyez dans l'allégresse, car votre récompense est grande dans les cieux ! C'est ainsi qu'on a persécuté les prophètes qui vous ont précédés.
 
-    -- Mt 5,3-11
+    -- Mt 5,3-12
 
 Quand on adhère à un club, on accepte toutes ses règles, on ne choisit pas seulement celles qui nous plaisent le plus (pas de religion à la carte).
 Pendant la prière du soir d'aujourd'hui, nous demanderons la grâce de mettre en pratique dans notre vie ce dont nous avons parlé pendant la rencontre. Le repère le plus fondamental d'un engagement radical et sérieux dans la foi, ce sont les 10 commandements. La prière de ce soir consistera à remettre à Dieu notre résolution de vivre radicalement l'Évangile.

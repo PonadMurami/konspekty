@@ -105,7 +105,7 @@ Lisons :
 
     Car cette loi que je te prescris aujourd'hui n'est pas au-dessus de tes forces ni hors de ton atteinte. Elle n'est pas dans les cieux, pour que tu dises : « Qui montera aux cieux nous la chercher ? Qui nous la fera entendre, afin que nous la mettions en pratique ? » Elle n'est pas au-delà des mers, pour que tu dises : « Qui se rendra au-delà des mers nous la chercher ? Qui nous la fera entendre, afin que nous la mettions en pratique ? » Elle est tout près de toi, cette Parole, elle est dans ta bouche et dans ton cœur, afin que tu la mettes en pratique.
 
-    -- Dt 30, 11-16
+    -- Dt 30, 11-14
 
 * Qu'est-ce qui me rend heureux dans l'Église ?
 
@@ -133,7 +133,7 @@ Lisons :
     | car le royaume des Cieux est à eux.
     | Heureux êtes-vous si l'on vous insulte, si l'on vous persécute et si l'on dit faussement toute sorte de mal contre vous, à cause de moi. Réjouissez-vous, soyez dans l'allégresse, car votre récompense est grande dans les cieux ! »
     |
-    | -- Mt 5, 3-12
+    | -- Mt 5, 2-12
 
 Aussitôt après, Jésus parle aux disciples de leur mission :
 

@@ -133,7 +133,7 @@ Lisons :
     | mon âme est en moi comme un enfant,
     | comme un petit enfant contre sa mère.
     |
-    | -- Ps 131
+    | -- Ps 131,1-2
 
 * Comment est-ce que je rencontre Dieu dans mon quotidien ?
 
