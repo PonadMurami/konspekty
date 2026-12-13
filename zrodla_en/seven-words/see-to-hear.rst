@@ -3,8 +3,8 @@ Meeting 1 — “To See So as to Hear”
 
 .. tags:: content|cross|Cross, content|maturity|Maturity, content|prayer|Prayer, content|word-of-god|Word of God, method|text-work|Text work, method|spatial-activity|Spatial activity, type|integrative|Integrative
 
-Goal of the meeting + notes for the facilitator
-===============================================
+Goal of the meeting + introduction for the animator
+===================================================
 
 This meeting is short (which is typical for Friday during our retreats). We need an element of getting to know each other and a brief introduction to the rules of small-group meetings; it is important to balance the time given to individual points according to what is most important. There are not many sharing questions here—we also reduced the places where sharing could develop on its own. Where three questions appear in one place, we do not ask (and do not try to ask) all of them. We put the emphasis on Jesus’ humanity and on the aspects of the cross, but we keep moving forward—to silence (which we want to highlight) and to its role in receiving Jesus’ words. The last question before the summary (5) is meant to lead participants into the evening prayer and the whole of Saturday.
 
@@ -22,7 +22,7 @@ Prayer and getting to know participants
 
 Prayer + a short discussion of the rules for small-group meetings.
 
-**Getting to know one another + activation**
+**Getting to know one another + icebreaker**
 
 Lay out on the table slips with examples of what one can mention when saying “something about myself”.
 
@@ -57,7 +57,7 @@ Lay out on the table slips with examples of what one can mention when saying “
 +------------------+------------------------+----------------+
 
 
-Write, in seven (short; not compound) sentences, something about yourself (the more examples on the slips, the better). The point is to think (VERY briefly) and decide what is important to me, what I want to communicate about myself, how I want to introduce myself—one sentence should include my name!
+Write, in seven sentences (short ones, with no subordinate, coordinate or any other kind of clauses), something about yourself (the more examples on the slips, the better). The point is to think (VERY briefly) and decide what is important to me, what I want to communicate about myself, how I want to introduce myself—one sentence should include my name!
 
 .. warning:: Emphasize strongly that this is an introduction: we are not “digging out” the whole depth of one’s life story. The point is that when someone looks at Anna, they know: “Anna likes driving a car / riding a motorbike / anything with wheels, and love matters to her.” (Just as Jesus was a human being—by profession, a carpenter—and yet when I look at Him I often think “the cross and the resurrection”.)
 
@@ -81,7 +81,7 @@ Let’s ask the participants:
 
 The Church reminds us of Jesus’ humanity:
 
-    The Son of God (...) worked with human hands, thought with a human mind, acted with a human will, loved with a human heart.
+    The Son of God (...) worked with human hands, He thought with a human mind, acted by human choice and loved with a human heart.
 
     -- Vatican Council II (Pastoral Constitution on the Church in the Modern World *Gaudium et spes*, 22)
 
@@ -89,7 +89,7 @@ The Church reminds us of Jesus’ humanity:
 - In what moments do I most often think of Jesus as a human being?
 - What am I looking for, for myself, in Jesus’ humanity?
 
-God Himself became like us in **everything** except sin. “Except sin” does not mean the absence of temptation. We know this well from the prayer in Gethsemane; and yet we often have the feeling that “Jesus’ divinity overcomes His humanity”: “Yet not what I will, but what You will” (Mk 14:36). This moment is often given as an example that Jesus also asked God for something else, and yet followed His will. But in the back of our minds we may think: He was God—surely it was easier for Him than it is for us. The question is: is that really true? In the same verse, before Jesus says those words, He begins differently: “Abba, Father. All things are possible for You; take this cup away from Me!” It is worth paying attention to the word “Abba”. Jesus—who was God, who for a long time, perhaps always, knew what awaited Him—walked to the cross fully consciously and accepted the Father’s will, and in this very word He appears as a Child: a Child who needs His Dad, a Child who needs to hide in His Father’s arms because He is simply terrified. And yet—and only then!—He remains obedient. Let us look at a text taken from James Martin SJ’s book *The Seven Last Words*.
+God Himself became like us in **everything** except sin. “Except sin” does not mean the absence of temptation. We know this well from the prayer in Gethsemane; and yet we often have the feeling that “Jesus’ divinity prevails over His humanity”: “yet not what I will, but what you will” (Mk 14:36). This moment is often given as an example that Jesus also asked God for something else, and yet followed His will. But in the back of our minds we may think: He was God—surely it was easier for Him than it is for us. The question is: is that really true? In the same verse, before Jesus says those words, He begins differently: “Abba, Father, all things are possible to you; remove this cup from me!” It is worth paying attention to the word “Abba”. Jesus—who was God, who for a long time, perhaps always, knew what awaited Him—walked to the cross fully consciously and accepted the Father’s will, and in this very word He appears as a Child: a Child who needs His Dad, a Child who needs to hide in His Father’s arms because He is simply terrified. And yet—and only then!—He remains obedient. Let us look at a text taken from James Martin SJ’s book *The Seven Last Words*.
 
     Jesus had a body just like ours. That means He ate as we do, drank as we do, and slept as we do. He went through adolescence. As a human being, He experienced normal sexual desires. We know He did not marry and lived celibately, but as a human being He probably had normal needs. Needs themselves are not sinful in the slightest. Perhaps He even fell in love with some girl from Nazareth.
 
@@ -116,7 +116,7 @@ This is also a good moment to summarize what we have done so far: looking at the
 
 **SILENCE**
 
-The facilitator reads a quote, after which there is a moment of uncomfortable silence. It is important that the silence be long enough for people to feel that “something is off”. Hold the group for a bit. With silence it is like this: people try hard to break it, even by saying, “An uncomfortable silence fell”—and even though the sentence is about silence, the silence has already been broken. People usually cannot remain in silence; they feel uneasy and uncertain. As Cardinal Robert Sarah says, “Noise has acquired the noble title once held by silence”, and “noise soothes man like a drug to which he has become addicted. (...) Yet this noise is a dangerous and deceptive cure, a diabolical lie that allows man to avoid confronting his inner emptiness.” We bombard ourselves with sounds and images, feeds, Instagrams and WhatsApps. And when someone suggests we put them away, we claim we do not have to, because we have no problem—it does not concern us.
+The animator reads a quote, after which there is a moment of uncomfortable silence. It is important that the silence be long enough for people to feel that “something is off”. Let the group sit in it a little longer. With silence it is like this: people try hard to break it, even by saying, “An uncomfortable silence fell”—and even though the sentence is about silence, the silence has already been broken. People usually cannot remain in silence; they feel uneasy and uncertain. As Cardinal Robert Sarah says, “Noise has acquired the noble title once held by silence”, and “noise soothes man like a drug to which he has become addicted. (...) Yet this noise is a dangerous and deceptive cure, a diabolical lie that allows man to avoid confronting his inner emptiness.” We bombard ourselves with sounds and images, with Facebook, Insta and WhatsApp. And when someone suggests we put them away, we claim we do not have to, because we have no problem—it does not concern us.
 
 .. warning:: Under no circumstances ask any participant to read the quote below, so that the “burden of silence” does not fall on them. We do not want participants to stress that “maybe I should say something”.
 
@@ -130,7 +130,7 @@ In silence a person expresses their inability to speak and act, and opens themse
 
 **WORDS**
 
-Remaining in silence gives rise to a desire for the Word. This is the attitude of Jesus’ listeners in the synagogue in Nazareth: “Rolling up the scroll, He handed it to the attendant and sat down; and the eyes of all in the synagogue were fixed on Him” (Lk 4:20).
+Remaining in silence gives rise to a desire for the Word. This is the attitude of Jesus’ listeners in the synagogue in Nazareth: “And he closed the book, and gave it back to the attendant, and sat down; and the eyes of all in the synagogue were fixed on him” (Lk 4:20).
 
 - What do I hear when I look at the cross?
 
@@ -139,7 +139,7 @@ Summary
 
 Jesus suffered on the cross—He suffered tremendously (sometimes I feel this word has become worn out, as if it were “obvious” to us). His Passion lasted (on the cross itself) three hours. Discovering Jesus’ humanity helps us see that being God did not make it easier at all. He felt every wound exactly as any one of us would have felt it. Many would probably have fainted already on the way to Golgotha. Since Jesus experienced all desires and needs as we do, He also experienced pain as we do—the same… or perhaps even more intensely? As God He did it consciously, fully agreeing with the Father’s will; He knew that in every wound there is sin—our sin. 180 minutes of torment, and only about one minute of spoken words. How important the words Jesus left us must be. (Here we refer to the idea from the introductory conference.) They are important: just as He consciously walked to the cross, so He also knew what He wanted to tell us; He knew what He wanted to leave us with—and that is what we want to discover in the time ahead. Yet just as Jesus remained silent far more than He spoke during the crucifixion, so we too must fall silent; we must enter the silence that is necessary in order to hear what the Cross says to me—because, as Benedict XVI says:
 
-    We rather have the feeling that amid an excess of words, what was most essential was missing: entering into Jesus’ silence, from which His words are born. If we do not manage to enter into His silence, we will also listen to His words only superficially and will not truly understand them.
+    In the end you feel that in all the excess of words, something essential is lacking: entrance into Jesus’s silence, from which his word is born. If we cannot enter into this silence, we will always hear the word only on its surface and thus not really understand it.
 
     -- Benedict XVI
 

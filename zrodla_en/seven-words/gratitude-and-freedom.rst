@@ -3,13 +3,13 @@ Meeting 4 — “Gratitude and Freedom”
 
 .. tags:: content|love|Love, content|freedom|Freedom, content|cross|Cross, content|eucharist|Eucharist, content|jewish-traditions|Jewish traditions, method|text-work|Text work, method|sharing-questions|Sharing questions, type|formative|Formative
 
-Goal of the meeting + notes for the facilitator
-===============================================
+Goal of the meeting + introduction for the animator
+===================================================
 
 All of yesterday had a dynamic centered on the seven words spoken by Jesus on the Cross. We tried to highlight each of them well. In this meeting we want to gather the fruits of those reflections and lead participants toward concrete application and the fruits of the retreat. We do not want to be listeners who stopped next to Golgotha, watched the events, and then simply went their own way. Encountering the crucified Jesus is overwhelming—it changes life. If something “slipped by” your group yesterday, do not try to “fix it” now. Some participants were ready to focus on each of the seven words; others caught only a few sentences. That is normal and expected. No matter how it went, move toward a testimony that God wants us not to remain indifferent to what He has done for us.
 
 Goals of the meeting:
-    - Looking at the Cross of Christ in the light of sacrifice
+    - Looking at the Cross of Christ as an offered sacrifice
     - A synthesis of the seven words of Jesus: sharing the fruits of Saturday
     - Seeing gratitude as a fruit of encountering Christ
     - Bringing liberating gratitude into one’s life
@@ -23,14 +23,14 @@ If possible, a spontaneous prayer. We suggest two elements in the prayer: asking
 A Cross That Is Not Anonymous
 =============================
 
-The entire day yesterday was focused around Jesus on the Cross. We adored Him, we shared His meaning in our lives. There are many crosses around us — in homes, churches, classrooms, by the roads, cemeteries, in wayside shrines. We do not have time to look at each one in focus and discover something in it. Ultimately, life somewhat forces us to make most of these crosses anonymous. There is something terrifying in the thought that the Cross of Christ can start to be “transparent” to us. Images of crosses differ from each other! Each emphasizes something different, speaks to us differently.
+The entire day yesterday was focused around Jesus on the Cross. We adored Him, we shared what He means in our lives. There are many crosses around us — in homes, churches, classrooms, by roadsides, in cemeteries, in wayside shrines. We do not have time to look at each one in focus and discover something in it. Ultimately, life somewhat forces us to make most of these crosses anonymous. There is something terrifying in the thought that the Cross of Christ can start to be “transparent” to us. Images of crosses differ from each other! Each emphasizes something different, speaks to us differently.
 
 .. note:: Lent helps us escape this danger — the Church veils images of the Cross so that we might one day look at it in a new way.
 
 - What image of the cross is close to me? Why?
 - How often do you pay attention to crosses in your surroundings?
 
-We received one small cross yesterday to own and were given the task to “assimilate” it, to make it ours by writing our discoveries on it.
+Yesterday we each received a small cross to keep and were given the task of “taking it in”, making it our own by writing our discoveries on it.
 
 .. note:: We emphasize that the question is only for volunteers, as it may strongly intrude on privacy.
 
@@ -56,10 +56,10 @@ We also find the echo of this proto-cult in the Bible:
 
 In the Book of Leviticus, 5 types of offerings are distinguished. Let us try to look at them.
 
-.. note:: The facilitator pulls out cards and distributes them to participants. Each participant reads a card. One card with three questions is placed in the middle of the table in a visible place for everyone.
+.. note:: The animator takes out the cards and hands them out to the participants. Each participant reads out their card. The animator places one card with three questions in the middle of the table, where everyone can see it.
 
 Burnt offering (Hebrew *olah*):
-    Also called entire offering, because the whole animal was burned to express the highest worship towards God. Every day, morning and evening, a lamb was killed so that this offering had to burn all day and all night: “The Lord said to Moses, ‘Command Aaron and his sons, saying, This is the law of the burnt offering. The burnt offering shall be on the hearth upon the altar all night until the morning, and the fire of the altar shall be kept burning on it. And the priest shall put on his linen garment, and put his linen breeches upon his body, and he shall take up the ashes to which the fire has reduced the burnt offering on the altar, and put them beside the altar. Then he shall put off his garments, and put on other garments, and carry the ashes outside the camp to a clean place. The fire on the altar shall be kept burning on it, it shall not go out; the priest shall burn wood on it every morning, and he shall lay the burnt offering in order upon it, and shall burn on it the fat of the peace offerings. Fire shall be kept burning upon the altar continually; it shall not go out.’” (Lev 6:1-6). It could never be interrupted and therefore it was called *tamid* — perpetual offering.
+    Also called entire offering, because the whole animal was burned to express the highest worship towards God. Every day, morning and evening, a lamb was killed so that this offering had to burn all day and all night: “The Lord said to Moses, ‘Command Aaron and his sons, saying, This is the law of the burnt offering. The burnt offering shall be on the hearth upon the altar all night until the morning, and the fire of the altar shall be kept burning on it. And the priest shall put on his linen garment, and put his linen breeches upon his body, and he shall take up the ashes to which the fire has consumed the burnt offering on the altar, and put them beside the altar. Then he shall put off his garments, and put on other garments, and carry forth the ashes outside the camp to a clean place. The fire on the altar shall be kept burning on it, it shall not go out; the priest shall burn wood on it every morning, and he shall lay the burnt offering in order upon it, and shall burn on it the fat of the peace offerings. Fire shall be kept burning upon the altar continually; it shall not go out.’” (Lev 6:1-6). It could never be interrupted and therefore it was called *tamid* — perpetual offering.
 
 Sin offering (*hattat*):
     Meaning offering for sin. The offering for sin was not known until the making of the Covenant at Sinai, because previously there was no legal possibility of purifying any sin through sacrifice. Offerings for sin and guilt were not at all the most essential component of the ceremonial part of the Law. The offerings that were most important in the Law are listed in the first commentary on the Decalogue (Ex 20:24) and these are burnt offerings and peace (fellowship) offerings, thus those which the Old Testament describes as “pleasing odor”. These very offerings were to be the principal purpose of building the altar. Offerings of atonement were a necessary evil, they were not pleasant to the Lord. Their purpose was reminding of sin and arousing contrition: “For since the law has but a shadow of the good things to come instead of the true form of these realities, it can never, by the same sacrifices which are continually offered year after year, make perfect those who draw near. Otherwise, would they not have ceased to be offered? If the worshipers had once been cleansed, they would no longer have any consciousness of sin. But in these sacrifices there is a reminder of sin year after year.” (Heb 10:1-3)
@@ -71,7 +71,7 @@ Grain offerings (*minhah*)
     These are bloodless offerings of agricultural produce. To every bloodless offering belonged additions: oil, with which the sacrificial gift was poured over or mixed, as well as salt and incense. Only a small part of these offerings was burned on the altar together with incense as *azkarah*, meaning a memorial, because it reminded the offerer of Yahweh’s graciousness, the rest belonged to the priests. Grain offerings offered by priests were burned in their entirety, especially the daily one (*minhah*), offered by the high priest. These offerings were made in the courtyard or in the holy place. To this type of offerings belonged: the daily offering of incense, the showbread, the offering of wine and the light of the golden lampstand. Of the offerings made in the courtyard, particularly important was the one which the high priest offered daily for himself and for all priests, and the sin offering of the poor, who could not afford a bloody offering (Lev 2; 4:11-13).
 
 Incense offering (Hebrew *ketoreth*)
-    From the verb to burn (an offering or incense) — often combined with the adjective “fragrant” (Hebrew *sam*). “Aaron shall burn fragrant incense on it; every morning when he dresses the lamps he shall burn it. And when Aaron sets up the lamps in the evening, he shall burn it, a perpetual incense before the Lord throughout your generations. And the Lord said to Moses, ‘Take sweet spices, stacte, and onycha, and galbanum, sweet spices with pure frankincense (of each shall there be an equal part), and make an incense blended as by the perfumer, seasoned with salt, pure and holy; and you shall beat some of it very small, and put part of it before the testimony in the tent of meeting where I shall meet with you; it shall be for you most holy. And the incense which you shall make according to its composition, you shall not make for yourselves; it shall be for you holy to the Lord. Whoever makes any like it to use as perfume shall be cut off from his people.’” (Ex 30:7-8, 34-38)
+    From the verb to burn (an offering or incense) — often combined with the adjective “fragrant” (Hebrew *sam*). “Aaron shall burn fragrant incense on it; every morning when he dresses the lamps he shall burn it. And when Aaron sets up the lamps in the evening, he shall burn it, a perpetual incense before the Lord throughout your generations. And the Lord said to Moses, ‘Take sweet spices, stacte, and onycha, and galbanum, sweet spices with pure frankincense (of each shall there be an equal part), and make an incense blended as by the perfumer, seasoned with salt, pure and holy; and you shall beat some of it very small, and put part of it before the testimony in the tent of meeting where I shall meet with you; it shall be for you most holy. And the incense which you shall make according to its composition, you shall not make for yourselves; it shall be for you holy to the Lord. Whoever makes any like it to use as perfume shall be cut off from his people.’” (Ex 30:7-8.34-38)
 
 - What type of offering do you have described?
 - What did this offering consist of?
@@ -95,7 +95,7 @@ The concept of sacrifice to God evolved over time. God spoke to us more and more
 | a very poor person                | 1/10 of an ephah of flour (4 liters) |
 +-----------------------------------+--------------------------------------+
 
-**Sacrifice evolves from “payment to God” or “recompense to God” towards a testimony of union with Him**. Christ defines His desire for sacrifice: “Go and learn what this means: I desire mercy, not sacrifice. For I have not come to call the righteous, but sinners” (Mt 9:13).
+**Sacrifice evolves from “payment to God” or “recompense to God” towards a testimony of union with Him**. Christ defines what He desires in sacrifice: “Go and learn what this means, ‘I desire mercy, and not sacrifice.’ For I came not to call the righteous, but sinners” (Mt 9:13).
 
 This conversion of us by Jesus, so that we look at what is truly essential, takes place also while He Himself offers the sacrifice!
 
@@ -108,10 +108,10 @@ Let us read:
 
     -- Lk 23:27-28
 
-- What does it indicate that from the “great multitude”, Jesus addressed the wailing women specifically?
+- What does it tell us that, out of the “great multitude”, Jesus turned to the wailing women in particular?
 - How might the women have felt after Jesus’ words?
 
-By drawing attention to the lamenting women, Christ shows that their behavior moved Him. In short words, He conveys a message to them: “this is not what it is about, you have not understood”. We can imagine their surprise and disorientation! After all, surely many of them did it out of sincere empathy. This event described in the Gospel according to St. Luke is also a strong warning for us — one can fail to understand Jesus’ message even when being next to Him in the peak hours of His life. We should take care not to commit such a mistake in our lives.
+By drawing attention to the lamenting women, Christ shows that their behavior moved Him. In a few words, He conveys a message to them: “this is not what it is about, you have not understood”. We can imagine their surprise and disorientation! After all, surely many of them did it out of sincere empathy. This event described in the Gospel according to St. Luke is also a strong warning for us — one can fail to understand Jesus’ message even when standing right next to Him in the climactic hours of His life. We should take care not to commit such a mistake in our lives.
 
 .. note:: There existed an institution of “professional mourners”. There is a chance that the women described in the Gospel are exactly such persons. Regardless of the women’s motivation, Christ still “guides” this motivation onto a different track.
 
@@ -119,34 +119,34 @@ By drawing attention to the lamenting women, Christ shows that their behavior mo
 
 .. note:: An introductory question, but also intellectually stimulating. However, let us not turn this into a middle school exam. If the group is distracted, help them (how many times has it happened to us that just leaving the church we do not remember what the Gospel of the day was about).
 
-We met together on the retreat to reflect on these words. We knelt before Jesus with the thought “Jesus, do I understand You well?” and the hope that it will allow us some important discovery.
+We met together on the retreat to reflect on these words. We knelt before Jesus with the thought “Jesus, do I understand you rightly?” and the hope that it will allow us some important discovery.
 
 - Which of the 7 words is closest to me here and now? Which “had” the greatest impact on me in the past?
-- Where is my personal hope associated with the cross best expressed? What is the greatest strengthening for me: “today you will be in paradise”? “behold your mother”? “into your hands, father”?
+- Where is my personal hope associated with the cross best expressed? What is the greatest strengthening for me: “today you will be in Paradise”? “behold, your mother”? “into your hands, Father”?
 - What do Jesus’ words from the Cross change in my faith? What perspective do they draw?
 
-Jesus wants us to know how to love. He wants to draw us to love, to show that it is possible and we can participate in it. The lesson of the Cross is a lesson of Love. It is as if Jesus told us: “It is not about my suffering, it is about how I love!”. Christ radically places Love in the center. He shows that love is the key and meaning of life. Love in which we voluntarily and disinterestedly give ourselves to another person.
+Jesus wants us to know how to love. He wants to draw us to love, to show that it is possible and we can participate in it. The lesson of the Cross is a lesson of Love. It is as if Jesus told us: “It is not about my suffering, it is about how I love!”. Christ radically places Love in the center. He shows that love is the key and meaning of life. Love in which we freely and selflessly give ourselves to another person.
 
 It sounds beautiful, but it cannot be just a theory for us. Yes, it is true that Christ carries sheep on His shoulders. Yes, it is true that Christ hugs children. Yes, it is true that Christ tells parables. Yes, it is true that Christ draws us to Himself when He hangs on the Cross. Let us try to see what flows for our life from Christ’s teaching conveyed to us at this moment.
 
 - How can I translate the words:
 
-    #. “Father, forgive them, for they know not what they do”
+    #. “Father, forgive them; for they know not what they do”
     #. “Truly, I say to you, today you will be with me in Paradise”
-    #. “Woman, behold your son; behold your mother”
+    #. “Woman, behold, your son; behold, your mother”
     #. “My God, my God, why have you forsaken me?”
     #. “I thirst”
     #. “It is finished”
-    #. “Father, into Your hands I commit my spirit”
+    #. “Father, into your hands I commit my spirit”
 
     into the concrete reality of life here and now in my life?
 
-Jesus wants our relationship with Him to be full in the sense that we will be with “each” of the Jesuses — doing miracles, teaching on the hill, eating with the Apostles, and going to Golgotha. It is the same Jesus. We lay people have such an affliction that we vow love “in sickness and in health”. We feel that love requires this. Do we have the same towards Jesus?
+Jesus wants our relationship with Him to be full in the sense that we will be with “each” of the Jesuses — doing miracles, teaching on the hill, eating with the Apostles, and going to Golgotha. It is the same Jesus. We lay people have this peculiar habit of vowing love “in sickness and in health”. We feel that love requires it. Is it the same for us with Jesus?
 
 Salvation History — Three Perspectives
 ======================================
 
-To see Jesus maximally “in a full way” is the dream of every Christian. We spoke about trying to see His person fully in the context of what He said and did. This is one side of the coin. The other is seeing fully what He did. By His death on the Cross, Christ connected many signs and prophecies.
+To see Jesus as “fully” as possible is the dream of every Christian. We have talked about trying to see His person fully in the context of what He said and did. This is one side of the coin. The other is seeing fully what He did. By His death on the Cross, Christ connected many signs and prophecies.
 
 Let us read:
 
@@ -157,7 +157,7 @@ Let us read:
 - How does this passage relate to Jesus Christ? To the Holy Mass?
 - How does God answer the weeping of the Israelites? Is it a fulfillment of their request?
 
-Christ was exalted. Christ crucified is the rescue for the mortally ill due to sin which is in their hearts. Just as the bronze serpent required trust and faith of the Israelites, so we see in the instrument of crime through faith a symbol of victory.
+Christ was exalted. Christ crucified is the rescue for those who are mortally ill because of the sin in their hearts. Just as the bronze serpent required trust and faith from the Israelites, so through faith we see a symbol of victory in an instrument of execution.
 
 The early Church understood these intuitions perfectly. Let us read:
 
@@ -167,21 +167,21 @@ The early Church understood these intuitions perfectly. Let us read:
 
 - How close to my experience of faith is the joy flowing from this passage?
 - To what extent do these fundamental Christian truths constitute the everyday reality of my relationship with Christ?
-- What do I pay attention to more often? That Christ came to save the world or that I would like Him to condemn?
+- What do I pay attention to more often? That Christ came to save the world, or that I would like Him to condemn?
 - What do the words “come to the light” mean to me?
 
 There is at least one more perspective, beautifully shown by St. John Chrysostom:
 
-    “Do you want to know the power of Christ’s blood? We must go back to the account of its prefiguration, to the ancient story of the Passover in Egypt. Moses said: ‘Kill a lamb, and smear the blood on the doorposts.’ What do you mean, Moses? Can the blood of a sheep save a reasoning man? Yes, he says, not because it is blood, but because it is a figure of the blood of the Lord. (...) The enemy, when he sees, not the blood of the type on the doorposts, but the blood of the reality shining on the lips of the faithful, the doors of the temple of Christ, will withdraw even further. Do you want to know another way in which this blood has power? Look at where it flowed from and its source. It flowed from the cross itself, and its source was the Master’s side.”
+    “Do you want to know the power of Christ’s blood? We must go back to its prefiguration and recall its type, described in the pages of the Old Testament. Moses commands: ‘Kill a lamb and sprinkle its blood on the threshold and the doorposts of your houses.’ What are you saying, Moses? Can the blood of an irrational beast save a man, a being endowed with reason? Yes, it can, not because it is blood, but because it is an image of the Blood of the Lamb of God, the Messiah, Jesus Christ. The enemy, when he sees no longer doorposts sprinkled with blood that was only a figure, but the lips of the faithful shining with the blood of the reality, the doors of the temple consecrated to Christ, is defeated. Do you want to know yet another power of this blood? Let us look at where it began to flow from, and from what spring it gushed forth. It flowed from the cross itself, and it had its beginning in the Saviour’s side.”
 
     -- St. John Chrysostom
 
 - What power did the blood of the ritually killed lamb have?
-- Why were OT sacrifices imperfect sacrifices?
+- Why were the Old Testament sacrifices imperfect?
 
-Jesus Christ on the Cross combines exaltation with propitiatory sacrifice. Thus the victim, which in itself did not constitute the center of the cult, becomes what is exalted and adored. Jesus acts as the priest (He Himself offers the sacrifice) and the propitiatory victim. These connections were very clear to the Jews. The sacrifice of Jesus becomes the strongest possible sign of the OT in which the whole Tradition focuses.
+Jesus Christ on the Cross combines exaltation with propitiatory sacrifice. Thus the victim, which in itself did not constitute the center of the cult, becomes what is exalted and adored. Jesus acts as the priest (He Himself offers the sacrifice) and the propitiatory victim. These connections were very clear to the Jews. The sacrifice of Jesus becomes the strongest possible sign of the Old Testament, in which the whole Tradition comes into focus.
 
-.. centered:: Christ is the first person who is simultaneously: King (exalted, reigns through service), Prophet (Explains the scripture with His person), and Priest (offers sacrifice on the altar).
+.. centered:: Christ is the first person who is simultaneously: King (exalted, reigns through service), Prophet (explains Scripture with His own person), and Priest (offers sacrifice on the altar).
 
 Opening to Grace
 ================
@@ -192,22 +192,22 @@ Encountering Christ changes life. But what changes in practice? The Church, spea
 - How does God’s Grace reveal itself in the sacraments? In which one do you perceive it most strongly?
 - Grace is often compared to living in the light, why?
 
-.. note:: This is a good place, facilitator, for your testimony about looking at life in the light of grace. About the strength of this light and power.
+.. note:: Animator, this is a good place for your testimony about looking at life in the light of grace. About the strength of this light and power.
 
-Our cooperation with grace is a skill that develops over time. You cannot get to know the Cross “in a breakthrough way”. It is our regular returning to it and looking at both Him and our life from His perspective that will bear fruit. One of the first fruits of such openness is the **attitude of gratitude**. Looking at how much I was loved by Jesus and how much He did for me, I stop concentrating so strongly on my shortcomings, and I perceive more and more strongly how gifted I am. This experience of every single believer translates into our common giving glory to God. Let us see the following fragments of prayers and songs:
+Our cooperation with grace is a skill that develops over time. You cannot get to know the Cross in one “breakthrough” moment. It is our regular returning to it and looking at both Him and our life from His perspective that will bear fruit. One of the first fruits of such openness is the **attitude of gratitude**. Looking at how much I was loved by Jesus and how much He did for me, I stop concentrating so strongly on my shortcomings, and I perceive more and more strongly how gifted I am. This experience of every single believer translates into our shared giving of glory to God. Let us see the following fragments of prayers and songs:
 
 Fragments of prayers and songs:
 
-#. Blessed are You, Lord God of all creation, * for through Your goodness we have received the wine we offer You: fruit of the vine and work of human hands /preparation of gifts/
-#. Nourished by the sacred Gift, we give You thanks */prayer after communion/*
-#. We give You thanks for Your Son, Jesus Christ */Eucharistic prayer/*
-#. Our Shepherd has gone, who loved the people, O Jesus, thanks to You for the toil of Your passion. */Lenten hymn/*
-#. Blessed are You, Lord God, You give us a dwelling on earth, so that we may grow in mutual love and strive for perfection in the domestic Church, which is the family. Look with love on this dwelling and grant it Your blessing. */blessing of a home/*
+#. Blessed are you, Lord God of all creation, * for through your goodness we have received the wine we offer you: fruit of the vine and work of human hands /preparation of the gifts/
+#. Nourished by the sacred Gift, we give you thanks */prayer after Communion/*
+#. We give you thanks for your Son, Jesus Christ */Eucharistic Prayer/*
+#. Our Shepherd has gone, who loved the people, O Jesus, thanks to You for the toil of Your passion. */Passion hymn/*
+#. Blessed are you, Lord God, you give us a dwelling on earth, so that we may grow in mutual love and strive for perfection in the domestic Church, which is the family. Look with love on this dwelling and grant it your blessing. */blessing of a home/*
 
 - Which prayer text appeals to you the most? Why?
 - To what extent do you pay attention to when we thank together, and when we ask / apologize together?
 
-The Church is a community of “grateful people”. It is a place of learning the attitude of gratitude. This attitude does not close itself within the walls of the temple, but affects my whole life. The fruit of growing in faith is growing gratitude — towards God and people.
+The Church is a community of “grateful people”. It is a place of learning the attitude of gratitude. This attitude is not confined within the walls of the church, but affects my whole life. The fruit of growing in faith is growing gratitude — towards God and people.
 
 The attitude of gratitude in faith is beautifully expressed by the song Dayenu (lit. *it would have been enough*) sung by Jews during Passover:
 
@@ -270,7 +270,7 @@ Let us read:
 
     -- Acts 4:20
 
-We started today’s meeting by sharing the experience of receiving a wooden Cross. We “made this Cross ours”. Today we will receive a second cross — the same as yesterday’s. We want to ask you to take it with you to your homes. Before you do that, at today’s Eucharist the Bishop will bless you in this task. We will be sent to carry the Cross of Christ to someone and tell about our gratitude for what He did for us. We can show them our Crosses with written discoveries, we will ask them to write their own, undertaking reflection on the meaning of the Cross in their lives. Do not keep what you received for yourselves. Tell someone about the 7 words of Jesus from the Cross, about what God said to You.
+We started today’s meeting by sharing the experience of receiving a wooden Cross. We “made this Cross ours”. Today we will receive a second cross — the same as yesterday’s. We want to ask you to take it with you to your homes. Before you do that, at today’s Eucharist the bishop will bless you for this task. We will be sent to carry the Cross of Christ to someone and to tell them about our gratitude for what He did for us. We can show them our Crosses with our discoveries written on them, and ask them to write their own, reflecting on the meaning of the Cross in their lives. Do not keep what you have received to yourselves. Tell someone about the 7 words of Jesus from the Cross, about what God has said to you.
 
 **We are sent in the Church** — a soldier is safest in the barracks, but one does not become a soldier to stay in them. It is a task and a mission. God blesses those who are sent, He does not leave them alone. We are convinced that it will be a wonderful cooperation with the Grace of Christ.
 
@@ -280,19 +280,19 @@ We started today’s meeting by sharing the experience of receiving a wooden Cro
 Summary — Freedom
 =================
 
-.. note:: This part is the facilitator’s summary.
+.. note:: This part is the animator’s summary.
 
-There are many expectations around us. We expect a better job, better grades, better internet. We expect that everyone will always have plenty of time for us. Many of these expectations are very good. It is worse if we have so many expectations that we stop remembering how much we have. What Christ brings is a liberation from constant expectation for something “better”. Christ brings us freedom. He frees us not only from sins, but also from the Old Man who is in us.
+There are many expectations around us. We expect a better job, better grades, better internet. We expect that everyone will always have plenty of time for us. Many of these expectations are very good. It is worse if we have so many expectations that we stop remembering how much we have. What Christ brings is a liberation from constant expectation for something “better”. Christ brings us freedom. He frees us not only from sins, but also from the old self within us.
 
 Let us read:
 
     Rejoice always, pray constantly, give thanks in all circumstances; for this is the will of God in Christ Jesus for you. Do not quench the Spirit, do not despise prophesying, but test everything; hold fast what is good.
 
-    -- 1 Thes 5:16-21
+    -- 1 Thess 5:16-21
 
 - How do you understand that in every situation we are to give thanks?
 - How do you understand that in every situation we are to rejoice?
 
-St. Paul writes these words knowing that Christians suffer tribulation and are being killed. The joy that Jesus fights for for us is not caused by an Idyll that will magically start surrounding us. Its source is in hearts that have re-evaluated what is important and are able to thank much more than to ask.
+St. Paul writes these words knowing that Christians suffer tribulation and are being killed. The joy Jesus fights for on our behalf does not come from some idyll that will magically surround us. Its source is in hearts that have rethought what really matters and are able to give thanks far more than they ask.
 
-The application from the meeting will be to thank someone. For being there, for what they did, for what they said. Let’s hit up one person in our life and say “thank you”. It is a good first step to show Jesus that we understood what He wants to tell us.
+The application of this meeting will be to thank someone: for being there, for what they did, for what they said. Let’s each reach out to one person in our life and say “thank you”. It is a good first step to show Jesus that we understood what He wants to tell us.
