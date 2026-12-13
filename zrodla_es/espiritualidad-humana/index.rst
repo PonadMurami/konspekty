@@ -3,14 +3,14 @@ Espiritualidad del hombre
 
 Tiempo de creación de los esquemas:
     Primavera del año 2006
-Lugar de los primeros retiros:
+Lugar del primer retiro:
     Babice, diócesis de Gliwice
 Lugar de creación de los esquemas:
-    Arquidiócesis de Katowice
-Grupo objetivo:
-    Oasis parroquial, desde pre-oasis hasta formación antes del III grado
-Descripción de los retiros:
-    Retiros parroquiales organizados por la diaconía local que tienen como objetivo la integración y el aumento de la conciencia de responsabilidad por su propia comunidad. Realizados durante el tiempo de Cuaresma lo que justifica el tema. El objetivo de la diaconía era acercar a los participantes al Sacramento de la Penitencia y la Reconciliación.
+    Archidiócesis de Katowice
+Grupo destinatario:
+    Oasis parroquial, desde la preoasis hasta la formación antes del III grado
+Descripción del retiro:
+    Retiro parroquial organizado por la diaconía local, con el objetivo de integrar a la comunidad y aumentar la conciencia de responsabilidad por ella. Se celebró durante la Cuaresma, lo que justifica el tema. El objetivo de la diaconía era acercar a los participantes al Sacramento de la Penitencia y la Reconciliación.
 
 .. only:: html
 
