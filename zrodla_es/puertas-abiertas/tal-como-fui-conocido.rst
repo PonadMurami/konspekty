@@ -70,7 +70,7 @@ Después de leer cada una de las descripciones el animador hace preguntas:
 
 * ¿Qué tomó el cristianismo de cada uno de ellos?
 
-Los primeros cristianos, al igual que los saduceos, celebraban ellos mismos la Eucaristía, creían en la inmortalidad como los fariseos, creaban comunidades y mística siguiendo el modelo de los esenios, y reconocían la esencia de la libertad personal como los zelotes. La apertura y el tomar de otros están inscritos en nuestra fe por el mismo Jesucristo. Se supone que algunos apóstoles eran representantes de los diferentes partidos - el Evangelio nos da por ejemplo información sobre Simón, que tenía el apodo "celoso" - en griego zelotes, lo que puede indicar pertenencia a los zelotes, de manera similar Judas suele ser incluido en este grupo. Juan Bautista debido a su forma de vida eremítica por algunas fuentes es considerado esenio, igualmente sus discípulos, que más tarde siguieron a Jesús. También sabemos que Nicodemo era fariseo.
+Los primeros cristianos, al igual que los saduceos, celebraban el culto en el templo, creían en la inmortalidad como los fariseos, creaban comunidades y mística siguiendo el modelo de los esenios, y reconocían la esencia de la libertad personal como los zelotes. La apertura y el tomar de otros están inscritos en nuestra fe por el mismo Jesucristo. Se supone que algunos apóstoles eran representantes de los diferentes partidos - el Evangelio nos da por ejemplo información sobre Simón, que tenía el apodo "celoso" - en griego zelotes, lo que puede indicar pertenencia a los zelotes, de manera similar Judas suele ser incluido en este grupo. Juan Bautista debido a su forma de vida eremítica por algunas fuentes es considerado esenio, igualmente sus discípulos, que más tarde siguieron a Jesús. También sabemos que Nicodemo era fariseo.
 
 * ¿Qué semejanzas veo entre los partidos de entonces y la Iglesia de hoy?
 
@@ -124,6 +124,8 @@ A veces aceptamos en nuestra fe que algo ya es tan obvio, tan escuchado, que dej
 
 Leamos al final:
 
-    Este fragmento proviene del final del himno a la caridad de san Pablo - en este momento no somos capaces ni de amar perfectamente, ni de conocer o entender completamente al otro ser humano. Sin embargo, esto no significa que no debamos esforzarnos. En un momento iremos a la oración vespertina - no asumamos de inmediato qué queremos que suceda en ella, en la medida de lo posible tratemos de deshacernos de las expectativas y simplemente tener en nosotros la apertura a lo que Dios quiere transmitirnos. Detengámonos y despertemos en nosotros la curiosidad dirigida tanto hacia Aquel ante Quien estaremos, como hacia las personas con las que oraremos. Dejémonos sorprender.
+    Ahora vemos como en un espejo, en enigma. Entonces veremos cara a cara. Mi conocer es por ahora limitado; entonces conoceré como he sido conocido por él.
 
     -- 1 Cor 13,12
+
+Este fragmento proviene del final del himno a la caridad de san Pablo - en este momento no somos capaces ni de amar perfectamente, ni de conocer o entender completamente al otro ser humano. Sin embargo, esto no significa que no debamos esforzarnos. En un momento iremos a la oración vespertina - no asumamos de inmediato qué queremos que suceda en ella, en la medida de lo posible tratemos de deshacernos de las expectativas y simplemente tener en nosotros la apertura a lo que Dios quiere transmitirnos. Detengámonos y despertemos en nosotros la curiosidad dirigida tanto hacia Aquel ante Quien estaremos, como hacia las personas con las que oraremos. Dejémonos sorprender.

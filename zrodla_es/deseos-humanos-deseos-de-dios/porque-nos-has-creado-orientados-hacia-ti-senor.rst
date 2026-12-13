@@ -27,7 +27,7 @@ Citas para utilizar:
 
    Pues el mismo Dios, que declara que no necesita decirnos si tiene hambre, no dudó en mendigar a la Samaritana un poco de agua. Tenía sed... Pero al decir "Dame de beber", el Creador pedía precisamente amor a su pobre criatura. Tenía sed de amor... ¡Ah! Lo siento más que nunca: Jesús tiene sed.
 
-   -- Santa Teresa de Calcuta
+   -- Santa Teresa del Niño Jesús
 
    Está muy claro para mí que en las Misioneras y Misioneros de la Caridad (M.C.) todo tiene como único fin saciar la Sed de Jesús. Sus palabras, escritas en la pared de cada capilla M.C., no pertenecen al pasado, sino que están vivas aquí y ahora, son dichas para vosotros. ¿Lo creéis? Si es así, escucharéis y sentiréis Su presencia... si tuvierais que recordar de esta carta solo una cosa, que sea esta: "Tengo sed" es una palabra mucho más profunda que si Jesús hubiera dicho simplemente: "Os amo". Mientras no sepáis, y de una manera muy personal, que Jesús tiene sed de vosotros, no seréis capaces de conocer quién quiere Él ser para vosotros; ni quién quiere que vosotros seáis para Él.
 

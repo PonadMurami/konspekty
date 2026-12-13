@@ -177,7 +177,7 @@ A veces sentimos como si alguien nos hubiera atado y encerrado en cuatro paredes
 
 * ¿Por qué Jesús se empeñó en quedarse en la casa de Zaqueo (que tenía fama de pecador "Ha ido a hospedarse en casa de un pecador"), y no prefirió quedarse por ej. en casa de algún sacerdote?
 
-.. note:: "Hoy tengo que quedarme en tu casa". δει ("dei" del griego): es necesario/debe. Esta misma palabra también se usa entre otros en Mc 8,31 "Y comenzó a enseñarles que el Hijo del Hombre debe padecer mucho(...)". μειναι (meinai): permanecer. La misma palabra aparece en "Pero ellos le insistieron diciendo: Quédate con nosotros, porque atardece y el día ya ha declinado. Y entró a quedarse con ellos" (Lc 24,29)
+.. note:: "Hoy tengo que quedarme en tu casa". δει ("dei" del griego): es necesario/debe. Esta misma palabra también se usa entre otros en Mc 8,31 "Y comenzó a enseñarles que el Hijo del Hombre debe padecer mucho(...)". μειναι (meinai): permanecer. La misma palabra aparece en "Pero ellos lo apremiaron, diciendo: «Quédate con nosotros, porque atardece y el día va de caída». Y entró para quedarse con ellos" (Lc 24,29)
 
 Como decíamos; la casa puede simbolizar la situación actual en la que nos encontramos. Jesús, en primer lugar, no la quiere hermosa, ordenada, piadosa, "para la foto". Él quiere que sea verdadera. Solo entonces todo puede salir bien. Porque solo entonces puede entrar con él en una relación verdadera. Solo entonces puede darse a conocer.
 

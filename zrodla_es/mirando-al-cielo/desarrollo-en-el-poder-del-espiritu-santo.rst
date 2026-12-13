@@ -156,7 +156,7 @@ Vale la pena mencionar que hay muchos más fragmentos así, por ejemplo Mt 10,19
 
 * ¿Cómo te comportas cuando se te confía la responsabilidad de algo?
 
-Hace un momento hemos analizado la Ascensión y la venida del Espíritu Santo. Conscientemente omitimos un acontecimiento que tuvo lugar entre ellos. Este es el primer gran desafío para los apóstoles, su primera decisión que deben tomar sin la presencia de Jesús. Ya no pueden acercarse físicamente y preguntarle qué opina Él. Son 11 y quieren completar su grupo. Deben elegir un obispo.
+Hace un momento hemos analizado la Ascensión y la venida del Espíritu Santo. Conscientemente omitimos un acontecimiento que tuvo lugar entre ellos. Este es el primer gran desafío para los apóstoles, su primera decisión que deben tomar sin la presencia de Jesús. Ya no pueden acercarse físicamente y preguntarle qué opina Él. Son 11 y quieren completar su grupo. Deben elegir al duodécimo apóstol.
 
 Leamos:
 

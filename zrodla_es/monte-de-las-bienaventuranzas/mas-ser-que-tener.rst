@@ -156,7 +156,7 @@ Leamos: (o Jn 13,1-17 (el lavatorio de los pies))
 
 * ¿Cómo te sientes cuando imaginas que otros te llaman, por ejemplo, "Camilo siervo de la gente"? ¿Por qué?
 
-Leamos un fragmento de la Homilía de Juan Pablo II de 1987 en Westerplatte dividiéndola en dos etapas:
+Leamos un fragmento del discurso de Juan Pablo II de 1987 en Westerplatte dividiéndolo en dos etapas:
 
     | **[1]** Son actuales aquí las palabras del cardenal Newman, de que se necesitan «hombres que conozcan su religión y que profundicen en ella; que sepan exactamente cuál es su posición; que sean conscientes de lo que creen y de lo que no; que conozcan tan bien su Credo que puedan dar cuenta de él; que conozcan hasta tal punto la historia que sepan defenderla» (John Henry Newman, On Consulting the Faithful in Matters of Doctrine).
     | **[2]** El joven del Evangelio tenía una visión muy clara de los principios según los cuales se debe construir la vida humana. Y sin embargo, también él en cierto momento no logró cruzar el umbral de sus condicionamientos. Cuando Cristo, dirigiéndose a él con amor, dijo: «sígueme» (cf. Mc 10, 21) - no fue. No fue, porque «tenía muchas posesiones» (cf. Mc 10, 22). El deseo de conservar todo lo que tenía se lo impidió. El deseo de «tener», de «tener más», le impidió «ser más».

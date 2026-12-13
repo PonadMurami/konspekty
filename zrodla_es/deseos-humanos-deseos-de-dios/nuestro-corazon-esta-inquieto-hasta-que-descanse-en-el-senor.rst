@@ -40,7 +40,7 @@ Introducción - ¿acaso San Agustín no exageró sobre Dios?
 
 Recordemos:
 
-   Nos has creado, Señor, orientados hacia Ti. Y nuestro corazón está inquieto hasta que descanse en el Señor
+   Nos has creado, Señor, orientados hacia Ti. Y nuestro corazón está inquieto hasta que descanse en Ti
 
    -- San Agustín
 

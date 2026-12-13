@@ -6,7 +6,7 @@ Encuentro 3. - ¿Cómo busco?
 Objetivo del Encuentro
 ======================
 
-Compartir la experiencia de la propia búsqueda. Descubrir la ilusión que hay entre lo que declaramos buscar y lo que realmente buscamos. El objetivo educativo es plantear a cada uno de los participantes la pregunta fundamental: ¿qué buscas?
+Descubrir el valor de la búsqueda misma, también cuando la acompañan emociones difíciles y la falta de respuestas. Reflexionar sobre dónde y cómo buscamos respuestas a las preguntas de la fe, en particular qué lugar ocupa en ello el Espíritu Santo. El objetivo educativo es convencer a los participantes de que la búsqueda constante, abierta a la sorpresa, es el camino normal del hombre de fe.
 
 Observaciones para el animador
 ===============================
@@ -73,7 +73,7 @@ Nuestras búsquedas despiertan muchas emociones diferentes – hablamos de ello 
 
 * ¿Qué ejemplo os ha resultado más fácil encontrar en vuestra memoria? ¿Por qué?
 
-En realidad, la respuesta a esta pregunta nos revela hasta qué punto sabemos vivir nuestra búsqueda como algo valioso en sí mismo. No se puede ocultar que es difícil. No hay que desanimarse cuando no nos sale. Planteemos una pregunta mediante una analogía (Artur: que a mí personalmente me llega):
+En realidad, la respuesta a esta pregunta nos revela hasta qué punto sabemos vivir nuestra búsqueda como algo valioso en sí mismo. No se puede ocultar que es difícil. No hay que desanimarse cuando no nos sale. Planteemos una pregunta mediante una analogía:
 
 * ¿Sabemos disfrutar de la propia subida a la cima de la montaña y también de la vista al final, o quizá consideramos la subida un "mal necesario" que, sin embargo, vale la pena emprender por la hermosa vista?
 
@@ -83,7 +83,7 @@ Intentemos llegar a la "belleza de buscar/búsqueda/espera". Imaginemos otro eje
 
 * ¿Qué da la búsqueda a la persona que busca? ¿Qué da la búsqueda a la persona buscada?
 
-¡Fijémonos en que todo este bien tiene lugar a pesar de las emociones negativas: miedo, temor, inquietud, enfado porque aún no hemos llegado, etc.! Pero son emociones, y no tienen valor moral. En otras palabras – pueden pasar cosas buenas a pesar de emociones desagradables. ¡Lo mismo ocurre en nuestras búsquedas! (Artur: ¡esto no pretende animar a los participantes a volver tarde a casa! ;))
+¡Fijémonos en que todo este bien tiene lugar a pesar de las emociones negativas: miedo, temor, inquietud, enfado porque aún no hemos llegado, etc.! Pero son emociones, y no tienen valor moral. En otras palabras – pueden pasar cosas buenas a pesar de emociones desagradables. ¡Lo mismo ocurre en nuestras búsquedas!
 
 Cada uno de nosotros busca algo – hemos ido tomando conciencia de ello desde el principio de este retiro. Sin decir qué buscamos (si no queremos), respondamos a la pregunta que nos mostrará cómo podemos aprovechar este tiempo nuestro de "búsqueda":
 

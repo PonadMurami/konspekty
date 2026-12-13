@@ -143,7 +143,7 @@ Dentro de un momento cada uno de nosotros recibirá su texto, con lugares para c
 
        **¿Quién era Jesús para el pueblo en esta escena?**
 
-       Mediador entre Dios y el Padre.
+       Mediador entre Dios y los hombres.
 
 .. list-table::
    :widths: 50 50

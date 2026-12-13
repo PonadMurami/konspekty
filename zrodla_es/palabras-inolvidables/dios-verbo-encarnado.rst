@@ -75,7 +75,7 @@ Leamos:
 
    -- Jn 1,1-14
 
-En el Evangelio de Juan se utiliza el griego logos (λoγοσ) que significa palabra. Es una palabra que proviene de los estoicos y no es fácil de traducir a nuestra lengua. Tiene tres significados:
+En el Evangelio de Juan se utiliza el griego logos (λoγοσ) que significa palabra. Es una palabra usada en la filosofía griega desde Heráclito hasta los estoicos y no es fácil de traducir a nuestra lengua. Tiene tres significados:
 
 1.  Al Logos se le escucha, porque es una palabra;
 2.  El Logos otorga comprensión, porque es razón;
@@ -348,7 +348,7 @@ Jesús es el elegido. El Mesías anunciado.
 
 *   ¿De qué habla la segunda ala?
 
-Jesús es alguien que siente hambre y sed, Satanás lo tienta. ¡Jesús es hombre!
+Jesús es alguien a quien tienta Satanás, que vive en el desierto entre las fieras. ¡Jesús es hombre!
 
 *   ¿Cuál es el eje de simetría?
 

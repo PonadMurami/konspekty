@@ -48,7 +48,7 @@ Viajeros - buscadores
 
 Os leeré ahora un texto más serio. Es una biografía; adivinad de quién se trata:
 
-   Nacido el 25 de agosto o 31 de octubre de 1451 en Génova, falleció el 20 de mayo de 1506 en Valladolid. Marino y navegante europeo.
+   Nacido entre el 25 de agosto y el 31 de octubre de 1451 en Génova, falleció el 20 de mayo de 1506 en Valladolid. Marino y navegante europeo.
 
    Capitán de la expedición que, como primera de la historia moderna, cruzó el océano Atlántico tropical en 1492.
 

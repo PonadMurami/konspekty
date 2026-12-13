@@ -145,11 +145,11 @@ Vale la pena hacer aquí alguna lluvia de ideas, mapa mental y anotar todo lo qu
 2. "Nunca aprenderé a tocar la guitarra." => "Si practico sistemáticamente, pronto aprenderé a tocar la guitarra."
 3. "No soy una persona interesante, así que mejor no hablaré." => "Soy una persona única e irrepetible, si me atrevo a hablar más a menudo ante otras personas, podré mostrar mi interior interesante."
 
-Es imposible elevarse por encima de los muros sin Jesús - solo Él es capaz no solo de vencer cada una de nuestras debilidades, sino transformarlas en algo bueno. Él hoy se pone junto a mí y dice que quiere cenar conmigo en mi casa. Jesús no quiere arrebatarnos de este mundo - quiere entrar en nuestro mundo, detenerse en él y permanecer en él con nosotros. De manera perfecta lo expresó la beata Madre Teresa de Calcuta (este texto está en el cuaderno):
+Es imposible elevarse por encima de los muros sin Jesús - solo Él es capaz no solo de vencer cada una de nuestras debilidades, sino transformarlas en algo bueno. Él hoy se pone junto a mí y dice que quiere cenar conmigo en mi casa. Jesús no quiere arrebatarnos de este mundo - quiere entrar en nuestro mundo, detenerse en él y permanecer en él con nosotros. De manera perfecta lo expresó santa Teresa de Calcuta (este texto está en el cuaderno):
 
    El mismo Dios infinitamente bueno y misericordioso que te cuida hoy, también te cuidará mañana y cada día siguiente. O apartará de ti el sufrimiento, o te dará fuerza para soportarlo. Por eso mantén la calma y rechaza de ti todo miedo, temor e inquietud que te sugiere tu imaginación.
 
-   -- beata Madre Teresa de Calcuta
+   -- santa Teresa de Calcuta
 
 Percibir el horizonte
 ======================

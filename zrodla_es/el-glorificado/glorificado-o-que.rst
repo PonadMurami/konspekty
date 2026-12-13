@@ -98,7 +98,7 @@ Si la alabanza es un elemento inseparable de la vida, podemos aprender a vivir e
 
 «El fin del hombre es la gloria de Dios.»
 
-«El hombre es criado para alabar, hacer reverencia y servir a Dios nuestro Señor, y mediante esto salvar su ánima.»
+«El hombre es criado para alabar, hacer reverencia y servir a Dios nuestro Señor, y mediante esto salvar su ánima.» (san Ignacio de Loyola, Ejercicios espirituales, Principio y fundamento)
 
 Preguntas para compartir
 ------------------------

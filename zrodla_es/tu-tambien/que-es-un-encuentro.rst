@@ -165,7 +165,7 @@ Toda esta situación resultó de que "salió" de los apóstoles el deseo de domi
 
    -- Gal 2,11-14
 
-Pablo habla con dureza en la carta. Está muy enfadado con Pedro - con aquel que, después de todo, fue elegido, distinguido del grupo de los doce. ¿Qué podría pensar Pedro? ¿Que este, que se ha convertido hace nada, lo va a instruir? ¿A él, que conoció personalmente a Jesús y, por si fuera poco, fue elegido por él como guía de la Iglesia? ¡Ah, no! Pero...aceptó estos reproches; resultó que Pablo tenía razón, y en el concilio se aceptó su postura. Supo aceptar la crítica.
+Pablo habla con dureza en la carta. Está muy enfadado con Pedro - con aquel que, después de todo, fue elegido, distinguido del grupo de los doce. ¿Qué podría pensar Pedro? ¿Que este, que se ha convertido hace nada, lo va a instruir? ¿A él, que conoció personalmente a Jesús y, por si fuera poco, fue elegido por él como guía de la Iglesia? ¡Ah, no! Pero...aceptó estos reproches; resultó que Pablo tenía razón: ya en el concilio de Jerusalén (Hch 15) se había aceptado su postura. Supo aceptar la crítica.
 
    Unos días más tarde, dijo Pablo a Bernabé: «Vayamos de nuevo y visitemos a los hermanos en todas las ciudades en que hemos predicado la palabra de Dios para ver cómo están». Bernabé quería llevar con ellos a Juan, llamado Marcos, pero Pablo opinaba que no debían tomar consigo al que se había separado de ellos en Panfilia y no les había acompañado en la obra. Se produjo una gran tensión, hasta el punto de que se separaron el uno del otro: Bernabé, tomando a Marcos, se embarcó para Chipre; por su parte, Pablo, eligiendo como compañero a Silas, y encomendado por los hermanos a la gracia del Señor, partió.
 

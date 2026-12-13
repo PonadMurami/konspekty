@@ -109,7 +109,7 @@ Cuando todos compartan su respuesta, hacemos preguntas de profundización:
 - ¿Qué cambian cada una de ellas en mi mirada sobre Dios?
 - ¿Qué preguntas nacieron en mí después de conocer estas interpretaciones?
 
-Existe aún otra interpretación posible de este fragmento que dice que Dios tiene en mente sobre todo a Jesús, que ya en la creación del mundo existía como hombre, con naturaleza humana. Es mirándolo a Él como el Padre nos creó. Jesús es, pues, no tanto el Nuevo Adán, sino en realidad el Adán original, el modelo de toda la humanidad. Sin embargo, somos capaces de darnos cuenta de esto solo mirando la Biblia y la historia de la salvación desde la perspectiva del tiempo.
+Existe aún otra interpretación posible de este fragmento que dice que Dios tiene en mente sobre todo a Jesús, que ya en la creación del mundo existía como Verbo eterno. Es mirándolo a Él como el Padre nos creó. Jesús es, pues, no tanto el Nuevo Adán, sino en realidad el Adán original, el modelo de toda la humanidad. Sin embargo, somos capaces de darnos cuenta de esto solo mirando la Biblia y la historia de la salvación desde la perspectiva del tiempo.
 
 Interpretación de la Palabra de Dios
 ====================================

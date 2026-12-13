@@ -120,7 +120,7 @@ Leamos la oración de san Francisco:
    |
    | Para que sembremos amor donde reina el odio;
    | Perdón donde reina la ofensa;
-   | Unidad donde reina la duda;
+   | Fe donde reina la duda;
    | Esperanza donde reina la desesperación;
    | Luz donde reina la oscuridad;
    | Alegría donde reina la tristeza.

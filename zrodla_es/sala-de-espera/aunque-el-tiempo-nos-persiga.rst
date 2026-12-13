@@ -77,7 +77,7 @@ El tiempo permite el cambio
 
     - Reloj de agua. Construido por los egipcios. Era un dispositivo simple pero impreciso. Consistía en un recipiente lleno de agua, del cual el agua se filtraba a través de un orificio en el fondo.
 
-    - Reloj de arena. Inventado por los griegos. Se basaba en el mismo principio que el reloj de agua, pero la arena ocupaba el lugar del agua. Se caracterizaba por una mayor precisión.
+    - Reloj de arena. Se difundió en la Edad Media (los griegos llamaban clepsidra al reloj de agua). Se basaba en el mismo principio que el reloj de agua, pero la arena ocupaba el lugar del agua. Se caracterizaba por una mayor precisión.
 
 * ¿En qué se basaba la medición? ¿Qué permite el tiempo? (El cambio)
 

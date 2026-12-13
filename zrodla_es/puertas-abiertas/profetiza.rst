@@ -79,7 +79,7 @@ No viene por sí solo. La inmersión es una etapa difícil que requiere esfuerzo
 Sin incienso
 ============
 
-Hoy hemos meditado el fragmento de la Escritura sobre llevar una vida tranquila y apacible. Miremos estas palabras a través del prisma de la encíclica Evangelii nuntiandi:
+Hoy hemos meditado el fragmento de la Escritura sobre llevar una vida tranquila y apacible. Miremos estas palabras a través del prisma de la exhortación apostólica Evangelii nuntiandi:
 
 Leamos:
 

@@ -169,7 +169,7 @@ Leamos:
 
 * ¿Por qué crees que el evangelista lo cuenta de esta manera?
 
-La madre preguntaba por cosas poco importantes. Jesús ve que en realidad no se trata de eso y hace la pregunta directamente.
+La madre pedía algo, pero no dijo claramente qué. Jesús ve que en realidad no se trata de eso y hace la pregunta directamente; solo entonces la madre formula su petición.
 
 * ¿En qué se diferencia un "capricho" de un deseo?
 

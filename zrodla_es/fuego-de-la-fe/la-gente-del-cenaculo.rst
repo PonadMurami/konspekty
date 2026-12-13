@@ -103,7 +103,7 @@ Mover montañas no tiene demasiado provecho espiritual. Es difícil determinar q
 
 * ¿Qué hay entre el encierro en el cenáculo y esa alegría de vivir? (¡El Espíritu! ¡Su venida!)
 
-Los apóstoles, que fueron a todo el mundo conocido por ellos y anunciaron a Jesús en lenguas que antes ni siquiera entendían. No eran perfectos. ¡Se escondieron en el cenáculo! ¡Ellos no entendieron su enseñanza! Decepcionaron al Maestro (¡no estaban al pie de la cruz)! Hablando en plata, metieron la pata dondequiera que pudieron. Pero... estaban abiertos al Espíritu y eran **verdaderos** (por ejemplo, Tomás: si tiene dudas no sonríe y asiente, sino que suelta a bocajarro - ¡no creeré hasta que no vea!)
+Los apóstoles, que fueron a todo el mundo conocido por ellos y anunciaron a Jesús en lenguas que antes ni siquiera entendían. No eran perfectos. ¡Se escondieron en el cenáculo! ¡Ellos no entendieron su enseñanza! Decepcionaron al Maestro (¡al pie de la cruz solo quedó Juan)! Hablando en plata, metieron la pata dondequiera que pudieron. Pero... estaban abiertos al Espíritu y eran **verdaderos** (por ejemplo, Tomás: si tiene dudas no sonríe y asiente, sino que suelta a bocajarro - ¡no creeré hasta que no vea!)
 
 Si ellos pudieron ser así, nosotros también podemos. No es nada anormal si tenemos problemas con la fe, el problema es que nos cerramos al Autor de Todo Movimiento.
 

@@ -102,7 +102,7 @@ y opcionalmente:
 
 Juan el Bautista también estaba profundamente inquieto y decepcionado por el comportamiento de Jesús. La forma en que Jesús cumplía la misión del Mesías estaba lejos de lo que Juan enseñaba cuando bautizaba en las aguas del Jordán. En la cárcel vive una especie de prueba de fe, que lo purifica completamente y lo acerca aún más al corazón de Dios. Recordemos también que Juan el Bautista está decepcionado simultáneamente con el Mesías y con su primo.
 
-Jonás, por su parte, se ofende con Dios porque Él cumplió lo que había anunciado. A veces sucede que en el fondo de nuestra alma tenemos la esperanza de que Dios haga algo a nuestra manera, y no a la suya.
+Jonás, por su parte, se ofende con Dios porque Él no ejecutó el castigo anunciado, sino que se compadeció de Nínive. A veces sucede que en el fondo de nuestra alma tenemos la esperanza de que Dios haga algo a nuestra manera, y no a la suya.
 
 * ¿Con qué frecuencia la decepción por una sola cosa me impide ver todos los demás dones de Dios?
 
@@ -154,7 +154,7 @@ La humildad es un asunto difícil: algunos dicen que la humildad es una virtud q
 
 En los asuntos de Dios, el hombre humilde debe reconocer que todo bien proviene solo de Dios, y mirando sus dones y talentos innatos sabe que los recibió de Dios, por eso, aunque fuera muy talentoso, no se sentirá mejor ni humillará a los menos capaces, y, si no tiene dones naturales especiales, no se desesperará ni envidiará a los demás, ya que sabe que, si Dios no se los ha concedido, es que no los necesita.
 
-La aplicación práctica del encuentro es bastante sencilla y, al mismo tiempo, significativa para nuestro camino hacia la santidad. Lo primero a lo que debemos prestar atención es si estamos dispuestos a aceptar la verdad. Jonás es un buen ejemplo para nosotros de que incluso cuando Dios cumpla lo que dijo, seguiremos insatisfechos, porque nuestras expectativas no se cumplirán.
+La aplicación práctica del encuentro es bastante sencilla y, al mismo tiempo, significativa para nuestro camino hacia la santidad. Lo primero a lo que debemos prestar atención es si estamos dispuestos a aceptar la verdad. Jonás es un buen ejemplo para nosotros de que incluso cuando Dios muestre misericordia, podemos quedar insatisfechos, porque nuestras expectativas no se cumplirán.
 
 Reflexionemos sobre aquellos aspectos de nuestra vida que necesitan ser conocidos y explorados. Busquemos los ámbitos de nuestra vida que tenemos miedo de conocer, porque nos asusta lo que podamos descubrir y quedar decepcionados. Pensemos en esto por la noche y anotemos nuestras reflexiones. Encomendémoslas a Dios durante la oración de la mañana del sábado.
 

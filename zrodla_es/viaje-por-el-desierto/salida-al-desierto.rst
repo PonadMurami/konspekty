@@ -23,7 +23,7 @@ Al principio preguntemos a los participantes qué 5 objetos llevarían al desier
 .. hlist::
    :columns: 3
 
-   * Trilogía de Tolkien
+   * "El Señor de los Anillos" de Tolkien
    * Internet inalámbrico
    * Saco de dormir de plumas
    * Librito de las Gorzkie Żale (Lamentaciones cuaresmales)

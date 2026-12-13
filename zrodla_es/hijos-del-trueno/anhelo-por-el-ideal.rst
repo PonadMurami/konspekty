@@ -38,7 +38,7 @@ Introducción al encuentro
 
 .. note:: ~10 minutos
 
-Al comienzo del encuentro debemos conocernos. Usaremos para esto el método de "frases incompletas". El animador reparte a cada participante una hoja con 10 frases (ver anexo). Luego cada uno firma su hoja y completa las frases. Informamos que lo que escribimos será presentado a otros. Luego cada uno presenta sus respuestas, y el grupo pregunta a cada uno por una de sus respuestas, para que la desarrolle. Para el animador es una oportunidad para captar las primeras informaciones sobre sus participantes.
+Al comienzo del encuentro debemos conocernos. Usaremos para esto el método de "frases incompletas". El animador reparte a cada participante una hoja con 9 frases (ver anexo). Luego cada uno firma su hoja y completa las frases. Informamos que lo que escribimos será presentado a otros. Luego cada uno presenta sus respuestas, y el grupo pregunta a cada uno por una de sus respuestas, para que la desarrolle. Para el animador es una oportunidad para captar las primeras informaciones sobre sus participantes.
 
 * Valoro en otros…
 * Sonrío cuando…

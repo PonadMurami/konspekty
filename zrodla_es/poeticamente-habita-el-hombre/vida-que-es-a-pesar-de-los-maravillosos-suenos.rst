@@ -105,7 +105,7 @@ Leamos:
 
 * ¿Qué es lo más difícil de combinar en esto? ¿Por qué a veces incluso saltan chispas?
 
-Veamos el testimonio de vida de una persona que vive en Polonia en los tiempos actuales:
+Veamos el testimonio de vida de una persona que vivió en Polonia en tiempos cercanos a nosotros:
 
    Así, desde la perspectiva del tiempo, porque finalmente estuve involucrado en varios asuntos que causaban riesgo no solo para mí sino también para mi entorno, bueno... yo diría desde 1940 hasta el surgimiento de la Polonia Independiente... casi medio siglo. Se podría reflexionar cómo se reflejaba esto en mi familia, en mi vida personal, en mi entorno... hay que decirse con abierta y brutal sinceridad - esto, por supuesto, se reflejaba MAL. Mis seres queridos sentían los efectos de varios tipos de acoso y debo decir que su plena aprobación y su comportamiento afirmativo, su solidaridad conmigo, su amabilidad hacia el camino que elegí... bueno... me ayudaban increíblemente... bueno... me daban fuerzas, y en cualquier caso... digámoslo sinceramente..... me liberaban de ciertos problemas morales adicionales - que yo aquí, verdad, soy un verdugo para mi propia familia.
 

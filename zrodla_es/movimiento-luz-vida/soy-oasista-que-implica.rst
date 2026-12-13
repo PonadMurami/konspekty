@@ -108,9 +108,11 @@ Como ya mencioné antes, el animador puede considerar que algunos asuntos requie
 
 * **1 Cor 11, 17–20**	Importancia de la Eucaristía y evitar disputas.
 * **Ef 5, 17–20**	Discernimiento de la voluntad de Dios; oración común de alabanza, en particular oración con canto.
-* **1 Tim 2, 1–4**	Oración comunitaria de intercesión por el mundo. Sant 2,14–19	Obras de misericordia.
+* **1 Tim 2, 1–4**	Oración comunitaria de intercesión por el mundo.
+* **Sant 2, 14–19**	Obras de misericordia.
 * **Ef 5, 3–4**	Cultura de la palabra.
-* **Gál 6, 1–3**	Apoyo mutuo y responsabilidad por el otro. Flp 2,1–5; Ef 4,1–3 Unanimidad y humildad.
+* **Gál 6, 1–3**	Apoyo mutuo y responsabilidad por el otro.
+* **Flp 2, 1–5; Ef 4, 1–3**	Unanimidad y humildad.
 
 Actuar
 ======

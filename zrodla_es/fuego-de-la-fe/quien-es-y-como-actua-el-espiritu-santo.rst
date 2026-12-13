@@ -22,7 +22,7 @@ Antes de recurrir a la Sagrada Escritura intentemos "introducir" el tema y hacer
 
 * ¿Qué diríamos sobre Él si habláramos con un fan de Wikipedia?
 
-La Sagrada Escritura es un tesoro de conocimiento, recurramos pues a Ella, para recordar algo, refrescar y quizás descubrir. Leeremos algunos fragmentos del Antiguo y del Nuevo Testamento. El animador tiene preparadas tarjetas con una cita bíblica en cada una de ellas. Saca las tarjetas una a una (los participantes no ven cuántas tiene todavía el animador) y todos leen el fragmento indicado en ella tras lo cual anotan en una hoja "qué sabemos sobre el Espíritu Santo".
+La Sagrada Escritura es un tesoro de conocimiento, recurramos pues a Ella, para recordar algo, refrescar y quizás descubrir. Leeremos algunos fragmentos del Antiguo y del Nuevo Testamento. El animador tiene preparadas piezas de un rompecabezas con una cita bíblica en cada una de ellas. Saca las piezas una a una (los participantes no ven cuántas tiene todavía el animador) y todos leen el fragmento indicado en ella tras lo cual anotan en la pieza "qué sabemos sobre el Espíritu Santo".
 
 El Espíritu Santo en el AT:
 
@@ -142,7 +142,7 @@ Aplicación
 
 Reflexiona y llama por su nombre al asunto/área/cosa de tu vida en la que quizás todavía no estás del todo preparado para abrirte a la acción del Espíritu. Cuando lo hayas nombrado, díselo a Dios tal cual es. Así, simplemente, por ejemplo: "Señor, Dios mío, sé que en el asunto... me parece que es donde menos soy capaz de abrirme a la acción de Tu Espíritu. Tengo conciencia de ello y con ello me presento ante Ti." Dios no te echará... A Él le gusta y valora la sinceridad. Estaría bien hacerlo en cualquier momento antes de la oración vespertina.
 
-Aplicación
-==========
+Oración
+=======
 
-Hay una persona que estaba radicalmente abierta a todo lo que le traía el Espíritu. Es María. Por eso terminaremos este encuentro con un misterio del rosario con cláusulas intercaladas.
+Hay una persona que estaba radicalmente abierta a todo lo que le traía el Espíritu. Es María. Por eso terminaremos este encuentro con una decena del rosario con cláusulas intercaladas.

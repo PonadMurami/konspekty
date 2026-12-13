@@ -122,7 +122,7 @@ El Creador que se hizo habitante
 
 El lugar originario de habitación del ser humano fue el paraíso. Desde que lo dejó, sentimos una falta dolorosa. En cierto sentido, toda nuestra vida es un viaje que puede describirse como una especie de regreso a casa. Pero Dios es para nosotros algo más que Aquel que nos creó un lugar para vivir. Leamos:
 
-    En el mundo estaba [la Palabra],
+    En el mundo estaba [el Verbo]; el mundo se hizo por medio de él, y el mundo no lo conoció. Vino a su casa, y los suyos no lo recibieron. Pero a cuantos lo recibieron, les dio poder de ser hijos de Dios, a los que creen en su nombre. Estos no han nacido de sangre, ni de deseo de carne, ni de deseo de varón, sino que han nacido de Dios. Y el Verbo se hizo carne y habitó entre nosotros, y hemos contemplado su gloria: gloria como del Unigénito del Padre, lleno de gracia y de verdad.
 
     -- Jn 1,10-14
 

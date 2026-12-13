@@ -132,7 +132,7 @@ Triduo
 
 Recientemente murió un hombre que escribió más de 60 libros, 3 encíclicas y 4 exhortaciones. Hubo un tiempo en que probablemente tenía el mayor conocimiento teológico entre los vivos en la tierra. Sus últimas palabras fueron:
 
-    ¡Te amo Jesús!
+    Signore, ti amo! (¡Señor, te amo!)
 
     -- Benedicto XVI
 

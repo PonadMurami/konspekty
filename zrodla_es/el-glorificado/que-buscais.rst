@@ -92,7 +92,7 @@ La apertura no es una cualidad fija, dada de una vez para siempre. No llega auto
 - ¿Qué experiencias (tuyas o ajenas) han influido en tu realidad o han cambiado algo en tu modo de ver el mundo?
 - ¿La apertura equivale a buscar sin descanso «tierras inexploradas»?
 
-En parte sí y en parte no. Las experiencias nuevas abren el camino a nuevas posibilidades y ensanchan los horizontes (por ejemplo: la historia de los vuelos al espacio; la historia de los elementos descubiertos por los científicos que luego se usaron en quimio y radioterapia -- el polonio y el radio; mis propias experiencias de vida, que me llevaron al lugar en el que hoy estoy). Sin embargo, la apertura no es solo el arte de descubrir cosas nuevas, sino también la capacidad de percibir y explorar detalles en espacios y fenómenos que ya conocemos. Descubrir pequeños tesoros y alegrarse con ellos. Para decidirnos a participar en algo hace falta apertura, y para atrevernos a ella necesitamos coraje.
+En parte sí y en parte no. Las experiencias nuevas abren el camino a nuevas posibilidades y ensanchan los horizontes (por ejemplo: la historia de los vuelos al espacio; la historia del descubrimiento del polonio y del radio por los científicos -- el radio se usó luego en radioterapia; mis propias experiencias de vida, que me llevaron al lugar en el que hoy estoy). Sin embargo, la apertura no es solo el arte de descubrir cosas nuevas, sino también la capacidad de percibir y explorar detalles en espacios y fenómenos que ya conocemos. Descubrir pequeños tesoros y alegrarse con ellos. Para decidirnos a participar en algo hace falta apertura, y para atrevernos a ella necesitamos coraje.
 
 Coraje
 ======
@@ -110,7 +110,7 @@ Para ir hacia lo nuevo hay que tener coraje.
 
 .. note:: En este contexto, la temeridad es una actitud que desprecia el peligro, una valentía de cara a la galería.
 
-El coraje tiene muchos rostros (vencer el miedo, reconocer un error, expresar la propia opinión); nos motiva, nos impulsa a actuar, nos permite experimentar. Jesús, en las páginas de la Sagrada Escritura, llama y anima muy a menudo a superar el miedo (las distintas formas de llamadas divinas al valor aparecen en la Escritura 366 veces). ¿Significa eso que ya nunca puedo sentir miedo? No; el miedo forma parte natural de la vida, pero aquí conviene distinguir entre miedo y ansiedad.
+El coraje tiene muchos rostros (vencer el miedo, reconocer un error, expresar la propia opinión); nos motiva, nos impulsa a actuar, nos permite experimentar. Jesús, en las páginas de la Sagrada Escritura, llama y anima muy a menudo a superar el miedo (las distintas formas de llamadas divinas al valor aparecen en la Escritura muchas veces). ¿Significa eso que ya nunca puedo sentir miedo? No; el miedo forma parte natural de la vida, pero aquí conviene distinguir entre miedo y ansiedad.
 
 En la terminología psicológica, la ansiedad y el miedo son estados emocionales distintos. El miedo aparece ante una amenaza real, mientras que la ansiedad nace de un peligro imaginado o previsto.
 

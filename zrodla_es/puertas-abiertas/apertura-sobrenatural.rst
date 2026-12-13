@@ -40,7 +40,7 @@ Detengámonos una vez más en la apertura y veamos que se puede dividir (o más 
     3. Disminuyó a la mitad
     4. Aumentó en un 50%
 
-¿Cuántos voluntarios en el país crees que están involucrados en organizaciones eclesiales?
+¿Qué porcentaje de voluntarios en el país crees que está involucrado en organizaciones eclesiales?
     1. 25%
     2. 50%
     3. 75%

@@ -56,7 +56,7 @@ Creemos juntos en alguna hoja una lista. He aquí ejemplos de cosas que pueden e
 2. la eliminación tarde o temprano regresa (porque otros no eliminaron), lo que puede provocar vivir en el engaño (sí, sí... hago la Tienda del Encuentro todos los días hora y media)
 3. Sin conciencia de las cosas en las que debemos trabajar prácticamente no hay posibilidad de que no caigamos en la Soberbia
 
-Parábola del elefante y los ciegos (origen 2000 años antes de Cristo) que nos enseña sobre las consecuencias de "escoger a nuestro antojo" elementos de un todo:
+Parábola del elefante y los ciegos (procedente de la antigua India) que nos enseña sobre las consecuencias de "escoger a nuestro antojo" elementos de un todo:
 
     Tres ciegos querían saber qué es un elefante. Uno agarró la oreja y afirmó: "el elefante es como una hoja de col". El segundo abrazó con las manos su pata y dijo: "el elefante es como un tronco de árbol". El tercero agarró al elefante por la cola y dijo: "el elefante es como una cuerda". Entonces, como dice la parábola, comenzaron a discutir, y gritando "el elefante es así y así", se lanzaron unos contra otros y comenzaron a darse puñetazos.
 

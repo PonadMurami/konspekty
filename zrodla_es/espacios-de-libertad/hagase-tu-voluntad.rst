@@ -45,11 +45,11 @@ Según el CEC:
 
 * La voluntad del Padre es "que todos los hombres se salven y lleguen al conocimiento de la verdad" (1 Tim 2,4)
 * "quiere que todos accedan a la conversión" (2 Pe 3,9)
-* Toda la voluntad de Dios: "que os améis unos a otros como yo os he amado"
+* Toda la voluntad de Dios: "que os améis unos a otros como yo os he amado" (Jn 13,34)
 
 Dios nos deja un espacio libre para actuar => después de todo, tenemos libertad. Hemos recibido indicaciones por las que debemos guiarnos. Si las seguimos y las aplicamos, actuamos según la voluntad del Padre.
 
-Vaaale, todo muy bonito. Jesús dice "Orad sin cesar" y "Si pedís algo al Padre en mi nombre, os lo dará" (Jn 16,23). Ok., rezo, pido... después de lo cual digo "Hágase tu voluntad"...
+Vaaale, todo muy bonito. San Pablo escribe "Sed constantes en orar" (1 Tes 5,17), y Jesús dice "Si pedís algo al Padre en mi nombre, os lo dará" (Jn 16,23). Ok., rezo, pido... después de lo cual digo "Hágase tu voluntad"...
 
 * Dado que la voluntad de Dios es nuestra conversión, llegar a la salvación, ¿por qué no todas mis peticiones son escuchadas (después de todo, a veces sé que lo que pido **es bueno**)?
 * ¿Para qué rezar, si Dios de todos modos actuará a su manera?

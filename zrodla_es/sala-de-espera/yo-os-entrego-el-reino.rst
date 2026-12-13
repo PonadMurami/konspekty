@@ -109,7 +109,7 @@ Al resumir el encuentro hay que señalar que, dado que ya ahora estamos construy
     | Oh Señor, haz de nosotros instrumentos de tu paz;
     | para que sembremos amor donde hay odio;
     | perdón donde hay ofensa;
-    | unidad donde hay duda;
+    | fe donde hay duda;
     | esperanza donde hay desesperación;
     | luz donde hay oscuridad;
     | alegría donde hay tristeza.

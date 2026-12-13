@@ -142,7 +142,7 @@ Y también:
 
 .. note:: Vale la pena añadir que esto se dice después de unirse al ejército, cuando ya se sabe que ese día habrá batalla, después del discurso de que no deben temer porque Dios estará con ellos, y de repente es como si alguien recordara que más importante que eso es la dedicación de la casa.
 
-En las mezuzás los judíos colocaban una oración que dice:
+En las mezuzás los judíos colocan un rollo con el texto de la oración Shemá Israel (Dt 6,4-9; 11,13-21). El sentido de esta costumbre lo expresan bien las palabras:
 
     "¡Que tu casa sea santa! ¡Que tu casa no sea solo un techo, ni tampoco tu señal: que sea tu templo!"
 

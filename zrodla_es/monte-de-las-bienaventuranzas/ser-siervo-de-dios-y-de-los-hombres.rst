@@ -33,7 +33,7 @@ Hemos sido enviados. Hemos sido llamados. Es una de las verdades fundamentales d
 
 .. note:: ¡Se puede no saber todavía!
 
-A caballo entre 1997 y 1998 se celebró en Roma un congreso dedicado a las vocaciones. Intentaremos ahora recurrir a este texto oficial de la Iglesia y medirnos con él.
+En mayo de 1997 se celebró en Roma un congreso dedicado a las vocaciones. Intentaremos ahora recurrir a este texto oficial de la Iglesia y medirnos con él.
 
 Leamos:
 
@@ -143,7 +143,7 @@ La clave es precisamente el cambio de perspectiva del viernes. Alguien del traba
 Servir en la comunidad, hasta el final y... desde ahora
 =======================================================
 
-En el Mensaje para la Cuaresma de este año Francisco recordó: «¡Cuánto deseo que **los lugares en los que se manifiesta la Iglesia, en particular nuestras parroquias y nuestras comunidades, lleguen a ser islas de misericordia en medio del mar de la indiferencia!**»
+En el Mensaje para la Cuaresma de 2015 Francisco recordó: «¡Cuánto deseo que **los lugares en los que se manifiesta la Iglesia, en particular nuestras parroquias y nuestras comunidades, lleguen a ser islas de misericordia en medio del mar de la indiferencia!**»
 
 * El Papa habla de comunidades, grupos. ¿Por qué?
 
@@ -161,14 +161,14 @@ Como decía un clásico "se necesitan dos para bailar un tango". El mero hecho d
 
 El servicio de la misericordia es algo que se elige para siempre. Cuando uno descubre esta perspectiva evangélica de la que estamos hablando todo el tiempo, le deja una huella duradera. Por eso en tal caso "se vuelve de la montaña de las bienaventuranzas siendo ya un hombre diferente".
 
-Leamos un fragmento más de la homilía, cuyos fragmentos leímos ayer en el encuentro:
+Leamos un fragmento más del discurso, cuyos fragmentos leímos ayer en el encuentro:
 
     | “Sabemos que aquí, en este lugar, en Westerplatte, en septiembre de 1939, un grupo de jóvenes polacos, soldados, bajo el mando del mayor Henryk Sucharski, resistió con noble obstinación, emprendiendo una lucha desigual con el invasor. Una lucha heroica.
     | Permanecieron en la memoria de la nación como un símbolo elocuente. Es necesario que este símbolo siga hablando, que constituya un desafío para nuevas personas y nuevas generaciones de polacos.
     | **Cada uno de vosotros, jóvenes amigos, encuentra también en la vida su propio «Westerplatte». Alguna dimensión de tareas que debe emprender y cumplir. Alguna causa justa por la que no se puede no luchar. Algún deber, alguna obligación a la que no es posible sustraerse. No se puede «desertar».**
     | Finalmente, algún orden de verdades y valores que hay que «mantener» y «defender», como ese Westerplatte, en uno mismo y alrededor de uno mismo. Sí, defender, para uno mismo y para los demás.”
 
-    -- Homilía durante la liturgia de la palabra dirigida a la juventud reunida en Westerplatte -- 12 de junio de 1987
+    -- Discurso durante la liturgia de la palabra dirigido a la juventud reunida en Westerplatte -- 12 de junio de 1987
 
 A pesar de que estamos juntos menos de dos días, intentaremos, en un espíritu de confianza cristiana, abrirnos los unos a los otros. Enfrentémonos a estas preguntas:
 
@@ -195,7 +195,7 @@ Cada uno de los participantes trata de realizar un servicio maduro de misericord
 Resumen + Aplicación
 ====================
 
-El 11 de enero de 2016, durante la oración del Ángelus, Francisco decía: “Es necesaria hoy la misericordia y es esencial que los fieles laicos la vivan y la lleven a los diversos ambientes sociales. ¡Adelante! Estamos viviendo el tiempo de la misericordia, este es precisamente el tiempo de la misericordia.”
+El 11 de enero de 2015, durante la oración del Ángelus, Francisco decía: “Es necesaria hoy la misericordia y es esencial que los fieles laicos la vivan y la lleven a los diversos ambientes sociales. ¡Adelante! Estamos viviendo el tiempo de la misericordia, este es precisamente el tiempo de la misericordia.”
 
 Elijamos una cosa que haremos como obra de misericordia:
 
