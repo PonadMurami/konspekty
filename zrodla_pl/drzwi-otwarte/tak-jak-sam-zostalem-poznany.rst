@@ -129,5 +129,3 @@ Przeczytajmy na koniec:
     -- 1 Kor 13,12
 
 Ten fragment pochodzi z~końcówki Hymnu o~miłości św. Pawła - na ten moment nie jesteśmy w~stanie ani doskonale kochać, ani w~pełni poznać czy zrozumieć drugiego człowieka. Jednak nie oznacza to, że nie powinniśmy się starać. Za chwilę udamy się na modlitwę wieczorną - nie zakładajmy od razu, co chcemy, żeby się na niej zadziało, w~miarę możliwości postarajmy się wyzbyć oczekiwań i~po prostu mieć w~sobie otwartość na to, co Bóg chce nam przekazać. Zatrzymajmy się i~wzbudźmy w~sobie ciekawość skierowaną zarówno na Tego, przed Którym staniemy, jak i~na ludzi, razem z~którymi będziemy się modlić. Dajmy się zaskoczyć.
-
-    -- 1 Kor 13,12
