@@ -1,6 +1,6 @@
 .. epub2mobi: http://calibre-ebook.com
 
-Spis Treści
+Spis treści
 ===========
 
 .. toctree::
