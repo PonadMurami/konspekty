@@ -21,7 +21,7 @@ Objetivo do Encontro
 Introdução para o animador
 ==========================
 
-O último dia do retiro tem uma tendência natural para "relaxar". No dia de hoje o encontro grupal desempenha o papel mais importante em manter o retiro na temática que propomos. Se aqui não mantivermos uma análise concreta do problema, o dia de hoje aos olhos dos participantes perderá "o seu traço" e tornar-se-á simplesmente no "último dia".
+O último dia do retiro tem uma tendência natural para "relaxar". No dia de hoje o encontro de grupo desempenha o papel mais importante em manter o retiro na temática que propomos. Se aqui não mantivermos uma análise concreta do problema, o dia de hoje aos olhos dos participantes perderá "o seu traço" e tornar-se-á simplesmente o "último dia".
 
 Oração inicial
 ==============
@@ -91,10 +91,10 @@ Surge a pergunta:
 A ação de Deus quer transformar
 ===============================
 
-O homem possui desejos porque somos criados à imagem de Deus, que desejou (nem que seja criar o homem). Qual é então o papel dos nossos desejos atualmente? Deus mesmo responde a isso!
+O homem possui desejos porque somos criados à imagem de Deus, que desejou (nem que seja criar o homem). Qual é então o papel dos nossos desejos atualmente? O próprio Deus responde a isso!
 
-   | Deleita-te no Senhor, e Ele conceder-te-á as petições do teu coração.
-   | **Entrega o teu caminho ao Senhor** e confia n'Ele: **Ele mesmo agirá**.
+   | Põe no Senhor as tuas delícias e Ele satisfará os desejos do teu coração.
+   | **Confia ao Senhor o teu caminho**, espera n'Ele: **Ele mesmo agirá**.
 
    -- Sl 37,4-5
 
@@ -104,7 +104,7 @@ Para que Deus aja é preciso primeiro confiar-lhe o seu caminho. Muito frequente
 
 * Por que precisamente entregar-lhe estas questões é tão difícil?
 
-* O que te parece – entregar que desejos a Deus é o mais difícil?
+* Que te parece – que desejos são os mais difíceis de entregar a Deus?
 
 * Acredito que se todos os meus desejos fossem formados por Deus seria um homem feliz?
 
@@ -115,11 +115,11 @@ A ação de Deus é em resposta ao diálogo
 
 No assunto dos desejos vale a pena contar neste lugar tal (conhecida) história.
 
-   Durante um pequeno-almoço solene por ocasião das bodas de ouro matrimoniais, a esposa pensou: "Há cinquenta anos cedo sempre ao meu marido a parte superior e estaladiça do pão, hoje tenho direito a fazer um banquete com esta iguaria favorita". E tomou a parte superior do pão, a parte inferior deu-a ao marido. Perante isto o velhote beijou com alegria a mão da sua esposa e confessou: "Querida, deste-me a alegria do dia. Cinquenta anos não comi a parte inferior do pão, embora seja o que mais gosto. Todo o tempo pensei que como tu gostas tanto, tu tens prioridade sobre ela".
+   Durante um pequeno-almoço solene por ocasião das bodas de ouro matrimoniais, a esposa pensou: "Há cinquenta anos cedo sempre ao meu marido a parte superior e estaladiça do pão, hoje tenho o direito de me regalar com esta iguaria favorita". E tomou a parte superior do pão, a parte inferior deu-a ao marido. Perante isto o velhote beijou com alegria a mão da sua esposa e confessou: "Querida, deste-me a alegria do dia. Há cinquenta anos que não como a parte de baixo do pão, embora seja a de que mais gosto. Sempre pensei que, como tu gostas tanto dela, eras tu que tinhas prioridade".
 
    -- Anónimo
 
-Tal é o efeito de não falar sobre os desejos entre as pessoas. Entre nós e Deus é semelhante porque Deus, apesar de ser omnisciente, respeita a nossa liberdade e sem conversar connosco sobre os nossos desejos não pode agir como queria.
+Tal é o efeito de não falar sobre os desejos entre as pessoas. Entre nós e Deus é semelhante porque Deus, apesar de ser omnisciente, respeita a nossa liberdade e sem conversar connosco sobre os nossos desejos não pode agir como gostaria.
 
 * Falo com Deus sobre os meus desejos?
 
@@ -127,34 +127,34 @@ Tal é o efeito de não falar sobre os desejos entre as pessoas. Entre nós e De
 
 * Que conversa me vem mais facilmente? Porquê?
 
-Tal oração é também "natural". Falamos nela sobre o que se passa agora em nós, é uma conversa normal. É um começo perfeito para aprofundar na oração!
+Tal oração é também "natural". Falamos nela sobre o que se passa agora em nós, é uma conversa normal. É um começo perfeito para nos aprofundarmos na oração!
 
 .. note:: **momento difícil do encontro!**
 
-Escrevamos cada um nas nossas folhas 3-5 dos nossos desejos, que segundo discernimos requerem na nossa vida ser "falados" mais urgentemente com Jesus. Depois tentemos partilhar isso mutuamente – lendo em voz alta. Claro que não há obrigação – pode-se NÃO ler.
+Escrevamos cada um nas nossas folhas 3-5 dos nossos desejos, que, segundo o nosso discernimento, mais urgentemente precisam de ser "conversados" com Jesus. Depois tentemos partilhar isso mutuamente – lendo em voz alta. Claro que não há obrigação – pode-se NÃO ler.
 
 A insatisfação na terra é natural e boa
 =======================================
 
 Leiamos:
 
-   | E um dos Anciãos falou dizendo-me:
-   | «Estes que estão vestidos com vestiduras brancas, quem são e de onde vieram?»
-   | E eu disse-lhe:
-   | «Meu senhor, tu o sabes». E ele disse-me:
-   | «Estes são os que vêm da grande tribulação, e lavaram as suas vestiduras
+   | Um dos Anciãos tomou a palavra e disse-me:
+   | «Esses que estão vestidos de túnicas brancas, quem são e de onde vieram?»
+   | Eu respondi-lhe:
+   | «Meu Senhor, tu o sabes». Ele disse-me:
+   | «São os que vieram da grande tribulação, os que lavaram as suas túnicas
    | e as branquearam no sangue do Cordeiro. Por isso estão diante do trono de Deus
-   | e servem-no dia e noite no seu templo;
-   | e aquele que está sentado no trono estenderá o seu tabernáculo sobre eles.
-   | Já não terão fome nem sede, nem o sol os ferirá, nem nenhum calor;
-   | porque o Cordeiro que está no meio do trono os apascentará, e os guiará a fontes de águas da vida;
-   | e Deus enxugará toda a lágrima dos seus olhos».
+   | e O servem dia e noite no seu templo.
+   | E Aquele que está sentado no trono estenderá sobre eles a sua tenda.
+   | Nunca mais terão fome nem sede, nem cairá sobre eles o sol ou qualquer calor ardente,
+   | porque o Cordeiro, que está no meio do trono, será o seu pastor e os conduzirá às fontes da água da vida;
+   | e Deus enxugará todas as lágrimas dos seus olhos».
 
    -- Ap 7,13-17
 
-Deus garante-nos que no céu em comunhão com ele já não desejaremos nada – teremos tudo. Por isso são verdadeiras as palavras de Santo Agostinho.
+Deus garante-nos que no céu, em comunhão com Ele, já não desejaremos nada – teremos tudo. Por isso são verdadeiras as palavras de Santo Agostinho.
 
-* A que bem pode servir a não satisfação de todos os desejos na terra?
+* A que bem pode servir o facto de nem todos os desejos se realizarem na terra?
 
 * Podes dar algum exemplo da tua vida de que um desejo não cumprido serve para o bem?
 
@@ -163,16 +163,16 @@ Deus garante-nos que no céu em comunhão com ele já não desejaremos nada – 
 Aplicação – papel da comunidade
 ===============================
 
-De facto – empreender o esforço de tal vida com Deus "a 100%" é muito difícil. Mas literalmente não estamos sós nesta dificuldade – temos a nós. Gostaríamos aqui neste retiro de "tocar" o que é a nossa comunidade.
+De facto – empreender o esforço de tal vida com Deus "a 100%" é muito difícil. Mas literalmente não estamos sós nesta dificuldade – temo-nos uns aos outros. Gostaríamos aqui neste retiro de "tocar" o que é a nossa comunidade.
 
-**Os participantes dão a si mesmos tarefas para o dia de hoje, cada um duas – uma muito prática, uma espiritual. As tarefas devem ter relação com o tema do retiro. Quando inventar as tarefas, peço que as aceitem duas pessoas do grupo (o animador cuida para que as pessoas recebam "por igual"). Objetivo deste ponto – ajuda mútua (em responsabilidade) para conhecer cada vez melhor a Cristo.**
+**Os participantes dão a si mesmos tarefas para o dia de hoje, cada um duas – uma muito prática, uma espiritual. As tarefas devem ter relação com o tema do retiro. Quando tiver inventado as tarefas, peço a duas pessoas do grupo que as aceitem (o animador cuida para que as pessoas recebam "por igual"). Objetivo deste ponto – ajuda mútua (em responsabilidade) para conhecer cada vez melhor Cristo.**
 
 **A tarefa não é simples e é preciso destinar a ela uns 10 minutos para que os participantes inventem as tarefas.**
 
 Exemplo:
 
 **Prática:**
-    No momento em que quiseres fazer algo muito o dia de hoje, adiá-lo-ás no tempo 2 minutos e irás à capela rezar pelos testemunhos que estão diante de nós (força de vontade)
+    No momento em que hoje quiseres muito fazer alguma coisa, adiá-la-ás 2 minutos e irás à capela rezar pelos testemunhos que estão diante de nós (força de vontade)
 
 **Espiritual:**
     durante 3 dias depois de Babice abrirás o NT e lerás durante um mínimo de 10 minutos.
