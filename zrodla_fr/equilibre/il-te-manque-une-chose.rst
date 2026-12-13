@@ -218,7 +218,7 @@ Quand une valeur perd sa valeur - quand le sel perd sa saveur. Nous sommes le se
 Aujourd'hui, pendant le silence de la nuit, nous voudrons réfléchir à la valeur que nous donnons aux choses. Nous distribuons des feuilles préparées, sur lesquelles se trouve un cercle divisé en huit rayons, sur lesquels nous inscrivons les valeurs que nous avons choisies. Chacune a son axe gradué de 1 à 10, sur lequel nous marquerons dans quelle mesure je vis réellement cette valeur en ce moment, et dans quelle mesure je voudrais la vivre (on peut utiliser des couleurs différentes).
 
 .. image:: chart.*
-   :align : center
+   :align: center
 
 Après avoir fait cet exercice, parlez-en demain, pendant le temps libre, avec la personne de votre choix parmi les participants de la retraite, en répondant aux questions au verso de la feuille :
 
