@@ -6,7 +6,7 @@ Spotkanie 4. - Maski
 Uwagi dla animatora
 ===================
 
-Na to spotkanie mamy tylko ok. 40 minut. Nie chcemy już tu bombardować uczestników nowymi treściami, ale bardziej nastawiamy się na dzielenie, tym co przeżyliśmy. To ma być spotkanie, na którym po prostu w~grupie porozmawiacie o~tych rekolekcjach. Konspekt zawiera pytania, które mogą w~tym pomóc. Podsumowaniu rekolekcji ma służyć też krótkie dzielenie się Słowem Bożym. Bardzo ważnym elementem spotkania jest napisanie przez uczestników na maskach, które właśnie zrobili na LM, napisów, które będą odzwierciedlały to, co dla nich jest taką maską, która nie pozwala im być sobą. To jest bardzo ważne- uczestnicy nie będą mieli potem czasu, żeby to zrobić, a~maski z~napisami są każdemu z~nich potrzebne na podsumowaniu Lightmotivu.
+Na to spotkanie mamy tylko ok. 40 minut. Nie chcemy już tu bombardować uczestników nowymi treściami, ale bardziej nastawiamy się na dzielenie się tym, co przeżyliśmy. To ma być spotkanie, na którym po prostu w~grupie porozmawiacie o~tych rekolekcjach. Konspekt zawiera pytania, które mogą w~tym pomóc. Podsumowaniu rekolekcji ma służyć też krótkie dzielenie się Słowem Bożym. Bardzo ważnym elementem spotkania jest napisanie przez uczestników na maskach, które właśnie zrobili na LM, napisów, które będą odzwierciedlały to, co dla nich jest taką maską, która nie pozwala im być sobą. To jest bardzo ważne - uczestnicy nie będą mieli potem czasu, żeby to zrobić, a~maski z~napisami są każdemu z~nich potrzebne na podsumowaniu Lightmotivu.
 
 Napisy na maskach
 =================
@@ -51,5 +51,5 @@ Przeczytajmy z~uczestnikami tekst i~podzielmy się tym, co o~nim myślimy, jakie
 Modlitwa
 ========
 
-Warto tutaj pomodlić się o~owoce tych rekolekcji, o~to abyśmy wyjeżdżając stąd do naszych domów i~środowisk, w~których żyjemy, umieli być sobą i~żyć wg tego, co wyznajemy.
+Warto tutaj pomodlić się o~owoce tych rekolekcji, o~to, abyśmy wyjeżdżając stąd do naszych domów i~środowisk, w~których żyjemy, umieli być sobą i~żyć wg tego, co wyznajemy.
 Propozycja formy: można pomodlić się wspólnie tekstem pieśni "Serce wielkie nam daj".
