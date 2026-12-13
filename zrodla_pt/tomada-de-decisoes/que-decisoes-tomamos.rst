@@ -1,165 +1,165 @@
-Reunião 1 - Que decisões tomamos?
-*********************************
+Encontro 1. - Que decisões tomamos?
+***********************************
 
 .. tags:: conteudo|decisoes|Decisões, conteudo|responsabilidade|Responsabilidade, conteudo|discernimento|Discernimento, metodo|trabalho-em-grupo|Trabalho em grupo, metodo|discussao|Discussão, tipo|oficina|Oficina
 
 Objetivo
 ========
 
-Aproximar o significado de "decisão". Tipos e grau de complexidade das decisões.
+Explicar o significado de "decisão". Tipos de decisões e o seu grau de complexidade.
 
-Mostrar as seguintes decisões:
+Mostrar os seguintes tipos de decisões:
 
 * materiais
 * morais
-* espirituais (por que fostes a estes retiros?)
-* táticas (por que escolhestes este lugar onde estais sentados agora?)
+* espirituais (porque vieram a este retiro?)
+* táticas (porque escolheram o lugar onde estão sentados agora?)
 * sentimentais
 
-Todos estes tipos de decisões podem ser divididos ainda em pessoais e comunitárias.
+Todos estes tipos de decisões podem ainda dividir-se em pessoais e comunitárias.
 
 Introdução
 ==========
 
-Diante dos participantes estarão duas folhas A4, uma com montanhas pintadas, a outra com o mar. No verso destas folhas estarão escritas as tarefas que devem realizar. Cada participante será confrontado com a escolha de uma das folhas e, em seguida, realizará a tarefa que se encontra no seu verso.
+Diante dos participantes estarão duas folhas A4, uma com montanhas pintadas, a outra com o mar. No verso destas folhas estarão escritas as tarefas que devem realizar. Cada participante terá de escolher uma das folhas e, em seguida, realizará a tarefa que se encontra no seu verso.
 
 Tarefa 1 da primeira folha (montanhas):
 
-* Imaginem que vão para a montanha, lideram uma excursão de 15 pessoas. Como é a vossa preparação para ela?
+* Imaginem que vão à montanha e que são responsáveis por uma excursão de 15 pessoas. Como se preparam para ela?
 
 **Objetivo:**
-   Queremos que a excursão seja bem-sucedida, que todos regressem dela contentes e felizes.
+   Queremos que a excursão seja um sucesso e que todos regressem contentes e felizes.
 
 Tarefa 2 da primeira folha (montanhas):
 
-* Pragueja duas vezes, depois amassa a folha e atira-a ao animador (de modo que faça ricochete na sua cabeça, se não acertares, repete a ação).
+* Pragueja duas vezes, depois amarrota a folha e atira-a ao animador (de modo que lhe bata na cabeça; se não acertares, repete).
 
 Tarefa 1 da segunda folha (mar):
 
-* Imaginem que vão num cruzeiro para a Dinamarca, lideram uma excursão de 15 pessoas. Como é a vossa preparação para ele?
+* Imaginem que vão fazer um cruzeiro à Dinamarca e que são responsáveis por um grupo de 15 pessoas. Como se preparam para ele?
 
 **Objetivo:**
-   Queremos que o cruzeiro seja bem-sucedido, que todos regressem dele contentes e felizes.
+   Queremos que o cruzeiro seja um sucesso e que todos regressem contentes e felizes.
 
 Tarefa 2 da segunda folha (mar):
 
-* Pragueja duas vezes, depois amassa a folha e atira-a ao animador (de modo que faça ricochete na sua cabeça, se não acertares, repete a ação).
+* Pragueja duas vezes, depois amarrota a folha e atira-a ao animador (de modo que lhe bata na cabeça; se não acertares, repete).
 
 Discussão
 =========
 
-A primeira escolha montanha ou mar provém do grupo tático-material-sentimental? Se a escolha se referisse às férias então: quanto dinheiro temos, o que nos convém mais, o espaço de tempo permite-nos planear as férias apenas neste lugar.
+A primeira escolha, montanha ou mar, pertence ao grupo tático-material-sentimental? Se a escolha dissesse respeito às férias: quanto dinheiro temos, o que nos agrada mais, o tempo disponível só nos permite planear as férias neste lugar.
 
-* Decisões materiais e táticas são a excursão e o cruzeiro
+* Decisões materiais e táticas: a excursão e o cruzeiro
 
-   * Logística (escolha da rota, hora de partida e chegada, meio de transporte, planeamento de algumas atrações adicionais no caminho, equipamento para eventuais acidentes)
+   * Logística (escolha da rota, hora de partida e chegada, meio de transporte, planeamento de algumas atrações adicionais pelo caminho, preparação para eventuais acidentes)
 
-   * Equipamento (levo apenas o que evidentemente preciso, o que não me carregará demasiado e me ajudará a sobreviver (claro desfrutar da excursão), tenho de renunciar a outras coisas)
+   * Equipamento (levo apenas o que é claramente necessário, o que não me vai pesar demasiado e me ajudará a sobreviver (e, claro, a desfrutar da excursão); de outras coisas tenho de abdicar)
 
-* Decisões morais são o lançamento do papel
+* Decisões morais: atirar o papel
 
-   * Conto com que as pessoas se oponham e não cumpram esta ordem, porque é estúpido atirar coisas ao animador. Para segurança acrescentei também o praguejar.
+   * Conto que as pessoas se oponham e não cumpram esta ordem, porque é estúpido atirar coisas ao animador. Por segurança, acrescentei também o praguejar.
 
-As decisões que discutimos até agora são decisões simples, no entanto, a vida pode complicar mais a tomada de decisões.
+As decisões de que falámos até agora são simples; no entanto, a vida pode tornar a tomada de decisões bem mais complicada.
 
-Imaginemos uma rede de estradas públicas pelas quais nos movemos. Em cada cruzamento devemos decidir onde virar (rede de estradas – vida; cruzamento – decisões). Sigamos a vida de algumas pessoas e tiremos os seus cruzamentos.
+Imaginemos uma rede de estradas públicas por onde circulamos. Em cada cruzamento temos de decidir para onde virar (rede de estradas – vida; cruzamento – decisões). Acompanhemos a vida de algumas pessoas e identifiquemos os seus cruzamentos.
 
 Personagens propostas:
 
 * Abraão (saída de Ur, sacrifício de Isaac)
 * Antígona (lei humana ou lei divina. Enterrou o irmão de acordo com a lei divina, apesar das proibições de Creonte (lei humana))
 * Maximiliano Maria Kolbe (decisão de sacrificar a vida)
-* Beato Jerzy Popiełuszko (decisão de dizer a verdade apesar das consequências desfavoráveis)
+* Pe. Jerzy Popiełuszko (decisão de dizer a verdade apesar das consequências adversas)
 * Jesus Cristo
 * Eu (Tomei algumas decisões na minha vida? Se sim, quais?)
 
 Resumo
 ======
 
-Na vida, em diferentes planos, somos colocados numa situação em que a nossa existência futura depende da decisão tomada. Desde a escolha matinal da roupa até decisões em que sacrificamos as nossas próprias ideias e até a vida. É possível que mesmo neste momento estejamos perante uma escolha.
+Na vida, em diferentes planos, somos colocados em situações em que o resto da nossa existência depende da decisão tomada. Desde a escolha da roupa de manhã até decisões em que sacrificamos as nossas próprias ideias, e até a vida. É possível que mesmo neste momento estejamos perante uma escolha.
 
-As decisões difíceis não são impossíveis, existem muitas formas que as facilitam, mas será que faço o esforço de me medir com a sua realização?
+As decisões difíceis não são impossíveis; há muitas formas de as facilitar, mas será que faço o esforço de as pôr em prática?
 
-   Uma vez feita a escolha, devo escolher constantemente
+   Feita uma vez a escolha, tenho de escolher sempre de novo
 
    -- Jerzy Liebert
 
-Sondagem - necessária para a próxima reunião
-============================================
+Questionário - necessário para o próximo encontro
+=================================================
 
-Marca apenas uma resposta em cada pergunta. Anota as respostas tanto na folha de perguntas como na folha de respostas.
+Assinala apenas uma resposta em cada pergunta. Anota as respostas tanto na folha das perguntas como na folha das respostas.
 
 * Tenho:
 
    * menos de 18 anos
    * 18 ou mais
-* Teste, não estudaste, mas recebeste uma cábula de uma amiga.
+* Tens um teste, não estudaste, mas uma amiga deu-te uma cábula.
 
    * Copias, porque afinal todos o fazem.
-   * És honesto/a, no máximo repetirás o ano.
-   * Copias, mas apenas o suficiente para passar com a nota mínima.
-* Na catequese foi abordado o tema dos movimentos religiosos. Depois da aula alguém da turma faz-te uma pergunta: "tu pertences ao oásis?". O que respondes?
+   * És honesto/a; na pior das hipóteses, chumbas o ano.
+   * Copias, mas só o suficiente para passar à justa.
+* Na aula de Religião foi abordado o tema dos movimentos religiosos. Depois da aula, alguém da turma pergunta-te: "Andas no Oásis?". O que respondes?
 
-   * Não, de onde, não tenho nada a ver com isso.
-   * Não, estive apenas em algumas reuniões, mas é uma treta.
+   * Não, que ideia, não tenho nada a ver com isso.
+   * Não, só fui a alguns encontros, mas aquilo é uma treta.
    * Sim, pertenço, é uma coisa boa para todos.
-* Um homem rico está à tua frente na fila da caixa. Ao empacotar as compras deixa um "Mars".
+* Um homem rico está à tua frente na fila da caixa. Ao arrumar as compras, esquece-se de um "Mars".
 
    * Vais atrás dele para lho devolver.
-   * Comunicas à operadora de caixa.
-   * Empacotas nas tuas compras.
-* A tua mãe sofre de cancro nos ossos em estado avançado e a tua irmã morre num acidente de carro. O que dizes a Deus?
+   * Avisas a operadora de caixa.
+   * Metes nas tuas compras.
+* A tua mãe tem um cancro ósseo em estado avançado e a tua irmã morre num acidente de carro. O que dizes a Deus?
 
-   * Seja feita a Tua vontade Senhor?
-   * Deus porquê assim, responde-me!
-   * Estou-me nas tintas para ti Deus, deixa-me em paz!
-* Num banco está deitado um homem de cerca de 60 anos, mal barbeado, com a camisa desabotoada e as calças molhadas (cheira a urina). O que fazes?
+   * Seja feita a Tua vontade, Senhor?
+   * Meu Deus, porquê assim? Responde-me!
+   * Estou-me nas tintas para Ti, Deus, deixa-me em paz!
+* Num banco de jardim está deitado um homem de cerca de 60 anos, por barbear, com a camisa desabotoada e as calças molhadas (cheira a urina). O que fazes?
 
-   * Ligas para a ambulância.
-   * Segues em frente, certamente bêbado como sempre.
-   * Ligas para a polícia municipal para que o levem para a câmara de desintoxicação.
-* Sabes que a mãe planeia lavar as janelas e certamente te pedirá ajuda.
+   * Chamas uma ambulância.
+   * Segues em frente: deve estar bêbado, como sempre.
+   * Chamas a polícia municipal para que o levem a um centro de desintoxicação.
+* Sabes que a mãe tenciona lavar as janelas e de certeza te vai pedir ajuda.
 
-   * Vais à biblioteca para voltar tarde para casa.
-   * Vens e embora não gostes de lavar janelas ajudas a mãe.
-   * Não te preocupas com o pedido da mãe: "afinal o meu futuro (educação) é o mais importante para ti mãe – tenho de estudar".
-* És oasista, já tens atrás de ti uma grande etapa de formação, sabes muito sobre Deus e levas uma vida decente (ajudas os outros, não bebes álcool e não fumas, guardas a castidade com o teu namorado / namorada).
+   * Vais para a biblioteca, para voltares tarde a casa.
+   * Vens e, embora não gostes de lavar janelas, ajudas a mãe.
+   * Não ligas ao pedido da mãe: "afinal, mãe, o meu futuro (a minha formação) é o mais importante para ti – tenho de estudar".
+* És oasista, já tens atrás de ti uma boa parte da formação, sabes muito sobre Deus e levas uma vida séria (ajudas os outros, não bebes álcool nem fumas, guardas a castidade com o teu namorado / namorada).
 
-   * Estás convencido/a de que tens melhor acesso a Deus e maiores "cunhas" com ele.
-   * Podes estar orgulhoso/a de ti mesmo/a, já trabalhaste muito.
-   * Sentes-te obrigado/a a um maior testemunho e à disposição para ajudar os outros a crescer.
+   * Estás convencido/a de que tens melhor acesso a Deus e maiores "cunhas" junto d'Ele.
+   * Podes estar orgulhoso/a de ti mesmo/a, já conseguiste tanto.
+   * Sentes-te obrigado/a a dar um testemunho maior e a estar mais disponível para ajudar os outros a crescer.
 * Conheci uma vez uma rapariga que gostava de repetir: "vou emagrecer, mas a partir de amanhã" e "amanhã" nunca se tornou "hoje".
 
-   * Empreendes o trabalho sobre ti mesmo apenas na Quaresma.
-   * O trabalho sobre ti mesmo é o quotidiano da tua vida.
-   * O trabalho sobre ti mesmo termina em planos e promessas.
-* Aneta é melhor a inglês, mas sabes que roubou uma vez um cupão de recarga de telemóvel.
+   * Só trabalhas em ti mesmo na Quaresma.
+   * O trabalho sobre ti mesmo faz parte do teu dia a dia.
+   * O trabalho sobre ti mesmo fica-se pelos planos e promessas.
+* A Aneta é melhor do que tu a inglês, mas sabes que uma vez roubou um cartão de carregamento de telemóvel.
 
-   * Informas a Kaśka – a "Rádio Londres" da turma (certo que todos saberão).
+   * Contas à Kaśka – a "agência noticiosa" da turma (é certo que todos ficarão a saber).
    * Dizes à Aneta que sabes.
-   * Reconheces o talento da Aneta, e guardas o seu passado para ti.
-* Toda a turma falta às aulas porque não estudou para o teste. Tu no entanto estás preparado/a.
+   * Reconheces o talento da Aneta e guardas o seu passado para ti.
+* Toda a turma falta às aulas, porque não estudou para o teste. Tu, no entanto, estás preparado/a.
 
    * Vais com eles.
-   * Ficas na esperança de que o professor te dê uma nota melhor quando o teste finalmente se realizar.
+   * Ficas, na esperança de que o professor te dê melhor nota quando o teste finalmente se realizar.
    * Ficas para mostrar que estás pronto/a para responder.
-* Tens a posição de sábio/a e desenrascado/a no oásis. Aparece alguém novo, melhor.
+* No Oásis, tens fama de sábio/a e desenrascado/a. Aparece alguém novo, melhor do que tu.
 
    * Alegras-te com os seus talentos e cedes-lhe a tua posição.
-   * Tentas encontrar algum "podre" sobre ele.
-   * Dói-te a perda de posição, mas confias que é possível a colaboração para o bem comum.
-* Tens na turma um colega fraco, a ovelha negra do grupo, todos se riem dele.
+   * Tentas descobrir-lhe algum "podre".
+   * Custa-te perder a posição, mas confias que é possível colaborar para o bem comum.
+* Tens na turma um colega fraco, a ovelha negra do grupo; todos se riem dele.
 
-   * Divertes-te muito com ele.
-   * Tentas não lhe fazer mal gozando.
-   * Empreendes a tentativa de ajudá-lo a melhorar os resultados.
-* Tomavas drogas. A tua namorada / o teu namorado pergunta-te pelo teu passado.
+   * Divertes-te à custa dele.
+   * Procuras não o magoar gozando com ele.
+   * Tentas ajudá-lo a melhorar as notas.
+* Já tomaste drogas. A tua namorada / o teu namorado pergunta-te sobre o teu passado.
 
-   * Dizes a verdade tal como foi.
-   * Não dizes nada, porque afinal é um passado já fechado.
-   * Mencionas que não foste um "santo", mas não entras em detalhes.
-* Os teus pais tiveram sucesso. Tens dinheiro e colegas com dinheiro, para quem os pobres são uns falhados desajeitados e incultos. Há na tua turma um rapaz – um tipo porreiro, mas não se pode permitir muito.
+   * Contas a verdade, tal como foi.
+   * Não dizes nada, porque, afinal, é um passado encerrado.
+   * Mencionas que não foste nenhum "santo"/nenhuma "santa", mas não entras em pormenores.
+* Os teus pais estão bem na vida. Tens dinheiro e amigos / amigas com dinheiro, para quem os pobres são uns falhados, incapazes e incultos. Há na tua turma um rapaz – um tipo porreiro, mas sem dinheiro para muita coisa.
 
-   * Não te preocupas com ele, destoa do teu ambiente.
-   * Dás-lhe a ganhar dinheiro, quando te substitui em tarefas mais difíceis.
-   * Financia-lo aos olhos dos teus colegas dando-lhe um começo igual na rivalidade pelos resultados.
+   * Não te preocupas com ele, não é do teu meio.
+   * Dás-lhe a ganhar uns trocos, quando te livra das tarefas mais difíceis.
+   * Financia-lo à vista dos teus amigos / amigas, dando-lhe as mesmas oportunidades na competição pelos resultados.
