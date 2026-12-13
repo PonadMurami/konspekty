@@ -10,7 +10,7 @@ Place of creation:
 Target group:
     Open retreat for people aged 13 to 23
 Retreat description:
-    Lent retreat aimed at showing faith as a journey - with moments when we see everything from the top and know where we are, but also with moments when we are in a valley through which we have to pass. We appreciated the role of doubts, which, well used, are a priceless gift for a believer. The retreat was inspired by Vladimir Holan's poem *Is* in which he writes: *"what is not shaky in it, is unstable"*.
+    A Lenten retreat aimed at showing faith as a journey - with moments when we see everything from the top and know where we are, but also with moments when we are in a valley through which we have to pass. We valued the role of doubt, which, when used well, is a priceless gift for a believer. The retreat was inspired by Vladimír Holan's poem *Is*, in which he writes: *"what does not waver in it is impermanent"*.
 
 .. only:: html
 
