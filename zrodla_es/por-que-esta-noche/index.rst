@@ -14,7 +14,7 @@ Descripción del retiro:
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de reuniones en grupos
+    .. rubric:: Índice de esquemas de encuentros en grupos
 
 .. toctree::
    yo-soy.rst

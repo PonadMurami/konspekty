@@ -14,7 +14,7 @@ Descripción del retiro:
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de encuentros en grupos
+    .. rubric:: Índice de esquemas de encuentros en grupos
 
 .. toctree::
    perspectiva-en-la-vida-cotidiana.rst
