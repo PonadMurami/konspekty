@@ -1,20 +1,20 @@
 Equilibrio
 ##########
 
-Tiempo de creación de los guiones:
+Tiempo de creación de los esquemas:
     Otoño de 2018
 Lugar del primer retiro:
     Kokotek, diócesis de Gliwice
-Lugar de creación de los guiones:
+Lugar de creación de los esquemas:
     Diócesis de Gliwice
 Grupo destinatario:
     Retiros abiertos para personas de 13 a 32 años
 Descripción del retiro:
-    NINGUNA.
+    El retiro ayuda a ver con qué facilidad nos perdemos en asuntos secundarios y enseña a poner en primer lugar la búsqueda del Reino: a través de la libertad, el discernimiento y la verdad en las decisiones, hasta la metanoia y la disposición para recibir al Señor al ritmo del Adviento y del camino de cada día.
 
 .. only:: html
 
-    .. rubric:: Lista de guiones para reuniones en grupos
+    .. rubric:: Índice de esquemas de encuentros en grupos
 
 .. toctree::
    no-os-atormenteis.rst
