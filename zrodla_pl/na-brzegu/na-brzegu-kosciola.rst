@@ -63,7 +63,7 @@ Miłość możemy realizować w~rzeczach tak prostych jak czytanie różnych wyp
 .. image:: wyp2.*
    :align: center
 
-[TŁUMACZENIE] Mamy część, ale nie wszystkie narzędzia potrzebne, by ograniczyć globalne ocieplenie do mniej niż 2 stopni Celsjusza. Musimy priorytetowo zająć się uzupełnieniem tej luki.
+[TŁUMACZENIE] Mamy już część narzędzi potrzebnych, by ograniczyć globalne ocieplenie do mniej niż 2 stopni Celsjusza, ale jeszcze nie wszystkie. Uzupełnienie tego braku musi być naszym priorytetem.
 
 **Wypowiedź numer 3**
 

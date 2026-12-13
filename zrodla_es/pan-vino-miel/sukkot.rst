@@ -148,7 +148,7 @@ Leamos:
      - **Zaqueo** - publicano despreciado por todos, rico, de baja estatura.
 
        Jesús no rechazaba a las personas despreciadas por otros.
-       La apertura de Jesús llevó a Zaqueo a recibirlo en su casa, lo que finalmente fue la causa de la transformación de Zaqueo.
+       La apertura de Jesús, que quiso quedarse en su casa, llevó a Zaqueo a recibirlo con alegría, lo que finalmente fue la causa de la transformación de Zaqueo.
 
        Siendo de baja estatura aprovechó lo que pudo (un árbol) para ver a Jesús, de quien había oído hablar. No le importaba que la gente lo viera subido al árbol ni que quizá se burlaran de él.
 

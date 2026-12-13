@@ -148,7 +148,7 @@ Leiamos:
      - **Zaqueu** – cobrador de impostos desprezado por todos, rico, baixo.
 
        Jesus não rejeitava as pessoas desprezadas pelos outros.
-       A abertura de Jesus levou Zaqueu a recebê-l'O em sua casa, o que acabou por ser a causa da conversão de Zaqueu.
+       A abertura de Jesus, que quis Ele próprio ficar em sua casa, levou Zaqueu a recebê-l'O com alegria, o que acabou por ser a causa da conversão de Zaqueu.
 
        Sendo de pequena estatura, aproveitou o que pôde (uma árvore) para ver Jesus, de quem ouvira falar. Não se importou que as pessoas o vissem sentado na árvore, nem que talvez tivessem motivo para troçar dele.
 

@@ -148,7 +148,7 @@ Lisons :
      - **Zachée** - méprisé par tous, collecteur d'impôts, riche, petit.
 
        Jésus ne rejetait pas les gens méprisés par les autres.
-       L'ouverture de Jésus a incité Zachée à Le recevoir dans sa maison, ce qui a finalement été la cause de la transformation de Zachée.
+       L'ouverture de Jésus, qui a voulu Lui-même demeurer dans sa maison, a incité Zachée à Le recevoir avec joie, ce qui a finalement été la cause de la transformation de Zachée.
 
        Étant de petite taille, il a utilisé ce qu'il pouvait (l'arbre) pour voir Jésus, dont il avait entendu parler. Il ne se souciait pas du fait que les gens le verraient assis sur l'arbre, qu'ils auraient peut-être un sujet de moquerie.
 
