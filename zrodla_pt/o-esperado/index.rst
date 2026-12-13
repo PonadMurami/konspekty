@@ -10,11 +10,11 @@ Local de criação dos esquemas:
 Grupo-alvo:
     Retiro aberto para pessoas de 13 a 32 anos
 Descrição do retiro:
-    O retiro conduz da fome de Deus e da busca verdadeira, através das decepções do caminho da fé, à atenção para não deixar passar Aquele que já está entre nós. Do conhecimento que gera a fé e da experiência da Palavra até à Eucaristia e à unidade na comunidade, no espírito das palavras: «Nós conhecemos e cremos...».
+    O retiro conduz da fome de Deus e da busca verdadeira, através das decepções do caminho da fé, à atenção para não deixar passar Aquele que já está entre nós. Do conhecimento que gera a fé e da experiência da Palavra até à Eucaristia e à unidade na comunidade, no espírito das palavras: «Nós conhecemos e acreditámos...».
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de reuniões em grupos
+    .. rubric:: Lista de esquemas de encontros em grupos
 
 .. toctree::
    deus-meu-deus-eu-te-busco.rst
