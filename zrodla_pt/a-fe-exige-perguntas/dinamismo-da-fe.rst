@@ -40,12 +40,12 @@ Exemplos do calor, frio e morno humano
 
 Confrontemos as nossas caracterizações com exemplos de pessoas. Menciono aqui o homem do encontro de sexta-feira e os fariseus. É claro que se podem usar outros. O importante é que não julguemos demasiado facilmente, apenas tentemos adequar a definição do Apocalipse à situação dada.
 
-Lembremo-nos do homem da história sobre o rabino do encontro de sexta-feira. Esse Homem Iluminado até ao momento do encontro com o mestre via o mundo apenas em 2 cores. Estava certo das suas opiniões, todas as perguntas que certamente o assaltavam, rejeitava-as ou passava por cima delas. Como se pode definir a atitude dessa pessoa? Era frio, quente ou talvez morno?
+Lembremo-nos do homem da história sobre o rabino do encontro de sexta-feira. Esse homem iluminado, até ao momento do encontro com o mestre via o mundo apenas em 2 cores. Estava certo das suas opiniões, todas as perguntas que certamente o assaltavam, rejeitava-as ou passava por cima delas. Como se pode definir a atitude dessa pessoa? Era frio, quente ou talvez morno?
 Mas a pergunta do rabino despertou-o, fez com que visse coisas novas, ao lado das quais antes passava indiferente. Como se pode agora definir a sua atitude?
 
-   Paul Tillich considerava que a fronteira mais importante não passa entre aqueles que se têm por crentes e aqueles que se consideram ateus, mas entre o grupo daqueles que se relacionam indiferentemente com as perguntas que a fé suscita – quer se trate de ateus convencionais, quer de crentes convencionais – e aqueles que essas perguntas movem – quer sejam crentes para quem a fé não deixa de ser "aventura extraordinária de procura", quer ateus que de uma forma ou outra "lutam com Deus".
+   Paul Tillich considerava que a fronteira mais importante não passa entre aqueles que se têm por crentes e aqueles que se consideram ateus, mas entre o grupo daqueles que se relacionam indiferentemente com as perguntas que a fé suscita – quer se trate de ateus convencionais, quer de crentes convencionais – e aqueles que levantam essas perguntas – quer sejam crentes para quem a fé não deixa de ser "aventura extraordinária de procura", quer ateus que de uma forma ou outra "lutam com Deus".
 
-   -- Pe. Tomasz Halik
+   -- Pe. Tomáš Halík
 
 O homem morno é precisamente aquele que tenta esconder as suas dúvidas, que esconde as suas perguntas.
 
@@ -79,7 +79,7 @@ Este ponto, assim como o anterior, pressupõe a troca de experiências entre os 
 
 Cada um de nós esteve certamente alguma vez nas montanhas. E provavelmente cada um de nós teve oportunidade de caminhar por elas.
 
-* Como é uma subida exemplar ao cume? Seja nos Beskides ou nos Tatras.
+* Como é, por exemplo, uma subida ao cume? Seja nos Beskides ou nos Tatras.
 
 * Quais são as suas etapas? Como é o próprio caminho?
 
@@ -106,14 +106,14 @@ Neste ponto procuremos traduzir as experiências das jornadas para a nossa vida 
 
 Em primeiro lugar temos de nos dar conta de que a fé tem aspetos diferentes e é muito variada. Não se pode dizer que se conhece a própria fé, se não se percorreu esse caminho até ao fim.
 
-Diferentes são as montanhas em que entrámos, algumas eram baixas, algumas muito altas.
-Às vezes entrámos por um caminho muito íngreme, às vezes parecia-nos que caminhávamos pelo "plano", e só após olhar para o mapa vemos que íamos a subir, às vezes também descemos ligeiramente e agradavelmente a descer. Durante uma viagem essa mudança de dificuldade e grau de inclinação muda uma dezena de vezes. No entanto isso não surpreende ninguém de nós. Ninguém se surpreende que volte a ser a subir quando estamos a subir, e quando descemos é a descer.
+Diferentes são as montanhas que subimos, algumas eram baixas, algumas muito altas.
+Às vezes subimos por um caminho muito íngreme, às vezes parecia-nos que caminhávamos pelo "plano", e só após olhar para o mapa vemos que íamos a subir, às vezes também descemos, leve e agradavelmente. Durante uma viagem essa mudança de dificuldade e grau de inclinação muda uma dezena de vezes. No entanto isso não surpreende ninguém de nós. Ninguém se surpreende que volte a ser a subir quando estamos a subir, e quando descemos é a descer.
 
 * E na fé é semelhante?
 
 * Surpreende-nos que volte a ser "a subir" quando estamos a subir?
 
-* Estamos surpreendidos por continuamente NÃO ser sempre igual?
+* Surpreende-nos que NUNCA seja igual?
 
 Na fé os momentos pouco atrativos, dolorosos, com o tempo podem parecer-nos os mais valiosos.
 
@@ -121,25 +121,25 @@ Na fé os momentos pouco atrativos, dolorosos, com o tempo podem parecer-nos os 
 
 * Procuramos nesses momentos algo valioso ou talvez logo tentamos apagá-las da memória?
 
-E assim como durante a jornada encontraremos na fé dúvidas, que farão com que o nosso caminho não seja tão certo. Mais uma vez comparando com a jornada nas montanhas (ou qualquer outra): não aconteceu que esquecendo todos os sinais de fora, sobre como temos de ir frequentemente perdemos o caminho? A jornada constantemente exige de nós atenção. E quão frequentemente aparece a pergunta se não perdi o trilho, se ele por acaso não foi por outro caminho? Ou durante a procura de um lugar na cidade em que estamos pela primeira vez constantemente temos de olhar para os pontos de referência e responder-nos a perguntas do tipo: será já esta rua? Será ainda mais adiante? Será esta loja? Etc. Etc. Ignorando-as muito frequentemente perdemo-nos.
+E assim como durante a jornada encontraremos na fé dúvidas, que farão com que o nosso caminho não seja tão certo. Mais uma vez comparando com a jornada nas montanhas (ou qualquer outra): não nos aconteceu que, esquecendo todos os sinais exteriores sobre como devemos ir, perdemos o caminho? A jornada constantemente exige de nós atenção. E quão frequentemente aparece a pergunta se não perdi o trilho, se ele por acaso não foi por outro caminho? Ou durante a procura de um lugar na cidade em que estamos pela primeira vez constantemente temos de olhar para os pontos de referência e responder-nos a perguntas do tipo: será já esta rua? Será ainda mais adiante? Será esta loja? Etc. Etc. Ignorando-as muito frequentemente perdemo-nos.
 
-A fé pressupõe essas perguntas constantes, essas dúvidas, essa instabilidade. A dúvida é irmã da fé. Querendo ir pelo caminho da fé levamos simultaneamente connosco as dúvidas. As dúvidas fazem com que estejamos constantemente atentos, obrigam-nos ao esforço. Como diz o ditado: "nada anima tão bem a fé, não a estimula, como uma boa heresia." Porque quanto mais atentos seremos e mais criticamente abordaremos as nossas decisões se perdermos o trilho e tivermos de voltar?
+A fé pressupõe essas perguntas constantes, essas dúvidas, essa instabilidade. A dúvida é irmã da fé. Querendo ir pelo caminho da fé levamos simultaneamente connosco as dúvidas. As dúvidas fazem com que estejamos constantemente atentos, obrigam-nos ao esforço. Como diz o ditado: "nada anima tão bem a fé, não a estimula, como uma boa heresia." Pois quão mais atentos seremos e com quanto mais espírito crítico abordaremos as nossas decisões, se perdermos o trilho e tivermos de voltar?
 
-Pensemos sobre o texto do Pe. Halik e a sua confissão de fé. Permitamos aos participantes expressar as suas opiniões, os seus sentimentos sobre este fragmento.
+Pensemos sobre o texto do Pe. Halík e a sua confissão de fé. Permitamos aos participantes expressar as suas opiniões, os seus sentimentos sobre este fragmento.
 
-   A minha fé não é inabalável – pelo contrário: constantemente se abala.[...] Abala-a o respeito pelo Mistério, abala-a a vergonha perante as grandes palavras, sem as quais simultaneamente não me posso passar. Abala-a a aversão ao formalismo e ao profissionalismo frio das pessoas de coração e cérebro fechados, abala-a o medo do perigo que ameaça por parte dos "donos da verdade". Abala-a a consciência do abismo infinito entre a inexprimibilidade dos meus pensamentos e palavras. Duvidar [...] é antes a consciência da problemática, insuficiência, condicionalidade e carácter limitado de toda a perceção e expressão humana da Realidade, que nos ultrapassa radicalmente. É o receio de não passarmos por cima desse abismo que nos separa do Deus escondido, de – encantados com a nossa própria visão religiosa limitada – por um lado não fazermos um ídolo, caricatura de Deus, da nossa própria religião, e por outro lado presunçosamente não condenarmos as mais diversas vias de procura religiosa por que vão esses outros. Sim, sobretudo isso abala a minha fé.
+   A minha fé não é inabalável – pelo contrário: constantemente se abala.[...] Abala-a o respeito pelo Mistério, abala-a a vergonha perante as grandes palavras, sem as quais, ao mesmo tempo, não posso passar. Abala-a a aversão ao formalismo e ao profissionalismo frio das pessoas de coração e cérebro fechados, abala-a o medo do perigo que ameaça por parte dos "donos da verdade". Abala-a a consciência do abismo infinito entre a inexprimibilidade dos meus pensamentos e palavras. Duvidar [...] é antes a consciência da problemática, insuficiência, condicionalidade e carácter limitado de toda a perceção e expressão humana da Realidade, que nos ultrapassa radicalmente. É o receio de não darmos conta desse abismo que nos separa do Deus escondido, de – encantados com a nossa própria visão religiosa limitada – por um lado não fazermos um ídolo, caricatura de Deus, da nossa própria religião, e por outro lado presunçosamente não condenarmos as mais diversas vias de procura religiosa que os outros percorrem. Sim, sobretudo isso abala a minha fé.
 
-   -- Pe. Tomasz Halik
+   -- Pe. Tomáš Halík
 
 A fé que quer ser viva, que se desenvolve tem de trazer consigo dúvidas. Elas servem para não cairmos na autocomplacência, para nunca conseguirmos dizer: já sei tudo sobre mim. A fé junto com as dúvidas coloca-nos constantemente na incerteza, num estado de constante prontidão, tensão, atenção. As dúvidas permitem-nos afastar de nós a certeza, que na fé é muito enganadora. Lembremo-nos da parábola das virgens insensatas e prudentes, onde a certeza excessiva perdeu as virgens imprudentes. Ou a cena do Juízo Final, onde as pessoas salvas estão surpreendidas com o que se realizou.
 
 Conclusão
 =========
 
-No final proponho dois poemas para considerar durante este último dia. Independentemente, já não no fórum do grupo.
+No final proponho dois poemas para considerar durante este último dia. Cada um sozinho, já não em grupo.
 
    | Há um tal destino,
-   | que aquilo que nele não é instável, é efêmero.
+   | que aquilo que nele não é instável, é efémero.
    |
    | Há um tal amor,
    | que o mundo acaba ali onde queres pôr o pé
