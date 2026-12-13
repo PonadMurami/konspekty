@@ -45,11 +45,11 @@ D'après le CEC :
 
 * La volonté du Père est "que tous les hommes soient sauvés et parviennent à la connaissance de la vérité" (1 Tm 2,4)
 * "il veut que tous parviennent à la conversion" (2 P 3,9)
-* Toute la volonté de Dieu : "que vous vous aimiez les uns les autres, comme je vous ai aimés"
+* Toute la volonté de Dieu : "que vous vous aimiez les uns les autres, comme je vous ai aimés" (Jn 13,34)
 
 Dieu nous laisse un espace libre pour agir => après tout, nous sommes libres. Nous avons reçu des panneaux indicateurs qui doivent nous guider. Si nous les respectons et les mettons en pratique, nous agissons selon la volonté du Père.
 
-Bon, d'accord, tout ça c'est très beau. Jésus dit "Priez sans cesse" et "Ce que vous demanderez au Père en mon nom, il vous le donnera" (Jn 16, 23). Ok., je prie, je demande... après quoi je dis "Que ta volonté soit faite"...
+Bon, d'accord, tout ça c'est très beau. Saint Paul écrit "Priez sans relâche" (1 Th 5,17), et Jésus dit "Ce que vous demanderez au Père en mon nom, il vous le donnera" (Jn 16, 23). Ok., je prie, je demande... après quoi je dis "Que ta volonté soit faite"...
 
 * Si la volonté de Dieu est notre conversion, que nous parvenions au salut, alors pourquoi toutes mes demandes ne sont-elles pas exaucées (après tout, parfois je sais que ce que je demande **est bon**)
 * Pourquoi prier, puisque Dieu agira de toute façon à sa manière ?

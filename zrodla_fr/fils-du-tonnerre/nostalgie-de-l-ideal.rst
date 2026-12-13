@@ -38,7 +38,7 @@ Introduction à la rencontre
 
 .. note:: ~10 minutes
 
-Au début de la rencontre, nous devons faire connaissance. Nous utiliserons pour cela la méthode des "phrases inachevées". L'animateur distribue à chaque participant une feuille avec 10 phrases (voir annexe). Chacun écrit son nom sur sa feuille et complète les phrases. Nous prévenons que ce que nous écrivons sera présenté aux autres. Ensuite, chacun présente ses réponses, et le groupe lui pose une question sur l'une d'elles, pour qu'il la développe. Pour l'animateur, c'est l'occasion de recueillir les premières informations sur ses participants.
+Au début de la rencontre, nous devons faire connaissance. Nous utiliserons pour cela la méthode des "phrases inachevées". L'animateur distribue à chaque participant une feuille avec 9 phrases (voir annexe). Chacun écrit son nom sur sa feuille et complète les phrases. Nous prévenons que ce que nous écrivons sera présenté aux autres. Ensuite, chacun présente ses réponses, et le groupe lui pose une question sur l'une d'elles, pour qu'il la développe. Pour l'animateur, c'est l'occasion de recueillir les premières informations sur ses participants.
 
 * Ce que j'apprécie chez les autres...
 * Je souris quand...

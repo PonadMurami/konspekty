@@ -40,7 +40,7 @@ Penchons-nous encore une fois sur l'ouverture et voyons qu'on peut la diviser (o
     3. A diminué de moitié
     4. A augmenté de 50%
 
-À ton avis, quelle part des bénévoles du pays est engagée dans des organisations d'Église ?
+À ton avis, quel pourcentage des bénévoles du pays est engagée dans des organisations d'Église ?
     1. 25%
     2. 50%
     3. 75%

@@ -104,11 +104,11 @@ Définitions de la liberté :
 
    5. La liberté est la possibilité, enracinée dans la raison et la volonté, d'agir ou de ne pas agir, de faire ceci ou cela, et donc d'entreprendre des actions volontaires par soi-même.
 
-   6. La liberté est le droit permis par la loi.
+   6. La liberté est le droit de faire tout ce que les lois permettent.
 
    7. La liberté est le noyau de la dignité inaliénable de chaque être humain, car elle constitue son "moi" le plus profond.
 
-   8. La liberté est la possibilité, enracinée dans la raison et la volonté, d'agir ou de ne pas agir, de faire ceci ou cela, et donc d'entreprendre des actions volontaires par soi-même.
+   8. La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui.
 
 * Avec laquelle des définitions pourriez-vous vous identifier le plus ? (Ici, nous posons sur la table les définitions découpées et invitons chacun à choisir.)
 
@@ -117,7 +117,7 @@ Soumettre à discussion l'affirmation : "être libéré de... (absence de règle
 
 * Qu'entendez-vous par là ?
 
-   * Liberté de choisir l'école, liberté de choisir la compagnie, liberté de choisir sa femme (on peut évoquer avec humour les mormons, chez qui le choix se fait sur place dans un stade. Le mari voit sa femme pour la première fois précisément à cet endroit.)
+   * Liberté de choisir l'école, liberté de choisir la compagnie, liberté de choisir sa femme (on peut évoquer avec humour les fidèles de l'Église de l'Unification de Moon, chez qui le choix se fait sur place dans un stade. Le mari voit sa femme pour la première fois précisément à cet endroit.)
 
    * Être libéré de l'école, des ordres de maman, de l'obligation d'aller à l'église (souvent, aller à l'église est un ordre des parents - il faut voir les choses sous cet angle !),
 

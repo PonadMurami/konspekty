@@ -22,7 +22,7 @@ Avant d'ouvrir l'Écriture Sainte, essayons d'"amorcer" le sujet en posant quelq
 
 * Que dirions-nous de lui si nous avions affaire à un fan de Wikipédia ?
 
-L'Écriture Sainte est un trésor de connaissances, ouvrons-la donc pour nous rappeler certaines choses, les rafraîchir, et peut-être en découvrir. Nous lirons quelques passages de l'Ancien et du Nouveau Testament. L'animateur a préparé des cartes portant chacune une référence biblique. Il tire les cartes une à une (les participants ne voient pas combien il lui en reste) et tous lisent le passage indiqué, après quoi ils notent sur une feuille "ce que nous savons sur le Saint-Esprit".
+L'Écriture Sainte est un trésor de connaissances, ouvrons-la donc pour nous rappeler certaines choses, les rafraîchir, et peut-être en découvrir. Nous lirons quelques passages de l'Ancien et du Nouveau Testament. L'animateur a préparé des pièces de puzzle portant chacune une référence biblique. Il tire les pièces une à une (les participants ne voient pas combien il lui en reste) et tous lisent le passage indiqué, après quoi ils notent sur la pièce de puzzle "ce que nous savons sur le Saint-Esprit".
 
 Le Saint-Esprit dans l'AT :
 
@@ -142,7 +142,7 @@ Application
 
 Réfléchis et nomme précisément la question/le domaine/la chose dans ta vie où tu n'es peut-être pas encore tout à fait prêt à t'ouvrir à l'action de l'Esprit. Une fois que tu l'auras nommé, dis à Dieu qu'il en est ainsi. Tout simplement, par exemple : "Seigneur, je sais que pour... il me semble que c'est là que je suis le moins capable de m'ouvrir à l'action de Ton Esprit. J'en ai conscience et je me tiens avec cela devant Toi." Le Seigneur ne te chassera pas... Il aime et apprécie la sincérité. Ce serait bien d'y parvenir à un moment ou à un autre avant la prière du soir.
 
-Application
-===========
+Prière
+======
 
 Il y a une personne qui était radicalement ouverte à tout ce que lui apportait l'Esprit. C'est Marie. C'est pourquoi nous terminerons cette rencontre par une dizaine de chapelet avec des clausules.

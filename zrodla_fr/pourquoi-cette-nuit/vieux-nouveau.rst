@@ -56,7 +56,7 @@ Ouvrez le carnet à l'introduction. On y trouve une déclaration de la diaconie 
 
 Dans la dernière ligne du premier paragraphe, il manque un point, n'est-ce pas ? C'est voulu de notre part. Si tu le souhaites, écris maintenant ton prénom après la virgule et/ou termine la phrase par un point.
 
-.. note:: On peut évoquer les invitations à la retraite. Nous y avions mis des citations en demandant si elles venaient de quelqu'un de la diaconie ou de quelqu'un de « sage et célèbre » (comme Benoît XVI ou sainte Thérèse de la Croix). Pour beaucoup d'entre nous, il a été difficile de « s'autoriser » ne serait-ce qu'à penser que quelqu'un puisse confondre nos paroles avec celles de « quelqu'un d'aussi grand ».
+.. note:: On peut évoquer les invitations à la retraite. Nous y avions mis des citations en demandant si elles venaient de quelqu'un de la diaconie ou de quelqu'un de « sage et célèbre » (comme Benoît XVI ou sainte Thérèse-Bénédicte de la Croix). Pour beaucoup d'entre nous, il a été difficile de « s'autoriser » ne serait-ce qu'à penser que quelqu'un puisse confondre nos paroles avec celles de « quelqu'un d'aussi grand ».
 
 - [pour ceux qui ont écrit leur prénom] Que ressens-tu en t'inscrivant dans un tel groupe ?
 - [pour ceux qui ne l'ont pas écrit] Que faudrait-il pour que tu puisses t'y inscrire ?
@@ -132,7 +132,7 @@ Triduum
 
 Il y a peu est mort un homme qui a écrit plus de 60 livres, 3 encycliques et 4 exhortations. Il fut un temps où il était probablement, de tous les vivants, celui qui avait la plus grande connaissance théologique. Ses dernières paroles ont été :
 
-    Jésus, je t'aime !
+    Signore, ti amo ! (Seigneur, je t'aime !)
 
     -- Benoît XVI
 

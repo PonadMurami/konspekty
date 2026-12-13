@@ -74,7 +74,7 @@ Lisons :
 
    -- Jn 1, 1-14
 
-Dans l'Évangile de Jean est employé le mot grec logos (λoγοσ), qui signifie "parole". C'est un terme qui vient des stoïciens et qu'il n'est pas facile de traduire. Il a trois sens :
+Dans l'Évangile de Jean est employé le mot grec logos (λόγος), qui signifie "parole". C'est un terme employé dans la philosophie grecque, d'Héraclite aux stoïciens, et qu'il n'est pas facile de traduire. Il a trois sens :
 
 1.  On écoute le Logos, car il est parole ;
 2.  Le Logos donne la compréhension, car il est raison ;
@@ -346,7 +346,7 @@ Jésus est l'élu. Le Messie annoncé.
 
 *   De quoi parle la deuxième aile ?
 
-Jésus est quelqu'un qui a faim et soif, que Satan tente. Jésus est homme !
+Jésus est quelqu'un que Satan tente, qui demeure au désert parmi les bêtes sauvages. Jésus est homme !
 
 *   Quel est l'axe de symétrie ?
 

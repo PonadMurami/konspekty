@@ -70,7 +70,7 @@ Après avoir lu chacune des descriptions, l'animateur pose des questions :
 
 * Qu'est-ce que le christianisme a repris de chacune d'elles ?
 
-Les premiers chrétiens, tout comme les sadducéens, célébraient eux-mêmes l'Eucharistie, croyaient en l'immortalité comme les pharisiens, formaient des communautés et vivaient une mystique à l'exemple des esséniens, et reconnaissaient la valeur essentielle de la liberté personnelle comme les zélotes. L'ouverture et le fait de puiser chez les autres sont inscrits dans notre foi par Jésus-Christ lui-même. On suppose que certains apôtres appartenaient à tel ou tel courant - l'Évangile nous parle par exemple de Simon, surnommé "le zélé" - en grec zelotes, ce qui peut indiquer son appartenance aux zélotes ; Judas est parfois lui aussi compté dans ce groupe. Jean-Baptiste, en raison de sa vie d'ermite, est considéré par certaines sources comme un essénien, tout comme ses disciples qui ont ensuite suivi Jésus. Nous savons également que Nicodème était pharisien.
+Les premiers chrétiens, tout comme les sadducéens, célébraient le culte au Temple, croyaient en l'immortalité comme les pharisiens, formaient des communautés et vivaient une mystique à l'exemple des esséniens, et reconnaissaient la valeur essentielle de la liberté personnelle comme les zélotes. L'ouverture et le fait de puiser chez les autres sont inscrits dans notre foi par Jésus-Christ lui-même. On suppose que certains apôtres appartenaient à tel ou tel courant - l'Évangile nous parle par exemple de Simon, surnommé "le zélé" - en grec zelotes, ce qui peut indiquer son appartenance aux zélotes ; Judas est parfois lui aussi compté dans ce groupe. Jean-Baptiste, en raison de sa vie d'ermite, est considéré par certaines sources comme un essénien, tout comme ses disciples qui ont ensuite suivi Jésus. Nous savons également que Nicodème était pharisien.
 
 * Quelles ressemblances est-ce que je vois entre les courants de l'époque et l'Église d'aujourd'hui ?
 
@@ -124,6 +124,8 @@ Parfois, dans notre foi, nous tenons quelque chose pour si évident, si souvent 
 
 Lisons pour finir :
 
-    Ce passage est tiré de la fin de l'hymne à la charité de saint Paul - pour l'instant, nous ne sommes capables ni d'aimer parfaitement, ni de connaître ou de comprendre pleinement l'autre. Cela ne signifie pas pour autant que nous ne devions pas essayer. Dans un instant, nous irons à la prière du soir - ne décidons pas d'avance de ce qui devrait s'y passer ; autant que possible, essayons de nous défaire de nos attentes et d'être simplement ouverts à ce que Dieu veut nous transmettre. Arrêtons-nous et éveillons en nous une curiosité tournée à la fois vers Celui devant qui nous allons nous tenir et vers les personnes avec qui nous allons prier. Laissons-nous surprendre.
+    Nous voyons actuellement de manière confuse, comme dans un miroir ; ce jour-là, nous verrons face à face. Actuellement, ma connaissance est partielle ; ce jour-là, je connaîtrai parfaitement, comme j'ai été connu.
 
     -- 1 Co 13,12
+
+Ce passage est tiré de la fin de l'hymne à la charité de saint Paul - pour l'instant, nous ne sommes capables ni d'aimer parfaitement, ni de connaître ou de comprendre pleinement l'autre. Cela ne signifie pas pour autant que nous ne devions pas essayer. Dans un instant, nous irons à la prière du soir - ne décidons pas d'avance de ce qui devrait s'y passer ; autant que possible, essayons de nous défaire de nos attentes et d'être simplement ouverts à ce que Dieu veut nous transmettre. Arrêtons-nous et éveillons en nous une curiosité tournée à la fois vers Celui devant qui nous allons nous tenir et vers les personnes avec qui nous allons prier. Laissons-nous surprendre.

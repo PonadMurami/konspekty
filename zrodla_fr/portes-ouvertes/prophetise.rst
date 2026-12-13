@@ -79,7 +79,7 @@ Cela ne vient pas tout seul. L'immersion est une étape difficile qui exige un e
 Sans encens
 ===========
 
-Nous avons médité aujourd'hui le passage de l'Écriture sur une vie calme et paisible. Regardons ces mots à travers le prisme de l'encyclique Evangelii nuntiandi :
+Nous avons médité aujourd'hui le passage de l'Écriture sur une vie calme et paisible. Regardons ces mots à travers le prisme de l'exhortation apostolique Evangelii nuntiandi :
 
 Lisons :
 

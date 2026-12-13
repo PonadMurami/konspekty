@@ -10,7 +10,7 @@ Lieu de création des schémas :
 Groupe cible :
     Retraite ouverte pour adultes
 Description de la retraite :
-    En tant que chrétiens, nous nous entourons chaque jour d'une multitude de réponses aux questions de foi qui nous travaillent. Nous ne voulons pas nous concentrer sur les réponses, mais chercher les questions. En tant que chrétiens, nous avons chaque jour à notre disposition une multitude de réponses aux questions de foi qui nous travaillent. On peut y compter, entre autres, des livres, des prières ou des objets qui sont importants pour notre vie spirituelle. Toutes ces choses sont des réponses à des questions qui ont été posées il y a très longtemps. Nous voulons nous arrêter sur la question qui est posée lors de chaque soirée du Seder : pourquoi cette nuit est-elle différente de toutes les autres nuits ?
+    Nous ne voulons pas nous concentrer sur les réponses, mais chercher les questions. En tant que chrétiens, nous avons chaque jour à notre disposition une multitude de réponses aux questions de foi qui nous travaillent. On peut y compter, entre autres, des livres, des prières ou des objets qui sont importants pour notre vie spirituelle. Toutes ces choses sont des réponses à des questions qui ont été posées il y a très longtemps. Nous voulons nous arrêter sur la question qui est posée lors de chaque soirée du Seder : pourquoi cette nuit est-elle différente de toutes les autres nuits ?
 
 .. only:: html
 

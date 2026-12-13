@@ -27,7 +27,7 @@ Citations à utiliser :
 
    Car le même Dieu qui déclare n'avoir point à nous dire s'il a faim, n'a pas craint de mendier un peu d'eau à la Samaritaine. Il avait soif !... Mais en disant "Donne-moi à boire", c'était l'amour de sa pauvre créature que le Créateur de l'univers réclamait. Il avait soif d'amour... Ah ! je le sens plus que jamais, Jésus est altéré.
 
-   -- sainte Mère Teresa de Calcutta
+   -- sainte Thérèse de l'Enfant-Jésus
 
    Il est très clair pour moi que chez les Missionnaires de la Charité (M.C.), tout a pour seul but d'étancher la Soif de Jésus. Ses paroles, écrites sur le mur de chaque chapelle M.C., n'appartiennent pas au passé, mais sont vivantes ici et maintenant, sont dites pour vous. Croyez-vous cela ? Si oui, vous entendrez et sentirez Sa présence... si vous ne deviez retenir de cette lettre qu'une seule chose, que ce soit ceci : "J'ai soif" est une parole bien plus profonde que si Jésus avait dit simplement : "Je vous aime". Tant que vous ne saurez pas, et d'une manière très personnelle, que Jésus vous désire, vous ne serez pas capables de connaître qui Il veut être pour vous ; ni qui Il veut que vous soyez pour Lui.
 
