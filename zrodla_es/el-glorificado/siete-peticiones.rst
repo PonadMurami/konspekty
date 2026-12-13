@@ -6,7 +6,7 @@ Encuentro 3. - "7 peticiones"
 Introducción para el animador y objetivos
 =========================================
 
-Hoy, dentro de la formación, recorremos distintos «aspectos» de la vida. Por la mañana, en la conferencia, hemos hablado de la acción de gracias y de la gratitud. Por la noche, durante la velada y la oración vespertina, tocaremos el tema del pedir perdón y de la disposición a reconocer que estamos en camino/en proceso. El encuentro grupal se centra en torno a la petición. La Santa Misa de hoy se ha convertido en un puente entre la acción de gracias y la petición.
+Hoy, dentro de la formación, recorremos distintos «aspectos» de la vida. Por la mañana, en la conferencia, hemos hablado de la acción de gracias y de la gratitud. Por la noche, durante la velada y la oración vespertina, tocaremos el tema de la súplica de perdón y de la disposición a reconocer que estamos en camino/en proceso. El encuentro grupal se centra en torno a la petición. La Santa Misa de hoy se ha convertido en un puente entre la acción de gracias y la petición.
 
 La capacidad de pedir tiene un carácter muy dinámico en nuestra vida. A veces nos resulta difícil, y a veces demasiado fácil (y eso tampoco es bueno). Este encuentro quiere captar esa dinámica y, al mismo tiempo, familiarizarnos con tres etapas del desarrollo de la «dependencia de los demás» y nombrarlas, para estar listos para acoger la «petición» (y, por tanto, la dependencia de los demás) e incluso llegar a amarla.
 
@@ -37,15 +37,15 @@ Tiempo del encuentro: **1h 30min**
 Oración e introducción
 ======================
 
-Antes de la oración de apertura del encuentro, recuerda al grupo que, antes de reunirse, cada uno haya rezado por su cuenta una oración de petición (como preparación). Aún antes de esa oración comunitaria, plantea las preguntas:
+Antes de la oración, pide al grupo que, para comenzar el encuentro, recéis juntos una oración de petición. Antes aún de rezar, plantea las preguntas:
 
-- ¿Qué necesitamos en el retiro y por qué os gustaría pedirlo a Dios?
+- ¿Qué necesitamos en el retiro? ¿Qué os gustaría pedir?
 - ¿Qué necesitamos dentro de este encuentro de grupo?
 - ¿Qué necesitan los demás participantes del retiro?
 
 .. note:: Estas dos primeras preguntas remiten al esquema de la oración vespertina del viernes.
 
-La oración de apertura del encuentro puede ser una oración de petición en la forma en que cada uno la entiende y la vive (por ejemplo, espontánea). Intentemos hacer resonar en ella lo que hemos compartido en las preguntas anteriores.
+Que la oración de apertura del encuentro sea una oración de petición típica, tal como la entendemos y la vivimos (puede ser espontánea). Intentemos incluir en ella todo aquello de lo que hemos hablado.
 
 Nadie es una isla
 =================
@@ -60,7 +60,7 @@ Es fácil pasar por un fragmento así diciendo simplemente: «sí, es así». Pe
 
 **Dinámica**
 
-Haz una reflexión sobre el lápiz, análoga a la conferencia del premio Nobel Milton Friedman (`ver video <https://youtu.be/TUZPBws9pGE>`_, hasta 1:30). Puedes preparar este elemento en una versión más interactiva dependiendo de tu grupo. El objetivo es mostrar cómo un objeto aparentemente simple implica una larga cadena de suministros y servicios que cooperan en torno al producto final.
+Haz una reflexión sobre el lápiz, análoga a la conferencia del premio Nobel Milton Friedman (`ver vídeo <https://youtu.be/TUZPBws9pGE>`_, hasta 1:30). Puedes preparar este elemento en una versión más interactiva dependiendo de tu grupo. El objetivo es mostrar cómo un objeto aparentemente simple implica una larga cadena de suministros y servicios que cooperan en torno al producto final.
 
 .. note:: Otra imagen de los vasos comunicantes es la cita de un pensador contemporáneo: «Si alguna vez alguien me pregunta qué es el “efecto mariposa”, le diré que si en enero algún chino se come un murciélago, en marzo en Polonia hay que llamar al ascensor con el codo».
 
@@ -72,9 +72,9 @@ Que todos estamos vinculados es nuestra observación, la forma de nombrar aquell
 
 Leamos:
 
-    Hay diversidad de dones, pero un mismo Espíritu; diversidad de ministerios, pero un mismo Señor; diversidad de acciones, pero un mismo Dios que obra todo en todos. A cada cual se le otorga la manifestación del Espíritu para el bien común. A uno, por el Espíritu, se le da palabra de sabiduría; a otro, palabra de conocimiento según el mismo Espíritu; a otro, fe en el mismo Espíritu; a otro, dones de curación en el único Espíritu; a otro, el poder de hacer milagros; a otro, profecía; a otro, discernimiento de espíritus; a otro, diversidad de lenguas; y a otro, interpretación de lenguas.
+    Hay diversidad de carismas, pero un mismo Espíritu; hay diversidad de ministerios, pero un mismo Señor; y hay diversidad de actuaciones, pero un mismo Dios que obra todo en todos. Pero a cada cual se le otorga la manifestación del Espíritu para el bien común. Y así uno recibe del Espíritu el hablar con sabiduría; otro, el hablar con inteligencia, según el mismo Espíritu. Hay quien, por el mismo Espíritu, recibe el don de la fe; y otro, por el mismo Espíritu, don de curar. A este se le ha concedido hacer milagros; a aquel, profetizar. A otro, distinguir los buenos y malos espíritus. A uno, la diversidad de lenguas; a otro, el don de interpretarlas.
 
-    -- 1 Co 12,4-10
+    -- 1 Cor 12,4-10
 
 - ¿Qué nos dice el hecho de que nadie haya recibido todos los dones?
 
@@ -106,27 +106,27 @@ A cada una de estas personas le corresponde una de las descripciones. Intentemos
 - ¿Qué paso te parece más fácil: de la etapa I a la II o de la II a la III? ¿Por qué?
 - ¿Qué forma de interdependencia con otras personas te gusta ya ahora?
 
-Comenzamos siendo totalmente dependientes de los demás (niños), para llegar a ser independientes (rebeldía juvenil) y, después, renunciar conscientemente a esa independencia (madurez). Este viaje dura toda la vida y tiene un rasgo común: la humildad. Hace falta humildad para dejar de esperar que los demás nos sirvan y asumir nosotros mismos las tareas. Hace falta humildad para, después de conquistar la independencia, reconocer que la madurez no es lo mismo que la autosuficiencia. Y, sin embargo, no es una humildad impuesta desde fuera. Es una disposición interior al cambio que, en el fondo, nosotros mismos queremos.
+Comenzamos siendo totalmente dependientes de los demás (niños), luego nos hacemos independientes (rebeldía juvenil) para, después, desde nuestra independencia —esta vez conscientemente—, renunciar en parte a ella (madurez). Este viaje dura toda la vida y tiene un rasgo común: la humildad. Hace falta humildad para dejar de esperar que los demás nos sirvan y asumir nosotros mismos las tareas. Hace falta humildad para, después de conquistar la independencia, reconocer que la madurez no es lo mismo que la autosuficiencia. Y, sin embargo, no es una humildad impuesta desde fuera. Es una disposición interior al cambio que, en el fondo, nosotros mismos queremos.
 
 .. note:: Después de rebelarnos contra los padres y contra el sistema, nosotros mismos nos presentamos ante las personas y ante Dios para convertirnos en padres y en parte del sistema.
 
 - ¿Qué relación tienes con la palabra «humildad»? ¿A qué la asocias?
 - ¿En qué espacios de la vida te resulta fácil pensar desde la perspectiva del «nosotros» y dónde eso supone una lucha?
 
-La fe ocupa un lugar especial en este camino de humildad. Al principio, la fe está determinada por el «TÚ» de nuestros padres. Luego llega un momento en el que establecemos **nuestra relación personal** con Jesús. Entonces, a veces, construimos (durante un tiempo) en oposición a lo que conocíamos antes: el «catolicismo dominical», el «rezar avemarías», etc. Pero también en la cuestión de la fe llegamos a un lugar en el que, después de experimentar todo el bien que nace de descubrir la propia identidad y la independencia espiritual y religiosa, empezamos a ver el valor del «nosotros»: la comunidad de la Iglesia.
+La fe ocupa un lugar especial en este camino de humildad. Al principio, la fe está determinada por el «TÚ» de nuestros padres. Luego llega un momento en el que establecemos **nuestra relación personal** con Jesús. Entonces, a veces, nos construimos (durante un tiempo) en oposición a lo que conocíamos antes: el «catolicismo dominical», el «rezar avemarías», etc. Pero también en la cuestión de la fe llegamos a un lugar en el que, después de experimentar todo el bien que nace de descubrir la propia identidad y la independencia espiritual y religiosa, empezamos a ver el valor del «nosotros»: la comunidad de la Iglesia.
 
-.. note:: Este es un lugar excelente para el testimonio del animador. Un testimonio orado y pensado desde la responsabilidad por la Iglesia. Es una ocasión para contar cómo puede arraigarse en la comunidad de la Iglesia (y eso es necesario) el asombro por la relación personal con Jesús. El P. Franciszek Blachnicki lo escribía así: «En la base de estas reflexiones está el deseo de que los movimientos en la Iglesia no se conviertan en germen de una nueva Iglesia, sino que permanezcan siempre como manifestación de la Iglesia en movimiento, de la Iglesia viva, es decir, de la Iglesia en renovación, de la Iglesia renovada».
+.. note:: Este es un lugar excelente para el testimonio del animador. Un testimonio orado y pensado desde la responsabilidad por la Iglesia. Es una ocasión para contar cómo puede arraigarse en la comunidad de la Iglesia el (necesario) asombro ante la relación personal con Jesús. El P. Franciszek Blachnicki lo escribía así: «En la base de estas reflexiones está el deseo de que los movimientos en la Iglesia no se conviertan en germen de una nueva Iglesia, sino que permanezcan siempre como manifestación de la Iglesia en movimiento, de la Iglesia viva, es decir, de la Iglesia en renovación, de la Iglesia renovada».
 
 Oración "Padre NUESTRO"
 =======================
 
 Leamos:
 
-    Cuando oréis, no charléis mucho como los paganos. Ellos se imaginan que por su mucha palabrería serán escuchados. No seáis como ellos, porque vuestro Padre sabe lo que necesitáis antes de que se lo pidáis. Vosotros, pues, orad así: Padre **nuestro**, que estás en el cielo, santificado sea tu nombre; venga tu Reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; y perdónanos nuestras ofensas, como también nosotros perdonamos a los que nos han ofendido; y no nos dejes caer en la tentación, mas líbranos del Maligno.
+    Cuando recéis, no uséis muchas palabras, como los paganos, que se imaginan que por hablar mucho les harán caso. No seáis como ellos, pues vuestro Padre sabe lo que os hace falta antes de que lo pidáis. Vosotros orad así: Padre **nuestro** que estás en los cielos, santificado sea tu nombre, venga tu reino, hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día, perdónanos nuestras ofensas, como también nosotros perdonamos a los que nos han ofendido, no nos dejes caer en la tentación, sino líbranos del mal.
 
     -- Mt 6,7-13
 
-Probablemente este sea el fragmento de la Sagrada Escritura que más veces repiten las personas. Pero ¿eso significa que sea también el más conocido? Por ahora concentrémonos en... las dos primeras palabras de esta oración.
+Probablemente este sea el fragmento de la Sagrada Escritura que más veces repiten las personas. Pero ¿eso significa que sea también el más conocido? Por ahora concentrémonos en las dos primeras palabras de esta oración.
 
 **"Padre** nuestro"
 
@@ -147,15 +147,15 @@ Veamos dónde recomienda Jesús pronunciar estas palabras.
 
 Leamos:
 
-    Tú, cuando quieras orar, entra en tu aposento, cierra la puerta y reza a tu Padre, que está en lo secreto. Y tu Padre, que ve en lo secreto, te recompensará.
+    Tú, en cambio, cuando ores, entra en tu cuarto, cierra la puerta y ora a tu Padre, que está en lo escondido, y tu Padre, que ve en lo escondido, te recompensará.
 
     -- Mt 6,6
 
-Por un lado tenemos el «aposento privado» y el «Papá» (individualismo), y por otro, al mismo tiempo, tenemos «Padre NUESTRO» y una versión común de la oración establecida por Jesús (¡comunidad!).
+Por un lado tenemos el «cuarto privado» y el «Papá» (individualismo), y por otro, al mismo tiempo, tenemos «Padre NUESTRO» y una versión común de la oración establecida por Jesús (¡comunidad!).
 
-- ¿Cómo interpretas esa unión de hechos hecha por Jesús?
+- ¿Cómo interpretas que Jesús una ambas cosas?
 - Aparte del encuentro con Dios, ¿qué función tiene la oración?
-- ¿Cómo es tu oración con las llamadas «oraciones formuladas»? ¿Qué te resulta en ella difícil y qué fácil? ¿Qué tiene que ver esto con la comunidad?
+- ¿Cómo es tu oración con las llamadas «oraciones de fórmula»? ¿Qué te resulta en ella difícil y qué fácil? ¿Qué tiene que ver esto con la comunidad?
 
 7 peticiones
 ============
@@ -164,13 +164,13 @@ Sabemos que hay diversos modos de oración (técnica) y diversas formas de oraci
 
     Las cuatro formas de relación del hombre con Dios no constituyen cuatro clases de oración cualitativamente distintas. Son solo la expresión de las situaciones personales en las que se encuentra la persona que ora. En cambio, la relación fundamental de oración del hombre con Dios, independiente del estado de ánimo del creyente, permanece invariable. Dios siempre será Creador y Padre, y el hombre siempre será su criatura y su hijo. Son precisamente estas situaciones las que de algún modo determinan el carácter de la oración. Se las reduce a cuatro: alabanza con adoración, petición, expiación y acción de gracias. (...)
 
-    No deben confundirse estas formas con los grados de la oración, que señalan un nivel cada vez más profundo de intimidad con Dios. Y en cada grado de oración pueden darse todas las cuatro formas mencionadas.
+    No deben confundirse estas formas con los grados de la oración, que señalan un nivel cada vez más profundo de intimidad con Dios. Y en cada grado de oración pueden darse las cuatro formas mencionadas.
 
     -- P. Jerzy Gogola OCD
 
-- ¿En cuál de las formas de oración te sientes ahora más naturalmente? ¿Cuál te supone un desafío?
+- ¿En qué forma de oración te sientes ahora más a gusto? ¿Cuál te supone un desafío?
 
-Intentemos ahora ampliar la mirada sobre la Oración del Señor y verla entera, a vista de pájaro. Conocemos este texto demasiado bien y hace falta romper algo para agudizar la mirada y ver algo nuevo.
+Intentemos ahora ampliar la mirada sobre la Oración del Señor y verla entera, a vista de pájaro. Conocemos este texto demasiado bien y hace falta romper un poco la costumbre para agudizar la mirada lo suficiente como para ver algo nuevo.
 
 - ¿Qué forma de oración es, entonces, el Padre nuestro?
 - ¿De cuántas peticiones se compone?
@@ -178,13 +178,13 @@ Intentemos ahora ampliar la mirada sobre la Oración del Señor y verla entera, 
 
 (El animador pone en el centro la oración «Padre nuestro» del anexo). La oración Padre nuestro es una oración de 7 peticiones. Intentemos profundizar en nuestra comprensión de la Oración del Señor separando cada petición y mirándola como independiente.
 
-.. note:: Es muy común que, como creyentes, digamos en la iglesia muchas palabras casi automáticamente, como forma de ritual (lo cual, en sí mismo, no tiene por qué ser malo). El testimonio de una maduración cuyo cambio visible haya sido una mayor conciencia de las palabras rituales que se pronuncian será un fortalecimiento para el grupo, especialmente cuando vean que no solo ellos tienen este problema.
+.. note:: Para que el animador lo considere: es muy común que, como creyentes, digamos en la iglesia muchas palabras casi automáticamente, como forma de ritual (lo cual, en sí mismo, no tiene por qué ser malo). El testimonio de una maduración cuyo cambio visible haya sido una mayor conciencia de las palabras rituales que se pronuncian será un fortalecimiento para el grupo, especialmente cuando vean que no solo ellos tienen este problema.
 
 - ¿Qué puede significar cada una de las peticiones? ¿Qué pedimos cuando rezamos?
 
-(El animador recorre con el grupo cada una de las peticiones. No es objetivo de este encuentro llegar a una «clave de respuestas correctas» y, desde luego, este esquema no pretende ser tal clave. La información recogida -- véanse las notas auxiliares del anexo -- que sirva como inspiración y posible orientación. Recordad controlar el tiempo. Lo más importante es que, junto con el grupo, nos atrevamos a una lectura crítica del texto, es decir, a leer lo que leemos con reflexión. La oración Padre nuestro será el punto culminante de la oración vespertina. Ahora intentamos implicar el intelecto en el análisis de estos contenidos para que por la noche podamos concentrarnos ya no tanto en los hechos como en las intenciones)
+(El animador recorre con el grupo cada una de las peticiones. No es objetivo de este encuentro llegar a una «clave de respuestas correctas» y, desde luego, este esquema no pretende ser tal clave. La información recogida -- véanse las notas auxiliares del anexo -- que sirva como inspiración y posible orientación. Recordad controlar el tiempo. Lo más importante es que, junto con el grupo, nos atrevamos a una lectura crítica del texto, es decir, a leerlo reflexionando sobre lo que leemos. La oración Padre nuestro será el punto culminante de la oración vespertina. Ahora intentamos implicar el intelecto en el análisis de estos contenidos para que por la noche podamos concentrarnos ya no tanto en los hechos como en las intenciones)
 
-Volvamos, sin embargo, a nuestro esquema. En la parte derecha tenemos una columna libre. Pongamos en relación el grupo I y el grupo II de peticiones con los tres determinantes de nuestro primer ejercicio. (El animador, durante la conversación, va completando en vivo los elementos que faltan). ¿Con qué determinante relacionaríamos las peticiones 4-7? ¡Claro que con el «NOSOTROS»! ¿Con qué determinante relacionaríamos las peticiones 1-3? ¡Claro que con el «TÚ»! ¿Hay entonces en algún sitio el determinante «YO»? De eso también hemos hablado hoy... en el encuadre de esta oración: entrar en TU aposento para orar.
+Volvamos, sin embargo, a nuestro esquema. En la parte derecha tenemos una columna libre. Pongamos en relación el grupo I y el grupo II de peticiones con los tres determinantes de nuestro primer ejercicio. (El animador, durante la conversación, va completando en vivo los elementos que faltan). ¿Con qué determinante relacionaríamos las peticiones 4-7? ¡Claro que con el «NOSOTROS»! ¿Con qué determinante relacionaríamos las peticiones 1-3? ¡Claro que con el «TÚ»! ¿Hay entonces en algún sitio el determinante «YO»? De eso también hemos hablado hoy... en el marco de esta oración: al entrar en TU cuarto para orar.
 
 .. list-table::
    :widths: 20 12 53 15
@@ -192,19 +192,19 @@ Volvamos, sin embargo, a nuestro esquema. En la parte derecha tenemos una column
 
    * - Contexto
      -
-     - Tú, cuando quieras orar, entra en tu aposento, cierra la puerta y reza...
+     - Tú, en cambio, cuando ores, entra en tu cuarto, cierra la puerta y ora...
      - YO
    * - Invocación
      -
-     - Padre nuestro, que estás en el cielo,
+     - Padre nuestro que estás en los cielos,
      -
    * - GRUPO I (carácter teológico)
      - I petición
-     - santificado sea tu nombre;
+     - santificado sea tu nombre,
      - TÚ
    * -
      - II petición
-     - venga tu Reino;
+     - venga tu reino,
      -
    * -
      - III petición
@@ -212,19 +212,19 @@ Volvamos, sin embargo, a nuestro esquema. En la parte derecha tenemos una column
      -
    * - GRUPO II (carácter eclesial)
      - IV petición
-     - Danos hoy nuestro pan de cada día
+     - Danos hoy nuestro pan de cada día,
      - NOSOTROS
    * -
      - V petición
-     - Y perdónanos nuestras ofensas, como también nosotros perdonamos a los que nos han ofendido;
+     - perdónanos nuestras ofensas, como también nosotros perdonamos a los que nos han ofendido,
      -
    * -
      - VI petición
-     - Y no nos dejes caer en la tentación,
+     - no nos dejes caer en la tentación,
      -
    * -
      - VII petición
-     - mas líbranos del Maligno.
+     - sino líbranos del mal.
      -
 
 La oración Padre nuestro integra todas las etapas de nuestra maduración como personas. En ella somos niños, en ella somos buscadores de identidad y en ella somos miembros de la comunidad de los santos.
@@ -234,18 +234,18 @@ Oración de petición
 
 Es legítimo preguntarse por qué la oración más importante es una oración de petición. ¿No son las peticiones de algún modo demasiado interesadas como para poder ser perfectas? A algunos de nosotros no nos gusta nada pedir a otros.
 
-- ¿Qué suele pedir a Dios la Iglesia? (por ejemplo, intenciones de misa, peregrinaciones, etc.)
+- ¿Qué pedimos a Dios con más frecuencia como Iglesia? (por ejemplo, intenciones de misa, peregrinaciones, etc.)
 - ¿Qué cosas le pido yo a Dios?
 
-Con las peticiones dirigidas a Dios se relaciona una cierta paradoja que, a primera vista, puede parecer incluso muy seria. Si Dios es todopoderoso, omnisciente y misericordioso, eso significa que sabe mejor que nadie qué necesito, quiere dármelo y no tiene medios limitados para hacerlo. Entonces, ¿qué cambia mi petición? ¿Para qué tengo que pedir?
+Las peticiones dirigidas a Dios encierran una paradoja que, a primera vista, puede parecer incluso muy seria. Si Dios es todopoderoso, omnisciente y misericordioso, eso significa que sabe mejor que nadie qué necesito, quiere dármelo y no tiene medios limitados para hacerlo. Entonces, ¿qué cambia mi petición? ¿Para qué tengo que pedir?
 
 Leamos:
 
-    Pues sé que el bien no habita en mí, es decir, en mi carne; porque el querer está a mi alcance, pero no el realizarlo.
+    Pues sé que lo bueno no habita en mí, es decir, en mi carne; en efecto, querer está a mi alcance, pero hacer lo bueno, no.
 
     -- Rm 7,18
 
-- ¿A quién cambia de parecer la oración de petición: a Dios o a mí?
+- ¿De quién cambia el «parecer» la oración de petición: el de Dios o el mío?
 - ¿Cómo experimento este beneficio de la petición, que nos vuelve a nosotros mismos más sensibles a lo bueno?
 
 Desde luego, el cristianismo no entiende a los fieles como recordatorios para un Creador distraído que necesitaría impulsos para ocuparse de todos los asuntos como es debido.
@@ -262,7 +262,7 @@ Las peticiones son mucho más que transmitir información sobre una necesidad. A
 Aprender a amar las peticiones
 ==============================
 
-Por tanto, las peticiones no tienen por qué ser una «última forma poco querida de arreglárselas con una situación». Al pedir mostramos a alguien nuestros deseos, ¡y eso crea comunidad! Este cambio de perspectiva es importante. Imaginemos un mundo en el que nadie le prepara té a nadie, nadie le sirve agua a nadie y nadie le pide un abrazo a nadie. Las peticiones no tienen por qué ser exigentes; pueden ser un lenguaje de amor. ¡Al fin y al cabo, una propuesta de matrimonio también es una petición!
+Por tanto, las peticiones no tienen por qué ser un «último recurso, poco querido, para salir de una situación». Al pedir, descubrimos ante alguien nuestros deseos, ¡y eso crea comunidad! Este cambio de perspectiva es importante. Imaginemos un mundo en el que nadie le prepara té a nadie, nadie le sirve agua a nadie y nadie le pide un abrazo a nadie. Las peticiones no tienen por qué ser exigencias; pueden ser un lenguaje de amor. ¡Al fin y al cabo, una propuesta de matrimonio también es una petición!
 
 - ¿Qué peticiones te gustan? ¿Cuáles te resultan agradables?
 - ¿Cómo reaccionas cuando alguien viene a ti con una petición?
@@ -277,11 +277,11 @@ Dios que pide
 
 Leamos:
 
-    Entonces dije: «¡Ay de mí, estoy perdido! Porque soy un hombre de labios impuros y habito en medio de un pueblo de labios impuros, y mis ojos han visto al Rey, al Señor de los ejércitos». Entonces voló hacia mí uno de los serafines, trayendo en la mano una brasa que había tomado del altar con unas tenazas. Tocó con ella mi boca y dijo: «Mira: esto ha tocado tus labios, ha desaparecido tu culpa, está perdonado tu pecado». Y oí la voz del Señor que decía: «¿A quién enviaré? ¿Quién irá por nosotros?». Respondí: «Aquí estoy, envíame». Y me dijo: «Ve y di a este pueblo: Escuchad bien, pero sin entender; mirad bien, pero sin comprender».
+    Yo dije: «¡Ay de mí, estoy perdido! Yo, hombre de labios impuros, que habito en medio de un pueblo de labios impuros, he visto con mis ojos al Rey, Señor del universo». Uno de los serafines voló hacia mí con un ascua en la mano, que había tomado del altar con unas tenazas; la aplicó a mi boca y me dijo: «Al tocar esto tus labios, ha desaparecido tu culpa, está perdonado tu pecado». Entonces escuché la voz del Señor, que decía: «¿A quién enviaré? ¿Y quién irá por nosotros?». Contesté: «Aquí estoy, mándame». Él me dijo: «Ve y di a este pueblo: “Escuchad bien, pero no entendáis; mirad bien, pero no comprendáis”».
 
     -- Is 6,5-9
 
-No solo nosotros pedimos a Dios cosas. La petición es una herramienta para construir relación, mostrar confianza y compartir los propios deseos. Incluso si clamamos de manera dramática: «¡Ay de mí, estoy perdido!», Dios todopoderoso —el que todo lo puede— quiere también pedirnos algo. En la relación de fe no solo Dios escucha nuestras peticiones: Él desea ser escuchado. Pide algo, aquí y ahora… Intentemos escucharle juntos en este encuentro.
+No solo nosotros pedimos a Dios cosas. La petición es una herramienta para construir relación, mostrar confianza y compartir los propios deseos. Incluso si clamamos de manera dramática: «¡Ay de mí, estoy perdido!», Dios todopoderoso —el que todo lo puede— quiere pedirnos ayuda. En la relación de fe no solo Dios escucha nuestras peticiones: también Él desea ser escuchado. Él pide algo, aquí, hoy… Intentemos escucharle juntos hoy.
 
 Que la aplicación de este encuentro sea planificar (o realizar) tres peticiones que tengan como único fin que alguien se nos vuelva más cercano.
 
@@ -325,7 +325,7 @@ Determinante «YO»
     **La independencia es el determinante «YO».** Esto significa que intentamos hacer algo, actuar, gestionar: respondo, **cuento conmigo mismo, tomo decisiones.** El joven empieza a compararse conscientemente con otras personas, a verse a sí mismo en relación con los demás. Crece la experiencia de vida, el conocimiento sobre la vida, especialmente sobre las personas y sus asuntos. **La imagen del mundo y de la vida humana sigue siendo todavía muy fragmentaria** y a menudo ingenua. No está sistematizada, está más aprendida que pensada. Seguimos aún instalados en los conocimientos escolares.
 
 Determinante «NOSOTROS»
-    Sin embargo, el joven se hace adulto. Valora cada vez más la **interdependencia con otras personas**. La interdependencia significa que: NOSOTROS podemos cooperar, nosotros podemos cocrear, nosotros -- es decir, juntos -- podemos **hacer algo maravilloso que no se logrará en solitario**. Empezamos a necesitar a los demás. Cuando el joven se hace adulto, empieza a buscar su lugar en la vida. Del contacto real entre los proyectos y la vida surgen muchas cuestiones como contenido de la vida humana. Se forma la resistencia y la perseverancia para superar dificultades psíquicas y físicas. Es el tiempo de realizar los proyectos de vida. Empezamos a preguntarnos por nuestra vida. Intentamos hacer balance, pensar qué hemos conseguido y qué no hemos conseguido. Nos hacemos preguntas sobre el sentido de nuestra vida, sobre el final de nuestra existencia aquí en la tierra.
+    Sin embargo, el joven se hace adulto. Valora cada vez más la **interdependencia con otras personas**. La interdependencia significa que: NOSOTROS podemos cooperar, nosotros podemos cocrear, nosotros -- es decir, juntos -- podemos **hacer algo maravilloso que no se puede lograr en solitario**. Empezamos a necesitar a los demás. Cuando el joven se hace adulto, empieza a buscar su lugar en la vida. Del choque real entre los proyectos y la vida surgen muchas cuestiones que constituyen el contenido de la vida humana. Se forma la resistencia y la perseverancia para superar dificultades psíquicas y físicas. Es el tiempo de realizar los proyectos de vida. Empezamos a preguntarnos por nuestra vida. Intentamos hacer balance, pensar qué hemos conseguido y qué no. Nos hacemos preguntas sobre el sentido de nuestra vida, sobre el final de nuestra existencia aquí en la tierra.
 
 Oración "Padre nuestro"
 -----------------------
@@ -335,15 +335,15 @@ Oración "Padre nuestro"
 
    * - Invocación
      -
-     - Padre nuestro, que estás en el cielo,
+     - Padre nuestro que estás en los cielos,
      -
    * - GRUPO I (carácter teológico)
      - I petición
-     - santificado sea tu nombre;
+     - santificado sea tu nombre,
      -
    * -
      - II petición
-     - venga tu Reino;
+     - venga tu reino,
      -
    * -
      - III petición
@@ -351,19 +351,19 @@ Oración "Padre nuestro"
      -
    * - GRUPO II (carácter eclesial)
      - IV petición
-     - Danos hoy nuestro pan de cada día
+     - Danos hoy nuestro pan de cada día,
      -
    * -
      - V petición
-     - Y perdónanos nuestras ofensas, como también nosotros perdonamos a los que nos han ofendido;
+     - perdónanos nuestras ofensas, como también nosotros perdonamos a los que nos han ofendido,
      -
    * -
      - VI petición
-     - Y no nos dejes caer en la tentación,
+     - no nos dejes caer en la tentación,
      -
    * -
      - VII petición
-     - mas líbranos del Maligno.
+     - sino líbranos del mal.
      -
 
 Notas auxiliares para las 7 peticiones
@@ -373,19 +373,19 @@ Notas auxiliares para las 7 peticiones
 
 **2804** La primera serie de peticiones nos conduce hacia el Padre, para vivir para Él: tu Nombre, tu Reino, tu Voluntad. (...) «Santificado sea... Venga... Hágase...»: estas tres súplicas ya han sido escuchadas en el Sacrificio de Cristo Salvador y ahora se dirigen, en la esperanza, a su cumplimiento definitivo, porque Dios todavía no es todo en todos.
 
-**1. "santificado sea tu nombre"**
+**1. "santificado sea tu Nombre"**
 
 Que el mundo reconozca el Nombre de Dios, su voluntad y sus mandamientos; que todos reconozcan que Él es Padre, fuente de todo bien.
 
-**2814** Cuando decimos: «Santificado sea tu nombre», pedimos que sea santificado en nosotros, que estamos en Él, pero también en los otros, sobre quienes todavía espera la gracia de Dios, para cumplir el mandamiento que nos obliga a *orar por todos*, incluso por nuestros enemigos. Por eso no decimos exactamente: Santificado sea tu Nombre «en nosotros», porque pedimos que sea santificado en todos los hombres.
+**2814** Cuando decimos: «Santificado sea tu nombre», pedimos que sea santificado en nosotros, que estamos en Él, pero también en los otros, a quienes la gracia de Dios espera todavía, para cumplir el mandamiento que nos obliga a *orar por todos*, incluso por nuestros enemigos. Por eso no decimos exactamente: Santificado sea tu Nombre «en nosotros», porque pedimos que sea santificado en todos los hombres.
 
-**2. "venga tu Reino"**
+**2. "venga a nosotros tu reino"**
 
 Invocamos el Reino de Dios en la segunda venida de Cristo, pero también pedimos para la Iglesia que crezca continuamente en la unidad con Dios y con las personas, gracias a su amor, haciendo presente el Reino en la tierra.
 
 **2818** En la Oración del Señor se trata ante todo de la venida definitiva del Reino de Dios en el momento del retorno de Cristo. Sin embargo, este deseo no aparta a la Iglesia de su misión en este mundo, sino que más bien la compromete en ella. Desde Pentecostés, la venida del Reino es obra del Espíritu del Señor, «que continúa su obra en el mundo y lleva a plenitud toda santificación».
 
-**3. "hágase tu voluntad así en la tierra como en el cielo"**
+**3. "hágase tu voluntad en la tierra como en el cielo"**
 
 Realización del plan salvífico de Dios en la tierra; sujeto ejecutor: Dios. Actuar humano conforme con la voluntad y la enseñanza de Dios, que acerca el Reino; sujeto ejecutor: el hombre.
 
@@ -397,19 +397,19 @@ Realización del plan salvífico de Dios en la tierra; sujeto ejecutor: Dios. Ac
 
 **2837** El Padre celestial nos exhorta, como hijos del cielo, a pedir el Pan del cielo.
 
-**5. "y perdónanos nuestras ofensas, como también nosotros perdonamos a los que nos ofenden"**
+**5. "perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden"**
 
 En esta petición acudimos a Dios como el hijo pródigo, confesamos nuestra condición pecadora y mostramos disposición a perdonar, a abrir el corazón endurecido a su misericordia.
 
 **2862** La quinta petición es súplica de la misericordia de Dios sobre nuestros pecados. No puede penetrar en nuestros corazones si no hemos sabido perdonar a nuestros enemigos, a ejemplo de Cristo y con su ayuda.
 
-**6. "y no nos dejes caer en la tentación"**
+**6. "no nos dejes caer en la tentación"**
 
 La petición es expresión de confianza en el poder liberador del Padre. «Haz que no cedamos a la tentación»: pedimos ser guardados en el tiempo de la tentación, no ser librados de la tentación en general.
 
-**2848** «No caer en la tentación» presupone *una decisión del corazón*: «Fiel es Dios y no permitirá que seáis tentados por encima de vuestras fuerzas; antes bien, con la tentación os dará también el modo de poder soportarla» (1 Co 10,13).
+**2848** «No caer en la tentación» presupone *una decisión del corazón*: «Dios es fiel y no permitirá que seáis tentados por encima de vuestras fuerzas, sino que con la tentación hará que encontréis también el modo de poder soportarla» (1 Cor 10,13).
 
-**7. "mas líbranos del Maligno"**
+**7. "y líbranos del mal"**
 
 **2851** El mal del que habla esta petición no es una abstracción, sino una persona: Satanás, el Maligno, el ángel que se opuso a Dios.
 

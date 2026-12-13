@@ -52,10 +52,10 @@ Preguntas de ejemplo (A ELEGIR)
 -------------------------------
 
 - ¿Qué palabras de este texto son las más importantes para vosotros? [cada uno las rodea con un círculo] ¿Por qué? [cada uno traza una flecha desde su círculo y escribe en el margen del texto la justificación]
-- ¿Qué te cuestiona en este fragmento? ¿Qué no termina de estar claro? Señálalo de la manera apropiada (¿con un color asignado? ¿con un símbolo adecuado?) y añade por qué.
+- ¿Qué te hace pensar en este fragmento? ¿Qué no termina de estar claro? Señálalo de la manera apropiada (¿con un color asignado? ¿con un símbolo adecuado?) y añade por qué.
 - ¿Qué constituye para ti un descubrimiento especial? Señálalo de la manera apropiada (¿con un color asignado? ¿con un símbolo adecuado?) y añade qué has descubierto.
 - ¿Qué lees como llamada a la acción dirigida directamente a ti? Señálalo de la manera apropiada (¿con un color asignado? ¿con un símbolo adecuado?) y añade a qué sientes que se te llama.
-- ¿Qué hay en este fragmento que tratas de un modo especial como oración pronunciada por ti a Dios?
+- ¿Qué parte de este fragmento haces especialmente tuya como oración que diriges a Dios?
 - El tema del retiro son cuatro actitudes de oración (¡y no solo de oración!): acción de gracias, petición, pedir perdón y alabanza. ¿Cuáles de esas cuatro actitudes ves en este fragmento?
 - ¿En qué momentos de tu vida te identificas con la persona que habla/aparece en el texto? ¿Estás viviendo algo parecido ahora o lo has vivido en el pasado?
 - ¿Cuál era el sentido de las palabras de la Sagrada Escritura para las personas de entonces? ¿Qué significan hoy? ¿A qué acción llaman actualmente?
@@ -68,9 +68,9 @@ Anotar las reflexiones en los carteles
 - Proponemos que sea el animador quien empiece a escribir, que muestre en qué consiste la tarea y le «dé el tono».
 - No recomendamos designar a un «escriba»; es mejor que cada uno anote sus propias reflexiones.
 - Pedimos que no se escriban las observaciones entre líneas, porque eso reducirá la legibilidad del texto, especialmente porque los carteles estarán colgados en las paredes. Es mejor añadir los comentarios en los márgenes.
-- Incluso un fragmento que a primera vista se refiera a una sola de las actitudes de oración mencionadas antes puede aplicarse a la vida y marcarse en el contexto de otra. Por ejemplo, el versículo *«Padre santo, cuídalos en tu nombre, el que me has dado, para que sean uno como nosotros»* (Jn 17,11) puede convertirse en una petición a Dios de protección, en acción de gracias porque nos ofrece su Nombre y nos une en Él, en pedir perdón por la falta de unidad en la familia/comunidad y en alabanza por lo que Dios nos da. Cada uno puede aplicarlo a sí mismo de un modo distinto; lo importante es que sea algo personal y no una «respuesta de plantilla».
+- Incluso un fragmento que a primera vista se refiera a una sola de las actitudes de oración mencionadas antes puede aplicarse a la vida y marcarse en el contexto de otra. Por ejemplo, el versículo *«Padre santo, guárdalos en tu nombre, que me has dado, para que sean uno, como nosotros»* (Jn 17,11) puede convertirse en una petición a Dios de protección, en acción de gracias porque nos ofrece su Nombre y nos une en Él, en pedir perdón por la falta de unidad en la familia/comunidad y en alabanza por lo que Dios nos da. Cada uno puede aplicarlo a sí mismo de un modo distinto; lo importante es que sea algo personal y no una «respuesta de plantilla».
 - Si varias personas quieren añadir sus comentarios al mismo versículo, lo mejor es «compartir» el espacio, trazar varias flechas o marcar las notas con un símbolo apropiado en el margen. Cada uno de nosotros tiene derecho a su propio descubrimiento y a su propia mirada sobre la Palabra de Dios dirigida a nosotros, y cada uno debería tener la oportunidad de compartirlo.
-- **símbolos, pictogramas, dibujos sencillos: ayudan a la creatividad; conviene dar ejemplos**
+- **símbolos, pictogramas, el método de Västerås: ayudan a la creatividad; conviene dar ejemplos**
 - **códigos de color (petición, pedir perdón, acción de gracias, alabanza)**
 
 Resumen y aplicación
