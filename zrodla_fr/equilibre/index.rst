@@ -1,20 +1,20 @@
 Équilibre
 #########
 
-Temps de création des scénarios :
+Date de création des schémas :
     Automne 2018
 Lieu de la première retraite :
     Kokotek, diocèse de Gliwice
-Lieu de création des scénarios :
+Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Retraites ouvertes aux personnes de 13 à 32 ans
+    Retraite ouverte aux personnes de 13 à 32 ans
 Description de la retraite :
-    AUCUNE.
+    La retraite aide à voir combien facilement nous nous perdons dans des choses secondaires, et elle apprend à mettre en premier la recherche du Royaume : par la liberté, le discernement et la vérité dans nos choix, jusqu'à la métanoïa et à la disponibilité pour le Seigneur, au rythme de l'Avent et du chemin quotidien.
 
 .. only:: html
 
-    .. rubric:: Liste des scénarios de réunions de groupe
+    .. rubric:: Liste des schémas de réunions en groupes
 
 .. toctree::
    ne-vous-tourmentez-pas.rst
