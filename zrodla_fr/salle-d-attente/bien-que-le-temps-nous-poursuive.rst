@@ -1,4 +1,4 @@
-Rencontre 1 - Bien que le temps nous poursuive
+Rencontre 1. - Bien que le temps nous poursuive
 ***********************************************
 
 .. tags:: contenu|temps|Temps, contenu|decisions|Décisions, contenu|eglise|Église, methode|travail-sur-definition|Travail sur définition, methode|discussion|Discussion, type|formation|De formation
@@ -6,40 +6,40 @@ Rencontre 1 - Bien que le temps nous poursuive
 Objectifs
 =========
 
-Montrer la valeur du temps, souligner son rôle, comprendre son influence et son action. En commençant par son rôle dans la vie "quotidienne", en passant par la signification du temps dans l'Église. Les participants doivent être conscients que le temps nous permet de nous développer grâce à la prise de décisions et aux changements dans la vie.
+Montrer la valeur du temps, souligner son rôle, comprendre son influence et son action : en partant de son rôle dans la vie « quotidienne », pour arriver à la signification du temps dans l'Église. Les participants doivent prendre conscience que le temps nous permet de grandir, grâce aux décisions que nous prenons et aux changements dans notre vie.
 
 Indications pour l'animateur
 =============================
 
-Ce schéma est assez court et en même temps substantiel. Il est important que ce ne soit pas seulement une discussion sur différentes définitions du temps - nous voulons connaître son influence et son action réelles. Préoccupations : traiter le schéma non comme un tout, mais comme un ensemble de points qu'il faut accomplir un par un. En raison du temps limité, essaie de maintenir une fluidité dynamique de cette rencontre. Ci-dessous se trouve une suggestion/proposition pour sa réalisation. Si quelque chose ne te convient pas, tu te perds, etc., regarde l'objectif de la rencontre. Il peut arriver que les réponses des participants ne correspondent pas aux "attendues", on peut les orienter légèrement, mais ne pas forcer notre fil de pensée.
+Ce schéma est assez court, mais dense. Il est important que la rencontre ne se réduise pas à un bavardage sur différentes définitions du temps : nous voulons découvrir son influence et son action réelles. Écueil à éviter : traiter le schéma non comme un tout, mais comme une suite de points à expédier l'un après l'autre. Comme le temps est limité, essaie de garder à cette rencontre un rythme vivant et fluide. Tu trouveras ci-dessous une proposition de déroulement. Si quelque chose ne te convient pas, si tu te perds, etc., reviens à l'objectif de la rencontre. Il peut arriver que les réponses des participants ne correspondent pas aux réponses « attendues » : on peut les orienter légèrement, mais sans leur imposer notre façon de penser.
 
-Dans les schémas certains chapitres ont marqué entre parenthèses le temps indicatif de durée de ce point de la rencontre. Ce n'est que et exclusivement une suggestion de l'auteur du schéma - l'animateur étant à la rencontre et voyant son développement ajustera mieux les accents temporels.
+Dans les schémas, certaines parties indiquent entre parenthèses la durée approximative de ce moment de la rencontre. Ce n'est qu'une suggestion de l'auteur du schéma : l'animateur, présent à la rencontre et voyant comment elle se déroule, saura mieux répartir le temps.
 
 Prière
 ======
 
 .. note:: ~5 minutes
 
-Spontanée à l'Esprit Saint pour une bonne expérience du temps de retraite. Demande de forces pour que nous sachions utiliser ce temps dès le début à 100 %, sans nous relâcher, sans attendre des moments d'extase. Nous voulons lutter pour chaque seconde. Demande d'ouverture et de formation de communauté dans le groupe.
+Prière spontanée à l'Esprit Saint pour bien vivre le temps de la retraite. Demander la force de savoir utiliser ce temps à 100 % dès le début, sans nous relâcher, sans attendre les moments d'exaltation. Nous voulons nous battre pour chaque seconde. Demander l'ouverture et la naissance d'une communauté dans le groupe.
 
 Introduction à la rencontre
 =============================
 
 .. note:: ~5 minutes
 
-Brève présentation du groupe :
+Brève présentation des membres du groupe :
 
-* Ta journée a 1 heure de plus. Comment utiliserais-tu ce temps ?
+* Ta journée a une heure de plus. Comment utiliserais-tu ce temps ?
 
-.. note:: Version pour étudiants : Comment utiliserais-tu ce temps si tu ne le dormais pas ?
+.. note:: Version pour étudiants : Comment utiliserais-tu ce temps si tu ne le passais pas à dormir ?
 
 À ce moment, on peut poser la question :
 
-* Est-ce que quelqu'un parmi vous a une montre ? Si oui, pourquoi ? (Parce que c'est joli, pour ne pas être en retard, pour savoir quelle heure il est - c'est-à-dire en général être conscient du temps.)
+* Est-ce que quelqu'un parmi vous porte une montre ? Si oui, pourquoi ? (Parce que c'est joli, pour ne pas être en retard, pour savoir l'heure - c'est-à-dire, de manière générale, pour être conscient du temps.)
 
-* Qu'est-ce que cela signifie d'être conscient du temps ? Est-ce que cela concerne seulement la connaissance de l'heure actuelle ?
+* Qu'est-ce que cela veut dire, être conscient du temps ? Est-ce seulement savoir l'heure qu'il est ?
 
-* Qu'est-ce que c'est le temps en général ?
+* Et d'ailleurs, qu'est-ce que le temps ?
 
 Avec cette question, nous passons à la partie suivante de la rencontre.
 
@@ -48,128 +48,128 @@ Qu'est-ce que le temps ?
 
 .. note:: ~10 minutes
 
-Pour faciliter les choses : nous sortons une grande feuille avec le mot "Temps", chacun ajoute sur les ramifications des associations libres, par exemple : calendriers, montres, planification du temps, jeux contre la montre, "le temps c'est de l'argent" et tout le reste. Ensemble, nous construisons une définition et une caractérisation communes du temps : irréversible, il coule pour chacun, il coule sur la terre, etc.
+Pour faciliter les choses : nous sortons une grande feuille avec le mot « Temps » ; chacun y ajoute, sur des branches, ses associations libres, par exemple : calendriers, montres, planification du temps, jeux contre la montre, « le temps, c'est de l'argent » et tout le reste. Ensemble, nous construisons une définition commune du temps et en dégageons les caractéristiques : irréversible, il passe pour tout le monde, il s'écoule sur la terre, etc.
 
-* Qu'est-ce que cela signifie "beaucoup de temps" ?
+* Que veut dire « avoir beaucoup de temps » ?
 
-* Quand est-ce qu'il t'est plus facile de t'organiser pour quelque chose ? (Tu t'y mets tout de suite ou tu attends le moment où le temps te presse un peu ? Par exemple, étudier pour un examen)
+* Quand as-tu plus de facilité à te mettre à quelque chose ? (Tu t'y mets tout de suite ou tu attends le moment où le temps commence à te presser ? Par exemple, réviser un examen.)
 
-* Comment est ton respect pour ton propre temps et celui des autres ? Peut-on le respecter plus ou moins (par exemple, une semaine avant et un jour avant l'examen) ? De quoi cela dépend-il ?
+* Comment respectes-tu ton propre temps et celui des autres ? Peut-on le respecter plus ou moins (par exemple, une semaine avant l'examen et la veille de l'examen) ? De quoi cela dépend-il ?
 
 * Pourquoi le temps est-il si important pour nous ?
 
-* Quel rôle le temps joue-t-il dans l'Église ? (par exemple, dans le contexte de l'année liturgique - il marque les différentes périodes ; liturgie des heures - célébration du temps ; les fêtes marquent l'écoulement du temps ; l'Église attend la fin du temps.)
+* Quel rôle le temps joue-t-il dans l'Église ? (par exemple, l'année liturgique : elle marque les différents temps ; la liturgie des heures : célébration du temps ; les fêtes rythment l'écoulement du temps ; l'Église attend la fin des temps.)
 
-L'Église mesure le temps avec beaucoup de soin - cela signifie que c'est très important. Nous arrivons à la conclusion que le temps a une grande importance. Par conséquent : le temps de l'autre personne et le mien est important. Pour cette raison, nous devons le respecter, l'apprécier et veiller à sa bonne utilisation. On peut demander en plus/noter dans le carnet :
+L'Église mesure le temps avec beaucoup de soin - c'est donc que c'est très important. Nous arrivons à la conclusion que le temps a une grande importance. Par conséquent, le temps de l'autre comme le mien est important. C'est pourquoi nous devons le respecter, l'apprécier et veiller à en faire bon usage. On peut aussi poser la question (ou la faire noter dans le carnet) :
 
 * Comment puis-je utiliser le temps de cette retraite ?
 
 Le temps permet le changement
 ==============================
 
-.. note:: ~10 minutes. Nous continuons dans les réflexions sur le temps.
+.. note:: ~10 minutes. Nous poursuivons notre réflexion sur le temps.
 
 * Pourquoi vaut-il la peine de mesurer quelque chose ?
 
 * Comment mesurait-on le temps autrefois ?
 
-    - Gnomon. Probablement inventé par les Chinois. Env. 2500 av. J.-C. Il consistait en un poteau ou une tige placée verticalement, à la base de laquelle on marquait les heures. L'ombre qui se déplaçait pendant la journée remplissait le rôle d'aiguille.
+    - Gnomon. Probablement inventé par les Chinois, vers 2500 av. J.-C. C'était un poteau ou une tige plantée verticalement, à la base de laquelle on marquait les heures. L'ombre qui se déplaçait au cours de la journée servait d'aiguille.
 
-    - Horloge à eau. Construite par les Égyptiens. C'était un dispositif simple mais imprécis. Il consistait en un récipient rempli d'eau, duquel l'eau s'écoulait par un orifice au fond.
+    - Horloge à eau (clepsydre). Construite par les Égyptiens. C'était un instrument simple, mais imprécis : un récipient rempli d'eau, qui s'écoulait par un orifice au fond.
 
-    - Clepsydre. Inventée par les Grecs. Elle était basée sur le même principe que l'horloge à eau dans laquelle le sable occupait la place de l'eau. Elle se caractérisait par une plus grande précision.
+    - Sablier. Inventé par les Grecs. Il reposait sur le même principe que l'horloge à eau, le sable y prenant la place de l'eau. Il était plus précis.
 
-* Sur la base de quoi était-il mesuré ? Qu'est-ce que le temps permet ? (Le changement)
+* À partir de quoi le mesurait-on ? Qu'est-ce que le temps rend possible ? (Le changement)
 
-Sur la base des exemples, nous pouvons déduire que le temps était mesuré sur la base de l'observation du changement, par exemple, le niveau de sable dans la clepsydre. **Le temps permet le changement**.
+À partir de ces exemples, nous pouvons conclure que l'on mesurait le temps en observant un changement, par exemple le niveau du sable dans le sablier. **Le temps permet le changement**.
 
 Apocalypse ! Le changement par la décision
 ===========================================
 
 .. note:: ~15 minutes
 
-Une des caractéristiques importantes du monde est qu'il existe en lui le temps. Le temps ne coule que dans notre monde, le Ciel est en dehors de lui. Il y a un instant, nous avons dit que l'Église attend la fin du temps, c'est-à-dire attend le Ciel, car c'est le lieu en dehors du temps. Et quand le temps se terminera, il n'y a pas d'autre option. Présentons une caractérisation comparative simple du Ciel et de la Terre.
+L'une des caractéristiques importantes du monde, c'est que le temps y existe. Le temps ne s'écoule que dans notre monde ; le Ciel est hors du temps. Nous venons de dire que l'Église attend la fin des temps, c'est-à-dire qu'elle attend le Ciel, car c'est le lieu hors du temps. Et quand le temps prendra fin, il n'y aura pas d'autre possibilité. Faisons une simple comparaison entre le Ciel et la Terre.
 
-Ciel (hors du temps) : sans péchés, bonheur infini, ne passe pas - **lieu idéal**.
-Terre (temps) : péché, cataclysmes, guerres, haine, violence, en plus de cela il existe aussi quelques aspects positifs, mais nous arrivons à ce que... - **n'est pas idéal**.
+Ciel (hors du temps) : pas de péché, bonheur infini, il ne passe pas - **lieu idéal**.
+Terre (le temps) : péché, catastrophes, guerres, haine, violence ; il y a aussi du positif, mais nous arrivons à la conclusion qu'elle... - **n'est pas idéale**.
 
 Lisons :
 
-    Il y a un temps pour tout, et un moment pour toute chose sous le ciel : un temps pour naître et un temps pour mourir, un temps pour planter et un temps pour arracher ce qui a été planté, un temps pour tuer et un temps pour guérir, un temps pour démolir et un temps pour construire, un temps pour pleurer et un temps pour rire, un temps pour se lamenter et un temps pour danser, un temps pour jeter des pierres et un temps pour les ramasser, un temps pour embrasser et un temps pour s'abstenir d'embrasser, un temps pour chercher et un temps pour perdre, un temps pour garder et un temps pour jeter, un temps pour déchirer et un temps pour coudre, un temps pour se taire et un temps pour parler, un temps pour aimer et un temps pour haïr, un temps pour la guerre et un temps pour la paix. Quel profit le travailleur retire-t-il de sa peine ? J'ai observé la tâche que Dieu a confiée aux hommes pour qu'ils s'en occupent. Il a tout fait beau en son temps, et il a mis dans le cœur de l'homme le sens du temps, bien que l'homme ne puisse embrasser l'œuvre que Dieu accomplit depuis le commencement jusqu'à la fin.
+    Il y a un moment pour tout, et un temps pour chaque chose sous le ciel : un temps pour donner la vie, et un temps pour mourir ; un temps pour planter, et un temps pour arracher. Un temps pour tuer, et un temps pour guérir ; un temps pour détruire et un temps pour construire. Un temps pour pleurer, et un temps pour rire ; un temps pour gémir, et un temps pour danser. Un temps pour jeter des pierres, et un temps pour les amasser ; un temps pour s'étreindre, et un temps pour s'abstenir. Un temps pour chercher, et un temps pour perdre ; un temps pour garder, et un temps pour jeter. Un temps pour déchirer, et un temps pour coudre ; un temps pour se taire, et un temps pour parler. Un temps pour aimer, et un temps pour ne pas aimer ; un temps pour la guerre, et un temps pour la paix. Quel profit le travailleur retire-t-il de toute la peine qu'il prend ? J'ai vu la besogne que Dieu impose aux fils d'Adam pour les tenir en haleine. Toutes les choses que Dieu a faites sont bonnes en leur temps. Dieu a mis toute la durée du temps dans l'esprit de l'homme, mais celui-ci est incapable d'embrasser l'œuvre que Dieu a faite du début jusqu'à la fin.
 
     -- Qo 3,1-11
 
-Nous demandons aux participants d'écrire/mentionner du texte tous les temps opposés entre eux (le premier est celui que nous voulons changer). Ensuite, nous demandons d'expliquer quelles étapes il faut prendre, ce qui doit se produire pour qu'un tel changement se produise.
+Nous demandons aux participants de relever dans le texte (par écrit ou à voix haute) tous les temps qui s'opposent (le premier étant celui que nous voulons changer). Ensuite, nous leur demandons d'expliquer quelles démarches il faut entreprendre, ce qui doit se passer pour qu'un tel changement ait lieu.
 
-par exemple : temps de mourir → temps de naître (par exemple, abandonner l'ancienne pensée au profit d'une nouvelle idée - prendre une décision)
+par exemple : un temps pour mourir → un temps pour donner la vie (par exemple, abandonner une vieille façon de penser au profit d'une idée nouvelle - prendre une décision)
 
 * Qu'est-ce que le changement exige ?
 
-* De quelle manière le temps permet-il les changements ?
+* De quelle manière le temps rend-il les changements possibles ?
 
-Le changement exige une décision. Si le motif de la décision n'apparaît pas : Tu as énormément grossi. Tu veux maigrir. On peut maigrir par une alimentation rationnelle et la pratique du sport. Alors ? Tu prends la décision de changer ton style de vie.
+Le changement exige une décision. Si le thème de la décision n'apparaît pas : tu as énormément grossi. Tu veux maigrir. On peut maigrir grâce à une alimentation équilibrée et au sport. Et alors ? Tu prends la décision de changer ton mode de vie.
 
-* Quelles choses exigent des changements ?
+* Quelles choses ont besoin de changer ?
 
-Si quelque chose exige un changement, par définition ce n'est pas idéal. S'il y a du temps sur la terre, et que le temps permet les changements, cela signifie que quelque chose exige ce changement.
+Si quelque chose a besoin de changer, ce n'est par définition pas idéal. S'il y a du temps sur la terre, et que le temps rend le changement possible, cela veut dire que quelque chose a besoin de ce changement.
 
-Résumé - maturation par le changement
+Résumé - mûrir par le changement
 ======================================
 
 .. note:: ~10 minutes
 
 Lisons :
 
-    | Car mille ans à tes yeux
-    | sont comme le jour d'hier qui passe,
-    | comme une veille de la nuit.
-    | Tu les emportes : ils deviennent comme un songe du matin,
-    | comme l'herbe qui croît :
-    | le matin elle fleurit et est verte,
-    | le soir elle se fane et se dessèche.
+    | À tes yeux, mille ans sont comme hier,
+    | c'est un jour qui s'en va,
+    | une heure dans la nuit.
+    | Tu les as balayés : ce n'est qu'un songe ;
+    | dès le matin, c'est une herbe changeante :
+    | elle fleurit le matin, elle change ;
+    | le soir, elle est fanée, desséchée.
     |
-    | Certes, ta colère nous détruit,
-    | ton indignation nous terrifie.
-    | Tu mets devant toi nos fautes,
-    | nos péchés cachés à la lumière de ton visage.
-    | Car tous nos jours passent sous ta colère ;
-    | nous finissons nos années comme un soupir.
-    | La mesure de nos années est de soixante-dix ans
-    | ou, si nous sommes forts, de quatre-vingts ans ;
-    | et la plupart d'entre elles sont travail et vanité :
-    | car elles passent rapidement, et nous nous envolons.
-    | Qui peut mesurer l'ampleur de ta colère
-    | et qui peut éprouver la puissance de ton indignation ?
-    | Enseigne-nous à compter nos jours,
-    | afin que nous atteignions la sagesse du cœur.
+    | Nous voici anéantis par ta colère ;
+    | ta fureur nous épouvante :
+    | tu étales nos fautes devant toi,
+    | nos secrets à la lumière de ta face.
+    | Sous tes fureurs tous nos jours s'enfuient,
+    | nos années s'évanouissent dans un souffle.
+    | Le nombre de nos années ? soixante-dix,
+    | quatre-vingts pour les plus vigoureux !
+    | Leur plus grand nombre n'est que peine et misère ;
+    | elles s'enfuient, nous nous envolons.
+    | Qui comprendra la force de ta colère ?
+    | Qui peut t'adorer dans tes fureurs ?
+    | Apprends-nous la vraie mesure de nos jours :
+    | que nos cœurs pénètrent la sagesse.
     |
-    | Reviens, ô Seigneur, jusqu'à quand... ?
-    | Et aie pitié de tes serviteurs !
-    | Rassasie-nous le matin de ta bonté,
-    | afin que nous puissions nous réjouir et nous égayer tous nos jours.
-    | Donne la joie selon [la mesure] des jours où tu nous as opprimés,
-    | et des années où nous avons connu le malheur.
-    | Que ton œuvre apparaisse à tes serviteurs,
-    | et ta gloire sur leurs fils !
-    | Que la bonté du Seigneur notre Dieu soit sur nous !
-    | Et soutiens l'œuvre de nos mains,
-    | soutiens l'œuvre de nos mains !
+    | Reviens, Seigneur, pourquoi tarder ?
+    | Ravise-toi par égard pour tes serviteurs.
+    | Rassasie-nous de ton amour au matin,
+    | que nous passions nos jours dans la joie et les chants.
+    | Rends-nous en joies tes jours de châtiment
+    | et les années où nous connaissions le malheur.
+    | Fais connaître ton œuvre à tes serviteurs
+    | et ta splendeur à leurs fils.
+    | Que vienne sur nous la douceur du Seigneur notre Dieu !
+    | Consolide pour nous l'ouvrage de nos mains ;
+    | oui, consolide l'ouvrage de nos mains.
 
-    --  Ps 90,4-17
+    --  Ps 89 (90),4-17
 
-* Qu'est-ce qui garantit selon l'auteur d'atteindre la sagesse du cœur ? (Compter nos jours - le temps, la conscience du temps)
+* Selon l'auteur, qu'est-ce qui permet d'atteindre la sagesse du cœur ? (Apprendre la vraie mesure de nos jours - le temps, la conscience du temps)
 
-* Pouvons-nous mettre "maturité" à la place de "sagesse du cœur" ? Comment le comprendre ?
+* Peut-on remplacer « sagesse du cœur » par « maturité » ? Comment le comprendre ?
 
-* Puis-je dire "À partir d'aujourd'hui je ne vieillis plus." ? (Non, tous dépendent du temps. Le séjour sur la terre est un chemin auquel tous participent.)
+* Puis-je dire : « À partir d'aujourd'hui, je ne vieillis plus » ? (Non, tout le monde dépend du temps. Notre séjour sur la terre est un chemin que chacun parcourt.)
 
-.. centered:: temps : décision → changement → maturation
+.. centered:: temps : décision → changement → maturité
 
-Le séjour sur la terre est un bon champ d'action. Nous recevons la possibilité de changer quelque chose pour le mieux, de mûrir - on ne change pas quelque chose qui est idéal. D'en haut nous ne sommes pas idéaux, nous avons atterri dans un monde qui donne la possibilité de changements. Mais nous ne devons pas ronchonner à cause de cela, mais nous mettre au travail. On peut demander à chaque participant de résumer en une phrase/partager ce qui l'a le plus touché.
+Notre séjour sur la terre offre un vaste champ d'action. Nous recevons la possibilité de changer quelque chose en mieux, de mûrir - on ne change pas ce qui est idéal. Nous ne sommes pas idéaux d'emblée ; nous avons atterri dans un monde qui rend le changement possible. Mais il ne s'agit pas de nous lamenter pour autant : il faut nous mettre au travail. On peut demander à chaque participant de résumer la rencontre en une phrase ou de dire ce qui l'a le plus touché.
 
 Prière + application
 ====================
 
-Lieux, plans, espaces dans ma relation avec Dieu, auxquels je consacre trop peu de temps - les nommer concrètement. Ce que je peux faire concrètement dans cette retraite pour y remédier - écrire la résolution dans les carnets.
+Les lieux, les domaines, les espaces de ma relation avec Dieu auxquels je consacre trop peu de temps - les nommer concrètement. Que puis-je faire concrètement pendant cette retraite pour y remédier ? Noter une résolution dans les carnets.
 
-Prière d'abandon. Nous voulons remettre à Dieu tout le temps de la retraite, nous confions nos intentions, tout ce qui est en nous. Nous demandons qu'il nous transforme et permette de prendre des décisions difficiles.
+Prière de confiance. Nous voulons remettre à Dieu tout le temps de la retraite, nous lui confions nos intentions, tout ce qui nous habite. Nous lui demandons de nous transformer lui-même et de nous rendre capables de prendre des décisions difficiles.
