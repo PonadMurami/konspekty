@@ -24,7 +24,7 @@ We begin by asking the participants whether any of the readings they heard a mom
 
 Then we ask each of them to choose the reading that draws them the most. We will want to look at it more closely. To spend a moment with this Word. To ponder it and even "touch" it. To experience it. This can be done in several ways. We now want to go over a few of them.
 
-**Vasteras Method**
+**Västerås Method**
 
 In this method we read a given passage and mark the thoughts in it that:
 
