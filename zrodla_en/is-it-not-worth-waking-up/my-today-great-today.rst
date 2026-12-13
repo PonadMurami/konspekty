@@ -6,84 +6,84 @@ Meeting 1 — My Today, Great Today
 Goal
 ====
 
-Reflection introducing into the topic and atmosphere of the retreat. Let's try to answer questions: Can we **look** at our life with "own eyes", in a personal way? What does my life look like "here and now", at this moment? How do I perceive changes taking place in my life?
+An opening reflection introducing the theme and atmosphere of the retreat. Let's try to answer these questions: Can we **look** at our lives "with our own eyes", in a personal way? What does my life look like "here and now", at this moment? How do I perceive changes taking place in my life?
 
 Prayer
 ======
 
-Call to the Holy Spirit. Prayer of petition for openness to His action, opening of my eyes, thoughts and heart, wisdom of judgment.
+Invocation of the Holy Spirit. A prayer asking for openness to His action, for the opening of my eyes, thoughts and heart, and for wisdom of judgment.
 
 Introduction
 ============
 
-   "[...] we need faith in the power of enchantments that can meet us, if only we are ready to submit to them. In the smallest moments, places well known to us, among those who have been with us for years..., the phenomenon of life, its taste is hidden. And everything is really decided not in politicians' offices, but during the choice of a book, a film in the cinema or a television program. Everything is decided at the moment when we decide to visit the theater or philharmonic, when we plan a walk, vacation or evening with friends. These are the simplest, smallest and most everyday matters, but it is on these moments and on these simplest matters that most depends. And that is why we certainly do not live in worse times than others. On the contrary, we live in the most wonderful moment of our life, because it is our »now« and in it we can choose beauty, good and truth
+   "[...] we need faith in the power of the enchantments that may come our way, if only we are ready to give in to them. In the smallest moments, in places well known to us, among those who have been with us for years..., lies hidden the phenomenon of life, its flavor. And everything is really decided not in politicians' offices, but when we choose a book, a film at the cinema or a TV program. Everything is decided at the moment when we decide to go to the theater or a concert, when we plan a walk, vacation or evening with friends. These are the simplest, smallest and most everyday matters, but it is on these moments and on these simplest matters that most depends. And that is why we certainly do not live in worse times than others. On the contrary, we live in the most wonderful moment of our life, because it is our »now« and in it we can choose beauty, goodness and truth
 
    -- Jacek Kurek -- In the most wonderful moment of our life. Thoughts about Silesia.
 
 "My today"
 ==========
 
-.. note:: possibility to play the song. Each participant should have their own version of the text
+.. note:: you can play the song. Each participant should have their own copy of the lyrics
 
-Let's read a certain poem:
+Let's read a poem:
 
-   | My tomorrow why do I know
-   | everything about it, although
-   | it didn't happen
-   | let fate send good,
-   | when it can't afford a blow
-   | though complexity
-   | And meanwhile protects me
+   | My tomorrow - why do I know
+   | all about it, even though
+   | it hasn't happened
+   | if only fate would send some good,
+   | when it can't manage a blow
+   | at least a complication
+   | Meanwhile it shields me
    | both from good and from evil
-   | And has in offer for years
-   | one novelty change of dates
+   | And for years all it has to offer
+   | is one novelty: a change of dates
    | My today, great today
    | must finally come
-   | Suddenly stop in the door
-   | and delight that it's me
+   | Suddenly stop in the doorway
+   | and be amazed that it's me
    | My today, great today
    | the most beautiful of all days
-   | And so I wake up for years
-   | to give it a new chance
+   | And so for years I've been waking up
+   | to give it one more chance
    | Morning with coffee tête-à-tête
-   | to give life a course
+   | to set life going
    | before it passes
-   | As long as there is no anxiety
-   | repertoire changes
+   | While I'm still troubled by the lack
+   | of changes in the program
    | in life's cinema
-   | Though luck rarely happens
+   | Though luck rarely comes along
    | better than marked cards
    | Although yesterday, tomorrow, today
    | notorious déjà vu
-   | I believe that it will find me
-   | from all days another day
+   | I believe that I'll be found
+   | by a day unlike all the others
    | My today, great today
    | must finally come
-   | Suddenly stop in the door
-   | and delight that it's me
+   | Suddenly stop in the doorway
+   | and be amazed that it's me
    | My today, great today
    |
    | -- Moje dziś (My today) -- Basia Stępniak-Wilk
 
-Let's ask ourselves questions to this poem:
+Let's ask ourselves some questions about this poem:
 
-   | My tomorrow why do I know
-   | everything about it, although
-   | it didn't happen
+   | My tomorrow - why do I know
+   | all about it, even though
+   | it hasn't happened
 
 * Do I know what will happen in my life tomorrow? To what extent does it depend on me?
 
-* Do I arrange life plans for myself, plans for the coming days, months?
+* Do I make life plans, plans for the coming days and months?
 
-* Is the planned time a joy for me, or an overwhelm?
+* Is planned time a joy for me, or a burden?
 
-Let's read the fragment:
+Let's read this excerpt:
 
-   | let fate send good,
-   | when it can't afford a blow
-   | though complexity
+   | if only fate would send some good,
+   | when it can't manage a blow
+   | at least a complication
 
-* Can complications of plans be positive, developmental?
+* Can complications in our plans be positive, help us grow?
 
 Let's read:
 
@@ -93,27 +93,27 @@ Let's read:
 
 * What can be the "narrow gate" in my life?
 
-Let's read the fragment:
+Let's read this excerpt:
 
-   | And meanwhile protects me
+   | Meanwhile it shields me
    | both from good and from evil
-   | And has in offer for years
-   | one novelty change of dates
+   | And for years all it has to offer
+   | is one novelty: a change of dates
 
 * Am I open to life changes?
 
 * Am I very attached to "my life", its stability, sense of security?
 
-Let's read the fragment:
+Let's read this excerpt:
 
    | My today, great today
    | must finally come
-   | Suddenly stop in the door
-   | and delight that it's me
+   | Suddenly stop in the doorway
+   | and be amazed that it's me
    | My today, great today
    | the most beautiful of all days
-   | And so I wake up for years
-   | to give it a new chance
+   | And so for years I've been waking up
+   | to give it one more chance
 
 * What is this "my today, great today"?
 
@@ -125,35 +125,35 @@ Let's read the fragment:
 
 * Does the thought of my future arouse fear in me?
 
-* What prevents me from looking "now"?
+* What prevents me from looking at the "now"?
 
-Let's read the fragment:
+Let's read this excerpt:
 
    | Morning with coffee tête-à-tête
-   | to give life a course
+   | to set life going
    | before it passes [...]
    | Although yesterday, tomorrow, today
    | notorious déjà vu
 
-* What does it mean to "give life a course"?
+* What does it mean to "set life going"?
 
 * What do I expect from life?
 
-* Do I feel that I live? Does monotony overwhelm me?
+* Do I feel alive? Does monotony weigh me down?
 
-Let's read the fragment:
+Let's read this excerpt:
 
-   | I believe that it will find me
-   | from all days another day
+   | I believe that I'll be found
+   | by a day unlike all the others
    | My today, great today
    | must finally come
-   | Suddenly stop in the door
-   | and delight that it's me
+   | Suddenly stop in the doorway
+   | and be amazed that it's me
    | My today, great today
 
 * "Being yourself" – what does it mean to me?
 
-* Do you have an experience of delight that "it's You"?
+* Have you ever experienced being amazed that "it's you"?
 
 Let's read:
 
@@ -161,16 +161,16 @@ Let's read:
 
    -- Mt 5:13-16
 
-* What is "life authenticity" for me?
+* What does "authenticity in life" mean to me?
 
-* Is there openness in me to the time given to me, to the otherness of this time?
+* Am I open to the time I have been given, to how different this time is?
 
-* Is there openness in me to be found by Lord God, to hear His voice?
+* Am I open to being found by the Lord God, to hearing His voice?
 
 Summary and application
 =======================
 
-Joint prayer with the fragment:
+Let us pray together with this passage:
 
    | O Lord, I have heard the report of thee,
    | and thy work, O Lord, do I fear.

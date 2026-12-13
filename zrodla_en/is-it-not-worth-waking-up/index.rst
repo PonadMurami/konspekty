@@ -10,7 +10,7 @@ Place of creation of outlines:
 Target group:
     Retreat open for people aged 13 to 23
 Description of the retreat:
-    Retreat with a strong evangelizing character, at the same time preparing for experiencing the Paschal Holidays. A fragment of the outline reflects their character: "Christianity is taking the bull by the horns, a life full of passion, seeking and finding oneself in places surprising to us. A consistent life, but not by the force of a template that we fill. We tirelessly pursue the Holy Spirit... and thanks to this we end up in new places and spaces....". An attempt to show the Church as a place of self-development, not self-adjustment. An attempt to help regain control over one's own life for participants - defining one's near and far goals, finding motivation in oneself, creating space for rebellion regarding our current life: "I don't want this anymore!".
+    A strongly evangelizing retreat that also prepares participants to celebrate Easter. A passage from the outlines captures its character: "Christianity is taking the bull by the horns, a life full of passion, seeking and finding ourselves in places that surprise even us. A consistent life, but not one forced into a template we fill in. We tirelessly follow the Holy Spirit... and so we find ourselves in new places and spaces....". An attempt to show the Church as a place where one grows, not where one has to fit in. An attempt to help participants regain control of their own lives - to define their short- and long-term goals, find motivation within themselves, and make room for rebellion against the way we have lived so far: "I don't want to go on like this!".
 
 .. only:: html
 
