@@ -1,20 +1,20 @@
 La foi exige des questions
 ##########################
 
-Période de création des schémas :
+Date de création des schémas :
     Printemps 2007
-Lieu des premières retraites :
+Lieu de la première retraite :
     Babice, diocèse de Gliwice
 Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Retraites ouvertes pour les personnes de 13 à 23 ans
-Description des retraites :
-    Retraites de Carême visant à montrer la foi comme un voyage - avec des moments où depuis le sommet nous voyons tout et savons où nous sommes, mais aussi avec des moments où nous sommes dans la vallée qu'il faut traverser. Nous avons apprécié le rôle des doutes, qui bien utilisés sont un don inestimable pour le croyant. Les retraites ont été inspirées par le poème de Vladimir Holan *Jest* dans lequel il écrit : *"ce qui n'est pas vacillant, est éphémère"*.
+    Retraite ouverte aux jeunes de 13 à 23 ans
+Description de la retraite :
+    Retraite de Carême qui veut montrer la foi comme un chemin - avec des moments où, du sommet, nous voyons tout et savons où nous sommes, mais aussi des moments où nous sommes dans une vallée qu'il faut traverser. Nous avons mis en valeur le rôle des doutes qui, bien utilisés, sont un don inestimable pour le croyant. La retraite s'est inspirée du poème de Vladimir Holan *Jest*, dans lequel il écrit : *"ce qui n'est pas vacillant est éphémère"*.
 
 .. only:: html
 
-    .. rubric:: Table des matières des schémas de rencontres en groupes
+    .. rubric:: Liste des schémas de réunions en groupes
 
 .. toctree::
    etre-une-question-pour-soi-meme.rst
