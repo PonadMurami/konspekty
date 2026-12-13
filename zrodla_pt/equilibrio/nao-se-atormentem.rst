@@ -1,118 +1,118 @@
-Reunião 1 - "Não se atormentem"
+Encontro 1 - "Não se atormentem"
 *********************************
 
 .. tags:: conteudo|reino-de-deus|Reino de Deus, conteudo|tempo|Tempo, conteudo|decisoes|Decisões, metodo|trabalho-espacial|Trabalho espacial, metodo|trabalho-com-texto|Trabalho com texto, metodo|discussao|Discussão, tipo|integracao|Integração
 
-Objetivo da reunião + introdução para o animador
+Objetivo do encontro + introdução para o animador
 =================================================
 
-Esta reunião é ao mesmo tempo muito breve, mas também muito chave para um bom início dos exercícios espirituais e para estabelecer solidamente nossa pequena comunidade durante este tempo. Do ponto de vista do tema dos exercícios, nos interessa nesta reunião perceber em nossa vida como nos concentramos tanto em assuntos secundários. Com este fim, a reunião prevê um exercício ativador (entre 2 para escolher), que será necessário realizar com eficiência, devido à escassez de tempo. Também queremos já agora, no mesmo começo dos exercícios, nos conhecermos e refletir brevemente sobre o fragmento do Evangelho que de fato serviu como ponto de partida para tudo de que falaremos durante estes dois dias. A aplicação da reunião serve para nos orientarmos adequadamente para este tempo que temos pela frente e entrar ao máximo nestes exercícios. Por precaução, o esquema contém antes poucas perguntas, mas em tão pouco tempo de qualquer forma não será possível colocá-las todas, então tratemo-las antes como indicações ;)
+Este encontro é muito curto, mas ao mesmo tempo decisivo para um bom início do retiro e para formar solidamente a nossa pequena comunidade durante este tempo. Do ponto de vista do tema do retiro, interessa-nos neste encontro perceber na nossa vida o quanto nos concentramos em assuntos secundários. Para isso, o encontro prevê um exercício de dinamização (à escolha entre 2), que terá de ser feito com agilidade, devido ao pouco tempo disponível. Queremos também, já agora, no próprio início do retiro, conhecer-nos e refletir brevemente sobre o trecho do Evangelho que, de facto, serviu de ponto de partida para tudo aquilo de que vamos falar durante estes dois dias. A aplicação do encontro serve para nos prepararmos bem para o tempo que temos pela frente e para entrarmos a fundo neste retiro. Por precaução, o roteiro tem relativamente poucas perguntas, mas em tão pouco tempo não será possível fazê-las todas de qualquer forma, por isso tratemo-las antes como indicações ;)
 
 Objetivos:
-    - Conhecer-se e estabelecer a comunidade do pequeno grupo
-    - Ver a secundariedade em nossa vida
-    - Tomar decisões concretas sobre como aproveitaremos o tempo destes exercícios
-    - Preparação para a oração vespertina
+    - Conhecer-se e formar a comunidade do pequeno grupo
+    - Ver o que é secundário na nossa vida
+    - Tomar decisões concretas sobre como aproveitaremos o tempo deste retiro
+    - Preparação para a oração da noite
 
-Introdução e conhecimento
+Introdução e apresentação
 ==========================
 
-Oração. Assuntos organizativos eventuais. (Vale a pena mencionar, entre outras coisas, a possibilidade de confissão durante a oração vespertina).
+Oração. Eventuais assuntos de organização. (Vale a pena mencionar, entre outras coisas, a possibilidade de confissão durante a oração da noite).
 
-.. note:: Assim pro forma: Tenhamos em conta que talvez não para todos os participantes esta prática de reuniões em pequeno grupo será clara, então no caso de não ser, não esqueçamos de assinalar questões tão básicas como, por exemplo, que não criticamos nem avaliamos o que alguém diz, que compartilhamos, e não respondemos segundo uma chave, ou que o que compartilhamos fica entre nós.
+.. note:: Só por precaução: tenhamos em conta que talvez nem todos os participantes conheçam bem a prática dos encontros em pequeno grupo, por isso, se for preciso, não nos esqueçamos de lembrar questões tão básicas como, por exemplo, que não criticamos nem avaliamos o que alguém diz, que partilhamos e não respondemos segundo uma resposta certa, ou que o que partilhamos fica entre nós.
 
-Comecemos necessariamente com alguma forma de integração, que introduza imediatamente no tema. Por exemplo: "Me chamo… me dedico a… As três coisas mais importantes para mim na vida são…"
+Comecemos obrigatoriamente com alguma forma de integração que introduza logo o tema. Por exemplo: "Chamo-me… ocupo-me de… As três coisas mais importantes para mim na vida são…"
 
 
-Exemplos de secundariedade
-===========================
+Exemplos do que é secundário
+=============================
 
-Em seguida, para aquecer, podemos falar **brevemente** sobre situações geralmente conhecidas, que conhecemos da vida, aquelas em que alguém se concentra demais em algo secundário, esquecendo o importante. Por exemplo, trata-se de atitudes como:
+Em seguida, para aquecer, podemos conversar **brevemente** sobre situações comuns, que conhecemos da vida, em que alguém se concentra demasiado em algo secundário, esquecendo o que é importante. Por exemplo, trata-se de atitudes como:
 
-- preparação escrupulosa da casa e dos pratos, mas esquecendo para que em absoluto convido os hóspedes
-- jardim, do qual tanto cuido que não tenho tempo para me sentar nele e desfrutá-lo
-- liturgia, na qual os coroinhas devem caminhar tão exatamente com régua, como se disso dependesse a validade da missa
-- concentrar-se tanto nos preparativos do casamento que nos escapa o casamento mesmo
+- preparar escrupulosamente a casa e a comida, mas esquecer para que é que se convidaram as visitas
+- um jardim de que cuido tanto que nunca tenho tempo para me sentar nele e o aproveitar
+- uma liturgia em que os acólitos têm de se mover tão a régua e esquadro, como se disso dependesse a validade da missa
+- concentrar-se tanto nos preparativos da festa de casamento que o próprio sacramento do matrimónio nos passa ao lado
 - perfeccionismo excessivo na realização de tarefas
-- Natal, tão obscurecido pelos preparativos que já não lembramos o que estamos celebrando
-- quando da Missa só tiro que o padre pregou mal o sermão
-- culto a são João Paulo II, no qual o mais importante é que o Papa ia buscar cremes
+- um Natal tão ofuscado pelos preparativos que já não nos lembramos do que estamos a celebrar
+- quando da Missa só retenho que o padre fez uma homilia fraca
+- um culto a São João Paulo II em que o mais importante é que o Papa gostava de kremówki (bolos de creme)
 - etc. …
 
-.. note:: Busquemos **exemplos próprios**! O que está acima são apenas indicações ;)
+.. note:: Procuremos **exemplos próprios**! O que está acima são apenas indicações ;)
 
-**ATENÇÃO**! Não queremos aqui criticar todos ao redor, nem sequer a nós mesmos, e apontar os erros de alguém! Trata-se antes de nos sensibilizarmos a uma espécie de "excesso de forma sobre conteúdo", que muito facilmente se torna nosso caso, e que frequentemente nem sequer percebemos. Queremos descobrir isto em nossa vida, e não assustar com isto nem advertir!
+**ATENÇÃO**! Não queremos aqui criticar todos à nossa volta, nem sequer a nós mesmos, nem apontar os erros de ninguém! Trata-se antes de ficarmos sensíveis a uma espécie de "excesso de forma em relação ao conteúdo", em que caímos com muita facilidade e que muitas vezes nem sequer percebemos. Queremos descobri-lo na nossa vida, e não assustar nem fazer sermões!
 
-.. note:: Tenhamos no entanto consciência de que a secundariedade em nossa vida não se refere apenas à forma. Ocupar-se de jogos de computador no momento em que ao meu lado há pessoas que me pedem para lhes ensinar matemática não é uma forma que tenha superado o conteúdo, mas sim é ocupar-se da secundariedade...
+.. note::  Tenhamos, no entanto, consciência de que o que é secundário na nossa vida não diz respeito apenas à forma. Ocupar-me com jogos de computador quando, ao meu lado, há pessoas a pedir-me que lhes ensine matemática não é uma forma que se sobrepôs ao conteúdo, mas sim ocupar-me do que é secundário...
 
-"Gastos temporais"
-==================
+"Gastos de tempo"
+=================
 
-E como é na minha vida? Lembremo-nos daquilo de que compartilhamos no começo da reunião - o que é importante na vida para cada um. Vejamos agora em que medida aquilo que para mim é importante tem realmente participação nesta minha vida. Segundo teu discernimento (tendo em conta, por exemplo, a idade do grupo), escolhe, animador, **um** dos seguintes exercícios:
+E como é na minha vida? Lembremo-nos do que partilhámos no início do encontro - o que é importante na vida para cada um. Vejamos agora em que medida aquilo que é importante para mim tem realmente lugar na minha vida. Segundo o teu discernimento (tendo em conta, por exemplo, a idade do grupo), escolhe, animador, **um** dos seguintes exercícios:
 
 Versão A (relógios):
-    Que cada um desenhe em seu caderno dois círculos um ao lado do outro. Cada um deles simboliza o mostrador do relógio, ou seja, 12h de vida, então ambos juntos simbolizam nosso dia estatístico de vida. Que cada um individualmente tente determinar quantas horas por dia dedica a quê na vida e em forma de setores correspondentes do círculo marcá-lo em seus "relógios".
+    Cada um desenha no caderno dois círculos lado a lado. Cada um deles simboliza o mostrador de um relógio, ou seja, 12 horas de vida, e por isso os dois juntos simbolizam um dia médio da nossa vida. Cada um tenta determinar individualmente quantas horas por dia dedica a cada coisa e marcá-lo nos seus "relógios" sob a forma de setores do círculo.
 Versão B (balanço):
-    Imagina-te que cada dia recebes exatamente 1440 reais - como os aproveitarás? E como aproveitas esse mesmo número de minutos que tens à tua disposição cada dia (24x60=1440)? Eventualmente versão difícil: quantia de 86 400 reais correspondente aos segundos.
+    Imagina que todos os dias recebes exatamente 1440 euros - como os vais usar? E como usas este mesmo número de minutos que tens à tua disposição todos os dias (24x60=1440)? Eventualmente, versão difícil: a quantia de 86 400 euros, correspondente aos segundos.
 
 **OBSERVAÇÕES** (independentemente da versão escolhida):
-    - Pode-se introduzir tudo isto com uma introdução, tipo: "Diz-se que o tempo é dinheiro. Imaginemo-nos que realmente é assim. O dinheiro por regra geral o gastamos em coisas que são importantes para nós (ou simplesmente necessárias, como por exemplo a comida). E como é com o tempo?"
-    - Para o só escrever dos "gastos" temos uns 5 minutos, máximo 7.
-    - Determinamos "quanto tempo no transcurso do dia", mas nada impede ter em conta coisas que faço, por exemplo, uma vez por semana ou uma vez por mês - uma hora semanalmente é em média 1/7 de hora por dia ;)
-    - Também se pode marcar apropriadamente quando logramos aproveitar alguma parte do tempo duplamente, por exemplo, orando no caminho ao trabalho, ou lendo um livro no ônibus.
-    - Nossos círculos/cálculo é **todo** nosso tempo. Não esqueçamos que uma parte considerável deste tempo nos ocupam: o sono, a comida, os deslocamentos, o scroll do facebook... Também é preciso marcá-lo!
-    - É importante observar como se vê meu tempo e marcar **sinceramente** quanto "gasto" em quê, e não desenhar ou escrever "como gostaria que fosse".
+    - Pode-se fazer uma boa introdução a tudo isto, do género: "Diz-se que tempo é dinheiro. Imaginemos que é mesmo assim. Em regra, gastamos o dinheiro em coisas que são importantes para nós (ou simplesmente necessárias, como por exemplo a comida). E com o tempo, como é?"
+    - Para escrever os "gastos" temos uns 5 minutos, no máximo 7.
+    - Determinamos "quanto tempo por dia", mas nada impede que se tenham em conta coisas que faço, por exemplo, uma vez por semana ou uma vez por mês - uma hora por semana é, em média, 1/7 de hora por dia ;)
+    - Também se pode assinalar quando conseguimos aproveitar uma parte do tempo a dobrar, por exemplo, rezando a caminho do trabalho ou lendo um livro no autocarro.
+    - Os nossos círculos/contas são **todo** o nosso tempo. Não nos esqueçamos de que uma boa parte desse tempo é ocupada por: sono, refeições, deslocações, scroll do Facebook... Também é preciso marcar isso!
+    - É importante olhar para a forma como o meu tempo realmente é e marcar **sinceramente** quanto dele "gasto" em quê, e não desenhar ou escrever "como gostaria que fosse".
 
 Resumamos:
 
-* O que marquei no meu diagrama? Quanto há de quê? Quanto ocupam as coisas importantes para mim?
+* O que marquei no meu diagrama? Quanto há de cada coisa? Quanto ocupam as coisas importantes para mim?
 
-* Quanto as secundárias?
+* E quanto as secundárias?
 
-* O que este exercício me ajudou a descobrir?
+* O que é que este exercício me ajudou a descobrir?
 
-* Como é que tanto tempo me ocupa tudo o mais, e não aquilo que determino em minha vida como "importante"? Como é possível que ficamos cegos tão facilmente?
+* Como é que tudo o resto me ocupa tanto tempo, e não aquilo que na minha vida considero "importante"? Como é possível ficarmos cegos com tanta facilidade?
 
-Se ninguém o observa, pode-se, entre outras coisas, chamar a atenção sobre o fato de que em tal estado caímos com maior frequência gradualmente e imperceptivelmente. Se no começo, durante a "tempestade de ideias" inicial surgiram alguns exemplos muito acertados, também se pode fazer referência a eles com este fim.
+Se ninguém o notar, pode-se, entre outras coisas, chamar a atenção para o facto de que caímos neste estado, na maioria das vezes, de forma gradual e impercetível. Se no início, durante a "tempestade de ideias", surgiram alguns exemplos muito certeiros, também se pode voltar a eles para isso.
 
 O que diz Jesus?
 ================
 
-O exercício anterior pode ter sido um pouco desalentador. Queremos bem, temos na vida diversos ideais. Talvez até confessemos sinceramente que "o mais importante na vida para mim é Deus". No entanto, quando chega o momento da verdade, resulta que nossa cotidianidade verifica muito fortemente nossa hierarquia de valores. O que nos aconselha Jesus diante de tal situação?
+O exercício anterior pode ter sido um pouco desanimador. Temos boas intenções, temos diversos ideais na vida. Talvez até digamos sinceramente que "o mais importante na minha vida é Deus". No entanto, quando chega a hora da verdade, verifica-se que o nosso dia a dia põe seriamente à prova a nossa hierarquia de valores. O que nos aconselha Jesus perante tal situação?
 
 Leiamos:
 
-    Disse a seus discípulos: «Por isso vos digo: Não vos preocupeis com a vida – com o que haveis de comer; nem com o corpo – com o que haveis de vestir. **A vida vale mais que o alimento**, e o corpo mais que o vestuário. Olhai os corvos: não semeiam nem ceifam, não têm despensa nem celeiro, e Deus os alimenta. Quanto mais valeis vós do que as aves! Qual de vós, por mais que se preocupe, pode acrescentar um côvado à sua estatura? **Se, pois, não podeis fazer nem o que é mínimo, por que vos preocupeis com o resto?** Olhai os lírios, como crescem: não trabalham nem fiam. Digo-vos que nem Salomão em toda a sua glória se vestiu como um deles. Ora, se Deus veste assim a erva que hoje está no campo e amanhã é lançada ao forno, quanto mais a vós, homens de pouca fé! Por isso não vos preocupeis com o que haveis de comer ou beber, e **não vos atormenteis**. É disto que se preocupam os gentios. Pois vosso Pai sabe que tendes necessidade disso. **Buscai o seu reino**, e isso vos será dado por acréscimo.
+    Depois, disse aos seus discípulos: «Por isso vos digo: Não vos preocupeis com a vossa vida, quanto ao que haveis de comer, nem com o vosso corpo, quanto ao que haveis de vestir. **Pois a vida é mais do que o alimento**, e o corpo mais do que o vestuário. Olhai os corvos: não semeiam nem colhem, não têm despensa nem celeiro, e Deus alimenta-os. Quanto mais valeis vós do que as aves! Qual de vós, por mais que se preocupe, pode acrescentar um só momento à duração da sua vida? **Se, pois, nem as coisas mais pequenas podeis fazer, porque vos preocupais com as restantes?** Olhai os lírios, como crescem: não trabalham nem fiam. Pois Eu vos digo: Nem Salomão, em toda a sua magnificência, se vestiu como um deles. Se Deus veste assim a erva que hoje está no campo e amanhã é lançada ao forno, quanto mais a vós, homens de pouca fé! Também vós não procureis o que haveis de comer ou de beber, e **não vos atormenteis com isso**. Os pagãos deste mundo é que procuram todas essas coisas; mas o vosso Pai sabe que precisais delas. **Procurai o seu Reino**, e essas coisas vos serão dadas por acréscimo».
 
     -- Lc 12,22-31
 
-* De que Jesus instrui seus discípulos? A quê os anima?
+* Sobre o que ensina Jesus os seus discípulos? A que os encoraja?
 
-* De que maneira o faz? O que diz sobre sua atitude?
+* De que maneira o faz? O que diz sobre a atitude deles?
 
-* Acaso temos que deixar de comer e comprar roupas?!
+* Será que temos de deixar de comer e de comprar roupa?!
 
-* O que nos diz Cristo sobre nosso significado no mundo, sobre quem somos para Deus?
+* O que nos diz Cristo sobre a nossa importância no mundo, sobre quem somos para Deus?
 
-* Que conselho Jesus dá a seus discípulos? O que devem fazer para evitar cair na secundariedade?
+* Que conselho dá Jesus aos seus discípulos? O que devem fazer para não caírem no que é secundário?
 
-Jesus sabe que embora estejamos de alguma maneira interessados n'Ele, como os Apóstolos, no entanto muito facilmente caímos em "nos preocuparmos", "nos atormentamos" com assuntos que às vezes são necessários ("pois claro que temos que comer!"), mas no entanto não de primeira importância. Cristo quer a primazia, quer que nos ocupemos antes de tudo de assuntos importantes, que "busquemos o reino de Deus".
+Jesus sabe que, embora estejamos de algum modo interessados n'Ele, como os Apóstolos, caímos muito facilmente na "preocupação", "atormentamo-nos" com assuntos que às vezes são necessários ("ora, temos de comer!"), mas que não são de primeira importância. Cristo quer o que é primordial, quer que nos ocupemos antes de tudo de assuntos importantes, que "procuremos o Reino de Deus".
 
-* O que significa **para mim** a ordem de Jesus? Como posso eu em minha vida "buscar o seu reino"?
+* O que significa **para mim** esta indicação de Jesus? Como posso eu, na minha vida, "procurar o seu Reino"?
 
-O que farei eu com isto?
-========================
+O que vou fazer com isto?
+=========================
 
-Uma das formas de buscar o Reino de Deus, para o qual aliás se nos apresenta agora a oportunidade, é escutar o que Deus quer me dizer durante estes exercícios. Acreditamos que não estamos aqui por acaso. Cristo quer encontrar-se com cada um de nós pessoalmente. É claro que posso ocupar todo o tempo dos exercícios com um monte de outras coisas e não me ocupar em absoluto do importante. Afinal, somos mestres nisto. Mas também posso agora mesmo me concentrar e tentar planejar conscientemente este tempo, para vivê-lo bem e aproveitá-lo.
+Uma das formas de procurar o Reino de Deus, para a qual, aliás, temos agora mesmo uma oportunidade, é escutar o que Deus me quer dizer durante este retiro. Acreditamos que não estamos aqui por acaso. Cristo quer encontrar-se com cada um de nós pessoalmente. É claro que posso ocupar todo o tempo do retiro com um sem-número de outras coisas e não me ocupar de todo do que é importante. Afinal, somos mestres nisso. Mas também posso, já agora, concentrar-me e tentar planear conscientemente este tempo, para o viver e aproveitar bem.
 
 Aplicação:
-    Cada um individualmente escreve em seu caderno **3 coisas** que são **importantes para ele nestes exercícios**. Que isto seja para nós uma espécie de sinal de direção para este tempo. **Voltemos a ele** amanhã de manhã, ou mesmo hoje antes de ir a dormir, para nos lembrarmos constantemente para que viemos aqui!
+    Cada um escreve individualmente no seu caderno **3 coisas** que são **importantes para ele neste retiro**. Que isto seja para nós uma espécie de sinal de orientação para este tempo. **Voltemos a ele** amanhã de manhã, ou mesmo hoje antes de ir dormir, para nos lembrarmos sempre para que viemos aqui!
 
-.. warning:: Talvez não seja preciso mencioná-lo, mas lembremo-nos de que isto é algo individual. Como assinalamos no começo da reunião, não temos absolutamente como objetivo acertar alguma chave. Se para alguém a comida ou as relações serão claramente mais importantes que, por exemplo, a oração, também está bem. Cada um vem aqui com algo diferente. Não impomos um modelo pré-fabricado, apenas ajudamos cada um a formar conscientemente sua vida espiritual! Por nossa parte apenas podemos propor e convidar a que no entanto uma parte importante deste tempo e atenção seja dedicada a Deus, porque por experiência sabemos que vale a pena, e que isto muda a vida.
+.. warning:: Talvez nem seja preciso dizê-lo, mas lembremo-nos de que isto é algo individual. Como sublinhámos no início do encontro, não temos de modo nenhum o objetivo de acertar numa resposta certa. Se para alguém a comida ou as relações forem claramente mais importantes do que, por exemplo, a oração, também está tudo bem. Cada um vem aqui com algo diferente. Não impomos um modelo pronto, apenas ajudamos cada um a moldar conscientemente a sua vida espiritual! Da nossa parte, podemos apenas propor e convidar a que, mesmo assim, uma parte significativa deste tempo e atenção seja dedicada a Deus, porque sabemos por experiência que vale a pena e que isso muda a vida.
 
 Resumo e oração
 ================
 
-Na oração final podemos ter em conta os conteúdos de que se falou até agora nos exercícios (na conferência, na reunião), preparando-nos já lentamente para a oração vespertina:
+Na oração final podemos ter em conta os conteúdos de que se falou até agora no retiro (na conferência, no encontro), preparando-nos já aos poucos para a oração da noite:
 
-Sabemos que ficamos cegos, perdemos a vista e não percebemos como nos entristecemos e caímos na secundariedade, apesar de que gostaríamos de nos ocupar na vida do importante. Isto nos alcança imperceptivelmente. Acreditamos em Deus, a quem não se vê, e o invisível nos escapa muito mais facilmente. Queremos confiar esta experiência a Jesus. Acreditamos que Ele restaura a vista - tanto a física, quanto a espiritual. Peçamos-Lhe este "bálsamo para ungir os olhos", para que vejamos em nossa vida as coisas tais como são e lhes demos o valor apropriado, que se traduzirá no que fazemos com esta vida. **Oremos uns pelos outros**, para que aproveitemos plenamente o tempo destes exercícios, para que os vivamos bem e frutuosamente.
+Sabemos que ficamos cegos, perdemos a vista e não percebemos como vamos esmorecendo e caindo no que é secundário, apesar de querermos ocupar-nos na vida do que é importante. Isto apanha-nos sem darmos por isso. Acreditamos num Deus que não se vê, e o que é invisível escapa-nos com muito mais facilidade. Queremos confiar esta experiência a Jesus. Acreditamos que Ele restitui a vista - tanto a física como a espiritual. Peçamos-Lhe este "colírio para ungir os olhos", para que vejamos na nossa vida as coisas tal como são e lhes demos o devido valor, que se refletirá naquilo que fazemos com esta vida. **Rezemos uns pelos outros**, para que aproveitemos plenamente o tempo deste retiro, para que o vivamos bem e com fruto.

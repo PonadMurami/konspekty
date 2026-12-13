@@ -10,11 +10,11 @@ Local de criação dos roteiros:
 Grupo-alvo:
     Retiros abertos para pessoas de 13 a 32 anos
 Descrição do retiro:
-    NENHUMA.
+    O retiro ajuda a perceber com que facilidade nos perdemos em assuntos secundários e ensina a pôr em primeiro lugar a busca do Reino: através da liberdade, do discernimento e da verdade nas escolhas, até à metanoia e à prontidão para o Senhor no ritmo do Advento e do caminho de cada dia.
 
 .. only:: html
 
-    .. rubric:: Lista de roteiros para reuniões em grupos
+    .. rubric:: Lista dos roteiros dos encontros em grupo
 
 .. toctree::
    nao-se-atormentem.rst
