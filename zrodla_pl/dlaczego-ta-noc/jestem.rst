@@ -13,7 +13,7 @@ Poznajmy się!
 
 Rozpoczynamy modlitwą, następnie przechodzimy do zapoznania się z~członkami grupy.
 
-Propozycja na formę zapoznania się: uczestnicy dobierają się w~pary, chwilę (ok. 3 min.) rozmawiają ze sobą opowiadając o~sobie. Następnie na forum grupy przedstawiamy siebie nawzajem - opisujemy osobę, z~którą byliśmy w~parze, mówiąc wszystko to, co udało nam się zapamiętać. Jest to w~pewnym sensie test na uważność i~punkt wyjścia do rozważań
+Propozycja na formę zapoznania się: uczestnicy dobierają się w~pary, chwilę (ok. 3 min) rozmawiają ze sobą, opowiadając o~sobie. Następnie na forum grupy przedstawiamy siebie nawzajem - opisujemy osobę, z~którą byliśmy w~parze, mówiąc wszystko to, co udało nam się zapamiętać. Jest to w~pewnym sensie test na uważność i~punkt wyjścia do rozważań
 w temacie spotkania.
 
 - Co było dla mnie trudne w~tym ćwiczeniu?
@@ -38,7 +38,7 @@ Przeczytajmy:
 
     -- J 12,1-8
 
-Motyw uważności jest obecny we fragmencie mówiącym o~namaszczeniu w~Betanii. Maria dostrzega to, co dzieje się z~Jezusem i~namaszcza Go na Jego pogrzeb: Ona przechowała go na dzień mojego pogrzebu. Judasz się oburza, widząc w~tym marnotrawstwo i~potencjalną możliwość zysku: Dlaczego nie sprzedano tego olejku za trzysta denarów, a~pieniędzy nie rozdano ubogim?. Maria wykazuje się uważnością na Jezusa i~to, co się z~Nim dzieje. Jednak jej dobry gest spotyka się z~krytyką tych, którzy na co dzień przebywają z~Jezusem. Czasem jesteśmy najmniej uważni na tych, z~którymi jesteśmy najbliżej: żonę, męża, rodziców, rodzeństwo. Zdarza się, że z~góry zakładamy, co nam powiedzą, jak zareagują na dane wydarzenie itd. Jezus broni Marii przed krytyką ze strony Judasza.
+Motyw uważności jest obecny we fragmencie mówiącym o~namaszczeniu w~Betanii. Maria dostrzega to, co dzieje się z~Jezusem i~namaszcza Go na Jego pogrzeb: Ona przechowała go na dzień mojego pogrzebu. Judasz się oburza, widząc w~tym marnotrawstwo i~potencjalną możliwość zysku: Dlaczego nie sprzedano tego olejku za trzysta denarów, a~pieniędzy nie rozdano ubogim? Maria wykazuje się uważnością na Jezusa i~to, co się z~Nim dzieje. Jednak jej dobry gest spotyka się z~krytyką tych, którzy na co dzień przebywają z~Jezusem. Czasem jesteśmy najmniej uważni na tych, z~którymi jesteśmy najbliżej: żonę, męża, rodziców, rodzeństwo. Zdarza się, że z~góry zakładamy, co nam powiedzą, jak zareagują na dane wydarzenie itd. Jezus broni Marii przed krytyką ze strony Judasza.
 
 - Co może sprawiać, że jesteśmy mniej uważni na potrzeby innych i~to, co komunikują? Jak mogę usuwać te przeszkody?
 - Jak mogę w~codzienności rozwijać uważność wobec osób, z~którymi często przebywam - w~domu, w~pracy, na uczelni itd.?
@@ -52,7 +52,7 @@ Judasz prawdopodobnie przeoczył to, co działo się z~Jezusem nie tylko dlatego
 - Jaki obraz Boga jest mi najbliższy aktualnie? Jak zmieniał się w~czasie?
 - Co wpływa na mój sposób postrzegania Boga?
 
-Uczniowie po zmartwychwstaniu nie od razu rozpoznawali Jezusa. W~Ewangelii mamy opisanych kilka spotkań, w~których dopiero po jakimś czasie zorientowali się, że to On. Maria Magdalena przy grobie, uczniowie idący do Emaus, apostołowie łowiący ryby na jeziorze Tyberiadzkim. Najczęściej uświadamiali sobie, że jest to Jezus po jakimś konkretnym geście czy znaku - po sposobie w~jaki wypowiada imię, po tym jak łamie chleb, po śladach męki. Im bardziej jesteśmy uważni, tym szybciej jesteśmy w~stanie Go rozpoznać. Jednocześnie musimy mieć w~sobie gotowość na to, by przyjąć Boga takim, jakim aktualnie chce się nam objawić.
+Uczniowie po zmartwychwstaniu nie od razu rozpoznawali Jezusa. W~Ewangelii mamy opisanych kilka spotkań, w~których dopiero po jakimś czasie zorientowali się, że to On. Maria Magdalena przy grobie, uczniowie idący do Emaus, apostołowie łowiący ryby na jeziorze Tyberiadzkim. Najczęściej uświadamiali sobie, że jest to Jezus po jakimś konkretnym geście czy znaku - po sposobie, w~jaki wypowiada imię, po tym, jak łamie chleb, po śladach męki. Im bardziej jesteśmy uważni, tym szybciej jesteśmy w~stanie Go rozpoznać. Jednocześnie musimy mieć w~sobie gotowość na to, by przyjąć Boga takim, jakim aktualnie chce się nam objawić.
 
 Przeczytajmy:
 
@@ -84,11 +84,11 @@ W Piśmie Świętym możemy znaleźć wiele różnych imion Boga, dwa podstawowe
 
 .. note:: Te dwa określenia pojawiają się w~ST dlatego, że wyróżnia się kilka źródeł pisanych tekstów ST: elohistyczne (E), jahwistyczne (J), deuteronomiczne (D) i~kapłańskie (P). Powstawały w~różnych okresach, kontekstach i~czasem w~opozycji do siebie. Zakłada się, że Elohim i~Jahwe są najstarsze, i~tak, można wyróżnić w~Elohim Boga bardziej transcendentnego, nieprzystępnego, czasem wręcz nie-litościwego, w~Jahwe bardziej osobowego, w~relacji, co więcej relacji do narodu (grupy etnicznej - Abraham) nie do ...państwa (to bardziej widać w~źródle Deuteronomicznym - np. w~tekstach o~królach).
 
-- Co Bóg mówi o~sobie przedstawiając się jako Ten, który jest?
+- Co Bóg mówi o~sobie, przedstawiając się jako Ten, który jest?
 - Dlaczego wybrał akurat ten moment historii zbawienia, żeby objawić człowiekowi Swoje imię?
 - Jakie jest moje doświadczenie Boga Elohim, a~jakie Boga Jahwe?
 
-Bóg chciał nam przekazać, że istotą Jego istnienia jest po prostu bycie: obecność wypełniona uważnością i~świadomością w~relacji do drugiej osoby (w ramach Trójcy Świętej czy też w~odniesieniu do człowieka). Ponieważ jesteśmy Stworzeni na Jego obraz i~podobieństwo, można powiedzieć, że naszym podstawowym, swoistym pra-powołaniem również jest bycie.
+Bóg chciał nam przekazać, że istotą Jego istnienia jest po prostu bycie: obecność wypełniona uważnością i~świadomością w~relacji do drugiej osoby (w ramach Trójcy Świętej czy też w~odniesieniu do człowieka). Ponieważ jesteśmy stworzeni na Jego obraz i~podobieństwo, można powiedzieć, że naszym podstawowym, swoistym pra-powołaniem również jest bycie.
 
 - Człowiek, który jest. Ja, który jestem - co to dla mnie znaczy?
 - W~jaki sposób możemy realizować swoje powołanie do tego, żeby być?
@@ -96,4 +96,4 @@ Bóg chciał nam przekazać, że istotą Jego istnienia jest po prostu bycie: ob
 Zakończenie i~zastosowanie
 ==========================
 
-Zaraz przejdziemy na modlitwę wieczorną. Staniemy w~obecności Boga, który Jest i~sami będziemy chcieli przede wszystkim być tam dla Niego. Postarajmy się o~to, aby przeżyć tę modlitwę jak najbardziej świadomie i~uważnie, niech to nie będzie czas, który po prostu “jakoś przeleci”, ale moment autentycznego trwania przy Nim. Zapamiętajmy z~tej modlitwy choćby jeden szczegół, jedną myśl czy odczucie, które zapiszemy w~notatniku i~którym podzielimy się na kolejnym spotkaniu grupowym.
+Zaraz przejdziemy na modlitwę wieczorną. Staniemy w~obecności Boga, który Jest, i~sami będziemy chcieli przede wszystkim być tam dla Niego. Postarajmy się o~to, aby przeżyć tę modlitwę jak najbardziej świadomie i~uważnie, niech to nie będzie czas, który po prostu “jakoś przeleci”, ale moment autentycznego trwania przy Nim. Zapamiętajmy z~tej modlitwy choćby jeden szczegół, jedną myśl czy odczucie, które zapiszemy w~notatniku i~którym podzielimy się na kolejnym spotkaniu grupowym.
