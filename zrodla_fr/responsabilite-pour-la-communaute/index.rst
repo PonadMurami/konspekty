@@ -10,7 +10,7 @@ Lieu de création des schémas :
 Groupe cible :
     Oasis paroissiale, de la pré-oasis à la formation avant le 3ème degré.
 Description de la retraite :
-    Retraite paroissiale organisée par la diaconie locale visant à intégrer et à accroître la conscience de la responsabilité pour sa communauté. La retraite a été créée dans le cadre des voyages d'intégration traditionnels de la communauté. L'idée est née d'approfondir l'intégration en ajoutant un fil conducteur de formation. C'était donc (pratiquement) la première retraite de week-end que nous avons organisée - d'où une seule réunion de groupe. Les retours que nous avons reçus alors de nos participants sont devenus pour nous une motivation pour développer cette forme.
+    Retraite paroissiale organisée par la diaconie locale, visant à souder le groupe et à faire grandir la conscience de la responsabilité pour sa communauté. La retraite est née dans le cadre des séjours d'intégration traditionnels de la communauté. L'idée est venue d'approfondir l'intégration en y ajoutant un fil de formation. C'était donc (pratiquement) la première retraite de week-end que nous organisions - d'où une seule rencontre de groupe. Les retours que nous avons alors reçus de nos participants nous ont motivés à développer cette formule.
 
 .. only:: html
 
