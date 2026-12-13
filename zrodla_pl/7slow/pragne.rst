@@ -7,12 +7,12 @@ Cel spotkania + wprowadzenie dla animatora
 ==========================================
 
 
-Spotkanie o~pragnieniach ma bezpośrednio przygotować nas do spotkania z~Chrystusem w~Eucharystii, podczas modlitwy wieczornej. Dla niektórych uczestników spotkanie może być krępujące, bo w~swoim życiu mogli systematycznie zapominać o~tym czego oni pragną na rzecz pragnień osób wokół nich. Nie chcemy w~czasie 1h 10 minut wykonywać pracy terapeutycznej - to nie jest cel animatorów. Chcemy natomiast przekazać uczestnikom, że warto z~tematem pragnień pójść do Jezusa i~z nim o~tym pogadać.
+Spotkanie o~pragnieniach ma bezpośrednio przygotować nas do spotkania z~Chrystusem w~Eucharystii, podczas modlitwy wieczornej. Dla niektórych uczestników spotkanie może być krępujące, bo w~swoim życiu mogli systematycznie zapominać o~tym, czego oni pragną na rzecz pragnień osób wokół nich. Nie chcemy w~czasie 1h 10 minut wykonywać pracy terapeutycznej - to nie jest cel animatorów. Chcemy natomiast przekazać uczestnikom, że warto z~tematem pragnień pójść do Jezusa i~z nim o~tym pogadać.
 
 Cele spotkania:
     - uświadomić sobie swoje pragnienia
     - zobaczyć, że Jezus też pragnie
-    - zobaczyć czego Jezus pragnie
+    - zobaczyć, czego Jezus pragnie
 
 
 Nasze pragnienia
@@ -20,7 +20,7 @@ Nasze pragnienia
 
 .. note:: Proponujemy modlitwę do Ducha Świętego z~prośbą o~to, aby ukazał nam w~nowym świetle nasze pragnienia.
 
-W wierze temat pragnień i~woli jest co najmniej skomplikowany. Słuchając uważnie tego, co zawarte jest w~Piśmie Świętym, a~tym bardziej w~różnych pobożnych modlitwach i~pieśniach można dojść do (mylnego) wrażenia, że człowiek religijny nie powinien mieć żadnych pragnień oraz woli. Mówimy “Bądź wola Twoja” w~Modlitwie Pańskiej. Chrystus w~Ogrójcu modli się “ale nie moja wola niech się stanie”. W~konfesjonale można usłyszeć o~“nieuporządkowanych pragnieniach”.
+W wierze temat pragnień i~woli jest co najmniej skomplikowany. Słuchając uważnie tego, co zawarte jest w~Piśmie Świętym, a~tym bardziej w~różnych pobożnych modlitwach i~pieśniach, można dojść do (mylnego) wrażenia, że człowiek religijny nie powinien mieć żadnych pragnień oraz woli. Mówimy “Bądź wola Twoja” w~Modlitwie Pańskiej. Chrystus w~Ogrójcu modli się “ale nie moja wola niech się stanie”. W~konfesjonale można usłyszeć o~“nieuporządkowanych pragnieniach”.
 
 .. note:: Znalezione w~internecie na forum w~czasie przygotowywania tego konspektu: “Nienawidzę tej modlitwy, ale jeżeli tak wygląda właśnie Boża wola, to cóż, trzeba się dostosować do niej.”
 
@@ -33,13 +33,13 @@ Dzisiaj na spotkaniu chcemy porozmawiać o~pragnieniach ludzi wierzących. Przec
 - O~jakim pragnieniu mówi Samarytanka, a~o jakim Jezus?
 - Chrystus mówi o~usunięciu (wygumowaniu) pragnienia z~życia, czy o~jego stałym zaspokojeniu (czy wręcz ciągłym zaspokajaniu)?
 
-Cała rozmowa rozpoczyna się od wody czyli od potrzeby zaspokojenia pragnienia biologicznego. Chrystus jednak bardzo szybko od tego powszechnego doświadczenia ludzi żyjących na Bliskim Wschodzie (jak i~zresztą wszystkich ludzi w~ogóle) przechodzi głębiej.
+Cała rozmowa rozpoczyna się od wody, czyli od potrzeby zaspokojenia pragnienia biologicznego. Chrystus jednak bardzo szybko od tego powszechnego doświadczenia ludzi żyjących na Bliskim Wschodzie (jak i~zresztą wszystkich ludzi w~ogóle) przechodzi głębiej.
 
     Gdyż ten sam Bóg, który oświadcza, że nie musi nam wcale mówić, czy jest głodny, nie wahał się żebrać u~Samarytanki o~trochę wody. Był spragniony... Lecz mówiąc “Daj mi pić”, Stworzyciel domagał się właśnie miłości od swego biednego stworzenia. Był spragniony miłości... Ach! Czuję to bardziej niż kiedykolwiek: Jezusowi chce się pić
 
-    -— św. Matka Teresa z~Kalkuty
+    -- św. Matka Teresa z~Kalkuty
 
-Chrystus pokazuje człowiekowi swoje pragnienia. Tak jak do Samarytanki, podchodzi do każdego z~nas i~mówi czego pragnie. W~ten sposób prowokuje w~nas ważne pytania o~to czego my sami pragniemy.
+Chrystus pokazuje człowiekowi swoje pragnienia. Tak jak do Samarytanki, podchodzi do każdego z~nas i~mówi, czego pragnie. W~ten sposób prowokuje w~nas ważne pytania o~to, czego my sami pragniemy.
 
 .. note:: Nie próbujmy tych pytań ścinać. Jeżeli w~spotkaniu nie wyjdziemy od własnych pragnień to spotkanie może być “puste”.
 
@@ -49,7 +49,7 @@ Chrystus pokazuje człowiekowi swoje pragnienia. Tak jak do Samarytanki, podchod
 
 Rozpoczęliśmy dzisiejsze spotkanie od lekko prowokacyjnego pokazania ludzi wierzących jako osób, które “ignorują swoje pragnienia” w~imię źle pojętej religijności. Teraz widzimy wyraźnie Chrystusa, który kieruje nas w~stronę refleksji nad własnymi pragnieniami. Czy jest to “nowość” w~Nowym Testamencie? Bynajmniej. Przeczytajmy:
 
-    Jak długo, Panie, całkiem o~mnie nie będziesz pamiętał?  Dokąd kryć będziesz przede mną oblicze? Dokąd w~mej duszy będę przeżywał wahania, a~w moim sercu codzienną zgryzotę? Jak długo mój wróg nade mnie będzie się wynosił? Spojrzyj, wysłuchaj, Panie, mój Boże! Oświeć moje oczy, bym nie zasnął w~śmierci.
+    Jak długo, Panie, całkiem o~mnie nie będziesz pamiętał? Dokąd kryć będziesz przede mną oblicze? Dokąd w~mej duszy będę przeżywał wahania, a~w moim sercu codzienną zgryzotę? Jak długo mój wróg nade mnie będzie się wynosił? Spojrzyj, wysłuchaj, Panie, mój Boże! Oświeć moje oczy, bym nie zasnął w~śmierci.
 
     -- Ps 13,2-4
 
@@ -81,7 +81,7 @@ Przeczytajmy:
 
     -- Ps 22,16
 
-A może chodzi Jezusowi o~fragment z~innego psalmu. Przeczytajmy:
+A może chodzi Jezusowi o~fragment z~innego psalmu? Przeczytajmy:
 
     Wysłuchaj mnie, Panie, bo Twoja łaska pełna jest dobroci; wejrzyj na mnie w~ogromie swego miłosierdzia! Nie kryj swego oblicza przed Twoim sługą; prędko mnie wysłuchaj, bo jestem w~ucisku. Zbliż się do mnie i~wybaw mnie; uwolnij mnie przez wzgląd na moich wrogów! Ty znasz moją hańbę, mój wstyd i~mą niesławę; wszyscy, co mnie dręczą, są przed Tobą. Hańba złamała moje serce i~sił mi zabrakło, na współczującego czekałem, ale go nie było, i~na pocieszających, lecz ich nie znalazłem. **Dali mi jako pokarm truciznę, a~gdy byłem spragniony, poili mnie octem**.
 
@@ -101,7 +101,7 @@ Opowiedzieliśmy sobie o~naszych pragnieniach. Zobaczyliśmy, że nasze pragnien
 - Jak to jest słyszeć o~czyichś pragnieniach?
 - Jak to jest mówić o~swoich pragnieniach?
 
-Dzielenie się swoimi pragnieniami to jeden z~podstawowych “budulców” głębokich relacji międzyosobowych. Wiele osób zna moje osiągnięcia i~wady, mój styl mówienia i~nawyki. Takie rzeczy stanowią “przestrzeń publiczną” mojej osoby. O~tym kto zna moje pragnienia decyduję sam. Dzielenie się pragnieniami jest jednym z~wyróżników relacji przyjaźni.
+Dzielenie się swoimi pragnieniami to jeden z~podstawowych “budulców” głębokich relacji międzyosobowych. Wiele osób zna moje osiągnięcia i~wady, mój styl mówienia i~nawyki. Takie rzeczy stanowią “przestrzeń publiczną” mojej osoby. O~tym, kto zna moje pragnienia decyduję sam. Dzielenie się pragnieniami jest jednym z~wyróżników relacji przyjaźni.
 
 Chrystus chce z~nami relacji. Chce poznać nasze pragnienia, serce, ale chce też odwrotnie - byśmy my poznali Jego pragnienia. Czasami poznanie nawzajem swoich pragnień zajmuje wiele czasu i~nawet po wielu latach będzie wciąż niejedno do odkrycia.
 
@@ -114,13 +114,13 @@ Spróbujmy w~takim kontekście pomyśleć o~Jezusie:
 .. note:: Jeżeli grupa ma problem z~przypomnieniem sobie fragmentów animator musi być przygotowany, aby podać parę przykładów: Jezus pragnął uzdrawiać, pragnął nas nauczać, pragnął nas zbawić itd. Jeżeli punkt “nie leży” to przejdźmy po prostu po czymś takim do czytania fragmentów w~dalszej części konspektu.
 
 - Przychodzi do Ciebie znajomy i~zadaje “proste pytanie”: “Czego pragnął Jezus?” - co odpowiadasz?
-- Jakie kojarzymy momenty z~życia Jezusa (fragmenty z~Pisma Świętego) pokazujące nam czego pragnie Jezus?
+- Jakie kojarzymy momenty z~życia Jezusa (fragmenty z~Pisma Świętego) pokazujące nam, czego pragnie Jezus?
 
-Bóg bardzo otwarcie dzieli się z~nami swoimi pragnieniami. Nie mamy Boga, który tworzy zagadki i~zastanawia się czy poprawnie rozszyfrujemy poprawny wynik. Chrystus przez całe swoje życie “mówił prosto z~mostu” o~co mu chodzi i~po co przyszedł.
+Bóg bardzo otwarcie dzieli się z~nami swoimi pragnieniami. Nie mamy Boga, który tworzy zagadki i~zastanawia się, czy poprawnie rozszyfrujemy poprawny wynik. Chrystus przez całe swoje życie “mówił prosto z~mostu”, o~co mu chodzi i~po co przyszedł.
 
 Przeczytajmy:
 
-    Przyszedłem rzucić ogień* na ziemię i~jakże bardzo pragnę, żeby on już zapłonął.
+    Przyszedłem rzucić ogień na ziemię i~jakże bardzo pragnę, żeby on już zapłonął.
 
     -- Łk 12,49
 
@@ -154,7 +154,7 @@ Przeczytajmy:
 
     Ja za nimi proszę – nie proszę za światem. Proszę za tymi, których Mi powierzyłeś, gdyż należą do Ciebie. Wszystko, co jest moje, jest Twoje, a~to, co Twoje, jest moje. Ja w~nich doznałem chwały. I~już nie jestem na świecie, lecz oni są na świecie. Ja wracam do Ciebie. Ojcze Święty, strzeż ich w~imię Twoje, które Mi dałeś, aby byli jedno jak My. Kiedy byłem z~nimi, chroniłem ich w~imię Twoje, które Mi dałeś, i~ich ustrzegłem. Żaden z~nich się nie zagubił, poza synem zatracenia, aby wypełniło się Pismo. Teraz wracam do Ciebie, a~mówię to na świecie, aby wypełniała ich moja radość. Ja przekazałem im Twoją naukę, a~świat ich znienawidził, gdyż nie należą do świata, podobnie jak i~Ja nie należę do tego świata. Nie proszę, abyś ich zabrał ze świata, lecz abyś ich ustrzegł przed złem. Oni nie należą do świata, tak jak i~Ja nie należę do tego świata. Uświęć ich przez prawdę! Twoja nauka jest prawdą. Podobnie jak Mnie posłałeś na świat, tak i~Ja ich posłałem na świat. Ja uświęcam się za nich, aby i~oni zostali uświęceni w~prawdzie. Proszę Cię nie tylko za nimi, lecz także za tymi, którzy uwierzą we Mnie dzięki ich nauczaniu, aby wszyscy byli jedno. Podobnie jak Ty, Ojcze, we Mnie, a~Ja w~Tobie, tak i~oni niech będą w~Nas, aby świat uwierzył, że to Ty Mnie posłałeś. Obdarzyłem ich chwałą, jaką otrzymałem od Ciebie, aby byli jedno, podobnie jak My jedno jesteśmy. Ja w~nich, a~Ty we Mnie – niech staną się doskonałą jednością, aby świat poznał, że to Ty Mnie posłałeś i~tak ich umiłowałeś, jak Mnie umiłowałeś. Ojcze, pragnę, aby ci, których Mi powierzyłeś, byli ze Mną tam, gdzie Ja jestem, aby oglądali moją chwałę, którą Mnie obdarzyłeś. Umiłowałeś Mnie bowiem przed stworzeniem świata.
 
-    -- J 17, 9-24
+    -- J 17,9-24
 
 - O~co Chrystus prosi dla nas?
 - Co dla mnie oznacza wybór przez Chrystusa jedności jako głównego pragnienia?
@@ -164,7 +164,7 @@ Jako podsumowanie przeczytajmy:
 
     To są proste wyjaśnienia; mają sens, trzymają się faktów. Jednakże jeszcze raz pozwólcie mi zasugerować coś jeszcze bardziej ubogacającego nasze rozumienie Kalwarii. Wiąże się to z~Janem Ewangelistą i~jego symboliką. Mam tu na myśli częste używanie przez niego słów i~zwrotów, które sugerują więcej, niż mogą wyraźnie powiedzieć. Jak możemy połączyć Jezusowe „Pragnę” z~własną symboliką Jana?
 
-    Zacznijmy od wydarzenia ewangelicznego na pewno wam znanego. Pamiętacie, jak Piotr, by ochronić Jezusa, dobył miecza i~odciął prawe ucho Malchusowi, słudze arcykapłana. Co Jezus powiedział do Piotra? „Schowaj miecz do pochwy. Czyż nie mam pić kielicha, który Mi podał Ojciec?” (J 18, 11). Jaki kielich? Cierpienie i~śmierć. Przypomnijcie sobie, jak Jezus klęczał w~ogrodzie Getsemani pokryty krwawym potem, ponieważ Jego ciało wzdragało się przed cierpieniem, przed śmiercią, a~jednak się modlił: ,,Ojcze, jeśli chcesz, zabierz ode Mnie ten kielich! Jednak nie moja wola, lecz Twoja niech się stanie” (Łk 22, 42). Na krzyżu samo pragnienie fizyczne, pragnienie takie, jakie się czuje po dniu bez wody na pustyni, było zaiste ogromne; lecz nie pragnienie fizyczne przeważało w~umyśle Jezusa. Ponad wszystko Jezus pragnął wypić kielich cierpienia i~śmierci, wypić go do ostatniej kropli. Dlaczego? Dlatego, że tylko wtedy, kiedy zakosztował gorzkiego wina śmierci, wola Jego Ojca została wypełniona.
+    Zacznijmy od wydarzenia ewangelicznego na pewno wam znanego. Pamiętacie, jak Piotr, by ochronić Jezusa, dobył miecza i~odciął prawe ucho Malchusowi, słudze arcykapłana. Co Jezus powiedział do Piotra? „Schowaj miecz do pochwy. Czyż nie mam pić kielicha, który Mi podał Ojciec?” (J 18, 11). Jaki kielich? Cierpienie i~śmierć. Przypomnijcie sobie, jak Jezus klęczał w~ogrodzie Getsemani pokryty krwawym potem, ponieważ Jego ciało wzdragało się przed cierpieniem, przed śmiercią, a~jednak się modlił: „Ojcze, jeśli chcesz, zabierz ode Mnie ten kielich! Jednak nie moja wola, lecz Twoja niech się stanie” (Łk 22, 42). Na krzyżu samo pragnienie fizyczne, pragnienie takie, jakie się czuje po dniu bez wody na pustyni, było zaiste ogromne; lecz nie pragnienie fizyczne przeważało w~umyśle Jezusa. Ponad wszystko Jezus pragnął wypić kielich cierpienia i~śmierci, wypić go do ostatniej kropli. Dlaczego? Dlatego, że tylko wtedy, kiedy zakosztował gorzkiego wina śmierci, wola Jego Ojca została wypełniona.
 
     Co zatem było najgłębszym pragnieniem Jezusa, o~wiele większym niż pragnienie wody lub wina? Po prostu, pragnął wypełnić to, po co się narodził. Bardziej niż czegokolwiek innego w~życiu pragnął śmierci. Za nas. Z~czystej miłości.
 
@@ -173,7 +173,7 @@ Jako podsumowanie przeczytajmy:
 Eucharystia - spotkanie pragnień
 ================================
 
-Skoro wiemy, że my pragniemy Boga i~że Bóg pragnie się spotkać z~nami powstaje pytanie jak możemy się spotkać. Gdzie możemy się spotkać. Grzech jest tym co rozdzieliło człowieka od Boga.
+Skoro wiemy, że my pragniemy Boga i~że Bóg pragnie się spotkać z~nami, powstaje pytanie, jak możemy się spotkać. Gdzie możemy się spotkać? Grzech jest tym, co rozdzieliło człowieka od Boga.
 
 - W~jakich okolicznościach najłatwiej spotkać mi się z~osobowym Bogiem?
 - Jaki element Mszy Świętej jest dla nas najbardziej osobisty? Kiedy jest to osobowe spotkanie?
@@ -188,11 +188,11 @@ Struktura Liturgii Słowa:
 
 Dzisiaj wieczorem będziemy przeżywać kulminacyjny punkt rekolekcji. Po wsłuchaniu się w~7 słów Jezusa chcemy spotkać się z~Chrystusem w~Eucharystii.
 
-Dokumenty Soborowe mówiąc o~Eucharystii posługują się pojęciem, że jest ona "**źródłem** i~zarazem szczytem całego życia chrześcijańskiego" (Sobór Watykański II, konst. Lumen gentium, 11). "Inne zaś sakramenty, tak jak wszystkie kościelne posługi i~dzieła apostolstwa, wiążą się ze świętą Eucharystią i~do niej zmierzają. W~Najświętszej bowiem Eucharystii zawiera się całe duchowe dobro Kościoła, a~mianowicie sam Chrystus, nasza Pascha" (Sobór Watykański II, dekret Presbyterorum ordinis, 5). I~choć pewno wszyscy to czujemy to wiemy z~praktyki, że do takiego przeżywania Mszy Świętej dojrzewamy stopniowo i~nie zawsze postrzegamy ją w~ten sposób.
+Dokumenty Soborowe mówiąc o~Eucharystii posługują się pojęciem, że jest ona "**źródłem** i~zarazem szczytem całego życia chrześcijańskiego" (Sobór Watykański II, konst. Lumen gentium, 11). "Inne zaś sakramenty, tak jak wszystkie kościelne posługi i~dzieła apostolstwa, wiążą się ze świętą Eucharystią i~do niej zmierzają. W~Najświętszej bowiem Eucharystii zawiera się całe duchowe dobro Kościoła, a~mianowicie sam Chrystus, nasza Pascha" (Sobór Watykański II, dekret Presbyterorum ordinis, 5). I~choć pewno wszyscy to czujemy, to wiemy z~praktyki, że do takiego przeżywania Mszy Świętej dojrzewamy stopniowo i~nie zawsze postrzegamy ją w~ten sposób.
 
 Przeczytajmy:
 
-    Źródło pragnie aby z~niego pić
+    Źródło pragnie, aby z~niego pić
 
     -- św. Grzegorz z~Nyssy
 
@@ -220,7 +220,7 @@ Przeczytajmy:
 
 Przeczytajmy:
 
-    Wtedy rzekł do nich: «**Gorąco pragnąłem spożyć Paschę z~wami, zanim będę cierpiał**. Albowiem powiadam wam: Już jej spożywać nie będę, aż się spełni w~królestwie Bożym». Potem wziął kielich i~odmówiwszy dziękczynienie rzekł: «Weźcie go i~podzielcie między siebie; albowiem powiadam wam: odtąd nie będę już pił z~owocu winnego krzewu, aż przyjdzie królestwo Boże». Następnie wziął chleb, odmówiwszy dziękczynienie połamał go i~podał mówiąc: «To jest Ciało moje, które za was będzie wydane: to czyńcie na moją pamiątkę!» Tak samo i~kielich po wieczerzy, mówiąc: «Ten kielich to Nowe Przymierze we Krwi mojej, która za was będzie wylana
+    Wtedy rzekł do nich: «**Gorąco pragnąłem spożyć Paschę z~wami, zanim będę cierpiał**. Albowiem powiadam wam: Już jej spożywać nie będę, aż się spełni w~królestwie Bożym». Potem wziął kielich i~odmówiwszy dziękczynienie rzekł: «Weźcie go i~podzielcie między siebie; albowiem powiadam wam: odtąd nie będę już pił z~owocu winnego krzewu, aż przyjdzie królestwo Boże». Następnie wziął chleb, odmówiwszy dziękczynienie połamał go i~podał mówiąc: «To jest Ciało moje, które za was będzie wydane: to czyńcie na moją pamiątkę!» Tak samo i~kielich po wieczerzy, mówiąc: «Ten kielich to Nowe Przymierze we Krwi mojej, która za was będzie wylana»
 
     -- Łk 22,15-20
 
@@ -230,14 +230,14 @@ Do tej pory rozmawialiśmy o~pragnieniach Jezusa i~naszych indywidualnych. Te dw
 
 Przeczytajmy:
 
-    Jeśli więc jest jakieś napomnienie w~Chrystusie, jeśli - jakaś moc przekonująca Miłości, jeśli jakiś udział w~Duchu, jeśli jakieś serdeczne współczucie - dopełnijcie mojej radości przez to, że będziecie mieli te same dążenia: tę samą miłość i~wspólnego ducha, pragnąc tylko jednego, a~niczego nie pragnąc dla niewłaściwego współzawodnictwa ani dla próżnej chwały, lecz w~pokorze oceniając jedni drugich za wyżej stojących od siebie(..) To dążenie niech was ożywia; ono też było w~Chrystusie Jezusie. On, istniejąc w~postaci Bożej, nie skorzystał ze sposobności, aby na równi być z~Bogiem, lecz ogołocił samego siebie, przyjąwszy postać sługi, stawszy się podobnym do ludzi. A~w zewnętrznym przejawie, uznany za człowieka, uniżył samego siebie, stawszy się posłusznym aż do śmierci - i~to śmierci krzyżowej
+    Jeśli więc jest jakieś napomnienie w~Chrystusie, jeśli - jakaś moc przekonująca Miłości, jeśli jakiś udział w~Duchu, jeśli jakieś serdeczne współczucie - dopełnijcie mojej radości przez to, że będziecie mieli te same dążenia: tę samą miłość i~wspólnego ducha, pragnąc tylko jednego, a~niczego nie pragnąc dla niewłaściwego współzawodnictwa ani dla próżnej chwały, lecz w~pokorze oceniając jedni drugich za wyżej stojących od siebie (...) To dążenie niech was ożywia; ono też było w~Chrystusie Jezusie. On, istniejąc w~postaci Bożej, nie skorzystał ze sposobności, aby na równi być z~Bogiem, lecz ogołocił samego siebie, przyjąwszy postać sługi, stawszy się podobnym do ludzi. A~w zewnętrznym przejawie, uznany za człowieka, uniżył samego siebie, stawszy się posłusznym aż do śmierci - i~to śmierci krzyżowej
 
-    -- Flp 2,2-8
+    -- Flp 2,1-8
 
 - Co jest “dopełnieniem radości” św. Pawła?
-- Jak często patrzysz na innych we Wspólnocie Kościoła jako na pragnących tego samego co Ty?
+- Jak często patrzysz na innych we Wspólnocie Kościoła jako na pragnących tego samego, co Ty?
 
-Pragnienia są czymś niebywale osobistym, wyróżnikiem relacji. Od tego zaczęliśmy nasze spotkanie. Ludzie wierzący rozszerzają serca i~odkrywają, że “najgłębsze i~najintymniejsze pragnienia” ich serc wcale nie są niezrozumiałe dla innych wokół. To zmienia wszystko. Bliźni od tej pory nie jest osobą, która jest współużytkownikiem tej samej przestrzeni życiowej co my. Bliźni to osoba, która w~głębi jest taka sama jak ja. Ma takie samo pragnienie miłości i~spotkania z~Bogiem. Każdy z~nas jest osobnym mikrokosmosem, tajemnicą, indywidualnością, ale to jedno nas łączy: wszyscy pragniemy Boga i~miłości bardziej niż czegokolwiek innego. Jedni z~nas to już wiedzą i~tak nazywają, inni czują to, ale nie wiedzą jak to wyrazić. Jesteśmy na różnym etapie tego samego dążenia.
+Pragnienia są czymś niebywale osobistym, wyróżnikiem relacji. Od tego zaczęliśmy nasze spotkanie. Ludzie wierzący rozszerzają serca i~odkrywają, że “najgłębsze i~najintymniejsze pragnienia” ich serc wcale nie są niezrozumiałe dla innych wokół. To zmienia wszystko. Bliźni od tej pory nie jest osobą, która jest współużytkownikiem tej samej przestrzeni życiowej, co my. Bliźni to osoba, która w~głębi jest taka sama jak ja. Ma takie samo pragnienie miłości i~spotkania z~Bogiem. Każdy z~nas jest osobnym mikrokosmosem, tajemnicą, indywidualnością, ale to jedno nas łączy: wszyscy pragniemy Boga i~miłości bardziej niż czegokolwiek innego. Jedni z~nas to już wiedzą i~tak nazywają, inni czują to, ale nie wiedzą, jak to wyrazić. Jesteśmy na różnym etapie tego samego dążenia.
 
 - W~jaki sposób możemy sobie w~tej “wspólnocie pragnących” pomóc?
 - Co takie spojrzenie na innych wokół mnie zmienia?
