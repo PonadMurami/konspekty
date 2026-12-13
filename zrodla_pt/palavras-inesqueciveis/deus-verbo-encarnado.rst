@@ -127,7 +127,7 @@ Todos ouvimos as mesmas palavras de Deus. Todos vivemos no mesmo mundo. Mas aqui
 
 **Exercício**
 
-.. note:: Este exercício não é mais do que um Vasteras avançado com um toque artístico ;)
+.. note:: Este exercício não é mais do que um Västerås avançado com um toque artístico ;)
 
 Vamos agora preparar um "mapa de palavras". Cada um de vós vai receber o mesmo fragmento de texto. Vamos copiá-lo, mas "à nossa maneira" - alterando-o graficamente, mas sem lhe mudar o conteúdo.
 

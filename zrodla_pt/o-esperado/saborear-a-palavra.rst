@@ -24,7 +24,7 @@ Começamos por perguntar aos participantes se alguma das leituras ouvidas na Cel
 
 Depois pedimos que cada um escolha precisamente essa leitura que de alguma maneira mais o atrai. Queremos olhar para ela mais de perto. Estar um momento com essa Palavra. Meditá-la e até "tocá-la". Experimentar. Pode-se fazer de várias maneiras. Queremos agora discutir algumas delas.
 
-**Método Vasteras**
+**Método Västerås**
 
 Este método consiste em ler um determinado fragmento e marcar nele os pensamentos que:
 
