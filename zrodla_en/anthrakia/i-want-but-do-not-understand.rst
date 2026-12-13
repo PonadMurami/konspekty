@@ -14,27 +14,27 @@ Let each of us write three sentences about our life on a piece of paper. Two of 
 
 .. note:: It is essential to write down the sentences in order to read each of them with the same ease and speed. Otherwise, a made-up sentence might be easy to recognize by the very way it is presented.
 
-- What knowledge gained about someone else in the group surprised me the most? Why?
+- What did I learn about someone else in the group that surprised me the most? Why?
 - If you had to name the most important event of your life in the last year, what would you point to?
 
-God Incomprehensible
-====================
+The Incomprehensible God
+========================
 
-The starting point for our retreat is accompanying St. Peter near Caesarea Philippi. It is the place of St. Peter’s great mistake, and consequently also his great surprise. Although the passage seems undeniably difficult and painful for St. Peter, there is a lot of light in it. St. Peter must have been strongly surprised by the words of Jesus Christ — both those of “praise” and those of “rebuke” (!):
+The starting point for our retreat is accompanying St. Peter near Caesarea Philippi. It is the place of St. Peter’s great mistake, and consequently also his great surprise. Although the passage seems undeniably difficult and painful for St. Peter, there is a lot of light in it. St. Peter must have been greatly surprised by the words of Jesus Christ — both those of “praise” and those of “rebuke” (!):
 
 Let us read:
 
-    Now when Jesus came into the district of Caesarea Philippi, he asked his disciples, “Who do men say that the Son of man is?” (...) Simon Peter replied, “You are the Christ, the Son of the living God.” And Jesus answered him, “Blessed are you, Simon Bar-Jona! For flesh and blood has not revealed this to you, but my Father who is in heaven. And I tell you, you are Peter, and on this rock I will build my church, and the powers of death shall not prevail against it. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven.” (...) And Peter took him and began to rebuke him, saying, “God forbid, Lord! This shall never happen to you.” But he turned and said to Peter, “Get behind me, Satan! You are a hindrance to me; for you are not on the side of God, but of men.”
+    He said to them, “But who do you say that I am?” Simon Peter replied, “You are the Christ, the Son of the living God.” And Jesus answered him, “Blessed are you, Simon Bar-Jona! For flesh and blood has not revealed this to you, but my Father who is in heaven. And I tell you, you are Peter, and on this rock I will build my church, and the powers of death shall not prevail against it. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven.” (...) And Peter took him and began to rebuke him, saying, “God forbid, Lord! This shall never happen to you.” But he turned and said to Peter, “Get behind me, Satan! You are a hindrance to me; for you are not on the side of God, but of men.”
 
     -- Mt 16:13-27
 
-- How does the Incomprehensible surprise me currently in life?
+- How is the Incomprehensible One surprising me in my life right now?
 
 It is not just a one-sided surprise! Jesus also seems to be “surprised” that one of the apostles answered his question so precisely.
 
-- In what moment did we surprise ourselves (or others) in spiritual matters?
+- When have we surprised ourselves (or others) in spiritual matters?
 
-This “mutual surprising” of man and the Highest reflects the dynamics of the God-Man relationship.
+This “mutual surprise” between man and the Most High reflects the dynamics of the relationship between God and man.
 
 A Step to the Summit, Not the End
 =================================
@@ -45,10 +45,10 @@ St. Cyprian comments on this surprise in spiritual life from a distance, showing
 
     -- St. Cyprian, *De unitate Ecclesiae*
 
-This is a strong warning never to lose vigilance. St. Peter, although he was close, made a consistent decision to walk with Jesus for 3 years (!), was still far from the summit. Such a perspective, however, allows us to discharge a certain kind of tension that may be in us — faith is a process, I don’t have to be perfect yet, steps count, it counts whether here and now I am seeking the Good.
+This is a strong warning never to let our guard down. St. Peter - although he was close and had steadfastly chosen to walk with Jesus for 3 years (!) - was still far from the summit. Yet this perspective lets us release a certain tension that may be in us — faith is a process, I don’t have to be perfect already; the steps count, what counts is whether here and now I am seeking the Good.
 
 - What does my readiness to “not understand” faith and love look like?
-- What things help me not to fall into the “devil’s snares” of seeking fulfillment not where it is?
+- What things help me not to fall into the “devil’s snares” of seeking fulfillment where it is not to be found?
 
 Sharing the Text
 ================
@@ -64,4 +64,4 @@ Application
 
 We do not want to impose an application from this meeting on participants. However, if possible, it would be good for everyone to find their own application and share it with the rest of the group.
 
-The author of the outline simultaneously notes significant benefits from seeking an application achievable within the next 48h.
+The author of the outline also notes the considerable benefit of looking for an application that can be carried out within the next 48 hours.
