@@ -10,11 +10,11 @@ Local de criação dos esquemas:
 Grupo-alvo:
     Retiros abertos para pessoas dos 13 aos 23 anos
 Descrição dos retiros:
-    SEM DESCRIÇÃO
+    Os retiros -- a partir da pergunta "porque estais a olhar para o céu?" -- conduzem do desenvolvimento integral na vida quotidiana até à descoberta da própria espiritualidade e do carisma de vida. Terminam com uma reflexão sobre o Cenáculo, o envio, a descida do Espírito Santo e a colaboração da nossa vontade com a ação do Espírito na Igreja.
 
 .. only:: html
 
-    .. rubric:: Índice dos esquemas dos encontros em grupos
+    .. rubric:: Lista de esquemas de encontros em grupos
 
 .. toctree::
    desenvolvimento-tridimensional.rst
