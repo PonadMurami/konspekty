@@ -60,9 +60,9 @@ Niepoznana przestrzeń
 
 Porozmawialiśmy o~tym, co aktualnie jest naszą poznaną i~oswojoną przestrzenią. Ale tak jak dziecko z~czasem odkrywa, że świat jest większy niż łono matki, dany pokój czy dom, tak samo w~nas bardzo często pojawia się poczucie, że jest coś więcej niż tylko to, co poznaliśmy do tej pory. Człowiek od wieków, wpatrując się w~niebo, zadawał sobie pytanie o~granice znanego świata i~o~to, co znajduje się daleko za horyzontem. Św. Augustyn powiedział: „Stworzyłeś nas bowiem jako skierowanych ku Tobie. I~niespokojne jest serce nasze, dopóki w~Tobie nie spocznie”. Istnieje w~nas pewna nienazwana tęsknota. Przeczytajmy:
 
-    Mężowie ateńscy - przemówił Paweł stanąwszy w~środku Areopagu widzę, że jesteście pod każdym względem bardzo religijni. Przechodząc bowiem i~oglądając wasze świętości jedną po drugiej, znalazłem też ołtarz z~napisem: "Nieznanemu Bogu". Ja wam głoszę to, co czcicie, nie znając. Bóg, który stworzył świat i~wszystko na nim, On, który jest Panem nieba i~ziemi, nie mieszka w~świątyniach zbudowanych ręką ludzką i~nie odbiera posługi z~rąk ludzkich, jak gdyby czegoś potrzebował, bo sam daje wszystkim życie i~oddech, i~wszystko. On z~jednego [człowieka] wyprowadził cały rodzaj ludzki, aby zamieszkiwał całą powierzchnię ziemi. Określił właściwie czasy i~granice ich zamieszkania, aby szukali Boga, czy nie znajdą Go niejako po omacku. Bo w~rzeczywistości jest On niedaleko od każdego z~nas. Bo w~Nim żyjemy, poruszamy się i~jesteśmy, jak też powiedzieli niektórzy z~waszych poetów: "Jesteśmy bowiem z~Jego rodu".
+    Mężowie ateńscy - przemówił Paweł stanąwszy w~środku Areopagu - widzę, że jesteście pod każdym względem bardzo religijni. Przechodząc bowiem i~oglądając wasze świętości jedną po drugiej, znalazłem też ołtarz z~napisem: "Nieznanemu Bogu". Ja wam głoszę to, co czcicie, nie znając. Bóg, który stworzył świat i~wszystko na nim, On, który jest Panem nieba i~ziemi, nie mieszka w~świątyniach zbudowanych ręką ludzką i~nie odbiera posługi z~rąk ludzkich, jak gdyby czegoś potrzebował, bo sam daje wszystkim życie i~oddech, i~wszystko. On z~jednego [człowieka] wyprowadził cały rodzaj ludzki, aby zamieszkiwał całą powierzchnię ziemi. Określił właściwe czasy i~granice ich zamieszkania, aby szukali Boga, czy nie znajdą Go niejako po omacku. Bo w~rzeczywistości jest On niedaleko od każdego z~nas. Bo w~Nim żyjemy, poruszamy się i~jesteśmy, jak też powiedzieli niektórzy z~waszych poetów: "Jesteśmy bowiem z~Jego rodu".
 
-    -- Dz 17,22-27
+    -- Dz 17,22-28
 
 - Kiedy najmocniej doświadczam poczucia, że istnieje coś więcej niż poznałem do tej pory?
 - Za czym najbardziej tęsknię?
@@ -75,25 +75,25 @@ Bardzo często mamy potrzebę, żeby to, co nienazwane, jakoś określić, zdefi
 
 **Abraham (Rdz 12,1-4)**
 
-    „Pan rzekł do Abrama: «Wyjdź z~twojej ziemi rodzinnej i~z~domu twego ojca do kraju, który ci ukażę. Uczynię bowiem z~ciebie wielki naród, będę ci błogosławił i~twoje imię rozsławię: staniesz się błogosławieństwem. (...)» Abram udał się w~drogę, jak mu Pan rozkazał".
+    „Pan rzekł do Abrama: «Wyjdź z~twojej ziemi rodzinnej i~z~domu twego ojca do kraju, który ci ukażę. Uczynię bowiem z~ciebie wielki naród, będę ci błogosławił i~twoje imię rozsławię: staniesz się błogosławieństwem. (...)» Abram udał się w~drogę, jak mu Pan rozkazał”.
 
     -- Rdz 12,1-4
 
 **Mojżesz (Wj 3,10-12)**
 
-    „Idź przeto teraz, oto posyłam cię do faraona, i~wyprowadź mój lud, Izraelitów, z~Egiptu. (...) «Ja będę z~tobą. Znak zaś dla ciebie, że Ja cię posłałem, będzie taki: gdy wyprowadzisz lud z~Egiptu, służyć będziecie Bogu na tej górze»".
+    „Idź przeto teraz, oto posyłam cię do faraona, i~wyprowadź mój lud, Izraelitów, z~Egiptu. (...) «Ja będę z~tobą. Znak zaś dla ciebie, że Ja cię posłałem, będzie taki: gdy wyprowadzisz lud z~Egiptu, służyć będziecie Bogu na tej górze»”.
 
     -- Wj 3,10-12
 
 **Eliasz (1 Krl 19,7-8)**
 
-    „Wrócił anioł Pański powtórnie, trącił go i~powiedział: «Wstań, jedz, bo przed tobą długa droga». Powstawszy zatem, zjadł i~wypił. Następnie mocą tego pożywienia szedł czterdzieści dni i~czterdzieści nocy aż do Bożej góry Horeb".
+    „Wrócił anioł Pański powtórnie, trącił go i~powiedział: «Wstań, jedz, bo przed tobą długa droga». Powstawszy zatem, zjadł i~wypił. Następnie mocą tego pożywienia szedł czterdzieści dni i~czterdzieści nocy aż do Bożej góry Horeb”.
 
     -- 1 Krl 19,7-8
 
 **Apostołowie (Mt 4,18-22)**
 
-    „Gdy [Jezus] przechodził obok Jeziora Galilejskiego, ujrzał dwóch braci: Szymona, zwanego Piotrem, i~brata jego, Andrzeja, jak zarzucali sieć w~jezioro; byli bowiem rybakami. I~rzekł do nich: «Pójdźcie za Mną, a~uczynię was rybakami ludzi». Oni natychmiast zostawili sieci i~poszli za Nim".
+    „Gdy [Jezus] przechodził obok Jeziora Galilejskiego, ujrzał dwóch braci: Szymona, zwanego Piotrem, i~brata jego, Andrzeja, jak zarzucali sieć w~jezioro; byli bowiem rybakami. I~rzekł do nich: «Pójdźcie za Mną, a~uczynię was rybakami ludzi». Oni natychmiast zostawili sieci i~poszli za Nim”.
 
     -- Mt 4,18-22
 
@@ -108,14 +108,14 @@ Nieraz używamy określenia, że wiara jest drogą - nie jesteśmy powołani do 
 
     Dlatego zginam kolana moje przed Ojcem, od którego bierze nazwę wszelki ród na niebie i~na ziemi, aby według bogactwa swej chwały sprawił w~was przez Ducha swego wzmocnienie siły wewnętrznego człowieka. Niech Chrystus zamieszka przez wiarę w~waszych sercach; abyście w~miłości wkorzenieni i~ugruntowani, wraz ze wszystkimi świętymi zdołali ogarnąć duchem, czym jest Szerokość, Długość, Wysokość i~Głębokość, i~poznać miłość Chrystusa, przewyższającą wszelką wiedzę, abyście zostali napełnieni całą Pełnią Bożą. Temu zaś, który mocą działającą w~nas może uczynić nieskończenie więcej, niż prosimy czy rozumiemy, Jemu chwała w~Kościele i~w~Chrystusie Jezusie po wszystkie pokolenia wieku wieków! Amen.
 
-    -- Ef 3,14-20
+    -- Ef 3,14-21
 
 - W~jaki sposób najczęściej podróżuję? Planując wszystko od początku do końca, czy pozostawiam też przestrzeń na spontaniczność?
 - Czym kieruję się częściej - intuicją czy dokładnymi wskazówkami? Z~czego to wynika?
 - Kiedy ostatnio coś zaskoczyło mnie w~wierze?
 - Jakie jest moje doświadczenie Boga, który uczynił nieskończenie więcej, niż prosiłem czy rozumiałem?
 
-Dobrze jest wiedzieć dokąd się zmierza, jednak czasem odpuszczając i~schodząc ze szlaku, możemy odkryć znacznie więcej. Gubiąc się możemy natrafić na coś, czego się nie spodziewaliśmy, ale akurat najbardziej tego potrzebowaliśmy. Nasza relacja z~Bogiem i~innymi ludźmi nie byłaby taka sama, gdyby nie te wszystkie momenty, w~których ktoś inny nas zaskakuje i~wprowadza sobą coś, czego nigdy byśmy nawet nie oczekiwali.
+Dobrze jest wiedzieć, dokąd się zmierza, jednak czasem odpuszczając i~schodząc ze szlaku, możemy odkryć znacznie więcej. Gubiąc się, możemy natrafić na coś, czego się nie spodziewaliśmy, ale akurat najbardziej tego potrzebowaliśmy. Nasza relacja z~Bogiem i~innymi ludźmi nie byłaby taka sama, gdyby nie te wszystkie momenty, w~których ktoś inny nas zaskakuje i~wprowadza sobą coś, czego nigdy byśmy nawet nie oczekiwali.
 
 Stworzyciel, który stał się mieszkańcem
 ========================================

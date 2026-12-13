@@ -46,9 +46,9 @@ Nasza modlitwa
 
 *Zaczynamy od krótkiej części merytorycznej. Animator może ją dowolnie przemodelować, np. w~formie osobistego świadectwa.*
 
-Podczas dzisiejszej konferencji usłyszeliśmy, że gdy odmawiamy Modlitwę Pańską, w~gruncie rzeczy mówimy: „Ojcze mój, który jesteś nasz". Czasem pojawia się w~nas pokusa, by wiarę "indywidualną" i~wiarę "wspólnotową" rozdzielać — niemal traktować je jako dwie osobne przestrzenie. Lubimy porządkować i~kategoryzować: Amida jako modlitwa indywidualna, Kadisz jako modlitwa wspólnotowa.
+Podczas dzisiejszej konferencji usłyszeliśmy, że gdy odmawiamy Modlitwę Pańską, w~gruncie rzeczy mówimy: „Ojcze mój, który jesteś nasz”. Czasem pojawia się w~nas pokusa, by wiarę "indywidualną" i~wiarę "wspólnotową" rozdzielać — niemal traktować je jako dwie osobne przestrzenie. Lubimy porządkować i~kategoryzować: Amida jako modlitwa indywidualna, Kadisz jako modlitwa wspólnotowa.
 
-Jezus pokazuje jednak inną drogę. Tworzy „Ojcze nasz", łącząc modlitwę osobistą i~wspólnotową w~jedną całość. To nie jest przypadek — to wyraźny plan, a~dla nas bardzo konkretna konfrontacja.
+Jezus pokazuje jednak inną drogę. Tworzy „Ojcze nasz”, łącząc modlitwę osobistą i~wspólnotową w~jedną całość. To nie jest przypadek — to wyraźny plan, a~dla nas bardzo konkretna konfrontacja.
 
 Przeczytajmy:
 
@@ -56,7 +56,7 @@ Przeczytajmy:
 
     -- Rz 14,1-5
 
-To jest punkt wyjścia do tego, co za chwilę zrobimy. Jesteśmy wezwani, by przyjmować siebie nawzajem życzliwie — bez sporów, bez pogardy. Jako wierzący mamy tworzyć taką atmosferę, w~której **nikt nie boi się wejść do wspólnoty ze swoją indywidualną duchowością. Taką, w~której nikt nie musi „przełączać serca w~tryb wspólnotowy".**
+To jest punkt wyjścia do tego, co za chwilę zrobimy. Jesteśmy wezwani, by przyjmować siebie nawzajem życzliwie — bez sporów, bez pogardy. Jako wierzący mamy tworzyć taką atmosferę, w~której **nikt nie boi się wejść do wspólnoty ze swoją indywidualną duchowością. Taką, w~której nikt nie musi „przełączać serca w~tryb wspólnotowy”.**
 
 Przeczytajmy:
 
@@ -137,11 +137,11 @@ Bądźmy animatorami!
 
 - Jak myślisz, dlaczego daję Ci kilka kartek z~tym samym?
 
-**To jest moment bardzo prosty, ale ważny**: nie tyle „prowadzimy spotkanie", ile zaczynamy współtworzyć miejsce, w~którym inni mogą poczuć się bezpiecznie, swobodnie i~prawdziwie. Przestrzeń nie powstaje z~gotowego planu, ale z~naszej obecności, uważności i~życzliwości wobec siebie nawzajem.
+**To jest moment bardzo prosty, ale ważny**: nie tyle „prowadzimy spotkanie”, ile zaczynamy współtworzyć miejsce, w~którym inni mogą poczuć się bezpiecznie, swobodnie i~prawdziwie. Przestrzeń nie powstaje z~gotowego planu, ale z~naszej obecności, uważności i~życzliwości wobec siebie nawzajem.
 
 Zabierzcie to spotkanie z~sobą do waszych domów, środowisk, znajomych i~przyjaciół. Porozmawiajcie z~nimi o~„Ojcze mój, który jesteś nasz”, o~tym, co tutaj przeżyliście, i~o~tym, co oni przeżywają w~wierze.
 
-To nie jest zadanie dla „wybranych". Każdy z~nas może tworzyć tę przestrzeń: swoją postawą, cierpliwością, tym, że nie ocenia, nie poprawia, nie przyspiesza. W~ten sposób zaczynamy doświadczać, że **bycie animatorem to nie rola, ale sposób bycia przy drugim człowieku**.
+To nie jest zadanie dla „wybranych”. Każdy z~nas może tworzyć tę przestrzeń: swoją postawą, cierpliwością, tym, że nie ocenia, nie poprawia, nie przyspiesza. W~ten sposób zaczynamy doświadczać, że **bycie animatorem to nie rola, ale sposób bycia przy drugim człowieku**.
 
 **Wsparcie uczestnika:**
 

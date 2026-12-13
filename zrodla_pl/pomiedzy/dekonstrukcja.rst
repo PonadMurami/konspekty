@@ -145,7 +145,7 @@ Przeczytajmy:
 
 Przeczytajmy:
 
-    «Proś dla siebie o~znak od Pana, Boga twego, czy to głęboko w~Szeolu, czy to wysoko w~górze!» Lecz Achaz odpowiedział: «Nie będę prosił, i~nie będę wystawiał Pana na próbę». Wtedy rzekł [Izajasz]: «Słuchajcie więc, domu Dawidowy: Czyż mało wam naprzykrzać się ludziom, iż naprzykrzacie się także mojemu Bogu? Dlatego Pan sam da wam znak: Oto Panna pocznie i~porodzi Syna, i~nazwie Go imieniem Emmanuel.
+    «Proś dla siebie o~znak od Pana, Boga twego, czy to głęboko w~Szeolu, czy to wysoko w~górze!» Lecz Achaz odpowiedział: «Nie będę prosił, i~nie będę wystawiał Pana na próbę». Wtedy rzekł [Izajasz]: «Słuchajcie więc, domu Dawidowy: Czyż mało wam naprzykrzać się ludziom, iż naprzykrzacie się także mojemu Bogu? Dlatego Pan sam da wam znak: Oto Panna pocznie i~porodzi Syna, i~nazwie Go imieniem Emmanuel».
 
     -- Iz 7,11-14
 
@@ -176,7 +176,7 @@ Każdy z~nas narysował drogę rozszerzania pojmowania Niepojętego. Jeśli mamy
 
 - Co wyciągasz dla siebie z~tego, co widzisz przed sobą, patrząc na oś?
 - Jak reagowałeś/aś w~przeszłości na zmiany obrazu Boga?
-- Co możemy zrobić, aby nie zabetonować naszej duchowości uznając ją za "skończoną"?
+- Co możemy zrobić, aby nie zabetonować naszej duchowości, uznając ją za "skończoną"?
 
 Troska o~przestrzeń
 ===================

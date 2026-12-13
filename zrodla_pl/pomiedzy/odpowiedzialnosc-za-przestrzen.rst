@@ -12,7 +12,7 @@ Na spotkaniu potrzebne będą:
 
 - Wybrany i~pobrany na telefon/komputer jeden z~materiałów
 - Przygotowane nagrania interpretacji muzycznych lub filmowych - znajdziesz tam 3 opcje do wyboru: monolog z~„Hamleta” (uwaga: wersja po angielsku, dość długa, ponad 4 min), „Dziwny jest ten świat” oraz „Nic dwa razy się nie zdarza”. Każda z~nich zawiera kilka interpretacji tego samego utworu.
-- Kartki z~warsztatu „Litery pierwszego przymierza", na których mamy zapisane litery alef i~bet obok siebie
+- Kartki z~warsztatu „Litery pierwszego przymierza”, na których mamy zapisane litery alef i~bet obok siebie
 
 Dzielenie się tym, co już za nami
 =================================
