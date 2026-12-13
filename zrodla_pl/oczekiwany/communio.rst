@@ -8,7 +8,7 @@ Cele spotkania + wprowadzenie dla animatora
 
 .. important:: Na końcu konspektu znajdują się załączniki, które należy wydrukować przed spotkaniem dla każdego uczestnika!
 
-Ostatnie spotkanie grupowe skupia się głównie na aspekcie wspólnotowym. To “Myśmy poznali i~uwierzyli”. Myśmy przeżyli rekolekcje. W~czasie spotkania specjalnie został wydzielony czas na świadectwa, ponieważ nie wszyscy czują się komfortowo podczas ogólnego podsumowania na koniec rekolekcji. To jest ważna część tego spotkania, dlatego można ją wydłużyć kosztem np. formy aktywizacji. Ważne jest również to, aby każdy uczestnik wyjechał z~wybranym przez siebie i~zapisanym zastosowaniem z~rekolekcji. Pytania znajdujące się w~tym konspekcie są jedynie naprowadzające, nie trzeba zadawać ich wszystkich. Czasami jest ich tak dużo, żeby kogoś “pociągnąć za język”, zobrazować mu o~co dokładnie chodzi.
+Ostatnie spotkanie grupowe skupia się głównie na aspekcie wspólnotowym. To “Myśmy poznali i~uwierzyli”. Myśmy przeżyli rekolekcje. W~czasie spotkania specjalnie został wydzielony czas na świadectwa, ponieważ nie wszyscy czują się komfortowo podczas ogólnego podsumowania na koniec rekolekcji. To jest ważna część tego spotkania, dlatego można ją wydłużyć kosztem np. formy aktywizacji. Ważne jest również to, aby każdy uczestnik wyjechał z~wybranym przez siebie i~zapisanym zastosowaniem z~rekolekcji. Pytania znajdujące się w~tym konspekcie są jedynie naprowadzające, nie trzeba zadawać ich wszystkich. Czasami jest ich tak dużo, żeby kogoś “pociągnąć za język”, zobrazować mu, o~co dokładnie chodzi.
 
 Cele:
     - Pokazanie tego, w~jaki sposób Jezus uobecnia się w~czasie liturgii
@@ -31,7 +31,7 @@ Chrystus obecny w~Eucharystii
 
 Centrum tej części spotkania skupia się na obecności Chrystusa w~Eucharystii (gr. eucharistía ‘dziękczynienie’). Msza Święta jest szczególnym wydarzeniem, w~którym Jezus Chrystus jednoczy się z~nami w~postaci Chleba i~Wina, a~także uobecnia się w~Piśmie Świętym, w~postaci kapłana oraz zgromadzonego ludu. «Eucharystyczna ofiara jest źródłem i~szczytem całego kultu Kościoła i~całego życia chrześcijańskiego. W~tej ofierze dziękczynienia, przebłagania, prośby i~uwielbienia wierni uczestniczą pełniej, kiedy nie tylko ofiarują Ojcu całym sercem, w~jedności z~kapłanem, świętą ofiarę, a~w niej samych siebie, lecz otrzymują również tę samą ofiarę w~sakramencie» (Święta Kongregacja Rytów, Eucharisticum Mysterium, 3 e).
 
-Możemy w~tym momencie przeczytać co o~Eucharystii mówili święci Kościoła:
+Możemy w~tym momencie przeczytać, co o~Eucharystii mówili święci Kościoła:
 
     Rzeczywista obecność Ciała i~Krwi Chrystusa w~Eucharystii nie da się rozpoznać zmysłami ani rozumem, a~tylko wiarą.
 
@@ -58,14 +58,14 @@ Możemy w~tym momencie przeczytać co o~Eucharystii mówili święci Kościoła:
 
 
 Wariant 1 - forma aktywizująca
-    Chcąc przyjrzeć się temu, w~jaki sposób Jezus ukazuje się podczas Mszy Świętej, rozdajemy w~grupie wycięte fragmenty z~załącznika numer 1. Każdy “pasek” zawiera przedstawiony graficznie symbol dotyczący obecności Jezusa w~Eucharystii oraz wyjaśnienie wg. Kościoła Katolickiego w~jaki sposób dana “forma” obecności się urzeczywistnia. Prosimy, aby wybrana osoba przeczytała na głos cytat. Następnie grupa odpowiada swoimi słowami jak go rozumie oraz dzieli się osobistym doświadczeniem przeżywania tej “formy” obecności Boga.
+    Chcąc przyjrzeć się temu, w~jaki sposób Jezus ukazuje się podczas Mszy Świętej, rozdajemy w~grupie wycięte fragmenty z~załącznika numer 1. Każdy “pasek” zawiera przedstawiony graficznie symbol dotyczący obecności Jezusa w~Eucharystii oraz wyjaśnienie wg Kościoła Katolickiego, w~jaki sposób dana “forma” obecności się urzeczywistnia. Prosimy, aby wybrana osoba przeczytała na głos cytat. Następnie grupa odpowiada swoimi słowami, jak go rozumie oraz dzieli się osobistym doświadczeniem przeżywania tej “formy” obecności Boga.
 
 Wariant 2 - patrz przypis
-    "Chrystus Jezus, który poniósł za nas śmierć, co więcej – zmartwychwstał, siedzi po prawicy Boga i~przyczynia się za nami" (Rz 8, 34), jest obecny na wiele sposobów w~swoim Kościele (Por. Sobór Watykański II, konst. Lumen gentium, 48.: w~swoim słowie, w~modlitwie Kościoła, tam "gdzie są dwaj albo trzej zebrani w~imię moje" (Mt 18, 20), w~ubogich, chorych, więźniach (Por. Mt 25, 31-46). w~sakramentach, których jest sprawcą, w~ofierze Mszy świętej i~w osobie szafarza, ale "zwłaszcza (jest obecny) pod postaciami eucharystycznymi" (Sobór Watykański II, konst. Sacrosanctum Concilium, 7).
+    "Chrystus Jezus, który poniósł za nas śmierć, co więcej – zmartwychwstał, siedzi po prawicy Boga i~przyczynia się za nami" (Rz 8, 34), jest obecny na wiele sposobów w~swoim Kościele (Por. Sobór Watykański II, konst. Lumen gentium, 48): w~swoim słowie, w~modlitwie Kościoła, tam "gdzie są dwaj albo trzej zebrani w~imię moje" (Mt 18, 20), w~ubogich, chorych, więźniach (Por. Mt 25, 31-46), w~sakramentach, których jest sprawcą, w~ofierze Mszy świętej i~w osobie szafarza, ale "zwłaszcza (jest obecny) pod postaciami eucharystycznymi" (Sobór Watykański II, konst. Sacrosanctum Concilium, 7).
 
 KKK 1373
 
-Omawiane przez nas sposoby uobecniania się Boga obserwowaliśmy w~różnych momentach rekolekcji. I~nawet kiedy mogło się wydawać, że nie ma Go bezpośrednio z~nami (na przykład podczas sobotniego wieczoru, kiedy Najświętszego Sakrament nie został wystawiony) to w~gruncie rzeczy celebrowaliśmy Jego obecność, ale w~Słowie, które dzisiaj podczas Eucharystii stało się Ciałem. Mogliśmy dostrzec Go w~kapłanie sprawującym mszę
+Omawiane przez nas sposoby uobecniania się Boga obserwowaliśmy w~różnych momentach rekolekcji. I~nawet kiedy mogło się wydawać, że nie ma Go bezpośrednio z~nami (na przykład podczas sobotniego wieczoru, kiedy Najświętszy Sakrament nie został wystawiony) to w~gruncie rzeczy celebrowaliśmy Jego obecność, ale w~Słowie, które dzisiaj podczas Eucharystii stało się Ciałem. Mogliśmy dostrzec Go w~kapłanie sprawującym mszę
 i głoszącym Homilię. Doświadczyliśmy Go między sobą, zgromadzeni w~Jego imię.
 
 Postacie Eucharystyczne
@@ -73,7 +73,7 @@ Postacie Eucharystyczne
 
 Słowo Boże
     Z~mówiącym do nas Bogiem spotykamy się w~czasie sprawowania liturgii, jak o~tym poucza Sobór Watykański II: „W liturgii bowiem Bóg przemawia do swego ludu, Chrystus w~dalszym ciągu głosi Ewangelię, lud zaś odpowiada Bogu śpiewem i~modlitwą”. (KL 33)
-    KKK 104 W~Piśmie świętym Kościół nieustannie znajduje swój pokarm i~swoją moc (Por. tamże, 24). ponieważ przyjmuje w~nim nie tylko słowo ludzkie, ale to, czym jest ono rzeczywiście: Słowo Boże (Por. 1 Tes 2, 13). "W księgach świętych Ojciec, który jest w~niebie, spotyka się miłościwie ze swymi dziećmi i~prowadzi z~nimi rozmowę" (Sobór Watykański II, konst. Dei verbum, 21).
+    KKK 104 W~Piśmie świętym Kościół nieustannie znajduje swój pokarm i~swoją moc (Por. tamże, 24), ponieważ przyjmuje w~nim nie tylko słowo ludzkie, ale to, czym jest ono rzeczywiście: Słowo Boże (Por. 1 Tes 2, 13). "W księgach świętych Ojciec, który jest w~niebie, spotyka się miłościwie ze swymi dziećmi i~prowadzi z~nimi rozmowę" (Sobór Watykański II, konst. Dei verbum, 21).
 
 W osobie Celebransa
     Przez posługę prezbiterów dokonuje się duchowa ofiara wiernych w~zjednoczeniu z~ofiarą Chrystusa, jedynego Pośrednika. Tę zaś ofiarę składa się bezkrwawo i~sakramentalnie w~Eucharystii przez ich ręce w~imieniu całego Kościoła aż do czasu przyjścia samego Pana (Sobór Watykański II, dekret Presbyterorum ordinis, 2).
@@ -84,7 +84,7 @@ W zgromadzeniu
 "Myśmy poznali"
 ===============
 
-Komunia jednoczy nas nie tylko z~Jezusem, ale i~z sobą nawzajem. Łączą nas Jego więzy krwi. We fragmencie, który jest dla nas motywem przewodnim tych rekolekcji, św. Jan pisze „MYŚMY poznali i~uwierzyli (...) ”. Nie przemawia jedynie w~swoim imieniu, ale akcentuje fakt, że dokonało się to w~grupie, wspólnocie.
+Komunia jednoczy nas nie tylko z~Jezusem, ale i~z sobą nawzajem. Łączą nas Jego więzy krwi. We fragmencie, który jest dla nas motywem przewodnim tych rekolekcji, św. Jan pisze „MYŚMY poznali i~uwierzyli (...)”. Nie przemawia jedynie w~swoim imieniu, ale akcentuje fakt, że dokonało się to w~grupie, wspólnocie.
 
 Przeczytajmy fragment z~Konstytucji Dogmatycznej o~Kościele Lumen Gentium:
 
@@ -105,13 +105,13 @@ Kościół to nie tylko grupa ludzi mających wspólny cel i~zmierzających w~ty
 
 * W~jaki sposób wizja Kościoła jako Jednego Ciała Chrystusa wpływa na moje postrzeganie i~traktowanie innych jego członków?
 
-Jesteśmy ciałem Chrystusa. To dlatego św. Paweł może powiedzieć: Żyję więc już nie ja, ale żyje we mnie Chrystus. Jest to element naszej tożsamości, chrześcijańskiej godności. Dlatego mamy otaczać, to co w~Kościele mniej szacowne, wstydliwe, szczególną troską i~większym szacunkiem!
+Jesteśmy ciałem Chrystusa. To dlatego św. Paweł może powiedzieć: Żyję więc już nie ja, ale żyje we mnie Chrystus. Jest to element naszej tożsamości, chrześcijańskiej godności. Dlatego mamy otaczać to, co w~Kościele mniej szacowne, wstydliwe, szczególną troską i~większym szacunkiem!
 
 * Co to dla mnie oznacza, że nie tyle mam naśladować Jezusa, ale być Nim?
 
-Wspólnotowość również jest wpisana w~to, kim jesteśmy, w~naszą naturę. Zostaliśmy stworzeni na podobieństwo Trójosobowego Boga i~zaproszeni do relacji jaką mają ze sobą poszczególne Osoby Trójcy. W~piękny sposób opisuje to ks. Piotr Sękowski we fragmencie swojej książki “Krzyż Jezusa Chrystusa. Opowieść o~drzewie życia”:
+Wspólnotowość również jest wpisana w~to, kim jesteśmy, w~naszą naturę. Zostaliśmy stworzeni na podobieństwo Trójosobowego Boga i~zaproszeni do relacji, jaką mają ze sobą poszczególne Osoby Trójcy. W~piękny sposób opisuje to ks. Piotr Sękowski we fragmencie swojej książki “Krzyż Jezusa Chrystusa. Opowieść o~drzewie życia”:
 
-    „Czytałem kiedyś takie zdanie francuskiego Jezuity, Pierre Varillon: „Gdyby Bóg nie był Trójcą, to ja niczego bym już nie rozumiał”. Co to oznacza? Najprościej mówiąc, że Bóg potrafi kochać. Ojciec kocha Syna, czyli Jezusa, a~Syn kocha Ojca. Miłość między nimi jest tak wielka, że jest ona odrębną Osobą, Duchem Świętym, Ożywicielem. Bóg jest skonstruowany z~samej Miłości. A~nas skonstruował On na Swoje podobieństwo. Dlatego najgłębszą struną w~nas jest potrzeba, pragnienie relacji, miłości, przyjaźni drugiego człowieka. Mało tego: kiedy kogoś kochamy, mamy potrzebę, żeby całkowicie oddawać siebie tej osobie. Kiedy mąż kocha żonę, kiedy mama kocha dziecko, chętnie odda jej/jemu wszystko, nic dla siebie nie zostawi. W~takim przypadku dzieje się w~nas Trójca. ”
+    „Czytałem kiedyś takie zdanie francuskiego Jezuity, Pierre Varillon: „Gdyby Bóg nie był Trójcą, to ja niczego bym już nie rozumiał”. Co to oznacza? Najprościej mówiąc, że Bóg potrafi kochać. Ojciec kocha Syna, czyli Jezusa, a~Syn kocha Ojca. Miłość między nimi jest tak wielka, że jest ona odrębną Osobą, Duchem Świętym, Ożywicielem. Bóg jest skonstruowany z~samej Miłości. A~nas skonstruował On na Swoje podobieństwo. Dlatego najgłębszą struną w~nas jest potrzeba, pragnienie relacji, miłości, przyjaźni drugiego człowieka. Mało tego: kiedy kogoś kochamy, mamy potrzebę, żeby całkowicie oddawać siebie tej osobie. Kiedy mąż kocha żonę, kiedy mama kocha dziecko, chętnie odda jej/jemu wszystko, nic dla siebie nie zostawi. W~takim przypadku dzieje się w~nas Trójca.”
 
 * Kiedy ja mogę doświadczyć tego, że dzieje się we mnie Trójca?
 
@@ -128,7 +128,7 @@ Wspólnota pomaga nam konkretyzować ideał miłości, staje się przestrzenią 
 Świadectwa
 ==========
 
-Wyrazem miłości może być także dawanie innym świadectwa, dajmy więc sobie teraz przestrzeń do podzielenia się tym, w~jaki sposób Bóg działał w~czasie tych rekolekcji. Każdy z~nas przyjechał tutaj z~jakimiś oczekiwaniami, możemy w~tym momencie zapytać czy i~w jaki sposób się one zrealizowały. Pytania pomocnicze:
+Wyrazem miłości może być także dawanie innym świadectwa, dajmy więc sobie teraz przestrzeń do podzielenia się tym, w~jaki sposób Bóg działał w~czasie tych rekolekcji. Każdy z~nas przyjechał tutaj z~jakimiś oczekiwaniami, możemy w~tym momencie zapytać, czy i~w jaki sposób się one zrealizowały. Pytania pomocnicze:
 
 * Co na tych rekolekcjach było dla mnie najważniejsze i~wzbudziło najwięcej refleksji?
 
@@ -136,7 +136,7 @@ Wyrazem miłości może być także dawanie innym świadectwa, dajmy więc sobie
 
 * W~którym momencie rekolekcji najbardziej doświadczyłem Boga?
 
-* W~jaki sposób to, co przeżyłem na rekolekcjach wpłynie na przeżywanie obecnego Adwentu?
+* W~jaki sposób to, co przeżyłem na rekolekcjach, wpłynie na przeżywanie obecnego Adwentu?
 
 Zastosowanie
 ============
