@@ -56,31 +56,31 @@ Let's read:
 
     Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are not you my workmanship in the Lord?
 
-    -- 1 Cor 9,1
+    -- 1 Cor 9:1
 
     Now the Lord is the Spirit, and where the Spirit of the Lord is, there is freedom.
 
-    -- 2 Cor 3,17
+    -- 2 Cor 3:17
 
 **Freedom from sin:**
 
     and having been set free from sin, have become slaves of righteousness.
 
-    -- Rom 6,18
+    -- Rom 6:18
 
     He has delivered us from the dominion of darkness and transferred us to the kingdom of his beloved Son, in whom we have redemption, the forgiveness of sins.
 
-    -- Col 1,13-14
+    -- Col 1:13-14
 
 **Freedom from death:**
 
     for the creation was subjected to futility, not of its own will but by the will of him who subjected it in hope; because the creation itself will be set free from its bondage to decay and obtain the glorious liberty of the children of God.
 
-    -- Rom 8,20-21
+    -- Rom 8:20-21
 
     There is therefore now no condemnation for those who are in Christ Jesus. For the law of the Spirit of life in Christ Jesus has set me free from the law of sin and death. For God has done what the law, weakened by the flesh, could not do: sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, in order that the just requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit.
 
-    -- Rom 8,1-4
+    -- Rom 8:1-4
 
 Let's ask:
 
@@ -146,7 +146,7 @@ Let's read:
 
     Live as free men, yet without using your freedom as a pretext for evil; but live as servants of God.
 
-    -- 1 Pet 2,16
+    -- 1 Pet 2:16
 
 * What does it mean that for some freedom is a justification for evil? Is such freedom true freedom? (Conclusion)
 
@@ -154,7 +154,7 @@ Let's read:
 
     “All things are lawful for me,” but not all things are helpful. “All things are lawful for me,” but I will not be enslaved by anything.
 
-    -- 1 Cor 6, 12
+    -- 1 Cor 6:12
 
 * How else could this sentence be put? How do I understand these words?
 

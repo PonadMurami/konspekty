@@ -16,7 +16,7 @@ I don't impose anything; whatever the group prefers. Though, to fit the theme, i
 Introduction - Our Father
 ==========================
 
-The Our Father prayer for us, as Christians, is a special prayer. It is the first prayer that Jesus taught us. And He taught it because His disciples asked Him "Lord, teach us to pray" (Lk 11,1-2). And Jesus did. But the question is:
+The Our Father prayer for us, as Christians, is a special prayer. It is the first prayer that Jesus taught us. And He taught it because His disciples asked Him "Lord, teach us to pray" (Lk 11:1-2). And Jesus did. But the question is:
 
 * To what extent is this prayer, the most important one for us, a conscious prayer?
 * What do I really expect from it, how do I understand it?
@@ -43,13 +43,13 @@ From God, as a gift, we all received freedom. What freedom is in our life and ho
 
 According to the Catechism:
 
-* the Father "desires all men to be saved and to come to the knowledge of the truth" (1 Tim 2,4)
-* "not wishing that any should perish, but that all should reach repentance" (2 Pet 3,9)
+* the Father "desires all men to be saved and to come to the knowledge of the truth" (1 Tim 2:4)
+* "not wishing that any should perish, but that all should reach repentance" (2 Pet 3:9)
 * The whole of God's will: "that you love one another; even as I have loved you"
 
 God leaves us free space to act => we have freedom after all. We received signposts to follow. If we observe and apply them, we act according to the Father's will.
 
-Okaaay, all well and good. Jesus says "Pray constantly" and "If you ask anything of the Father, he will give it to you in my name" (Jn 16, 23). OK, I pray, I ask... and then I say "Thy will be done"...
+Okaaay, all well and good. Jesus says "Pray constantly" and "If you ask anything of the Father, he will give it to you in my name" (Jn 16:23). OK, I pray, I ask... and then I say "Thy will be done"...
 
 * Since God's will is our conversion, coming to salvation, why are not all my requests answered (after all, sometimes I know that what I ask for **is good**)
 * Why pray, if God will act His way anyway?
@@ -74,7 +74,7 @@ Summary
 
 God encourages us to pray in a way that is:
 
-1. Persistent (!) [Lk 11,5-13]
+1. Persistent (!) [Lk 11:5-13]
 
 God actually invites us to such persistent prayer - as a Father, He does not see it as pestering! Persistence is not audacity!
 
@@ -86,26 +86,26 @@ Let's summarize:
 
    Ask, and it will be given you
 
-   -- Lk 11,9
+   -- Lk 11:9
 
 Ok... I ask but I don't receive...
 
    You ask and do not receive, because you ask wrongly
 
-   -- Jas 4,3
+   -- Jas 4:3
 
 What does "wrongly" mean? Jesus gives the answer:
 
    Be it done for you as you have believed
 
-   -- Mt 8,13
+   -- Mt 8:13
 
 Faith is needed for the request to be heard.
 
    And this is the confidence which we have in him, that if we ask anything according to his will he hears us.
 
-   -- 1 Jn 5,14
+   -- 1 Jn 5:14
 
-Our requests are not needed by God. They are needed by us. By asking, I invite God into my life. And everything now comes down to trust. Jesus said that all requests are heard by God (Mt 11,24). So, if I BELIEVE these words, it means there is no unanswered prayer. Why do I so often have a completely different impression? Because we receive, but differently than we imagine it ourselves. We must leave God the freedom [just as He gave it to us] to decide what to give us. "Thy will be done, God" means: God, give me what I ask for, but in the way You want, not the way I want. On Your terms, not mine.
+Our requests are not needed by God. They are needed by us. By asking, I invite God into my life. And everything now comes down to trust. Jesus said that all requests are heard by God (Mt 11:24). So, if I BELIEVE these words, it means there is no unanswered prayer. Why do I so often have a completely different impression? Because we receive, but differently than we imagine it ourselves. We must leave God the freedom [just as He gave it to us] to decide what to give us. "Thy will be done, God" means: God, give me what I ask for, but in the way You want, not the way I want. On Your terms, not mine.
 
 .. centered:: **To ask with faith = to ask according to God's will**

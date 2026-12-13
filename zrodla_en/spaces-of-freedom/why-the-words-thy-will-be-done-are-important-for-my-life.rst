@@ -46,7 +46,7 @@ Am I alone in such an attitude? Let's read:
 
    And behold, one came up to him, saying, "Teacher, what good deed must I do, to have eternal life?" And he said to him, "Why do you ask me about what is good? One there is who is good. If you would enter life, keep the commandments." He said to him, "Which?" And Jesus said, "You shall not kill, You shall not commit adultery, You shall not steal, You shall not bear false witness, Honor your father and mother, and, You shall love your neighbor as yourself." The young man said to him, "All these I have observed; what do I still lack?" Jesus said to him, "If you would be perfect, go, sell what you possess and give to the poor, and you will have treasure in heaven; and come, follow me." When the young man heard this he went away sorrowful; for he had great possessions.
 
-   -- Mt 19,16-22
+   -- Mt 19:16-22
 
 The young man seemed to think he was so great... maybe he also wanted to show off before Jesus. And what attitude do I adopt when I stand before God?
 
@@ -56,7 +56,7 @@ The young man seemed to think he was so great... maybe he also wanted to show of
 
 .. note::
     | Interpretation based on Veritatis Splendor:
-    | Perfection demands that maturity in self-giving to which human freedom is called. Jesus points out to the young man that the commandments are the first and indispensable condition for having eternal life; on the other hand, for the young man to give up all he possesses and to follow the Lord is presented as an invitation: "If you wish...". These words of Jesus reveal the particular dynamic of freedom's growth towards maturity, and at the same time they bear witness to the fundamental relationship between freedom and divine law. Human freedom and God's law are not in opposition; on the contrary, they appeal one to the other. The follower of Christ knows that his vocation is to freedom. "You were called to freedom, brethren" (Gal 5, 13), proclaims the Apostle Paul with joy and pride. But he immediately adds: "only do not use your freedom as an opportunity for the flesh, but through love be servants of one another" (ibid.). The firmness with which the Apostle opposes those who believe that they are justified by the Law has nothing to do with man's "liberation" from precepts. On the contrary, the latter are at the service of the practice of love: "For he who loves his neighbour has fulfilled the law. The commandments, 'You shall not commit adultery, You shall not kill, You shall not steal, You shall not covet,' and any other commandment, are summed up in this sentence, 'You shall love your neighbour as yourself'" (Rom 13, 8-9). Saint Augustine, after speaking of the observance of the commandments as being a kind of incipient, imperfect freedom, goes on to say: "Why, someone will ask, is it not yet perfect? Because «I see in my members another law at war with the law of my reason» (...). In part freedom, in part slavery: not yet complete freedom, not yet pure, not yet whole, because we are not yet in eternity. In part we retain our weakness and in part we have attained freedom. All our sins were destroyed in Baptism, but does any weakness remain after iniquity has been destroyed? If none remained, we would live without sin in this life. But who would dare to say this except someone who is proud, someone unworthy of the mercy of our deliverer? (...) Therefore, since some weakness has remained in us, I dare to say that to the extent we serve God we are free, while to the extent that we follow the law of sin, we are still slaves"
+    | Perfection demands that maturity in self-giving to which human freedom is called. Jesus points out to the young man that the commandments are the first and indispensable condition for having eternal life; on the other hand, for the young man to give up all he possesses and to follow the Lord is presented as an invitation: "If you wish...". These words of Jesus reveal the particular dynamic of freedom's growth towards maturity, and at the same time they bear witness to the fundamental relationship between freedom and divine law. Human freedom and God's law are not in opposition; on the contrary, they appeal one to the other. The follower of Christ knows that his vocation is to freedom. "You were called to freedom, brethren" (Gal 5:13), proclaims the Apostle Paul with joy and pride. But he immediately adds: "only do not use your freedom as an opportunity for the flesh, but through love be servants of one another" (ibid.). The firmness with which the Apostle opposes those who believe that they are justified by the Law has nothing to do with man's "liberation" from precepts. On the contrary, the latter are at the service of the practice of love: "For he who loves his neighbour has fulfilled the law. The commandments, 'You shall not commit adultery, You shall not kill, You shall not steal, You shall not covet,' and any other commandment, are summed up in this sentence, 'You shall love your neighbour as yourself'" (Rom 13:8-9). Saint Augustine, after speaking of the observance of the commandments as being a kind of incipient, imperfect freedom, goes on to say: "Why, someone will ask, is it not yet perfect? Because «I see in my members another law at war with the law of my reason» (...). In part freedom, in part slavery: not yet complete freedom, not yet pure, not yet whole, because we are not yet in eternity. In part we retain our weakness and in part we have attained freedom. All our sins were destroyed in Baptism, but does any weakness remain after iniquity has been destroyed? If none remained, we would live without sin in this life. But who would dare to say this except someone who is proud, someone unworthy of the mercy of our deliverer? (...) Therefore, since some weakness has remained in us, I dare to say that to the extent we serve God we are free, while to the extent that we follow the law of sin, we are still slaves"
 
 (we know from the text that keeping the commandments is necessary for salvation, while following Jesus is a further stage - "If you want to be perfect". Jesus does not require us to "sell everything and follow Him" - this is a proposal for those who want "something more" in life)
 
@@ -66,7 +66,7 @@ A fragment from the Gospel of Saint John can help us answer this question:
 
     You will know the truth, and the truth will make you free
 
-    -- Jn 8,32
+    -- Jn 8:32
 
 By asking ourselves questions and seeking answers, we can know the truth about ourselves and our motivations. Only by knowing the truth can we be free.
 
@@ -86,7 +86,7 @@ In Saint Paul's Letter to the Galatians we read:
 
    For you were called to freedom, brethren; only do not use your freedom as an opportunity for the flesh, but through love be servants of one another. For the whole law is fulfilled in one word, "You shall love your neighbor as yourself."
 
-   -- Gal 5,13-14
+   -- Gal 5:13-14
 
 * What then is the attitude "Thy will be done"?
 * In the face of the call to freedom, can we still say that doing God's will is not really necessary for us?

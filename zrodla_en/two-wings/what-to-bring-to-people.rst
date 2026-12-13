@@ -16,7 +16,7 @@ It is important that you share with the participants how you live your faith in 
 
 At the same time, today's outline does not set aside any particular slot for the animator's testimony. Decide yourself which moment of this meeting is closest to you and what you want to share with your participants on this topic. It doesn't have to be much; what matters is that it comes from the heart - just as the whole group shares their life, feelings, etc., you too should join in the sharing - in a word: weave in your testimony wherever you can!
 
-.. note:: Animator! It may happen that in your group NO ONE made any decision during yesterday's evening prayer (or at any other moment). Be prepared for this possibility too, and be ready to approach each of your participants with love, respect and understanding. We do not push the "since you have chosen faith" line just because "the outline says you have chosen, because that is how our train of thought goes"! Since, as we said on Friday, no one respects our freedom like God (“I adjure you, O daughters of Jerusalem, by the gazelles or the hinds of the field, that you stir not up nor awaken love until it please.” (Song 3,5) ), it would be sheer hypocrisy if we - running a retreat about freedom! - tried at this point to "trim" our participants to fit templates and molds we have prepared. Perhaps not everyone has entered into this retreat deeply enough; perhaps something is beginning to sprout in someone, but one weekend is too short a time for making big decisions. Let's follow the example of Jesus, who "will not quench a dimly burning wick" (Isa 42,3)! In such a situation we suggest focusing on encouraging participants to search and to ask questions. Because in the end, believers and non-believers alike should keep re-examining their beliefs and attitudes.
+.. note:: Animator! It may happen that in your group NO ONE made any decision during yesterday's evening prayer (or at any other moment). Be prepared for this possibility too, and be ready to approach each of your participants with love, respect and understanding. We do not push the "since you have chosen faith" line just because "the outline says you have chosen, because that is how our train of thought goes"! Since, as we said on Friday, no one respects our freedom like God (“I adjure you, O daughters of Jerusalem, by the gazelles or the hinds of the field, that you stir not up nor awaken love until it please.” (Song 3:5) ), it would be sheer hypocrisy if we - running a retreat about freedom! - tried at this point to "trim" our participants to fit templates and molds we have prepared. Perhaps not everyone has entered into this retreat deeply enough; perhaps something is beginning to sprout in someone, but one weekend is too short a time for making big decisions. Let's follow the example of Jesus, who "will not quench a dimly burning wick" (Isa 42:3)! In such a situation we suggest focusing on encouraging participants to search and to ask questions. Because in the end, believers and non-believers alike should keep re-examining their beliefs and attitudes.
 
 1. summing up the retreat, making up for what was missed, developing what is important for the group
 
@@ -86,7 +86,7 @@ Let's read:
 
     For it will be as when a man going on a journey called his servants and entrusted to them his property; to one he gave five talents, to another two, to another one, to each according to his ability. Then he went away. He who had received the five talents went at once and traded with them; and he made five talents more. So also, he who had the two talents made two talents more. But he who had received the one talent went and dug in the ground and hid his master’s money. Now after a long time the master of those servants came and settled accounts with them. And he who had received the five talents came forward, bringing five talents more, saying, ‘Master, you delivered to me five talents; here I have made five talents more.’ His master said to him, ‘Well done, good and faithful servant; you have been faithful over a little, I will set you over much; enter into the joy of your master.’ And he also who had the two talents came forward, saying, ‘Master, you delivered to me two talents; here I have made two talents more.’ His master said to him, ‘Well done, good and faithful servant; you have been faithful over a little, I will set you over much; enter into the joy of your master.’ He also who had received the one talent came forward, saying, ‘Master, I knew you to be a hard man, reaping where you did not sow, and gathering where you did not winnow; so I was afraid, and I went and hid your talent in the ground. Here you have what is yours.’ But his master answered him, ‘You wicked and slothful servant! You knew that I reap where I have not sowed, and gather where I have not winnowed? Then you ought to have invested my money with the bankers, and at my coming I should have received what was my own with interest. So take the talent from him, and give it to him who has the ten talents. For to every one who has will more be given, and he will have abundance; but from him who has not, even what he has will be taken away. And cast the worthless servant into the outer darkness; there men will weep and gnash their teeth.’
 
-    -- Mt 25,14-30
+    -- Mt 25:14-30
 
 * How much is 1 talent? What does it tell us about our value in God's eyes? (If we are the servants, and He is the Master?)
 
@@ -102,7 +102,7 @@ A similar passage:
 
     And he sat down opposite the treasury, and watched the multitude putting money into the treasury. Many rich people put in large sums. And a poor widow came, and put in two copper coins, which make a penny. And he called his disciples to him, and said to them, “Truly, I say to you, this poor widow has put in more than all those who are contributing to the treasury. For they all contributed out of their abundance; but she out of her poverty has put in everything she had, her whole living.”
 
-    -- Mk 12,41-44
+    -- Mk 12:41-44
 
 * Ok, so now how much is this penny?
 
@@ -138,7 +138,7 @@ Since we are talking about sprouting, we can read:
 
      And he said, “With what can we compare the kingdom of God, or what parable shall we use for it? It is like a grain of mustard seed, which, when sown upon the ground, is the smallest of all the seeds on earth; yet when it is sown it grows up and becomes the greatest of all shrubs, and puts forth large branches, so that the birds of the air can make nests in its shade.”
 
-    --  Mk 4,30-32
+    --  Mk 4:30-32
 
 * What does this mean for me?
 
@@ -174,7 +174,7 @@ Let's read:
 
     You are the salt of the earth; but if salt has lost its taste, how shall its saltness be restored? It is no longer good for anything except to be thrown out and trodden under foot by men. You are the light of the world. A city set on a hill cannot be hid. Nor do men light a lamp and put it under a bushel, but on a stand, and it gives light to all in the house. Let your light so shine before men, that they may see your good works and give glory to your Father who is in heaven.
 
-    -- Mt 5,13-16
+    -- Mt 5:13-16
 
 * What task do Christ's disciples face (and so do we, if we decide to follow Him)?
 

@@ -79,7 +79,7 @@ God gave us freedom, but He did not give us omnipotence. He reserved omnipotence
 
     For God knows that when you eat of it your eyes will be opened, and you will be like God, knowing good and evil.
 
-    -- Gen 3, 5
+    -- Gen 3:5
 
 This promise of omnipotence - the possibility of doing everything, crossing boundaries, the desire to be like God - people called "freedom".
 
@@ -87,7 +87,7 @@ Saint Paul writes in his letter:
 
     "All things are lawful for me," but not all things are helpful. "All things are lawful for me," but I will not be enslaved by anything.
 
-    -- 1 Cor 6, 12
+    -- 1 Cor 6:12
 
 * How do I understand these words?
 
@@ -105,11 +105,11 @@ Below are a few more fragments from the New Testament on freedom and slavery.
 
     Everyone who commits sin is a slave to sin.
 
-    -- Jn 8,34
+    -- Jn 8:34
 
     We know that our old self was crucified with him so that the sinful body might be destroyed, and we might no longer be enslaved to sin. [...] Let not sin therefore reign in your mortal bodies, to make you obey their passions. [...] For sin will have no dominion over you. [...] When you were slaves of sin, you were free in regard to righteousness. But then what return did you get from the things of which you are now ashamed? The end of those things is death.
 
-    -- Rom 6,7.12.14.20
+    -- Rom 6:7.12.14.20
 
 * Have I ever looked at my own freedom this way?
 
@@ -133,7 +133,7 @@ Let us read:
 
     For freedom Christ has set us free; stand fast therefore, and do not submit again to a yoke of slavery.
 
-    -- Gal 5,1
+    -- Gal 5:1
 
 * Can I look at Jesus as a person through whom I can be free?
 
@@ -143,7 +143,7 @@ Let us read:
 
     If you continue in my word, you are truly my disciples, and you will know the truth, and the truth will make you free.
 
-    -- Jn 8,31
+    -- Jn 8:31
 
 * Do I try to know the truth about God and about myself?
 

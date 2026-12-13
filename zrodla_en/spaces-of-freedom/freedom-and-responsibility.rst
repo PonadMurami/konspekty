@@ -73,7 +73,7 @@ Summary
 =======
 
 I don't know if a person will ever be able to say with 100% certainty that they are happy [free]. They would have to get rid of all human [in this sense sinful] reflexes, habits and customs. They would have to get rid of that note of selfishness that dwells in them [because it dwells in everyone]. They would have to get rid of anxiety, uncertainty, doubt, fear... they would have to do many things. But isn't this our task on earth? Working on ourselves and on having THE COURAGE to be free. To resist set patterns and to fight for the good.
-We must not forget that in this fight we are not alone. After all, Jesus says "Take heart" and "Have no fear" (Mt 14,27), "I am with you always, to the close of the age" (Mt 28,20).
+We must not forget that in this fight we are not alone. After all, Jesus says "Take heart" and "Have no fear" (Mt 14:27), "I am with you always, to the close of the age" (Mt 28:20).
 
 * Can I say about myself that I am a free person?
 

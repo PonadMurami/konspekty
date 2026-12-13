@@ -10,7 +10,7 @@ Passage:
 
     Do not say, “Because of the Lord I left the right way”; for he will not do what he hates. Do not say, “It was he who led me astray”; for he has no need of a sinful man. The Lord hates all abominations, and they are not loved by those who fear him. It was he who created man in the beginning, and he left him in the power of his own inclination. If you will, you can keep the commandments, and to act faithfully is a matter of your own choice. He has placed before you fire and water: stretch out your hand for whichever you wish. Before a man are life and death, and whichever he chooses will be given to him. For great is the wisdom of the Lord; he is mighty in power and sees everything; his eyes are on those who fear him, and he knows every deed of man. He has not commanded any one to be ungodly, and he has not given any one permission to sin.
 
-    -- Sir 15,11-20
+    -- Sir 15:11-20
 
 Questions from the Tent of Meeting:
 
@@ -70,31 +70,31 @@ What do you associate the Old Testament and Jewish Law with? Perhaps with numero
 
     If his offering to the Lord is a burnt offering of birds, then he shall bring his offering of turtledoves or of young pigeons.
 
-    -- Lev 1,14a
+    -- Lev 1:14a
 
     If his offering is a burnt offering from the herd, he shall offer a male without blemish; he shall offer it at the door of the tent of meeting, that he may be accepted before the Lord.
 
-    -- Lev 1,3a
+    -- Lev 1:3a
 
     When any one brings a cereal offering as an offering to the Lord, his offering shall be of fine flour.
 
-    -- Lev 2,1a
+    -- Lev 2:1a
 
     If a man’s offering is a sacrifice of peace offering, if he offers an animal from the herd, male or female, he shall offer it without blemish before the Lord.
 
-    -- Lev 3,1
+    -- Lev 3:1
 
     If his gift for a burnt offering is from the flock, from the sheep or goats, he shall offer a male without blemish.
 
-    -- Lev 1,10
+    -- Lev 1:10
 
     When you bring a cereal offering baked in the oven as an offering, it shall be unleavened cakes of fine flour mixed with oil, or unleavened wafers spread with oil.
 
-    -- Lev 2,4
+    -- Lev 2:4
 
     If you offer a cereal offering of first fruits to the Lord, you shall offer for the cereal offering of your first fruits crushed new grain from fresh ears, parched with fire.
 
-    -- Lev 2,14
+    -- Lev 2:14
 
 * What is the common feature of these regulations? (If you want…)
 
@@ -164,7 +164,7 @@ Let's read:
 
     We have renounced disgraceful, underhanded ways; we refuse to practice cunning or to tamper with God’s word, but by the open statement of the truth we would commend ourselves to every man’s conscience in the sight of God. And even if our gospel is veiled, it is veiled only to those who are perishing. In their case the god of this world has blinded the minds of the unbelievers, to keep them from seeing the light of the gospel of the glory of Christ, who is the likeness of God. For what we preach is not ourselves, but Jesus Christ as Lord, with ourselves as your servants for Jesus’ sake.
 
-    --  2 Cor 4,2-5
+    --  2 Cor 4:2-5
 
 * What concern does St. Paul express in this passage? (that the Truth is not distorted, that those passing on the faith do not alter the Truth)
 
@@ -314,7 +314,7 @@ Why make an examination of conscience if Jesus knows what we did anyway?
     Because the examination of conscience is not for Jesus but for us. We are the ones who need to stop, look at a stretch of our life and somehow sum it up - assess it, stir up contrition, draw conclusions for the future and resolve to change. Our experience, though, is that Jesus is glad when we do this and supports us in it, because He wants what is good for us.
 
 How do we know what Jesus said while praying in Gethsemane if he was there alone?
-    "But the Counselor, the Holy Spirit, whom the Father will send in my name, he will teach you all things, and bring to your remembrance all that I have said to you." (Jn 14,26) God wanted us to know part of the content of this prayer, so He revealed these words to the evangelists in a supernatural way (cf. "biblical inspiration").
+    "But the Counselor, the Holy Spirit, whom the Father will send in my name, he will teach you all things, and bring to your remembrance all that I have said to you." (Jn 14:26) God wanted us to know part of the content of this prayer, so He revealed these words to the evangelists in a supernatural way (cf. "biblical inspiration").
 
 How did Noah fit so many animals on an ark built of wood?
     Sorry, but he didn't. In its first 11 chapters the Book of Genesis is allegorical. It is a story that contains Truth, but a truth about faith, not about science and history. The story of Noah says that man is still responsible for all creation (he received this responsibility in Eden) and does not leave it out in the rain (literally :D). It also says that God sometimes asks man for things that are humanly impossible to grasp (building a big boat on dry land?)
@@ -350,7 +350,7 @@ Why can't I go to heaven with my dog?
     Because a dog does not have a soul and is not a person.
 
 What does God need our ornate churches for, if heaven is probably infinitely more beautiful?
-    He does not need them. Jesus clearly presented His view of splendor in the human sense in chapter 6 of the Gospel of St. Matthew: “Consider the lilies of the field, how they grow; they neither toil nor spin; yet I tell you, even Solomon in all his glory was not arrayed like one of these.“ We build churches this way because there are believers whom it helps. In our own understanding, we want to give God what is best and noblest (Cf. Jn 12,1-8). We have no doubt, however, that God does not really want anything from us - He wants us.
+    He does not need them. Jesus clearly presented His view of splendor in the human sense in chapter 6 of the Gospel of St. Matthew: “Consider the lilies of the field, how they grow; they neither toil nor spin; yet I tell you, even Solomon in all his glory was not arrayed like one of these.“ We build churches this way because there are believers whom it helps. In our own understanding, we want to give God what is best and noblest (Cf. Jn 12:1-8). We have no doubt, however, that God does not really want anything from us - He wants us.
 
 
 Faith is a process
@@ -378,7 +378,7 @@ Let's read:
     | and immortality brings one near to God;
     | so the desire for wisdom leads to a kingdom.
 
-    -- Wis 6,12-20
+    -- Wis 6:12-20
 
 * What is wisdom in the biblical view?
 
