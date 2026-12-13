@@ -92,7 +92,7 @@ L'ouverture n'est pas une disposition fixe, donnée une fois pour toutes. Elle n
 - Quelles expériences (les tiennes ou celles des autres) ont influencé ta réalité ou changé quelque chose dans ta manière de voir le monde ?
 - L'ouverture est-elle synonyme d'une recherche permanente de « terres inconnues » ?
 
-Oui et non. Les expériences nouvelles ouvrent la voie à de nouvelles possibilités et élargissent les horizons (par exemple l'histoire des vols dans l'espace ; l'histoire des éléments découverts par les scientifiques et ensuite utilisés en chimiothérapie et radiothérapie - le polonium et le radium ; mes propres expériences de vie qui m'ont conduit là où je suis aujourd'hui). Mais l'ouverture n'est pas seulement l'art de découvrir des choses nouvelles, c'est aussi la capacité de voir et d'explorer les détails dans des espaces et des phénomènes que nous connaissons déjà. Découvrir les « petits trésors » cachés et y puiser de la joie. Pour décider de participer à quelque chose, il faut de l'ouverture, et pour y parvenir, il nous faut aussi du courage.
+Oui et non. Les expériences nouvelles ouvrent la voie à de nouvelles possibilités et élargissent les horizons (par exemple l'histoire des vols dans l'espace ; l'histoire de la découverte du polonium et du radium par les scientifiques - le radium a ensuite été utilisé en radiothérapie ; mes propres expériences de vie qui m'ont conduit là où je suis aujourd'hui). Mais l'ouverture n'est pas seulement l'art de découvrir des choses nouvelles, c'est aussi la capacité de voir et d'explorer les détails dans des espaces et des phénomènes que nous connaissons déjà. Découvrir les « petits trésors » cachés et y puiser de la joie. Pour décider de participer à quelque chose, il faut de l'ouverture, et pour y parvenir, il nous faut aussi du courage.
 
 Courage
 =======
@@ -110,7 +110,7 @@ Pour aller vers du nouveau, il faut avoir du courage.
 
 .. note:: Dans ce contexte, la témérité est une attitude qui méprise le danger, un courage de façade.
 
-Le courage a de nombreux visages (surmonter la peur, reconnaître sa faute, exprimer son opinion), il nous motive, nous pousse à agir, nous permet de faire l'expérience des choses. Dans les pages de l'Écriture Sainte, Jésus appelle très souvent à dépasser la peur et nous y encourage (les différentes formes de l'appel de Dieu au courage apparaissent 366 fois dans l'Écriture). Est-ce que cela signifie que je ne pourrai plus jamais avoir peur ? Non, la peur fait naturellement partie de la vie, mais il faut ici distinguer la peur de l'angoisse.
+Le courage a de nombreux visages (surmonter la peur, reconnaître sa faute, exprimer son opinion), il nous motive, nous pousse à agir, nous permet de faire l'expérience des choses. Dans les pages de l'Écriture Sainte, Jésus appelle très souvent à dépasser la peur et nous y encourage (les différentes formes de l'appel de Dieu au courage apparaissent de nombreuses fois dans l'Écriture). Est-ce que cela signifie que je ne pourrai plus jamais avoir peur ? Non, la peur fait naturellement partie de la vie, mais il faut ici distinguer la peur de l'angoisse.
 
 Dans la terminologie psychologique, l'angoisse et la peur sont deux états émotionnels différents. La peur apparaît face à un danger réel, tandis que l'angoisse naît d'un danger imaginé ou anticipé.
 

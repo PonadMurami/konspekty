@@ -177,7 +177,7 @@ Parfois, nous avons l'impression que quelqu'un nous avait ligotés et enfermés 
 
 * Pourquoi Jésus voulait-il absolument rester dans la maison de Zachée (qui avait la réputation de pécheur "Il est allé loger chez un pécheur"), et n'a-t-il pas préféré s'arrêter par ex. chez un prêtre ?
 
-.. note:: "Aujourd'hui il me faut demeurer chez toi". δει ("dei" en grec) : il est nécessaire/il faut. Le même mot est également utilisé entre autres en Mc 8,31 "Et il commença à leur enseigner que le Fils de l'homme doit beaucoup souffrir(...)". μειναι (meinai) : demeurer. Le même mot est utilisé dans "Ils le pressèrent, en disant : Reste avec nous, car le soir approche et déjà le jour baisse. Il entra donc pour rester avec eux"
+.. note:: "Aujourd'hui il me faut demeurer chez toi". δει ("dei" en grec) : il est nécessaire/il faut. Le même mot est également utilisé entre autres en Mc 8,31 "Et il commença à leur enseigner que le Fils de l'homme doit beaucoup souffrir(...)". μειναι (meinai) : demeurer. Le même mot est utilisé dans "Mais ils s'efforcèrent de le retenir : Reste avec nous, car le soir approche et déjà le jour baisse. Il entra donc pour rester avec eux" (Lc 24,29)
 
 Comme nous l'avons dit ; la maison peut symboliser la situation actuelle dans laquelle nous nous trouvons. Jésus, en premier lieu, ne la veut pas belle, bien rangée, pleine de prières, "pour la galerie". Il veut qu'elle soit vraie. Ce n'est qu'alors que tout peut réussir. Car ce n'est qu'alors qu'il peut entrer avec lui dans une vraie relation. Ce n'est qu'alors qu'il peut se faire connaître.
 

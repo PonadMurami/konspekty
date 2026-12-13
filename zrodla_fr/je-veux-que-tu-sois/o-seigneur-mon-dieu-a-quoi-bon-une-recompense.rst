@@ -167,7 +167,7 @@ Lisons :
 
 * Pourquoi, à ton avis, l'évangéliste le formule-t-il ainsi ?
 
-La mère demandait des choses peu importantes. Jésus voit qu'en fait ce n'est pas de cela qu'il s'agit pour elle et pose la question sans détour.
+La mère demandait quelque chose, mais sans dire clairement quoi. Jésus voit qu'en fait ce n'est pas de cela qu'il s'agit pour elle et pose la question sans détour - c'est seulement alors que la mère formule sa demande.
 
 * Quelle différence y a-t-il entre un « caprice » et un désir ?
 

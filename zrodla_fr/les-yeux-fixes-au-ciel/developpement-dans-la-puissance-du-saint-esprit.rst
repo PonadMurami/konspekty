@@ -156,7 +156,7 @@ Il faut ajouter qu'il y a beaucoup d'autres passages de ce genre, par ex. Mt 10,
 
 * Comment te comportes-tu quand on te confie la responsabilité de quelque chose ?
 
-Nous venons d'analyser l'Ascension et la Pentecôte. Nous avons volontairement laissé de côté un événement qui a eu lieu entre les deux. C'est le premier grand défi pour les apôtres, la première décision qu'ils doivent prendre sans que Jésus soit présent. Ils ne peuvent plus aller le voir physiquement et lui demander ce qu'il en pense. Ils sont 11 et veulent compléter leur groupe. Ils doivent choisir un évêque.
+Nous venons d'analyser l'Ascension et la Pentecôte. Nous avons volontairement laissé de côté un événement qui a eu lieu entre les deux. C'est le premier grand défi pour les apôtres, la première décision qu'ils doivent prendre sans que Jésus soit présent. Ils ne peuvent plus aller le voir physiquement et lui demander ce qu'il en pense. Ils sont 11 et veulent compléter leur groupe. Ils doivent choisir le douzième apôtre.
 
 Lisons :
 

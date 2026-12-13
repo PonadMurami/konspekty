@@ -99,7 +99,7 @@ Voyons à quoi peut mener, à chaque fois, la perte du sens :
 * Je cache la poussière sous le tapis, donc de toute façon je la respire ensuite
 * Alors pourquoi est-ce que je triche aux examens ?
 * Alors, si j'ai fait le trajet en oubliant de valider mon billet, je le déchire et je le jette à la poubelle ?
-* Alors en Allemagne où il n'y a pas de confession auriculaire tu serais déjà au lit avec elle ?
+* Alors s'il n'y avait pas de confession auriculaire, tu serais déjà au lit avec elle ?
 
 Chaque fois, il est très facile de perdre le sens, et cela mène généralement à dénaturer complètement notre action. Il nous arrive de perdre le but de vue, de changer nos décisions, de commettre de simples erreurs humaines.
 

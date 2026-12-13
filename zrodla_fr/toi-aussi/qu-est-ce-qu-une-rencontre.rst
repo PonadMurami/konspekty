@@ -165,7 +165,7 @@ Toute cette situation vient de ce que chez les apôtres "est ressorti" le désir
 
    -- Ga 2,11-15
 
-Paul s'exprime durement dans la lettre. Il est très en colère contre Pierre - contre celui qui a été choisi, distingué du groupe des douze. Qu'a pu penser Pierre - que celui qui venait à peine de se convertir allait lui faire la leçon ? À lui qui avait connu Jésus personnellement et qui, comble du comble, avait été choisi par lui pour guider l'Église ? Oh non ! Mais...il a accepté ces reproches, il s'est avéré que Paul avait raison, au concile on s'est rallié à sa position. Il a su accepter la critique.
+Paul s'exprime durement dans la lettre. Il est très en colère contre Pierre - contre celui qui a été choisi, distingué du groupe des douze. Qu'a pu penser Pierre - que celui qui venait à peine de se convertir allait lui faire la leçon ? À lui qui avait connu Jésus personnellement et qui, comble du comble, avait été choisi par lui pour guider l'Église ? Oh non ! Mais...il a accepté ces reproches, il s'est avéré que Paul avait raison - d'ailleurs, déjà au concile de Jérusalem (Ac 15), on s'était rallié à sa position. Il a su accepter la critique.
 
    Quelque temps après, Paul dit à Barnabé : « Retournons donc visiter les frères en chacune des villes où nous avons annoncé la parole du Seigneur, pour voir où ils en sont. » Barnabé voulait emmener aussi Jean appelé Marc. Mais Paul n'était pas d'avis d'emmener cet homme, qui les avait quittés à partir de la Pamphylie et ne les avait plus accompagnés dans leur tâche. L'exaspération devint telle qu'ils se séparèrent l'un de l'autre. Barnabé emmena Marc et s'embarqua pour Chypre. Paul, lui, choisit pour compagnon Silas et s'en alla, remis par les frères à la grâce du Seigneur.
 

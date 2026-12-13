@@ -120,7 +120,7 @@ Lisons la prière de saint François :
    |
    | Là où est la haine, que nous mettions l'amour ;
    | Là où est l'offense, que nous mettions le pardon ;
-   | Là où est le doute, que nous mettions l'union ;
+   | Là où est le doute, que nous mettions la foi ;
    | Là où est le désespoir, que nous mettions l'espérance ;
    | Là où sont les ténèbres, que nous mettions la lumière ;
    | Là où est la tristesse, que nous mettions la joie.

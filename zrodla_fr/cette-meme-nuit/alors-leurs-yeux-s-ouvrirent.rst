@@ -109,7 +109,7 @@ Quand tous auront partagé leur réponse, nous posons des questions d'approfondi
 - Qu'est-ce que chacune d'elles change dans mon regard sur Dieu ?
 - Quelles questions sont nées en moi après avoir pris connaissance de ces interprétations ?
 
-Il existe encore une autre interprétation possible de ce fragment disant que Dieu a à l'esprit surtout Jésus - qui déjà lors de la création du monde existait en tant qu'homme, avec une nature humaine. C'est en Le regardant que le Père nous a créés. Jésus n'est donc pas tant le Nouvel Adam, mais en réalité l'Adam originel, le modèle de toute l'humanité. Cependant, nous ne sommes capables de nous en rendre compte qu'en regardant la Bible et l'histoire du salut avec le recul du temps.
+Il existe encore une autre interprétation possible de ce fragment disant que Dieu a à l'esprit surtout Jésus - qui déjà lors de la création du monde existait en tant que Verbe éternel. C'est en Le regardant que le Père nous a créés. Jésus n'est donc pas tant le Nouvel Adam, mais en réalité l'Adam originel, le modèle de toute l'humanité. Cependant, nous ne sommes capables de nous en rendre compte qu'en regardant la Bible et l'histoire du salut avec le recul du temps.
 
 Interprétation de la Parole de Dieu
 ===================================

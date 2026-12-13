@@ -142,7 +142,7 @@ Et aussi :
 
 .. note:: Il vaut la peine d'ajouter que cela est dit après avoir rejoint l'armée, déjà après l'annonce que le combat aura lieu le jour même, après le discours qu'ils ne doivent pas avoir peur car Dieu sera avec eux, et quelqu'un se rappelle soudainement que plus important que cela est la consécration de la maison.
 
-Dans les mézouzas, les Juifs plaçaient une prière qui dit :
+Dans les mézouzas, les Juifs placent un rouleau portant le texte de la prière Shema Israël (Dt 6,4-9 ; 11,13-21). Le sens de cette coutume est bien rendu par ces mots :
 
     "Que ta maison soit sainte ! Que ta maison ne soit pas seulement un toit, ni ton signe : qu'elle soit ton temple !"
 

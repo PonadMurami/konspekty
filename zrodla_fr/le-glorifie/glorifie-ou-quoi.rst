@@ -98,7 +98,7 @@ Comme la louange est indissociable de la vie, nous pouvons apprendre à vivre da
 
 « Le but de l'homme est la gloire de Dieu. »
 
-« L'homme est créé pour louer, révérer et servir Dieu notre Seigneur, et par là sauver son âme. »
+« L'homme est créé pour louer, révérer et servir Dieu notre Seigneur, et par là sauver son âme. » (saint Ignace de Loyola, Exercices spirituels, Principe et fondement)
 
 Questions de partage
 --------------------

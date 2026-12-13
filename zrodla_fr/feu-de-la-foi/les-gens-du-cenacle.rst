@@ -103,7 +103,7 @@ Déplacer des montagnes n'apporte pas grand profit spirituel. Il est difficile d
 
 * Qu'y a-t-il entre l'enfermement dans le cénacle et cette joie de vivre ? (L'Esprit ! Sa venue !)
 
-Les apôtres, qui sont allés dans tout le monde qu'ils connaissaient et ont annoncé Jésus dans des langues qu'ils ne comprenaient même pas auparavant. Ils n'étaient pas parfaits. Ils se sont cachés dans le cénacle ! Ils n'ont pas compris son enseignement ! Ils ont déçu le Maître (ils n'étaient pas sous la croix) ! Pour parler franchement, ils ont gaffé partout où c'était possible. Mais... ils étaient ouverts à l'Esprit et ils étaient **vrais** (par exemple, Thomas : s'il a un doute, il ne fait pas semblant de sourire en acquiesçant, mais il dit les choses carrément - je ne croirai pas tant que je ne verrai pas !)
+Les apôtres, qui sont allés dans tout le monde qu'ils connaissaient et ont annoncé Jésus dans des langues qu'ils ne comprenaient même pas auparavant. Ils n'étaient pas parfaits. Ils se sont cachés dans le cénacle ! Ils n'ont pas compris son enseignement ! Ils ont déçu le Maître (seul Jean est resté au pied de la croix) ! Pour parler franchement, ils ont gaffé partout où c'était possible. Mais... ils étaient ouverts à l'Esprit et ils étaient **vrais** (par exemple, Thomas : s'il a un doute, il ne fait pas semblant de sourire en acquiesçant, mais il dit les choses carrément - je ne croirai pas tant que je ne verrai pas !)
 
 S'ils ont pu être ainsi, nous le pouvons aussi. Ce n'est rien d'anormal si nous avons des problèmes avec la foi, le problème est que nous nous fermons à l'Auteur de Tout Mouvement.
 

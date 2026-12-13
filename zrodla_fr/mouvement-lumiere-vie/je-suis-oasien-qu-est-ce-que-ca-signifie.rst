@@ -56,7 +56,7 @@ Dressons ensemble une liste sur une feuille. Voici des exemples de ce qu'on peut
 2. ce qu'on a chassé revient tôt ou tard (car les autres ne l'ont pas chassé), ce qui peut pousser à vivre dans le mensonge (oui, oui... je fais la Tente de la Rencontre tous les jours, une heure et demie)
 3. Sans avoir conscience de ce sur quoi nous devons travailler, il est pratiquement impossible de ne pas tomber dans l'orgueil
 
-La parabole de l'éléphant et des aveugles (vieille de 2000 ans avant le Christ), qui nous montre les conséquences du fait de « choisir » certains éléments d'un tout :
+La parabole de l'éléphant et des aveugles (originaire de l'Inde ancienne), qui nous montre les conséquences du fait de « choisir » certains éléments d'un tout :
 
     Trois aveugles voulaient savoir ce qu'est un éléphant. Le premier saisit une oreille et déclara : « L'éléphant est comme une feuille de chou. » Le deuxième entoura de ses bras une de ses pattes et dit : « L'éléphant est comme un tronc d'arbre. » Le troisième attrapa l'éléphant par la queue et dit : « L'éléphant est comme une corde. » Alors – raconte la parabole – ils se mirent à se disputer et, en criant : « L'éléphant est comme ceci et comme cela ! », ils se jetèrent les uns sur les autres et en vinrent aux poings.
 

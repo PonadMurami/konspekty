@@ -62,7 +62,7 @@ Dans nos carnets, nous avons une liste de 75 valeurs. Nous allons maintenant fai
 +----------------+---------------+----------------+------------------+--------------+
 | Confort        | Respect       | Intuition      | Temps libre      | Persévérance |
 +----------------+---------------+----------------+------------------+--------------+
-| Sincérité      | Gratitude     | Appréciation   | Connaissance     | Spontanéité  |
+| Bienveillance  | Gratitude     | Appréciation   | Connaissance     | Spontanéité  |
 +----------------+---------------+----------------+------------------+--------------+
 | Réalisations   | Intelligence  | Apprentissage  | Voyages          | Égalité      |
 +----------------+---------------+----------------+------------------+--------------+

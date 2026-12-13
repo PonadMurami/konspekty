@@ -108,9 +108,11 @@ Comme je l'ai déjà dit, l'animateur peut estimer que certaines questions deman
 
 * **1 Co 11, 17–20**	L'importance de l'Eucharistie et le refus des divisions.
 * **Ep 5, 17–20**	Discerner la volonté de Dieu ; la prière commune de louange, en particulier la prière chantée.
-* **1 Tm 2, 1–4**	La prière communautaire d'intercession pour le monde. Jc 2,14–19	Les œuvres de miséricorde.
+* **1 Tm 2, 1–4**	La prière communautaire d'intercession pour le monde.
+* **Jc 2, 14–19**	Les œuvres de miséricorde.
 * **Ep 5, 3–4**	La façon de parler.
-* **Ga 6, 1–3**	Le soutien mutuel et la responsabilité les uns pour les autres. Ph 2,1–5 ; Ep 4,1–3 Unité d'esprit et humilité.
+* **Ga 6, 1–3**	Le soutien mutuel et la responsabilité les uns pour les autres.
+* **Ph 2, 1–5 ; Ep 4, 1–3**	Unité d'esprit et humilité.
 
 Agir
 ====

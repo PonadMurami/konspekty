@@ -77,7 +77,7 @@ Le temps permet le changement
 
     - Horloge à eau (clepsydre). Construite par les Égyptiens. C'était un instrument simple, mais imprécis : un récipient rempli d'eau, qui s'écoulait par un orifice au fond.
 
-    - Sablier. Inventé par les Grecs. Il reposait sur le même principe que l'horloge à eau, le sable y prenant la place de l'eau. Il était plus précis.
+    - Sablier à sable. Il s'est répandu au Moyen Âge (les Grecs appelaient clepsydre l'horloge à eau). Il reposait sur le même principe que l'horloge à eau, le sable y prenant la place de l'eau. Il était plus précis.
 
 * À partir de quoi le mesurait-on ? Qu'est-ce que le temps rend possible ? (Le changement)
 

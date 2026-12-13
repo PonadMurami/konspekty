@@ -109,7 +109,7 @@ Pour conclure la rencontre, il faut souligner que, puisque nous construisons dè
     | Seigneur, fais de nous des instruments de ta paix :
     | là où est la haine, que nous mettions l'amour ;
     | là où est l'offense, que nous mettions le pardon ;
-    | là où est la discorde, que nous mettions l'union ;
+    | là où est le doute, que nous mettions la foi ;
     | là où est le désespoir, que nous mettions l'espérance ;
     | là où sont les ténèbres, que nous mettions la lumière ;
     | là où est la tristesse, que nous mettions la joie.

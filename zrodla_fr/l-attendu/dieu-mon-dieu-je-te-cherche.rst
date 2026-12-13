@@ -103,7 +103,7 @@ et optionnellement :
 
 Jean-Baptiste était aussi profondément troublé et déçu par le comportement de Jésus. La façon dont Jésus accomplissait la mission du Messie était loin de ce que Jean enseignait lorsqu'il baptisait dans les eaux du Jourdain. En prison, il vit une épreuve de foi particulière, qui le purifie complètement et le rapproche encore plus du cœur de Dieu. Rappelons-nous aussi que Jean-Baptiste est déçu simultanément par le Messie et par son cousin.
 
-Jonas, quant à lui, se fâche contre Dieu parce qu'Il a accompli ce qu'Il avait annoncé. Parfois, il arrive qu'au fond de notre âme nous ayons l'espoir que Dieu fasse quelque chose à notre manière, et non à la sienne.
+Jonas, quant à lui, se fâche contre Dieu parce qu'Il n'a pas exécuté le châtiment annoncé, mais a eu pitié de Ninive. Parfois, il arrive qu'au fond de notre âme nous ayons l'espoir que Dieu fasse quelque chose à notre manière, et non à la sienne.
 
 * Combien de fois la déception à cause d'une chose me cache-t-elle tous les autres dons de Dieu ?
 
@@ -155,7 +155,7 @@ L'humilité est une chose difficile - certains disent que l'humilité est une ve
 
 Dans les affaires de Dieu, l'homme humble doit reconnaître que tout bien vient seulement de Dieu, et en regardant ses dons et talents innés, il sait qu'il les a reçus de Dieu, c'est pourquoi, même s'il était très talentueux, il ne se sentira pas meilleur ni n'humiliera les moins capables, et n'ayant pas de dons naturels particuliers, il ne désespérera pas ni n'enviera les autres, car il sait que si Dieu ne les lui a pas accordés, c'est qu'il n'en a manifestement pas besoin.
 
-L'application de la rencontre est assez simple, et en même temps significative en ce qui concerne notre chemin vers la sainteté. La première chose à laquelle nous devrions prêter attention est de savoir si nous sommes prêts pour la vérité. Jonas nous montre bien que, même quand Dieu accomplit ce qu'Il a dit, nous restons mécontents, parce que nos attentes, elles, ne sont pas satisfaites.
+L'application de la rencontre est assez simple, et en même temps significative en ce qui concerne notre chemin vers la sainteté. La première chose à laquelle nous devrions prêter attention est de savoir si nous sommes prêts pour la vérité. Jonas nous montre bien que, même quand Dieu fait miséricorde, nous pouvons être mécontents, parce que nos attentes, elles, ne sont pas satisfaites.
 
 Réfléchissons aux aspects de notre vie qui demandent à être connus et explorés. Cherchons les domaines de notre vie que nous avons peur de regarder en face, parce que nous craignons ce que nous pourrions y découvrir et d'être déçus. Pensons-y le soir et notons nos réflexions. Confions-les à Dieu pendant la prière du matin de samedi.
 

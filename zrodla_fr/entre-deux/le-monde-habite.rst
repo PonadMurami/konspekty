@@ -122,7 +122,7 @@ Le Créateur devenu habitant
 
 Le lieu premier de l'habitation de l'homme était le paradis ; depuis que nous en sommes sortis, nous ressentons un manque douloureux. En un sens, toute notre vie est un voyage que l'on pourrait appeler un retour à la maison. Pourtant, Dieu n'est pas seulement pour nous Celui qui nous a préparé un lieu de vie. Lisons :
 
-    Le Verbe était dans le monde,
+    Le Verbe était dans le monde, et le monde était venu par lui à l'existence, mais le monde ne l'a pas reconnu. Il est venu chez lui, et les siens ne l'ont pas reçu. Mais à tous ceux qui l'ont reçu, il a donné de pouvoir devenir enfants de Dieu, eux qui croient en son nom. Ils ne sont pas nés du sang, ni d'une volonté charnelle, ni d'une volonté d'homme : ils sont nés de Dieu. Et le Verbe s'est fait chair, il a habité parmi nous, et nous avons vu sa gloire, la gloire qu'il tient de son Père comme Fils unique, plein de grâce et de vérité.
 
     -- Jn 1,10-14
 

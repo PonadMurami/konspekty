@@ -145,11 +145,11 @@ Il vaut la peine de faire ici un remue-méninges, une carte mentale, et de noter
 2. "Je n'apprendrai jamais à jouer de la guitare." => "Si je m'exerce régulièrement, j'apprendrai bientôt à jouer de la guitare."
 3. "Je ne suis pas une personne intéressante, donc mieux vaut ne pas parler." => "Je suis une personne unique ; si j'ose prendre la parole plus souvent devant les autres, je pourrai montrer la richesse de mon monde intérieur."
 
-Il est impossible de s'élever au-dessus des murs sans Jésus - Lui seul est capable non seulement de vaincre chacune de nos faiblesses, mais aussi de la transformer en quelque chose de bon. C'est Lui qui aujourd'hui se tient près de moi et me dit qu'il veut dîner avec moi dans ma maison. Jésus ne veut pas nous arracher à ce monde - il veut entrer dans notre monde, s'y arrêter et y demeurer avec nous. La bienheureuse Mère Teresa de Calcutta l'a parfaitement exprimé (ce texte se trouve dans le carnet) :
+Il est impossible de s'élever au-dessus des murs sans Jésus - Lui seul est capable non seulement de vaincre chacune de nos faiblesses, mais aussi de la transformer en quelque chose de bon. C'est Lui qui aujourd'hui se tient près de moi et me dit qu'il veut dîner avec moi dans ma maison. Jésus ne veut pas nous arracher à ce monde - il veut entrer dans notre monde, s'y arrêter et y demeurer avec nous. Sainte Mère Teresa de Calcutta l'a parfaitement exprimé (ce texte se trouve dans le carnet) :
 
    Le même Dieu infiniment bon et miséricordieux qui prend soin de toi aujourd'hui prendra soin de toi demain aussi, et chacun des jours suivants. Soit il détournera de toi la souffrance, soit il te donnera la force de la supporter. C'est pourquoi garde la paix et rejette loin de toi toute peur, toute crainte et toute inquiétude que ton imagination te suggère.
 
-   -- Bx Mère Teresa de Calcutta
+   -- sainte Mère Teresa de Calcutta
 
 Apercevoir l'horizon
 ====================
