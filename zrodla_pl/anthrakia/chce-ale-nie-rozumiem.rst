@@ -26,7 +26,7 @@ Przeczytajmy:
 
     Jezus zapytał ich: «A wy za kogo Mnie uważacie?» Odpowiedział Szymon Piotr: «Ty jesteś Mesjasz, Syn Boga żywego». Na to Jezus mu rzekł: «Błogosławiony jesteś, Szymonie, synu Jony. Albowiem nie objawiły ci tego ciało i~krew, lecz Ojciec mój, który jest w~niebie. Otóż i~Ja tobie powiadam: Ty jesteś Piotr [czyli Skała], i~na tej Skale zbuduję Kościół mój, a~bramy piekielne go nie przemogą. I~tobie dam klucze królestwa niebieskiego; cokolwiek zwiążesz na ziemi, będzie związane w~niebie, a~co rozwiążesz na ziemi, będzie rozwiązane w~niebie». [...] A~Piotr wziął Go na bok i~począł robić Mu wyrzuty: «Panie, niech Cię Bóg broni! Nie przyjdzie to nigdy na Ciebie». Lecz On odwrócił się i~rzekł do Piotra: «Zejdź Mi z~oczu, szatanie! Jesteś Mi zawadą, bo myślisz nie na sposób Boży, lecz na ludzki».
 
-    -- Mt 16,13-27
+    -- Mt 16,15-23
 
 - Czym Niepojęty zaskakuje mnie obecnie w~życiu?
 
@@ -34,7 +34,7 @@ Nie jest to jedno zaskoczenie tylko jednostronne! Jezus również zdaje się by�
 
 - W~jakim momencie sami siebie (lub innych) zaskoczyliśmy w~sprawach duchowych?
 
-Te “wzajemne zaskakiwanie się” człowieka z~Najwyższym oddaje dynamikę relacji Bóg-Człowiek.
+To “wzajemne zaskakiwanie się” człowieka z~Najwyższym oddaje dynamikę relacji Bóg-Człowiek.
 
 Stopień do szczytu, a~nie kres
 ==============================

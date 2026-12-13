@@ -18,7 +18,7 @@ Zapowiedź - On wie
 
 Przeczytajmy:
 
-    Szymonie, Szymonie, oto szatan domagał się, żeby was przesiać jak pszenicę; ale Ja prosiłem za tobą, żeby nie ustała twoja wiara. Ty ze swej strony utwierdzaj twoich braci». On zaś rzekł: «Panie, z~Tobą gotów jestem iść nawet do więzienia i~na śmierć». Lecz Jezus odrzekł: «Powiadam ci, Piotrze, nie zapieje dziś kogut, a~ty trzy razy wyprzesz się tego, że Mnie znasz».
+    «Szymonie, Szymonie, oto szatan domagał się, żeby was przesiać jak pszenicę; ale Ja prosiłem za tobą, żeby nie ustała twoja wiara. Ty ze swej strony utwierdzaj twoich braci». On zaś rzekł: «Panie, z~Tobą gotów jestem iść nawet do więzienia i~na śmierć». Lecz Jezus odrzekł: «Powiadam ci, Piotrze, nie zapieje dziś kogut, a~ty trzy razy wyprzesz się tego, że Mnie znasz».
 
     -- Łk 22,31-34
 
@@ -76,17 +76,17 @@ Przeczytajmy:
 
 - Czego się boję w~przynależeniu do wspólnoty wierzących?
 
-Św. Piotr kolejny raz “chce kochać, ale nie potrafi”. Tym razem nie myli się “trochę” wybierając złą metodę, lecz wprost zaprzecza wszystkiemu, w~co wierzył. Ogląda się całą scenę z~przykrością, bo niemalże widać, że św. Piotr “nie ma szans” i~za chwilę zostanie pogrążony. Wszystko się rozsypuje.
+Św. Piotr kolejny raz “chce kochać, ale nie potrafi”. Tym razem nie myli się “trochę”, wybierając złą metodę, lecz wprost zaprzecza wszystkiemu, w~co wierzył. Ogląda się całą scenę z~przykrością, bo niemalże widać, że św. Piotr “nie ma szans” i~za chwilę zostanie pogrążony. Wszystko się rozsypuje.
 
-Św. Piotr jest sam. Oddzielony od Mistrza, oddzielony od uczniów. W~nocy. Czy mam oczekiwanie na poziomie emocji, aby “mój pierwszy papież” nawet w~takich warunkach okazał się herosem? Mam. Nie dzieje się jednak “cud wiary”, lecz dzieje się “konsekwencja sytuacji”. Bóg nie daje Ognistego Anioła, który rozprasza mrok wokół św. Piotra dając mu nadludzką wiarę. Jest logika, konsekwencja, jest życie.
+Św. Piotr jest sam. Oddzielony od Mistrza, oddzielony od uczniów. W~nocy. Czy mam oczekiwanie na poziomie emocji, aby “mój pierwszy papież” nawet w~takich warunkach okazał się herosem? Mam. Nie dzieje się jednak “cud wiary”, lecz dzieje się “konsekwencja sytuacji”. Bóg nie daje Ognistego Anioła, który rozprasza mrok wokół św. Piotra, dając mu nadludzką wiarę. Jest logika, konsekwencja, jest życie.
 
-- W~jaki sposób konkretnie możemy pomóc sobie w~tym, abyśmy nie znajdywali się często w~tak trudnej sytuacji jak św. Piotr?
+- W~jaki sposób konkretnie możemy pomóc sobie w~tym, abyśmy nie znajdywali się często w~tak trudnej sytuacji, jak św. Piotr?
 - Czyją wiarę, miłość i~światło w~życiu otaczam swoją troską? (to nie znaczy, że biorę za nią odpowiedzialność!)
 
 Zauważmy pogłębiające się błądzenie św. Piotra:
 
-1. Zasnął zamiast czuwać
-2. Chciał walczyć zamiast wybaczać
+1. Zasnął, zamiast czuwać
+2. Chciał walczyć, zamiast wybaczać
 3. Chciał być wierzącym, a~równocześnie kłamał
 
 Jeżeli tak jak na początku powiedzieliśmy, że wieczernik był miejscem “nauki”, a~Ogród Oliwny i~dom arcykapłana miejscem “egzaminu praktycznego”, to św. Piotr egzaminu tego nie zdał. To doświadczenie swojego niedorastania, skruszenia wyobrażenia na swój temat jest kluczowym doświadczeniem w~wierze.
@@ -104,7 +104,7 @@ Nie jesteśmy wierzącymi dlatego, że zdaliśmy Boży egzamin z~wyróżnieniem.
 
 - Co w~wierze mnie ostatnio zaskoczyło, przekroczyło horyzont moich wyobrażeń?
 
-Pusty grób jest konfrontacyjny, ale w~taki sposób, że zmusza św. Piotra do połączenia wszystkiego, co od Jezusa słyszał w~całość. To otwarcie na wiarę, która wywraca do góry nogami dotychczasowy sposób myślenia, a~przez to zmienia serce.
+Pusty grób jest konfrontacyjny, ale w~taki sposób, że zmusza św. Piotra do połączenia wszystkiego, co od Jezusa słyszał, w~całość. To otwarcie na wiarę, która wywraca do góry nogami dotychczasowy sposób myślenia, a~przez to zmienia serce.
 
 - Jakie doświadczenie w~mojej duchowości mogłoby być odpowiednikiem “pustego grobu”?
 
@@ -115,6 +115,6 @@ Dzisiaj wieczorem będziemy dzielić się doświadczeniem spotkania Zmartwychwst
 Zastosowanie
 ============
 
-Nie chcemy narzucać uczestnikom zastosowania z~tego spotkania. **Mamy jednak tym razem prośbę, abyśmy w~czasie dzisiejszego opowiadania o~spotkaniu Jezusa Chrystusa przez każdego z~nas potraktowali ten czas jako czas Głoszenia, a~więc czas duchowy/modlitewny. Oznacza to na przykład, że w~trakcie gdy słuchamy kogoś, kto opowiada, równocześnie jesteśmy mu życzliwi i~powierzamy go Najwyższemu**.
+Nie chcemy narzucać uczestnikom zastosowania z~tego spotkania. **Mamy jednak tym razem prośbę, abyśmy w~czasie dzisiejszego opowiadania o~spotkaniu Jezusa Chrystusa przez każdego z~nas potraktowali ten czas jako czas Głoszenia, a~więc czas duchowy/modlitewny. Oznacza to na przykład, że w~trakcie, gdy słuchamy kogoś, kto opowiada, równocześnie jesteśmy mu życzliwi i~powierzamy go Najwyższemu**.
 
 Autor konspektu zauważa równocześnie znaczące korzyści z~poszukiwania zastosowania możliwego do zrealizowania w~przeciągu najbliższych 48h.

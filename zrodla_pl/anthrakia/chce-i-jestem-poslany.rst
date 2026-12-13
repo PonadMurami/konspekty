@@ -10,7 +10,7 @@ Wprowadzenie
 
 Zacznijmy od podzielenia się tym, czego doświadczamy.
 
-- Co z~tego co mnie wczoraj spotkało było doświadczeniem najprzyjemniejszym?
+- Co z~tego, co mnie wczoraj spotkało, było doświadczeniem najprzyjemniejszym?
 - Za co jestem wdzięczny/wdzięczna w~tym czasie rekolekcji?
 
 Wiara jako ziarno
@@ -34,7 +34,7 @@ Przeczytajmy:
 
     -- J 21,15-19
 
-Intencją Jezusa w~bardzo wyraźny sposób jest, aby św. Piotr zajmował się wiarą swoich przyjaciół. Zdaje się jednak, że warunkiem otrzymania tej “misji” jest upewnienie się, że św. Piotr ma w~sobie miłość do Jezusa. “Upewnienie się” przez Jezusa, że osoby, które będą “pasły stado” same mają więź miłości ze Stwórcą odsłania nam serce Chrystusa i~Jego pragnienia.
+Intencją Jezusa w~bardzo wyraźny sposób jest, aby św. Piotr zajmował się wiarą swoich przyjaciół. Zdaje się jednak, że warunkiem otrzymania tej “misji” jest upewnienie się, że św. Piotr ma w~sobie miłość do Jezusa. “Upewnienie się” przez Jezusa, że osoby, które będą “pasły stado” same mają więź miłości ze Stwórcą, odsłania nam serce Chrystusa i~Jego pragnienia.
 
 Tekst wielokrotnie w~historii Kościoła odnoszony był do hierarchów, odpowiedzialnych za organizację duszpasterstwa. Czy nie ma w~nim jednak uniwersalnego przekazu?
 
@@ -46,14 +46,14 @@ Tekst wielokrotnie w~historii Kościoła odnoszony był do hierarchów, odpowied
 
 Przeczytajmy:
 
-    Gdy [Jezus] przechodził obok Jeziora Galilejskiego, ujrzał dwóch braci: Szymona, zwanego Piotrem, i~brata jego, Andrzeja, jak zarzucali sieć w~jezioro; byli bowiem rybakami. I~rzekł do nich: «**Pójdźcie za Mną**, a~uczynię was rybakami ludzi». Oni natychmiast zostawili sieci i~poszli za Nim*.
+    Gdy [Jezus] przechodził obok Jeziora Galilejskiego, ujrzał dwóch braci: Szymona, zwanego Piotrem, i~brata jego, Andrzeja, jak zarzucali sieć w~jezioro; byli bowiem rybakami. I~rzekł do nich: «**Pójdźcie za Mną**, a~uczynię was rybakami ludzi». Oni natychmiast zostawili sieci i~poszli za Nim.
 
     -- Mt 4,18-20
 
 Symetria wydarzeń musiała uderzać już samego św. Piotra. Te same słowa, to samo miejsce (!). Trzy lata różnicy. Ze strony Jezusa nic się nie zmienia - jego przesłanie jest wciąż takie samo.
 
 - Co jest w~moim doświadczeniu Boga niezmienne?
-- Gdzie chce iść w~mojej wierze/duchowości? Który z~kierunków “jest mój”?
+- Gdzie chcę iść w~mojej wierze/duchowości? Który z~kierunków “jest mój”?
 
 Co mam? Gdzie idę?
 ==================
@@ -68,7 +68,7 @@ Wybierzmy kilka kart, które w~jakiś sposób przedstawiają dobro, którego do�
 
 - Co to jest za dobro?
 
-Powiedzenie sobie o~tym, czego doświadczamy w~swoim gronie to odpowiednik zapewnienia się o~miłości. To środowisko życia jednak jest “po coś” - Jezus wyraźnie mówi, abyśmy szli.
+Powiedzenie sobie o~tym, czego doświadczamy w~swoim gronie, to odpowiednik zapewnienia się o~miłości. To środowisko życia jednak jest “po coś” - Jezus wyraźnie mówi, abyśmy szli.
 
 Wybierzmy kilka kart, które w~jakiś sposób przedstawiają marzenia, które mamy. (Mogą być zarówno bardzo odległe czasowo, jak i~takie, które mamy nadzieję, że spełnią się w~najbliższym czasie)
 
@@ -87,7 +87,7 @@ Niech to nie będą tylko romantyczne i~efektowne porównania. Pomóżmy sobie, 
 Modlitwa
 ========
 
-Jeżeli starczy czasu pomódlmy się na koniec echem słowa z~historii św. Piotra zapisanej w~naszych notatnikach.
+Jeżeli starczy czasu, pomódlmy się na koniec echem słowa z~historii św. Piotra zapisanej w~naszych notatnikach.
 
 Pomódlmy się także w~intencji wszystkich członków naszej wspólnoty.
 
