@@ -3,44 +3,44 @@ Meeting 2 — Supernatural Openness
 
 .. tags:: content|openness|Openness, content|church|Church, content|truth|Truth, content|eucharist|Eucharist, content|conversion|Conversion, method|image-work|Image work, method|text-work|Text work, type|workshop|Workshop
 
-Introduction for the facilitator
-================================
+Introduction for the animator
+=============================
 
-At this meeting we want to go deeper into the topic of openness. Show two of its types: humanistic openness and supernatural openness, which is the content of the Effatha service, which we will experience today. The meeting is primarily to prepare participants to understand and experience this moment of the retreat. At this meeting we also want to encourage participants to pay attention that humanistic openness complemented by supernatural creates a whole, thanks to which we have the ability to feed on what we already know, to gaze deeper and perceive things with a different quality of looking.
+At this meeting we want to go deeper into the theme of openness and show two kinds of it: human openness and supernatural openness, which is the heart of the Effatha service we will experience today. Above all, the meeting is meant to prepare participants to understand and live this moment of the retreat. We also want to help participants notice that human openness, completed by supernatural openness, forms a whole that enables us to draw nourishment from what we already know, to look more deeply and to see things with a different quality of seeing.
 
 Introduction
 ============
 
-Behind us are many interesting contents. We talked about expanding the heart, about God who inspires, about Jesus' openness, we were at evening prayer, where we could in some sense embody Nicodemus, we listened to Ariel's conference. Let's share what has resonated so far:
+We have already heard a lot of interesting things. We talked about enlarging the heart, about God who inspires, about Jesus' openness; we took part in evening prayer, where in a sense we could step into the shoes of Nicodemus; we listened to Ariel's talk. Let us share what has stayed with us so far:
 
-* How did yesterday's prayer affect my spirituality?
-* What moved me in Ariel's conference?
-* What is supernatural openness for me?
+* How has yesterday's prayer affected my spiritual life?
+* What moved me in Ariel's talk?
+* What does supernatural openness mean to me?
 
-We talked a lot yesterday about openness to the world, about openness to each other, to God; about curiosity, which is worth awakening time and again anew. Today we want to look at openness a little deeper.
+Yesterday we talked a lot about openness to the world, openness to one another and to God; about curiosity, which is worth awakening again and again. Today we want to look at openness a little more deeply.
 
-.. note:: We mean here human openness, such as we understand it intuitively, rational openness. In the next part of the outline supernatural openness is discussed, one that does not flow from man and his will to possess an attitude of openness towards something, but from God who opens us in a deeper and fuller way.
+.. note:: What we mean here is human openness, as we understand it intuitively - openness of the mind. The next part of the outline deals with supernatural openness, which does not come from man and his will to be open towards something, but from God, who opens us in a deeper and fuller way.
 
-Two opennesses
-==============
+Two kinds of openness
+=====================
 
-Let's lean over openness once again and see that it can be divided (or actually expanded) into two phenomena. The first of them is humanistic openness - it appeared yesterday many times. We know that it is an attitude that should be nurtured and cared for.
+Let us reflect on openness once more and see that it can be divided (or rather extended) into two phenomena. The first is human openness - it came up many times yesterday. We know that it is an attitude to be nurtured and looked after.
 
-.. note:: In this place the animator distributes a survey to participants (attached to the outline). The questions from the survey come from the Report on the Church (which was published in 2023). The questions concern various aspects of Church life, which are often the object of distortions, understatements, or even lies. Reality sometimes looks much more positive than we would expect. The animator should familiarize themselves with the questions and answers before starting the meeting so that the survey results are not a surprise for themselves. After conducting the survey, the animator shows the real answers (charts attached to the outline), which most likely will also be a big surprise in the sharing group. The charts show the results of one of the communities in Knurów, in which the same workshop was conducted a few months ago, and markings which answers are correct. The goal of this exercise is to show that although we are members of the Church, we often know very little about it, and our knowledge in many elements is not complete.
+.. note:: At this point the animator hands out a questionnaire to participants (attached to the outline). The questions come from the Report on the Church (published in 2023). They concern various aspects of the Church's life that are often the subject of distortions, half-truths or even outright lies. Reality sometimes looks much more positive than we would expect. The animator should read the questions and answers before the meeting, so as not to be surprised by the results. After the questionnaire, the animator shows the real answers (charts attached to the outline), which will most likely come as a big surprise to the sharing group as well. The charts show the results from one of the communities in Knurów, where the same workshop was held a few months ago, and mark which answers are correct. The aim of this exercise is to show that although we are members of the Church, we often know very little about it, and our knowledge is incomplete in many respects.
 
-How do you think the number of people declaring themselves as regularly practicing has changed over the last 20 years?
+How do you think the number of people who describe themselves as regularly practicing has changed over the last 20 years?
     1. Increased by 10%
     2. Decreased by 20%
     3. Decreased by 33%
     4. Decreased by 50%
 
 How do you think the number of Catholic communities in Poland has changed over the last 25 years?
-    1. Is similar
+    1. It is about the same
     2. Decreased by 25%
     3. Decreased by half
     4. Increased by 50%
 
-How many volunteers in the country do you think are involved in church organizations?
+What share of the country's volunteers do you think are involved in church organizations?
     1. 25%
     2. 50%
     3. 75%
@@ -56,32 +56,32 @@ How many volunteers in the country do you think are involved in church organizat
    :align: center
 
 * What surprised me in this exercise?
-* How do I look at the Church, which looks in reality perhaps better than in my beliefs?
-* Which space of my life needs this workshop currently?
+* How do I feel looking at a Church that may in reality be in better shape than I believed?
+* Which area of my life needs this kind of workshop right now?
 
-**Humanistic openness** is closely connected with readiness for new, unexplored things. An open person is prepared for continuous "testing" of their beliefs. As we could notice in the survey, aspects of our life that were natural for us, well known, are not always obvious, and our knowledge over time can become outdated and need a fresh look.
+**Human openness** is closely linked with being ready for new, unexplored things. An open person is prepared to keep "testing" their beliefs. As we saw in the questionnaire, aspects of our life that seemed natural and familiar to us are not always as obvious as we think, and over time our knowledge can become outdated and need a fresh look.
 
-In the survey we could notice barely one of the types of verification of our knowledge and beliefs, namely transforming our pessimism and lack of passion into a new, fresh look at reality. When we reverse the situation given in the survey we will notice that excessive optimism and excessive expectations (when we expect fireworks) can also be verified by reality in quite a clear way.
+The questionnaire showed us only one way in which our knowledge and beliefs can be put to the test: our pessimism and lack of enthusiasm turned into a new, fresh view of reality. If we reverse the situation in the questionnaire, we will see that exaggerated optimism and excessive expectations (when we are expecting fireworks) can also be corrected by reality, quite clearly.
 
-Spiritual life consists of both these aspects, it is worth that this workshop helps us assimilate this. To show the second aspect of verification of our beliefs, let's pay attention to the story of the commander Naaman:
+The spiritual life is made up of both these aspects, and it is good if this workshop helps us take this on board. To show the second way our beliefs can be put to the test, let us look at the story of Naaman the army commander:
 
 Let us read:
-    Naaman, commander of the army of the king of Syria, was a great man with his master and in high favor, because by him the Lord had given victory to Syria. He was a mighty man of valor, but he was a leper. Now the Syrians on one of their raids had carried off a little maid from the land of Israel, and she waited on Naaman’s wife. She said to her mistress, “Would that my lord were with the prophet who is in Samaria! He would cure him of his leprosy.” So Naaman came with his horses and chariots, and halted at the door of Elisha’s house. And Elisha sent a messenger to him, saying, “Go and wash in the Jordan seven times, and your flesh shall be restored, and you shall be clean.” But Naaman became angry, and went away, saying, “Behold, I thought that he would surely come out to me, and stand, and call on the name of the Lord his God, and wave his hand over the place, and cure the leper. Are not Abana and Pharpar, the rivers of Damascus, better than all the waters of Israel? Could I not wash in them, and be clean?” So he turned and went away in a rage. But his servants came near and said to him, “My father, if the prophet had commanded you to do some great thing, would you not have done it? How much rather, then, when he says to you, ‘Wash, and be clean’?” So he went down and dipped himself seven times in the Jordan, according to the word of the man of God; and his flesh was restored like the flesh of a little child, and he was clean.
+    Naaman, commander of the army of the king of Syria, was a great man with his master and in high favor, because by him the Lord had given victory to Syria. He was a mighty man of valor, but he was a leper. Now the Syrians on one of their raids had carried off a little maid from the land of Israel, and she waited on Naaman’s wife. She said to her mistress, “Would that my lord were with the prophet who is in Samaria! He would cure him of his leprosy.” So Naaman came with his horses and chariots, and halted at the door of Elisha’s house. And Elisha sent a messenger to him, saying, “Go and wash in the Jordan seven times, and your flesh shall be restored, and you shall be clean.” But Naaman was angry, and went away, saying, “Behold, I thought that he would surely come out to me, and stand, and call on the name of the Lord his God, and wave his hand over the place, and cure the leper. Are not Abana and Pharpar, the rivers of Damascus, better than all the waters of Israel? Could I not wash in them, and be clean?” So he turned and went away in a rage. But his servants came near and said to him, “My father, if the prophet had commanded you to do some great thing, would you not have done it? How much rather, then, when he says to you, ‘Wash, and be clean’?” So he went down and dipped himself seven times in the Jordan, according to the word of the man of God; and his flesh was restored like the flesh of a little child, and he was clean.
 
     -- 2 Kgs 5:1-4.9-14
 
-* Which manifestations of God's grace are "too ordinary" for me? Where do I happen to expect fireworks?
-* What does my openness to things I already know spiritually look like?
-* What does my openness regarding the Eucharist / sacrament of penance and reconciliation look like?
+* Which signs of God's grace are "too ordinary" for me? Where do I find myself expecting fireworks?
+* How open am I to things I already know spiritually?
+* How open am I towards the Eucharist / the sacrament of penance and reconciliation?
 
-.. note:: This is a good moment for testimony regarding both aspects of openness to new knowledge. In the spiritual life of each of us situations happened when our beliefs encountered new knowledge or circumstances that enriched us in a way we did not expect, or which seemed too normal to us. Testimony will be a good ending of this module and transition to the next.
+.. note:: This is a good moment for a testimony about both aspects of openness to new knowledge. In the spiritual life of each of us there have been situations when our beliefs met new knowledge or circumstances that enriched us in a way we did not expect, or that seemed too ordinary to us. A testimony will round off this part well and lead into the next.
 
-Openness starts from standing in Truth with oneself and seeing where I am spiritually at this moment. It requires looking into oneself, what is my baggage that I carry spiritually with me. It often happens that our longing is based on a selected aspect of the past, which over time has acquired an idealized form. It is easy for us then to lose sight of where we are at this moment and close ourselves to what is here and now, to what is true. This longing concerns also our spiritual everyday life, because sacraments can also fall victim to "becoming commonplace". However, when we open our eyes and allow ourselves to be enriched by everyday life, we will notice that the Holy Mass led by a charismatic priest from the other end of the world is a sacrament on which God's grace and blessing pours out in exactly the same way as mass led by a priest in a small, rural church.
+Openness begins with standing in the truth about oneself and seeing where I am spiritually at this moment. It requires looking into myself: what baggage am I carrying with me spiritually? It often happens that our longing rests on some chosen aspect of the past, which has become idealized over time. Then it is easy to lose sight of where we are right now and to close ourselves to what is here and now, to what is real. This longing also affects our everyday spiritual life, because the sacraments too can fall victim to "becoming routine". But when we open our eyes and let ourselves be enriched by the everyday, we will see that Holy Mass celebrated by a charismatic priest from the other side of the world is a sacrament in which God's grace and blessing are poured out in exactly the same way as at a Mass celebrated by a priest in a small village church.
 
 Supernatural openness
 =====================
 
-Today we will take part in the Effatha service, which is focused around a completely different kind of openness than the one we talked about a moment ago. The Effatha service is an element of preparation for baptism by catechumens. During this rite ears (as a sign of more accurate listening to the Word of God) and mouth (as a sign of sending to preach the Gospel) of catechumens are blessed. During this rite we read a fragment from the Gospel according to St. Mark about the healing of a deaf-mute.
+Today we will take part in the Effatha service, which centers on a completely different kind of openness from the one we have just been talking about. The Effatha rite is part of the catechumens' preparation for baptism. In this rite the ears of the catechumens are blessed (as a sign of listening more attentively to the Word of God), and their mouth (as a sign of being sent to proclaim the Gospel). During the rite we read the passage from the Gospel according to St. Mark about the healing of a deaf-mute.
 
 Let us read:
 
@@ -89,33 +89,33 @@ Let us read:
 
     -- Mk 7:31-37
 
-Jesus heals a deaf-mute. Although in the fragment the expression appears "makes the deaf **hear** and the dumb speak", let's remember that in reality Jesus **introduces** the healed one into a completely different world.
+Jesus heals a deaf-mute. Although the passage says that he "makes the deaf hear and the dumb speak", as if he were **restoring** something, let us remember that in reality Jesus **brings** the healed man into a completely different world.
 
-In addition, he does it with characteristic delicacy and sensitivity, using such impressions that are everyday life for a deaf-mute - touch, warmth, look, sigh. Moreover, he took him "aside from the multitude", to a place that will not overwhelm with sounds(!). Until now, the reality of sounds did not exist in the life of the healed one, moreover, if he could not hear, then the world of spoken language was completely alien to him. Probably he communicated with the environment using sign language, however he was excluded from a significant part of life that happened as if next to him. Jesus does not "restore" hearing to this man, he lets into his life a new reality - gives him hearing, hands it, teaches the whole body what it is like to hear, introduces something from beyond the current world. Until now things had colors, smells, tastes, now they acquired sound. The sense of hearing gives us orientation in space, we hear noises from afar, we orient ourselves at a distance that something is happening, exactly using hearing. Jesus expands the perception of the healed one by unimaginable things, exceeding his experience. Jesus enters where man cannot open himself more - after all the deaf-mute used every other sense to cope in the world, did what he could, he could not do anything more himself - a new dimension was given to him.
+What is more, he does it with his own particular gentleness and sensitivity, using sensations that are part of the deaf-mute's everyday life - touch, warmth, a look, a sigh. He also took him "aside from the multitude", to a place where he would not be overwhelmed by sounds(!). Until then the world of sounds had not existed in the healed man's life; and since he could not hear, the world of spoken language was completely foreign to him. He probably communicated with those around him by signs, yet he was shut out of a large part of life, which went on, as it were, beside him. Jesus does not "restore" this man's hearing; he lets a new reality into his life - he gives him hearing, hands it to him, teaches his whole body what it is like to hear, brings in something from beyond the world he has known so far. Until now things had colors, smells and tastes; now they also have sound. The sense of hearing helps us find our bearings in space: we hear noises from far away, and it is through hearing that we know from a distance that something is going on. Jesus widens the healed man's perception to include things he could not have imagined, things beyond his experience. Jesus enters where a person cannot open up any further - after all, the deaf-mute used every other sense to cope with the world; he did what he could, and could do nothing more by himself - a new dimension was given to him.
 
-However, this fragment speaks not only about this. Let's read the commentary:
+But this is not all the passage is about. Let us read a commentary:
 
-    But we all know that man's closure, his isolation, does not depend only on the sense organs. There is an internal closure, which refers to the deep center of the person, what the Bible calls "heart". This is what Jesus came to "open", to liberate, to enable us to live fully the relationship with God and others. That is why I said that this small word "effatha – be opened", contains in itself the entire mission of Christ. He became man so that man, who became internally deaf and dumb due to sin, would be able to hear the voice of God, the voice of Love that speaks to his heart, and so that he would learn in this way to speak on his part the language of love, communication with God and with others. For this reason the word and gesture "effatha" were included in the rite of Holy Baptism, as one of the signs explaining its meaning: the priest, touching the mouth and ears of the newly baptized person, says "Effatha", praying that she may immediately listen to the Word of God and profess faith. Through baptism the human person begins, if one can say so, to "breathe" the Holy Spirit, the same whom Jesus called from the Father with this deep sigh to heal the deaf-mute.
+    However, we all know that a person’s closure and isolation do not only depend on the sense organs. There is an inner closure that affects the person’s inmost self, which the Bible calls the “heart”. It is this that Jesus came to “open”, to liberate, so as to enable us to live to the full our relationship with God and with others. This is why I said that this small word, “ephphatha – be opened”, sums up in itself Christ’s entire mission. He was made man so that man, rendered inwardly deaf and mute by sin, might be able to hear God’s voice, the voice of Love that speaks to his heart, and thus in his turn learn to speak the language of love, to communicate with God and with others. For this reason the word and the action of the “ephphatha” have been integrated into the Rite of Baptism as one of the signs that explain its meaning: the priest, touching the mouth and ears of the newly baptized person says: “ephphatha”, praying that he or she may soon hear the word of God and profess the faith. Through Baptism, the human person begins, so to speak, to breathe the Holy Spirit whom Jesus invoked from the Father with that deep sigh in order to heal the deaf-mute.
 
-    -- Benedict XVI, Angelus Reflection (from 09.09.2012)
+    -- Benedict XVI, Angelus, 09.09.2012
 
-The meeting between Jesus and the deaf-mute happens constantly. We can see us in this situation - spiritually deaf and dumb due to sin, we can meet Jesus who takes us aside, separately from the crowd, speaks to us with the closest message for us and introduces a new space, new quality, which is available in a supernatural way, given by God who performs this opening.
+The encounter between Jesus and the deaf-mute happens over and over again. We can see ourselves in this scene - spiritually deaf and mute because of sin; we can meet Jesus, who takes us aside, away from the crowd, speaks to us in the way that reaches us most closely, and opens up a new space, a new quality, which is accessible in a supernatural way, given by God, who is the one who opens.
 
-* Which space of my life has been opened by God? What did the first moments of the new reality look like?
+* Which area of my life has God opened? What were the first moments of this new reality like?
 
-Supernatural openness complements humanistic openness. It is also something that exceeds us, and what as people we are not able to kindle from ourselves alone.
+Supernatural openness completes human openness. It is also something beyond us, something we as human beings cannot summon up from within ourselves.
 
 Effatha as a pre-sacrament
 ==========================
 
-The intuition of the Church is that openness complemented in this way should precede the sacrament - the first one, but also every subsequent one. Let's look at what direct preparation for the sacrament of baptism of adults looks like and in what context the Effatha rite appears.
+The Church's intuition is that openness completed in this way should come before the sacrament - the first one, but also every one that follows. Let us look at what the immediate preparation of adults for the sacrament of baptism looks like, and in what context the Effatha rite appears.
 
-.. note:: The animator takes out cards with the names of three rites - Presentation and Handing Over of the Creed, Effatha, Choice of a Christian Name, additionally the slogan "catechesis" and "baptism", as the beginning and end of the process. They should be on separate cut cards. The animator briefly explains what a given rite consists of (descriptions are attached to the outline). The participants' task is to arrange them in the order in which they think these rites occur one after another. e.g. catechesis -> effatha -> naming -> handing over the creed -> baptism. The correct order is: catechesis -> handing over the creed -> effatha -> naming -> baptism. The goal of this exercise is to show that in this process rational cognition happens first, which requires human openness - Catechumens first learn the Creed, learn it, consciously work through its content in their head, profess it during the rite of handing over the creed. Then Effatha occurs and complementation with supernatural openness, this in turn leads to naming, so marking a certain change in human identity, and finally baptism.
+.. note:: The animator takes out cards with the names of three rites - the Presentation and Recitation of the Creed, the Effatha, and the Choosing of a Christian Name - and in addition the words "catechesis" and "baptism", as the beginning and end of the process. They should be on separate, cut-out cards. The animator briefly explains what each rite involves (descriptions are attached to the outline). The participants' task is to put them in the order in which they think the rites follow one another, e.g. catechesis -> effatha -> naming -> recitation of the creed -> baptism. The correct order is: catechesis -> recitation of the creed -> effatha -> naming -> baptism. The aim of this exercise is to show that in this process rational understanding comes first, which requires human openness - the catechumens first get to know the Creed, learn it, consciously think through its content, and profess it during the rite of the recitation of the Creed. Then comes the Effatha, completing this with supernatural openness, which in turn leads to the naming, marking a certain change in the person's identity, and finally to baptism.
 
 +------------------------------+
-| RITE OF HANDING OVER CREED   |
+| RECITATION OF THE CREED      |
 +------------------------------+
-| NAMING                       |
+| CHOOSING A NAME              |
 +------------------------------+
 | EFFATHA                      |
 +------------------------------+
@@ -124,24 +124,24 @@ The intuition of the Church is that openness complemented in this way should pre
 | HOLY BAPTISM                 |
 +------------------------------+
 
-* What thoughts does such an order of these rites arouse in me?
+* What thoughts does this order of the rites stir in me?
 
 The longer you look, the more you see - summary
 ===============================================
 
-Full openness (humanistic complemented by supernatural) is needed for us to stand in truth with the world and accept it fully. It is also needed for us to be able to look repeatedly at what is known, familiar and time and again see more and more. We need to break out of the scheme that only new things can inspire us. Effatha should happen in our heart every time we receive sacraments so known to us. Even the most revealing sermon will give us nothing if we do not have openness to God's everyday life in us. It is not the new that must inspire, not a new series, new product, sometimes it is better to gaze, but with openness that is given to us, because the longer we look, the more is visible.
+We need full openness (human openness completed by supernatural openness) in order to stand in the truth before the world and accept it fully. We also need it so that we can look again and again at what is known and familiar, and each time see more. We need to break out of the pattern of thinking that only new things can inspire us. Effatha should take place in our heart every time we receive the sacraments we know so well. Even the most groundbreaking sermon will do nothing for us if we are not open to God's everyday presence. It does not have to be something new that inspires us - not a new series, not a new product; sometimes it is better to keep looking, but with the openness that is given to us, because the longer we look, the more we see.
 
-Ending - prayer
-===============
+Closing prayer
+==============
 
-We propose to pray at the end with the prayer of St. Teresa:
+To finish, we suggest praying the prayer of St. Teresa:
 
     | Let nothing disturb you,
     | Let nothing frighten you,
     | All things are passing away:
     | God never changes.
-    | Patience obtains all things
+    | Patience obtains all things.
     | Whoever has God lacks nothing;
     | God alone suffices.
 
-This prayer is to emphasize the expression that we want to search into depth, in what is known - God alone suffices, God is unchanging.
+This prayer is meant to express that we want to search in depth, within what is already known - God alone suffices, God is unchanging.
