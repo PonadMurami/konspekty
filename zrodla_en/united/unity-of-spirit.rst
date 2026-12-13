@@ -1,34 +1,34 @@
-Meeting 3 - “Unity of Spirit”
-*****************************
+Meeting 3. - “Unity of Spirit”
+*******************************
 
 .. tags:: content|holy-spirit|Holy Spirit, content|unity|Unity, content|prayer|Prayer, method|text-work|Text work, method|sharing-questions|Sharing questions, type|prayer-meeting|Prayer meeting
 
 Goal of the meeting
 ===================
 
-- Sharing the Tent of Meeting and impressions from writing the unity letter
-- prayer to the Holy Spirit and sharing the experience of Him
+- Sharing about the Tent of Meeting and impressions from writing the unity letter
+- prayer to the Holy Spirit and sharing our experience of him
 - exchange of intentions
 
 Halfway through
 ===============
 
-At the beginning of this meeting, we want to share our impressions of what is behind us (Tent of Meeting, writing the unity letter, following the travelers' reports, conferences):
+At the beginning of this meeting we want to share our impressions of what is behind us (the Tent of Meeting, writing the unity letter, following the travelers' reports, the conferences):
 
 * How did I experience the Tent of Meeting?
 
-* How was writing the unity letter for me? What was difficult? What was easy? If I want to share this - who did I write to?
+* What was it like for me to write the unity letter? What was difficult? What was easy? If I want to share it -- whom did I write to?
 
-* What is most interesting to me in the participants' reports? Whose statement about unity in the Church appealed to me the most?
+* What do I find most interesting in the participants' reports? Whose words about unity in the Church spoke to me the most?
 
-* What are my thoughts after the conference I just heard? What was a discovery for me?
+* What are my thoughts after the conference we have just heard? What was a discovery for me?
 
 Bond
 ====
 
-Until now, we have talked a lot about various images of the Church, about what builds it and thanks to what its unity becomes possible. Sometimes, however, abiding in it becomes difficult. Let's not be afraid to admit it. All the more, however, we realize what holds us in it most strongly:
+So far we have talked a lot about various images of the Church, about what builds it up and what makes its unity possible. Sometimes, however, remaining in it becomes difficult. Let us not be afraid to admit this. But this makes us all the more aware of what holds us in it most strongly:
 
-* Do I notice a desire in myself to cut myself off from what is difficult for me to identify with in the Church? What does this desire say about me?
+* Do I notice in myself a desire to cut myself off from those things in the Church that I find it hard to identify with? What does this desire say about me?
 
 * What helps you feel rooted in the Church?
 
@@ -37,12 +37,12 @@ Until now, we have talked a lot about various images of the Church, about what b
 Prayer - Echo of the Word
 =========================
 
-The author of the Church's unity is the Spirit who binds it together. Today we are celebrating the Vigil of Pentecost. Therefore, for this meeting, we propose as a prayer the Litany to the Holy Spirit or the echo of the word using the Sequence "Come, Holy Spirit". The choice of both the text and the form belongs to the animator. If it is possible in a given group, we encourage going a step further towards spontaneous prayer and depending on the text:
+The source of the Church's unity is the Spirit who binds it together. Today we are celebrating the Vigil of Pentecost. That is why, for this meeting, we suggest praying the Litany of the Holy Spirit or an "echo of the Word" using the Sequence "Come, Holy Spirit." The choice of both the text and the form is up to the animator. If it is possible in your group, we encourage you to go one step further toward spontaneous prayer, depending on the text:
 
-1. in the case of the Litany, at the end of one of the series of invocations (preferably the first one, with the response "have mercy on us") give the opportunity to speak one's own invocations in spontaneous prayer
-2. in the case of the Sequence, after reading it, in addition to prayer using fragments of the text, encourage speaking one's own invocations inspired by the Sequence.
+1. with the Litany: at the end of one of the series of invocations (preferably the first one, with the response "have mercy on us"), give people the opportunity to say their own invocations in spontaneous prayer
+2. with the Sequence: after reading it, in addition to praying with fragments of the text, encourage people to say their own invocations inspired by the Sequence.
 
-Of course, if necessary, you can also pray the litany "classically", or use the Sequence as a basis for meditation and prayer led only by the animator.
+Of course, if necessary, you can also pray the litany in the "classic" way, or use the Sequence as a basis for meditation and prayer led by the animator alone.
 
 **Sequence “Come, Holy Spirit”**
 
@@ -81,24 +81,24 @@ Of course, if necessary, you can also pray the litany "classically", or use the 
 | Give them your salvation, Lord;
 | Give them joys that never end.
 
-**Litany to the Holy Spirit**
+**Litany of the Holy Spirit**
 
-*Please use a prayer book or find it on the internet.*
+*Please use a prayer book or find it online.*
 
-The Main Character of the evening
-=================================
+The Main Protagonist of the Evening
+===================================
 
-After the prayer, we propose sharing on the role of the Holy Spirit in our daily life:
+After the prayer, we suggest sharing about the role of the Holy Spirit in our daily life:
 
-* Which description of the Holy Spirit speaks to me the most strongly?
+* Which name for the Holy Spirit speaks to me most strongly?
 
-* Which gift of the Holy Spirit do I want to ask for especially today?
+* Which gift of the Holy Spirit do I especially want to ask for today?
 
 * How do I experience the action of the Holy Spirit in my life?
 
 Sharing intentions
 ==================
 
-In a moment we will jointly participate in the broadcast of the Holy Mass. Yesterday we talked about the fact that unity letters are not only about words themselves, but also about concrete support, therefore our travelers, visiting different people, ask for intentions in which we will offer the Eucharist. Let's do the same now in the space of our small group, let's share what we want others to pray for for us:
+In a moment we will take part together in the broadcast of Holy Mass. Yesterday we said that unity letters are not only about the words themselves but also about concrete support, which is why our travelers, as they visit various people, ask for intentions for which we will offer the Eucharist. Let us now do the same within our small group and share what we would like others to pray for on our behalf:
 
 * What intention would you like to ask our group to pray for?

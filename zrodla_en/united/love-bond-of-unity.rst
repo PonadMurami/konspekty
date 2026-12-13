@@ -1,124 +1,124 @@
-Meeting 4 - “Love is the bond of unity”
-***************************************
+Meeting 4. - “Love is the bond of unity”
+*****************************************
 
 .. tags:: content|love|Love, content|unity|Unity, content|relationships|Relationships, method|text-work|Text work, method|sharing-questions|Sharing questions, type|prayer-meeting|Prayer meeting
 
 Goal of the meeting
 ===================
 
-This is the last group meeting, which is usually a place for participants' testimony about the retreat coming to an end. However, we want to fully use this time to show that no matter how different we are, we are one in Christ and receiving Him in the Eucharist we truly become brothers and sisters, redeemed by His Blood through love, which is the perfect bond of unity.
+This is the last group meeting, which is usually a time for participants to give testimony about the retreat that is coming to an end. However, we still want to make full use of this time to show that, however different we are, we are one in Christ, and by receiving him in the Eucharist we truly become brothers and sisters, redeemed by his Blood, through love, which is the perfect bond of unity.
 
 Meeting goals:
 
-- sharing experiences from recent events
+- sharing what we have experienced in recent events
 - showing unity in difficult relationships
-- divine filiation as a common factor for all
-- Love as the bond of unity
+- being children of God as what we all have in common
+- love as the glue of unity
 
 Experiencing unity
 ==================
 
 * Which moment of the retreat was most important to me and why?
 
-* How did I experience yesterday's Vigil Mass of Pentecost?
+* How did I experience yesterday's Mass of the Vigil of Pentecost?
 
-* What stuck in my memory the most from the conference I just heard?
+* What stayed with me most from the conference we have just heard?
 
-Enlivened by Love
-=================
+Brought to life by love
+=======================
 
-During today's conference, we could hear that unity is a challenge, among other things due to our diversity.
+In today's conference we heard that unity is a challenge, among other things because of our diversity.
 
-Let's read:
+Let us read:
 
-    Here there is no longer Greek and Jew, circumcised and uncircumcised, barbarian, Scythian, slave and free; but Christ is all and in all! As God's chosen ones, holy and beloved, clothe yourselves with compassion, kindness, humility, meekness, and patience. Bear with one another and, if anyone has a complaint against another, forgive each other; just as the Lord has forgiven you, so you also must forgive. Above all, clothe yourselves with love, which binds everything together in perfect harmony. And let the peace of Christ rule in your hearts, to which indeed you were called in the one body. And be thankful.
+    Here there is not Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave, free; but Christ is all and in all. Put on then, as God's chosen ones, holy and beloved, heartfelt compassion, kindness, humility, gentleness, and patience, bearing with one another and forgiving one another, if one has a grievance against another; as the Lord has forgiven you, so must you also do. And over all these put on love, that is, the bond of perfection. And let the peace of Christ control your hearts, the peace into which you were also called in one body. And be thankful.
 
     -- Col 3:11-15
 
-* How often do I stick labels to others, pigeonhole them?
+* How often do I stick labels on others or put them in boxes?
 
-* With which of the listed qualities (compassion, kindness, humility, meekness, patience) do I have a problem today?
+* Which of the qualities listed (compassion, kindness, humility, gentleness, patience) do I struggle with today?
 
-* Which qualities do I need most to build unity?
+* Which qualities do I most need in order to build unity?
 
 * What does my gratitude look like? What disturbs the peace of my heart the most?
 
 Prayer - Echo of the Word
 =========================
 
-Saint Paul tells us that love is the bond of perfection. It is the most important gift we should always ask for, especially when we seek unity. Without love, every gift intended to serve building unity "is nothing". This is perfectly illustrated by the Hymn to Love, with which we want to pray together now:
+St. Paul tells us that the bond of perfection is love. It is the most important gift, one we should always ask for, especially when we seek unity. Without love, every gift meant to serve the building of unity "is nothing." This is perfectly illustrated by the Hymn to Love, with which we now want to pray together:
 
-    | If I speak in the tongues of mortals and of angels,
-    | but do not have love,
-    | I am a noisy gong or a clanging cymbal.
+    | If I speak in the tongues of men and of angels,
+    | but have not love,
+    | I am a noisy gong
+    | or a clanging cymbal.
     | And if I have prophetic powers,
     | and understand all mysteries and all knowledge,
     | and if I have all faith, so as to remove mountains,
-    | but do not have love,
+    | but have not love,
     | I am nothing.
-    | If I give away all my possessions,
-    | and if I hand over my body so that I may boast,
-    | but do not have love,
+    | If I give away all I have,
+    | and if I deliver my body to be burned,
+    | but have not love,
     | I gain nothing.
-    | Love is patient;
-    | love is kind;
-    | love is not envious or boastful or arrogant
-    | or rude.
-    | It does not insist on its own way;
+    | Love is patient and kind;
+    | love is not jealous or boastful;
+    | it is not arrogant or rude.
+    | Love does not insist on its own way;
     | it is not irritable or resentful;
-    | it does not rejoice in wrongdoing,
-    | but rejoices in the truth.
-    | It bears all things,
+    | it does not rejoice at wrong,
+    | but rejoices in the right.
+    | Love bears all things,
     | believes all things,
     | hopes all things,
     | endures all things.
-    | Love never ends.
-    | But as for prophecies, they will come to an end;
+    | Love never ends;
+    | as for prophecies, they will pass away;
     | as for tongues, they will cease;
-    | as for knowledge, it will come to an end.
-    | For we know only in part,
-    | and we prophesy only in part;
-    | but when the complete comes,
-    | the partial will come to an end.
+    | as for knowledge, it will pass away.
+    | For our knowledge is imperfect
+    | and our prophecy is imperfect;
+    | but when the perfect comes,
+    | the imperfect will pass away.
     | When I was a child,
     | I spoke like a child,
     | I thought like a child,
     | I reasoned like a child;
-    | when I became an adult,
-    | I put an end to childish ways.
-    | For now we see in a mirror, dimly,
-    | but then we will see face to face.
-    | Now I know only in part;
-    | then I will know fully, even as I have been fully known.
-    | And now faith, hope, and love abide, these three;
-    | and the greatest of these is love.
+    | when I became a man,
+    | I gave up childish ways.
+    | For now we see in a mirror dimly,
+    | but then face to face.
+    | Now I know in part;
+    | then I shall understand fully, even as I have been fully understood.
+    | So faith, hope, love abide, these three;
+    | but the greatest of these is love.
 
     -- 1 Cor 13:1-13
 
 Blood ties
 ==========
 
-Let's read:
+Let us read:
 
-    | Saint Paul testifies that we form one Body with Christ whenever we receive His holy Body. He speaks of this mystery of godliness: "In former generations this mystery was not made known to humankind, as it has now been revealed to his holy apostles and prophets by the Spirit: that is, the Gentiles have become fellow heirs, members of the same body, and sharers in the promise in Christ Jesus".
+    | Saint Paul testifies that we form one Body with Christ whenever we receive his holy Body. He speaks of this mystery of godliness: "which was not made known to the sons of men in other generations as it has now been revealed to his holy apostles and prophets by the Spirit; that is, how the Gentiles are fellow heirs, members of the same body, and partakers of the promise in Christ Jesus".
     | [...]
-    | But this is also obvious that through participation we are united with the Holy Spirit. We have left behind life according to the flesh and have become obedient to the laws of the Spirit. Is it not clear to everyone that we, after leaving our life in some way and the Holy Spirit uniting with us, have been transformed in a heavenly way and our nature has been transformed in some way? We are therefore no longer just people, but children of God and heavenly people, for we have become participants in the Divine nature. So we are all one in the Father and the Son and the Holy Spirit. We are one, I repeat, participating in the Divine nature, conformed to Christ in love and the community of His holy Body and receiving one Holy Spirit.
+    | But it is also clear that through participation we are united with the Holy Spirit. We have left behind life according to the flesh and have become obedient to the laws of the Spirit. Is it not clear to all, then, that having in some way left our own life behind, and with the Holy Spirit joined to us, we have been refashioned in a heavenly manner and our nature has in some way been transformed? We are therefore no longer merely human beings, but children of God and heavenly people, since we have become partakers of the divine nature. And so we are all one in the Father and the Son and the Holy Spirit. We are one, I repeat, by sharing in the divine nature, being conformed to Christ in love and in the communion of his holy Body, and receiving the one Holy Spirit.
 
     -- St. Cyril of Alexandria
 
-Saint Cyril of Alexandria in his commentary makes us aware - or rather reminds us - of our divine filiation and our union through the bonds of the Blood of Christ, whom we receive in Holy Communion:
+In his commentary, St. Cyril of Alexandria makes us aware -- or rather reminds us -- of our being children of God and of our union through the bonds of the Blood of Christ, whom we receive in Holy Communion:
 
 * How do I experience the fact that I am a child of God?
 
-* What does the fact that we were all redeemed by Jesus change in my way of looking at others?
+* How does the fact that we have all been redeemed by Jesus change the way I look at others?
 
-Participation in Holy Communion unites us with Christ, whereby we are all united with each other in Him. It is worth approaching the Lord's table as often as possible, so that through this deep union with Christ, we can unite with the parish community (e.g. today at Mass).
+Receiving Holy Communion unites us with Christ, and so we are all united with one another in him. It is worth approaching the Lord's table as often as possible, so that through this deep union with Christ we may be united with our parish community (e.g. today at Mass).
 
 United!
 =======
 
-* What do I leave the retreat with? What do I change from today in my experience of unity and how will I build it?
+* What am I taking away from the retreat? What am I changing, starting today, in the way I live unity, and how will I build it?
 
-* In what way can I introduce unity in my environment?
+* How can I bring unity into my surroundings?
 
-It is good to remember at the end to thank the group for the time spent together, for this joint discovery of the path to full unity in the Church.
+At the end, it is good to remember to thank the group for the time spent together and for this shared discovery of the path to full unity in the Church.
