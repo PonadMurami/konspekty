@@ -1,12 +1,12 @@
-Encontro 3. - Cotidiano e paixão - dois pilares de uma mesma morada
-*******************************************************************
+Encontro 3. - Quotidiano e paixão - dois pilares de uma mesma morada
+********************************************************************
 
 .. tags:: conteudo|eucaristia|Eucaristia, conteudo|espiritualidade|Espiritualidade, conteudo|tempo|Tempo, conteudo|maturidade|Maturidade, metodo|trabalho-com-texto|Trabalho com texto, metodo|discussao|Discussão, tipo|formativo|Formativo
 
 Objetivo do Encontro
 ====================
 
-Mostrar a harmonia entre o cotidiano e o extraordinário, que estas duas realidades se compenetram, e não estão uma ao lado da outra, encontrar um lugar de encanto no cotidiano, mostrar que em grande medida nós decidimos como será a nossa vida.
+Mostrar a harmonia entre o quotidiano e o extraordinário, que estas duas realidades se interpenetram, e não estão uma ao lado da outra, encontrar um lugar de encanto no quotidiano, mostrar que em grande medida nós decidimos como será a nossa vida.
 
 Oração
 ======
@@ -16,26 +16,26 @@ Adaptada às possibilidades do grupo.
 Introdução
 ==========
 
-Na sexta-feira procurávamos coisas extraordinárias, lugares na nossa vida, o que forma a nossa identidade, nos distingue. Ontem perguntávamo-nos se a rotina e o cotidiano são certamente necessários. Chegámos à conclusão de que o cotidiano também é necessário e também é um dom. Mas bem, estas duas realidades têm de estar uma ao lado da outra? Será que agora tenho um tempo alocado para coisas extraordinárias, paixões, celebrações, e num momento voltarei a essas ocupações cinzentas, cotidianas e comuns? Queremos refletir sobre como unir estas realidades.
+Na sexta-feira procurávamos coisas extraordinárias, lugares na nossa vida, o que forma a nossa identidade, nos distingue. Ontem perguntávamo-nos se a rotina e o quotidiano são mesmo necessários. Chegámos à conclusão de que o quotidiano também é necessário e também é um dom. Mas será que estas duas realidades têm de estar uma ao lado da outra? Será que agora tenho um tempo reservado para coisas extraordinárias, paixões, celebrações, e daqui a pouco voltarei a essas ocupações cinzentas, quotidianas e comuns? Queremos refletir sobre como unir estas realidades.
 
-Aceitação do cotidiano, santificação através do cotidiano
-=========================================================
+Aceitação do quotidiano, santificação através do quotidiano
+===========================================================
 
-Entregámos a Deus o que é extraordinário e o que é cotidiano. Para Ele não é preciso separar algumas esferas da vida melhores, mais nobres, mas entregar-Lhe tudo, porque Ele quer estar presente no nosso cotidiano. Ele está presente nele desde o início.
+Entregámos a Deus o que é extraordinário e o que é quotidiano. Para Ele não é preciso separar algumas esferas da vida melhores, mais nobres, mas entregar-Lhe tudo, porque Ele quer estar presente no nosso quotidiano. Ele está presente nele desde o início.
 
 Leiamos:
 
-   | Senhor, tu me sondaste, e me conheces.
-   | Tu sabes o meu assentar e o meu levantar;
-   | de longe entendes o meu pensamento.
-   | Cercas o meu andar, e o meu deitar;
-   | e conheces todos os meus caminhos.
-   | Não havendo ainda palavra alguma na minha língua,
-   | eis que logo, ó Senhor, tudo conheces.
-   | Tu me cercaste por detrás e por diante,
-   | e puseste sobre mim a tua mão.
-   | Tal ciência é para mim maravilhosíssima;
-   | tão alta que não a posso atingir.
+   | Senhor, Vós me perscrutais e conheceis,
+   | sabeis quando me sento e quando me levanto.
+   | De longe penetrais os meus pensamentos,
+   | vedes o meu caminhar e o meu descanso
+   | e todos os meus caminhos Vos são conhecidos.
+   | Ainda a palavra me não chegou à língua
+   | e já Vós, Senhor, a conheceis inteiramente.
+   | Vós me envolveis por todos os lados
+   | e pondes sobre mim a vossa mão.
+   | Admirável é para mim a vossa sabedoria,
+   | tão sublime que não posso atingi-la.
 
    -- Sl 139,1-6
 
@@ -45,27 +45,27 @@ Deus sabe quando me sento e levanto, vê a minha ação e repouso; nesta descri�
 
 * O que significa que Deus põe a sua mão sobre mim?
 
-* Como Deus nos dá graças no dia a dia, são apesar deste cotidiano ou talvez estejam nele?
+* Quando Deus nos dá graças no dia a dia, elas existem apesar deste quotidiano ou estão nele?
 
-Tal graça, dom de Deus, está contida nos eventos mais comuns da vida cinzenta, que dura enquanto dura a sua vulgaridade e cinzentismo.
+Tal graça, dom de Deus, está contida nos acontecimentos mais comuns da vida cinzenta, e dura enquanto durar a sua banalidade e monotonia.
 
-* Como pode Deus agir através do cotidiano? Põe Ele neste cotidiano algumas coisas que são insólitas, tão maravilhosas e por isso nos comovem ou precisamente age servindo-se deste cotidiano?
+* Como pode Deus agir através do quotidiano? Põe Ele neste quotidiano algumas coisas que são insólitas, tão maravilhosas e por isso nos comovem ou precisamente age servindo-se deste quotidiano?
 
-   Deus dirige-nos com a ajuda do dia cotidiano com uma pontaria invulgar
+   Deus conduz-nos por meio do dia a dia com uma precisão invulgar
 
    -- Karl Rahner
 
-* Alguma vez lavaram a louça, descascaram batatas etc.? Acho que sim...
+* Alguma vez lavastes a loiça, descascastes batatas, etc.? Acho que sim...
 
 * Então o que vos parece, esta atividade pertence à esfera do sagrado ou do profano?
 
 * Não é assim que cada atividade deve aproximar-nos de Deus?
 
-* Pode o cotidiano ser um meio para a santificação? Mas em tal sentido, que durante a execução de alguma atividade rezamos ou oferecemos por alguém ou já essa mesma atividade pode santificar?
+* Pode o quotidiano ser um meio para a santificação? Mas no sentido de que, ao realizar alguma atividade, rezamos ou a oferecemos por alguém, ou de que a própria atividade já pode santificar?
 
 Para um cristão que vive em estado de graça tudo pode tornar-se um evento desta graça.
 
-   A vulgaridade das coisas cotidianas é a morada do mistério silencioso de Deus e da Sua graça
+   A banalidade das coisas quotidianas é a morada do mistério silencioso de Deus e da Sua graça
 
    -- Karl Rahner
 
@@ -73,20 +73,20 @@ Se faço algo com amor, então até a coisa mais pequena me santifica.
 
 * Podem tais coisas desenvolver-me como pessoa?
 
-* Se fujo deste cotidiano então apenas não cumpro a vontade de Deus?
+* Se fujo deste quotidiano então apenas não cumpro a vontade de Deus?
 
-Fugir do cotidiano é fugir de si mesmo, da própria humanidade, que inseparavelmente está cheia também de elementos de rotina cotidiana, tédio, repetibilidade.
+Fugir do quotidiano é fugir de si mesmo, da própria humanidade, que inseparavelmente está cheia também de elementos de rotina quotidiana, tédio, repetibilidade.
 
-   Não podemos escapar do cotidiano, pois levamo-lo connosco, onde quer que vamos, pois ele é nós – o nosso coração cotidiano, espírito preguiçoso, pequeno amor, que torna pobre e comum até o que é grande
+   Não podemos escapar do quotidiano, pois levamo-lo connosco onde quer que vamos, porque o quotidiano somos nós – o nosso coração quotidiano, o nosso espírito preguiçoso, o nosso pequeno amor, que torna mesquinho e comum até o que é grande
 
    -- Karl Rahner
 
 Onde há lugar para o encanto?
 =============================
 
-Se o cotidiano é tão super então para quê realmente este encanto? Onde há lugar para ele?
+Se o quotidiano é tão super então para quê realmente este encanto? Onde há lugar para ele?
 
-  O encanto é o início de uma vivência plenamente cristiana do cotidiano
+  O encanto é o início de uma vivência plenamente cristã do quotidiano
 
    -- Zbigniew Nosowski
 
@@ -96,7 +96,7 @@ Jesus diz que temos de nos tornar como crianças.
 
 "Só uma criança pode pegar num pau, espetá-lo na terra e chamar-lhe seu amigo"
 
-* Concordam com isso? É assim que deve parecer a nossa vida?
+* Concordais com isso? É assim que deve ser a nossa vida?
 
    A vida só se pode viver de duas maneiras: ou como se nada fosse um milagre, ou como se tudo fosse um milagre.
 
@@ -106,27 +106,27 @@ Jesus diz que temos de nos tornar como crianças.
 
    -- John Ching-Hsiung Wu
 
-* Na vossa vida experimentam tais lugares que são ao mesmo tempo comuns e extraordinários? Tais onde o encanto e o cotidiano estão reconciliados entre si?
+* Na vossa vida experimentais lugares assim, que são ao mesmo tempo comuns e extraordinários? Lugares onde o encanto e o quotidiano estão reconciliados entre si?
 
-* E têm isso de que há algumas duas esferas em geral não relacionadas entre si, mas que entre elas há uma harmonia? (por exemplo tens uma paixão, mas não travas continuamente uma batalha por isso com os pais, mas tens uma vida familiar unida com aquilo que te apaixona)
+* E acontece-vos terem duas esferas que nada têm a ver uma com a outra, mas entre as quais há harmonia? (por exemplo tens uma paixão, mas não travas continuamente uma batalha por isso com os pais, mas tens uma vida familiar unida com aquilo que te apaixona)
 
-* Ou talvez seja assim que não se pode conciliar no vosso caso e pronto?
+* Ou talvez no vosso caso não seja possível conciliar isto, e pronto?
 
-A Eucaristia sacramento do cotidiano
-====================================
+A Eucaristia, sacramento do quotidiano
+======================================
 
-* Que realidade é tal união perfeita do cotidiano e do extraordinário?
+* Que realidade é tal união perfeita do quotidiano e do extraordinário?
 
-Diariamente em cada igreja é celebrada a Eucaristia. É precisamente à Eucaristia que Karl Rahner chama o sacramento do cotidiano.
+Diariamente em cada igreja é celebrada a Eucaristia. É precisamente à Eucaristia que Karl Rahner chama o sacramento do quotidiano.
 
 * Diariamente a mesma coisa, as mesmas palavras, mas pode-se dizer que é uma rotina, que é comum?
 
-Acho que não se pode chamar coisa comum ao facto de que Deus desce à terra e vem a nós num pedaço de pão. Mas Jesus não disse: fazei isto em memória de mim, mas cada dia de maneira diferente. Não, cada dia realiza-se da mesma maneira e isso é salvífico.
+Acho que não se pode chamar coisa comum ao facto de que Deus desce à terra e vem a nós num pedaço de pão. Mas Jesus não disse: fazei isto em memória de Mim, mas cada dia de maneira diferente. Não, cada dia realiza-se da mesma maneira e isso é salvífico.
 
 Nos momentos mais pequenos está oculto o sabor da vida
 ======================================================
 
-* O que pensam, podem-se unir tais coisas extraordinárias - como o é cada Eucaristia - e comuns - como o facto de que é diariamente?
+* O que pensais: podem unir-se coisas tão extraordinárias - como é cada Eucaristia - e tão comuns - como o facto de ela ser celebrada todos os dias?
 
 * É fácil viver de tal maneira que estejam unidas outras realidades extremas, por exemplo a nossa paixão e o plano rotineiro do dia?
 
@@ -134,25 +134,25 @@ Nos momentos mais pequenos está oculto o sabor da vida
 
 Temos de fazer o esforço de fazer perguntas, de procurar. As nossas paixões não se desenvolverão sozinhas, a vida não se construirá sozinha.
 
-* Luto eu para dar sabor à minha vida?
+* Eu luto para dar sabor à minha vida?
 
-* Que escolhas faço assim no dia a dia (porque estas escolhas também têm influência na forma da minha vida)? Escolho coisas de nível, que me desenvolverão ou tais de "cultura inferior"? (Um filme valioso ou um estúpido ou talvez teatro ou filarmonia?)
+* Que escolhas faço no dia a dia (porque estas escolhas também têm influência na forma da minha vida)? Escolho coisas de nível, que me fazem crescer, ou coisas de "cultura inferior"? (Um filme valioso ou um estúpido, ou talvez o teatro ou a filarmónica?)
 
 .. note:: Não se trata aqui de impor que o teatro é melhor que o cinema, se alguém se fascina com o cinema, então este será melhor para ele. Ir a um filme estúpido também não é nada de mau
 
-Destes assuntos e escolhas mais simples, mais pequenos e mais cotidianos depende o mais. Em cada momento, em cada instante da nossa vida podemos escolher o bem, a beleza e a verdade.
+É destes assuntos e escolhas mais simples, mais pequenos e mais quotidianos que mais coisas dependem. Em cada momento, em cada instante da nossa vida podemos escolher o bem, a beleza e a verdade.
 
 Resumo
 ======
 
-   Acho que a maneira mais bonita de se conhecer a si mesmo e os lugares ao redor é despertar em si mesmo o encanto. Encanto pelo homem que difícil arte, pelo pôr do sol, pela esbelteza da torre, pelo sonho, pelo inverno, pelo nascimento e oxalá nos fosse dado pela morte este encanto é a nossa oportunidade de sobrevivência no mundo. E é um mundo de arrogância, indiferença, rugido furioso de anúncios, refeições baratas e rápidas, pressa assassina. Confio que isso caracteriza o homem precisamente, que é capaz de sucumbir ao encanto.
+   Acho que a maneira mais bonita de conhecer a si mesmo e os lugares à sua volta é despertar em si o encanto. O encanto pelo homem - que arte tão difícil -, pelo pôr do sol, pela esbelteza de uma torre, pelo sonho, pelo inverno, pelo nascimento e, se nos for dado, pela morte: este encanto é a nossa oportunidade de sobreviver no mundo. E é um mundo de arrogância, displicência, rugido furioso de anúncios, refeições baratas e rápidas, pressa assassina. Confio que é precisamente isso que caracteriza o homem: ser capaz de se render ao encanto.
 
    -- Jacek Kurek
 
 Aplicação
 =========
 
-Que a aplicação deste encontro seja a oração uns pelos outros. É assim que não temos reconciliada até ao fim este cotidiano com o extraordinário. Que cada um reflita sobre que coisa concreta, esfera lhe importa mais neste momento para o reconciliar e nesta intenção rezaremos por ele durante a próxima semana.
-(o animador deve discernir se o grupo é suficientemente aberto para dizer isso no fórum, ou se cada um diz a uma pessoa apenas)
+Que a aplicação deste encontro seja a oração uns pelos outros. Acontece que não temos completamente reconciliado este quotidiano com o extraordinário. Que cada um reflita sobre que coisa concreta, esfera lhe importa mais neste momento para o reconciliar e nesta intenção rezaremos por ele durante a próxima semana.
+(o animador deve discernir se o grupo é suficientemente aberto para dizer isso diante de todos, ou se cada um diz a uma pessoa apenas)
 
-Na oração: agradecimento a Deus por nos ter dado a capacidade de nos encantarmos, que no cotidiano podemos realizar o que nos encanta, pedido de forças, para que saibamos fazer o esforço e tomemos boas escolhas.
+Na oração: agradecimento a Deus por nos ter dado a capacidade de nos encantarmos, que no quotidiano podemos realizar o que nos encanta, pedido de forças, para que saibamos fazer o esforço e façamos boas escolhas.
