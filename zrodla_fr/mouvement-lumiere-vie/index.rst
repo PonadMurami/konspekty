@@ -3,18 +3,18 @@ Mouvement Lumière-Vie - qu'est-ce que cela signifie ?
 
 Date de création des schémas :
     Automne 2006
-Lieu des premières retraites :
+Lieu de la première retraite :
     Babice, diocèse de Gliwice
 Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Oasis paroissiales de tout le diocèse, accent principal sur les personnes nouvelles dans le Mouvement (pré-oasis)
-Description des retraites :
-    Les retraites étaient organisées en principe pour les personnes qui se forment dans l'Oasis mais qui ne partent pas en retraites d'été. Nous avons agi sur deux plans. Premièrement, les retraites elles-mêmes avaient un emploi du temps identique aux retraites de 15 jours, ce qui permettait aux participants de goûter cette méthode et de s'y convaincre. Deuxièmement, le thème des retraites concernait l'identité des Oasiens, montrant que l'appartenance à la communauté entraîne des conséquences concrètes. Les retraites supplémentaires montraient largement la vision de la communauté du Mouvement comme un groupe qui s'efforce de lutter pour un monde meilleur - en montrant des outils concrets.
+    Oasis paroissiales de tout le diocèse, avec un accent particulier sur les nouveaux venus dans le Mouvement (pré-Oasis)
+Description de la retraite :
+    Cette retraite était conçue pour les personnes qui se forment dans l'Oasis mais ne partent pas aux retraites d'été. Nous avons travaillé sur deux plans. D'abord, la retraite elle-même suivait un horaire identique à celui des retraites de 15 jours, ce qui permettait aux participants de goûter à cette méthode et de s'en laisser convaincre. Ensuite, son thème portait sur l'identité des oasiens : elle montrait que l'appartenance à la communauté entraîne des conséquences concrètes. La retraite présentait en outre largement la vision de la communauté du Mouvement comme un groupe qui s'efforce de lutter pour un monde meilleur, en proposant des outils concrets.
 
 .. only:: html
 
-    .. rubric:: Table des matières des rencontres en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    nous-sommes-oasis.rst

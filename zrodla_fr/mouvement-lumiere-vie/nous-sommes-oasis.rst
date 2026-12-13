@@ -1,82 +1,82 @@
-Rencontre 1. - Nous sommes Oasis !
-**********************************
+Rencontre 1. - Nous sommes l'Oasis !
+************************************
 
 .. tags:: contenu|communaute|Communauté, contenu|amour|Amour, contenu|esperance|Espérance, methode|questions-de-partage|Questions de partage, methode|travail-sur-texte|Travail sur texte, type|integration|D'intégration
 
-Objectif de la Rencontre
+Objectif de la rencontre
 =========================
 
-Orienter les personnes à regarder ce groupe, ces retraites, leur communauté paroissiale comme un don.
+Amener les participants à regarder ce groupe, cette retraite et leur communauté paroissiale comme un don.
 
-Analogia : quand nous apprenons que nous avons reçu un cadeau, nous nous en réjouissons simplement et voulons voir ce que c'est (un livre ou un film etc.). Nous ne l'examinons pas encore en détail ! Nous voulons connaître son nom.
+Analogie : quand nous apprenons que nous avons reçu un cadeau, nous nous en réjouissons tout simplement et nous voulons voir ce que c'est (un livre, un film, etc.). Nous ne l'examinons pas encore en détail ! Nous voulons savoir ce que c'est.
 
 Prière
 ======
 
 Adaptée aux possibilités du groupe.
 
-"Les plus grandes valeurs" dans lesquelles nous participons maintenant
+« Les plus grandes valeurs » auxquelles nous avons part en ce moment
 ======================================================================
 
 (L'animateur prépare une grande feuille.)
 
-* *Énumérons (et notons) les valeurs/choses qui font que ce temps de retraite est extraordinaire.*
+* *Énumérons (et notons) les valeurs/choses qui rendent ce temps de retraite extraordinaire.*
 
-Réponses probables : Écriture Sainte, Église, Messe, Croix, Esprit Saint, etc. Probablement personne n'écrira "nous-mêmes" ou "communauté".
+Réponses probables : l'Écriture Sainte, l'Église, la messe, la Croix, l'Esprit Saint, etc. Probablement personne n'écrira « nous-mêmes » ou « la communauté ».
 
-Il faut attirer l'attention sur l'exceptionnalité du fait que nous **nous rencontrons**.
+Il faut souligner le caractère exceptionnel du fait que nous **nous rencontrons**.
 
-    Sans aucun doute, la grande majorité de ce qu'on appelle aujourd'hui conversation entre les hommes devrait être qualifiée plus précisément, au sens exact du mot, de bavardage. En général, les gens ne se parlent pas vraiment ; chacun, bien qu'adressé à l'autre, parle en réalité à une instance fictive, dont l'existence se limite à l'écouter.
+    Sans aucun doute, la plus grande partie de ce qu'on appelle aujourd'hui conversation entre les hommes devrait plutôt, au sens exact du mot, être appelée bavardage. En général, les gens ne se parlent pas vraiment : chacun, tout en étant tourné vers l'autre, parle en réalité à une instance fictive dont l'existence se réduit à l'écouter.
 
     -- Martin Buber
 
 Demandons :
 
-* Combien avons-nous d'expériences d'une telle vraie rencontre avec une personne ?
+* Combien de fois avons-nous fait l'expérience d'une vraie rencontre de ce genre avec quelqu'un ?
 
-On peut soumettre nos contacts à un "regard critique" – dans quelle mesure y a-t-il ouverture à l'autre. Une des choses fondamentales qui attire dans l'Oasis (plus ou moins consciemment) est que là, on parle vraiment, et non pas on discute depuis les tours de son MOI.
+On peut porter un « regard critique » sur nos relations : dans quelle mesure s'y ouvre-t-on vraiment à l'autre ? L'une des choses essentielles qui attirent dans l'Oasis (plus ou moins consciemment), c'est qu'ici on parle vraiment, au lieu de discuter retranché derrière les remparts de son MOI.
 
-* En tant que "vétérans" de l'Oasis, regardons-nous avec gratitude la communauté ?
+* En « vétérans » de l'Oasis, regardons-nous encore la communauté avec gratitude ?
 
-* Apprécions-nous cette chose vraiment extraordinaire qu'un autre être humain veuille parler avec moi de quelque chose de plus que les prix des nouveaux abonnements de téléphones portables ?
+* Apprécions-nous ce fait vraiment extraordinaire : quelqu'un veut parler avec moi d'autre chose que du prix des nouveaux forfaits de téléphone portable ?
 
 Ce que nous devons déjà à la communauté
 =======================================
 
-Si nous recevons quelque chose, il serait mauvais de ne même pas le remarquer – alors nous ne nous donnons pas la chance d'être reconnaissants pour le don.
+Quand nous recevons quelque chose, ce serait dommage de ne même pas le remarquer : nous nous priverions de la possibilité de rendre grâce pour ce don.
 
-* *Notons sur une feuille (l'animateur doit discerner si c'est une feuille commune ou privée) les choses/événements qui n'auraient pas, selon nous, eu lieu dans notre vie sans la communauté.*
+* *Notons sur une feuille (l'animateur doit discerner s'il s'agit d'une feuille commune ou de feuilles personnelles) les choses/événements qui, selon nous, ne se seraient pas produits dans notre vie sans la communauté.*
 
 | **Application :**
-| La Messe de demain peut être une excellente occasion pour qu'elle devienne une action de grâce pour cet enrichissement de votre vie
+| La messe de demain peut être une excellente occasion de rendre grâce pour la manière dont la communauté a enrichi votre vie
 
-"Toucher" la valeur de la communauté
-====================================
+« Toucher » la valeur de la communauté
+======================================
 
-*(c'est la partie essentielle de la rencontre sur laquelle devrait être mis le plus grand accent)*
+*(c'est la partie principale de la rencontre, celle sur laquelle il faut mettre le plus l'accent)*
 
-La communauté est une valeur beaucoup plus grande que le plan de retraite/ce canevas. C'est nous-mêmes qui pouvons nous donner le plus. Nous aimerions maintenant nous le "prouver".
+La communauté a beaucoup plus de valeur que le programme de la retraite ou que ce schéma. C'est nous-mêmes qui pouvons nous apporter le plus les uns aux autres. Nous voudrions maintenant nous le « prouver ».
 
-À partir de maintenant, la rencontre ne sera même plus menée sur le fond par l'animateur. L'Oasis n'a pas de sens si nous ne prononçons pas les mots pour édifier les autres. Avant tout, dès le début, ce premier jour, nous voulons en prendre conscience.
+À partir de maintenant, l'animateur ne dirigera même plus le contenu de la rencontre. L'Oasis n'a pas de sens si nos paroles ne sont pas dites pour édifier les autres. C'est avant tout cela que nous voulons comprendre, tout au début, en ce premier jour.
 
-* *Que chacun note une question qu'il veut poser à tout le groupe (y compris à lui-même). Ce n'est pas une tâche facile – nous devons discerner de quoi demander, pour que grâce à cela nous sortions tous de cette rencontre plus riches (ce qui ne signifie pas que ce doit être une question philosophique compliquée !)*
+* *Que chacun écrive une question qu'il veut poser à tout le groupe (lui compris). Ce n'est pas facile : il faut discerner quelle question poser pour que, grâce à elle, nous sortions tous de cette rencontre plus riches (ce qui ne veut pas dire que ce doive être une question philosophique alambiquée !)*
 
-* *Ensuite, nous répondrons à ces questions. Cependant, pour ne pas "diluer" cette rencontre, convenons que nous essayons de répondre en 4 phrases ! Elles suffiront certainement pour édifier le prochain à la gloire de Dieu si nous nous en donnons la peine.*
+* *Ensuite, nous répondrons à ces questions. Mais pour ne pas « diluer » la rencontre, convenons d'essayer de répondre en 4 phrases ! Elles suffiront certainement pour édifier le prochain à la gloire de Dieu, si seulement nous nous en donnons la peine.*
 
 Résumé
 ======
 
-Sans ombre d'ironie :
+Sans la moindre ironie :
 
-    Tenons fermement la profession de notre espérance, car celui qui a fait la promesse est fidèle. Veillons les uns sur les autres pour nous exciter à la charité et aux bonnes œuvres. N'abandonnons pas notre assemblée, comme c'est la coutume de quelques-uns ; mais exhortons-nous réciproquement, et cela d'autant plus que vous voyez s'approcher le jour.
+    Continuons sans fléchir d'affirmer notre espérance, car il est fidèle, celui qui a promis. Soyons attentifs les uns aux autres pour nous stimuler à vivre dans l'amour et à bien agir. Ne délaissons pas nos assemblées, comme certains en ont pris l'habitude, mais encourageons-nous, d'autant plus que vous voyez s'approcher le Jour du Seigneur.
 
     -- He 10,23-25
 
-"Sans" canevas, nous avons pu nous enrichir profondément. La communauté est une valeur énorme si nous l'abordons consciemment (nous répondons "pour l'autre" et non pour nous vanter devant l'autre). C'est aussi une chose difficile – car cela dépend de nous-mêmes....
+« Sans » schéma, nous avons su nous enrichir profondément les uns les autres. La communauté est une valeur immense si nous la vivons consciemment (nous répondons « pour l'autre », et non pour briller devant l'autre). C'est aussi quelque chose de difficile, car cela dépend de nous-mêmes...
 
-Et c'est précisément pourquoi nous crions avec joie "Nous sommes Oasis !".
+Et c'est justement pour cela que nous proclamons avec joie : « Nous sommes l'Oasis ! ».
 
 Applications
 ============
 
-Une était déjà là – l'intention de la Messe de demain. Peut-être vaut-il la peine d'ajouter encore quelque chose.
+Il y en a déjà eu une : l'intention de la messe de demain. Peut-être vaut-il la peine d'ajouter encore quelque chose.
