@@ -24,14 +24,14 @@ Estamos al inicio de estos retiros. Ante ti hay una tarea realmente muy importan
 Oración
 =======
 
-Oración espontánea al Espíritu Santo (hay que recordar la introducción a ella, para que todos tengan idea de qué se trata - especialmente si en el grupo hay personas que participan por primera vez en retiros) por la apertura a Él, entre nosotros y el buen vivir de los retiros.
+Oración espontánea al Espíritu Santo (hay que recordar la introducción a ella, para que todos tengan idea de qué se trata - especialmente si en el grupo hay personas que participan por primera vez en retiros) por la apertura a Él y a los demás, y para vivir bien los retiros.
 
 Si el grupo no está muy inclinado a la oración, el animador puede decir la invocación y el grupo responde "ven Espíritu Santo".
 
 Introducción al encuentro
 ==========================
 
-Para sentirnos más cómodos en el grupo, primero debemos conocernos. Sigue una breve presentación y contar algo sobre uno mismo. Por alguna razón estamos sentados aquí juntos, sin embargo cada uno de nosotros es diferente, diferentes factores influyeron en que nos encontremos precisamente en este lugar. Hay algo que nos animó a participar en estos retiros, que hizo que quisiéramos venir aquí.
+Para sentirnos más cómodos en el grupo, primero debemos conocernos. Cada uno se presenta brevemente y cuenta algo sobre sí mismo. Por alguna razón estamos sentados aquí juntos, sin embargo cada uno de nosotros es diferente, diferentes factores influyeron en que nos encontremos precisamente en este lugar. Hay algo que nos animó a participar en estos retiros, que hizo que quisiéramos venir aquí.
 
 * ¿Son estos tus primeros retiros; qué te llevó a decidirte a participar en estos retiros?
 
@@ -45,14 +45,14 @@ Para sentirnos más cómodos en el grupo, primero debemos conocernos. Sigue una 
 
 Aquí sigue una transición fluida al tema principal del encuentro de hoy. El animador presenta la temática del encuentro, sirviéndose de la pregunta auxiliar:
 
-* ¿Con qué les hace pensar la afirmación "Deseo de Vida"? (Algo grande, realmente Wow.)
+* ¿Qué les sugiere la expresión "Deseo de Vida"? (Algo grande, realmente Wow.)
 
 El nombre del encuentro de hoy "Deseo de Vida", habla de que entre tantos deseos en nuestra vida hay uno que es el más importante. Uno que merece el nombre de "Deseo de Vida". Es el deseo de Dios. En el encuentro queremos pasar por los deseos; comenzando por los más banales, terminando en los mayores deseos de nuestra vida. Queremos confrontar nuestros deseos y conceptos sobre ellos con lo que realmente son y qué significan realmente.
 
 Sobre el deseo mismo
 ====================
 
-.. note:: Útil declaración de un clérigo (V año, Seminario Mayor Interdiocesano de Opole):  "Los deseos para mí son señales que me da el organismo o el alma informándome qué es necesario para mi organismo o mi alma, y que no soy capaz de ver de otra manera. Si hablamos de deseos del organismo - no satisfacerlos lleva a la muerte después de cierto tiempo, sin embargo no satisfacer las necesidades del alma a veces es menos notorio, y suprimidas incluso hacen que las necesidades desaparezcan. Aquí es interesante, a lo que llegué pensando en esto - las necesidades no satisfechas del alma solo se pueden notar cuando se satisfacen aunque sea mínimamente - lo que da gran libertad y abre el camino a la conversión". /Łukasz Michalik/
+.. note:: Útil testimonio de un seminarista (5.º curso, Seminario Mayor Interdiocesano de Opole):  "Los deseos para mí son señales que me da el organismo o el alma informándome qué es necesario para mi organismo o mi alma, y que no soy capaz de ver de otra manera. Si hablamos de deseos del organismo - no satisfacerlos lleva a la muerte después de cierto tiempo, sin embargo no satisfacer las necesidades del alma a veces es menos notorio, y suprimidas incluso hacen que las necesidades desaparezcan. Aquí es interesante, a lo que llegué pensando en esto - las necesidades no satisfechas del alma solo se pueden notar cuando se satisfacen aunque sea mínimamente - lo que da gran libertad y abre el camino a la conversión". /Łukasz Michalik/
 
 En esta parte queremos observar el concepto mismo de deseo. ¿Qué es realmente?
 
@@ -66,11 +66,11 @@ En los tiempos actuales a menudo nos encontramos con una comprensión errónea d
 
 * ¿De qué manera realizamos nuestros deseos? ¿Siempre lo hacemos bien? ¿De qué manera realizo mis deseos? (Animar - no forzar a desarrollar la respuesta en todas las preguntas que se refieren directamente al participante.)
 
-* ¿Cuáles son mis deseos; ¿Soy consciente de ellos?
+* ¿Cuáles son mis deseos? ¿Soy consciente de ellos?
 
 * ¿Por qué algunos deseos pueden ser incómodos para nosotros; qué significa esto para mí?
 
-* ¿He tenido la experiencia de un deseo que no quería, que era incómodo para mí, que me daba vueltas en el estómago?
+* ¿He tenido la experiencia de un deseo que no quería, que era incómodo para mí, que no me dejaba en paz?
 
 * ¿Se pueden suprimir los deseos; de qué manera? (Por ej. Deseo de confesión - bueno, está ahí en algún lugar y de hecho incluso grita, pero finjo que no lo oigo. Solo después de salir del confesionario me doy cuenta de cuánto lo necesitaba.)
 
@@ -92,11 +92,11 @@ Como resumen de este punto, se puede poner la canción de Bartek Król y Michał
    | siempre el siguiente, el siguiente plan ganador.
    |
    | Años enteros en el mismo apartamento se entregaba a
-   | volar en sus pensamientos, no uno surcó
-   | el sendero azul, siempre buscaba a alguien y siempre estaba solo.
+   | volar en sus pensamientos, más de un sendero
+   | celeste abrió, siempre buscaba a alguien y siempre estaba solo.
    | De otros decía que eran como pájaros asustados, que allá
    | vuelan en el espacio, que hay que tener mucho cuidado para no
-   | romperles las alas y desperdiciar la vida.
+   | romperles las alas ni desperdiciarles la vida.
    |
    | Estribillo: Dime honestamente, ¿no te recuerda
    | a ti y a mí?
@@ -144,15 +144,15 @@ La curiosidad es a menudo el motor que impulsa a actuar. Puede incluso armar de 
 
 * ¿Por qué se subió al árbol, qué lo guiaba?
 
-* Si a Zaqueo lo guiaba la curiosidad, ¿qué es realmente?
+* Si a Zaqueo lo guiaba la curiosidad, ¿qué es en realidad la curiosidad?
 
-* ¿Qué hace que algo valga la pena llamar nuestra atención?
+* ¿Qué hace que algo merezca nuestra atención?
 
-* ¿Tengo la experiencia de que en la vida anhelaba mucho algo? ¿Realicé ese deseo? ¿De qué manera?
+* ¿He anhelado alguna vez mucho algo en la vida? ¿Realicé ese deseo? ¿De qué manera?
 
 * ¿Cómo sonaron las primeras palabras pronunciadas por Jesús? ("Zaqueo, baja pronto, porque hoy tengo que quedarme en tu casa")
 
-* ¿Por qué precisamente en su casa? ¿No nos sorprende el hecho de que Jesús quiera quedarse en la casa de un hombre al que ve por primera vez? ¿De qué da testimonio?
+* ¿Por qué precisamente en su casa? ¿No nos sorprende el hecho de que Jesús quiera quedarse en la casa de un hombre al que ve por primera vez? ¿Qué nos dice esto?
 
 No sin razón Jesús quería quedarse en la casa de Zaqueo. La casa es el lugar donde pasamos cada día. Reunimos en ella nuestros bienes. Lo que nos rodea es de alguna manera un reflejo de nuestra persona (Aquí vale la pena señalar que en el fondo también se trata de la habitación, porque a esta edad rara vez tenemos influencia en la forma de toda la casa. Se puede hacer la pregunta: *¿Qué significa para mí la casa/mi habitación; de qué manera refleja mi persona?*).
 
@@ -171,15 +171,15 @@ A veces sentimos como si alguien nos hubiera atado y encerrado en cuatro paredes
 
 * ¿Qué haces en tal situación?
 
-* ¿Qué sientes viendo en tu habitación películas sobre cosas hermosas y maravillosas, qué sientes sentado en el sofá cuando fuera hace un tiempo espléndido? ¿O tal vez así querrías salir de esos muros?
+* ¿Qué sientes viendo en tu habitación películas sobre cosas hermosas y maravillosas, qué sientes sentado en el sofá cuando fuera hace un tiempo espléndido? ¿Quizá entonces te gustaría salir de esos muros?
 
 * ¿Puede la curiosidad ser motivación para salir de los muros? ¿De qué manera?
 
-* ¿Por qué Jesús quería quedarse necesariamente en la casa de Zaqueo (que tenía fama de pecador "Ha ido a hospedarse en casa de un pecador"), y no prefirió quedarse por ej. en casa de algún sacerdote?
+* ¿Por qué Jesús se empeñó en quedarse en la casa de Zaqueo (que tenía fama de pecador "Ha ido a hospedarse en casa de un pecador"), y no prefirió quedarse por ej. en casa de algún sacerdote?
 
-.. note:: "Hoy tengo que quedarme en tu casa". δει ("dei" del griego): es necesario/debe. Esta misma palabra también se usa entre otros en Mc 8,31 "Y comenzó a enseñarles que el Hijo del Hombre debe padecer mucho(...)". μειναι (meinai): permanecer. Esta misma palabra usada en "Y le forzaron diciendo: Quédate con nosotros, porque atardece y el día ya ha declinado. Y entró para quedarse con ellos"
+.. note:: "Hoy tengo que quedarme en tu casa". δει ("dei" del griego): es necesario/debe. Esta misma palabra también se usa entre otros en Mc 8,31 "Y comenzó a enseñarles que el Hijo del Hombre debe padecer mucho(...)". μειναι (meinai): permanecer. La misma palabra aparece en "Pero ellos le insistieron diciendo: Quédate con nosotros, porque atardece y el día ya ha declinado. Y entró a quedarse con ellos" (Lc 24,29)
 
-Como decíamos; la casa puede simbolizar la situación actual en la que nos encontramos. Jesús, en primer lugar, no quiere que sea hermosa, ordenada, orada, "para mostrar". Él quiere que sea verdadera. Solo entonces todo puede salir bien. Porque solo entonces puede entrar con él en una relación verdadera. Solo entonces puede darse a conocer.
+Como decíamos; la casa puede simbolizar la situación actual en la que nos encontramos. Jesús, en primer lugar, no la quiere hermosa, ordenada, piadosa, "para la foto". Él quiere que sea verdadera. Solo entonces todo puede salir bien. Porque solo entonces puede entrar con él en una relación verdadera. Solo entonces puede darse a conocer.
 
 **Jesús viene a los que lo necesitan. Él quiere venir a ti precisamente aquí y ahora. Precisamente en el momento en el que te encuentras. No espera de ti una invitación solo cuando tu habitación sea un hermoso palacio. Él quiere venir a tu casa y junto contigo limpiarla.**
 
@@ -191,7 +191,7 @@ Tan a menudo se habla de los Planes de Dios. Pero prestemos atención a que Dios
 
 .. warning:: Hay que subrayar que no son palabras grandilocuentes
 
-Hoy la Salvación se nos ha vuelto un poco "cotidiana". No sentimos ese escalofrío en la espalda pensando en que ¡EL MISMO DIOS preparó TODO lo que tiene (y ¿cuánto puede tener Dios?) y quiere darlo a ti! ¡Y esto sucede ya hoy! La fuente de todos los deseos es Dios. Al mismo tiempo Él mismo es nuestro mayor deseo de vida. Él no quiere que pasemos por esta vida de paso, gris, fluyendo con la corriente. Preparó para cada uno un plan maravilloso lleno de vida, descubrimiento de deseos, realización de sueños, en el que podemos realizarnos plenamente y ser nosotros mismos.
+Hoy la Salvación se nos ha vuelto un poco "rutinaria". No sentimos ese escalofrío en la espalda pensando en que ¡EL MISMO DIOS preparó TODO lo que tiene (y ¿cuánto puede tener Dios?) y quiere dártelo a ti! ¡Y esto sucede ya hoy! La fuente de todos los deseos es Dios. Al mismo tiempo Él mismo es nuestro mayor deseo de vida. Él no quiere que pasemos por esta vida de puntillas, en gris, fluyendo con la corriente. Preparó para cada uno un plan maravilloso lleno de vida, descubrimiento de deseos, realización de sueños, en el que podemos realizarnos plenamente y ser nosotros mismos.
 
 Decisión radical
 ================
@@ -202,11 +202,11 @@ San Juan en su Evangelio describe una situación similar, donde una decisión de
 
    -- Jn 5,1-9
 
-Miremos el lugar mismo donde se desarrolla la acción. La piscina junto a la Puerta de las Ovejas es completamente real, los detalles sobre los cinco pórticos fueron confirmados por descubrimientos arqueológicos. El nombre de la Puerta de las Ovejas tomó su nombre de la tradición - por esta puerta pasaban los animales antes de ofrecerlos en el altar. Prestemos atención a la leyenda sobre el Ángel que agitaba el agua, que debía sanar al primero que entrara en ella. Este fragmento lo consideramos más desde el punto de vista del análisis bíblico (podemos permitirnos más palabras propias). Queremos identificarnos con el héroe, "entrar en su piel".
+Miremos el lugar mismo donde se desarrolla la acción. La piscina junto a la Puerta de las Ovejas es completamente real, los detalles sobre los cinco pórticos fueron confirmados por descubrimientos arqueológicos. La Puerta de las Ovejas tomó su nombre de la tradición - por esta puerta pasaban los animales antes de ofrecerlos en el altar. Prestemos atención a la leyenda sobre el Ángel que agitaba el agua, que debía sanar al primero que entrara en ella. Este fragmento lo consideramos más desde el punto de vista del análisis bíblico (podemos permitirnos más palabras propias). Queremos identificarnos con el protagonista, "meternos en su piel".
 
-* Caractericemos a nuestro héroe (Está allí desde hace 38 años, un montón de tiempo, está en un solo lugar, espera un milagro y nada.)
+* Caractericemos a nuestro protagonista (Está allí desde hace 38 años, un montón de tiempo, está en un solo lugar, espera un milagro y nada.)
 
-* ¿Por qué no pasa nada? (Disertación libre sobre este tema "Tal vez el Ángel no vino", "Llegó tarde", "Era demasiado lento para correr" etc. para llegar en los siguientes puntos a que nadie tenía que llevarlo.)
+* ¿Por qué no pasa nada? (Especulación libre sobre este tema "Tal vez el Ángel no vino", "Llegó tarde", "Era demasiado lento para correr" etc. para llegar en los siguientes puntos a que no tenía a nadie que lo llevara.)
 
 * ¿Qué hace Jesús en esta situación? ¿Qué pregunta le hace al hombre enfermo? ("¿Quieres quedar sano?")
 
@@ -216,7 +216,7 @@ No. Jesús pregunta si quiere sanarse, y él responde que no tiene a nadie que l
 
 * ¿Entonces para qué realmente Jesús le dirige tales palabras?
 
-Jesús realmente pregunta: ¿Tú quieres esto, ¿Tú realmente anhelas esto, ¿Tú en serio quieres sanarte - es esto lo que buscas? Recibe una respuesta que da testimonio de la soledad de este hombre.
+En realidad Jesús pregunta: ¿De verdad quieres esto? ¿Realmente lo anhelas? ¿En serio quieres sanarte? ¿Es eso lo que buscas? Recibe una respuesta que da testimonio de la soledad de este hombre.
 
 Llegamos a que el deseo nos obliga a tomar una decisión- Quiero realizar este deseo, quiero seguirlo o no. **La pregunta más importante: ¿Qué es lo que realmente quieres? ¿Es esto lo que anhelas? Volveremos a estas preguntas en la aplicación.**
 
@@ -232,20 +232,20 @@ Llegamos a que el deseo nos obliga a tomar una decisión- Quiero realizar este d
 
 * ¿A qué nos anima Jesús? (A tomar una decisión radical: sí o no. Sí, quiero cambiar mi vida o no quiero, quiero seguir esperando junto a mi piscina.)
 
-* ¿Qué consecuencias trae esta decisión? (El enfermo se sana, se levanta, toma su camilla - eso es quién es, eso es todo lo que ahora tiene y se va.)
+* ¿Qué consecuencias trae esta decisión? (El enfermo se sana, se levanta, toma su camilla - lo que es, todo lo que ahora tiene - y se va.)
 
 * ¿Tengo el valor para confiar en Dios y salir de mis cuatro paredes?
 
-Haaaalo. ¡Él tiene para ti un plan maravilloso! Una idea para tu vida. Descubramos toda la riqueza que lleva consigo la palabra maravilloso, que hace tanto tiempo ya fue desgastada. Belleza, admiración, fascinación, vida- todo esto cabe en ella. ¡Pero debes tomar una decisión! **"¡Quiero levantarme ahora e ir adelante!"**
+¡Holaaa! ¡Él tiene para ti un plan maravilloso! Una idea para tu vida. Descubramos toda la riqueza que lleva consigo la palabra maravilloso, que hace tanto tiempo ya fue desgastada. Belleza, admiración, fascinación, vida- todo esto cabe en ella. ¡Pero debes tomar una decisión! **"¡Quiero levantarme ahora e ir adelante!"**
 
-Me moví, ¿qué sigue?
-====================
+Me puse en marcha, ¿y ahora qué?
+================================
 
-.. warning:: Este es el lugar para un breve testimonio del animador. De una persona que tomó muchas decisiones difíciles, pero también de una persona a la que más de una vez "le dio miedo". Sin embargo gracias a tomar el esfuerzo, ahora estás en tal y no otro lugar. Gracias a este esfuerzo puedes mostrar a otros que vale la pena arriesgar y actuar, y no solo observar desde el lado lo que pasa.
+.. warning:: Este es el lugar para un breve testimonio del animador. De una persona que tomó muchas decisiones difíciles, pero también de una persona a la que más de una vez "le dio miedo". Sin embargo, gracias a haber asumido ese esfuerzo, ahora estás donde estás. Gracias a este esfuerzo puedes mostrar a otros que vale la pena arriesgar y actuar, y no solo observar desde fuera lo que pasa.
 
  Si hay tiempo suficiente, se pueden hacer preguntas auxiliares:
 
-.. note:: Vale la pena decir algo más sobre estas preguntas, guiar a los participantes hacia la respuesta, porque en la tabla solo están las preguntas. Estas preguntas sean una ayuda en los cambios que - esperemos - ocurrirán después de los retiros. Cada uno que escriba sus respuestas en la tabla. Si consideras que hay tiempo suficiente para compartirlas - ¡adelante!
+.. note:: Vale la pena decir algo más sobre estas preguntas, guiar a los participantes hacia la respuesta, porque en la tabla solo están las preguntas. Que estas preguntas sirvan de ayuda en los cambios que - esperemos - se darán después de los retiros. Que cada uno escriba sus respuestas en la tabla. Si consideras que hay tiempo suficiente para compartirlas - ¡adelante!
 
 * ¿Cómo me imagino mi vida dentro de 5 años? ¿Cómo quiero lograrlo? ¿Podré solo?
 
@@ -261,7 +261,7 @@ Me moví, ¿qué sigue?
 
 * ¿Cómo se ve tu oración? ¿Tal vez demasiado a menudo es automática, forzada?
 
-* ¿Con qué frecuencia (pero ahí en serio) confías tus asuntos a Dios? ¿También los más banales?
+* ¿Con qué frecuencia (pero en serio) confías tus asuntos a Dios? ¿También los más banales?
 
 * ¿Cómo cambiarlo? ¿Cómo cambiar tu día para mejor? ¿Qué influencia tiene en esto la oración y el confiar diariamente a Dios todos tus asuntos?
 
@@ -270,15 +270,15 @@ Me moví, ¿qué sigue?
 Introducción a la oración vespertina
 =====================================
 
-La introducción de los participantes a la oración vespertina consiste en explicar algunas cuestiones técnicas que estarán durante este punto del programa. Ante todo se trata de presentar en qué consiste la oración espontánea simultánea, la oración espontánea intercambiable y el eco de la palabra - oración con salmo.
+La introducción de los participantes a la oración vespertina consiste en explicar algunas cuestiones técnicas de este punto del programa. Ante todo se trata de presentar en qué consiste la oración espontánea simultánea, la oración espontánea intercambiable y el eco de la palabra - oración con salmo.
 
-Vale la pena decir también que no hay oración mala - cada oración es buena y tiene sentido. Así que si el participante tendrá temores de que se ridiculice con lo que diga - son infundados y vale la pena superarse y pronunciar lo que tiene en la cabeza. Nadie evaluará lo que se haya dicho.
+Vale la pena decir también que no hay oración mala - cada oración es buena y tiene sentido. Así que, si a algún participante le da miedo hacer el ridículo con lo que diga, ese temor es infundado, y vale la pena vencerlo y decir lo que tiene en la cabeza. Nadie evaluará lo que se haya dicho.
 
 **Oración espontánea**
    Es un tipo de oración en la que oramos con nuestras propias palabras. Podemos dividirla en oración simultánea e intercambiable.
 
 **Oración espontánea simultánea**
-   Le decimos a Dios todo lo que se esconde en nuestro corazón, todos a la vez. La oración es guiada por una o varias personas, que dan el pensamiento a la oración.
+   Le decimos a Dios todo lo que se esconde en nuestro corazón, todos a la vez. La oración es guiada por una o varias personas, que orientan la oración.
 
 **Oración espontánea intercambiable**
    Consiste en que diferentes personas pronuncien palabras, formando ciertas invocaciones, que terminamos con una frase establecida por ej. "Ven, Espíritu Santo". Después de pronunciar la invocación y la frase, todos los que oran repiten la frase final, subrayando que se unen a la oración de esa persona concreta que pronuncia la invocación.
@@ -291,7 +291,7 @@ Vale la pena decir también que no hay oración mala - cada oración es buena y 
 Aplicación
 ==========
 
-En el marco de la aplicación que queden en las cabezas tres preguntas, a las que vale la pena responderse durante la oración vespertina:
+Como aplicación, que queden en la mente tres preguntas a las que vale la pena responder durante la oración vespertina:
 
 * ¿Qué es lo que realmente quiero?
 
@@ -299,7 +299,7 @@ En el marco de la aplicación que queden en las cabezas tres preguntas, a las qu
 
 * ¿Estoy dispuesto a aceptar el amor de Dios?
 
-Como ayuda sean las palabras de san Ignacio de Loyola, que se encuentran en el cuaderno. Es una oración de entrega a Dios, que puede resultar útil durante la oración vespertina. Su objetivo es llevar a la aceptación consciente del amor de Dios.
+Que sirvan de ayuda las palabras de san Ignacio de Loyola, que se encuentran en el cuaderno. Es una oración de entrega a Dios, que puede resultar útil durante la oración vespertina. Su objetivo es llevar a la aceptación consciente del amor de Dios.
 
 Oración
 =======
