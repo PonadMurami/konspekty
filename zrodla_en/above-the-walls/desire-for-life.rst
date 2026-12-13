@@ -177,7 +177,7 @@ Sometimes we feel as if someone bound us and locked us in four walls.
 
 * Why did Jesus want to stay in Zacchaeus's house (who had a reputation as a sinner "He has gone to stay at the house of a sinner"), rather than, for example, with some priest?
 
-.. note:: "Today I must stay at your house". δει ("dei" from Greek): it is necessary/must. The same word is also used among others in Mk 8:31 "He began to teach them that the Son of Man must suffer greatly(...)". μειναι (meinai): to remain. The same word used in "But they urged him, 'Stay with us, for it is nearly evening and the day is almost over.' So he went in to stay with them"
+.. note:: "Today I must stay at your house". δει ("dei" from Greek): it is necessary/must. The same word is also used among others in Mk 8:31 "He began to teach them that the Son of Man must suffer greatly(...)". μειναι (meinai): to remain. The same word used in "But they urged him, 'Stay with us, for it is nearly evening and the day is almost over.' So he went in to stay with them" (Lk 24:29)
 
 As we said; a house can symbolize the current situation we're in. Jesus, first of all, doesn't want it beautiful, tidy, pious, "for show". He wants it real. Only then can everything succeed. Because only then can He enter into a true relationship with him. Only then can He make Himself known.
 

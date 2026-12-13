@@ -103,7 +103,7 @@ There is not much spiritual benefit from moving mountains. It is hard to say wha
 
 * What lies between being shut up in the upper room and this joy of life? (The Spirit! His descent!)
 
-The apostles went out to the whole world known to them and proclaimed Jesus in languages they had not even understood before. Yet they were not perfect. They hid in the upper room! They did not understand his teaching! They disappointed the Master (they were not at the foot of the cross)! To put it our way, they messed up wherever they could. But....they were open to the Spirit and were **true** (e.g. Thomas: when he has doubts, he doesn't grin and nod, he says it straight out - I won't believe until I see!)
+The apostles went out to the whole world known to them and proclaimed Jesus in languages they had not even understood before. Yet they were not perfect. They hid in the upper room! They did not understand his teaching! They disappointed the Master (only John remained at the foot of the cross)! To put it our way, they messed up wherever they could. But....they were open to the Spirit and were **true** (e.g. Thomas: when he has doubts, he doesn't grin and nod, he says it straight out - I won't believe until I see!)
 
 Since they could be like that, so can we. There is nothing unusual about having problems with faith; the problem is that we close ourselves to the Mover of All Movement.
 

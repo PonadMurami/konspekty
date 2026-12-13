@@ -102,7 +102,7 @@ and optionally:
 
 John the Baptist, too, was deeply troubled and disappointed by Jesus' conduct. The way Jesus was fulfilling the mission of the Messiah was far from what John had preached while baptizing at the Jordan. In prison he goes through a particular trial of faith, which purifies him completely and brings him even closer to God's heart. Let us also remember that John the Baptist is disappointed both with the Messiah and with his cousin.
 
-Jonah, in turn, takes offense at God because God did what he had said he would do. Sometimes, deep down, we hope that God will do something our way, not his.
+Jonah, in turn, takes offense at God because God did not carry out the punishment he had announced, but took pity on Nineveh. Sometimes, deep down, we hope that God will do something our way, not his.
 
 * How often does disappointment over one thing hide all of God's other gifts from me?
 
@@ -153,7 +153,7 @@ Humility is a difficult matter -- some say it is the kind of virtue that vanishe
 
 In the things of God, a humble person must acknowledge that all good comes from God alone. Looking at their innate gifts and talents, such a person knows they received them from God; so even if they are very gifted, they will not feel superior or look down on the less gifted, and if they lack any special natural gifts, they will not despair or envy others, because they know that if God has not given them these gifts, they apparently do not need them.
 
-The application of this meeting is quite simple, and at the same time significant for our path to holiness. The first thing we should look at is whether we are ready for the truth. Jonah is a good example for us: even when God does what he said, we will still be dissatisfied, because our expectations will not be met.
+The application of this meeting is quite simple, and at the same time significant for our path to holiness. The first thing we should look at is whether we are ready for the truth. Jonah is a good example for us: even when God shows mercy, we can be dissatisfied, because our expectations will not be met.
 
 Let us reflect on those aspects of our life that call for discovery and searching. Let us look for the areas of our life we are afraid to explore, because we are frightened of what we might discover and that we will be disappointed. Let us think about this in the evening and write down our reflections. Let us entrust them to God during the Saturday morning prayer.
 

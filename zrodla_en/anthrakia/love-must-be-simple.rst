@@ -62,7 +62,7 @@ In our notebooks, we have a list of 75 values. We will now do individual work. I
 +------------------+--------------+--------------+------------------+--------------+
 | Comfort          | Respect      | Intuition    | Free time        | Perseverance |
 +------------------+--------------+--------------+------------------+--------------+
-| Sincerity        | Gratitude    | Appreciation | Knowledge        | Spontaneity  |
+| Kindness         | Gratitude    | Appreciation | Knowledge        | Spontaneity  |
 +------------------+--------------+--------------+------------------+--------------+
 | Achievements     | Intelligence | Learning     | Travel           | Equality     |
 +------------------+--------------+--------------+------------------+--------------+

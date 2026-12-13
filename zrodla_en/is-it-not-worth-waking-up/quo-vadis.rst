@@ -99,7 +99,7 @@ Let's see what losing the point can lead to in each case:
 * I sweep the dust under the rug, so I end up breathing it in anyway
 * So why do I cheat on tests?
 * So if I reach my stop having forgotten to validate my ticket, do I tear up the unvalidated ticket and throw it in the bin?
-* So in Germany, where there is no auricular confession, you would already be in bed with her?
+* So if there were no auricular confession, you would already be in bed with her?
 
 Each time it is very easy to lose the point, and it usually leads to a complete distortion of the sense of what we do. We sometimes lose sight of the goal, change our decisions, make ordinary human mistakes.
 

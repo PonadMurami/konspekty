@@ -92,7 +92,7 @@ Openness is not a fixed quality, given once and for all. It does not come automa
 - What experiences (your own or someone else's) have affected your reality or changed something in the way you see the world?
 - Is openness the same thing as a constant search for "unknown lands"?
 
-A little yes and a little no. New experiences open the way to new possibilities and broaden our horizons (for example: the history of space travel; the history of elements discovered by scientists and later used in chemo- and radiotherapy -- polonium and radium; or my own life experiences that led me to where I am today). But openness is not only the art of discovering new things; it is also the ability to notice and explore details in spaces and phenomena we already know. It is about finding those little delights and drawing joy from them. To decide to participate in something, openness is needed, and to gain openness, we must have courage within us.
+A little yes and a little no. New experiences open the way to new possibilities and broaden our horizons (for example: the history of space travel; the history of the discovery of polonium and radium by scientists - radium was later used in radiotherapy; or my own life experiences that led me to where I am today). But openness is not only the art of discovering new things; it is also the ability to notice and explore details in spaces and phenomena we already know. It is about finding those little delights and drawing joy from them. To decide to participate in something, openness is needed, and to gain openness, we must have courage within us.
 
 Courage
 =======
@@ -110,7 +110,7 @@ To go toward what is new, one must have courage.
 
 .. note:: In this context, recklessness is an attitude that disregards danger -- courage for show.
 
-Courage has many faces (overcoming fear, admitting a mistake, expressing one's own opinion). It motivates us, pushes us to action, and lets us experience. In the pages of Scripture, Jesus very often calls people and encourages them to break through fear (different forms of God's calls to courage appear in Scripture 366 times). Does that mean I can never feel fear again? No. Fear is a natural element of life, but here we need to distinguish between fear and anxiety.
+Courage has many faces (overcoming fear, admitting a mistake, expressing one's own opinion). It motivates us, pushes us to action, and lets us experience. In the pages of Scripture, Jesus very often calls people and encourages them to break through fear (different forms of God's calls to courage appear in Scripture many times). Does that mean I can never feel fear again? No. Fear is a natural element of life, but here we need to distinguish between fear and anxiety.
 
 In psychological terminology, fear and anxiety are different emotional states. Fear appears in the face of a real threat, whereas anxiety results from imagined danger or anticipated threat.
 

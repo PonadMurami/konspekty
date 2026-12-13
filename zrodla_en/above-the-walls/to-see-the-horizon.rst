@@ -145,11 +145,11 @@ It's worth doing some brainstorming or a mind map here and writing down everythi
 2. "I'll never learn to play the guitar." => "If I practice systematically, I'll soon learn to play the guitar."
 3. "I'm not an interesting person, so I'd better not speak up." => "I'm a unique and unrepeatable person, if I dare to speak up more often among other people, I'll be able to show the interesting person I am inside."
 
-It's impossible to rise above the walls without Jesus - only He is able not only to overcome each of our weaknesses, but also to transform it into something good. It's He who today stands by me and says that He wants to have dinner with me in my house. Jesus doesn't want to snatch us from this world - He wants to enter our world, stay in it and remain in it with us. Blessed Mother Teresa of Calcutta expressed this perfectly (this text is in the notebook):
+It's impossible to rise above the walls without Jesus - only He is able not only to overcome each of our weaknesses, but also to transform it into something good. It's He who today stands by me and says that He wants to have dinner with me in my house. Jesus doesn't want to snatch us from this world - He wants to enter our world, stay in it and remain in it with us. St. Mother Teresa of Calcutta expressed this perfectly (this text is in the notebook):
 
    The same infinitely good and merciful God who takes care of you today will take care of you tomorrow and every following day. Either He will turn suffering away from you, or He will give you strength to endure it. Therefore keep calm and cast away all fear, dread and anxiety that your imagination suggests to you.
 
-   -- Bl. Mother Teresa of Calcutta
+   -- St. Mother Teresa of Calcutta
 
 To see the horizon
 ==================

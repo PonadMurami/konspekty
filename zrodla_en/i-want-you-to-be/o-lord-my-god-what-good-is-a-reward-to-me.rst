@@ -171,7 +171,7 @@ Let's read:
 
 * Why do you think the Evangelist puts it this way?
 
-The mother asked about trivial things. Jesus sees that this is not really what she means and asks the question straight out.
+The mother made a request, but did not say plainly what it was. Jesus sees that this is not really what she means and asks the question straight out - only then does the mother voice her request.
 
 * What is the difference between a "whim" and a desire?
 

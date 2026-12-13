@@ -98,7 +98,7 @@ Because praise belongs to life as a whole, we can learn to live the most importa
 
 "The goal of the human person is the glory of God."
 
-"Man is created to praise, reverence, and serve God our Lord, and by this means to save his soul."
+"Man is created to praise, reverence, and serve God our Lord, and by this means to save his soul." (St. Ignatius of Loyola, Spiritual Exercises, Principle and Foundation)
 
 Sharing questions
 -----------------

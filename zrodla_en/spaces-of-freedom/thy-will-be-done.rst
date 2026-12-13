@@ -45,7 +45,7 @@ According to the Catechism:
 
 * the Father "desires all men to be saved and to come to the knowledge of the truth" (1 Tim 2:4)
 * "not wishing that any should perish, but that all should reach repentance" (2 Pet 3:9)
-* The whole of God's will: "that you love one another; even as I have loved you"
+* The whole of God's will: "that you love one another; even as I have loved you" (Jn 13:34)
 
 God leaves us free space to act => we have freedom after all. We received signposts to follow. If we observe and apply them, we act according to the Father's will.
 

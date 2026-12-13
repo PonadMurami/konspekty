@@ -214,7 +214,7 @@ our whole life is a journey that can be described as a kind of return
 home. Yet God remains for us not only the one who created a place for us
 to live. Let us read:
 
-    He was in the world.
+    He was in the world, and the world was made through him, yet the world knew him not. He came to his own home, and his own people received him not. But to all who received him, who believed in his name, he gave power to become children of God; who were born, not of blood nor of the will of the flesh nor of the will of man, but of God. And the Word became flesh and dwelt among us, full of grace and truth; we have beheld his glory, glory as of the only Son from the Father.
 
    -- Jn 1:10-14
 

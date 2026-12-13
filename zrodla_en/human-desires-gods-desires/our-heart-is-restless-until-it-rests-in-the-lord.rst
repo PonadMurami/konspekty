@@ -40,7 +40,7 @@ Introduction - did St. Augustine oversell God?
 
 Let's recall:
 
-   You created us directed towards You. And our heart is restless until it rests in the Lord
+   You created us directed towards You. And our heart is restless until it rests in You
 
    -- St. Augustine
 
