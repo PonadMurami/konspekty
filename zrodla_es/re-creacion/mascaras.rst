@@ -13,7 +13,7 @@ Inscripciones en las máscaras
 
 Cada uno de vosotros acaba de crear su propia máscara.
 
-* ¿Cómo os ha gustado?
+* ¿Os ha gustado?
 
 * ¿Habéis hecho alguna vez algo parecido?
 
@@ -35,7 +35,7 @@ Preguntas de ejemplo:
 
 * ¿Qué fue lo más revelador para mí durante este retiro? ¿Qué aprendí de sorprendente/nuevo?
 
-* ¿Qué es lo que más viví?
+* ¿Qué viví con más intensidad?
 
 * ¿Reflexiones para la oración de la noche?
 
@@ -52,4 +52,4 @@ Oración
 =======
 
 Vale la pena rezar aquí por los frutos de este retiro, para que al irnos de aquí a nuestras casas y ambientes en los que vivimos, sepamos ser nosotros mismos y vivir según lo que profesamos.
-Propuesta de forma: se puede rezar juntos con el texto de una canción adecuada o una oración espontánea.
+Propuesta de forma: se puede rezar juntos con el texto del canto "Danos un corazón grande para amar".

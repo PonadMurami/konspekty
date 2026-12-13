@@ -11,7 +11,7 @@ Concienciar a los participantes de qué es realmente la Nueva Cultura, de dónde
 Introducción para el animador
 =============================
 
-Aunque "Tú también" no es un retiro estrictamente de oasis, "Re-creación" se refiere a la Nueva Cultura y se basa en el IX indicador del camino hacia la madurez cristiana. No es necesario leérselo a los participantes en su totalidad (aunque se usará un fragmento durante el encuentro), pero vale la pena familiarizarse con él una vez más, leerlo, pensarlo:
+Aunque "Tú también" no es un retiro estrictamente de Oasis, "Re-creación" se refiere a la Nueva Cultura y se basa en el IX indicador del camino hacia la madurez cristiana. No es necesario leérselo a los participantes en su totalidad (aunque se usará un fragmento durante el encuentro), pero vale la pena familiarizarse con él una vez más, leerlo, pensarlo:
 
    LA NUEVA CULTURA consiste en liberar al hombre de todo lo que degrada su dignidad y en desarrollar el valor de la persona y de la comunidad en todos los ámbitos de la vida; es hoy una forma muy necesaria de testimonio y evangelización; mi testimonio en este ámbito será, por tanto, el sacrificio de la abstinencia total de alcohol, tabaco y cualquier droga, así como la difusión de la cultura de la pureza y la modestia como expresión de respeto por la persona.
 
@@ -85,12 +85,12 @@ Ya sabemos que la Nueva Cultura es para nosotros un llamado a la creatividad, qu
 .. note:: Conversación. Escuchamos las respuestas de los participantes, los guiamos apoyándonos en los siguientes puntos (¡no detenerse demasiado en esto! y absolutamente no leérselo – ayuda para el animador):
 
 * **cultura del orden** – soy cristiano y en mi vida Dios está en primer lugar, donde estoy, siempre hay lugar para Él
-* **cultura de la pureza** – relación con los demás, vestimenta, comportamiento, evitar textos provocativos, cuidar las relaciones puras con el novio/novia
+* **cultura de la pureza** – relación con los demás, vestimenta, comportamiento, evitar comentarios provocativos, cuidar las relaciones puras con el novio/novia
 * **respeto por la otra persona** – independientemente de quién sea, cómo nos trate, si nos cae bien, qué opiniones tenga
 * **cultura doméstica** – cómo cuido la atmósfera, las relaciones, la celebración de fiestas y eventos importantes en mi casa
 * **cultura del encuentro** – cómo son mis encuentros con los demás – nos reunimos para hablar, pasar tiempo juntos realmente, o solo para salir de casa, ahogar todo, ir al pub o a la discoteca (cuidado – no queremos transmitir que las fiestas son malas, solo que se trata de un buen equilibrio de proporciones), ¿me divierto a costa de alguien? ¿creo que "sin beber no hay diversión"?
-* **cultura de la palabra** – vocabulario vulgar, textos provocativos, calumnias, mentiras, insolencia, peleas, "humor negro", burlas de la religión, difamación, bromas a costa del otro, ¡PERO TAMBIÉN!: cuidar el idioma, acentuación correcta de las palabras, distancia frente a la neolengua y palabras extranjeras, corrección gramatical de las declaraciones
-* **cultura artística** – ¿qué leo?, ¿qué escucho?, ¿qué cultura propago? ¿es compatible con los principios del cristianismo? ¿no daña a otros? (cuidado, especialmente al hablar de música, seguro que habrá alguien que querrá discutir sobre metal, reggae, etc., ¡no perderse en este tema!), prensa, libros católicos, clásicos nacionales, conocimiento de la cultura
+* **cultura de la palabra** – vocabulario vulgar, comentarios provocativos, calumnias, mentiras, insolencia, peleas, "humor negro", burlas de la religión, difamación, bromas a costa del otro, ¡PERO TAMBIÉN!: cuidar el idioma, acentuación correcta de las palabras, distancia frente a la neolengua y palabras extranjeras, corrección gramatical de las declaraciones
+* **cultura artística** – ¿qué leo?, ¿qué escucho?, ¿qué cultura propago? ¿es compatible con los principios del cristianismo? ¿no daña a otros? (cuidado, especialmente al hablar de música, seguro que habrá alguien que querrá discutir sobre metal, reggae, etc., ¡no perderse en este tema!), prensa, libros católicos, clásicos nacionales, conocimiento de la cultura (sé quién es Mozart, de qué trata "Pan Tadeusz" y en qué año fue la batalla de Grunwald)
 * **como persona creyente represento a todo el cristianismo** – ¿qué tarjeta de visita soy? ¿el prisma a través del cual se percibe mi religión?
 
 
@@ -117,14 +117,14 @@ Ponerse máscaras
 
 Materiales necesarios: tarjetas con roles escritos: egoísta, estrella, bromista, sabelotodo, quejica, instigador, atormentado, tipo duro...
 
-Cada uno de los participantes (y el animador) saca una tarjeta, luego todo el grupo o dividido en equipos de 2-3 personas (depende del tamaño y predisposición del grupo) representa las escenas elegidas (si el tiempo lo permite, después de 2, se puede cambiar la composición de los grupos y los roles para la segunda escena – ¡CONTROLAR EL TIEMPO!)
+Cada uno de los participantes (y el animador) saca una tarjeta, luego todo el grupo o dividido en equipos de 2-3 personas (depende del tamaño y predisposición del grupo) representa las escenas elegidas (si el tiempo lo permite, dos escenas; se puede cambiar la composición de los grupos y los roles para la segunda escena – ¡CONTROLAR EL TIEMPO!)
 
 Propuestas de escenarios:
 
 * intentamos organizar una excursión juntos,
 * visitamos a un colega que está en el hospital,
 * conversación con los padres sobre las malas notas,
-* reunión de trabajo;
+* entrevista de trabajo;
 * elegimos un lugar donde queremos comer juntos
 * compramos un regalo para Pablo
 * queremos ir juntos de vacaciones y elegimos dónde
@@ -133,7 +133,7 @@ Propuestas de escenarios:
 
 Después de terminar las escenas – compartir:
 
-* ¿Cómo me sentí cuando fui...?
+* ¿Cómo me sentí cuando hacía de...?
 
 * ¿Cómo me trataron los demás?
 
@@ -159,7 +159,7 @@ Solo Cristo puede "unirnos en uno" interiormente, pero debemos tomar la decisió
 
 El elemento más importante del mundo que nos rodea son las otras personas. Podemos cambiar el mundo a través del DESARROLLO DEL VALOR DE LA PERSONA Y DE LA COMUNIDAD, es decir, cuidando las relaciones mutuas. En cada hombre hay un deseo de cercanía, amor, amistad.
 
-* ¿Cómo deben ser estas relaciones para que sean desarrolladoras para ambas partes? ¿Para que sean expresión de respeto y consideración por la dignidad?
+* ¿Cómo deben ser estas relaciones para que sean enriquecedoras para ambas partes? ¿Para que sean expresión de respeto y consideración por la dignidad?
 
 Dios nos da la respuesta más perfecta:
 
@@ -179,5 +179,5 @@ Aplicación
 ==========
 
 1. Ánimo para confiar a Dios la propia vida (quizás una vez más, quizás por primera vez)
-2. Reflexión sobre las propias "máscaras" (¡todavía sin introducir al LM!)
+2. Reflexión sobre las propias "máscaras" (¡todavía sin adelantar nada del LM!)
 3. Introducción a la oración de la noche
