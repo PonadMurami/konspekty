@@ -1,113 +1,113 @@
-Meeting 1. - Eucharist as a meeting with man and God
-****************************************************
+Meeting 1. - The Eucharist as a Meeting with Man and God
+********************************************************
 
 .. tags:: content|eucharist|Eucharist, content|community|Community, content|relationships|Relationships, method|text-work|Text work, method|sharing-questions|Sharing questions, type|mystagogical|Mystagogical
 
 Goal of the Meeting
 ===================
 
-Guide people to look at the Eucharist as a Meeting. Making participants aware of the value of the meeting itself. Reflection on our preparation for the meeting.
+To lead people to see the Eucharist as a Meeting. To make participants aware of the value of meeting as such. To reflect on how we prepare for a meeting.
 
 Introduction for the Animator
 =============================
 
-Such words for reflection - to realize what a meeting is. In older groups it might be worth reading them as an introduction.
+Some words for reflection - to help us realize what a meeting is. In older groups it might be worth reading them as an introduction.
 
-    Good has its name in the world, not a label. It is: Adam, Eve, Abraham (...)" — writes Father Tischner. But what exactly does this mean? If Good is something so radically non-objective, something that has no label, something that occurs only in the form of concrete people, then how can we measure it? How can we actually judge whether a given act is good, better, worse? Where is the measure to which we should relate the conduct of Adam, Abraham, Eve? And further: what connects Adam, Abraham, Eve? Seeing a man, Father Tischner seems to suggest to us, we should experience enlightenment that here before us appeared someone infinitely worthy of being loved.
+    In the world, Good has a personal name, not a label. It is: Adam, Eve, Abraham (...)" — writes Father Tischner. But what exactly does this mean? If Good is something so radically non-objective, something that has no label, something that occurs only in the form of concrete people, then how can we measure it? How can we actually judge whether a given act is good, better, worse? Where is the measure to which we should relate the conduct of Adam, Abraham, Eve? And further: what connects Adam, Abraham, Eve? Seeing a human being, Father Tischner seems to suggest, we should be struck by the realization that before us has appeared someone infinitely worthy of being loved.
 
-This meeting will not focus on the word "Eucharist" after all. There will be much more about it on Saturday and Sunday. We want to prepare ourselves in this meeting. Reflect on the essence of the meeting itself (with God or with Man – generally a PERSON.....). The synthesis of this meeting will be: The Eucharist is a place of double meeting.
+Even so, this meeting will not put the emphasis on the word "Eucharist". There will be much more about it on Saturday and Sunday. In this meeting we want to prepare ourselves - to reflect on the essence of meeting as such (with God or with Man – in general, with a PERSON.....). The synthesis of this meeting will be: the Eucharist is the place of a twofold meeting.
 
 Prayer
 ======
 
-Adapted to the possibilities of the group.
+Adapted to what the group is able to do.
 
 Reflection on "Meeting"
 =======================
 
-First let's read such a sentence. Perhaps we will agree with it or not – it will be an introduction to our further conversation.
+First let's read the following passage. We may or may not agree with it – it will serve as an introduction to our further conversation.
 
-    Undoubtedly, the vast majority of what is called conversation between people today should be more accurately, in the exact sense of the word, described as chatter. In general, people do not really speak to each other; everyone, although turned to the other, speaks in reality to a fictitious instance, whose existence is exhausted in listening to him.
-
-    -- Martin Buber
-
-It is worth asking ourselves a question about the quality of our meetings (all kinds). Try to find in your life such real conversations/meetings. It is worth writing them down on some piece of paper (everyone for themselves).
-
-* Do we have experiences of such a real meeting with another person?
-
-* Can we share in what circumstances it was?
-
-A meeting is a gift. Something absolutely amazing. If we have few entries on our cards, we understand this perfectly because we probably "long" for a real conversation. If our cards are filled, we probably experienced this and value these moments.
-
-    Today, the aim is not only to "disenchant" interpersonal contacts – with which one could even agree – but also to radically de-mystify them. What is personal, constantly close to mystery, once the basis of the quietest elations, is being leveled.
+    Undoubtedly, the vast majority of what is called conversation between people today should be more accurately, in the exact sense of the word, described as chatter. In general, people do not really speak to one another; each, although turned to the other, in reality speaks to a fictitious court of appeal whose existence consists in nothing but listening to him.
 
     -- Martin Buber
 
-* Do we agree with this sentence? Do we "long" for such a real conversation/meeting? Can we miss it?
+It is worth asking ourselves about the quality of our meetings (of all kinds), and trying to find such real conversations/meetings in our lives. It is worth writing them down on a sheet of paper (each person for themselves).
 
-* Have we thanked anyone for a meeting? Is it not so that we have not expressed our gratitude for conversation to many people?
+* Have we experienced such a real meeting with another person?
 
-Resolution: A great opportunity to "thank" the people who appeared in our life for this "miracle of meeting" is tomorrow's Eucharist! Let this be the first fruit of this meeting (if anyone wants) – to offer tomorrow's Eucharist in their intention.
+* Can we share what the circumstances were?
 
-Features of True Meeting
-========================
+A meeting is a gift. Something absolutely amazing. If we have few entries on our sheets, we understand this perfectly, because we probably "long" for real conversation. If our sheets are full, we have probably experienced it and value those moments.
+
+    Today there is a drive not only to "disenchant" human relationships – which one might even agree with – but also to strip them radically of mystery. What is personal, always close to mystery, once the ground of the quietest raptures, is being leveled.
+
+    -- Martin Buber
+
+* Do we agree with this sentence? Do we "long" for such a real conversation/meeting? Do we ever miss it?
+
+* Have we thanked anyone for a meeting? Is it not the case that there are many people to whom we have not expressed our gratitude for a conversation?
+
+Resolution: Tomorrow's Eucharist is a great opportunity to "thank" for this "miracle of meeting" with the people who have appeared in our life! Let this be the first fruit of this meeting (for anyone who wishes) – to offer tomorrow's Eucharist for them.
+
+Features of a True Meeting
+==========================
 
 The question arises:
 
 * Why are there so few Conversations/Meetings in our life?
 
-* Why is it inconvenient for the world?
+* Why is it uncomfortable for the world?
 
-One would like to ask: what hinders us in the Meeting. We will consider what conditions are needed for a Meeting to take place.
+One would like to ask: what gets in the way of Meeting? We will consider what conditions are needed for a Meeting to take place.
 
-The animator will show individual "requirements" (reads, and then puts the card in the middle! Points to be "cut with scissors" are on the last page of the outline) and participants will translate them into the language of everyday life and concrete life – they can give examples, explain in their own language (they should explain it to themselves). To better understand each point, let them present a situation in which we forget about a given thing in a Meeting (what sentences can be spoken then, what situations occur).
+The animator will present the individual "requirements" one by one (reads each one out and then places the card in the middle! The items to be "cut out with scissors" are on the last page of the outline), and the participants will translate them into everyday language and the concrete reality of life – they can give examples or explain them in their own words (they should explain them to one another). To understand each point better, let them describe a situation in which we forget about the given thing in a Meeting (what might be said then, what situations might arise).
 
 Participants can expand this list!!!
 
-* Features of True Meeting:
+* Features of a True Meeting:
 
-    * Turning to the partner in all truth. I say to the other as a person: "yes" - we confirm his person
+    * Turning to one's partner in all truth. I say "yes" to the other as a person - we affirm his person
 
-    * Everyone must include themselves. Everyone always says what they think, however: "openness is the exact opposite of chatter."
+    * Each must bring himself in. Each always says what he thinks; yet: "openness is the exact opposite of chatter."
 
-    * Not guided by the thought of own impact as a speaker of what should speak through him! When instead of what should be said, he wants to present his selfish "I", he becomes a destroyer
+    * He is not guided by the thought of his own effect as the speaker of what ought to speak through him! When, instead of what ought to be said, he wants to show off his selfish "I", he becomes a destroyer
 
-    * Conversation by its nature is fruitful. Conversation bears fruit... creates someone else in us, we discover ourselves more in it...
+    * By its nature conversation is fruitful. Conversation bears fruit... it creates someone else in us; in it we discover ourselves more...
 
-    * The main condition for the existence of a real conversation is that everyone considers their partner as this, precisely this person. I perceive him, I perceive that he is different, essentially different from me, in this specific, only proper to him and unrepeatable way essentially different from me, and I accept this person whom I perceived, so that I can seriously direct my words to him, precisely to him.
+    * The chief condition for real conversation is that each regards his partner as this very person. I perceive him, I perceive that he is different, essentially different from me, essentially different from me in this particular way that is his alone and unrepeatable, and I accept the person whom I have perceived, so that I can address my words to him, precisely to him, in all seriousness.
 
-    * In interpersonal contacts today, an analytical, reducing and deriving view dominates. It is analytical – or rather pseudo-analytical – because it treats the whole bodily-spiritual being as complex, and therefore decomposable;(...) The view is reductive because it wants to reduce the diversity of the person (...) to schematic and repeating structures everywhere.
+    * In human relationships today an analytical, reductive and deductive view dominates. It is analytical – or rather pseudo-analytical – because it treats the whole bodily-spiritual being as composite and therefore capable of being taken apart;(...) The view is reductive because it wants to reduce the diversity of the person (...) to schematic structures that repeat themselves everywhere.
 
-**These last TWO quotes the animator MUST change if he deems it appropriate for the group!!!**
+**The animator ABSOLUTELY MUST rephrase these last TWO quotes if he finds it appropriate for the group!!!**
 
-In search of Meeting
-====================
+In Search of a Meeting
+======================
 
-We know that we meet each other truly less and less often. We know what such meetings should be characterized by and what must be fulfilled for them to happen. However, is this enough for us to be able to experience them? Certainly it is helpful, maybe even necessary – so it was worth it. However, many of us still walk the world with a longing for a True Meeting.
+We know that we truly meet one another less and less often. We know what should characterize such meetings and what conditions must be met for them to happen. But is that enough for us to experience them? It certainly helps, maybe it is even essential – so it was worth it. Even so, many of us go through the world longing for a True Meeting.
 
-Man is created this way. We search... The longer we live in the world, the more man experiences that these various kinds of meetings of his do not touch the fullness (or even do not touch the surface?). We are approaching at this moment the theme of our retreat... to the Eucharist.... God's answer to these huge desires of ours for a True Meeting....
+That is how man is made. We search... The longer we live in the world, the more we experience that our various kinds of meetings do not reach fullness (or do not even touch the surface?). At this point we are approaching the theme of our retreat... the Eucharist.... God's answer to our immense desire for a True Meeting....
 
 * Have you ever looked at the Eucharist in this way?
 
-* When you felt this specific kind of "loneliness of the soul", did you think that the Eucharist is exactly the answer? (I don't know if it's not too personal)
+* When you felt this specific kind of "loneliness of the soul", did you think that the Eucharist is exactly the answer? (this may be too personal)
 
-*Actually at this moment maybe we should even stop the meeting. Not even answer these questions aloud. Stay in such amazement – there is something I feel and am looking for... God knows about what sits deep inside me.... He knew already before He created me and prepared the Plan of Salvation in such a way that He gave us the Eucharist... Simply Love.*
+*Actually, at this point we might even stop the meeting. Not even answer these questions aloud. Remain in this amazement – there is something I feel and am searching for... God knows what lies deep within me.... He knew it before He created me, and He prepared the Plan of Salvation in such a way that He gave us the Eucharist... Simply Love.*
 
 Strengthening in discovery and application
 ==========================================
 
-.. warning:: This is not a part of the meeting "at the end" but a very important point for which an appropriate amount of time must be foreseen if the meeting is to have meaning greater than text exercises!
+.. warning:: This is not a part of the meeting to squeeze in "at the end", but a very important point for which enough time must be set aside if the meeting is to mean more than an exercise with a text!
 
-We know how it is - the Eucharist is difficult. Life goes on and it is not easy to think in such categories about the Holy Mass especially if something else is to be done at this moment. Sometimes we simply have many human doubts about what is happening on the Altar. This is normal. These retreats are an opportunity to try to make some effort to try to deepen one's own experience and view of the Eucharist. We want the Holy Mass to be for us just such a desired Meeting. How will we strive for this?
+We know how it is - the Eucharist is difficult. Life goes on and it is not easy to think of Holy Mass in such terms, especially when there is something else to be done at that moment. Sometimes we simply have many human doubts about what happens on the Altar. That's normal. This retreat is an opportunity to make some effort to deepen the way we experience and see the Eucharist. We want Holy Mass to be exactly this longed-for Meeting for us. How will we work towards this?
 
-We create a group..... a group that is just MEETING with each other. We can help each other. We will not list various tips "from textbooks" now! Let's create such a list of things ourselves that will help us.
+We form a group..... a group whose members are precisely MEETING one another. We can help each other. We won't list various tips "from textbooks" now! Let's make our own list of things that will help us.
 
-1. **Each participant writes on one common card things (resolutions) to which they commit to help each other experience this time well in terms of discovering the Eucharist. (meeting with Man)**
+1. **On one shared sheet, each participant writes things (resolutions) they commit to, so that we help one another live this time well with a view to discovering the Eucharist. (meeting with Man)**
 
-2. **Each participant writes on their own card things (resolutions) to which they commit personally to experience this time well in terms of discovering the Eucharist. (meeting with God)**
+2. **On their own sheet, each participant writes things (resolutions) they personally commit to, in order to live this time well with a view to discovering the Eucharist. (meeting with God)**
 
-We hide the cards "for ourselves" in such a place to be always "at hand".... we do not bury them where we will never look at them again!
+We put the "for myself" sheets somewhere they will always be "at hand".... not buried where we will never look at them again!
 
-We keep the card "towards the group" and spread it out before each meeting near the candle – so that we remind ourselves at least once a day of our resolutions.
+We keep the "for the group" sheet and lay it out next to the candle before each meeting – so that we remind ourselves of our resolutions at least once a day.
 
-Let's remember the intention of tomorrow's Mass!
+Let's remember the intention for tomorrow's Mass!
