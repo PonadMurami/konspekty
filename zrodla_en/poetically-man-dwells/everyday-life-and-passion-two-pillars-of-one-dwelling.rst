@@ -1,4 +1,4 @@
-Meeting 3. - Everyday life and passion - two pillars of one dwelling
+Meeting 3 - Everyday Life and Passion - Two Pillars of One Dwelling
 ********************************************************************
 
 .. tags:: content|eucharist|Eucharist, content|spirituality|Spirituality, content|time|Time, content|maturity|Maturity, method|text-work|Text work, method|discussion|Discussion, type|formative|Formative
@@ -6,154 +6,154 @@ Meeting 3. - Everyday life and passion - two pillars of one dwelling
 Meeting Goal
 ============
 
-To show harmony between everyday life and extraordinariness, that these two realities interpenetrate, and are not next to each other, to find a place for wonder in everyday life, to show that to a large extent we decide how our life will look.
+To show the harmony between the everyday and the extraordinary - that these two realities permeate each other rather than simply existing side by side; to find a place for wonder in everyday life; to show that to a large extent it is up to us what our life will be like.
 
 Prayer
 ======
 
-Adapted to the group's possibilities.
+Adapted to what the group is able to do.
 
 Introduction
 ============
 
-On Friday we searched for extraordinary things, places in our life, what shapes our identity, distinguishes us. Yesterday we wondered whether routine and everyday life are really needed. We came to the conclusion that everyday life is also needed and is also a gift. But do these two realities have to be next to each other? Do I now have separate time for extraordinary things, passions, celebration, and in a moment will I return to these ordinary, everyday gray activities? We want to reflect on how to connect these realities.
+On Friday we looked for the extraordinary things and places in our lives, for what shapes our identity and makes us stand out. Yesterday we asked ourselves whether routine and everyday life are really necessary. We came to the conclusion that everyday life is necessary too, and is also a gift. But are these two realities meant to exist side by side? Do I now have a time set apart for extraordinary things, passions and celebration, only to go back in a moment to my ordinary, everyday, humdrum activities? We want to reflect on how to bring these realities together.
 
-Acceptance of everyday life, sanctification through everyday life
+Accepting Everyday Life, Being Sanctified Through Everyday Life
 =================================================================
 
-We gave God what is extraordinary and what is everyday. For Him we don't need to separate some better, nobler spheres of life, but give Him everything, because He wants to be present in our everyday life. He has been present in it from the very beginning.
+We have offered God both what is extraordinary and what is everyday. With him there is no need to set apart some better, nobler areas of life; we can give him everything, because he wants to be present in our everyday life. He has been present in it from the very beginning.
 
 Let's read:
 
    | O Lord, you have searched me and known me!
    | You know when I sit down and when I rise up;
    | you discern my thoughts from afar.
-   | You search out my path and my lying down
+   | You search out my path and my lying down,
    | and are acquainted with all my ways.
    | Even before a word is on my tongue,
-   | behold, O Lord, you know it altogether.
-   | You hem me in, behind and before,
+   | lo, O Lord, you know it altogether.
+   | You beset me behind and before,
    | and lay your hand upon me.
    | Such knowledge is too wonderful for me;
-   | it is high; I cannot attain it.
+   | it is high, I cannot attain it.
 
-   --  Ps 139,1-6
+   --  Ps 139:1-6
 
-God knows when I sit down and rise up, sees my action and rest; in this definition one can see the Semitic way (called "polarism") of encompassing the whole reality and life contained between two extreme poles.
+God knows when I sit down and when I rise, he sees my activity and my rest; this expression shows the Semitic way (called "polarism") of embracing the whole of reality and of life, everything contained between two opposite poles.
 
-* Does God choose some part of my life and act in it and not in others?
+* Does God pick out one part of my life and act in it, but not in the others?
 
-* What does it mean that God lays His hand on me?
+* What does it mean that God lays his hand upon me?
 
-* When God gives us graces daily, are they despite this everyday life or perhaps are they in it?
+* When God gives us graces every day, are they given in spite of our everyday life, or within it?
 
-Such grace, God's gift, is contained in the most ordinary events of gray life, which lasts as long as their ordinariness and grayness last.
+Such grace, God's gift, is contained in the most ordinary events of humdrum life, and it lasts as long as their ordinariness and dullness last.
 
-* How can God act through everyday life? Does He put in this everyday life some things that are unusual, such wonderful ones and therefore move us, or does He act precisely using this everyday life?
+* How can God act through everyday life? Does he put into it some unusual, wonderful things that will move us because of that, or does he act precisely by making use of everyday life?
 
-   God directs us with extraordinary precision through the ordinary day
+   God guides us with extraordinary precision by means of the ordinary day
 
    -- Karl Rahner
 
-* Have you ever washed dishes, peeled potatoes, etc? I think yes...
+* Have you ever washed the dishes, peeled potatoes, etc.? I think so...
 
-* How does it seem to you, does this activity belong to the sphere of the sacred or the profane?
+* So what do you think: does this activity belong to the realm of the sacred or of the profane?
 
-* Is it not so that every activity should bring us closer to God?
+* Isn't every activity meant to bring us closer to God?
 
-* Can everyday life be a means of sanctification? But in such a sense that during performing some activity we pray or offer for someone, or can this activity itself sanctify?
+* Can everyday life be a means of sanctification? And in what sense: that while doing some task we pray or offer it up for someone, or that the task itself can sanctify?
 
-For a Christian living in a state of grace, everything can become an event of this grace.
+For a Christian living in the state of grace, everything can become an event of that grace.
 
-   The ordinariness of everyday things is the seat of the silent mystery of God and His grace
+   The ordinariness of everyday things is the dwelling place of the silent mystery of God and his grace
 
    -- Karl Rahner
 
 When I do something with love, even the smallest thing sanctifies me.
 
-* Can such things develop me as a person?
+* Can such things help me grow as a person?
 
-* If I escape from this everyday life, am I only not fulfilling God's will?
+* If I run away from everyday life, is it only that I fail to do God's will?
 
-Escaping from everyday life is escaping from oneself, from one's own humanity, which is inseparably filled also with elements of ordinary routine, boredom, repetition.
+Running away from everyday life is running away from oneself, from one's own humanity, which is inseparably made up also of the ordinary routine, boredom and repetition.
 
-   We cannot escape everyday life, because we take it with us wherever we go, for it is us - our everyday heart, sluggish spirit, small love, which makes even what is great paltry and ordinary
+   We cannot escape everyday life, because we take it with us wherever we go, for it is ourselves – our everyday heart, our sluggish spirit, our small love, which makes even what is great paltry and ordinary
 
    -- Karl Rahner
 
-Where is the place for wonder?
-==============================
+Where Is There Room for Wonder?
+===============================
 
-If everyday life is so super, what is wonder for anyway? Where is its place?
+If everyday life is so great, what is wonder for, then? Where is there room for it?
 
-  Wonder is the beginning of fully Christian experiencing of everyday life
+  Wonder is the beginning of a fully Christian way of living everyday life
 
    -- Zbigniew Nosowski
 
 
-Jesus says that we should become like children.
+Jesus says that we are to become like children.
 
 * What made us happy when we were children?
 
 "Only a child can take a stick, stick it in the ground and call it their friend"
 
-* Do you agree with this? Is this how our life should look?
+* Do you agree with this? Is this what our life should be like?
 
-   Life can be lived in only two ways: either as if nothing were a miracle, or as if everything were a miracle.
+   There are only two ways to live your life: as though nothing is a miracle, or as though everything is a miracle.
 
    -- Albert Einstein
 
-   To see mountains as mountains and water as water. There is nothing extraordinary in this and therefore it is so extraordinary. To say that something is ordinary is blasphemy against the Absolute
+   To see mountains as mountains and water as water. There is nothing extraordinary about it, and that is why it is so extraordinary. To call something ordinary is blasphemy against the Absolute
 
    -- John Ching-Hsiung Wu
 
-* Do you experience in your life such places that are simultaneously ordinary and extraordinary? Those where wonder and everyday life are reconciled with each other?
+* Do you experience places in your life that are both ordinary and extraordinary? Places where wonder and everyday life are reconciled?
 
-* Or do you have it that there are some two spheres completely unrelated to each other, but there is harmony between them? (e.g. you have a passion, but you don't constantly fight battles with your parents about it, but you have unified family life with what you are passionate about)
+* Or do you find that there are two areas with no connection at all between them, and yet there is harmony between them? (e.g. you have a passion, but instead of constantly battling with your parents about it, your family life and what you are passionate about form one whole)
 
-* Or maybe it's like this, that it cannot be reconciled in you and that's it?
+* Or is it perhaps that for you they simply cannot be reconciled, and that's that?
 
-Eucharist as sacrament of everyday life
-=======================================
+The Eucharist, Sacrament of Everyday Life
+=========================================
 
-* What reality is such a perfect union of everyday life and extraordinariness?
+* Which reality is a perfect union of the everyday and the extraordinary?
 
-Every day in every church the Eucharist is celebrated. Karl Rahner calls the Eucharist the sacrament of everyday life.
+Every day the Eucharist is celebrated in every church. It is the Eucharist that Karl Rahner calls the sacrament of everyday life.
 
-* Every day the same, the same words, but can one say that this is routine, that this is ordinary?
+* The same every day, the same words - but can we say that it is routine, that it is ordinary?
 
-Probably one cannot call ordinary the fact that God descends to earth and comes to us in a piece of bread. But Jesus did not say: do this in remembrance of me, but differently every day. No, every day this happens the same way and this is salvific.
+Surely we cannot call it an ordinary thing that God comes down to earth and comes to us in a piece of bread. Yet Jesus did not say: do this in remembrance of me, but differently every day. No - every day it happens in the same way, and that is what brings salvation.
 
-In the smallest moments the taste of life is hidden
-===================================================
+The Flavor of Life Is Hidden in the Smallest Moments
+====================================================
 
-* What do you think, can such extraordinary things - as every Eucharist is - and ordinary - as the fact that it is daily - be combined?
+* What do you think: can something extraordinary - as every Eucharist is - be combined with something ordinary - such as the fact that it takes place every day?
 
-* Is it easy to live so that other extreme realities are combined, e.g. our passion and routine daily schedule?
+* Is it easy to live in such a way that other opposite realities are brought together too, e.g. our passion and our routine daily schedule?
 
-.. centered:: "Passion requires sacrifices"
+.. centered:: "Passion requires sacrifice"
 
-We must make the effort of asking questions, searching. Our passions will not develop themselves, life will not build itself.
+We have to make the effort to ask questions, to search. Our passions will not develop by themselves; life will not build itself.
 
-* Do I fight to give flavor to my life?
+* Do I fight to give my life flavor?
 
-* What choices do I make daily (because these choices also influence the shape of my life)? Do I choose things at a level that will develop me or such "lower culture"? (A valuable film or some stupid one, or maybe theater or philharmonic?)
+* What choices do I make day to day (because these choices also shape my life)? Do I choose things of quality that will help me grow, or "low culture"? (A worthwhile film or some silly one - or perhaps the theater or a concert?)
 
-.. note:: This is not about pushing that theater is better than cinema, if someone is fascinated by cinema, it will be better for them. Going to a stupid film is also not bad
+.. note:: The point is not to insist that the theater is better than the cinema; if someone is passionate about cinema, that will be better for them. Going to a silly film is not wrong either
 
-These simplest, smallest and most everyday matters and choices matter the most. At every moment of our life we can choose good, beauty and truth.
+The most depends on the simplest, smallest, most everyday matters and choices. At every moment of our life we can choose goodness, beauty and truth.
 
 Summary
 =======
 
-   I think that the most beautiful way of knowing oneself and places around is arousing wonder in oneself. Wonder at a person - what a difficult art, at sunset, at the soaring of a tower, at sleep, at winter, at birth and perhaps it was given to us at death - this wonder is our chance to survive in the world. And this is a world of arrogance, nonchalance, furious roar of advertisements, cheap and quick meals, murderous haste. I trust that this characterizes a person precisely, that they can succumb to wonder.
+   I think that the most beautiful way of getting to know oneself and the places around us is to awaken wonder in oneself. Wonder at another person - what a difficult art - at a sunset, at the soaring of a tower, at sleep, at winter, at birth, and, if only it were given to us, at death - this wonder is our chance of surviving in the world. And it is a world of arrogance, nonchalance, the furious roar of advertising, cheap and fast meals, deadly haste. I trust that what marks out a human being is precisely the ability to surrender to wonder.
 
    -- Jacek Kurek
 
 Application
 ===========
 
-The application of this meeting should be prayer for each other. It is so that we don't have this everyday life reconciled with extraordinariness to the end. Let everyone reflect on what specific thing, sphere they most care about at this moment to reconcile, and in this intention we will pray for them for the next week.
-(the animator must discern whether the group is open enough to say this in the forum, or each person tells only one person)
+Let the application of this meeting be praying for one another. The fact is that we have not yet fully reconciled the everyday with the extraordinary. Let each person think about which specific thing or area of life they most want to reconcile right now, and we will pray for them in this intention over the coming week.
+(the animator must discern whether the group is open enough to share this with everyone, or whether each person tells just one other person)
 
-In prayer: thanksgiving to God that He gave us the ability to wonder, that in everyday life we can realize what amazes us, request for strength that we may be able to make the effort and make good choices.
+In prayer: thanking God for giving us the ability to wonder and for letting us live out in everyday life what fills us with wonder; asking for strength to be able to make the effort and to make good choices.
