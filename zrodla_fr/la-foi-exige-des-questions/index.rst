@@ -14,7 +14,7 @@ Description de la retraite :
 
 .. only:: html
 
-    .. rubric:: Liste des schémas de réunions en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    etre-une-question-pour-soi-meme.rst

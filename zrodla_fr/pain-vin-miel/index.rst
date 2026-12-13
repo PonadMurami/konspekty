@@ -14,7 +14,7 @@ Description des retraites :
 
 .. only:: html
 
-    .. rubric:: Table des matières des schémas de rencontres en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    sukkot.rst

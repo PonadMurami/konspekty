@@ -14,7 +14,7 @@ Description de la retraite :
 
 .. only:: html
 
-    .. rubric:: Liste des plans de rencontres en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    sortie-au-desert.rst

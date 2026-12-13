@@ -14,7 +14,7 @@ Description de la retraite :
 
 .. only:: html
 
-    .. rubric:: Table des matières des plans de rencontres en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    qu-est-ce-que-la-recherche.rst
