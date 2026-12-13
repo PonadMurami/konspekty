@@ -6,80 +6,80 @@ Rencontre 4. - "Gratitude et liberté"
 Objectif de la rencontre + introduction pour l'animateur
 ========================================================
 
-Toute la journée d'hier a eu sa dynamique basée sur les 7 paroles prononcées par Jésus sur la Croix. Nous avons essayé d'exposer adéquatement chacune d'elles. Lors de cette rencontre, nous voulons recueillir les fruits de ces réflexions et guider les participants vers l'application et les fruits des retraites. Nous ne voulons pas être des auditeurs qui se sont arrêtés près du Golgotha et ont observé les événements, puis ont continué leur chemin. La rencontre avec Jésus crucifié est poignante - elle change la vie. Si quelque chose a "échappé" hier à ton groupe du contenu, n'essaie pas de le réparer. Certains participants étaient prêts à se concentrer sur chacune des 7 paroles, d'autres n'ont saisi que quelques phrases. C'est normal et attendu. Indépendamment de comment c'était - dirige-toi vers le témoignage que Dieu veut que nous ne soyons pas indifférents à ce qu'il a fait pour nous.
+Toute la journée d'hier avait sa dynamique propre, fondée sur les 7 paroles prononcées par Jésus sur la Croix. Nous avons essayé de bien mettre en valeur chacune d'elles. Lors de cette rencontre, nous voulons recueillir les fruits de ces méditations et conduire les participants vers l'application concrète et les fruits de la retraite. Nous ne voulons pas être des spectateurs qui se sont arrêtés près du Golgotha, ont observé les événements, puis ont continué leur chemin. La rencontre avec Jésus crucifié est bouleversante - elle change la vie. Si hier une partie du contenu a "échappé" à ton groupe, n'essaie pas de rattraper cela. Certains participants étaient prêts à se concentrer sur chacune des 7 paroles, d'autres n'en ont retenu que quelques phrases. C'est normal et prévisible. Quoi qu'il en soit, oriente la rencontre vers le témoignage que Dieu veut que nous ne restions pas indifférents à ce qu'il a fait pour nous.
 
 Objectifs de la rencontre :
-    - Regarder la Croix du Christ dans le caractère de sacrifice offert
+    - Regarder la Croix du Christ comme un sacrifice offert
     - Synthèse des 7 paroles de Jésus - partage des fruits du samedi
     - Voir l'attitude de gratitude comme fruit de la rencontre avec le Christ
-    - Introduction de la gratitude libératrice dans sa propre vie
+    - Faire entrer dans sa vie une gratitude qui libère
 
 Prière
 ======
 
-Dans la mesure du possible prière spontanée. Nous proposons que pendant la prière se fassent deux éléments : demandes de fruits des retraites et remerciements à Dieu pour ce qui est passé. Pour Toi, ce sera une occasion de voir si l'un de ces types de prière dans Ton groupe est plus "dominant" - cela peut te permettre de discerner rapidement comment répartir les accents de cette rencontre.
+Dans la mesure du possible, une prière spontanée. Nous proposons que la prière comporte deux éléments : demander les fruits de la retraite et remercier Dieu pour ce que nous avons déjà vécu. Ce sera pour toi l'occasion de voir si l'un de ces types de prière est plus "dominant" dans ton groupe - cela peut te permettre de discerner rapidement où mettre les accents dans cette rencontre.
 
-Croix qui n'est pas anonyme
-===========================
+Une Croix qui n'est pas anonyme
+===============================
 
-Toute la journée d'hier était concentrée autour de Jésus sur la Croix. Nous l'avons adoré, nous avons partagé sa signification dans notre vie. Il y a beaucoup de croix autour de nous - dans les maisons, les églises, les salles de classe, au bord des routes, dans les cimetières, dans les chapelles de campagne. Nous n'avons pas le temps de regarder chacune avec attention et d'y découvrir quelque chose. Finalement la vie nous oblige en quelque sorte à rendre la plupart de ces croix anonymes. Il y a quelque chose d'effrayant dans la pensée que la Croix du Christ puisse commencer à être pour nous "transparente". Les images des croix diffèrent entre elles ! Chacune souligne quelque chose de différent, nous parle différemment.
+Toute la journée d'hier était centrée sur Jésus en Croix. Nous l'avons adoré, nous avons partagé ce qu'elle signifie dans notre vie. Il y a beaucoup de croix autour de nous - dans les maisons, les églises, les salles de classe, au bord des routes, dans les cimetières, dans les petits oratoires des champs. Nous n'avons pas le temps de regarder chacune avec attention et d'y découvrir quelque chose. Finalement, la vie nous oblige en quelque sorte à rendre la plupart de ces croix anonymes. Il y a quelque chose d'effrayant dans l'idée que la Croix du Christ puisse devenir pour nous "transparente". Les représentations de la croix sont différentes les unes des autres ! Chacune souligne autre chose, nous parle autrement.
 
-.. note:: Le Carême nous aide à fuir ce danger - l'Église nous voile les images de la Croix pour qu'un jour nous puissions la regarder d'une manière nouvelle
+.. note:: Le Carême nous aide à échapper à ce danger - l'Église voile les croix pour que nous puissions un jour regarder la Croix d'une manière nouvelle
 
-- Quelle image de la croix m'est proche ? Pourquoi ?
-- À quelle fréquence prêtes-tu attention aux croix dans Ton environnement ?
+- Quelle représentation de la croix m'est proche ? Pourquoi ?
+- Combien de fois fais-tu attention aux croix qui t'entourent ?
 
-Une petite croix que nous avons reçue hier en propriété et nous avons reçu la tâche de "l'assimiler", de la faire nôtre en écrivant dessus nos découvertes.
+Hier, nous avons chacun reçu une petite croix à garder, avec la tâche de nous l'"approprier", de la faire nôtre en y écrivant nos découvertes.
 
-.. note:: Nous soulignons que la question est seulement pour les volontaires, car cela peut interférer fortement dans la vie privée
+.. note:: Nous soulignons que la question s'adresse seulement aux volontaires, car elle peut toucher fortement à la vie privée
 
 - Qu'as-tu écrit sur ta croix ?
 - Comment as-tu vécu l'Eucharistie d'hier ?
 
-En regardant la Croix naissent en nous des questions. En franchissant la frontière de l'"anonymat" de la Croix, nous nous heurtons presque instantanément à la révolte - "Pourquoi la mort ? Pourquoi cela n'a-t-il pas pu se passer autrement ?". Le point culminant de nos retraites a uni la Croix avec le vécu de l'Eucharistie. La Sainte Messe est souvent appelée le Très Saint Sacrifice. Le sacrifice a été inscrit dans notre foi. Essayons de commencer la rencontre en le comprenant mieux.
+En regardant la Croix, des questions naissent en nous. Dès que la Croix cesse d'être "anonyme", nous nous heurtons presque immédiatement à la révolte : "Pourquoi la mort ? Pourquoi n'était-il pas possible de faire autrement ?". Le point culminant de notre retraite a uni la Croix à la célébration de l'Eucharistie. La Messe est souvent appelée le Saint Sacrifice. Le sacrifice est inscrit au cœur de notre foi. Commençons la rencontre en essayant de mieux le comprendre.
 
 Pourquoi le sacrifice ?
 =======================
 
-.. note:: Cette partie de la rencontre a un caractère de transmission de connaissances. Ne l'évitons pas. Adapte les informations contenues ici à tes participants.
+.. note:: Cette partie de la rencontre consiste surtout à transmettre des connaissances. Ne l'évitons pas. Adapte les informations contenues ici à tes participants.
 
-Jésus n'a pas inventé l'offrande de sacrifices. Les Juifs ne l'ont pas inventée non plus. Au XXe siècle est apparu le concept lat. Homo religiosus - homme religieux. Indépendamment de la période historique ou de la latitude géographique, les gens manifestent une nature religieuse. Dans chaque culture, l'homme ressentait le besoin d'offrir à dieu/aux dieux un sacrifice. Dans chaque culture était présente l'intuition de l'homme qu'à dieu "est dû" quelque chose de nous. En ce sens, cette pratique est un pré-culte envers le Dieu Unique.
+Ce n'est pas Jésus qui a inventé l'offrande de sacrifices. Ce ne sont pas non plus les Juifs. Au XXe siècle est apparue la notion latine d'Homo religiosus - l'homme religieux. Quelle que soit l'époque ou la région du monde, les hommes manifestent une nature religieuse. Dans toutes les cultures, l'homme a ressenti le besoin d'offrir un sacrifice à un dieu ou aux dieux. Dans toutes les cultures était présente l'intuition qu'il "faut" donner à Dieu quelque chose de nous. En ce sens, cette pratique est un culte primitif envers le Dieu unique.
 
-Le don du sacrifice est un symbole, dont la signification dépend de l'attitude intérieure de l'offrant. Cette attitude peut exprimer adoration et louange, action de grâce et demande, reconnaissance de faute et pénitence. Le sacrifice s'accomplit au lieu de rencontre avec Dieu, où est vaincue la distance qui a surgi entre la sainteté de Dieu et la peccabilité de l'homme et grâce à elle est possible la communion entre Dieu et l'homme.
+L'offrande sacrificielle est un symbole dont la signification dépend de l'attitude intérieure de celui qui l'offre. Cette attitude peut exprimer l'adoration et la louange, l'action de grâce et la demande, la reconnaissance de sa faute et la pénitence. Le sacrifice s'accomplit au lieu de la rencontre avec Dieu, où est franchie la distance entre la sainteté de Dieu et le péché de l'homme ; grâce à lui, la communion entre Dieu et l'homme devient possible.
 
-Écho de ce pré-culte, nous le trouvons aussi dans la Bible :
+Nous trouvons l'écho de ce culte primitif jusque dans la Bible :
 
-    Abel fut berger, et Caïn fut laboureur. Au bout de quelque temps, Caïn fit à l'Éternel une offrande des fruits de la terre ; et Abel, de son côté, en fit une des premiers-nés de son troupeau et de leur graisse. L'Éternel porta un regard favorable sur Abel et sur son offrande ; mais il ne porta pas un regard favorable sur Caïn et sur son offrande. Caïn fut très irrité, et son visage fut abattu.
+    Abel devint berger, et Caïn cultivait la terre. Au temps fixé, Caïn présenta des produits de la terre en offrande au Seigneur. De son côté, Abel présenta les premiers-nés de son troupeau, en offrant les morceaux les meilleurs. Le Seigneur tourna son regard vers Abel et son offrande, mais vers Caïn et son offrande, il ne le tourna pas. Caïn en fut très irrité et montra un visage abattu.
 
     -- Gn 4,2-5
 
-Dans le Livre du Lévitique, on a distingué 5 types de sacrifices. Essayons de les regarder.
+Le livre du Lévitique distingue 5 types de sacrifices. Essayons de les examiner.
 
-.. note:: L'animateur sort des cartes et les distribue aux participants. Chacun des participants lit une carte. Il pose une carte avec trois questions au milieu de la table dans un endroit visible pour tous.
+.. note:: L'animateur sort des fiches et les distribue aux participants. Chaque participant lit sa fiche. L'animateur pose une fiche avec trois questions au milieu de la table, bien en vue de tous.
 
 Holocauste (hébreu olah) :
-    appelé aussi total, parce qu'on brûlait tout l'animal afin d'exprimer la plus haute vénération envers Dieu. Chaque jour matin et soir on tuait un agneau de sorte que ce sacrifice devait brûler tout le jour et toute la nuit : "L'Éternel parla à Moïse, et dit : Donne cet ordre à Aaron et à ses fils, et dis : Voici la loi de l'holocauste. L'holocauste restera sur le foyer de l'autel toute la nuit jusqu'au matin, et le feu brûlera sur l'autel. Le sacrificateur revêtira sa tunique de lin, et mettra des caleçons de lin sur sa chair, il enlèvera la cendre faite par le feu qui aura consumé l'holocauste sur l'autel, et il la déposera près de l'autel. Puis il quittera ses vêtements et en mettra d'autres, pour porter la cendre hors du camp, dans un lieu pur. Le feu brûlera sur l'autel, il ne s'éteindra point ; chaque matin, le sacrificateur y allumera du bois, arrangera l'holocauste, et brûlera la graisse des sacrifices d'actions de grâces. Le feu brûlera continuellement sur l'autel, il ne s'éteindra point." (Lv 6,1-6). Il ne pouvait jamais être interrompu et c'est pourquoi il s'appelait tamid – sacrifice perpétuel.
+    appelé aussi sacrifice total, parce qu'on brûlait l'animal entier pour exprimer la plus haute vénération envers Dieu. Chaque jour, matin et soir, on immolait un agneau, de sorte que ce sacrifice brûlait tout le jour et toute la nuit : "Le Seigneur parla à Moïse et dit : « Donne cet ordre à Aaron et à ses fils : Voici la loi de l'holocauste. Cet holocauste restera sur le brasier de l'autel toute la nuit jusqu'au matin, et le feu de l'autel restera allumé. Le prêtre revêtira sa tunique de lin et portera à même le corps un caleçon de lin. Il enlèvera la cendre grasse, résidu de l'holocauste consumé par le feu sur l'autel, et la déposera à côté de l'autel. Il retirera alors ses vêtements ; il en revêtira d'autres et transportera cette cendre grasse en un lieu pur, hors du camp. Le feu, sur l'autel, restera allumé, il ne s'éteindra pas. Chaque matin le prêtre l'alimentera en bois. Il y disposera l'holocauste et y fera fumer les graisses des sacrifices de paix. Un feu perpétuel brûlera sur l'autel, il ne s'éteindra pas." (Lv 6,1-6). Ce sacrifice ne devait jamais être interrompu, c'est pourquoi on l'appelait tamid – sacrifice perpétuel.
 
 Sacrifice expiatoire (hattat) :
-    c'est-à-dire sacrifice pour le péché. Le sacrifice pour le péché n'était pas connu jusqu'au moment de la conclusion de l'Alliance Sinaïtique, car auparavant il n'existait pas de possibilité légale de purification de quelque péché que ce soit par le sacrifice. Les sacrifices pour le péché et la transgression n'étaient pas du tout la composante la plus essentielle de la partie cérémonielle de la Loi. Les sacrifices qui dans la Loi étaient les plus importants, sont mentionnés dans le premier commentaire au Décalogue (Ex 20,24) et ce sont les holocaustes et sacrifices de paix (pacifiques), et donc ceux que l'Ancien Testament définit comme "odeur agréable". Précisément ces sacrifices devaient être l'objectif fondamental de la construction de l'autel. Les sacrifices de réparation étaient un mal nécessaire, ils n'étaient pas agréables pour le Seigneur. Leur but était de rappeler le péché et d'éveiller le repentir : "En effet, la loi, qui possède une ombre des biens à venir, et non l'exacte représentation des choses, ne peut jamais, par les mêmes sacrifices qu'on offre perpétuellement chaque année, amener les assistants à la perfection. Autrement, n'aurait-on pas cessé de les offrir, parce que ceux qui rendent ce culte, étant une fois purifiés, n'auraient plus eu aucune conscience de leurs péchés ? Mais le souvenir des péchés est renouvelé chaque année par ces sacrifices." (Hé 10,1-3)
+    c'est-à-dire sacrifice pour le péché. Le sacrifice pour le péché n'était pas connu avant la conclusion de l'Alliance du Sinaï, car auparavant la Loi ne prévoyait aucune possibilité de purifier un péché, quel qu'il soit, par un sacrifice. Les sacrifices pour le péché et pour la faute n'étaient pas du tout l'élément le plus important de la partie cérémonielle de la Loi. Les sacrifices les plus importants de la Loi sont mentionnés dans le premier commentaire du Décalogue (Ex 20,24) : ce sont les holocaustes et les sacrifices de paix, c'est-à-dire ceux que l'Ancien Testament qualifie de "parfum apaisant". C'est avant tout pour ces sacrifices-là que l'autel devait être construit. Les sacrifices de réparation étaient un mal nécessaire, ils n'étaient pas agréables au Seigneur. Leur but était de rappeler le péché et de susciter le repentir : "La loi de Moïse ne présente que l'ébauche des biens à venir, et non pas l'expression même des réalités. Elle n'est donc jamais capable, par ses sacrifices qui sont toujours les mêmes, offerts indéfiniment chaque année, de mener à la perfection ceux qui viennent y prendre part. Si ce culte les avait purifiés une fois pour toutes, ils n'auraient plus aucun péché sur la conscience et, dans ce cas, n'aurait-on pas cessé d'offrir les sacrifices ? Mais ceux-ci, au contraire, comportent chaque année un rappel des péchés." (He 10,1-3)
 
 Sacrifices de paix (zebah shelamim) – de communion ;
-    sacrifices communautaires ou sacrifices de paix ; autre nom : sacrifices satisfaits ; ils étaient toujours liés à un banquet rituel. Bien que le nom de sacrifice de paix n'apparaisse pas avant le don de la Loi au Sinaï, on peut cependant supposer que déjà au temps de Moïse ce type de sacrifice était bien connu. Preuve en est, par exemple, le sacrifice de paix idolâtre offert par les Israélites à l'occasion de la fonte du veau d'or (Ex 32,6). La première mention du sacrifice "shelamim" est contenue dans le commentaire au Décalogue concernant la destination de l'autel : "Tu m'élèveras un autel de terre, sur lequel tu offriras tes holocaustes et tes sacrifices d'actions de grâces, tes brebis et tes bœufs. Partout où je rappellerai mon nom, je viendrai à toi, et je te bénirai." (Ex 20,24).
+    sacrifices communautaires ou sacrifices de paix ; on les appelle aussi sacrifices pacifiques ; ils étaient toujours liés à un repas rituel. Bien que le nom de sacrifice de paix n'apparaisse pas avant le don de la Loi au Sinaï, on peut supposer que ce type de sacrifice était déjà bien connu au temps de Moïse. Preuve en est, par exemple, le sacrifice de paix idolâtrique offert par les Israélites lorsqu'ils fondirent le veau d'or (Ex 32,6). La première mention du sacrifice "shelamim" se trouve dans le commentaire du Décalogue concernant la destination de l'autel : "Tu me feras un autel de terre pour offrir tes holocaustes et tes sacrifices de paix, ton petit et ton gros bétail ; en tout lieu où je ferai rappeler mon nom, je viendrai vers toi et je te bénirai." (Ex 20,24).
 
 Sacrifices d'aliments (minhah)
-    ce sont des sacrifices non sanglants des fruits de la terre. À chaque sacrifice non sanglant appartenaient des additifs : huile, dont on arrosait le don du sacrifice ou on le mélangeait avec, ainsi que sel et encens. Seule une partie insignifiante de ces sacrifices était brûlée sur l'autel avec l'encens comme azkarah, c'est-à-dire mémorial, parce qu'il rappelait à l'offrant la bonté de Yahvé, le reste appartenait aux prêtres. Les sacrifices d'aliments offerts par les prêtres étaient brûlés en totalité, surtout celui quotidien (minhah), offert par le grand prêtre. Ces sacrifices étaient offerts dans le parvis ou dans le lieu saint. À ce type de sacrifices appartenaient : le sacrifice quotidien d'encens, les pains de proposition, l'offrande de vin et la lumière du chandelier d'or. Des sacrifices offerts dans le parvis, particulièrement important était celui qu'offrait quotidiennement le grand prêtre pour lui-même et pour tous les prêtres, et le sacrifice expiatoire des pauvres, qui ne pouvaient pas se permettre un sacrifice sanglant (Lv 2 ; 4,11-13).
+    ce sont des sacrifices non sanglants de produits de la terre. Chaque sacrifice non sanglant comportait des ajouts : de l'huile, que l'on versait sur l'offrande ou que l'on y mélangeait, ainsi que du sel et de l'encens. Seule une petite partie de ces offrandes était brûlée sur l'autel avec l'encens, comme azkarah, c'est-à-dire mémorial, parce qu'elle rappelait à celui qui offrait la bienveillance de Yahvé ; le reste revenait aux prêtres. Les offrandes de nourriture présentées par les prêtres étaient brûlées entièrement, en particulier l'offrande quotidienne (minhah) du grand prêtre. Ces sacrifices étaient offerts dans le parvis ou dans le lieu saint. À ce type de sacrifices appartenaient : l'offrande quotidienne d'encens, les pains de proposition, la libation de vin et les lumières du chandelier d'or. Parmi les sacrifices offerts dans le parvis, les plus importants étaient celui que le grand prêtre offrait chaque jour pour lui-même et pour tous les prêtres, et le sacrifice pour le péché des pauvres, qui n'avaient pas les moyens d'offrir un sacrifice sanglant (Lv 2 ; 4,11-13).
 
-Encens aromatique (hébr. "ketoreth" du verbe brûler (sacrifice ou encens)
-    s'unit souvent avec l'adjectif "aromatique" (hébr. "sam"). "Aaron y fera brûler du parfum odoriférant ; il en fera brûler chaque matin, lorsqu'il préparera les lampes. Il en fera brûler aussi entre les deux soirs, lorsqu'il arrangera les lampes. C'est ainsi que l'on brûlera à perpétuité du parfum devant l'Éternel parmi vos descendants. L'Éternel dit à Moïse : Prends des aromates, du stacté, de l'ongle odorant, du galbanum, et de l'encens pur, en parties égales. Tu feras avec cela un parfum composé selon l'art du parfumeur ; il sera salé, pur et saint. Tu le réduiras en poudre, et tu le mettras devant le témoignage, dans la tente d'assignation, où je me rencontrerai avec toi. Ce sera pour vous une chose très sainte. Vous ne ferez point pour vous de parfum semblable, dans les mêmes proportions ; vous le regarderez comme saint, et réservé pour l'Éternel. Quiconque en fera de semblable, pour le sentir, sera retranché de son peuple." (Ex 30,7-8.34-38)
+Encens aromatique (hébr. "ketoreth", du verbe brûler (un sacrifice ou de l'encens))
+    est souvent associé à l'adjectif "aromatique" (hébr. "sam"). "Quand, chaque matin, Aaron viendra entretenir les lampes, il y brûlera de l'encens aromatique. Et quand, au coucher du soleil, il viendra allumer les lampes, il y brûlera à nouveau de l'encens. De génération en génération, l'encens montera perpétuellement devant le Seigneur. (...) Le Seigneur dit à Moïse : « Procure-toi des aromates : storax, ambre, galbanum aromatique et encens pur, en parties égales. Tu en feras un encens parfumé qui soit salé, pur et saint. C'est une œuvre de parfumeur. Tu en réduiras une partie en poudre que tu mettras devant l'arche du Témoignage, dans la tente de la Rencontre ; là je te laisserai me rencontrer. Pour vous, ce sera chose très sainte. L'encens composé selon cette recette, vous ne l'utiliserez pas pour votre propre usage : il sera saint, réservé au Seigneur. Celui qui en fera une imitation pour jouir de son odeur sera retranché de sa parenté. »" (Ex 30,7-8.34-38)
 
-- Quel type de sacrifice as-tu décrit ?
+- Quel type de sacrifice est décrit sur ta fiche ?
 - En quoi consistait ce sacrifice ?
 - Pourquoi l'offrait-on ?
 
-Le concept de sacrifice pour Dieu a évolué dans le temps. Dieu nous parlait de plus en plus de sa signification. Nous apprenions en tant qu'humanité à offrir un "bon sacrifice". La Loi Mosaïque désignait avec précision une sorte de tarif dans l'offrande de sacrifices et ainsi par exemple :
+La notion de sacrifice offert à Dieu a évolué au fil du temps. Dieu nous en révélait de plus en plus le sens. L'humanité apprenait à offrir un "bon sacrifice". La Loi de Moïse fixait avec précision une sorte de barème des sacrifices, par exemple :
 
 +----------------------------+-----------------------------+
-| Pour péché                 | Il fallait offrir           |
+| Pour le péché              | Il fallait offrir           |
 +============================+=============================+
 | Prêtre                     | un taureau                  |
 +----------------------------+-----------------------------+
@@ -95,119 +95,119 @@ Le concept de sacrifice pour Dieu a évolué dans le temps. Dieu nous parlait de
 | très pauvre                | 1/10 d'épha de farine (4 l) |
 +----------------------------+-----------------------------+
 
-**Le sacrifice depuis "paiement à Dieu" ou "rémunération à Dieu" évolue progressivement vers le témoignage d'union avec lui**. Le Christ définit son désir de sacrifice : "Allez, et apprenez ce que signifie : Je prends plaisir à la miséricorde, et non aux sacrifices. Car je ne suis pas venu appeler des justes, mais des pécheurs" (Mt 9,13)
+**Le sacrifice, d'abord "paiement" ou "dédommagement" offert à Dieu, devient peu à peu un témoignage de communion avec lui**. Le Christ dit quel sacrifice il désire : "Allez apprendre ce que signifie : Je veux la miséricorde, non le sacrifice. En effet, je ne suis pas venu appeler des justes, mais des pécheurs" (Mt 9,13)
 
-Cette conversion de nous par Jésus, pour que nous regardions ce qui est vraiment essentiel, a lieu aussi au moment où Lui-même offre le sacrifice !
+Jésus nous convertit, pour que nous regardions ce qui est vraiment essentiel, même au moment où Lui-même offre le sacrifice !
 
 Comprendre le Christ
 ====================
 
 Lisons :
 
-    Il était suivi d'une grande multitude des gens du peuple, et de femmes qui se frappaient la poitrine et se lamentaient sur lui. Jésus se tourna vers elles, et dit : Filles de Jérusalem, ne pleurez pas sur moi ; mais pleurez sur vous-mêmes et sur vos enfants.
+    Le peuple, en grande foule, le suivait, ainsi que des femmes qui se frappaient la poitrine et se lamentaient sur Jésus. Il se retourna et leur dit : « Filles de Jérusalem, ne pleurez pas sur moi ! Pleurez plutôt sur vous-mêmes et sur vos enfants ! »
 
     -- Lc 23,27-28
 
-- De quoi témoigne le fait que de la "grande multitude du peuple" Jésus se soit adressé précisément aux femmes qui se lamentaient ?
+- Que signifie le fait que, dans cette "grande foule", Jésus se soit adressé précisément aux femmes qui se lamentaient ?
 - Comment ont pu se sentir les femmes après les paroles de Jésus ?
 
-Le Christ, en prêtant attention aux femmes qui se lamentent, montre que leur comportement l'a touché. En peu de mots, il leur transmet le message : "il ne s'agit pas de cela, vous n'avez pas compris". Nous pouvons imaginer leur surprise et leur désorientation ! Après tout, sûrement beaucoup d'entre elles le faisaient par sincère empathie. Cet événement décrit dans l'Évangile selon saint Luc est aussi pour nous un fort avertissement - on peut ne pas comprendre le message de Jésus même quand on est à côté de Lui aux heures de pointe de Sa vie. Nous devrions nous soucier de ne pas commettre une telle erreur dans notre vie.
+En prêtant attention aux femmes qui se lamentent, le Christ montre que leur comportement l'a touché. En peu de mots, il leur transmet le message : "il ne s'agit pas de cela, vous n'avez pas compris". Nous pouvons imaginer leur surprise et leur désorientation ! Beaucoup d'entre elles agissaient sans doute par compassion sincère. Cet événement décrit dans l'Évangile selon saint Luc est aussi pour nous une sérieuse mise en garde : on peut ne pas comprendre le message de Jésus, même en étant à ses côtés aux heures les plus décisives de Sa vie. Veillons à ne pas commettre une telle erreur dans notre vie.
 
-.. note:: Il existait l'institution des "pleureuses professionnelles". Il y a une chance que les femmes décrites dans l'Évangile soient précisément de telles personnes. Indépendamment de la motivation des femmes, le Christ continue de "guider" cette motivation vers une autre voie.
+.. note:: Il existait des "pleureuses professionnelles". Il est possible que les femmes décrites dans l'Évangile en aient fait partie. Quelle que soit leur motivation, le Christ la "réoriente" dans une autre direction.
 
 - Quelles "7 paroles" nous a-t-il dites de la Croix ?
 
-.. note:: Question introductive, mais aussi stimulante pour l'intellect. Mais ne faisons pas de cela un examen de collège. Si le groupe est distrait aidons-les (combien de fois nous est-il arrivé juste en sortant de l'église de ne pas nous rappeler de quoi parlait l'Évangile du jour)
+.. note:: Question d'introduction, mais qui fait aussi travailler la tête. N'en faisons pas pour autant un examen scolaire. Si le groupe a du mal, aidons-le (combien de fois nous est-il arrivé, à peine sortis de l'église, de ne plus nous rappeler de quoi parlait l'Évangile du jour)
 
-Nous nous sommes réunis ensemble en retraite pour réfléchir à ces paroles. Nous nous sommes agenouillés devant Jésus avec la pensée "Jésus, est-ce que je Te comprends bien ?" et l'espoir qu'il nous permette quelque découverte importante.
+Nous nous sommes réunis pour cette retraite afin de réfléchir à ces paroles. Nous nous sommes agenouillés devant Jésus en nous demandant : "Jésus, est-ce que je Te comprends bien ?", avec l'espoir que cela nous mène à une découverte importante.
 
-- Laquelle des 7 paroles m'est la plus proche ici et maintenant ? Laquelle a "exercé" sur moi la plus grande influence dans le passé ?
-- Où s'exprime le mieux mon espérance personnelle liée à la croix ? Qu'est-ce qui est pour moi le plus grand réconfort : "aujourd'hui tu seras au paradis" ? "voici ta mère ?" "entre tes mains, père" ?
-- Que changent les paroles de Jésus de la Croix dans ma foi ? Quelle perspective dessinent-elles ?
+- Laquelle des 7 paroles m'est la plus proche ici et maintenant ? Laquelle a le plus "marqué" ma vie par le passé ?
+- Où s'exprime le mieux mon espérance personnelle liée à la croix ? Qu'est-ce qui me fortifie le plus : "aujourd'hui, avec moi, tu seras dans le Paradis" ? "Voici ta mère" ? "Père, entre tes mains" ?
+- Que changent dans ma foi les paroles de Jésus sur la Croix ? Quelle perspective dessinent-elles ?
 
-Jésus veut que nous sachions aimer. Il veut nous attirer à l'amour, montrer qu'il est possible et que nous pouvons y avoir part. La leçon de la Croix est une leçon d'Amour. C'est comme si Jésus nous disait : "Il ne s'agit pas de ma souffrance, il s'agit de comment j'aime !". Le Christ met radicalement l'Amour au centre. Il montre que l'amour est la clé et le sens de la vie. L'amour dans lequel volontairement et de manière désintéressée nous nous donnons à l'autre personne.
+Jésus veut que nous sachions aimer. Il veut nous entraîner dans l'amour, nous montrer qu'il est possible et que nous pouvons y prendre part. La leçon de la Croix est une leçon d'Amour. C'est comme si Jésus nous disait : "Ce qui compte, ce n'est pas ma souffrance, c'est la manière dont j'aime !". Le Christ met radicalement l'Amour au centre. Il montre que l'amour est la clé et le sens de la vie. Un amour dans lequel nous nous donnons à l'autre librement et gratuitement.
 
-Cela sonne beau, mais cela ne peut pas être pour nous seulement de la théorie. Oui, c'est vrai que le Christ porte les brebis sur les épaules. Oui, c'est vrai que le Christ serre les enfants dans ses bras. Oui, c'est vrai que le Christ raconte des paraboles. Oui, c'est vrai que le Christ nous attire à lui quand il est suspendu à la Croix. Essayons de voir ce qui découle pour notre vie de l'enseignement du Christ transmis à ce moment.
+C'est beau, mais cela ne peut pas rester pour nous une simple théorie. Oui, c'est vrai que le Christ porte les brebis sur les épaules. Oui, c'est vrai que le Christ serre les enfants dans ses bras. Oui, c'est vrai que le Christ raconte des paraboles. Oui, c'est vrai que le Christ nous attire à lui quand il est suspendu à la Croix. Essayons de voir ce que l'enseignement que le Christ nous donne à ce moment-là signifie pour notre vie.
 
-- De quelle manière puis-je traduire les paroles :
+- Comment puis-je traduire les paroles :
 
-    #. "Père, pardonne-leur, car ils ne savent ce qu'ils font"
-    #. "Je te le dis en vérité, aujourd'hui tu seras avec moi dans le paradis"
-    #. "Femme, voilà ton fils ; voilà ta mère"
+    #. "Père, pardonne-leur : ils ne savent pas ce qu'ils font"
+    #. "Amen, je te le dis : aujourd'hui, avec moi, tu seras dans le Paradis"
+    #. "Femme, voici ton fils ; voici ta mère"
     #. "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?"
     #. "J'ai soif"
     #. "Tout est accompli"
-    #. "Père, je remets mon esprit entre tes mains"
+    #. "Père, entre tes mains je remets mon esprit"
 
-    au concret de la vie ici et maintenant dans ma vie ?
+    dans le concret de ma vie, ici et maintenant ?
 
-Jésus veut que notre relation avec lui soit pleine au sens où nous serons avec "chacun" des Jésus - faisant des miracles, enseignant sur la montagne, mangeant avec les Apôtres et allant au Golgotha. C'est le même Jésus. Nous les laïcs avons telle affliction que nous jurons amour "dans la santé et dans la maladie". Nous sentons que l'amour exige cela. Avons-nous la même chose envers Jésus ?
+Jésus veut que notre relation avec lui soit entière, c'est-à-dire que nous soyons avec "chacun" des visages de Jésus - celui qui fait des miracles, qui enseigne sur la montagne, qui mange avec les Apôtres et qui monte au Golgotha. C'est le même Jésus. Nous, les laïcs, avons cette particularité de promettre l'amour "dans la santé et dans la maladie". Nous sentons que l'amour l'exige. En est-il de même dans notre relation avec Jésus ?
 
 Histoire du Salut - trois perspectives
 ======================================
 
-Voir Jésus au maximum "de manière pleine" est le rêve de tout chrétien. Nous avons parlé d'essayer de voir pleinement Sa personne dans le contexte de ce qu'il disait et faisait. C'est une face de la médaille. La seconde est de voir pleinement ce qu'il a fait. Par la mort sur la Croix le Christ a uni beaucoup de signes et d'annonces.
+Voir Jésus le plus "pleinement" possible, c'est le rêve de tout chrétien. Nous avons parlé de la manière d'essayer de voir pleinement Sa personne à travers ce qu'il disait et faisait. C'est une face de la médaille. L'autre est de voir pleinement ce qu'il a accompli. Par sa mort sur la Croix, le Christ a réuni de nombreux signes et annonces.
 
 Lisons :
 
-    Ils partirent de la montagne de Hor par le chemin de la mer Rouge, pour contourner le pays d'Édom. Le peuple s'impatienta en route, et parla contre Dieu et contre Moïse : Pourquoi nous avez-vous fait monter hors d'Égypte, pour que nous mourions dans le désert ? car il n'y a point de pain, et il n'y a point d'eau, et notre âme est dégoûtée de cette misérable nourriture. Alors l'Éternel envoya contre le peuple des serpents brûlants ; ils mordirent le peuple, et il mourut beaucoup de gens en Israël. Le peuple vint à Moïse, et dit : Nous avons péché, car nous avons parlé contre l'Éternel et contre toi ; prie l'Éternel, afin qu'il éloigne de nous ces serpents. Moïse pria pour le peuple. L'Éternel dit à Moïse : Fais-toi un serpent brûlant, et place-le sur une perche ; quiconque aura été mordu, et le regardera, conservera la vie. Moïse fit un serpent d'airain, et le plaça sur une perche ; et quiconque avait été mordu par un serpent, et regardait le serpent d'airain, conservait la vie.
+    Ils quittèrent Hor-la-Montagne par la route de la mer des Roseaux en contournant le pays d'Édom. Mais en chemin, le peuple perdit courage. Il récrimina contre Dieu et contre Moïse : « Pourquoi nous avoir fait monter d'Égypte ? Était-ce pour nous faire mourir dans le désert, où il n'y a ni pain ni eau ? Nous sommes dégoûtés de cette nourriture misérable ! » Alors le Seigneur envoya contre le peuple des serpents à la morsure brûlante, et beaucoup en moururent dans le peuple d'Israël. Le peuple vint vers Moïse et dit : « Nous avons péché, en récriminant contre le Seigneur et contre toi. Intercède auprès du Seigneur pour qu'il éloigne de nous les serpents. » Moïse intercéda pour le peuple, et le Seigneur dit à Moïse : « Fais-toi un serpent brûlant, et dresse-le au sommet d'un mât : tous ceux qui auront été mordus, qu'ils le regardent, alors ils vivront ! » Moïse fit un serpent de bronze et le dressa au sommet du mât. Quand un homme était mordu par un serpent, et qu'il regardait vers le serpent de bronze, il restait en vie !
 
     -- Nb 21,4-9
 
-- De quelle manière ce fragment se rapporte-t-il à Jésus-Christ ? À la sainte messe ?
-- De quelle manière Dieu répond-il aux pleurs des Israélites ? Est-ce la réalisation de leur demande ?
+- En quoi ce passage se rapporte-t-il à Jésus-Christ ? À la Messe ?
+- Comment Dieu répond-il à la plainte des Israélites ? Est-ce bien ce qu'ils avaient demandé ?
 
-Le Christ a été élevé. Le Christ crucifié est le sauvetage pour les malades mortels à cause du péché qui est dans leur cœur. Tout comme le serpent d'airain exigeait la confiance et la foi des Israélites, ainsi nous voyons dans l'instrument du crime par la foi le symbole de la victoire.
+Le Christ a été élevé. Le Christ crucifié est le salut de ceux qui sont mortellement malades à cause du péché qui est dans leur cœur. De même que le serpent de bronze demandait la confiance et la foi des Israélites, de même c'est par la foi que nous voyons dans l'instrument du supplice le symbole de la victoire.
 
 Ces intuitions, l'Église primitive les comprenait déjà parfaitement. Lisons :
 
-    Et comme Moïse éleva le serpent dans le désert, il faut de même que le Fils de l'homme soit élevé, afin que quiconque croit en lui ait la vie éternelle. Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle. Dieu, en effet, n'a pas envoyé son Fils dans le monde pour qu'il juge le monde, mais pour que le monde soit sauvé par lui. Celui qui croit en lui n'est point jugé ; mais celui qui ne croit pas est déjà jugé, parce qu'il n'a pas cru au nom du Fils unique de Dieu. Et ce jugement c'est que, la lumière étant venue dans le monde, les hommes ont préféré les ténèbres à la lumière, parce que leurs œuvres étaient mauvaises. Car quiconque fait le mal hait la lumière, et ne vient point à la lumière, de peur que ses œuvres ne soient dévoilées ; mais celui qui agit selon la vérité vient à la lumière, afin que ses œuvres soient manifestées, parce qu'elles sont faites en Dieu.
+    De même que le serpent de bronze fut élevé par Moïse dans le désert, ainsi faut-il que le Fils de l'homme soit élevé, afin qu'en lui tout homme qui croit ait la vie éternelle. Car Dieu a tellement aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne se perde pas, mais obtienne la vie éternelle. Car Dieu a envoyé son Fils dans le monde, non pas pour juger le monde, mais pour que, par lui, le monde soit sauvé. Celui qui croit en lui échappe au Jugement ; celui qui ne croit pas est déjà jugé, du fait qu'il n'a pas cru au nom du Fils unique de Dieu. Et le Jugement, le voici : la lumière est venue dans le monde, et les hommes ont préféré les ténèbres à la lumière, parce que leurs œuvres étaient mauvaises. Celui qui fait le mal déteste la lumière : il ne vient pas à la lumière, de peur que ses œuvres ne soient dénoncées ; mais celui qui fait la vérité vient à la lumière, pour qu'il soit manifeste que ses œuvres ont été accomplies en union avec Dieu.
 
     -- Jn 3,14-21
 
-- À quel point la joie découlant de ce fragment est-elle proche de mon expérience de foi ?
-- Dans quelle mesure ces vérités fondamentales chrétiennes constituent-elles pour moi le quotidien de la relation avec le Christ ?
-- À quoi je prête attention le plus souvent ? À ce que le Christ est venu sauver le monde ou à ce que j'aimerais qu'il condamne ?
-- Que signifient pour moi les mots "s'approcher de la lumière" ?
+- La joie qui se dégage de ce passage est-elle proche de mon expérience de foi ?
+- Dans quelle mesure ces vérités fondamentales du christianisme font-elles partie de ma relation quotidienne avec le Christ ?
+- À quoi est-ce que je fais le plus souvent attention ? Au fait que le Christ est venu sauver le monde, ou au fait que j'aimerais qu'il le condamne ?
+- Que signifient pour moi les mots "venir à la lumière" ?
 
-Il y a au moins encore une perspective, que montre magnifiquement saint Jean Chrysostome :
+Il existe au moins une autre perspective, que saint Jean Chrysostome présente magnifiquement :
 
-    "Veux-tu connaître la puissance du sang du Christ ? Il faut remonter à son prototype et se rappeler son type décrit dans les pages de l'Ancien Testament. Moïse ordonne : 'Tuez un agneau et avec son sang aspergez le seuil et les montants de vos maisons'. Que dis-tu, Moïse ? Est-ce que le sang d'un animal irrationnel peut sauver l'homme, être rationnel ? Oui, il peut, mais pas parce que c'est du sang. Mais parce qu'il est image du Sang de l'Agneau de Dieu, du Messie, Jésus-Christ. L'ennemi, quand il verra non plus les montants aspergés de sang, qui n'était qu'image, mais illuminée par le sang de la vérité la bouche des fidèles - les montants du temple consacré au Christ, est vaincu. Veux-tu connaître encore une autre puissance de ce sang ? Regardons d'où il a commencé à couler - et de quelle source il a jailli. Il a coulé de la croix même et a pris son origine du côté du Sauveur"
+    "Veux-tu connaître la puissance du sang du Christ ? Il faut remonter à sa préfiguration et rappeler la figure qu'en décrivent les pages de l'Ancien Testament. Moïse ordonne : 'Immolez un agneau et, avec son sang, aspergez le seuil et les montants de la porte de vos maisons'. Que dis-tu, Moïse ? Le sang d'un animal sans raison peut-il sauver l'homme, un être doué de raison ? Oui, il le peut, non parce que c'est du sang, mais parce qu'il est l'image du Sang de l'Agneau de Dieu, le Messie, Jésus-Christ. L'ennemi, lorsqu'il voit non plus les montants de porte aspergés d'un sang qui n'était qu'une image, mais les lèvres des fidèles, ces montants de porte du temple consacré au Christ, illuminées par le sang de la vérité, est vaincu. Veux-tu connaître encore une autre puissance de ce sang ? Regardons d'où il a commencé à couler et de quelle source il a jailli. Il a coulé de la croix elle-même et a pris naissance dans le côté du Sauveur"
 
     -- Saint Jean Chrysostome :
 
-- Quelle puissance avait le sang de l'agneau tué rituellement ?
+- Quelle puissance avait le sang de l'agneau immolé rituellement ?
 - Pourquoi les sacrifices de l'AT étaient-ils des sacrifices imparfaits ?
 
-Jésus-Christ sur la Croix unit l'élévation avec le sacrifice expiatoire. De cette façon la victime, qui en elle-même ne constituait pas le centre du culte, devient ce qui est élevé et adoré. Jésus agit dans le rôle de prêtre (il offre lui-même le sacrifice) et de victime expiatoire. Ces connexions étaient très lisibles pour les juifs. Le sacrifice de Jésus devient le signe le plus fort possible de l'AT dans lequel se focalise toute la Tradition.
+Sur la Croix, Jésus-Christ unit l'élévation et le sacrifice expiatoire. Ainsi, la victime, qui en elle-même n'était pas le centre du culte, devient ce qui est élevé et adoré. Jésus est à la fois le prêtre (il offre lui-même le sacrifice) et la victime expiatoire. Ces liens étaient très clairs pour les Juifs. Le sacrifice de Jésus devient le signe le plus fort possible de l'AT, dans lequel converge toute la Tradition.
 
-.. centered:: Le Christ est la première personne qui est simultanément : Roi (élevé, règne par le service), Prophète (Explique l'écriture par sa personne) et Prêtre (offre le sacrifice sur l'autel).
+.. centered:: Le Christ est le premier à être à la fois : Roi (élevé, il règne par le service), Prophète (il explique l'Écriture par sa personne) et Prêtre (il offre le sacrifice sur l'autel).
 
 Ouverture à la grâce
 ====================
 
-La rencontre avec le Christ change la vie. Qu'est-ce qui change cependant ainsi dans la pratique ? L'Église, en parlant des fruits du Sacrifice du Christ, utilise l'expression "Grâce de la Croix". Ceux qui ont rencontré le Christ et ont cru en Lui vivent en grâce. Cela peut être un peu décevant à première vue. La grâce est quelque chose de difficile à saisir, mesurer. Le miracle est concret, on le voit, on peut le nommer et l'admirer.
+La rencontre avec le Christ change la vie. Mais qu'est-ce qui change concrètement ? Quand elle parle des fruits du Sacrifice du Christ, l'Église emploie l'expression "grâce de la Croix". Ceux qui ont rencontré le Christ et ont cru en Lui vivent dans la grâce. Au premier abord, cela peut sembler un peu décevant. La grâce est difficile à saisir, à mesurer. Un miracle, lui, est concret : on le voit, on peut le nommer et s'en émerveiller.
 
-- Qu'est-ce que pour Toi vivre dans la Grâce de Dieu ?
-- Comment se manifeste la Grâce de Dieu dans les sacrements ? Dans lequel la perçois-tu le plus fortement ?
-- La grâce est souvent comparée à vivre dans la lumière, pourquoi ?
+- Que signifie pour toi vivre dans la grâce de Dieu ?
+- Comment la grâce de Dieu se manifeste-t-elle dans les sacrements ? Dans lequel la perçois-tu le plus fortement ?
+- On compare souvent la vie dans la grâce à une vie dans la lumière : pourquoi ?
 
-.. note:: C'est un bon endroit animateur pour Ton témoignage sur le regard sur la vie dans la lumière de la grâce. Sur la force de cette lumière et la puissance.
+.. note:: Animateur, c'est le bon moment pour ton témoignage sur ta manière de voir la vie à la lumière de la grâce. Sur la force de cette lumière et sur sa puissance.
 
-Notre collaboration avec la grâce est une compétence qui se développe dans le temps. On ne peut pas connaître la Croix de manière "cruciale" (instantanée). C'est notre retour régulier à elle et le fait de regarder tant Elle que notre vie de Sa perspective qui portera du fruit. L'un des premiers fruits d'une telle ouverture est l'**attitude de gratitude**. En regardant combien j'ai été aimé par Jésus et combien il a fait pour moi, je cesse de me concentrer si fortement sur mes manques, et je perçois de plus en plus fortement comment je suis comblé. Cette expérience de chaque croyant individuel se traduit dans notre commune reddition de gloire à Dieu. Voyons les fragments suivants de prières et de chants :
+Coopérer avec la grâce est un savoir-faire qui se développe avec le temps. On ne peut pas connaître la Croix "d'un seul coup". C'est en revenant régulièrement à elle et en regardant à la fois la Croix et notre vie à partir d'Elle que nous porterons du fruit. L'un des premiers fruits d'une telle ouverture est l'**attitude de gratitude**. En voyant combien j'ai été aimé par Jésus et combien il a fait pour moi, je cesse de me concentrer autant sur ce qui me manque et je vois de plus en plus combien j'ai reçu. Cette expérience de chaque croyant se traduit dans la louange que nous rendons ensemble à Dieu. Voyons les extraits suivants de prières et de chants :
 
-Fragments de prières et de chants :
+Extraits de prières et de chants :
 
 #. Tu es béni, Seigneur, Dieu de l'univers, * nous avons reçu de ta bonté le vin, * fruit de la vigne et du travail des hommes /préparation des dons/
 #. Nourris par le Don sacré, nous te rendons grâce */prière après la communion/*
 #. Nous te rendons grâce pour ton Fils, Jésus-Christ */prière eucharistique/*
-#. Notre Pasteur est parti, lui qui a aimé le peuple, Ô Jésus, merci à Toi pour l'effort de Ta passion. */chant de passion/*
-#. Tu es béni, Seigneur Dieu, Toi qui nous donnes une demeure sur la terre, pour que nous puissions grandir dans l'amour mutuel et aspirer à la perfection dans l'Église domestique, qu'est la famille. Regarde avec amour cette demeure et accorde-lui la bénédiction. */bénédiction de la maison/*
+#. Notre Pasteur s'en est allé, lui qui a tant aimé son peuple, ô Jésus, merci pour les souffrances de Ta passion. */chant de la Passion/*
+#. Tu es béni, Seigneur Dieu, Toi qui nous donnes une demeure sur la terre, pour que nous puissions grandir dans l'amour mutuel et tendre à la perfection dans l'Église domestique qu'est la famille. Regarde avec amour cette demeure et bénis-la. */bénédiction de la maison/*
 
 - Quel texte de prière te parle le plus ? Pourquoi ?
-- Dans quelle mesure prêtes-tu attention à quand nous remercions ensemble, et quand nous demandons / demandons pardon ensemble ?
+- Es-tu attentif aux moments où nous rendons grâce ensemble, et à ceux où nous demandons / demandons pardon ensemble ?
 
-L'Église est une communauté de "gens reconnaissants". C'est un lieu d'apprentissage de l'attitude de gratitude. Cette attitude ne se ferme pas à l'intérieur des murs du temple, mais influe sur toute ma vie. Le fruit de la croissance dans la foi est la gratitude croissante - envers Dieu et les gens.
+L'Église est une communauté de "gens reconnaissants". C'est là que l'on apprend la gratitude. Cette attitude ne s'arrête pas aux murs de l'église, mais influence toute ma vie. Le fruit de la croissance dans la foi, c'est une gratitude qui grandit - envers Dieu et envers les autres.
 
 L'attitude de gratitude dans la foi est magnifiquement exprimée par le chant Dayenu (litt. cela aurait suffi) chanté par les Juifs pendant la Pâque :
 
@@ -255,44 +255,44 @@ L'attitude de gratitude dans la foi est magnifiquement exprimée par le chant Da
     | S'il nous avait introduits dans la terre d'Israël, et ne nous avait pas construit le Temple,
     | cela aurait suffi.
     |
-    | Quelle gratitude devons-nous donc à Dieu pour de si multiples bienfaits multipliés ! Car il nous a fait sortir d'Égypte, a jugé les Égyptiens, a jugé leurs dieux, a tué leurs premiers-nés, nous a donné les richesses des Égyptiens, a divisé pour nous la mer, nous a fait passer sur son fond sec, a précipité nos persécuteurs dans ses abîmes, a satisfait nos besoins dans le désert pendant 40 ans, nous a nourris avec la manne, nous a gratifiés du Shabbat, nous a amenés au mont Sinaï, nous a donné la Torah, nous a introduits dans la terre d'Israël, nous a construit le Temple, pour nous pardonner tous nos péchés.
+    | Quelle gratitude devons-nous donc à Dieu pour tant de bienfaits sans cesse multipliés ! Car il nous a fait sortir d'Égypte, a jugé les Égyptiens, a jugé leurs dieux, a tué leurs premiers-nés, nous a donné les richesses des Égyptiens, a divisé pour nous la mer, nous a fait passer sur son fond sec, a précipité nos persécuteurs dans ses abîmes, a satisfait nos besoins dans le désert pendant 40 ans, nous a nourris avec la manne, nous a gratifiés du Shabbat, nous a amenés au mont Sinaï, nous a donné la Torah, nous a introduits dans la terre d'Israël, nous a construit le Temple, pour nous pardonner tous nos péchés.
 
-    -- chant Dayenu, fragment
+    -- chant Dayenu, extrait
 
-- Qu'est-ce qui te captive dans ce chant ?
-- À quelle fréquence Dieu te surprend-il et donne-t-il plus que ce que tu attendais ?
+- Qu'est-ce qui te touche dans ce chant ?
+- Combien de fois Dieu t'a-t-il surpris en te donnant plus que ce que tu attendais ?
 
-Ce chant a plus de mille ans. Il a été composé après la destruction du Temple et dans l'expérience du destin errant des Juifs parmi les nations du monde. Les Juifs même dans une telle expérience sont avant tout reconnaissants à Dieu !
+Ce chant a plus de mille ans. Il a été composé après la destruction du Temple, alors que les Juifs vivaient l'errance parmi les nations du monde. Même dans une telle épreuve, les Juifs sont avant tout reconnaissants envers Dieu !
 
 Lisons :
 
-    Car nous ne pouvons pas ne pas parler de ce que nous avons vu et entendu.
+    Quant à nous, il nous est impossible de nous taire sur ce que nous avons vu et entendu.
 
     -- Ac 4,20
 
-Nous avons commencé la rencontre d'aujourd'hui en partageant l'expérience de recevoir la Croix en bois. Cette Croix, nous l'avons "faite nôtre". Aujourd'hui nous recevrons une deuxième croix - la même qu'hier. Nous voulons vous demander de l'emporter avec vous dans vos maisons. Avant que vous ne le fassiez, à l'Eucharistie d'aujourd'hui l'Évêque vous bénira dans cette tâche. Nous serons envoyés pour porter à quelqu'un la Croix du Christ et raconter notre gratitude face à ce qu'il a fait pour nous. Nous pouvons leur montrer nos Croix avec les découvertes écrites, nous leur demanderons d'écrire eux-mêmes la leur en entreprenant la réflexion sur la signification de la Croix dans leur vie. Ne gardez pas ce que vous avez reçu pour vous. Racontez à quelqu'un les 7 paroles de Jésus de la Croix, ce que Dieu vous a dit.
+Nous avons commencé la rencontre d'aujourd'hui en partageant ce que nous avons vécu en recevant la croix en bois. Cette Croix, nous l'avons "faite nôtre". Aujourd'hui, nous recevrons une deuxième croix - identique à celle d'hier. Nous voulons vous demander de l'emporter chez vous. Auparavant, lors de l'Eucharistie d'aujourd'hui, l'évêque vous bénira pour cette mission. Nous serons envoyés porter à quelqu'un la Croix du Christ et lui dire notre gratitude pour ce qu'il a fait pour nous. Nous pourrons montrer aux autres nos croix avec les découvertes que nous y avons écrites, et leur demander d'écrire eux-mêmes les leurs, en réfléchissant à la place de la Croix dans leur vie. Ne gardez pas pour vous ce que vous avez reçu. Racontez à quelqu'un les 7 paroles de Jésus sur la Croix, ce que Dieu vous a dit.
 
-**Dans l'Église nous sommes envoyés** - le soldat est le plus en sécurité dans la caserne, mais on ne devient pas soldat pour y rester. C'est une tâche et une mission. Dieu bénit les envoyés, il ne les laisse pas seuls. Nous sommes convaincus que ce sera une merveilleuse coopération avec la Grâce du Christ.
+**Dans l'Église nous sommes envoyés** - le soldat est le plus en sécurité dans la caserne, mais on ne devient pas soldat pour y rester. C'est une tâche et une mission. Dieu bénit ceux qu'il envoie, il ne les laisse pas seuls. Nous sommes convaincus que ce sera une magnifique coopération avec la grâce du Christ.
 
-- À qui aimerais-tu apporter la Croix le plus ?
+- À qui aimerais-tu le plus apporter la Croix ?
 - Qu'est-ce qui sera difficile là-dedans, et qu'est-ce qui sera facile ?
 
 Résumé - Liberté
 ================
 
-.. note:: Cette partie est le résumé de l'animateur.
+.. note:: Cette partie est une synthèse faite par l'animateur.
 
-Il y a beaucoup d'attentes autour de nous. Nous attendons un meilleur travail, une meilleure note, un meilleur internet. Nous attendons que toujours tout le monde ait pour nous assez de temps. Beaucoup de ces attentes sont très bonnes. Pire si nous avons tant d'attentes que nous cessons de nous rappeler combien nous avons. Ce qu'apporte le Christ, c'est la libération de l'attente incessante de quelque chose de "mieux". Le Christ nous apporte la liberté. Il nous libère non seulement des péchés, mais aussi du Vieil Homme qui est en nous.
+Nous vivons entourés d'attentes. Nous attendons un meilleur travail, une meilleure note, un meilleur internet. Nous attendons que chacun ait toujours beaucoup de temps pour nous. Beaucoup de ces attentes sont très bonnes. Le problème commence quand nous avons tant d'attentes que nous oublions tout ce que nous avons déjà. Ce que le Christ apporte, c'est la libération de cette attente incessante de quelque chose de "mieux". Le Christ nous apporte la liberté. Il nous libère non seulement de nos péchés, mais aussi du vieil homme qui est en nous.
 
 Lisons :
 
-    Soyez toujours joyeux. Priez sans cesse. Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ. N'éteignez pas l'Esprit. Ne méprisez pas les prophéties. Mais examinez toutes choses ; retenez ce qui est bon.
+    Soyez toujours dans la joie, priez sans relâche, rendez grâce en toute circonstance : c'est la volonté de Dieu à votre égard dans le Christ Jésus. N'éteignez pas l'Esprit, ne méprisez pas les prophéties, mais discernez la valeur de toute chose : ce qui est bien, gardez-le.
 
     -- 1 Th 5,16-21
 
-- Comment comprends-tu que dans toute situation nous devons rendre grâce ?
-- Comment comprends-tu que dans toute situation nous devons nous réjouir ?
+- Comment comprends-tu que nous devions rendre grâce en toute circonstance ?
+- Comment comprends-tu que nous devions nous réjouir en toute circonstance ?
 
-Saint Paul écrit ces mots en sachant que les chrétiens subissent la tribulation et sont tués. La joie pour laquelle lutte pour nous Jésus n'est pas causée par une Idylle qui commencerait à nous entourer magiquement. Sa source est dans les cœurs, qui ont réévalué ce qui est important et savent remercier bien plus que demander.
+Saint Paul écrit ces mots en sachant que les chrétiens sont persécutés et mis à mort. La joie que Jésus veut conquérir pour nous ne vient pas d'une vie idyllique qui se mettrait comme par magie à nous entourer. Sa source est dans les cœurs qui ont revu l'ordre de ce qui est important et qui savent remercier bien plus que demander.
 
-L'application de la rencontre sera de remercier quelqu'un. Pour ce qu'il est, pour ce qu'il a fait, pour ce qu'il a dit. Adressons-nous à une personne dans notre vie et disons "merci". C'est un bon premier pas pour montrer à Jésus que nous avons compris ce qu'il veut nous dire.
+L'application de cette rencontre sera de remercier quelqu'un. Pour ce qu'il est, pour ce qu'il a fait, pour ce qu'il a dit. Allons trouver une personne de notre entourage et disons-lui "merci". C'est un bon premier pas pour montrer à Jésus que nous avons compris ce qu'il veut nous dire.
