@@ -73,7 +73,7 @@ Con esta disposición entremos en el siguiente punto de nuestro encuentro.
 .. note:: Recibirás las versiones impresas de las oraciones de la diaconía de impresión antes del encuentro. Puede ocurrir que alguien, por diversos motivos, no haya entregado su oración (por ejemplo: no quiso hacerlo porque el niño lloraba, se sentía incómodo, etc.). No pasa nada. Intenta animar a esa persona a compartir al menos sus reflexiones.
 
 - ¿Cómo me sentí mientras escribía esta oración?
-- ¿Por qué está escrita así? ¿Qué fue difícil? ¿Era ese el plan desde el principio?
+- ¿Por qué la escribiste precisamente así? ¿Qué fue difícil? ¿Era ese el plan desde el principio?
 - Si hubieras tenido 2 horas más, ¿qué habrías hecho de otro modo?
 
 La fe necesita reavivar aquello que "ya conocemos bien". Doblad la hoja con vuestra oración y guardadla en el cuaderno.
@@ -139,7 +139,7 @@ Hemos compartido nuestra lectura de "Awinu" -- Padre mío, que eres nuestro. Com
 
 **Este es un momento muy sencillo, pero importante**: ya no se trata tanto de "llevar un encuentro" como de empezar a cocrear un lugar en el que otros puedan sentirse seguros, libres y verdaderos. El espacio no nace de un plan terminado, sino de nuestra presencia, de nuestra atención y de nuestra benevolencia mutua.
 
-Lleva este encuentro contigo a tu casa, a tus ambientes, a tus conocidos, a tus amigos. Hablad con ellos de "Padre mío, que eres nuestro", de lo que aquí habéis vivido y de lo que ellos viven en la fe.
+Llevad este encuentro con vosotros a vuestras casas, a vuestros ambientes, a vuestros conocidos y amigos. Hablad con ellos de "Padre mío, que eres nuestro", de lo que aquí habéis vivido y de lo que ellos viven en la fe.
 
 No es una tarea para los "elegidos". Cada uno de nosotros puede crear este espacio: con su actitud, con su paciencia, con el hecho de no juzgar, no corregir y no acelerar. De este modo empezamos a experimentar que **ser animador no es un papel, sino una forma de estar junto a otra persona**.
 

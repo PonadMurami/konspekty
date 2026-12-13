@@ -22,9 +22,9 @@ Alef
 Los retiros tienen sus puntos culminantes. En nuestros retiros el primero ya ha quedado atrás: la adoración de la noche.
 
 - ¿Qué te llevas personalmente de esa experiencia?
-- ¿Cómo te encontraste en una "etapización" tan explícita de la vigilia, en la que tú mismo decidías avanzar? (Alef)
+- ¿Cómo te encontraste en una vigilia dividida tan claramente en "etapas", en la que tú mismo decidías avanzar? (Alef)
 
-¿No debería un momento culminante estar "construido", "preparado" y acompañado durante muchas horas? No necesariamente. No necesitábamos una larga preparación. A veces incluso es más fácil entrar en profundidad "ad hoc" que construyendo expectativas.
+¿No debería un momento culminante estar "construido", "preparado" y "precedido" de muchas horas de introducción al tema? No necesariamente. No necesitábamos una larga preparación. A veces incluso es más fácil entrar en profundidad "ad hoc" que construyendo expectativas.
 
 *El animador abre la "caja 1" y saca un juego de tazas y té. Sobre ellos hay un rótulo cubierto: "Encuentro Alef".*
 
@@ -176,14 +176,14 @@ Cada uno de nosotros ha dibujado el camino de ampliación de la comprensión de 
 
 - ¿Qué sacas para ti mismo de lo que ves delante de ti al mirar el eje?
 - ¿Cómo reaccionabas en el pasado a los cambios en la imagen de Dios?
-- ¿Qué podemos hacer para no hormigonar nuestra espiritualidad, considerándola "terminada"?
+- ¿Qué podemos hacer para que nuestra espiritualidad no se fosilice, considerándola "terminada"?
 
 Cuidado del espacio
 ===================
 
 *El animador arranca de los objetos que están sobre la mesa las pequeñas notas, todas salvo tres. Deja algo de tiempo para que el grupo reaccione espontáneamente. Si alguien despega por sí mismo las tres notas que faltan, que así sea.*
 
-No renunciemos a preocuparnos por el espacio que nos rodea, tanto por el que ya se nos ha confiado como por el que todavía se nos confiará. No nos quedemos sentados en nuestro Ur de los caldeos. Dejémonos conducir hacia nuevos ámbitos que nos están esperando. El espacio no son solo metros cuadrados. Son relaciones. Es una manera de pensar. Son los límites que nosotros mismos nos hemos puesto. Son nuestras convicciones sobre quién está "dentro" y quién está "fuera".
+No abdiquemos de la responsabilidad por el espacio que nos rodea, tanto por el que ya se nos ha confiado como por el que todavía se nos confiará. No nos quedemos sentados en nuestro Ur de los caldeos. Dejémonos conducir hacia nuevos ámbitos que nos están esperando. El espacio no son solo metros cuadrados. Son relaciones. Es una manera de pensar. Son los límites que nosotros mismos nos hemos puesto. Son nuestras convicciones sobre quién está "dentro" y quién está "fuera".
 
 Toda oración que invoca al Espíritu Santo lleva consigo un cierto "riesgo": el riesgo de que el Espíritu venga y empiece a ensanchar nuestro corazón más allá de lo que habíamos planeado. Que empiece a cuestionar nuestras fronteras. Que nos muestre personas a las que hasta ahora evitábamos. Que sacuda lo que hemos construido durante años.
 
@@ -211,6 +211,6 @@ Pedro llega con dudas, empieza una larga explicación, se prepara a sí mismo y 
 Aplicación
 ==========
 
-Busca a alguien con quien darse la mano y dar juntos un paso hacia adelante.
+Busca a alguien con quien darte la mano y dar juntos un paso adelante.
 
 No es una broma. ¡Hacia el horizonte!

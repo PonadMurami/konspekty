@@ -1,7 +1,7 @@
 En medio
 ########
 
-Fecha de creación de los esquemas:
+Tiempo de creación de los esquemas:
     Primavera de 2026
 Lugar del primer retiro:
     Brenna, archidiócesis de Katowice
