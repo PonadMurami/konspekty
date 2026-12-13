@@ -22,11 +22,11 @@ Alef
 Os retiros têm os seus momentos culminantes. No nosso retiro já passámos pelo primeiro deles -- a~adoração da noite.
 
 - O~que levas desta experiência para ti?
-- Como te encontraste numa "etapização" tão clara da vigília, em que, no entanto, foste tu mesmo/a quem decidiu avançar? (Alef)
+- Como te sentiste numa divisão tão clara da vigília em etapas, em que foste tu mesmo/a a decidir quando avançar? (Alef)
 
 Não deveria um ponto culminante ser "construído", "preparado" e~"conduzido" por uma entrada progressiva no tema ao longo de várias horas? Não necessariamente. Não precisámos de uma longa preparação. Às vezes é até mais fácil entrar em profundidade *ad hoc* do que construir expectativas.
 
-*O animador abre a~"caixa 1" e~tira de dentro um conjunto de xícaras e~chá. Nelas há uma inscrição tapada: "Encontro Alef".*
+*O animador abre a~"caixa 1" e~tira de dentro um conjunto de chávenas e~chá. Nelas há uma inscrição tapada: "Encontro Alef".*
 
 - Como preferes viver as "coisas importantes" -- com preparação ou "simplesmente"?
 
@@ -47,7 +47,7 @@ Leiamos:
 
     -- Is 54,1-3
 
-*O animador abre a~"caixa 2" e~tira de dentro um conjunto para montar uma tenda. Neles há uma inscrição tapada: "Viajar".*
+*O animador abre a~"caixa 2" e~tira de dentro um conjunto para montar uma tenda. Nele há uma inscrição tapada: "Viajar".*
 
 - O~que é o teu espaço?
 - Que alargamento do teu espaço aconteceu recentemente?
@@ -183,7 +183,7 @@ Cuidado com o espaço
 
 *O animador arranca os papéis dos objetos que estão sobre a~mesa. Todos, menos três. Deixa um pouco de tempo para que o grupo reaja espontaneamente. Se alguém arrancar por si mesmo os três papéis que faltam, assim seja.*
 
-Não abdiquemos de nos preocupar com o espaço à nossa volta -- tanto com aquele que já nos foi confiado como com aquele que ainda nos será confiado. Não fiquemos sentados no nosso Ur dos caldeus. Deixemo-nos conduzir a~novas áreas que estão à nossa espera. O~espaço não são apenas metros quadrados. São relações. É a~forma de pensar. São os limites que nós mesmos estabelecemos. São as nossas convicções sobre quem está "dentro" e~quem está "fora".
+Não abdiquemos da responsabilidade pelo espaço à nossa volta -- tanto com aquele que já nos foi confiado como com aquele que ainda nos será confiado. Não fiquemos sentados no nosso Ur dos caldeus. Deixemo-nos conduzir a~novas áreas que estão à nossa espera. O~espaço não são apenas metros quadrados. São relações. É a~forma de pensar. São os limites que nós mesmos estabelecemos. São as nossas convicções sobre quem está "dentro" e~quem está "fora".
 
 Cada oração que invoca o Espírito Santo traz em si um certo "risco". O~risco de que o Espírito venha -- e~comece a~alargar o nosso coração para além do que tínhamos planeado. Que comece a~questionar as nossas fronteiras. Que nos mostre pessoas que até agora evitávamos. Que ponha em causa aquilo que construímos durante anos.
 

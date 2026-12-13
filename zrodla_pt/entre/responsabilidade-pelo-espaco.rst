@@ -6,7 +6,7 @@ Encontro 3. - Responsabilidade pelo Espaço
 Introdução para o animador e objetivos
 ======================================
 
-Este encontro acontece depois da conferência e~da oficina na qual tivemos a~oportunidade de experimentar com as próprias mãos a~escrita das letras hebraicas. Estes acontecimentos são os nossos pontos de referência mais próximos. Durante o encontro continuaremos a~experiência da escrita -- uniremos as letras alef e~bet e, em seguida, conversaremos sobre o significado da palavra que surge: "pai". Ela será o ponto de partida para refletir sobre o fato de que em cada um de nós existe uma vocação para ser pai ou mãe, entendidos como pessoas que estimulam o crescimento. A~nossa tarefa é continuar a~criar o espaço que nos foi confiado, para que as pessoas com quem nos encontramos possam crescer. Queremos também conduzir à ideia de que a~interpretação pessoal dos conteúdos espirituais pode ser vivificante e~inspiradora para os outros -- isso faz-nos crescer realmente na Igreja. Com este pensamento enviamos os participantes para a~oração seguinte, durante a~qual escreverão, com as suas próprias palavras, a~oração do "Pai nosso".
+Este encontro acontece depois da conferência e~da oficina na qual tivemos a~oportunidade de experimentar com as próprias mãos a~escrita das letras hebraicas. Estes acontecimentos são os nossos pontos de referência mais próximos. Durante o encontro continuaremos a~experiência da escrita -- uniremos as letras alef e~bet e, em seguida, conversaremos sobre o significado da palavra que surge: "pai". Ela será o ponto de partida para refletir sobre o facto de que em cada um de nós existe uma vocação para ser pai ou mãe, entendidos como pessoas que estimulam o crescimento. A~nossa tarefa é continuar a~criar o espaço que nos foi confiado, para que as pessoas com quem nos encontramos possam crescer. Queremos também conduzir à ideia de que a~interpretação pessoal dos conteúdos espirituais pode ser vivificante e~inspiradora para os outros -- isso faz-nos crescer realmente na Igreja. Com este pensamento enviamos os participantes para a~oração seguinte, durante a~qual escreverão, com as suas próprias palavras, a~oração do "Pai nosso".
 
 No encontro serão necessários:
 
@@ -32,7 +32,7 @@ Recordemos o significado e~a~simbologia das letras e~das palavras que já conhec
 
 Casa e~infinito formam juntas a~palavra "AW" -- **Pai.** Não nos fechemos, porém, apenas no significado literal desta palavra; olhemos um pouco mais além. Aqui ajudam-nos palavras como "progenitor", mas também "mestre" ou "amigo". Cada um de nós traz em si a~identidade de pai ou mãe, cuja tarefa é tornar próximo e~acessível aquilo que é abstrato, infinito e~transcendente.
 
-- Podemos entender a~parentalidade mais amplamente do que o simples fato de ser mãe ou pai; com que a~associo?
+- Podemos entender a~parentalidade mais amplamente do que o simples facto de ser mãe ou pai; com que a~associo?
 - Para quem sou eu pai/mãe nesse sentido?
 - Que espaços me é mais fácil tornar próximos para os outros?
 
@@ -45,7 +45,7 @@ Assumir responsabilidade pelo espaço
 
 Criar um espaço de desenvolvimento, que permita crescimento e~experiências profundas, é uma tarefa que exige acolher o espaço dado por Deus e~assumir por ele uma responsabilidade ativa. A~aprendizagem é um processo que cada pessoa precisa de atravessar muitas vezes como experiência própria. Não aprendemos a~andar de bicicleta ouvindo uma explicação de como se faz. O~pai/mãe ou o professor dá espaço para o crescimento, mas organiza apenas o necessário, deixando campo para a~experiência pessoal.
 
-Reparemos que Deus convida Adão a~co-criar o mundo através do ato de dar nome aos animais. Leiamos este trecho do Livro do Génesis:
+Reparemos que Deus convida Adão a~cocriar o mundo através do ato de dar nome aos animais. Leiamos este trecho do Livro do Génesis:
 
     Então o Senhor Deus formou do solo todos os animais selvagens e~todas as aves do céu. Depois conduziu-os ao ser humano, para ver como ele os chamaria; e~cada ser vivo devia receber o nome que o ser humano lhe desse. O~ser humano deu nome a~todo o gado, às aves do céu e~a~todos os animais selvagens.
 
@@ -63,7 +63,7 @@ Levando o nosso olhar individual, a~nossa interpretação e~a~nossa sensibilidad
 Reinterpretar como caminho de crescimento comum
 ===============================================
 
-Pensemos de que outra forma podemos co-criar o mundo que nos foi confiado -- sobretudo o mundo espiritual. Para encontrar novidade e~frescura, nem sempre precisamos de construir tudo do zero ou virar de cabeça para baixo tudo aquilo que já conhecemos. A~forma mais quotidiana de interagir com o espaço e~introduzir uma nova qualidade é filtrar as coisas pela nossa sensibilidade, pelo nosso modo de olhar o mundo e~pelas nossas experiências. Reparemos que isso acontece muitas vezes na arte, especialmente na música. Muitos artistas tocam *covers* ou rearranjam os chamados standards de jazz/rock. Escutemos um exemplo:
+Pensemos de que outra forma podemos cocriar o mundo que nos foi confiado -- sobretudo o mundo espiritual. Para encontrar novidade e~frescura, nem sempre precisamos de construir tudo do zero ou virar de cabeça para baixo tudo aquilo que já conhecemos. A~forma mais quotidiana de interagir com o espaço e~introduzir uma nova qualidade é filtrar as coisas pela nossa sensibilidade, pelo nosso modo de olhar o mundo e~pelas nossas experiências. Reparemos que isso acontece muitas vezes na arte, especialmente na música. Muitos artistas tocam *covers* ou rearranjam os chamados standards de jazz/rock. Escutemos um exemplo:
 
 *O animador põe a~tocar um exemplo, escolhido por si, de releitura musical / teatral de uma obra conhecida.*
 
