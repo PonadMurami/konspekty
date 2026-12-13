@@ -99,7 +99,7 @@ Kpł 19,10
     Nie będziesz ogołacał winnicy i~nie będziesz zbierał tego, co spadło na ziemię w~winnicy. Zostawisz to dla ubogiego i~dla przybysza. Ja jestem Pan, Bóg wasz!
 
 Łk 10,41-42
-    A~Pan jej odpowiedział: «Marto, Marto, troszczysz się i~niepokoisz o~wiele, a~potrzeba mało albo tylko jednego. Maria obrała najlepszą cząstkę, której nie będzie pozbawiona».
+    A~Pan jej odpowiedział: «Marto, Marto, troszczysz się i~niepokoisz o~wiele, a~potrzeba <mało albo> tylko jednego. Maria obrała najlepszą cząstkę, której nie będzie pozbawiona».
 
 Pytania pomocnicze:
 

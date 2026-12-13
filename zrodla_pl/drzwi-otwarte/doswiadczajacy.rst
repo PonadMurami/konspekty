@@ -230,8 +230,8 @@ Zacznijmy modlitwę od:
     | gdy bracia mieszkają razem;
     | jest to jak wyborny olejek na głowie,
     | który spływa na brodę,
-    | brodę Aarona, który spływa
-    | na brzeg jego szaty
+    | <brodę Aarona, który spływa
+    | na brzeg jego szaty>
     | jak rosa Hermonu, która spada
     | na górę Syjon:
     | bo tam udziela

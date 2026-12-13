@@ -95,7 +95,7 @@ Wiara uwalniająca
 
 Szczególnym momentem podczas obchodów Sukkot był dzień siódmy - wielkie uwielbienie - Hosanna Raba, przeżywana w~dużej ekscytacji, będąca jednocześnie modlitwą o~zbawienie od grzechów i~przebaczenie. W~Ewangelii Jana mamy opisane wydarzenie, które odbywało się właśnie wtedy:
 
-    W~ostatnim zaś, najbardziej uroczystym dniu święta, Jezus stojąc zawołał donośnym głosem: «Jeśli ktoś jest spragniony, a~wierzy we Mnie - niech przyjdzie do Mnie i~pije! Jak rzekło Pismo: Strumienie wody żywej popłyną z~jego wnętrza». A~powiedział to o~Duchu, którego mieli otrzymać wierzący w~Niego; Duch bowiem jeszcze nie był dany, ponieważ Jezus nie został jeszcze uwielbiony.
+    W~ostatnim zaś, najbardziej uroczystym dniu święta, Jezus stojąc zawołał donośnym głosem: «Jeśli ktoś jest spragniony, a~wierzy we Mnie - niech przyjdzie do Mnie i~pije! Jak rzekło Pismo: Strumienie wody żywej popłyną z~jego wnętrza». A~powiedział to o~Duchu, którego mieli otrzymać wierzący w~Niego; Duch bowiem jeszcze nie był <dany>, ponieważ Jezus nie został jeszcze uwielbiony.
 
     -- J 7,37-39
 
