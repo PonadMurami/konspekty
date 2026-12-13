@@ -13,7 +13,7 @@ Zawiązanie wspólnoty
 
 Przed chwilą w~konferencji usłyszeliśmy o~tym, że zostaliśmy stworzeni, by opowiadać. Każda opowieść zaczyna się od wprowadzenia bohatera, przedstawienia jego cech oraz elementów wyróżniających, począwszy od imienia.
 
-Warto wspomnieć, że w~kulturze żydowskiej imię jest nie tylko elementem, które nadaje się przy urodzeniu, lecz często miało charakter profetyczny, lub duchowy, ponieważ bardzo często odnosiło się do różnych błogosławieństw od Boga. Ponadto używanie swojego imienia podkreślało, że jego nosiciel jest człowiekiem wolnym.
+Warto wspomnieć, że w~kulturze żydowskiej imię jest nie tylko elementem, który nadaje się przy urodzeniu, lecz często miało charakter profetyczny lub duchowy, ponieważ bardzo często odnosiło się do różnych błogosławieństw od Boga. Ponadto używanie swojego imienia podkreślało, że jego nosiciel jest człowiekiem wolnym.
 
 Zacznijmy zawiązywanie małej grupy od rozmowy na temat naszych imion.
 
@@ -26,7 +26,7 @@ Zacznijmy zawiązywanie małej grupy od rozmowy na temat naszych imion.
 Wielowymiarowość opowieści (warsztat)
 =====================================
 
-Jeżeli mamy możliwość zobaczenia więcej niż jednej perspektywy jakiejś opowieści, opowieść staje się nam nie tylko bliższa, ale o~wiele łatwiej jest nam się z~nią utożsamić, ponieważ nie boimy się tego, co znamy bardzo dobrze. Przy tym elemencie chcemy wziąć na warsztat biblijne opisy ustanowienia Eucharystii, które były pisane nie tylko przez naocznym świadków (Mateusz) lecz także osoby, które bezpośrednio nie brały udziału wydarzeń w~wieczerniku (Marek, Łukasz i~Paweł).
+Jeżeli mamy możliwość zobaczenia więcej niż jednej perspektywy jakiejś opowieści, opowieść staje się nam nie tylko bliższa, ale o~wiele łatwiej jest nam się z~nią utożsamić, ponieważ nie boimy się tego, co znamy bardzo dobrze. Przy tym elemencie chcemy wziąć na warsztat biblijne opisy ustanowienia Eucharystii, które były pisane nie tylko przez naocznych świadków (Mateusz) lecz także osoby, które bezpośrednio nie brały udziału w~wydarzeniach w~wieczerniku (Marek, Łukasz i~Paweł).
 
 Przeczytajmy:
 
@@ -38,7 +38,7 @@ Przeczytajmy:
 
     -- Mk 14,22-25
 
-    A~gdy nadeszła pora, zajął miejsce u~stołu i~Apostołowie z~Nim. Wtedy rzekł do nich: «Gorąco pragnąłem spożyć Paschę z~wami, zanim będę cierpiał. Albowiem powiadam wam: Już jej spożywać nie będę, aż się spełni w~królestwie Bożym».Potem wziął kielich i~odmówiwszy dziękczynienie rzekł: «Weźcie go i~podzielcie między siebie; albowiem powiadam wam: odtąd nie będę już pił z~owocu winnego krzewu, aż przyjdzie królestwo Boże». Następnie wziął chleb, odmówiwszy dziękczynienie połamał go i~podał mówiąc: «To jest Ciało moje, które za was będzie wydane: to czyńcie na moją pamiątkę!» Tak samo i~kielich po wieczerzy, mówiąc: «Ten kielich to Nowe Przymierze we Krwi mojej, która za was będzie wylana.
+    A~gdy nadeszła pora, zajął miejsce u~stołu i~Apostołowie z~Nim. Wtedy rzekł do nich: «Gorąco pragnąłem spożyć Paschę z~wami, zanim będę cierpiał. Albowiem powiadam wam: Już jej spożywać nie będę, aż się spełni w~królestwie Bożym». Potem wziął kielich i~odmówiwszy dziękczynienie rzekł: «Weźcie go i~podzielcie między siebie; albowiem powiadam wam: odtąd nie będę już pił z~owocu winnego krzewu, aż przyjdzie królestwo Boże». Następnie wziął chleb, odmówiwszy dziękczynienie połamał go i~podał mówiąc: «To jest Ciało moje, które za was będzie wydane: to czyńcie na moją pamiątkę!» Tak samo i~kielich po wieczerzy, mówiąc: «Ten kielich to Nowe Przymierze we Krwi mojej, która za was będzie wylana».
 
     -- Łk 22,14-20
 
@@ -49,11 +49,11 @@ Przeczytajmy:
 Bezpośrednio po odczytaniu wszystkich fragmentów możemy zapytać uczestników o~“wrażenia na gorąco”. Poniżej przykładowe pytania pomocnicze:
 
 - Czy po zwykłym odczytaniu opisów mamy wrażenie, że mamy do czynienia z~czterema różnymi opisami? Czy może brzmi to wszystko tak samo?
-- Pamiętajmy, że autorzy pisali poszczególne ewangelie oraz listy do różnych wspólnot oraz grup etnicznych. Na co ja zwróciłbym uwagę gdybym dzisiaj miał opowiedzieć ustanowienia eucharystii moim rodzicom? Przyjaciołom? Nowopoznanej osobie?
+- Pamiętajmy, że autorzy pisali poszczególne ewangelie oraz listy do różnych wspólnot oraz grup etnicznych. Na co ja zwróciłbym uwagę, gdybym dzisiaj miał opowiedzieć ustanowienie Eucharystii moim rodzicom? Przyjaciołom? Nowo poznanej osobie?
 
 .. note:: Możemy teraz przejść do praktycznej części warsztatu. W~załączniku do konspektu znajdują się wszystkie fragmenty, które przed chwilą przeczytaliśmy - rozdajemy każdemu jego własny egzemplarz.
 
-Uczestnicy indywidualnie zaznaczają na nich elementy, które są wspólne dla wszystkich opisów (wbrew pozorom jest ich mniej niż myślicie) oraz zwracają uwagę na element, które są unikalne. Dajemy uczestnikom około 7 minut na zanotowanie i~przemyślenia.
+Uczestnicy indywidualnie zaznaczają na nich elementy, które są wspólne dla wszystkich opisów (wbrew pozorom jest ich mniej, niż myślicie) oraz zwracają uwagę na elementy, które są unikalne. Dajemy uczestnikom około 7 minut na zanotowanie i~przemyślenia.
 
 Potem następuje dzielenie. Pytania pomocnicze, które warto wykorzystywać, aby moderować dyskusję toczoną wokół opisów:
 
@@ -65,9 +65,9 @@ Potem następuje dzielenie. Pytania pomocnicze, które warto wykorzystywać, aby
 Intymność opowieści
 ===================
 
-Widzimy sami, że kiedy przekazujemy opowieść dodajemy do niej pewien unikalny, intymny charakter. Wybieramy elementy, które są nam bliższe, dotykają naszych serc mocniej, lub są po prostu lepsze i~bardziej wyraziste jeżeli chodzi o~podkreślenie znaczenia tego, co się wydarzyło.
+Widzimy sami, że kiedy przekazujemy opowieść, dodajemy do niej pewien unikalny, intymny charakter. Wybieramy elementy, które są nam bliższe, dotykają naszych serc mocniej lub są po prostu lepsze i~bardziej wyraziste, jeżeli chodzi o~podkreślenie znaczenia tego, co się wydarzyło.
 
-Mamy do czynienia także z~drugim aspektem intymności opowieści - opowieść będzie wywierała na nas określony wpływ nie tylko ze względu na to, co się wydarzyło, ale także przez okoliczności zewnętrzne - nasze obecne emocje, okoliczności, sytuację życiową. Na podstawie cytatów z~Pisma Świętego, które znajdują się na końcu konspektu przypatrzmy się temu indywidualnemu charakterowi odczytywanych fragmentów. Poniżej pytania pomocnicze.
+Mamy do czynienia także z~drugim aspektem intymności opowieści - opowieść będzie wywierała na nas określony wpływ nie tylko ze względu na to, co się wydarzyło, ale także przez okoliczności zewnętrzne - nasze obecne emocje, okoliczności, sytuację życiową. Na podstawie cytatów z~Pisma Świętego, które znajdują się na końcu konspektu, przypatrzmy się temu indywidualnemu charakterowi odczytywanych fragmentów. Poniżej pytania pomocnicze.
 
 Lista cytatów do wydrukowania:
 
@@ -90,16 +90,16 @@ Ez 16,8
     Oto przechodziłem obok ciebie i~ujrzałem cię. Był to twój czas, czas miłości. Rozciągnąłem połę płaszcza mego nad tobą i~zakryłem twoją nagość. Związałem się z~tobą przysięgą i~wszedłem z~tobą w~przymierze - wyrocznia Pana Boga - stałaś się moją.
 
 Ez 37,14
-    Udzielę wam mego ducha po to, byście ożyli, i~powiodę was do kraju waszego, i~poznacie, że Ja, Pan, to powiedziałem i~wykonam» - wyrocznia Pana Boga.
+    Udzielę wam mego ducha po to, byście ożyli, i~powiodę was do kraju waszego, i~poznacie, że Ja, Pan, to powiedziałem i~wykonam - wyrocznia Pana Boga.
 
-Syr 4,29
-    Lecz Ci, co zaufali Panu odzyskują siły, otrzymują skrzydła jak orły, biegną bez zmęczenia, bez znużenia idą.
+Iz 40,31
+    Lecz ci, co zaufali Panu, odzyskują siły, otrzymują skrzydła jak orły, biegną bez zmęczenia, bez znużenia idą.
 
 Kpł 19,10
     Nie będziesz ogołacał winnicy i~nie będziesz zbierał tego, co spadło na ziemię w~winnicy. Zostawisz to dla ubogiego i~dla przybysza. Ja jestem Pan, Bóg wasz!
 
 Łk 10,41-42
-    A~Pan jej odpowiedział: «Marto, Marto, troszczysz się i~niepokoisz o~wiele, a~potrzeba <mało albo> tylko jednego. Maria obrała najlepszą cząstkę, której nie będzie pozbawiona».
+    A~Pan jej odpowiedział: «Marto, Marto, troszczysz się i~niepokoisz o~wiele, a~potrzeba mało albo tylko jednego. Maria obrała najlepszą cząstkę, której nie będzie pozbawiona».
 
 Pytania pomocnicze:
 
@@ -110,14 +110,14 @@ Pytania pomocnicze:
 Współdzielenie opowieści
 ========================
 
-Podczas konferencji mówiliśmy, że jesteśmy stworzeni by opowiadać. Aby w~ogóle nastąpiła opowieść, musimy mieć kontakt z~drugim człowiekiem, z~którym będziemy mogli dzielić opowieść oraz emocje, które przed chwilą omówiliśmy. W~naszej grupie są osoby z~różnych stron Polski. Możemy mieszkać od siebie w~bardzo dużym oddaleniu, a~jednak będziemy mieli ze sobą bardzo wiele wspólnego i~w niektórych momentach będziemy rozumieli się doskonale, chociaż wcale nie powiemy dużo. Niektóre opowieści będziemy dzielić ze wszystkimi Polakami, niektóre z~osobami z~własnego regionu, a~niektóre z~osobami z~najbliższej rodziny. Wykorzystajmy ten element na radosne zakończenie spotkania, podzielmy się hasłami/tekstami/motywami, które są dla nas oczywiste chociaż poznaliśmy się dopiero 45 minut temu.
+Podczas konferencji mówiliśmy, że jesteśmy stworzeni, by opowiadać. Aby w~ogóle nastąpiła opowieść, musimy mieć kontakt z~drugim człowiekiem, z~którym będziemy mogli dzielić opowieść oraz emocje, które przed chwilą omówiliśmy. W~naszej grupie są osoby z~różnych stron Polski. Możemy mieszkać od siebie w~bardzo dużym oddaleniu, a~jednak będziemy mieli ze sobą bardzo wiele wspólnego i~w niektórych momentach będziemy rozumieli się doskonale, chociaż wcale nie powiemy dużo. Niektóre opowieści będziemy dzielić ze wszystkimi Polakami, niektóre z~osobami z~własnego regionu, a~niektóre z~osobami z~najbliższej rodziny. Wykorzystajmy ten element na radosne zakończenie spotkania, podzielmy się hasłami/tekstami/motywami, które są dla nas oczywiste, chociaż poznaliśmy się dopiero 45 minut temu.
 
-- Gdybyś miał podać trzy zdania, które są dla Polaków oczywiste i~rozumiemy je bez dodatkowego tłumaczenia, co by to było? (Podpowiedzi dla animatora: “zawołaj mnie jak Małysz będzie skakał”, “za komuny to było”, “nic się nie stało, Polacy, nic się nie stało!”, “Litwo, ojczyzno moja”.
+- Gdybyś miał podać trzy zdania, które są dla Polaków oczywiste i~rozumiemy je bez dodatkowego tłumaczenia, co by to było? (Podpowiedzi dla animatora: “zawołaj mnie jak Małysz będzie skakał”, “za komuny to było”, “nic się nie stało, Polacy, nic się nie stało!”, “Litwo, ojczyzno moja”).
 - Jakie hasła/teksty/motywy dzielisz w~gronie własnej rodziny/najbliższego otoczenia? Podaj przykłady.
 
 Zastosowanie
 ============
 
-Proponujemy w~ramach zawiązania wspólnoty w~czasie naszego wspólnego weekendu podejść do trzech nieznanych nam wcześniej osób i~zapytać np. hasła, które padły podczas poprzedniego elementu spotkania grupowego. Zawiążmy wspólnotę, w~końcu łączy nas tak wiele!
+Proponujemy w~ramach zawiązania wspólnoty w~czasie naszego wspólnego weekendu podejść do trzech nieznanych nam wcześniej osób i~zapytać np. o~hasła, które padły podczas poprzedniego elementu spotkania grupowego. Zawiążmy wspólnotę, w~końcu łączy nas tak wiele!
 
 
