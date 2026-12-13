@@ -6,7 +6,7 @@ Rencontre 3. - Quotidien et passion - deux piliers d'une même habitation
 Objectif de la Rencontre
 ========================
 
-Montrer l'harmonie entre le quotidien et l'extraordinaire, que ces deux réalités s'interpénètrent, et ne sont pas l'une à côté de l'autre, trouver une place pour l'admiration dans le quotidien, montrer que dans une grande mesure nous décidons de quoi aura l'air notre vie.
+Montrer l'harmonie entre le quotidien et l'extraordinaire : ces deux réalités s'interpénètrent au lieu d'exister l'une à côté de l'autre ; trouver une place pour l'émerveillement dans le quotidien ; montrer que c'est en grande partie nous qui décidons de ce à quoi ressemblera notre vie.
 
 Prière
 ======
@@ -16,77 +16,77 @@ Adaptée aux possibilités du groupe.
 Introduction
 ============
 
-Vendredi nous cherchions des choses extraordinaires, des lieux dans notre vie, ce qui forme notre identité, nous distingue. Hier nous nous demandions si la routine et le quotidien sont sûrement nécessaires. Nous sommes arrivés à la conclusion que le quotidien est aussi nécessaire et est aussi un don. Mais bon, ces deux réalités doivent-elles être l'une à côté de l'autre ? Est-ce que maintenant j'ai un temps alloué pour des choses extraordinaires, des passions, des célébrations, et dans un instant je reviendrai à ces occupations grises, quotidiennes et ordinaires ? Nous voulons réfléchir à comment relier ces réalités.
+Vendredi, nous avons cherché les choses et les lieux extraordinaires de notre vie, ce qui forme notre identité, ce qui nous distingue. Hier, nous nous sommes demandé si la routine et le quotidien sont vraiment nécessaires. Nous sommes arrivés à la conclusion que le quotidien est lui aussi nécessaire et qu'il est lui aussi un don. Mais ces deux réalités doivent-elles exister l'une à côté de l'autre ? Est-ce que j'ai maintenant un temps réservé aux choses extraordinaires, aux passions, à la fête, et que dans un instant je retournerai à mes occupations ordinaires, quotidiennes et grises ? Nous voulons réfléchir à la manière d'unir ces réalités.
 
 Acceptation du quotidien, sanctification par le quotidien
 =========================================================
 
-Nous avons remis à Dieu ce qui est extraordinaire et ce qui est quotidien. Pour Lui, il n'y a pas besoin de séparer certaines sphères de la vie meilleures, plus nobles, mais de Lui remettre tout, car Il veut être présent dans notre quotidien. Il est présent en lui depuis le tout début.
+Nous avons remis à Dieu ce qui est extraordinaire et ce qui est quotidien. Avec Lui, il n'est pas nécessaire de mettre à part certains domaines de la vie, meilleurs ou plus nobles : il faut Lui remettre tout, car Il veut être présent dans notre quotidien. Il y est présent depuis le tout début.
 
 Lisons :
 
-   | Éternel! tu me sondes et tu me connais,
-   | Tu sais quand je m'assieds et quand je me lève,
-   | Tu pénètres de loin ma pensée;
-   | Tu sais quand je marche et quand je me couche,
-   | Et tu pénètres toutes mes voies.
-   | Car la parole n'est pas sur ma langue,
-   | Que déjà, ô Éternel! tu la connais entièrement.
-   | Tu m'entoures par derrière et par devant,
-   | Et tu mets ta main sur moi.
-   | Une science aussi merveilleuse est au-dessus de ma portée,
-   | Elle est trop élevée pour que je puisse la saisir.
+   | Tu me scrutes, Seigneur, et tu sais !
+   | Tu sais quand je m'assois, quand je me lève ;
+   | de très loin, tu pénètres mes pensées.
+   | Que je marche ou me repose, tu le vois,
+   | tous mes chemins te sont familiers.
+   | Avant qu'un mot ne parvienne à mes lèvres,
+   | déjà, Seigneur, tu le sais.
+   | Tu me devances et me poursuis, tu m'enserres,
+   | tu as mis la main sur moi.
+   | Savoir prodigieux qui me dépasse,
+   | hauteur que je ne puis atteindre !
 
    -- Ps 139,1-6
 
-Dieu sait quand je m'assieds et je me lève, il voit mon action et mon repos ; dans cette description on voit la manière sémitique (appelée "polarisme") d'embrasser toute la réalité et la vie contenue entre deux pôles extrêmes.
+Dieu sait quand je m'assois et quand je me lève, il voit mon action et mon repos ; on reconnaît dans cette formule la manière sémitique (appelée "polarisme") d'embrasser toute la réalité et toute la vie comprise entre deux pôles extrêmes.
 
-* Dieu choisit-il une partie de ma vie et agit-il en elle et dans d'autres non ?
+* Dieu choisit-il une partie de ma vie pour agir en elle, et pas dans les autres ?
 
-* Qu'est-ce que cela signifie que Dieu met sa main sur moi ?
+* Qu'est-ce que cela signifie que Dieu met la main sur moi ?
 
-* Comment Dieu nous donne des grâces au quotidien, sont-elles malgré ce quotidien ou peut-être sont-elles en lui ?
+* Quand Dieu nous donne des grâces au quotidien, viennent-elles malgré ce quotidien ou bien sont-elles en lui ?
 
-Une telle grâce, don de Dieu, est contenue dans les événements les plus ordinaires de la vie grise, qui dure aussi longtemps que dure leur banalité et grisaille.
+Une telle grâce, don de Dieu, est contenue dans les événements les plus ordinaires de la vie grise, et elle dure aussi longtemps que durent leur banalité et leur grisaille.
 
-* Comment Dieu peut-il agir à travers le quotidien ? Met-Il dans ce quotidien des choses qui sont insolites, si merveilleuses et c'est pourquoi elles nous émeuvent ou justement agit-il en se servant de ce quotidien ?
+* Comment Dieu peut-il agir à travers le quotidien ? Met-Il dans ce quotidien des choses inhabituelles, merveilleuses, qui pour cette raison nous touchent, ou bien agit-Il justement en se servant de ce quotidien ?
 
-   Dieu nous dirige à l'aide du jour quotidien avec une précision inhabituelle
+   Dieu nous conduit par la vie de tous les jours avec une précision extraordinaire
 
    -- Karl Rahner
 
-* Avez-vous déjà fait la vaisselle, épluché des pommes de terre etc. ? Je pense que oui...
+* Avez-vous déjà fait la vaisselle, épluché des pommes de terre, etc. ? Je pense que oui...
 
-* Alors qu'en pensez-vous, cette activité appartient-elle à la sphère du sacré ou du profane ?
+* Alors, d'après vous, cette activité appartient-elle à la sphère du sacré ou du profane ?
 
 * N'est-il pas vrai que chaque activité doit nous rapprocher de Dieu ?
 
-* Le quotidien peut-il être un moyen de sanctification ? Mais dans un tel sens, que pendant l'exécution d'une activité nous prions ou offrons pour quelqu'un ou déjà cette activité même peut sanctifier ?
+* Le quotidien peut-il être un moyen de sanctification ? Au sens où nous prions ou offrons pour quelqu'un pendant que nous faisons une activité, ou bien cette activité elle-même peut-elle déjà sanctifier ?
 
 Pour un chrétien vivant en état de grâce, tout peut devenir un événement de cette grâce.
 
-   L'ordinaire des choses quotidiennes est le siège du mystère silencieux de Dieu et de Sa grâce
+   L'ordinaire des choses quotidiennes est la demeure du mystère silencieux de Dieu et de Sa grâce
 
    -- Karl Rahner
 
 Si je fais quelque chose avec amour, alors même la plus petite chose me sanctifie.
 
-* De telles choses peuvent-elles me développer en tant que personne ?
+* De telles choses peuvent-elles me faire grandir en tant que personne ?
 
-* Si je fuis ce quotidien alors seulement je ne remplis pas la volonté de Dieu ?
+* Si je fuis ce quotidien, est-ce seulement que je n'accomplis pas la volonté de Dieu ?
 
-Fuir le quotidien est fuir soi-même, sa propre humanité, qui inséparablement est remplie aussi d'éléments de routine quotidienne, d'ennui, de répétitivité.
+Fuir le quotidien, c'est se fuir soi-même, fuir sa propre humanité, qui est inséparablement remplie aussi d'éléments de routine quotidienne, d'ennui, de répétition.
 
-   Nous ne pouvons pas échapper au quotidien, car nous l'emportons avec nous, où que nous allions, car il est nous – notre cœur quotidien, esprit paresseux, petit amour, qui rend piètre et ordinaire même ce qui est grand
+   Nous ne pouvons pas échapper au quotidien, car nous l'emportons avec nous où que nous allions ; il est nous-mêmes – notre cœur de tous les jours, notre esprit paresseux, notre petit amour, qui rend médiocre et ordinaire même ce qui est grand
 
    -- Karl Rahner
 
-Où est la place pour l'admiration ?
-===================================
+Où est la place pour l'émerveillement ?
+=======================================
 
-Si le quotidien est si super alors pourquoi au juste cette admiration ? Où est la place pour elle ?
+Si le quotidien est si formidable, à quoi bon l'émerveillement ? Où est sa place ?
 
-  L'admiration est le début d'un vécu pleinement chrétien du quotidien
+  L'émerveillement est le commencement d'une manière pleinement chrétienne de vivre le quotidien
 
    -- Zbigniew Nosowski
 
@@ -94,9 +94,9 @@ Jésus dit que nous devons devenir comme des enfants.
 
 * Qu'est-ce qui nous réjouissait quand nous étions enfants ?
 
-"Seul un enfant peut prendre un bâton, le planter dans la terre et l'appeler son ami"
+"Seul un enfant sait prendre un bâton, le planter dans la terre et l'appeler son ami"
 
-* Êtes-vous d'accord avec cela ? Est-ce ainsi que doit ressembler notre vie ?
+* Êtes-vous d'accord ? Est-ce à cela que doit ressembler notre vie ?
 
    Il n'y a que deux façons de vivre sa vie : l'une en faisant comme si rien n'était un miracle, l'autre en faisant comme si tout était un miracle.
 
@@ -106,53 +106,53 @@ Jésus dit que nous devons devenir comme des enfants.
 
    -- John Ching-Hsiung Wu
 
-* Dans votre vie faites-vous l'expérience de tels lieux qui sont en même temps ordinaires et extraordinaires ? De tels où l'admiration et le quotidien sont réconciliés entre eux ?
+* Faites-vous dans votre vie l'expérience de lieux qui soient à la fois ordinaires et extraordinaires ? De lieux où l'émerveillement et le quotidien sont réconciliés ?
 
-* Et avez-vous cela qu'il y a deux sphères en général non liées entre elles, mais qu'entre elles il y a une harmonie ? (par exemple tu as une passion, mais tu ne mènes pas continuellement une bataille pour cela avec tes parents, mais tu as une vie familiale unie avec ce qui te passionne)
+* Avez-vous deux domaines a priori sans lien entre eux, mais entre lesquels règne une harmonie ? (par exemple tu as une passion, mais tu ne mènes pas une bataille continuelle à ce sujet avec tes parents : ta vie de famille s'accorde avec ce qui te passionne)
 
-* Ou peut-être est-ce ainsi que cela ne peut pas être concilié chez vous et c'est tout ?
+* Ou peut-être que chez vous, c'est impossible à concilier, un point c'est tout ?
 
 L'Eucharistie sacrement du quotidien
 ====================================
 
-* Quelle réalité est une telle union parfaite du quotidien et de l'extraordinaire ?
+* Quelle réalité est une union parfaite du quotidien et de l'extraordinaire ?
 
-Quotidiennement dans chaque église est célébrée l'Eucharistie. C'est précisément l'Eucharistie que Karl Rahner appelle le sacrement du quotidien.
+Chaque jour, dans chaque église, l'Eucharistie est célébrée. C'est précisément l'Eucharistie que Karl Rahner appelle le sacrement du quotidien.
 
-* Quotidiennement la même chose, les mêmes mots, mais peut-on dire que c'est une routine, que c'est ordinaire ?
+* Chaque jour la même chose, les mêmes paroles, mais peut-on dire que c'est une routine, que c'est ordinaire ?
 
-Je pense qu'on ne peut pas appeler chose ordinaire le fait que Dieu descend sur terre et vient à nous dans un morceau de pain. Mais Jésus n'a pas dit : faites ceci en mémoire de moi, mais chaque jour différemment. Non, chaque jour cela s'accomplit de la même manière et c'est salvateur.
+On ne peut sans doute pas qualifier d'ordinaire le fait que Dieu descende sur terre et vienne à nous dans un morceau de pain. Mais Jésus n'a pas dit : faites cela en mémoire de moi, mais chaque jour d'une autre manière. Non, chaque jour cela s'accomplit de la même manière, et c'est salutaire.
 
-Dans les moments les plus petits est caché le goût de la vie
-============================================================
+Dans les plus petits moments se cache le goût de la vie
+=======================================================
 
-* Qu'en pensez-vous, peut-on unir de telles choses extraordinaires - comme l'est chaque Eucharistie - et ordinaires - comme le fait qu'elle est quotidienne ?
+* Qu'en pensez-vous, peut-on unir des choses extraordinaires - comme l'est chaque Eucharistie - et ordinaires - comme le fait qu'elle soit quotidienne ?
 
-* Est-il facile de vivre de telle manière que soient unies d'autres réalités extrêmes, par exemple notre passion et le plan routinier de la journée ?
+* Est-il facile de vivre en unissant d'autres réalités opposées, par exemple notre passion et l'emploi du temps routinier de la journée ?
 
 .. centered:: "La passion exige des sacrifices"
 
 Nous devons faire l'effort de poser des questions, de chercher. Nos passions ne se développeront pas toutes seules, la vie ne se construira pas toute seule.
 
-* Est-ce que je lutte pour donner du goût à ma vie ?
+* Est-ce que je me bats pour donner du goût à ma vie ?
 
-* Quels choix je fais ainsi au quotidien (car ces choix aussi ont une influence sur la forme de ma vie) ? Est-ce que je choisis des choses de niveau, qui me développeront ou telles de "culture inférieure" ? (Un film de valeur ou un stupide ou peut-être le théâtre ou la philharmonie ?)
+* Quels choix est-ce que je fais au quotidien (car ces choix ont eux aussi une influence sur la forme de ma vie) ? Est-ce que je choisis des choses de qualité, qui me feront grandir, ou plutôt de la "culture inférieure" ? (Un film de valeur ou un film stupide, ou peut-être le théâtre ou un concert à la philharmonie ?)
 
-.. note:: Il ne s'agit pas ici d'imposer que le théâtre est meilleur que le cinéma, si quelqu'un se fascine pour le cinéma, alors ce sera meilleur pour lui. Aller voir un film stupide n'est rien de mauvais non plus
+.. note:: Il ne s'agit pas ici d'imposer l'idée que le théâtre est meilleur que le cinéma ; si quelqu'un se passionne pour le cinéma, c'est le cinéma qui sera meilleur pour lui. Aller voir un film stupide n'a rien de mal non plus
 
-De ces affaires et choix les plus simples, les plus petits et les plus quotidiens dépend le plus. À chaque instant, à chaque moment de notre vie nous pouvons choisir le bien, la beauté et la vérité.
+C'est des affaires et des choix les plus simples, les plus petits et les plus quotidiens que dépend le plus. À chaque instant, à chaque moment de notre vie, nous pouvons choisir le bien, le beau et le vrai.
 
 Résumé
 ======
 
-   Je pense que la plus belle façon de se connaître soi-même et les lieux autour est d'éveiller en soi l'admiration. Admiration pour l'homme quel art difficile, pour le coucher de soleil, pour l'élancement de la tour, pour le rêve, pour l'hiver, pour la naissance et puisse-t-il nous être donné pour la mort cette admiration est notre chance de survie dans le monde. Et c'est un monde d'arrogance, de nonchalance, de rugissement furieux des publicités, de repas bon marché et rapides, de hâte meurtrière. J'ai confiance que cela caractérise l'homme justement, qu'il est capable de succomber à l'admiration.
+   Je pense que la plus belle façon de se connaître soi-même et de connaître les lieux qui nous entourent est d'éveiller en soi l'émerveillement. S'émerveiller de l'homme – quel art difficile –, d'un coucher de soleil, de l'élan d'une tour, du sommeil, de l'hiver, de la naissance et, s'il nous est donné, de la mort : cet émerveillement est notre chance de survie dans le monde. Et c'est un monde d'arrogance, de désinvolture, de rugissement furieux des publicités, de repas bon marché et rapides, de hâte meurtrière. J'ai confiance que c'est justement ce qui caractérise l'homme : il est capable de se laisser saisir par l'émerveillement.
 
    -- Jacek Kurek
 
 Application
 ===========
 
-Que l'application de cette rencontre soit la prière les uns pour les autres. Il est ainsi que nous n'avons pas réconcilié jusqu'au bout ce quotidien avec l'extraordinaire. Que chacun réfléchisse sur quelle chose concrète, sphère il tient le plus en ce moment pour le réconcilier et à cette intention nous prierons pour lui pendant la semaine prochaine.
-(l'animateur doit discerner si le groupe est suffisamment ouvert pour dire cela sur le forum, ou si chacun le dit à une personne seulement)
+Que l'application de cette rencontre soit la prière les uns pour les autres. Nous n'avons pas encore entièrement réconcilié le quotidien avec l'extraordinaire. Que chacun réfléchisse à la chose, au domaine concret qu'il tient le plus à réconcilier en ce moment ; nous prierons pour lui à cette intention pendant la semaine qui vient.
+(l'animateur doit discerner si le groupe est assez ouvert pour que chacun le dise devant tous, ou si chacun le dit seulement à une autre personne)
 
-Dans la prière : remerciement à Dieu pour nous avoir donné la capacité de nous émerveiller, que dans le quotidien nous pouvons réaliser ce qui nous ravit, demande de forces, pour que nous sachions faire l'effort et prenions de bons choix.
+Dans la prière : remercier Dieu de nous avoir donné la capacité de nous émerveiller et de pouvoir réaliser dans le quotidien ce qui nous émerveille ; demander la force de savoir faire l'effort et de faire de bons choix.

@@ -10,7 +10,7 @@ Lieu de création des schémas :
 Groupe cible :
     Retraite ouverte pour les personnes de 13 à 23 ans
 Description de la retraite :
-    Retraite sur la passion et le quotidien. Basée entièrement sur l'analogie de la ville - dans laquelle il y a des espaces quotidiens, liés à ce qu'on appelle la "vie grise", mais aussi ceux qui éveillent en nous l'admiration. Nous guidons les participants vers l'idée que ces deux espaces ne luttent pas l'un contre l'autre mais coexistent et sont mutuellement dépendants. L'analogie liturgique est la procession des offrandes - où ce qui est quotidien devient extraordinaire. C'est cependant une double analogie, car les offrandes elles-mêmes sont l'union du quotidien et de la célébration - ce sont l'eau et le vin. La clé est la paix entre ces deux avec l'offrande des deux à Dieu. Il sanctifie ce qui est quotidien et ce qui est fascination de la même manière.
+    Retraite sur la passion et le quotidien. Elle repose entièrement sur l'analogie de la ville - où il y a des espaces quotidiens, liés à ce qu'on appelle la "vie grise", mais aussi des espaces qui éveillent en nous l'émerveillement. Nous avons conduit les participants à l'idée que ces deux espaces ne se combattent pas, mais coexistent et dépendent l'un de l'autre. L'analogie liturgique est la procession des offrandes - où ce qui est quotidien devient extraordinaire. C'est cependant une double analogie, car les offrandes elles-mêmes unissent le quotidien et la fête - ce sont l'eau et le vin. La clé est la paix entre les deux, et le fait de les offrir l'un et l'autre à Dieu. Il sanctifie de la même manière ce qui est quotidien et ce qui est fascination.
 
 .. only:: html
 
