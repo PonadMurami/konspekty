@@ -35,8 +35,8 @@ Regras do encontro de partilha
 ------------------------------
 
 - No início da intervenção **referimo-nos ao versículo** da Palavra meditada.
-- A~intervenção **pode assumir a~forma de oração** dirigida a~Deus; pode terminá-la com as palavras "Dou-Te graças, Senhor", "Perdoa-me, Senhor", "Peço-Te, Senhor" ou "Louvo-Te, Senhor".
-- A~partilha pode também ter **caráter de reflexão pessoal ou de testemunho**. Pode-se mencionar a~que outro fragmento da Bíblia o texto meditado se associou. Pode-se remeter para a~própria história de vida.
+- A~intervenção **pode assumir a~forma de oração** dirigida a~Deus; pode-se terminá-la com as palavras "Dou-Te graças, Senhor", "Perdoa-me, Senhor", "Peço-Te, Senhor" ou "Louvo-Te, Senhor".
+- A~partilha pode também ter **caráter de reflexão pessoal ou de testemunho**. Pode-se mencionar outro fragmento da Bíblia com que se associou o texto meditado. Pode-se remeter para a~própria história de vida.
 - As intervenções são formuladas na **primeira pessoa do singular**. Não moralizamos, não damos lições, não generalizamos e~não nos queixamos deste mundo mau.
 - Fazer palestras sobre a~Bíblia é bom e~belo, mas partilhar a~Palavra é muito mais fascinante.
 - **Escutamos atentamente** aquilo que os outros dizem. Não pensamos, nesse momento, naquilo que nós mesmos iremos dizer ou escrever no cartaz.
@@ -51,7 +51,7 @@ Além das reflexões pessoais, certamente aparecerão também observações e~co
 Perguntas exemplificativas (À ESCOLHA)
 --------------------------------------
 
-- Que palavras deste texto são as mais importantes para vós? [cada um circula] Porquê? [cada um traça uma seta a~partir do seu círculo e~escreve na margem do texto a~justificação]
+- Que palavras deste texto são as mais importantes para vós? [cada um assinala-as com um círculo] Porquê? [cada um traça uma seta a~partir do seu círculo e~escreve na margem do texto a~justificação]
 - O~que te faz pensar neste fragmento? O~que não está totalmente claro? Assinala isso de forma adequada (com uma cor atribuída? com um símbolo apropriado?) e~acrescenta porquê.
 - O~que constitui para ti uma descoberta especial? Assinala isso de forma adequada (com uma cor atribuída? com um símbolo apropriado?) e~acrescenta o que descobriste.
 - O~que lês aqui como um apelo à~ação dirigido diretamente a~ti? Assinala isso de forma adequada (com uma cor atribuída? com um símbolo apropriado?) e~escreve a~que te sentiste chamado.
@@ -68,9 +68,9 @@ Escrever as reflexões nos cartazes
 - Propomos que o animador seja o primeiro a~escrever, mostrando em que consiste a~tarefa e~dando-lhe "o tom".
 - Não recomendamos designar um "escriba"; é melhor que cada um escreva ele mesmo as suas reflexões.
 - Pedimos que não se escrevam observações entre as linhas do texto, porque isso diminuirá a~sua legibilidade, sobretudo porque os cartazes serão pendurados nas paredes. É melhor acrescentar os comentários nas margens.
-- Mesmo um fragmento que, à~primeira vista, diga respeito a~uma destas atitudes de oração, pode ser relacionado com a~vida e~assinalado no contexto de outra. Por exemplo, o versículo *"Pai Santo, guarda-os em teu nome, que me deste, para que sejam um, como Nós"* (Jo 17,11) pode tornar-se ocasião para pedir a~Deus proteção, agradecer-Lhe por nos dar o Seu Nome e~nos unir n'Ele, pedir perdão pela falta de unidade na família / comunidade e~louvá-Lo por aquilo que nos dá. Cada um pode referi-lo a~si de forma diferente; o importante é que seja algo pessoal, e~não uma resposta "de chave".
+- Mesmo um fragmento que, à~primeira vista, diga respeito a~uma destas atitudes de oração, pode ser relacionado com a~vida e~assinalado no contexto de outra. Por exemplo, o versículo *"Pai santo, guarda-os em teu nome, o nome que me deste, para que sejam um só, como Nós"* (Jo 17,11) pode tornar-se ocasião para pedir a~Deus proteção, agradecer-Lhe por nos dar o Seu Nome e~nos unir n'Ele, pedir perdão pela falta de unidade na família / comunidade e~louvá-Lo por aquilo que nos dá. Cada um pode referi-lo a~si de forma diferente; o importante é que seja algo pessoal, e~não "segundo uma chave de respostas".
 - Se várias pessoas quiserem acrescentar comentários ao mesmo versículo, o melhor é "partilhar" o espaço, traçar várias setas ou marcar as notas com um símbolo adequado na margem. Cada um de nós tem direito à~própria descoberta e~ao próprio olhar sobre a~Palavra de Deus dirigida a~nós, e~cada um deve receber oportunidade para o partilhar.
-- **símbolos, pictogramas, desenhos - isso ajuda na criatividade; dar exemplos**
+- **símbolos, pictogramas, método de Västerås - isso ajuda na criatividade; dar exemplos**
 - **códigos de cor (súplica, pedido de perdão, ação de graças, louvor)**
 
 Resumo e aplicação
@@ -83,7 +83,7 @@ Pode-se orientar o grupo para aplicações ligadas às quatro atitudes de oraç�
 Lembremo-nos de que a~aplicação deve ser simples, concreta e~passível de verificação.
 
 | NÃO: *Vou rezar mais.*
-| SIM: *Em cada domingo, durante os próximos dois meses, rezarei pelos doentes e~pelos que sofrem.*
+| SIM: *Todos os domingos, durante os próximos dois meses, rezarei pelos doentes e~pelos que sofrem.*
 
 Oração para o final do encontro
 ===============================
@@ -120,5 +120,5 @@ Trechos escolhidos
 
 Opcionalmente:
 
-- cenários
+- guiões
 - contexto do texto para o animador em folha separada
