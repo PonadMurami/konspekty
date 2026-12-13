@@ -128,7 +128,7 @@ Wszyscy słyszymy te same słowa od Boga. Każdy z~nas żyje w~tym samym świeci
 
 **Ćwiczenie**
 
-.. note:: To ćwiczenie to nic innego jak zaawansowany Vasteras z~artystycznym pazurem  ;)
+.. note:: To ćwiczenie to nic innego jak zaawansowany Västerås z~artystycznym pazurem  ;)
 
 Spróbujemy przygotować teraz "mapę słów". Każdy z~Was otrzyma ten sam fragment tekstu. Spróbujemy go przepisać, ale "po swojemu" - zmieniając go graficznie, ale nie zmieniając mu treści.
 

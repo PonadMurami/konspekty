@@ -24,7 +24,7 @@ Rozpoczynamy od zapytania uczestników, czy któreś z~czytań wysłuchanych na 
 
 Następnie prosimy o~to, aby każdy z~nich wybrał właśnie to czytanie, które w~jakiś sposób najbardziej go pociąga. Będziemy chcieli przyjrzeć się mu bliżej. Pobyć chwilę z~tym Słowem. Rozważyć i~wręcz “podotykać” go. Doświadczyć. Można zrobić to na kilka sposobów. Chcemy teraz omówić kilka z~nich.
 
-**Metoda Vasteras**
+**Metoda Västerås**
 
 Ta metoda polega na tym, że czytamy dany fragment i~oznaczamy w~nim myśli, które:
 
