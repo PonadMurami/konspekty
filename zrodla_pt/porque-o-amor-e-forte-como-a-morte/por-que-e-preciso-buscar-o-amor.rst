@@ -1,22 +1,22 @@
-Encontro 1. - Por que é preciso buscar o amor?
+Encontro 1. - Porque é preciso buscar o amor?
 **********************************************
 
 .. tags:: conteudo|amor|Amor, conteudo|desejos|Desejos, conteudo|igreja|Igreja, metodo|trabalho-com-texto|Trabalho com texto, metodo|trabalho-em-grupo|Trabalho em grupo, tipo|oficina|Oficina
 
-Introdução para animadores ao retiro
-====================================
+Introdução ao retiro para os animadores
+=======================================
 
-É muito importante que cada animador, antes das reuniões de grupo, leia na ÍNTEGRA (COM A INTRODUÇÃO E AS NOTAS) o "Cântico dos Cânticos". Durante estes dois dias, examinaremos atentamente este livro nas reuniões e o consideraremos junto com os participantes, por isso vale a pena saber do que se falará e não ser surpreendido durante a reunião.
+É muito importante que cada animador, antes dos encontros de grupo, leia na ÍNTEGRA (COM A INTRODUÇÃO E AS NOTAS) o "Cântico dos Cânticos". Durante estes dois dias vamos examinar atentamente este livro nos encontros e meditá-lo com os participantes; por isso, convém saber de que se vai falar e não ser apanhado de surpresa durante o encontro.
 
-A reunião de sábado e a de domingo constituem um todo e sua separação é mais uma criação artificial do que um procedimento intencional. No sábado, proponho analisar os capítulos de 1 a 5; enquanto no domingo, de 5 a 8.
+O encontro de sábado e o de domingo formam um todo, e a sua separação é mais uma divisão artificial do que uma opção intencional. Ao sábado proponho analisar os capítulos 1 a 5; ao domingo, os capítulos 5 a 8.
 
 **Método**
 
-Durante as reuniões de grupo, utilizaremos o método "ver – julgar – agir". É difícil para mim encontrar o elemento "agir", por isso deixo as eventuais resoluções, etc., a critério do animador. Ao mesmo tempo, não gostaria que fossem grandes resoluções que mudem toda a vida. Antes, algum pequeno gesto, oração durante este retiro ou imediatamente após a chegada.
+Nos encontros de grupo vamos usar o método "ver – julgar – agir". Tenho dificuldade em encontrar o elemento "agir", por isso deixo eventuais propósitos, etc., ao critério do animador. Ao mesmo tempo, não queria que fossem grandes propósitos, capazes de mudar a vida inteira. Antes algum pequeno gesto, uma oração durante este retiro ou logo após a chegada.
 
-Durante as reuniões de grupo, quereremos, junto com os participantes, conhecer e compreender melhor o Cântico dos Cânticos e a ideia do amor nele contida. Vamos lê-la em 2 planos: humano (leitura literal) e divino (leitura metafórica) /em grupos mais jovens, pode-se marginalizar a leitura literal se os participantes não forem maduros o suficiente para olhar as Escrituras dessa maneira – o que não significa que deva ser omitida completamente/.
+Nos encontros de grupo queremos, juntamente com os participantes, conhecer e compreender melhor o Cântico dos Cânticos e a ideia de amor nele contida. Vamos lê-lo em 2 planos: humano (leitura literal) e divino (leitura metafórica) /nos grupos de mais novos pode-se dar pouco espaço à leitura literal, se os participantes não tiverem maturidade suficiente para olhar assim para a Escritura – o que não significa que se deva omiti-la por completo/.
 
-Na medida do possível, deve-se evitar tratar as reuniões como uma palestra, mas tentar chegar a certas questões JUNTOS com os participantes. Não quero que seja apenas uma análise racional do texto, mas proponho envolver a imaginação, os sentimentos, as emoções, a empatia com os personagens.
+Na medida do possível, deve-se evitar transformar os encontros numa palestra; procure-se antes chegar às conclusões JUNTAMENTE com os participantes. Não quero que seja apenas uma análise racional do texto; proponho que se envolvam a imaginação, os sentimentos, as emoções, o pôr-se na pele das personagens.
 
 Objetivos
 =========
@@ -30,77 +30,77 @@ Objetivos
 Oração
 ======
 
-Qualquer oração ao Espírito Santo por seus dons para o tempo desta reunião e de todo o retiro.
+Uma oração à escolha ao Espírito Santo, pedindo os seus dons para este encontro e para todo o retiro.
 
-Introdução ao Livro do Cântico dos Cânticos e análise do texto
+Introdução ao livro do Cântico dos Cânticos e análise do texto
 ==============================================================
 
-Comecemos a conversa com os participantes sobre o tema:
+Comecemos uma conversa com os participantes sobre o tema:
 
-*De onde eles tiram atualmente o conhecimento sobre o amor – sua aparência, caráter, etc.? Obras como "Romeu e Julieta", "A Ilíada", "Os Sofrimentos do Jovem Werther" (podem-se citar outras) são úteis para o homem contemporâneo para responder à pergunta "o que é o amor?"? O homem contemporâneo tenta encontrar resposta a essa pergunta nesses textos? E se não, o que os substituiu, o que constitui atualmente a maior fonte de conhecimento sobre o amor?*
+*Onde vão eles hoje buscar o conhecimento sobre o amor – como ele é, qual o seu caráter, etc.? Obras como "Romeu e Julieta", a "Ilíada", "A Paixão do Jovem Werther" (podem citar-se outras) ajudam o homem de hoje a responder à pergunta "o que é o amor?"? O homem de hoje procura nestes textos a resposta a essa pergunta? E, se não, o que os substituiu, qual é hoje a maior fonte de conhecimento sobre o amor?*
 
-Que seja uma conversa livre sobre o tema indicado acima. Se alguém mencionar a Bíblia como tal fonte, pode-se perguntar:
+Que seja uma conversa descontraída sobre o tema indicado acima. Se alguém mencionar a Bíblia como uma dessas fontes, pode-se perguntar:
 
-* Onde se fala de amor na Bíblia? Que livros, fragmentos, etc. vocês conhecem sobre esse tema?
+* Onde se fala de amor na Bíblia? Que livros, fragmentos, etc. conheceis sobre este tema?
 
-Se a Bíblia não surgir por si só durante a discussão anterior, vale a pena perguntar sobre o seu papel.
+Se a Bíblia não surgir por si mesma durante a conversa anterior, vale a pena perguntar pelo seu papel.
 
-A partir dessa pergunta, cheguemos à introdução do Cântico dos Cânticos como um livro bíblico extraordinário. Um livro que é um canto de louvor em honra ao amor – um cântico acima de todos os outros cânticos, o melhor, o mais magnífico. É assim tanto pelo tema quanto pela forma deste livro. Pode-se aqui perguntar quantas pessoas sabiam deste livro, quantas o leram, o quão conhecido ele é.
+A partir desta pergunta, passemos à apresentação do Cântico dos Cânticos como um livro bíblico extraordinário. Um livro que é um cântico de louvor em honra do amor – o cântico acima de todos os outros cânticos, o melhor, o mais magnífico. E isto tanto pelo tema como pela forma do livro. Pode-se perguntar aqui quantas pessoas conheciam este livro, quantas o leram, até que ponto é conhecido.
 
-Perguntemos após esta breve introdução como deveria ser, segundo os participantes, um casamento contemporâneo – o dos seus sonhos. Que elementos necessariamente teriam que aparecer. Confrontemos sua visão com a cerimônia de casamento em Israel: a mulher já durante o noivado tornava-se membro da família de seu marido, mas então ainda não moravam juntos; ela se mudava para a casa do marido após a cerimônia de casamento, durante a qual era conduzida em procissão até o futuro marido (com o rosto velado), depois acontecia o banquete de núpcias, que podia durar vários dias; a mulher era tratada como uma mercadoria que a família do noivo compra de outra família pagando-lhe uma compensação pelas perdas causadas pela entrega da filha (dote), por isso o casamento era precedido por negociações comerciais bastante longas; o casamento era muito frequentemente um contrato comercial assinado por 2 famílias.
-Prestemos atenção também às descrições extraordinárias que aparecem em todo o livro, à sua linguagem incomum, às plantas, animais que aparecem, etc.
+Depois desta breve introdução, perguntemos aos participantes como deveria ser, na opinião deles, um casamento de hoje – o casamento dos seus sonhos. Que elementos teriam forçosamente de aparecer. Confrontemos a sua visão com a cerimónia de casamento em Israel: a mulher passava a fazer parte da família do marido já no noivado, mas ainda não viviam juntos; ia viver com o marido depois da cerimónia do casamento, durante a qual era levada em cortejo até ao futuro marido (com o rosto velado); seguia-se o banquete de núpcias, que podia durar vários dias; a mulher era tratada como uma mercadoria que a família do noivo comprava a outra família, pagando-lhe uma compensação pelas perdas causadas pela entrega da filha (dote); por isso o casamento era precedido de negociações comerciais bastante longas; muitas vezes o casamento era um contrato comercial assinado por 2 famílias.
+Chamemos também a atenção para as descrições extraordinárias que aparecem ao longo de todo o livro, para a sua linguagem invulgar, para as plantas, os animais que nele aparecem, etc.
 
-Após esta introdução geral (podem-se abordar outras questões gerais relacionadas ao Cântico dos Cânticos, depende do animador), leremos e discutiremos através da conversa os capítulos individuais do Cântico dos Cânticos. Gostaria de envolver fortemente a imaginação, tentar empatizar com o evento que acontece nas páginas do livro (especialmente dessa maneira deve-se proceder nos grupos mais jovens). Durante a reunião de hoje, leremos e consideraremos os capítulos 1-5.
+Depois desta introdução geral (podem abordar-se ainda outras questões gerais ligadas ao Cântico dos Cânticos, conforme o animador entender), vamos ler e comentar em conversa os vários capítulos do Cântico dos Cânticos. Gostaria que se envolvesse muito a imaginação, que se tentasse entrar no acontecimento que se desenrola nas páginas do livro (é sobretudo assim que se deve proceder nos grupos de mais novos). No encontro de hoje vamos ler e meditar os capítulos 1-5.
 
-Com base no primeiro fragmento, mostrarei como mais ou menos deveria ser o trabalho sobre o texto:
+Com base no primeiro fragmento, mostro mais ou menos como deveria ser o trabalho sobre o texto:
 
-* que os participantes tentem antes de tudo determinar quem aparece em uma determinada cena e o que faz; e assim na primeira cena vemos a amada, que caminha entre grupos de pastores que descansam procurando seu amado; a amada abandonou seus irmãos e mãe, que estão zangados com ela, e foi procurar o amado, porque ele é o mais importante para ela (a quantidade de detalhes não é o mais importante aqui, depende de quanto os participantes podem extrair, não se trata de dar todos os detalhes, nem que seja por razões de tempo);
+* que os participantes procurem, antes de mais, determinar quem aparece em cada cena e o que faz; assim, na primeira cena vemos a amada, que anda entre os grupos de pastores que descansam, à procura do seu amado; a amada deixou os seus irmãos e a mãe, que estão zangados com ela, e foi à procura do amado, porque ele é para ela o mais importante (a quantidade de pormenores não é aqui o essencial; depende do que os participantes conseguirem tirar do texto; não pretendemos de modo nenhum dar todos os pormenores, quanto mais não seja por falta de tempo);
 
-* se já tivermos estabelecido quem e o que faz, que os participantes tentem imaginar tal cena. Neste caso, que imaginem o deserto, o meio-dia, o calor caindo do céu. Os pastores que apascentam seus rebanhos descansam à sombra e conversam entre si. A temp. não permite maior movimento, esforço; tudo está calmo, preguiçoso a essa hora do dia. E nesse calor vê-se uma mulher que passa de um grupo de pastores a outro perguntando e procurando seu amado. (Para os povos do Oriente, quanto mais claro alguém era, mais bonito era; por isso a mulher se queixa de que é negra). Que os participantes tentem dizer *por que esta mulher procura seu amor a esta hora? O que deve guiá-la? O que podemos dizer dela?*
+* uma vez estabelecido quem faz o quê, que os participantes procurem imaginar a cena. Neste caso, que imaginem o deserto, o meio-dia, o calor abrasador que cai do céu. Os pastores que apascentam os seus rebanhos descansam à sombra e conversam entre si. A temperatura não permite grandes movimentos nem esforços; a essa hora do dia tudo está calmo, preguiçoso. E, nesse calor, vê-se uma mulher que passa de um grupo de pastores para outro, a perguntar e a procurar o seu amado. (Para os povos do Oriente, quanto mais clara era uma pessoa, mais bela era; por isso a mulher se queixa de ser morena.) Que os participantes procurem dizer *porque procura esta mulher o seu amor a esta hora? O que a deve mover? O que podemos dizer dela?*
 
-Usaremos este método lendo os fragmentos individuais do livro. Claro, não temos que discutir todos tão detalhadamente. Hoje, quero prestar atenção especial precisamente à primeira declaração da amada e à sua declaração no início do quarto cântico, ou seja, a partir do versículo 5,2. Lemos, claro, os outros fragmentos, mas não temos que refletir tanto sobre eles.
-Por ocasião dos fragmentos anteriores, pode-se abordar o tema da linguagem do amor que os apaixonados usam neste livro. Vale a pena explicar aqui a origem dessas comparações, metáforas. Em seguida, perguntar com que linguagem falamos atualmente sobre o amor. (Claro, o animador não é obrigado a abordar este fio, mas vale a pena dar uma explicação das metáforas e comparações, ou pelo menos a gênese; isto é, o condicionamento cultural e histórico da comparação, por exemplo, com uma ovelha.)
+É este o método que vamos usar ao ler os vários fragmentos do livro. Claro que não temos de comentar todos tão minuciosamente. Hoje interessa-me chamar especialmente a atenção para a primeira fala da amada e para a sua fala no início do quarto cântico, ou seja, a partir do versículo 5,2. Os outros fragmentos, naturalmente, lemo-los, mas não precisamos de nos deter tanto neles.
+A propósito dos fragmentos anteriores, pode abordar-se o tema da linguagem do amor usada pelos apaixonados neste livro. Vale a pena explicar aqui a origem destas comparações e metáforas. Depois, perguntar que linguagem usamos hoje para falar do amor. (O animador não é obrigado, claro, a pegar neste fio, mas vale a pena explicar as metáforas e comparações, ou pelo menos a sua génese, isto é, o contexto cultural e histórico da comparação, por exemplo, com uma ovelha.)
 
-Por que é preciso buscar o amor?
-================================
+Porque é preciso buscar o amor?
+===============================
 
-Quando já tivermos lido esta parte do Cântico dos Cânticos, reflitamos por que a amada sempre procura seu amado, por que ocorrem momentos de separação? Para que serve isso?
+Depois de lermos esta parte do Cântico dos Cânticos, reflitamos: porque é que a amada anda sempre à procura do seu amado, porque é que há momentos de separação? Para que servem?
 
-Especialmente no caso do quarto cântico, vale a pena perguntar por que a amada demora a abrir a porta ao seu amado. Isso significa que ela deixou de amá-lo, que seu amor se extinguiu? (resposta: Não, porque: ver versículo 5, 2a e 5, 4b).
+Sobretudo no caso do quarto cântico, vale a pena perguntar porque é que a amada tarda em abrir a porta ao seu amado. Quer isto dizer que deixou de o amar, que o seu amor se apagou? (resposta: Não, porque: ver versículos 5, 2a e 5, 4b).
 
-Perguntemos aos participantes se, ao não ouvir os pais; ao fazer mal aos mais próximos, deixamos de amá-los. Ao pecar, deixamos de amar a Deus?
+Perguntemos aos participantes se, quando não obedecemos aos pais ou fazemos mal aos que nos são mais próximos, deixamos de os amar. Quando pecamos, deixamos de amar a Deus?
 
-Bem, nem sempre tem que ser assim. Afinal, mais de um de nós, ao não ser obediente aos pais, não quer de imediato o melhor para eles. Se amamos alguém, não é tão fácil eliminar esse amor de nós. Sim, às vezes o escondemos com outros assuntos, problemas que nos parecem mais importantes. Mas é preciso trabalhar muito para eliminar o amor de nós completamente. Da mesma forma que é preciso esforçar-se muito para encontrar esse amor – assim como a amada se esforça muito procurando no início do livro seu amado. (Muito bom se o que escrevi acima saísse durante a conversa, e não fosse apenas uma palestra do animador.)
+Ora, não tem de ser necessariamente assim. Afinal, muitos de nós, quando desobedecem aos pais, não querem logo o melhor para eles. Se amamos alguém, não é assim tão fácil arrancar de nós esse amor. É verdade que às vezes o encobrimos com outros assuntos, com problemas que nos parecem mais importantes. Mas é preciso esforçar-se muito para arrancar completamente o amor de dentro de nós. Tal como é preciso esforçar-se muito para encontrar esse amor – como a amada, que no início do livro tanto se cansa à procura do seu amado. (Seria muito bom que o que escrevi acima surgisse durante a conversa, e não fosse apenas uma palestra do animador.)
 
-Por que chegamos ao amor a partir de um estado de carência, de vazio?
-=====================================================================
+Porque chegamos ao amor a partir de um estado de falta, de vazio?
+=================================================================
 
-Durante a conversa, tentemos responder a esta pergunta. Coloquemos diante dos participantes 2 possibilidades:
+Durante a conversa, procuremos responder a esta pergunta. Ponhamos diante dos participantes 2 possibilidades:
 
-* o amor chega de repente, inesperadamente e assim permanece conosco até o fim;
-* o amor pode chegar às vezes de repente e inesperadamente, mas é preciso esforçar-se e trabalhar para que ele não vá embora; e na maioria dos casos, é preciso procurar muito para encontrá-lo
+* o amor chega de repente, inesperadamente, e assim permanece connosco até ao fim;
+* o amor pode chegar, e às vezes chega, de repente e inesperadamente, mas é preciso esforçar-se e trabalhar para que não se vá embora; e, na maioria dos casos, é preciso procurar muito para o encontrar
 
-Que com base no texto do Cântico dos Cânticos, em suas intuições, tentem dizer qual opção seria mais próxima da verdadeira definição do amor e por que é assim.
+Que, com base no texto do Cântico dos Cânticos e nas suas intuições, procurem dizer qual das opções estaria mais próxima da verdadeira definição de amor, e porquê.
 
-Quando já os convencermos de que a opção 2 é a correta, tentemos tirar conclusões dessas afirmações. As conclusões referir-se-ão a 2 planos de interpretação: dimensão homem – homem e dimensão homem – Deus (aqui também Igreja – Deus).
+Quando os tivermos convencido de que a opção certa é a 2, procuremos tirar conclusões destas afirmações. As conclusões dirão respeito a 2 planos de interpretação: a dimensão homem – homem e a dimensão homem – Deus (aqui também Igreja – Deus).
 
 Perguntas para os participantes. Na dimensão homem – homem:
 
-* Considero realmente que o amor deve ser buscado ou espero por ele como uma princesa trancada numa torre esperando o príncipe que a salvará?
+* Penso realmente que o amor deve ser procurado, ou espero por ele como uma princesa fechada numa torre à espera do príncipe que a venha salvar?
 
-* Não acreditamos demais nos contos querendo ver o amor tal como é descrito neles?
+* Não acreditamos demasiado nos contos de fadas, querendo ver o amor tal como é descrito neles?
 
-* Podemos conectar a palavra "amor" com a palavra "trabalho", "esforço", "fadiga" ou a associamos apenas a um estado de felicidade que cai sobre nós e não requer nenhum trabalho da nossa parte?
+* Somos capazes de ligar a palavra "amor" às palavras "trabalho", "fadiga", "esforço", ou associamo-la apenas a um estado de felicidade que nos cai em cima e não exige de nós trabalho nenhum?
 
 Na dimensão homem – Deus:
 
-* O simples fato de falar de amor na igreja pode despertar em mim esse amor por Deus? Ao ler muitas vezes o "hino ao amor" de São Paulo, tenho necessariamente que amar forte e verdadeiramente a Deus?
+* Basta falar de amor na igreja para que esse amor a Deus desperte em mim? Se ler muitas vezes o "hino ao amor" de São Paulo, isso quer dizer que amo forçosamente a Deus com força e verdade?
 
-* O fato de sermos membros da igreja significa automaticamente que amamos a Deus?
+* O facto de sermos membros da Igreja significa automaticamente que amamos a Deus?
 
-Acho que vale a pena observar esses problemas especialmente na dimensão homem – Deus. Que os participantes estejam conscientes após esta reunião do trabalho a ser realizado para amar. Cada um de nós individualmente deve partir em busca de Deus e descobrir por si mesmo esse amor em si. Ninguém fará isso por nós. Isso deve ser feito por cada um de nós. Claro, o exemplo da amada mostra que o amor encontrado uma vez não dura imutável o tempo todo. Sempre haverá um momento em que teremos que repentinamente (assim como a amada) partir novamente em busca do nosso amor. E pode acontecer que essa segunda busca seja mais difícil e mais dolorosa que a primeira.
+Penso que vale a pena olhar para estas questões, sobretudo na dimensão homem – Deus. Que os participantes, depois deste encontro, tenham consciência do trabalho que é preciso fazer para amar. Cada um de nós, pessoalmente, tem de partir à procura de Deus e descobrir por si mesmo esse amor dentro de si. Ninguém o fará por nós. Cada um de nós tem de o fazer. Claro que o exemplo da amada mostra que o amor, uma vez encontrado, não permanece sempre igual. Haverá sempre um momento em que teremos de repente (tal como a amada) de partir de novo à procura do nosso amor. E pode acontecer que esta segunda procura seja mais difícil e mais dolorosa do que a primeira.
 
 Oração final
 ============
 
-Oração de pedido por força para caminhar pelo caminho do amor, por forças para sua busca incessante.
+Oração para pedir força para seguir pelo caminho do amor e forças para o procurar sem cessar.
