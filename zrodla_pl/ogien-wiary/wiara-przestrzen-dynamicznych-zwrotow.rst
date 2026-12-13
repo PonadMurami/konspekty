@@ -21,27 +21,27 @@ Spotkanie z~drugim człowiekiem zaczynające się od znaku krzyża jest czymś, 
 Wprowadzenie dla animatora
 ==========================
 
-Z racji, że spotkanie wymaga przekroczenia "ugłaskanego katolicyzmu", trzeba na to uwrażliwić animatorów, że muszą stworzyć taką atmosferę otwartości już od pierwszych minut spotkania, aby ludzie poczuli się zachęceni i~docenili wartość pogadania o~tym jak jest, a~nie o~tym jak powinno być. Warto powiedzieć, że właśnie po to przyjeżdżamy na rekolekcje, że jesteśmy w~takim gronie gdzie ufamy wzajemnie sobie, że gdy ktoś coś mówi to nie dlatego, że nie kocha Boga, tylko dlatego, że chce razem z~grupą szukać odpowiedzi. Ocieramy się moim zdaniem o~jakieś sedno tego czym jest animatorstwo. Dużo od animatorów wymagamy. To nie jest konspekt do poprowadzenia czytając go jak scenariusz. W~zasadzie o~tym co tutaj napisałem jest sobota I, ale animatorzy muszą już teraz tworzyć taką atmosferę. Oficjalnym momentem przejścia do tego jest homilia ks. Jarka.
+Z racji, że spotkanie wymaga przekroczenia "ugłaskanego katolicyzmu", trzeba na to uwrażliwić animatorów, że muszą stworzyć taką atmosferę otwartości już od pierwszych minut spotkania, aby ludzie poczuli się zachęceni i~docenili wartość pogadania o~tym, jak jest, a~nie o~tym, jak powinno być. Warto powiedzieć, że właśnie po to przyjeżdżamy na rekolekcje, że jesteśmy w~takim gronie, gdzie ufamy wzajemnie sobie, że gdy ktoś coś mówi, to nie dlatego, że nie kocha Boga, tylko dlatego, że chce razem z~grupą szukać odpowiedzi. Ocieramy się moim zdaniem o~jakieś sedno tego, czym jest animatorstwo. Dużo od animatorów wymagamy. To nie jest konspekt do poprowadzenia czytając go jak scenariusz. W~zasadzie o~tym, co tutaj napisałem jest sobota I, ale animatorzy muszą już teraz tworzyć taką atmosferę. Oficjalnym momentem przejścia do tego jest homilia ks. Jarka.
 
 Wprowadzenie
 ============
 
-Wprowadzenie wspólne będzie przed spotkaniami i~tam będzie dużo powiedziane o~samych rekolekcjach. Tutaj proponuje wprowadzić nie tyle do spotkania co do spotkania grupowego. Nawiązać do słów z~wprowadzenia:
+Wprowadzenie wspólne będzie przed spotkaniami i~tam będzie dużo powiedziane o~samych rekolekcjach. Tutaj proponuję wprowadzić nie tyle do spotkania, co do spotkania grupowego. Nawiązać do słów z~wprowadzenia:
 
-   Czasami gdy czytacie jakąś ulubioną książkę, albo oglądacie film to rodzi się taka prosta myśl: "też chciałabym/chciałbym przeżyć w~życiu coś niespotykanego, niezwykłego". To dobre marzenia. Spróbujmy przez te trzy dni nie tylko marzyć, ale i~działać. Może się nie uda być drugim Frodo Bagginsem, Harrym Potterem  albo Bellą ze Zmierzchu, ale może.....To właśnie to "może" nas tu zebrało....
+   Czasami gdy czytacie jakąś ulubioną książkę, albo oglądacie film, to rodzi się taka prosta myśl: "też chciałabym/chciałbym przeżyć w~życiu coś niespotykanego, niezwykłego". To dobre marzenia. Spróbujmy przez te trzy dni nie tylko marzyć, ale i~działać. Może się nie uda być drugim Frodo Bagginsem, Harrym Potterem albo Bellą ze Zmierzchu, ale może... To właśnie to "może" nas tu zebrało...
 
-Rekolekcje nie mają magii i~cudownych mocy...ale mają małą grupę :). To jest miejsce gdzie jeżeli zaufamy sobie i~potraktujemy je (i siebie wzajemnie) serio to zapamiętamy je do końca życia. Co to znaczy serio? Serio tzn. bez ściemy. Nie znaczy to, że musimy mówić wszystko jak na spowiedzi, ale znaczy to, że chcemy mówić tak jak jest, a~nie tak jakbyśmy chcieli żeby było.
+Rekolekcje nie mają magii i~cudownych mocy... ale mają małą grupę :). To jest miejsce, gdzie jeżeli zaufamy sobie i~potraktujemy je (i siebie wzajemnie) serio, to zapamiętamy je do końca życia. Co to znaczy serio? Serio tzn. bez ściemy. Nie znaczy to, że musimy mówić wszystko jak na spowiedzi, ale znaczy to, że chcemy mówić tak, jak jest, a~nie tak, jakbyśmy chcieli, żeby było.
 
 .. note:: To jest miejsce na pierwsze świadectwo (5-7 zdań) animatora dot. tego co się stało, gdy Boga potraktował serio
 
 Wiara nie jest monolitem
 ========================
 
-Przykłady wydarzeń z~życia odkrywane dzięki różnym wykresom funkcji ;). Uczestnicy sami próbują wymyślać o~jaką życiową sytuację może chodzić.
+Przykłady wydarzeń z~życia odkrywane dzięki różnym wykresom funkcji ;). Uczestnicy sami próbują wymyślać, o~jaką życiową sytuację może chodzić.
 
 .. note:: Proponujemy rysować te wykresy w~czasie spotkania. Na zasadzie "Gdybym wam narysował coś takiego, to jakbyście mogli to zinterpretować?". Takie podejście ułatwi wam interakcje z~uczestnikami i~spotkanie będzie bardziej dynamiczne niż gdybyście robili im pokaz slajdów.
 
-Przyjrzyjcie się tym wykresom. Wyobraźcie sobie, że one obrazują nasz stosunek  do  różnych  wydarzeń  w~ naszym  życiu.  Ustalmy, że gdy wykres pnie się do góry oznacza to wzrost zainteresowania danym wydarzeniem (przeżywamy je "mocniej"), analogicznie gdy opada następuje spadek zainteresowania. Wykres ponad osią poziomą dodatkowo symbolizuje to, że wydarzenie o~którym mowa jest ważne i~istotne dla nas. Spróbujmy, przyglądając się tym trzem wykresom podać przykłady trzech takich sytuacji.
+Przyjrzyjcie się tym wykresom. Wyobraźcie sobie, że one obrazują nasz stosunek do różnych wydarzeń w~naszym życiu. Ustalmy, że gdy wykres pnie się do góry, oznacza to wzrost zainteresowania danym wydarzeniem (przeżywamy je "mocniej"), analogicznie gdy opada, następuje spadek zainteresowania. Wykres ponad osią poziomą dodatkowo symbolizuje to, że wydarzenie, o~którym mowa, jest ważne i~istotne dla nas. Spróbujmy, przyglądając się tym trzem wykresom, podać przykłady trzech takich sytuacji.
 
 .. image:: wykres1.*
    :align: center
@@ -49,7 +49,7 @@ Przyjrzyjcie się tym wykresom. Wyobraźcie sobie, że one obrazują nasz stosun
 * kiedy pojawia się uczucie typu "ani mnie to ziębi ani grzeje"?
 
 PRZYKŁAD:
-   kiedy benzyna drożeje, a~ja nie mam samochodu; kiedy bankrutuje Grecja i~cała Europa załamuje ręce - ale czy mnie w~tej małej wiosce to dotyczy? ; wszyscy coś mówią o~jakimś kryzysie gospodarczym, że największy i~najbardziej uciążliwy - ale co z~tego dla mnie, młodego, wynika?
+   kiedy benzyna drożeje, a~ja nie mam samochodu; kiedy bankrutuje Grecja i~cała Europa załamuje ręce - ale czy mnie w~tej małej wiosce to dotyczy?; wszyscy coś mówią o~jakimś kryzysie gospodarczym, że największy i~najbardziej uciążliwy - ale co z~tego dla mnie, młodego, wynika?
 
 .. image:: wykres2.*
    :align: center
@@ -57,10 +57,10 @@ PRZYKŁAD:
 * kiedy czegoś się spodziewam, czegoś oczekuję i~dostaję coś zgoła innego, co mnie rozczarowuje?
 
 PRZYKŁAD:
-   start w~nowej szkole, przekonywania rodziców i~wszystkich dookoła typu "No teraz to się zacznie prawdziwa nauka! Zobaczysz, nie będzie już jak dotychczas"; budujące przekonanie o~tym, że rozpoczyna się nowy, ważniejszy!, etap życia; własne oczekiwania związane z~nowa sytuacją, nowymi ludźmi, obowiązkami ale i~przygodami i...konfrontacja z~rzeczywistością (brak wsparcia ze strony nauczycieli, brak akceptacji wśród rówieśników, słabsze wyniki itp., zawiedzione oczekiwania co do szkolnych "atrakcji" itp.)
+   start w~nowej szkole, przekonywania rodziców i~wszystkich dookoła typu "No teraz to się zacznie prawdziwa nauka! Zobaczysz, nie będzie już jak dotychczas"; budujące przekonanie o~tym, że rozpoczyna się nowy, ważniejszy!, etap życia; własne oczekiwania związane z~nową sytuacją, nowymi ludźmi, obowiązkami, ale i~przygodami i...konfrontacja z~rzeczywistością (brak wsparcia ze strony nauczycieli, brak akceptacji wśród rówieśników, słabsze wyniki itp., zawiedzione oczekiwania co do szkolnych "atrakcji" itp.)
 
 PRZYKŁAD:
-   dużo szumu związanego np. z~egzaminem maturalnym i~jednoczesne zniechęcenie młodych: "Matura to bzdura"; "Twoje miejsce na ziemi tłumaczy zaliczona matura na pięć?" kontra "Co Ty jesteś wart bez matury?"; - wiem, że to ważne ale mam też poczucie że to i~tak tylko jakiś mały krok, bo co z~tego że dzięki niej dostanę się na studia, skoro i~tak nikt nie da mi pracy? Inni olewają maturę, wyjeżdżają za granicę i~też żyją...
+   dużo szumu związanego np. z~egzaminem maturalnym i~jednoczesne zniechęcenie młodych: "Matura to bzdura"; "Twoje miejsce na ziemi tłumaczy zaliczona matura na pięć?" kontra "Co Ty jesteś wart bez matury?"; - wiem, że to ważne, ale mam też poczucie, że to i~tak tylko jakiś mały krok, bo co z~tego, że dzięki niej dostanę się na studia, skoro i~tak nikt nie da mi pracy? Inni olewają maturę, wyjeżdżają za granicę i~też żyją...
 
 .. image:: wykres3.*
    :align: center
@@ -83,7 +83,7 @@ A teraz, mając w~pamięci te wykresy, przeczytajmy fragment PŚ, który także 
 
 * Czy uczniowie Jezusa zawsze widzieli w~nim wielkie rzeczy i~pokładali w~nim wiarę?
 
-Skoro nie to spróbujmy prześledzić jak to wyglądało na przestrzeni 33 lat jego ziemskiego życia.
+Skoro nie, to spróbujmy prześledzić, jak to wyglądało na przestrzeni 33 lat jego ziemskiego życia.
 
 .. image:: wykres4.*
    :align: center
@@ -94,14 +94,14 @@ Skoro nie to spróbujmy prześledzić jak to wyglądało na przestrzeni 33 lat j
 
 * Od czego zaczyna się odbiór Jezusa przez ludzi? (Narodziny!)
 * Czy było to coś spektakularnego czy coś zwykłego? (no przecież aniołowie, Gloria!, gwiazda betlejemska! Były fajerwerki)
-* Ok...zatem zaczynamy od dosyć wysokiego skoku do góry
+* Ok... zatem zaczynamy od dosyć wysokiego skoku do góry
 * A~co było potem? (No właśnie nic. Przez 30 lat nic. Tylko urwis został w~świątyni, ale to nie było spektakularne)
 * A~po 30 latach co się stało? (Chrzest Jezusa!)
-* Czy był spektakularny? (No ba! Głos z~nieba nie zdarza się na codzień)
-* itd (inwencja twórcza animatora mile widziana, ale nie streszczajmy całej Ewangelii)
+* Czy był spektakularny? (No ba! Głos z~nieba nie zdarza się na co dzień)
+* itd. (inwencja twórcza animatora mile widziana, ale nie streszczajmy całej Ewangelii)
 
 Wniosek dotyczący ostatnich dni Jezusa przed Emaus:
-   Jezus opowiada przypowieści, wskrzesza Łazarza, wjeżdża uroczyście do Jerozolimy, idą za nim tłumy i~kilka dni później jest wyszydzony i~zabity. 180 stopniowy zwrot akcji w~kilka dni, a~historia trwała 3 lata.
+   Jezus opowiada przypowieści, wskrzesza Łazarza, wjeżdża uroczyście do Jerozolimy, idą za nim tłumy i~kilka dni później jest wyszydzony i~zabity. 180-stopniowy zwrot akcji w~kilka dni, a~historia trwała 3 lata.
 
 Dobre rozczarowanie, bo odskocznią w~górę!
 ==========================================
@@ -133,14 +133,14 @@ Kładziemy na stole kartkę ze słowami "ZMARTWYCHWSTANIE TO DUŻO SZUMU O~NIC"
 
 * A~o~tym co myślicie? Zgadzacie się z~tym? Dlaczego tak/nie?
 
-* A~nawet jeśli sami czujemy, że nie, to czy możemy powiedzieć że tak myślą niektórzy? Dlaczego tak myślą?
+* A~nawet jeśli sami czujemy, że nie, to czy możemy powiedzieć, że tak myślą niektórzy? Dlaczego tak myślą?
 
 Wnioski
 =======
 
-Trudno nam sobie poradzić ze zmartwychwstaniem. Mamy świadomość doniosłości tego wydarzenia, wciąż ktoś cytuje św. Pawła, że "jeżeli Chrystus nie zmartwychwstał, daremna jest nasza wiara"; wciąż ktoś powtarza że Wielkanoc to najważniejsze dla chrześcijan święta...ale czy ja to dźwigam? Czy ja to przyjmuję? Czy to faktycznie jest dla mnie ważne? Czy ja tego chcę? I~nie chodzi o~to żeby teraz na te wszystkie pytania odpowiedzieć twierdząco, ale aby chcieć stanąć w~prawdzie i~uświadomić sobie że MOGĘ nie rozumieć, nie przyjmować, nie dźwigać, ale nie powinienem odpuszczać, być obojętnym. Każdy z~nas czuje, że jego osobista wiara jest czymś dla niego ważnym. A~o~rzeczy ważne warto,a nawet trzeba walczyć.
+Trudno nam sobie poradzić ze zmartwychwstaniem. Mamy świadomość doniosłości tego wydarzenia, wciąż ktoś cytuje św. Pawła, że "jeżeli Chrystus nie zmartwychwstał, daremna jest nasza wiara"; wciąż ktoś powtarza, że Wielkanoc to najważniejsze dla chrześcijan święta... ale czy ja to dźwigam? Czy ja to przyjmuję? Czy to faktycznie jest dla mnie ważne? Czy ja tego chcę? I~nie chodzi o~to, żeby teraz na te wszystkie pytania odpowiedzieć twierdząco, ale aby chcieć stanąć w~prawdzie i~uświadomić sobie, że MOGĘ nie rozumieć, nie przyjmować, nie dźwigać, ale nie powinienem odpuszczać, być obojętnym. Każdy z~nas czuje, że jego osobista wiara jest czymś dla niego ważnym. A~o~rzeczy ważne warto, a~nawet trzeba walczyć.
 
-* Czy chcielibyście,aby to inaczej wyglądało? Czy chcielibyście więcej?
+* Czy chcielibyście, aby to inaczej wyglądało? Czy chcielibyście więcej?
 
 * Czy chcielibyście bardziej?
 
@@ -155,4 +155,4 @@ Czy jesteś gotowy/a krzyczeć tak do osoby, która potraktuje ten krzyk bardzo 
 Zastosowanie i~modlitwa
 =======================
 
-U progu tych rekolekcji chciejmy, bogatsi o~to co powiedzieliśmy sobie na tym spotkaniu, prosić Boga w~modlitwie. Nie bójmy się wypowiedzieć na głos swoich próśb. Pamiętajmy też o~tym, że tworząc małą grupę chcemy też pamiętać w~modlitwie o~sobie nawzajem.
+U progu tych rekolekcji chciejmy, bogatsi o~to, co powiedzieliśmy sobie na tym spotkaniu, prosić Boga w~modlitwie. Nie bójmy się wypowiedzieć na głos swoich próśb. Pamiętajmy też o~tym, że tworząc małą grupę, chcemy też pamiętać w~modlitwie o~sobie nawzajem.
