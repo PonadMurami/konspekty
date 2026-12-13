@@ -7,14 +7,14 @@ Rencontre 2 - Les gens du Cénacle
 Matériel
 ==================================
 
-Petits papiers avec des comparaisons écrites concernant la foi - "Tu présenterais la foi que tu désires avoir...", carte mentale "Je respecte Dieu donc..." à remplir
+Petits papiers sur lesquels sont écrites des comparaisons concernant la foi - "La foi que tu désires avoir, la représenterais-tu...", carte mentale "Je respecte Dieu donc..." à remplir
 
 ==================================
 Objectif
 ==================================
 
-1. Permettre de considérer pieusement au sujet de Dieu des concepts tels que "déception", "froid" sans sentiment de culpabilité.
-2. Convaincre les gens que dans la foi, 3 mots du cœur d'une foi vraiment brisée valent mieux que cent un hymnes chantés debout.
+1. Admettre, dans une réflexion pieuse sur Dieu, des notions telles que "déception" ou "froid", sans sentiment de culpabilité.
+2. Convaincre les gens que, dans la foi, 3 mots venus du cœur, d'une foi qui chancelle vraiment, valent mieux que cent un hymnes chantés debout.
 
 ====================================
 Prière du soir et laudes
@@ -23,55 +23,55 @@ Prière du soir et laudes
 Partage - remarques, questions, suggestions, sentiments - à retenir pour le briefing de la diaconie de prière
 
 =========================================
-Le Cénacle pas seulement des apôtres
+Le Cénacle, pas seulement des apôtres
 =========================================
 
 Regardons les disciples et leur situation après la résurrection de Jésus :
 
-	Le soir de ce même jour qui était le premier de la semaine, alors que, par crainte des Juifs, les portes de la maison où se trouvaient les disciples étaient verrouillées, Jésus vint, il se tint au milieu d'eux et il leur dit : « La paix soit avec vous. » Tout en parlant, il leur montra ses mains et son côté. En voyant le Seigneur, les disciples furent tout à la joie. Alors, à nouveau, Jésus leur dit : « La paix soit avec vous. De même que le Père m'a envoyé, moi aussi, je vous envoie. » Ayant ainsi parlé, il souffla sur eux et il leur dit : « Recevez l'Esprit Saint. Tout homme à qui vous remettrez ses péchés, ils lui seront remis ; tout homme à qui vous maintiendrez ses péchés, ils lui seront maintenus. »
+	Le soir venu, en ce premier jour de la semaine, alors que les portes du lieu où se trouvaient les disciples étaient verrouillées par crainte des Juifs, Jésus vint, et il était là au milieu d'eux. Il leur dit : « La paix soit avec vous ! » Après cette parole, il leur montra ses mains et son côté. Les disciples furent remplis de joie en voyant le Seigneur. Jésus leur dit de nouveau : « La paix soit avec vous ! De même que le Père m'a envoyé, moi aussi, je vous envoie. » Ayant ainsi parlé, il souffla sur eux et il leur dit : « Recevez l'Esprit Saint. À qui vous remettrez ses péchés, ils seront remis ; à qui vous maintiendrez ses péchés, ils seront maintenus. »
 
 	-- Jn 20, 19-23
 
-Réfléchissons à l'état des disciples qui émerge de ce fragment, quelles émotions les accompagnent : Peur, réflexion "Et maintenant ? Que va-t-il advenir de nous ?", peut-être aussi déception, sentiment de défaite...
+Réfléchissons à l'état des disciples tel qu'il ressort de ce passage, aux émotions qui les habitent : Peur, réflexion "Et maintenant ? Que va-t-il advenir de nous ?", peut-être aussi déception, sentiment de défaite...
 
-* Ces sentiments nous sont-ils d'une certaine manière proches en matière de foi ? Nous sentons-nous parfois ainsi nous-mêmes ?
+* Ces sentiments nous sont-ils, d'une manière ou d'une autre, familiers dans notre foi ? Nous sentons-nous parfois ainsi nous-mêmes ?
 
 * Avons-nous l'impression que parfois dans notre foi quelque chose "n'a pas collé" ou "ne colle pas" comme il faut ?
 
 * Attendons-nous quelque chose dans notre foi ?
 
-* Quelle foi voudrions-nous avoir ? Peux-tu la décrire d'une certaine manière ? (nous développons la question dans la dynamique décrite ci-dessous)
+* Quelle foi voudrions-nous avoir ? Peux-tu la décrire d'une manière ou d'une autre ? (nous développons la question dans la dynamique décrite ci-dessous)
 
-Ma foi est une affaire terriblement personnelle. Il est difficile d'en parler pour cette raison. Nous avons noté sur une feuille les questions suivantes :
+Ma foi est une affaire terriblement personnelle. C'est pourquoi il est difficile d'en parler. Nous avons noté sur une feuille les questions suivantes :
 
-	* Présenterais-tu la foi que tu désires avoir plutôt comme un rocher ou comme du feu ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme un sage sur un livre ou comme une personne de prière fervente ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme un Hymne de louange en l'honneur de la Création ou comme une humble supplication ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme une cloche de la cathédrale résonnant largement ou comme une mère apprenant à sa fille le Notre Père ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme un questionnement incessant ou comme l'obtention de réponses ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme la conquête du monde ou comme la fuite du monde ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme un lac qui est pour les autres ou comme un torrent impétueux se frayant un chemin à travers les rochers ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme "tu es Rambo" ou "tu es un séminariste pieux" ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme marcher sur l'eau ou servir son gendre ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme Cœur ou Raison ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme grimper au sommet ou contempler les vues au sommet ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme le respect scrupuleux de la loi ou sa création, sa découverte ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme "pour la danse" ou "pour le chapelet" ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme le chant traditionnel des heures ou le chant de chansons avec batterie à l'Église ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme de longues discussions et méditations ou des moments d'exaltation, comme un éclat de lumière ?
-	* Présenterais-tu la foi que tu désires avoir plutôt comme une confiance d'enfant ou un doute de Thomas ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme un rocher ou comme du feu ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme un sage penché sur un livre ou comme une personne de prière fervente ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme un Hymne de louange en l'honneur de la Création ou comme une humble supplication ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme la grande cloche Sigismond qui retentit au loin ou comme une mère qui apprend le Notre Père à sa fille ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme un questionnement incessant ou comme l'obtention de réponses ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme la conquête du monde ou comme la fuite du monde ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme un lac qui est pour les autres ou comme un torrent impétueux se frayant un chemin à travers les rochers ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme "tu es Rambo" ou "tu es un séminariste pieux" ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme la marche sur l'eau ou le service rendu à son gendre ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme Cœur ou Raison ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme l'ascension vers le sommet ou la contemplation du paysage au sommet ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme le respect scrupuleux de la loi ou sa création, sa découverte ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme "pour la danse" ou "pour le chapelet" ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme le chant traditionnel du petit office de la Vierge ou des chansons accompagnées à la batterie à l'église ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme de longues discussions et méditations ou des moments d'exaltation, comme un éclat de lumière ?
+	* La foi que tu désires avoir, la représenterais-tu plutôt comme une confiance d'enfant ou un doute de Thomas ?
 
 .. note:: l'animateur étale les papiers sur la table.
 
-Bien sûr, aucune de ces choses ne s'exclut mutuellement - il n'y a pas ici de bonne et de mauvaise réponse, ou de meilleure ou de pire - mais même le placement intuitif des accents aidera à raconter ce qu'il y a dans le cœur.
+Bien sûr, aucune de ces choses ne s'exclut mutuellement - il n'y a pas ici de bonne et de mauvaise réponse, ou de meilleure ou de pire - mais même le fait de mettre intuitivement l'accent sur l'un ou l'autre aidera à dire ce qu'on a dans le cœur.
 
-Nous demandons que chaque participant choisisse deux (une ?) questions et les pose à deux personnes (une personne ?) du groupe. Attention ! Que notre maturité pour la communauté s'exprime dans le souci que chaque personne ait la possibilité de donner une réponse à la question. Que chaque question soit utilisée au max 1 fois. Il vaut la peine de poser une question d'approfondissement "et pourquoi ?". Nous soulignons que nous ne parlons pas de comment est notre foi mais de quelle foi **nous voudrions avoir** !
+Nous demandons que chaque participant choisisse deux (une ?) questions et les pose à deux personnes (une personne ?) du groupe. Attention ! Que notre maturité communautaire s'exprime par le souci que chacun ait la possibilité de répondre à une question. Que chaque question ne soit utilisée qu'une fois au maximum. Il vaut la peine de poser une question d'approfondissement : "et pourquoi ?". Nous soulignons que nous ne parlons pas de ce qu'est notre foi, mais de la foi que **nous voudrions avoir** !
 
-Ce sont des désirs qui sont profondément en nous, c'est pourquoi il est difficile de les nommer, mais peut-être que ces papiers nous ont aidés d'une certaine manière en cela. Si nous disons que nous voulons quelque chose... cela signifie que nous l'attendons. Pourquoi attendons-nous ? Pourquoi le bon Dieu nous fait-il attendre quelque chose qui est sûrement bon ? Pourquoi ne l'avons-nous pas déjà maintenant ?
+Ce sont des désirs enfouis au fond de nous, c'est pourquoi il est difficile de les nommer, mais peut-être que ces papiers nous y ont un peu aidés. Si nous disons que nous voulons quelque chose... cela signifie que nous l'attendons. Pourquoi attendons-nous ? Pourquoi le bon Dieu nous fait-il attendre quelque chose qui est sûrement bon ? Pourquoi ne l'avons-nous pas déjà maintenant ?
 
 NOUS NE SAVONS PAS ! (nota bene : choc ? L'Église ne sait pas quelque chose ?) Mais nous n'avons pas besoin de le savoir. Apparemment tel est le plan de Dieu, car...
 
-..ce n'est sans doute rien d'anormal puisque les apôtres au Cénacle attendent aussi (allo ! Les plus durs sous le soleil, la première Église). Nous sommes dans une situation très similaire - tout comme les disciples de Jésus - nous sommes des GENS DU CÉNACLE. Des gens au début de quelque chose de nouveau. Des gens qui attendent, qui désirent en sortir et "aller dans le monde entier" (car tel est le cœur de l'homme - créé pour agir), mais qui manquent de courage, de savoir comment s'y prendre et aborder cela, ce qui fait qu'ils se sentent parfois perdus dans leur foi.
+..ce n'est sans doute rien d'anormal puisque les apôtres au Cénacle attendent aussi (allô ! Les plus solides qui soient, la première Église). Nous sommes dans une situation très similaire - tout comme les disciples de Jésus - nous sommes des GENS DU CÉNACLE. Des gens au début de quelque chose de nouveau. Des gens qui attendent, qui désirent en sortir et "aller dans le monde entier" (car tel est le cœur de l'homme - créé pour agir), mais qui manquent de courage et ne savent pas comment s'y prendre, ce qui fait qu'ils se sentent parfois perdus dans leur foi.
 
 =========================================
 Révolte ! Sortie ! Courage !
@@ -79,33 +79,33 @@ Révolte ! Sortie ! Courage !
 
 Peut-on sortir de ce cénacle ? Peut-on percer ses murs ?
 
-* La vie exceptionnelle est-elle une grâce spéciale et seuls certains ont une chance pour elle ?
+* Une vie exceptionnelle est-elle une grâce spéciale, à laquelle seuls certains peuvent prétendre ?
 
 * Pouvons-nous désirer une vie extraordinaire ? La désirons-nous ?
 
-Non seulement nous pouvons désirer ! Elle nous est en principe promise et pas par n'importe qui. Lisons
+Non seulement nous pouvons la désirer ! Elle nous est même, en fait, promise, et pas par n'importe qui. Lisons
 
 	Amen, amen, je vous le dis : celui qui croit en moi fera les œuvres que je fais. Il en fera même de plus grandes, parce que je pars vers le Père
 
 	-- Jn 14, 12
 
-* Qu'est-ce que cela signifie plus grandes que celles-ci ? C'est-à-dire lesquelles ? (marcher sur l'eau par exemple)
+* Que signifie "plus grandes" ? Plus grandes que lesquelles ? (marcher sur l'eau par exemple)
 
-* Comment nous sentons-nous avec une telle promesse de Jésus ? Qu'est-ce qu'elle signifie pour moi ?
+* Comment accueillons-nous une telle promesse de Jésus ? Que signifie-t-elle pour moi ?
 
-Qu'est-ce que cela signifie des œuvres plus grandes ? Le Seigneur Jésus encourage-t-il les presque 7 milliards de personnes vivantes à ce que chacune d'elles commence simultanément à déplacer des montagnes ? Cela introduirait un léger chaos.
+Que signifie "des œuvres plus grandes" ? Le Seigneur Jésus encourage-t-il les presque 7 milliards d'habitants de la terre à se mettre tous en même temps à déplacer des montagnes ? Cela créerait un léger chaos.
 
 * Que peuvent donc être ces "œuvres plus grandes" dont parle Jésus ?
 
-Il n'y a pas trop de profit spirituel à déplacer des montagnes. Il est difficile de déterminer ce que Jésus a à l'esprit - on sait seulement que cela doit être quelque chose de vraiment extra. Une chose est sûre - chaque croyant doit accomplir de grandes choses, significatives, importantes. Jésus a le pouvoir de rendre sa vie pertinente. Pour aller et littéralement "accomplir des œuvres", et non se faufiler dans la vie en douce.
+Déplacer des montagnes n'apporte pas grand profit spirituel. Il est difficile de déterminer ce que Jésus a à l'esprit - on sait seulement que cela doit être quelque chose de vraiment extra. Une chose est sûre - chaque croyant doit accomplir de grandes choses, significatives, importantes. Jésus a le pouvoir de donner du poids à sa vie. Pour qu'il aille littéralement "accomplir des œuvres", au lieu de traverser la vie en rasant les murs.
 
-* Comment gagner une telle foi ?
+* Comment acquérir une telle foi ?
 
 * Qu'y a-t-il entre l'enfermement dans le cénacle et cette joie de vivre ? (L'Esprit ! Sa venue !)
 
-Les apôtres, qui sont allés dans le monde entier connu d'eux et ont annoncé Jésus dans des langues qu'ils ne comprenaient même pas auparavant. Ils n'étaient pas parfaits. Ils se sont cachés dans le cénacle ! Ils n'ont pas compris son enseignement ! Ils ont déçu le maître (ils n'étaient pas sous la croix) ! Pour parler franchement, ils ont gaffé partout où c'était possible. Mais... ils étaient ouverts à l'Esprit et ils étaient **vrais** (par exemple, Thomas : s'il a un doute il ne montre pas les dents et n'opine pas, mais il balance tout de go - je ne croirai pas tant que je ne verrai pas !)
+Les apôtres, qui sont allés dans tout le monde qu'ils connaissaient et ont annoncé Jésus dans des langues qu'ils ne comprenaient même pas auparavant. Ils n'étaient pas parfaits. Ils se sont cachés dans le cénacle ! Ils n'ont pas compris son enseignement ! Ils ont déçu le Maître (ils n'étaient pas sous la croix) ! Pour parler franchement, ils ont gaffé partout où c'était possible. Mais... ils étaient ouverts à l'Esprit et ils étaient **vrais** (par exemple, Thomas : s'il a un doute, il ne fait pas semblant de sourire en acquiesçant, mais il dit les choses carrément - je ne croirai pas tant que je ne verrai pas !)
 
-Puisqu'ils ont pu être ainsi, nous le pouvons aussi. Ce n'est rien d'anormal si nous avons des problèmes avec la foi, le problème est que nous nous fermons à l'Auteur de Tout Mouvement.
+S'ils ont pu être ainsi, nous le pouvons aussi. Ce n'est rien d'anormal si nous avons des problèmes avec la foi, le problème est que nous nous fermons à l'Auteur de Tout Mouvement.
 
 ==================================================
 Pour que tu sois toi-même - Désir de Dieu lui-même
@@ -115,11 +115,11 @@ Voyons deux attitudes :
 
 .. note:: Exemple pour l'animateur, pour comprendre l'esprit. Adapter à l'âge du groupe : "Seigneur Dieu il est fantastique cet enseignement sur les relations prénuptiales ! Je l'adore ! Mais bon... tu sais comment c'est" vs "Seigneur Dieu je ne pige pas Ton enseignement et l'Église et ça me tape sur les nerfs ! Aide-moi à comprendre, parce que je n'y arriverai pas"
 
-* Quelle attitude associes-tu à l'humilité ? Comment penses-tu pourquoi (pas) ?
+* Quelle attitude associes-tu à l'humilité ? Pourquoi (pas), à ton avis ?
 
-* Es-tu capable dans la prière d'être humble dans le bon sens de ce mot, c'est-à-dire ne pas essayer de colorer la réalité ? Aussi la réalité de ta relation à Dieu ?
+* Es-tu capable dans la prière d'être humble dans le bon sens de ce mot, c'est-à-dire sans essayer d'embellir la réalité ? Y compris la réalité de ta relation à Dieu ?
 
-.. warning:: C'est l'une des questions clés de cette réunion. Ne pas omettre, ne pas sauter en passant.
+.. warning:: C'est l'une des questions clés de cette rencontre. Ne pas l'omettre ni la survoler.
 
 Voyons comment priait par exemple Jonas :
 
@@ -127,25 +127,25 @@ Voyons comment priait par exemple Jonas :
 
 	-- Jon 3, 10 - 4, 9
 
-* L'attitude de Jonas vous surprend-elle et qu'une telle personne soit dans la Sainte Écriture ?
+* L'attitude de Jonas vous surprend-elle ? Et le fait qu'un tel personnage figure dans la Sainte Écriture ?
 
 * Une telle attitude vous fait-elle penser à un modèle de foi ou pas trop ?
 
-* Qu'est-ce que cela signifie pour Toi "être une personne croyante" quelle image vois-tu ? (ne pas développer ! Il y aura une dynamique à ce sujet avec une feuille)
+* Que signifie pour toi "être croyant" ? Quelle image vois-tu ? (ne pas développer ! Il y aura une dynamique à ce sujet avec une feuille)
 
-* Qu'est-ce qui est difficile dans une telle bonne humilité ?
+* Qu'est-ce qui est difficile dans cette humilité bien comprise ?
 
 * Comment commencer à prier "courageusement" à l'exemple de Jonas ?
 
-On peut être pieusement avide, bien avide dans les demandes. **La foi exige d'être traitée au sérieux**. Dieu nous traite au sérieux, nous devrions aussi le traiter ainsi. Lisons :
+On peut être saintement gourmand, gourmand au bon sens du terme dans nos demandes. **La foi exige d'être prise au sérieux**. Dieu nous prend au sérieux, nous devrions nous aussi le prendre au sérieux. Lisons :
 
 	Jésus Christ a préparé pour nous des choses que l'œil n'a pas vues, ni l'oreille entendues. Et nous prions pour qu'elle soit blonde aux yeux bleus, ou pour que l'interro surprise soit facile.
 
-	-- p. Adam Szustak
+	-- père Adam Szustak
 
-* La situation t'est connue ou le p. Adam se trompe ? :)
+* Ça te dit quelque chose, ou le père Adam se trompe ? :)
 
-Qu'est-ce que cela signifie pour nous ici et maintenant "traiter Dieu au sérieux" ? Essayons de faire une liste (Carte d'associations - feuille avec l'inscription "Je respecte Dieu donc..." au milieu, nous ajoutons nos réponses). Mais que ce soit **notre liste**, et pas une liste de "quelques Polonais". Essayons de chercher plus profondément, car est-ce qu'en entendant "sois une bonne personne" tu deviens meilleur ? Il faut du concret ! Essayons d'écrire des choses concrètes
+Que signifie pour nous, ici et maintenant, "prendre Dieu au sérieux" ? Essayons de faire une liste (Carte d'associations - feuille avec l'inscription "Je respecte Dieu donc..." au milieu, nous ajoutons nos réponses). Mais que ce soit **notre liste**, et pas la liste de "monsieur Tout-le-monde". Essayons de chercher plus profondément, car est-ce que le fait d'entendre "sois quelqu'un de bien" te rend meilleur ? Il faut du concret ! Essayons d'écrire des choses concrètes
 
 [dynamique]
 
@@ -157,11 +157,11 @@ Qu'est-ce que cela signifie pour nous ici et maintenant "traiter Dieu au sérieu
 Être soi-même - joie
 =========================================
 
-Qu'est-ce qui est le fruit de la foi sincère et ouverte ? La joie ! Car la foi cesse d'être quelque chose comme en marge de notre vie, quelque chose comme un peu pas à nous. Nous n'avons pas deux cœurs : celui qui pense le sien et celui qui est rangé devant Dieu. Quand soudain dans une sphère aussi importante de la vie qu'est la spiritualité nous pouvons être nous-mêmes et qu'en plus quelqu'un veut que nous soyons ainsi et dit : "Eh bien enfin Anne/Catherine/ Blaise/Jacques ! Enfin tu m'as dit ce que tu penses, et tu n'as pas essayé d'être qui tu n'es pas !" on ne peut pas ne pas être joyeux.
+Quel est le fruit d'une foi sincère et ouverte ? La joie ! Car la foi cesse d'être quelque chose comme à côté de notre vie, quelque chose qui ne serait pas tout à fait à nous. Nous n'avons pas deux cœurs : l'un qui pense ce qu'il pense, et l'autre, bien rangé devant Dieu. Quand soudain dans une sphère aussi importante de la vie qu'est la spiritualité nous pouvons être nous-mêmes et qu'en plus quelqu'un veut que nous soyons ainsi et dit : "Eh bien enfin Anne/Catherine/ Blaise/Jacques ! Enfin tu m'as dit ce que tu penses, au lieu d'essayer d'être ce que tu n'es pas !" on ne peut pas ne pas être joyeux.
 
 * As-tu déjà vécu la joie d'"être toi-même" ? Pas nécessairement devant Dieu !
 
-* As-tu déjà essayé de sortir de ton cénacle ? T'es-tu révolté contre ce à quoi ressemble Ta vie/foi ?
+* As-tu déjà essayé de sortir de ton cénacle ? T'es-tu révolté/e contre ce qu'est ta vie/ta foi ?
 
 * As-tu essayé de le faire seul ou avec l'aide du Saint-Esprit ?
 
@@ -174,12 +174,12 @@ Lisons une certaine histoire connue :
 Nous nous rappelons dans quelle situation sont les apôtres après la mort du Maître. Ils savent que cela devrait être autrement, mais ils sont impuissants. Ils ne voient pas de sens dans les événements.
 
 * De quoi se réjouissaient les apôtres ?
-	* Premièrement, en regardant très "humainement", ils se réjouissaient de ce que la vie est revenue, qu'ils ont "récupéré" une personne proche, leur Maître.
-	* Ils se réjouissaient de ce que le malheur qu'ils vivaient s'est terminé, que sous leurs yeux s'est accompli un bien, qu'ils ne savaient pas comprendre jusqu'à présent.
-	* Désormais ils participent à la victoire de leur Maître sur la mort. Après la tragédie de la croix, les déceptions et la résignation, ils se tiennent devant un nouveau commencement. La rencontre avec le Ressuscité devient source de nouvelle espérance, de joie, de vie nouvelle.
-	* Une autre raison de joie est le fait qu'ils n'ont pas perdu de temps. Quelque chose en quoi ils ont cru pendant 3 ans, après Qui ils ont marché, Qui ils ont écouté... Tout cela cependant ne s'est pas avéré être un échec, ni une fable, mais une affaire authentique, grande.
+	* Premièrement, d'un point de vue très "humain", ils se réjouissaient de ce que la vie était revenue, qu'ils avaient "retrouvé" un être proche, leur Maître.
+	* Ils se réjouissaient de ce que le malheur qu'ils vivaient avait pris fin, que sous leurs yeux s'était accompli un bien qu'ils n'avaient pas su comprendre jusque-là.
+	* Désormais ils participent à la victoire de leur Maître sur la mort. Après la tragédie de la croix, les déceptions et la résignation, ils se trouvent à l'aube d'un nouveau commencement. La rencontre avec le Ressuscité devient source de nouvelle espérance, de joie, de vie nouvelle.
+	* Une autre raison de joie est le fait qu'ils n'ont pas perdu de temps. Ce en quoi ils avaient cru pendant 3 ans, Celui qu'ils avaient suivi, Celui qu'ils avaient écouté... Tout cela ne s'est pas révélé un échec ni une fable, mais une grande et authentique réalité.
 
-* Et Toi ? De quoi te réjouis-tu vraiment ?
+* Et toi ? De quoi te réjouis-tu vraiment ?
 
 * Quel aspect de la joie l'Église touche-t-elle le plus fortement ?
 
@@ -187,7 +187,7 @@ Nous nous rappelons dans quelle situation sont les apôtres après la mort du Ma
 Résumé
 =========================================
 
-Chacun de nous a le droit et même le devoir de vivre sa vie de manière extraordinaire. Ce n'est pas facile et souvent nous retournons à notre propre cénacle dans l'attente des temps dits meilleurs. Cependant, l'homme ne sera heureux que lorsqu'il sera "à sa place". Notre place n'est pas le cénacle - nous devons conquérir le monde. C'est peut-être une pensée peu humble... mais Dieu se comporte dans l'Écriture Sainte comme s'il attendait seulement que nous pensions ainsi.
+Chacun de nous a le droit et même le devoir de vivre sa vie de manière extraordinaire. Ce n'est pas facile et souvent nous retournons à notre propre cénacle en attendant des jours meilleurs, comme on dit. Cependant, l'homme ne sera heureux que lorsqu'il sera "à sa place". Notre place n'est pas le cénacle - nous devons conquérir le monde. C'est peut-être une pensée peu humble... mais Dieu se comporte dans l'Écriture Sainte comme s'il attendait seulement que nous pensions ainsi.
 
 Nous sommes donc des "gens du cénacle".... mais cela ne signifie pas que nous y passerons toute notre vie. Sommes-nous prêts à le quitter ?
 
