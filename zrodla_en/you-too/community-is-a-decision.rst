@@ -6,27 +6,27 @@ Meeting 3. - Community is a decision
 Goal
 ====
 
-Second-to-last substantive point of the retreat. We decidedly summarize, gather, share experiences. Convincing to an open and active attitude in one's life, to going beyond one's "I".
+The second-to-last substantive point of the retreat. This is definitely the time to sum up, gather things together and share our experiences. Encouraging an open and active attitude in one's life, going beyond one's own "I".
 
-For animator
-=============
+For the animator
+================
 
-**At all costs** avoid any even semblance of brainwashing. We're not a recruiting unit, and whether these retreats are good or not in no way depends on how many people fell in love with Oasis and want to come to it. Today's meeting is long, and participants will also be tired - you need to watch over its dynamics.
+**At all costs** avoid even the slightest appearance of brainwashing. We're not a recruitment unit, and whether this retreat is good or not in no way depends on how many people have fallen in love with the Oasis and want to join it. Today's meeting is long, and participants will be tired by now - keep an eye on its pace.
 
 Prayer
 ======
 
-We're after a conference (Binia - best regards :P) about courage for decisions and responsibility, about not wasting time. It's worth following up and praying that we'll be able to draw good things from these three days regardless of whether we wanted to get more involved in some community or not.
+We've just had the conference (Binia - best regards :P) about the courage to make decisions and about responsibility, about not wasting time. It's worth building on that and praying that we'll be able to take good things from these three days, regardless of whether or not we've decided to get more involved in some community.
 
 Introduction to the meeting
 ===========================
 
-On the first day we asked ourselves where we are and what it gives us. On the second day we paid more attention to the fact that besides us there are also others with whom we're connected in some way. We have a lot of knowledge, because we've seen much. Can we do something with this now? What did it give us?
+On the first day we asked ourselves where we are and what it gives us. On the second day we focused more on the fact that apart from us there are others too, with whom we are connected in some way. We know a lot, because we've seen a lot. Can we do something with it now? What has it given us?
 
 Key decisions
 =============
 
-We'd like to start today's meeting by listening to or reading a work.
+We'd like to start today's meeting by listening to or reading a song.
 
    | The sun will shine between sunrise and sunset
    | Casually it will outline the city with clouds
@@ -76,45 +76,45 @@ We'd like to start today's meeting by listening to or reading a work.
 
    -- Jacek Kaczmarski -- Casually
 
-Life goes on casually. Whether we want it or not, several dozen seconds of time have already passed since the beginning of this meeting. Even if we lock ourselves in a room, the earth will keep turning, and seasons changing.
+Life goes on casually. Whether we like it or not, several dozen seconds have already passed since this meeting began. Even if we lock ourselves in a room, the earth will keep turning and the seasons will keep changing.
 
-* What part of your life happens casually? Do you try to control every event or rather let things happen?
+* What part of your life happens casually? Do you try to control everything that happens, or do you rather let things happen?
 
-* What areas of life are important enough for you that you would never allow someone else to decide for you?
+* What areas of life are so important to you that you would never let someone else decide for you?
 
-* In what way do you "manage" your life? Did you make independent decisions regarding choice of school, profession, etc.?
+* How do you "manage" your life? Did you make your own decisions about choosing a school, a career, etc.?
 
-It's normal that certain things happen in our life casually. None of us, for example, would want to have to think about breathing ;). Casually fantastic things can happen to us...but these will only be things that don't require time. Casually we won't build the Eiffel Tower, nor conquer Mount Everest, we won't reach for our dreams.
+It's normal for some things in our life to happen casually. None of us, for example, would want to have to think about breathing ;). Fantastic things can happen to us casually... but only things that don't take time. We won't build the Eiffel Tower casually, or climb Mount Everest, or reach for our dreams.
 
-In community you can find yourself casually. You can even be there for several years. (in a sense we ourselves "casually" became members of the Church when our parents baptized us)
+You can end up in a community casually. You can even stay there for several years. (in a sense, we ourselves "casually" became members of the Church when our parents had us baptized)
 
-* Would you want the person with whom you're to spend your whole life to choose you exactly like this casually? (if someone likes extreme examples, imagine that a guy proposes to a girl, and she flips a coin before answering him)
+* Would you want the person you are to spend your whole life with to choose you just like that, casually? (for those who like extreme examples: imagine a boy proposes to a girl and she tosses a coin before answering him)
 
-None of us would want that. We feel in our heart that something like this doesn't suit us. You can't make such important decisions with a coin toss.
+None of us would want that. We feel in our hearts that something like this isn't right for us. You can't make such important decisions by tossing a coin.
 
-Listen to such a description:
+Listen to this description:
 
-   "Their main principle of life was love. They didn't want to hurt anyone, and helped everyone. At least once a week they met together and were very hospitable. Each of them did the work that they discovered they had the greatest talent for. They had such a principle that when they talked they always did so honestly, so none of them had to worry that someone behind their back would gossip about them."
+   "Love was the guiding principle of their life. They didn't want to hurt anyone, and they wanted to help everyone. They met together at least once a week and were very hospitable. Each of them did the work they had discovered they had the greatest talent for. They had a rule that whenever they talked, they were always honest, so none of them had to worry about being gossiped about behind their back."
 
 
 * Would you want to be in such a group of people?
 
 * Is it possible for such a group to exist?
 
-Such a group exists. This description is a description of e.g. the Church. We meet once a week after all at Mass, our main principle is love, the Church has teachings that say not to lie.
+Such a group does exist. This is a description of, for example, the Church. After all, we meet once a week at Mass, our guiding principle is love, and the Church has commandments that tell us not to lie.
 
 * Why then is the Church not like this?
 
-How many people in the Church do you think made a long-term decision to try to build such a group together?
+How many people in the Church do you think have made a long-term decision to try to build such a group together?
 
-Community doesn't fall from heaven. You build community, and for that you need our courageous decisions.
+Community doesn't fall from the sky. Community is built, and that takes our courageous decisions.
 
-* Don't we, coming to the Church, also expect a ready wonderful community that can offer us something?
+* When we come to the Church, don't we also expect a ready-made, wonderful community that can offer us something?
 
 Decision to act
 ===============
 
-Let's read St. Francis' prayer:
+Let's read the prayer of St. Francis:
 
    | O Lord, make us instruments of your peace,
    |
@@ -136,15 +136,15 @@ Let's read St. Francis' prayer:
    |
    | Through Christ our Lord. Amen.
 
-* Is the third desire from the third part of this prayer close to us? Why?
+* Is the third wish in the third part of this prayer close to us? Why?
 
-* What does it show that St. Francis prayed for this?
+* What does it tell us that St. Francis prayed for this?
 
-* What do we ourselves rather seek or are we able to act?
+* Do we ourselves tend to seek, or are we able to act?
 
-St. Francis was born in 1181/1182. We still know more than we're able to embody in life. You can look at this in at least two ways. The first way is frustration - for over 800 years nothing has changed! The second way is hope - there's still so much to do, still so many things wait for people who will take them up.
+St. Francis was born in 1181/1182. We still know more than we manage to put into practice. You can look at this in at least two ways. The first way is frustration - nothing has changed in over 800 years! The second way is hope - there's still so much to do, so many things are still waiting for people who will take them on.
 
-* Which approach is close to me? Does what I see around me motivate me to act or discourage?
+* Which approach is closer to me? Does what I see around me motivate me to act or discourage me?
 
 .. warning:: This is a key moment!
 
@@ -158,89 +158,89 @@ Let's read:
 
    -- Władysław Bartoszewski
 
-This is the moment when faith appears. Faith enables us to go beyond our world, to activity. To consent to conscious meeting and participation. Both in casual meetings and in planned meetings - I go out to others and want to build something together with them. This is my **decision**.
+This is the moment when faith comes in. Faith enables us to go beyond our own world, into action. To agree to conscious meeting and participation. Both in casual meetings and in planned ones - I go out to others and want to build something together with them. This is my **decision**.
 
-* What can accompany such a decision? (fear? terror? curiosity? faith that I'll succeed?)
+* What can accompany such a decision? (anxiety? fear? curiosity? faith that I'll succeed?)
 
-* Is it worth risking leaving your ordered world? (if someone knows Lord of the Rings - example of hobbits and Shire)
+* Is it worth risking leaving your well-ordered world? (for those who know The Lord of the Rings - the example of the hobbits and the Shire)
 
 Openness to "always new"
 =========================
 
-God for reasons known only to Himself doesn't act "magically" uttering one word so everything would be ordered. For ages He's been waiting for man, until he takes up action.
+For reasons known only to himself, God does not act "magically", speaking a single word so that everything falls into place. For ages he has been waiting for man to take action.
 
 Let's read:
 
-   I always thank my God as I remember you in my prayers, because I hear about your love and faith, which you have toward the Lord Jesus and for all the saints. I pray that your partnership in the faith may become effective for the knowledge of every good thing that is in us for the sake of Christ. Your love has given me great joy and encouragement, because you, brother, have refreshed the hearts of the Lord's people.
+   I thank my God always when I remember you in my prayers, because I hear of your love and of the faith which you have toward the Lord Jesus and all the saints, and I pray that the sharing of your faith may promote the knowledge of all the good that is ours in Christ. For I have derived much joy and comfort from your love, my brother, because the hearts of the saints have been refreshed through you.
 
    -- Phlm 4-7
 
-* How do you understand the phrase "partnership in the faith"?
+* How do you understand the idea of a "creative" sharing of the faith?
 
-Creative and not imitative. That's why God doesn't drag us by force into the world, He waits for our decision, our will, our choice. He waits until we want to create something. When we take the first step it turns out that God took it ages before us and stands and waits for us.
+Creative, not imitative. That's why God doesn't drag us into the world by force; he waits for our decision, our will, our choice. He waits until we want to create something. When we take the first step, it turns out that God took it ages before us and is standing there waiting for us.
 
-Community is a place for meeting people who decided to "leave their room" in this way, to accomplish something, create, change.
+Community is a place where people meet who have decided to "leave their room" in this way, in order to achieve, create or change something.
 
-* What results from the fact that two people meet, each of whom wants to have a "creative partnership"?
+* What follows when two people meet, each of whom wants to have a "creative share"?
 
-It's unpredictable! Such a meeting in nothing resembles the ordered world of a single person. A meeting always has something of such creative restlessness - because I don't know what mood the person I'll meet will be in, I can't program the course of the meeting, nor write a script (outline) that will cover all possible answers. It takes place as if between persons, so it's not in anyone's possession. In meeting with others we're ready for everything to be "always new".
+It's unpredictable! Such a meeting is nothing like the ordered world of a single person. A meeting always has something of a creative restlessness about it - because I don't know what mood the person I'm meeting will be in, I can't program the course of the meeting or write a script (an outline) that will cover all possible answers. It takes place, as it were, between persons, so it belongs to no one. When we meet others, we are ready for everything to be "always new".
 
-How unpredictable the consequences of meetings can be, let's read:
+Let's read how unpredictable the consequences of meetings can be:
 
-   Andrew, Simon Peter's brother, was one of the two who heard what John had said and who had followed Jesus. The first thing Andrew did was to find his brother Simon and tell him, "We have found the Messiah" (that is, the Christ). And he brought him to Jesus. Jesus looked at him and said, "You are Simon son of John. You will be called Cephas" (which, when translated, is Peter). The next day Jesus decided to leave for Galilee. Finding Philip, he said to him, "Follow me." Philip, like Andrew and Peter, was from the town of Bethsaida. Philip found Nathanael and told him, "We have found the one Moses wrote about in the Law, and about whom the prophets also wrote—Jesus of Nazareth, the son of Joseph."
+   One of the two who heard John speak, and followed him, was Andrew, Simon Peter's brother. He first found his brother Simon, and said to him, "We have found the Messiah" (which means Christ). He brought him to Jesus. Jesus looked at him, and said, "So you are Simon the son of John? You shall be called Cephas" (which means Peter). The next day Jesus decided to go to Galilee. And he found Philip and said to him, "Follow me." Now Philip was from Bethsaida, the city of Andrew and Peter. Philip found Nathanael, and said to him, "We have found him of whom Moses in the law and also the prophets wrote, Jesus of Nazareth, the son of Joseph."
 
-   -- Jn 1,40-45
+   -- Jn 1:40-45
 
-A fitting comment seems to be:
+So the following comment seems apt:
 
    The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.
 
    -- Carl Gustav Jung
 
-Going out to meet, I can assume from the start that it will change me. I don't know, however, how much, nor in what way. It is for me in the full sense of the word - a Mystery.
+So when I go out to meet someone, I can assume in advance that it will change me. What I don't know is how much, or in what way. For me it is, in the full sense of the word, a Mystery.
 
-* Do we feel confident enough already that we can bravely "risk changes"?
+* Do we already feel confident enough to bravely "risk change"?
 
-Our courage depends on how much we'll be able to meet with others. When people are afraid of something, they reflexively close themselves in what's known to them. Let's try to interpret a few images of people who try to be open and think they are...
+How deeply we will be able to meet others depends on this courage. When people are afraid of something, they instinctively shut themselves up in what is familiar to them. Let's try to interpret a few images of people who try to be open and think they are...
 
-1. **Openness as a pot exposed to rain, but bottom up** (I'm with you in one room, but I don't really want a meeting with you.)
+1. **Openness as a pot put out in the rain, but upside down** (I'm in the same room as you, but I don't really want to meet you.)
 
-2. **Openness as a pot exposed to rain, but with a hole in the bottom** (I listen with one ear, but it flies out the other. I don't attach importance to what you say, I don't consider it valuable.)
+2. **Openness as a pot put out in the rain, but with a hole in the bottom** (It goes in one ear and out the other. I don't attach any importance to what you say, I don't consider it valuable.)
 
-3. **Openness as a pot exposed to rain, but full of raspberry juice to the brim** (I assume from the start that you can't tell me anything, because I know everything. I come to tell you my wisdom, because I think you need it.)
+3. **Openness as a pot put out in the rain, but filled to the brim with raspberry juice** (I assume in advance that you can't tell me anything, because I know everything. I come to share my wisdom with you, because I think you need it.)
 
-4. **Openness as a pot exposed to rain, but dirty with soot inside** (I filter so strongly what you say through the prism of my own experiences that I hear from you what I want to hear.)
+4. **Openness as a pot put out in the rain, but covered in soot on the inside** (I filter what you say so strongly through the prism of my own experiences that I hear from you what I want to hear.)
 
-5. **Openness as a pot exposed to rain, which collects fresh water** (Bingo! We met :P )
+5. **Openness as a pot put out in the rain that collects fresh water** (Bingo! We've met :P )
 
 Let's ask ourselves one more question:
 
-* Which obstacle in your opinion most often prevents opening to meeting?
+* Which of these obstacles, in your opinion, most often prevents us from opening up to meeting?
 
 Being a conscious participant in life
 =====================================
 
 Let's read:
 
-   "You are the salt of the earth. But if the salt loses its saltiness, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled underfoot. You are the light of the world. A town built on a hill cannot be hidden. Neither do people light a lamp and put it under a bowl. Instead they put it on its stand, and it gives light to everyone in the house.
+   You are the salt of the earth; but if salt has lost its taste, how shall its saltness be restored? It is no longer good for anything except to be thrown out and trodden under foot by men. You are the light of the world. A city set on a hill cannot be hid. Nor do men light a lamp and put it under a bushel, but on a stand, and it gives light to all in the house.
 
-   -- Mt 5,13-15
+   -- Mt 5:13-15
 
 * Where does this event take place?
 
-This is the Sermon on the Mount. Outside the city. People who are there had to leave their homes. They had to leave to meet with Jesus.
+This is the Sermon on the Mount. Outside the town. The people who are there had to leave their homes. They had to go out in order to meet Jesus.
 
-* What does Jesus say to people who go out from what they know and follow Him?
+* What does Jesus say to people who step out of what they know and follow him?
 
 * What does this mean for us?
 
-People who got to know themselves enough to find in themselves courage to go out bravely on a journey are called salt of the earth and light of the world. They didn't do anything beyond that, they didn't have any "greater merits". Simply - they wanted to meet, to listen.
+People who have got to know themselves well enough to find the courage to set out boldly on a journey are called the salt of the earth and the light of the world. After all, they didn't do anything more than that; they had no "greater merits". They simply wanted to meet and to listen.
 
-We end the conversation about the fragment with animator's summary more or less in this spirit: Such people create small groups that are creative, that enliven their surroundings, that intrigue others. You can't pass by such people indifferently. Such were the first Christians. They're needed to jolt others out of routine, so others ask themselves the question "why do they do this?", "why do they stick together?", "What connects them since they're so different?". Their existence is for others a provocation to question the meaning of their own life.
+We end the conversation about the passage with the animator's summary, more or less in this spirit: Such people form small groups that are creative, that bring their surroundings to life, that intrigue others. You can't pass such people by with indifference. That is what the first Christians were like. They are needed to shake others out of their routine, so that others ask themselves "why do they do this?", "why do they stick together?", "What unites them, since they're so different?". Their very existence provokes others to ask about the meaning of their own lives.
 
-They are salt of the earth and fight for the taste of life....
+They are the salt of the earth and fight for the flavor of life....
 
 Prayer
 ======
 
-A request for some one concrete good meeting that I know I'll have in the near future.
+A petition that one specific meeting I know I'll have in the near future may go well.
