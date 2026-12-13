@@ -1,14 +1,14 @@
-Encuentro 3 - Saborear la Palabra
-*********************************
+Encuentro 3. - Saborear la Palabra
+**********************************
 
 .. tags:: contenido|palabra-de-dios|Palabra de Dios, contenido|oracion|Oración, contenido|espiritualidad|Espiritualidad, metodo|trabajo-con-texto|Trabajo con texto, metodo|trabajo-con-imagen|Trabajo con imagen, tipo|de-oracion|De oración
 
 Introducción para el animador + objetivos del encuentro
 =======================================================
 
-.. important:: ¡Antes del encuentro vale la pena equiparse con bolígrafos para los miembros del grupo!
+.. important:: ¡Antes del encuentro conviene hacerse con bolígrafos para los miembros del grupo!
 
-Es un encuentro grupal que tendrá lugar durante la parte vespertina de la oración: la Celebración de la Palabra. Su objetivo principal es compartir cómo experimentamos a Dios en Su Palabra. Queremos detenernos y reflexionar más profundamente sobre lo que escuchamos un momento antes. Sin embargo, la interpretación no es lo más importante. Se trata más de captar cómo una Palabra de Dios concreta actúa en mí, "qué me hace". En el esquema mismo no hay prácticamente ningún contenido. Para evitar resistencias y desánimo entre los participantes del tipo "no sé cómo meditar", es clave mostrar métodos concretos de meditación de la Biblia, que deberían facilitar el compartir los propios descubrimientos.
+Es un encuentro de grupo que tendrá lugar durante la parte vespertina de la oración: la Celebración de la Palabra. Su objetivo principal es compartir cómo experimentamos a Dios en Su Palabra. Queremos detenernos y reflexionar más profundamente sobre lo que escuchamos un momento antes. Sin embargo, la interpretación no es lo más importante. Se trata más bien de captar cómo actúa en mí una Palabra de Dios concreta, "qué hace conmigo". En el esquema mismo no hay prácticamente ningún contenido. Para evitar resistencias y desánimo entre los participantes del tipo "no sé cómo meditar", es clave mostrar métodos concretos para meditar la Biblia, que deberían facilitar que cada uno comparta sus propios descubrimientos.
 
 Objetivos del encuentro:
     - Profundizar en una lectura elegida que apareció en la Celebración de la Palabra
@@ -22,21 +22,21 @@ Comenzamos preguntando a los participantes si alguna de las lecturas escuchadas 
 
 * ¿Cuál de las lecturas se me quedó más grabada en la memoria? ¿Soy capaz de determinar por qué?
 
-Luego pedimos que cada uno elija precisamente esa lectura que de alguna manera más le atrae. Queremos mirarla más de cerca. Estar un momento con esa Palabra. Considerarla e incluso "tocarla". Experimentar. Se puede hacer de varias maneras. Queremos ahora discutir algunas de ellas.
+Luego pedimos que cada uno elija precisamente esa lectura que de alguna manera más le atrae. Queremos mirarla más de cerca. Estar un momento con esa Palabra. Considerarla e incluso "tocarla". Experimentarla. Se puede hacer de varias maneras. Ahora queremos presentar algunas de ellas.
 
 **Método Vasteras**
 
 Este método consiste en leer un fragmento dado y marcar en él los pensamientos que:
 
-1. nos hacen pensar, son incomprensibles – junto a ellos ponemos un **signo de interrogación**
+1. nos hacen preguntarnos algo, no los entendemos – junto a ellos ponemos un **signo de interrogación**
 2. nos conmueven de manera especial, son algún descubrimiento – junto a ellos ponemos un **signo de exclamación**
-3. leemos como un llamado personal para nosotros en este momento – junto a ellos ponemos una **flecha**.
+3. leemos como una llamada personal para nosotros en este momento – junto a ellos ponemos una **flecha**.
 
 **Método de visualización**
 
 .. note:: Este es un elemento extraído de la meditación ignaciana
 
-Es un método que consiste en imaginar muy plásticamente una escena dada de la Sagrada Escritura. Intentamos incluso "dirigirla" en nuestra cabeza. Reflexionamos sobre el escenario, la vestimenta, la apariencia, el olor, los sonidos, el tono de voz. Tratamos de involucrar todos los sentidos. Incluso se puede escribir un breve guion.
+Es un método que consiste en imaginar de forma muy viva una escena de la Sagrada Escritura. Intentamos incluso "dirigirla" en nuestra cabeza. Reflexionamos sobre el escenario, la vestimenta, la apariencia, el olor, los sonidos, el tono de voz. Tratamos de involucrar todos los sentidos. Incluso se puede escribir un breve guion.
 
 * ¿Qué lugar se describe, qué espacio? ¿Qué colores?
 * ¿Qué hora del día?
@@ -46,15 +46,15 @@ Es un método que consiste en imaginar muy plásticamente una escena dada de la 
 * ¿Cómo se desarrolla la acción, qué sucede?
 * ¿Cuál es el momento culminante?
 * ¿Qué es lo que más llama la atención?
-* ¿Qué es lo más clave?
+* ¿Qué es lo esencial?
 
 **Método de elegir palabras clave**
 
-El método, como su nombre indica, consiste en reflexionar sobre qué palabras en un fragmento dado son clave. Luego escribirlas y pensar sobre:
+El método, como su nombre indica, consiste en reflexionar sobre qué palabras en un fragmento dado son clave. Después, en escribirlas y pensar:
 
 * ¿Cómo se relacionan estas palabras entre sí?
 * ¿A qué se refieren?
-* ¿Cuál es la dependencia entre ellas? ¿O de qué testimonia su ausencia?
+* ¿Qué relación hay entre ellas? ¿O qué indica que no la haya?
 * ¿Qué asociaciones despiertan en mí estas palabras?
 * ¿Cuál de ellas es la más importante para mí? ¿Por qué?
 * ¿Recuerdo otros fragmentos de la Sagrada Escritura en los que aparecen estas palabras? Si es así, ¿cuáles?
@@ -65,12 +65,12 @@ Si tienes alguna forma favorita de meditar la Sagrada Escritura, también puedes
 Un momento con la Palabra
 =========================
 
-Después de elegir la lectura y el método, sigue el momento de profundizar en la Palabra. No acortes este tiempo ni lo alargues. Informa a los participantes exactamente cuánto tiempo tienen. Contrólalo e informa sobre la marcha cuánto queda (la primera vez, por ejemplo, después de 5 minutos (la mitad), y luego cuando solo quede un minuto). Cuida la atmósfera adecuada.
+Después de elegir la lectura y el método, sigue el momento de profundizar en la Palabra. No acortes este tiempo ni lo alargues. Informa a los participantes exactamente cuánto tiempo tienen. Contrólalo e informa sobre la marcha cuánto queda (la primera vez, por ejemplo, después de 5 minutos (la mitad), y luego cuando solo quede un minuto). Cuida de que haya un ambiente adecuado.
 
 Compartir los descubrimientos
 =============================
 
-Después del tiempo designado, pasamos a compartir lo que escribimos, descubrimos. Si el grupo tiene dificultades para compartir, se puede proponer un esquema fijo según el cual cada uno se exprese:
+Una vez transcurrido el tiempo fijado, pasamos a compartir lo que hemos escrito y descubierto. Si el grupo tiene dificultades para compartir, se puede proponer un esquema fijo según el cual cada uno se exprese:
 
 * Elegí la lectura...
 
@@ -99,6 +99,6 @@ Preguntas opcionales para hacer:
 Aplicación
 ==========
 
-Hay palabras que se quedan en nosotros por mucho tiempo. En la infancia pudimos escuchar algo que dolió mucho y, a pesar de que ha pasado mucho tiempo, todavía vuelve a nosotros y en los momentos más difíciles. Alguna voz persistente que continuamente lo recuerda. Por otro lado, cuando escuchamos algo positivo sobre nosotros, también nos gusta volver a ello, consolarnos con ello, repetirnos como un mantra en la cabeza. Y son más a menudo palabras humanas. Su Palabra tiene mucho más poder. Si las guardamos en nuestro corazón, volverá a nosotros y entonces, cuando más la necesitemos, estará con nosotros – para dar coraje, aliento, o detenernos de hacer algo estúpido.
+Hay palabras que se quedan en nosotros por mucho tiempo. En la infancia pudimos escuchar algo que dolió mucho y, a pesar de que ha pasado mucho tiempo, todavía vuelve a nosotros, y precisamente en los momentos más difíciles. Una voz persistente que nos lo recuerda una y otra vez. Por otro lado, cuando escuchamos algo positivo sobre nosotros, también nos gusta volver a ello, consolarnos con ello, repetírnoslo mentalmente como un mantra. Y casi siempre son palabras humanas. Su Palabra tiene mucho más poder. Si la guardamos en nuestro corazón, volverá a nosotros justo cuando más la necesitemos y estará a nuestro lado para darnos valor, aliento, o para impedirnos hacer alguna tontería.
 
 Que la aplicación de este encuentro sea elegir una cita de la Sagrada Escritura que queremos guardar en el corazón. Que cada uno la escriba en su cuaderno y vuelva a ella lo más a menudo posible. Se puede proponer aprenderla de memoria. Que esta palabra permanezca en nosotros, actúe, trabaje y dé fruto.
