@@ -1,20 +1,20 @@
 Deux Ailes
 ##########
 
-Temps de création des canevas :
+Date de création des schémas :
     Automne 2016
 Lieu des premières retraites :
     Brenna, diocèse de Bielsko-Żywiec
-Lieu de création des canevas :
+Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Retraites ouvertes pour les personnes de 13 à 23 ans
+    Retraite ouverte aux personnes de 13 à 23 ans
 Description de la retraite :
-    AUCUNE.
+    La retraite aide à distinguer la vraie liberté de son illusion, à passer du choix conscient de la foi à l'audace de poser des questions et de chercher à comprendre. Elle se conclut par l'invitation à unir la liberté et la responsabilité, et à porter la vérité découverte aux autres dans les espaces quotidiens de la vie.
 
 .. only:: html
 
-    .. rubric:: Table des matières des canevas de rencontres en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    illusion-et-verite.rst
