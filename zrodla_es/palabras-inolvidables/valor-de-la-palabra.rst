@@ -1,5 +1,5 @@
-Encuentro 2 - Valor de la palabra
-*********************************
+Encuentro 2. - Valor de la palabra
+**********************************
 
 .. tags:: contenido|palabra-de-dios|Palabra de Dios, contenido|comunicacion|Comunicación, contenido|verdad|Verdad, metodo|trabajo-con-texto|Trabajo con texto, metodo|discusion|Discusión, tipo|formativo|Formativo
 
@@ -13,12 +13,12 @@ Objetivo
 Introducción para el animador
 =============================
 
-Estamos después de una Misa en silencio y una conferencia de Kasia. Y estamos antes de la meditación individual de la Palabra de Dios. Y tenemos que convencer sobre el valor de la palabra, sobre que la palabra tiene poder. Abordemos este encuentro con fe de que "mi palabra tiene poder y la palabra de cada participante tiene poder" - experimentemos que la palabra ACTÚA en este encuentro. Seamos atentos al escuchar y al hablar.
+Venimos de la Misa en silencio y de la conferencia de Kasia, y nos espera la meditación individual de la Palabra de Dios. Tenemos que convencer del valor de la palabra, de que la palabra tiene poder. Abordemos este encuentro con fe de que "mi palabra tiene poder y la palabra de cada participante tiene poder" - experimentemos que la palabra ACTÚA en este encuentro. Seamos atentos al escuchar y al hablar.
 
 Oración
 =======
 
-Por sensibilidad mutua, a las palabras que vamos a compartir. Por la guía del Espíritu Santo - Él es el Señor de la Palabra, Él convence, Él abre al entendimiento y al descubrimiento.
+Por la sensibilidad de unos hacia otros y hacia las palabras que vamos a compartir. Por la guía del Espíritu Santo - Él es el Señor de la Palabra, Él convence, Él abre al entendimiento y al descubrimiento.
 
 Introducción
 ============
@@ -31,15 +31,15 @@ Por la mañana participamos en la Misa - no cantamos, las palabras fueron limita
 
 *   ¿A qué prestasteis atención especialmente?
 
-Queremos hoy en este encuentro reflexionar sobre el valor de la palabra. Sobre si y qué cambia la palabra cuando es pronunciada y escuchada. Sobre cómo actúa la palabra y qué poder tiene.
-Tratemos de estar muy atentos: escuchar y hablar de tal manera que las palabras realmente lleguen a nosotros - atrapemos esas palabras que serán pronunciadas aquí, mirémoslas.
+Queremos hoy en este encuentro reflexionar sobre el valor de la palabra. Sobre si la palabra cambia algo, y qué, cuando es pronunciada y escuchada. Sobre cómo actúa la palabra y qué poder tiene.
+Tratemos de estar muy atentos: escuchar y hablar de tal manera que las palabras realmente lleguen a nosotros - atrapemos las palabras que se pronuncien aquí, examinémoslas.
 
 Poder de la palabra
 ===================
 
 Ayer escribíamos en tarjetas palabras que son importantes para nosotros, que querríamos escuchar. Palabras que esperamos.
 
-*   ¿Escuchaste alguna vez algo que tuviera gran influencia en Tu vida?
+*   ¿Escuchaste alguna vez algo que tuviera gran influencia en tu vida?
 
 *   ¿Algo que la cambiara de alguna manera, la formara?
 
@@ -56,7 +56,7 @@ Escuchemos:
    | - ¡Es una vergüenza y una deshonra que un profesor se dirija así a sus estudiantes!
    | - Le pido muchas disculpas, solo me dejé llevar. Le pido cien veces perdón por este exabrupto, siento mucho haberle ofendido.
    | Cuando el ambiente en la sala volvió finalmente a la normalidad, el filósofo dijo:
-   | - Veis, mis queridos, un par de palabras bastaron para provocar una tormenta en un hombre, y un par de palabras hicieron de nuevo que la tormenta amainara; ¡¿no es este el poder de las palabras?!
+   | - Ya veis, queridos míos, un par de palabras bastaron para provocar una tormenta en un hombre, y un par de palabras hicieron de nuevo que la tormenta amainara; ¡¿no es este el poder de las palabras?!
 
    -- Cf. K. Wójtowicz, Alikwoty, 115
 
@@ -86,27 +86,27 @@ Escuchemos:
 
    -- Raoul Follereau
 
-Hay palabras que hacen que "crezcas". También hay tales que te destruyen. A menudo hablamos de que las palabras hieren. A menudo también hablamos de que construyen. Las palabras tienen poder. Cuando pronuncias alguna palabra, cambias la realidad: pronunciando una palabra, puedes cambiar la vida de alguien. Del mismo modo escuchando y recibiendo una palabra dirigida a Ti, Tu vida puede ser cambiada.
+Hay palabras que hacen que "crezcas". Y también hay otras que te destruyen. A menudo hablamos de que las palabras hieren. A menudo también hablamos de que construyen. Las palabras tienen poder. Cuando pronuncias alguna palabra, cambias la realidad: pronunciando una palabra, puedes cambiar la vida de alguien. Del mismo modo escuchando y recibiendo una palabra dirigida a ti, tu vida puede cambiar.
 
 *   ¿Puedes dar algún ejemplo de cuándo la palabra cambia la realidad?
 
 Nuestras experiencias confirman lo que antes hizo Dios:
 
-   Entonces dijo Dios: «¡Hágase la luz!». Y la luz se hizo. Vio Dios que la luz era buena, y separó la luz de las tinieblas. Y llamó Dios a la luz «día», y a las tinieblas las llamó «noche».
+   Dijo Dios: «Exista la luz». Y la luz existió. Vio Dios que la luz era buena. Y separó Dios la luz de la tiniebla. Llamó Dios a la luz «día» y a la tiniebla llamó «noche».
 
-   -- Gn 1, 3-5a
+   -- Gn 1,3-5a
 
 Dios pronunció una palabra y algo surgió. Dios es Aquel que crea con la palabra. Pero ahí no acaba todo. Leamos:
 
-   Y los bendijo Dios con estas palabras: «Sed fecundos y multiplicaos, y henchid la tierra y sometedla; mandad en los peces del mar y en las aves del cielo y en todo animal que repta sobre la tierra».
+   Dios los bendijo; y les dijo Dios: «Sed fecundos y multiplicaos, llenad la tierra y sometedla; dominad los peces del mar, las aves del cielo y todos los animales que se mueven sobre la tierra».
 
-   -- Gn 1, 28
+   -- Gn 1,28
 
-   Y el Señor Dios formó del suelo todos los animales del campo y todas las aves del cielo y los llevó ante el hombre para ver cómo los llamaba, y para que cada ser viviente tuviese el nombre que el hombre le diera. El hombre puso nombres a todos los ganados, a las aves del cielo y a todos los animales del campo...
+   Entonces el Señor Dios modeló de la tierra todas las bestias del campo y todos los pájaros del cielo, y se los presentó a Adán, para ver qué nombre les ponía. Y cada ser vivo llevaría el nombre que Adán le pusiera. Así Adán puso nombre a todos los ganados, a los pájaros del cielo y a las bestias del campo...
 
-   -- Gn 2, 19-20a
+   -- Gn 2,19-20a
 
-Dios nos dio una tarea. Nuestra vocación es crear el mundo. El mundo de las palabras es un mundo real. Dios quiso que Adán diera nombre a Sus criaturas. Lo hace coautor de su obra, coautor de la creación. Él sabe mejor qué poder tiene la palabra. Su palabra crea. Nuestra palabra también puede crear.
+Dios nos dio una tarea. Nuestra vocación es crear el mundo. El mundo de las palabras es un mundo real. Dios quiso que Adán diera nombre a sus criaturas. Lo hace coautor de su obra, coautor de la creación. Él sabe mejor que nadie qué poder tiene la palabra. Su palabra crea. Nuestra palabra también puede crear.
 
 Leamos:
 
@@ -116,7 +116,7 @@ Leamos:
    | R. Amén.
    | Por el bautismo habéis resucitado con Cristo, que Él haga que por una vida buena merezcáis uniros a Él en la patria celestial.
    | R. Amén.
-   | Y la bendición de Dios todopoderoso, Padre, Hijo y Espíritu Santo.
+   | La bendición de Dios todopoderoso, Padre, Hijo y Espíritu Santo, descienda sobre vosotros.
    | R. Amén.
 
 *   ¿Qué es este texto?
@@ -125,7 +125,7 @@ Leamos:
 
 *   ¿Para qué son estas "formas de expresar palabras"? ¿Para qué sirven?
 
-La palabra puede ser tanto algo curativo, positivo (bendición), como destructivo y esclavizante (hechizo, maldición). La palabra pronunciada se convierte en realidad. No podemos considerar que "hablábamos de mentira". La palabra actúa.
+La palabra puede ser tanto algo curativo, positivo (bendición), como destructivo y esclavizante (hechizo, maldición). La palabra pronunciada se convierte en realidad. No podemos considerar que "lo decíamos en broma". La palabra actúa.
 
 Palabras que pierden poder
 ==========================
@@ -154,20 +154,20 @@ Escuchemos el original:
 
 *   ¿Por qué lo hacemos?
 
-Mediante tales procedimientos hacemos que las palabras pierdan poder. Dejan de significar exactamente lo que significan. Las debilitamos. Es más: las debilitamos mediante otras palabras. Basta un pequeño "como" para que la palabra "esperanza" pierda su poder. Y realmente se necesita nuestra gran conciencia cuando queremos "desaprender" este hábito, cuando queremos pronunciar atentamente las palabras, cuando decidimos no debilitarlas.
+Mediante tales procedimientos hacemos que las palabras pierdan poder. Dejan de significar exactamente lo que significan. Las debilitamos. Es más: las debilitamos mediante otras palabras. Basta un pequeño "como" para que la palabra "esperanza" pierda su poder. Y realmente hace falta mucha conciencia por nuestra parte cuando queremos "desaprender" este hábito, cuando queremos pronunciar atentamente las palabras, cuando decidimos no debilitarlas.
 
-*   ¿Qué palabras son para mí tan importantes que por nada querríamos que significaran otra cosa de lo que significan?
+*   ¿Qué palabras son para mí tan importantes que por nada del mundo querría que significaran otra cosa que lo que significan?
 
-*   ¿Qué palabras quiero defender ante el debilitamiento?
+*   ¿Qué palabras quiero defender del debilitamiento?
 
 Pregunta para el final...
 =========================
 
-Alguien que sabía muy bien qué gran poder y valor tienen las palabras fue Jacob, que luchó con Dios para recibir Su bendición:
+Alguien que sabía muy bien qué gran poder y valor tienen las palabras fue Jacob, que luchó con Dios para recibir su bendición:
 
-   Y Jacob se quedó solo, y un hombre luchó con él hasta rayar el alba. Pero al ver que no podía con él, le golpeó en la articulación del muslo, y se dislocó la articulación del muslo de Jacob mientras luchaba con él. Y dijo: «Suéltame, que ya raya el alba». Jacob respondió: «No te soltaré hasta que me hayas bendecido». Entonces el otro le preguntó: «¿Cuál es tu nombre?». Él dijo: «Jacob». Y dijo: «No te llamarás más Jacob, sino Israel, porque has luchado con Dios y con los hombres, y has vencido». Jacob entonces le preguntó: «Dime, por favor, tu nombre». Pero él respondió: «¿Por qué preguntas por mi nombre?». Y lo bendijo allí mismo.
+   Y Jacob se quedó solo. Un hombre luchó con él hasta la aurora; y, viendo que no le podía, le tocó la articulación del muslo y se la dejó tiesa, mientras peleaba con él. El hombre le dijo: «Suéltame, que llega la aurora». Jacob respondió: «No te soltaré hasta que me bendigas». Él le preguntó: «¿Cuál es tu nombre?». Contestó: «Jacob». Le replicó: «Ya no te llamarás Jacob, sino Israel, porque has luchado con Dios y con los hombres y has podido». Jacob, a su vez, preguntó: «Dime tu nombre». Respondió: «¿Por qué me preguntas mi nombre?». Y le bendijo allí.
 
-   -- Gn 32, 25-30
+   -- Gn 32,25-30
 
 *   ¿Tengo yo tal conciencia de que las palabras son tan importantes?
 

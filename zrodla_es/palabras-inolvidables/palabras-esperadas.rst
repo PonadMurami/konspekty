@@ -1,5 +1,5 @@
-Encuentro 1 - Palabras esperadas
-********************************
+Encuentro 1. - Palabras esperadas
+*********************************
 
 .. tags:: contenido|comunicacion|Comunicación, contenido|relaciones|Relaciones, contenido|verdad|Verdad, metodo|trabajo-con-musica|Trabajo con música, metodo|discusion|Discusión, tipo|de-integracion|De integración
 
@@ -11,21 +11,17 @@ Introducción al tema del retiro, prestar atención al valor de la palabra misma
 Introducción para el animador
 =============================
 
-Es importante centrarse en lo que es importante para los participantes, qué palabras esperan ellos. Lo veo en forma de discusión libre, intercambio de pensamientos, girando todo el tiempo alrededor de estas palabras esperadas. No tiene por qué haber aquí necesariamente algún curso planificado de la discusión, debería desarrollarse naturalmente.
+Es importante centrarse en lo que es esencial para los participantes, qué palabras esperan ellos. Lo veo en forma de discusión libre, intercambio de pensamientos, girando todo el tiempo alrededor de estas palabras esperadas. No tiene por qué haber aquí necesariamente algún curso planificado de la discusión, debería desarrollarse naturalmente.
 
 Oración
 =======
 
-Petición de apertura a los demás, creación de una verdadera comunidad, y también de habilidad para buscar las palabras adecuadas, su uso adecuado durante los encuentros.
+Petición de apertura mutua, creación de una verdadera comunidad, y también de habilidad para buscar las palabras adecuadas, su uso adecuado durante los encuentros.
 
 Introducción
 ============
 
 Escuchemos:
-
-   (Nota: Se puede usar la canción "Jedno słowo" del grupo "Tabu" o buscar una canción similar en español que hable sobre el poder de las palabras, por ejemplo "Palabras" de Amaia Montero o similar, o simplemente leer la traducción de la letra original si se prefiere mantener el contexto original aunque sea traducido).
-
-   *Traducción de la letra de la canción "Jedno słowo" (Una palabra) del grupo Tabu:*
 
    | Mira cuántas palabras hay,
    | si quieres hablar, habla,
@@ -56,8 +52,8 @@ Escuchemos:
    | una palabra, la palabra, la palabra y ¡Tú!
    |
    | ¡así es! ¡así sucede!
-   | **la saliva en la lengua te trae mucho,**
-   | a veces bajo la influencia, a veces simplemente así,
+   | **dices mucho de lo que te viene a la boca,**
+   | a veces bajo los efectos, a veces porque sí,
    | y destruyes aquello que creaste desde hace tantos años,
 
    -- grupo "Tabu" -- Jedno słowo (Una palabra)
@@ -73,26 +69,26 @@ Palabras importantes para nosotros
 
 Los participantes enumeran palabras. El objetivo es llegar a la conclusión de que hay un grupo de palabras, relacionadas con las emociones, con funciones importantes (expresiva, impresiva, performativa), que influyen en nosotros, cambian algo en nuestra vida, en nosotros mismos.
 
-Permitamos a los participantes declaraciones libres, lluvia de ideas, sin embargo habría que dar a esto la dirección adecuada compartiendo por ejemplo nuestras palabras importantes. Es esencial enfatizar fuertemente el valor de estas palabras, ellas son las más importantes en este encuentro. El resto ha de ser solo el fondo, sobre el cual ellas destacarán más.
+Dejemos que los participantes se expresen libremente y lancen ideas, sin embargo habría que dar a esto la dirección adecuada compartiendo por ejemplo nuestras palabras importantes. Es esencial enfatizar fuertemente el valor de estas palabras, ellas son las más importantes en este encuentro. El resto ha de ser solo el fondo, sobre el cual ellas destacarán más.
 
 Sentido y poder de la palabra
 =============================
 
-*   "Tienes que creer en su poder y sentido" ¿Qué poder, sentido tiene la palabra en Tu vida?
+*   "Tienes que creer en su poder y sentido" ¿Qué poder, qué sentido tiene la palabra en tu vida?
 
 *   ¿No es así que decimos lo primero que se nos viene a la boca?
 
-A menudo sucede que no prestamos atención a nuestras declaraciones, no están especialmente pensadas. Sin embargo, influyen en cada uno de nosotros, poseen poder.
+A menudo sucede que no prestamos atención a lo que decimos, no están especialmente pensadas. Sin embargo, influyen en cada uno de nosotros, poseen poder.
 Conclusión: Hay que ser consciente de lo que se dice. La palabra tiene una gran influencia en nosotros mismos, en el otro ser humano. Deberíamos recordarlo siempre.
 
-En este punto hablamos del poder de la palabra - mejor de ese positivo :) Sensibilizamos a la gente sobre que lo que dicen cambia a los demás, les cambia a ellos mismos. Se puede mostrar esta acción con un ejemplo - inventar una situación hipotética entre el animador y el/los participante(s) y preguntar cómo se sentirían, tras alguna declaración del animador (durante el encuentro, fuera de él - a elegir). Para contrastar se pueden presentar dos formas de transmitir alguna información. Depende de la imaginación e inventiva :)
+En este punto hablamos del poder de la palabra - mejor del positivo :) Sensibilizamos a la gente sobre que lo que dicen cambia a los demás, les cambia a ellos mismos. Se puede mostrar esta acción con un ejemplo - inventar una situación hipotética entre el animador y el/los participante(s) y preguntar cómo se sentirían, tras alguna declaración del animador (durante el encuentro, fuera de él - a elegir). Para contrastar se pueden presentar dos formas de transmitir alguna información. Depende de la imaginación e inventiva :)
 
 Palabras que destruyen
 ======================
 
 *   ¿Palabra-destructora? ¿Creéis que existen tales palabras? ¿Pueden destruir? ¿Qué palabras son esas?
 
-Declaraciones que ofenden, humillan, bajan el sentido de valor de alguien, provocan tristeza. En tales declaraciones precisamente se ve mejor lo que se puede hacer con la palabra y lo que se puede hacer a alguien con esa palabra.
+Palabras que ofenden, humillan, bajan la autoestima de alguien, provocan tristeza. Precisamente en tales palabras se ve mejor lo que se puede hacer con la palabra y lo que se puede hacer a alguien con esa palabra.
 
 Se pueden citar aquí algunos ejemplos, referirse a la experiencia de los participantes. Enfatizamos en estos ejemplos el poder de la palabra (en referencia al punto anterior), pero al mismo tiempo mencionamos también, que igual que con la palabra se puede herir a alguien, así también se puede consolar, arreglar algo.
 
@@ -101,9 +97,9 @@ Separar las palabras unas de otras
 
 *   Hay tantas palabras, sin embargo, ¿somos capaces de cribarlas? ¿Separar unas de otras, las que llevan consigo algún valor de las que no lo poseen?
 
-Es posible que no siempre nos centremos en ello, no le damos importancia. Sin embargo, seguramente poseemos tales palabras que esperamos, que llevan consigo algo más, no son solo un conglomerado de sílabas. De estas palabras mencionábamos al principio.
+Es posible que no siempre nos centremos en ello, no le damos importancia. Sin embargo, seguramente poseemos tales palabras que esperamos, que llevan consigo algo más, no son solo un conglomerado de sílabas. De estas palabras hablábamos al principio.
 
-Una buena idea sería intentar agrupar estas frases que ya antes cayeron durante el encuentro, anotarlas sobre la marcha a un lado en una hoja, y luego enumerarlas y junto con el grupo determinar a qué categoría las clasificaríamos y por qué.
+Una buena idea sería intentar agrupar las palabras que ya surgieron antes durante el encuentro, anotarlas sobre la marcha a un lado en una hoja, y luego enumerarlas y junto con el grupo determinar a qué categoría las clasificaríamos y por qué.
 
 División concreta de palabras + Aplicaciones
 ============================================
