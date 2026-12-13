@@ -12,7 +12,7 @@ Na spotkaniu potrzebne będą:
 
 - Wybrany i~pobrany na telefon/komputer jeden z~materiałów
 - Przygotowane nagrania interpretacji muzycznych lub filmowych - znajdziesz tam 3 opcje do wyboru: monolog z~„Hamleta” (uwaga: wersja po angielsku, dość długa, ponad 4 min), „Dziwny jest ten świat” oraz „Nic dwa razy się nie zdarza”. Każda z~nich zawiera kilka interpretacji tego samego utworu.
-- Kartki z~warsztatu „Litery pierwszego przymierza", na których mamy zapisane litery alef i~bet obok siebie
+- Kartki z~warsztatu „Litery pierwszego przymierza”, na których mamy zapisane litery alef i~bet obok siebie
 
 Dzielenie się tym, co już za nami
 =================================
@@ -28,7 +28,7 @@ Pierwsze słowo -- Ojciec
 
 Przypomnijmy sobie znaczenie i~symbolikę liter i~słów, które już poznaliśmy. א oznacza głowę, początek, zwraca naszą uwagę na nieskończoność i~to, co nas samych przekracza, ב oznacza dom, wskazuje nam na otwartość.
 
-.. note:: W~razie potrzeby przeczytaj jeszcze raz fragment książki „Awinu" -- rozdziały „Pierwsze litery" i~„Litery z~domu Ojca" zawierają fragmenty dotyczące liter alef i~bet.
+.. note:: W~razie potrzeby przeczytaj jeszcze raz fragment książki „Awinu” -- rozdziały „Pierwsze litery” i~„Litery z~domu Ojca” zawierają fragmenty dotyczące liter alef i~bet.
 
 Dom i~nieskończoność tworzą razem słowo „AW” - **Ojciec.** Nie zamykajmy się jednak tylko na dosłownym znaczeniu tego słowa, ale spójrzmy nieco szerzej. Pomocne będą tu słowa „rodzic”, ale też „nauczyciel”, „przyjaciel”. Każdy z~nas nosi w~sobie tożsamość ojca, rodzica, którego zadaniem jest udomawianie i~przybliżanie tego, co abstrakcyjne, nieskończone i~przekraczające.
 

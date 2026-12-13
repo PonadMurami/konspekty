@@ -27,7 +27,7 @@ Miasto to...
 
 * Czy macie doświadczenia innego życia?
 
-Miasto przede wszystkim tworzą ludzie. To oni decydują o~jego życiu, o~rytmie, w~jakim w~nim toczy się życie. Miasto to wydarzenia, które się w~nim odbywają, które są publiczne lub całkiem prywatne. Miasto to także miejsca- miejsca, do których dążymy, w~których jesteśmy, pracujemy, odpoczywamy. Zwykle kojarzy się ono -zwłaszcza w~porównaniu do wsi- z~pośpiechem, hałasem, szybkim tempem życia, wieloma mijanymi nieznanymi osobami, korkami na drogach... Jednocześnie miasto otwiera przed jego mieszkańcami większe perspektywy- lepszy dostęp do szkół, uczelni, pracy, lepsza komunikacja (autobusy), większe możliwości rozwoju (ze wsi na uczelnię będą dojeżdżać tylko ci, którym naprawdę zależy; chęć nauki może się rozwinąć u~tych z~miasta, którzy przez "owczy pęd" pójdą na studia np dopiero na 2 czy 3 roku, ludzie ze wsi byliby wtedy "stratni" (bo np rodzice powiedzieli, że jak nie chcą iść teraz się uczyć, to nie pójdą w~ogóle, tylko będą pracować), co nie oznacza, że nie mogą mieć własnych pasji lub ich nie potrzebują - potrzebują nawet bardziej!) , niejako "łatwiejszy start". Nakłada to też pewien obowiązek- żeby całkiem nie zwariować, potrzebne są pasje, sprawy, które pozwalają nam zapomnieć o~tej całej bieganinie.
+Miasto przede wszystkim tworzą ludzie. To oni decydują o~jego życiu, o~rytmie, w~jakim w~nim toczy się życie. Miasto to wydarzenia, które się w~nim odbywają, które są publiczne lub całkiem prywatne. Miasto to także miejsca - miejsca, do których dążymy, w~których jesteśmy, pracujemy, odpoczywamy. Zwykle kojarzy się ono - zwłaszcza w~porównaniu do wsi - z~pośpiechem, hałasem, szybkim tempem życia, wieloma mijanymi nieznanymi osobami, korkami na drogach... Jednocześnie miasto otwiera przed jego mieszkańcami większe perspektywy - lepszy dostęp do szkół, uczelni, pracy, lepsza komunikacja (autobusy), większe możliwości rozwoju (ze wsi na uczelnię będą dojeżdżać tylko ci, którym naprawdę zależy; chęć nauki może się rozwinąć u~tych z~miasta, którzy przez "owczy pęd" pójdą na studia np. dopiero na 2 czy 3 roku, ludzie ze wsi byliby wtedy "stratni" (bo np. rodzice powiedzieli, że jak nie chcą iść teraz się uczyć, to nie pójdą w~ogóle, tylko będą pracować), co nie oznacza, że nie mogą mieć własnych pasji lub ich nie potrzebują - potrzebują nawet bardziej!), niejako "łatwiejszy start". Nakłada to też pewien obowiązek - żeby całkiem nie zwariować, potrzebne są pasje, sprawy, które pozwalają nam zapomnieć o~tej całej bieganinie.
 
 Moje miasto to...
 =================
@@ -52,7 +52,7 @@ Warto zastanowić się nad tymi pytaniami. Odpowiedzi na nie decydują o~naszej 
 
 * Macie jakieś pasje, fascynacje? Wyjątkowe miejsca?
 
-Zapiszmy je na karteczkach-domkach, by móc je potem wykorzystać podczas budowania miasta - miejsc, osób, wydarzeń etc, które decydują, jacy naprawdę jesteśmy.
+Zapiszmy je na karteczkach-domkach, by móc je potem wykorzystać podczas budowania miasta - miejsc, osób, wydarzeń etc., które decydują, jacy naprawdę jesteśmy.
 
 Ja w~moim mieście
 =================
@@ -61,7 +61,7 @@ Ja w~moim mieście
 
 * Potraficie podać konkretne przykłady, w~których mieliście konflikt wartości i~na decyzję wpłynęła ważniejsza wartość?
 
-Ludzie zazwyczaj wiedzą, co w~ich życiu jest najważniejsze. Zobaczmy w~jaki sposób studenci odpowiedzieli na pytanie "Co jest dla Ciebie najważniejsze w~życiu":
+Ludzie zazwyczaj wiedzą, co w~ich życiu jest najważniejsze. Zobaczmy, w~jaki sposób studenci odpowiedzieli na pytanie "Co jest dla Ciebie najważniejsze w~życiu?":
 
 * miłość - 47%,
 * zdrowie - 19%,
@@ -69,7 +69,7 @@ Ludzie zazwyczaj wiedzą, co w~ich życiu jest najważniejsze. Zobaczmy w~jaki s
 * trudno wybrać - 9%,
 * wiara - 6%,
 * pasja - 6%,
-* nie wiem - 2%,
+* nie wiem - 2%.
 
 .. note:: [źródło: http://student.interia.pl/tylko-u-nas/ankiety/co-jest-dla-ciebie-najwazniejsze-w-zyciu/wyniki,2588,8 ]
 
@@ -87,7 +87,7 @@ Nasze najważniejsze wartości, a~także pasje oraz rzeczy charakterystyczne tyl
 
 * Czy ktoś zmienił? Dlaczego? Czy takie zobrazowanie Wam pomogło, uświadomiło coś?
 
-Przeczytajmy
+Przeczytajmy:
 
    Z~całą pilnością strzeż swego serca, bo życie ma tam swoje źródło.
 
@@ -95,12 +95,12 @@ Przeczytajmy
 
 Przypis mówi, że: Wobec nieznajomości nagrody i~kary po śmierci, pomyślność oceniano jako główną zapłatę za dobre życie.
 
-My znamy już (mniej więcej) karę i~nagrodę, jaką możemy otrzymać po śmierci, co nie wyklucza tego, że Bóg, dając nam pragnienia, pozwalając nam rozwijać swoje pasje, sprawia, że wzrasta w~nas życie, że dzięki tym sprawom jesteśmy radośni, pełni energii i~zapału. Zachęca nas do tego, byśmy w~sobie te pasje rozwijali i~ich strzegli (np. w~przypowieści o~talentach). Bóg wie, co jest dla nas i~w nas najważniejsze: Pan jednak rzekł do Samuela: «Nie zważaj ani na jego wygląd, ani na wysoki wzrost, gdyż nie wybrałem go, nie tak bowiem człowiek widzi <jak widzi Bóg>, bo człowiek patrzy na to, co widoczne dla oczu, Pan natomiast patrzy na serce».(1 Sm 16,7). Jeśli więc by nasze serce było "rynkiem"- tym, czym możemy się szczycić, a~przede wszystkim cieszyć.
+My znamy już (mniej więcej) karę i~nagrodę, jaką możemy otrzymać po śmierci, co nie wyklucza tego, że Bóg, dając nam pragnienia, pozwalając nam rozwijać swoje pasje, sprawia, że wzrasta w~nas życie, że dzięki tym sprawom jesteśmy radośni, pełni energii i~zapału. Zachęca nas do tego, byśmy w~sobie te pasje rozwijali i~ich strzegli (np. w~przypowieści o~talentach). Bóg wie, co jest dla nas i~w nas najważniejsze: Pan jednak rzekł do Samuela: «Nie zważaj ani na jego wygląd, ani na wysoki wzrost, gdyż nie wybrałem go, nie tak bowiem człowiek widzi <jak widzi Bóg>, bo człowiek patrzy na to, co widoczne dla oczu, Pan natomiast patrzy na serce» (1 Sm 16,7). Jeśli więc nasze serce jest "rynkiem" - tym, czym możemy się szczycić, a~przede wszystkim cieszyć - to właśnie na nie patrzy Bóg.
 
 Podsumowanie
 ============
 
-Za chwilę przełożymy teorię na praktykę - zbudujemy wspólnie miasto najważniejszych spraw dla uczestników tych rekolekcji. Niektóre mogą się powtarzać, jak w~ankiecie, inne pozostaną tylko nasze. Nie zatracimy jednak naszej tożsamości nawet, gdy się powtórzymy, ze względu na "domek", w~którym mieszka nasze serce.
+Za chwilę przełożymy teorię na praktykę - zbudujemy wspólnie miasto najważniejszych spraw dla uczestników tych rekolekcji. Niektóre mogą się powtarzać, jak w~ankiecie, inne pozostaną tylko nasze. Nie zatracimy jednak naszej tożsamości, nawet gdy się powtórzymy, ze względu na "domek", w~którym mieszka nasze serce.
 
-W krótkiej modlitwie podziękujmy Bogu za ten czas i~za to, że pozwolił nam poznać nasze priorytety, nasze serca i~prośmy, byśmy mogli zobaczyć siebie takimi, jakimi On nas widzi.
+W krótkiej modlitwie podziękujmy Bogu za ten czas i~za to, że pozwolił nam poznać nasze priorytety, nasze serca, i~prośmy, byśmy mogli zobaczyć siebie takimi, jakimi On nas widzi.
 

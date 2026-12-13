@@ -15,7 +15,7 @@ Wiara wymaga pytań - o~roli ciekawości
 
 Przeczytajmy:
 
-    Niech się nie trwoży serce wasze. Wierzycie w~Boga? I~we Mnie wierzcie! W~domu Ojca mego jest mieszkań wiele. Gdyby tak nie było, to bym wam powiedział. Idę przecież przygotować wam miejsce. A~gdy odejdę i~przygotuję wam miejsce, przyjdę powtórnie i~zabiorę was do siebie, abyście i~wy byli tam, gdzie Ja jestem. Znacie drogę, dokąd Ja idę» Odezwał się do Niego Tomasz: **«Panie, nie wiemy, dokąd idziesz. Jak więc możemy znać drogę?»**
+    «Niech się nie trwoży serce wasze. Wierzycie w~Boga? I~we Mnie wierzcie! W~domu Ojca mego jest mieszkań wiele. Gdyby tak nie było, to bym wam powiedział. Idę przecież przygotować wam miejsce. A~gdy odejdę i~przygotuję wam miejsce, przyjdę powtórnie i~zabiorę was do siebie, abyście i~wy byli tam, gdzie Ja jestem. Znacie drogę, dokąd Ja idę». Odezwał się do Niego Tomasz: **«Panie, nie wiemy, dokąd idziesz. Jak więc możemy znać drogę?»**
 
     -- J 14,1-5
 
@@ -24,8 +24,8 @@ Słuchaliśmy dzisiaj konferencji, które poruszały temat zadawania pytań odno
 .. note::
     | Schemat wypowiedzi jest taki:
     | [wzniosła opowieść o~przyszłości]
-    | - wiecie dokąd idę
-    | - nie Panie, wcale nie wiemy
+    | - wiecie, dokąd idę
+    | - nie, Panie, wcale nie wiemy
 
 * Czy byliśmy kiedyś świadkami podobnej sytuacji (niekoniecznie religijnej)? Jak się wtedy czuliśmy?
 
@@ -49,7 +49,7 @@ Gdy jesteśmy dziećmi, nasz sposób postrzegania rzeczywistości jest dziecięc
 
 A jak moja wiara wygląda w~węższym horyzoncie czasowym? Co teraz we mnie pracuje? Co się teraz zmienia/ostatnio zmieniło? Na jakich płaszczyznach się “zmienia”?
 
-.. note:: Świadectwo animatora: o~widzeniu w~swoim życiu roli “światła” i~jego rozwoju tak samo jak i~“życia”. Rozwój wiary wznosi się na obu tych skrzydłach. Gdy za dużo światła i~życie kuleje bliższy jestem faryzeuszom. Gdy zaniedbuję rozwój rozmowy, moja wiara będzie zagrożona stagnacją.
+.. note:: Świadectwo animatora: o~widzeniu w~swoim życiu roli “światła” i~jego rozwoju tak samo jak i~“życia”. Rozwój wiary wznosi się na obu tych skrzydłach. Gdy za dużo światła i~życie kuleje bliższy jestem faryzeuszom. Gdy zaniedbuję rozwój światła, moja wiara będzie zagrożona stagnacją.
 
 Decyzyjność w~wierze
 ====================

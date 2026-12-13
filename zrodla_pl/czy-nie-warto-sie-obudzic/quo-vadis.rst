@@ -6,7 +6,7 @@ Spotkanie 4. - Quo vadis?
 Cel
 ===
 
-To nie jest koniec rekolekcji. Spotkanie nie jest żadną klamrą czy finiszowaniem. Celem jest odnalezienie zastosowania w~życiu uczestników teorii rozważanej w~ciągu ostatnich dni. Odpowiedzieć sobie na pytanie co robić, aby mądrze iść w~kierunku celu. Przygotowanie na potknięcia bez "końca mojego świata". Zwrócenie uwagi na innych w~tej drodze.
+To nie jest koniec rekolekcji. Spotkanie nie jest żadną klamrą czy finiszowaniem. Celem jest odnalezienie zastosowania w~życiu uczestników teorii rozważanej w~ciągu ostatnich dni. Odpowiedzieć sobie na pytanie, co robić, aby mądrze iść w~kierunku celu. Przygotowanie na potknięcia bez "końca mojego świata". Zwrócenie uwagi na innych w~tej drodze.
 
 Modlitwa
 ========
@@ -16,9 +16,9 @@ Dostosowana do możliwości grupy.
 Wprowadzenie
 ============
 
-Zastanawiamy się i~wiemy gdzie jesteśmy (dzień 1). Pytamy się siebie czy i~jak idziemy. Szukaliśmy własnych ambicji i~celów, sensu (Spotkanie 2). Zostaliśmy wezwani przykładem drogi Jezusa do nie tylko mówienia o~drodze, ale konkretnego kroczenia, bo... to On jest tym, który przychodzi po to, aby nas obudzić i~podnieść do godności naszego powołania (Spotkanie 3), abyśmy budząc się otworzyli oczy i~widzieli więcej (Ewangelia niedzielna). Co teraz?
+Zastanawiamy się i~wiemy, gdzie jesteśmy (dzień 1). Pytamy się siebie, czy i~jak idziemy. Szukaliśmy własnych ambicji i~celów, sensu (Spotkanie 2). Zostaliśmy wezwani przykładem drogi Jezusa do nie tylko mówienia o~drodze, ale konkretnego kroczenia, bo... to On jest tym, który przychodzi po to, aby nas obudzić i~podnieść do godności naszego powołania (Spotkanie 3), abyśmy, budząc się, otworzyli oczy i~widzieli więcej (Ewangelia niedzielna). Co teraz?
 
-Jesteśmy razem z~Nim na drodze i~przed nami jedno proste pytanie: "gdzie teraz zrobić następny krok?". Ogólnikowo na to pytanie odpowiedzieć jest łatwo, bo wiele razy słyszeliśmy te odpowiedzi "ku Miłości", "ku Dobru".... ale czy to pomaga mi podjąć decyzję jak spożytkuję jutrzejszy dzień lub dzisiejszy wieczór?
+Jesteśmy razem z~Nim na drodze i~przed nami jedno proste pytanie: "gdzie teraz zrobić następny krok?". Ogólnikowo na to pytanie odpowiedzieć jest łatwo, bo wiele razy słyszeliśmy te odpowiedzi "ku Miłości", "ku Dobru"... ale czy to pomaga mi podjąć decyzję, jak spożytkuję jutrzejszy dzień lub dzisiejszy wieczór?
 
 * Jak poszła mi realizacja zastosowania z~ostatniego spotkania? Jak wyglądały pierwsze 45 sek mojego dzisiejszego dnia?
 
@@ -42,13 +42,13 @@ Każdy z~uczestników otrzymuje kartkę z~tabelką:
 +------------------------+------------------------+------------------------+------------------------+------------------------+
 
 
-Próbuje dla siebie wpisać rzeczy w~kierunku których zmierza – zarówno to "mocne" jak i~"być może, ale jeszcze nie wiem". Te mocne wyróżniamy np. podkreśleniem. Wiadomo, że zadanie takie jest trudne do wykonania – robimy tylko to co umiemy.
+Próbuje dla siebie wpisać rzeczy, w~kierunku których zmierza – zarówno to "mocne", jak i~"być może, ale jeszcze nie wiem". Te mocne wyróżniamy np. podkreśleniem. Wiadomo, że zadanie takie jest trudne do wykonania – robimy tylko to, co umiemy.
 
 * Które pola było Ci najtrudniej wypełnić? Dlaczego?
 
 * Które najłatwiej? Czemu?
 
-* Ile rzeczy są Twoim kierunkiem/celem z~Twojego wyboru, a~ile "życie się potoczyło"?
+* Ile rzeczy jest Twoim kierunkiem/celem z~Twojego wyboru, a~ile "życie się potoczyło"?
 
 Może rodzić się pytanie – czy planowanie na 10 lat do przodu ma sens? Przecież tyle może się zmienić. "Lepiej nie planować tak do przodu, bo potem człowiek się rozczarowuje". Zestawmy ze sobą dwa fragmenty Pisma Świętego:
 
@@ -66,13 +66,13 @@ Może rodzić się pytanie – czy planowanie na 10 lat do przodu ma sens? Przec
 
 * Jak możemy rozumieć te dwa fragmenty zestawione razem?
 
-Te dwa fragmenty Pisma Świętego znakomicie opisują naszą kondycję duchową. Z~jednej strony potrzeba nam, abyśmy byli ludźmi głębokiej nadziei, którzy są gotowi do przyjęcia każdego dnia takim jaki go przygotuje dla nas Bóg. Z~drugiej zaś strony Bóg nie chce, abyśmy byli nijacy i~bezbarwni. Oczekuje od nas jasnego określenia się.... On sam nas przecież do tego wzywa.
+Te dwa fragmenty Pisma Świętego znakomicie opisują naszą kondycję duchową. Z~jednej strony potrzeba nam, abyśmy byli ludźmi głębokiej nadziei, którzy są gotowi do przyjęcia każdego dnia takim, jaki go przygotuje dla nas Bóg. Z~drugiej zaś strony Bóg nie chce, abyśmy byli nijacy i~bezbarwni. Oczekuje od nas jasnego określenia się... On sam nas przecież do tego wzywa.
 
 * Czy jest możliwe połączenie obu tych postaw? W~jaki sposób?
 
-* To w~końcu mamy planować gdzie chcemy być za 5 lat czy nie?
+* To w~końcu mamy planować, gdzie chcemy być za 5 lat czy nie?
 
-Powinniśmy wiedzieć w~jakim kierunku idziemy, aby nie błądzić. Znamy kierunek w~jakim idziemy w~danym momencie. Gdy założyłem, że moją drogą są studia matematyczne to nie rozważam co wykład przez 2h czy może, aby na pewno dobrze wybrałem swój kierunek – niechybnie doprowadzi mnie to do sytuacji w~której z~powodu braku czasu na naukę odkryję, że "Bóg pewno nie chce, abym studiował matematykę skoro nie zaliczyłem ani jednego egzaminu" :).
+Powinniśmy wiedzieć, w~jakim kierunku idziemy, aby nie błądzić. Znamy kierunek, w~jakim idziemy w~danym momencie. Gdy założyłem, że moją drogą są studia matematyczne, to nie rozważam co wykład przez 2h czy może, aby na pewno dobrze wybrałem swój kierunek – niechybnie doprowadzi mnie to do sytuacji, w~której z~powodu braku czasu na naukę odkryję, że "Bóg pewno nie chce, abym studiował matematykę, skoro nie zaliczyłem ani jednego egzaminu" :).
 
 .. note:: Jeżeli uczestnicy chcą to świetnie byłoby się podzielić jakimiś naszymi celami z~kartki którą wypisywaliśmy
 
@@ -81,7 +81,7 @@ Ale to jak? Teraz trzeba być konsekwentnym i~z niczego nie rezygnować?! Tak si
 Nie zgubić celu sprzed oczu (?)
 ===============================
 
-* Czy zdarzyło Ci się kiedyś stracić sens tego co robisz w~czasie wykonywania jakiejś czynności? Co to było?
+* Czy zdarzyło Ci się kiedyś stracić sens tego, co robisz w~czasie wykonywania jakiejś czynności? Co to było?
 
 * Do czego prowadzi zgubienie sensu sprzed oczu?
 
@@ -94,12 +94,12 @@ W jakich momentach często ten sens gubimy w~takich codziennych sprawach? Może 
 * Kasujemy bilet w~autobusie, aby nas nie złapał kanar czy aby zapłacić za usługę?
 * [uwaga-przykład dla starszych] Nie współżyjesz ze~swoją dziewczyną dlatego, że to jest złe czy dlatego, że musiałbyś się z~tego spowiadać?
 
-Zobaczmy do czego kolejno może prowadzić zgubienie sensu:
+Zobaczmy, do czego kolejno może prowadzić zgubienie sensu:
 
-* Zamiatam kurz pod dywan więc i~tak go potem wdycham do płuc
+* Zamiatam kurz pod dywan, więc i~tak go potem wdycham do płuc
 * To dlaczego ściągam?
-* W~takim razie gdy przejechałem trasę zapomniawszy skasować bilet targam nieskasowany i~wrzucam do kosza?
-* W~takim razie w~Niemczech gdzie nie ma spowiedzi nausznej byłbyś już z~nią w~łóżku?
+* W~takim razie gdy przejechałem trasę, zapomniawszy skasować bilet, targam nieskasowany i~wrzucam do kosza?
+* W~takim razie gdyby nie było spowiedzi nausznej, byłbyś już z~nią w~łóżku?
 
 Za każdym razem o~zgubienie sensu jest bardzo prosto i~prowadzi zazwyczaj do całkowitego wypaczenia sensowności naszego działania. Gubimy czasami cel sprzed oczu, zmieniamy decyzje, popełniamy zwykłe ludzkie pomyłki.
 
@@ -119,20 +119,20 @@ Przeczytajmy:
 
 * Co robię, kiedy to dążenie do..., w~moim odczuciu traci sens?
 
-Łatwiej jest wtedy gdy cele, które sobie wyznaczymy nie są tak bardzo odległe. Mogę np. założyć, że próbuję opanować jakiś program graficzny i~daje sobie na to uczciwe 2h dziennie pracy przez 30 dni. Po tym czasie osiągnąłem na pewno swój cel.... bo nie było nim zostanie mistrzem komputerowej grafiki lecz podjęta próba. Po takim terminie mogę zdecydować "to nie było to" i~nie wyznaczyć sobie następnego celu.
+Łatwiej jest wtedy, gdy cele, które sobie wyznaczymy, nie są tak bardzo odległe. Mogę np. założyć, że próbuję opanować jakiś program graficzny i~daję sobie na to uczciwe 2h dziennie pracy przez 30 dni. Po tym czasie osiągnąłem na pewno swój cel... bo nie było nim zostanie mistrzem komputerowej grafiki, lecz podjęta próba. Po takim terminie mogę zdecydować "to nie było to" i~nie wyznaczyć sobie następnego celu.
 
-Nie wiem zatem z~góry czy będę architektem czy grafikiem.... ale przez 30 ostatnich dni nie tułałem się z~miejsca na miejsce.... tylko miałem jasny cel. Ważne, aby nie skakać z~kwiatka na kwiatek.... Co godzinę inny pomysł. I~dotyczy to każdej sfery naszego życia....
+Nie wiem zatem z~góry, czy będę architektem, czy grafikiem... ale przez 30 ostatnich dni nie tułałem się z~miejsca na miejsce... tylko miałem jasny cel. Ważne, aby nie skakać z~kwiatka na kwiatek... Co godzinę inny pomysł. I~dotyczy to każdej sfery naszego życia...
 
-* Czy zauważyłem, że świat proponuje mi 100 rzeczy na raz?
+* Czy zauważyłem, że świat proponuje mi 100 rzeczy naraz?
 
-* Na czym polega niebezpieczeństwo 100 rzeczy na raz na poszczególnych sferach z~tabelki? (osobiste, zawodowe, społeczne, duchowe)
+* Na czym polega niebezpieczeństwo 100 rzeczy naraz na poszczególnych sferach z~tabelki? (osobiste, zawodowe, społeczne, duchowe)
 
-* Jak bronić się przed rozmazaniem celu poprzez próbę podjęcia 100 rzeczy na raz? (Bóg! On kurde o~to się chce troszczyć! Pozwól mu!)
+* Jak bronić się przed rozmazaniem celu poprzez próbę podjęcia 100 rzeczy naraz? (Bóg! On kurde o~to się chce troszczyć! Pozwól Mu!)
 
 Gubić odczucia, lecz zawsze ufać!
 =================================
 
-Często tak mamy, że za wszelką cenę chcemy utrzymać się w~"poczuciu sensu", świetle. Gdy w~naszym życiu **nie czujemy**, że ma ono sens to zakładamy, że od razu nie ma. Dzisiejszy psalm, tak doskonale znany wszystkim, że już praktycznie graniczy z~cudem, aby spróbować widzieć w~nim coś nowego, jest pod tym względem intrygujący:
+Często tak mamy, że za wszelką cenę chcemy utrzymać się w~"poczuciu sensu", świetle. Gdy w~naszym życiu **nie czujemy**, że ma ono sens, to zakładamy, że od razu nie ma. Dzisiejszy psalm, tak doskonale znany wszystkim, że już praktycznie graniczy z~cudem, aby spróbować widzieć w~nim coś nowego, jest pod tym względem intrygujący:
 
    | Pan jest moim pasterzem:
    | niczego mi nie braknie,
@@ -163,7 +163,7 @@ Bóg prowadzi po "właściwych ścieżkach", ale mimo to od razu w~następnej li
 
 * Czy macie doświadczenie przechodzenia przez "ciemną dolinę", ale właśnie w~obecności Jezusa?
 
-Droga czasami wiedzie przez ciemną dolinę. Można dyskutować z~jakiego powodu, ale jedno możemy uznać za pewne: spotkamy ciemną dolinę w~swoim życiu. Może nie należy uciekać od samej takiej myśli? Psalmista nie jest tą wizją przestraszony! Mówi "Nie ulęknę się, bo Ty jesteś ze mną".
+Droga czasami wiedzie przez ciemną dolinę. Można dyskutować, z~jakiego powodu, ale jedno możemy uznać za pewne: spotkamy ciemną dolinę w~swoim życiu. Może nie należy uciekać od samej takiej myśli? Psalmista nie jest tą wizją przestraszony! Mówi "Nie ulęknę się, bo Ty jesteś ze mną".
 
 Przeczytajmy:
 
@@ -171,7 +171,7 @@ Przeczytajmy:
 
    -- Mt 5,13-16
 
-* Jeżeli jesteśmy naprawdę światłością świata (w dzisiejszej ewangelii też pada to określenie) to czy nie mamy właśnie iść na cały świat? Czy ciemne doliny nie potrzebują najmocniej rozświetlenia?
+* Jeżeli jesteśmy naprawdę światłością świata (w dzisiejszej ewangelii też pada to określenie), to czy nie mamy właśnie iść na cały świat? Czy ciemne doliny nie potrzebują najmocniej rozświetlenia?
 
 * Co dla mnie znaczy to wezwanie Jezusa?
 
@@ -196,32 +196,32 @@ Przeczytajmy:
    |
    | Cierpliwie kusząc z~oddali tych, którzy chcieliby przebrnąć
    | Odwieczną w~swej własnej skali i~rozciągłości odległość
-   | Horyzont tkliwe wzruszenie w~bezbronnej oka źrenicy
-   | Pozostawiając nadzieje zbyt wielką na jedno życie
+   | Horyzont tkwi niewzruszenie w~bezbronnej oka źrenicy
+   | Pozostawiając nadzieję zbyt wielką na jedno życie
    |
    | Dalej niż sięga myśl wiodą w~przód ślady stóp
    | Dalej niż sięga myśl wiodą w~przód ślady stóp
 
    -- Raz, Dwa, Trzy -- Dalej niż sięga myśl
 
-Na drodze nie jesteśmy sami. Gdy dzisiaj na tych rekolekcjach 25 osób po raz kolejny wybiera jako swój kierunek życia Jezusa Chrystusa i~**wykona** w~tym kierunku krok... to siłą rzeczy wszyscy zbliżymy się do siebie (nierówność trójkąta). Im dalej każdy z~nas w~tej drodze będzie tym łatwiej będzie nam "wpadać na siebie".
+Na drodze nie jesteśmy sami. Gdy dzisiaj na tych rekolekcjach 25 osób po raz kolejny wybiera jako swój kierunek życia Jezusa Chrystusa i~**wykona** w~tym kierunku krok... to siłą rzeczy wszyscy zbliżymy się do siebie (nierówność trójkąta). Im dalej każdy z~nas w~tej drodze będzie, tym łatwiej będzie nam "wpadać na siebie".
 
 * Co to dla mnie znaczy, że coś jest łączeniem błękitu i~lądu zarazem?
 
 .. note:: Horyzont w~kierunku którego zmierzamy jest zawsze na pograniczu spraw ziemskich i~niebieskich. NAPRAWDĘ dalekie cele do których zmierzamy znajdują się w~połączeniu... ani w~niebie, ani na ziemi
 
-* Co jest moim horyzontem, linią którą widzę najdalej choć mogę nie wiedzieć jak daleko się znajduje i~kiedy tam dotrę?
+* Co jest moim horyzontem, linią, którą widzę najdalej, choć mogę nie wiedzieć, jak daleko się znajduje i~kiedy tam dotrę?
 
 * Czy mam doświadczenie mistrza, który pozostawił mi "ślady stóp"?
 
-O tych ludziach na mojej drodze warto pamiętać. Warto nazwać po imieniu co od każdego z~nich otrzymałem, jaką rolę spełnił/spełnia w~naszej wędrówce.
+O tych ludziach na mojej drodze warto pamiętać. Warto nazwać po imieniu, co od każdego z~nich otrzymałem, jaką rolę spełnił/spełnia w~naszej wędrówce.
 
 Podsumowanie – odwaga następnego kroku
 ======================================
 
 Następny krok jest mój i~nikt za mnie go nie zrobi. Podsumujmy wspólnie:
 
-1. Wiedzieć gdzie się jest
+1. Wiedzieć, gdzie się jest
 2. Mieć swoje ambicje, cele, pragnienia – nazywać je po imieniu
 3. Być człowiekiem w~ruchu, chcieć iść
 4. Podejmować konkretny krok
@@ -294,11 +294,11 @@ Odczytujemy (słuchamy) wspólnie:
 
 .. warning:: kluczowe pytanie podsumowania
 
-* "Ocalić trzeba co najdroższe A~przecież tyle już tego jest!" - czy patrzę na swoje życie jako na coś czego nie można zmarnować z~powodu tego co już w~nim jest? (a nie dlatego co może być)
+* "Ocalić trzeba co najdroższe A~przecież tyle już tego jest!" - czy patrzę na swoje życie jako na coś, czego nie można zmarnować z~powodu tego, co już w~nim jest? (a nie dlatego co może być)
 
-Dziś wracamy do domów i~życie będzie się tam toczyło tak samo jak dwa dni temu. Czy te rekolekcje coś zmienią? Może nie, może tak. Bardzo dużo zależy od nas. Życie jest zbyt cenne, aby uciekło nam na graniu w~gry online, oglądanie seriali i~chodzenie po sklepach. Łatwo nazwać wszystko co się tutaj mówiło "piękna, ale nierealną wizją" usprawiedliwiając samego siebie. Łatwo żyć w~marzeniach i~narzekać na to co mam za oknem.
+Dziś wracamy do domów i~życie będzie się tam toczyło tak samo jak dwa dni temu. Czy te rekolekcje coś zmienią? Może nie, może tak. Bardzo dużo zależy od nas. Życie jest zbyt cenne, aby uciekło nam na graniu w~gry online, oglądanie seriali i~chodzenie po sklepach. Łatwo nazwać wszystko, co się tutaj mówiło, "piękną, ale nierealną wizją", usprawiedliwiając samego siebie. Łatwo żyć w~marzeniach i~narzekać na to, co mam za oknem.
 
-Chrześcijaństwo to branie byka za rogi, życie pełne pasji, szukania i~znajdowania siebie w~miejscach zaskakujących nas samych. Życie konsekwentne, ale nie siłą szablonu, który wypełniamy. Niestrudzenie dążymy za Duchem Świętym... a~dzięki temu trafiamy w~nowe miejsca i~przestrzenie....
+Chrześcijaństwo to branie byka za rogi, życie pełne pasji, szukania i~znajdowania siebie w~miejscach zaskakujących nas samych. Życie konsekwentne, ale nie siłą szablonu, który wypełniamy. Niestrudzenie dążymy za Duchem Świętym... a~dzięki temu trafiamy w~nowe miejsca i~przestrzenie...
 
 ... a~wszędzie tam tyle dobra, którego możemy stać się udziałem - "Musimy tylko w~to uwierzyć".
 

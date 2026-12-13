@@ -6,7 +6,7 @@ Spotkanie 2. - "O, Panie, mój Boże, na cóż mi nagroda?"
 Cel spotkania + wprowadzenie dla animatora
 ==========================================
 
-Celem spotkania jest przekonanie się, że moje pragnienia są ważne i~nie muszę ich przed nikim ukrywać. Chcemy zobaczyć w~postawie Abrama, który mówi Bogu z~pretensją “Boże, na cóż mi nagroda?” coś dobrego i~pięknego, bo prawdziwego. Nasze pragnienia wiele nam samym mówią o~nas. Są ważne dla innych, ważne dla Boga. Spotkanie wymaga Twojego znalezienia w~tym temacie swoich własnych doświadczeń i~przekonania, że wiara jest żywa wtedy gdy nie staramy się na modlitwie udawać innych niż jesteśmy poza nią - podprowadzasz w~ten sposób swoją grupę do treści z~niedzielnego spotkania. Mocną linię stanowi historia Abrama - nie omijaj fragmentów z~księgi rodzaju. Konspekt posiada wiele pytań dzieleniowych i~taki charakter nadaje również całemu spotkaniu.
+Celem spotkania jest przekonanie się, że moje pragnienia są ważne i~nie muszę ich przed nikim ukrywać. Chcemy zobaczyć w~postawie Abrama, który mówi Bogu z~pretensją “Boże, na cóż mi nagroda?” coś dobrego i~pięknego, bo prawdziwego. Nasze pragnienia wiele nam samym mówią o~nas. Są ważne dla innych, ważne dla Boga. Spotkanie wymaga Twojego znalezienia w~tym temacie swoich własnych doświadczeń i~przekonania, że wiara jest żywa wtedy, gdy nie staramy się na modlitwie udawać innych, niż jesteśmy poza nią - podprowadzasz w~ten sposób swoją grupę do treści z~niedzielnego spotkania. Mocną linię stanowi historia Abrama - nie omijaj fragmentów z~Księgi Rodzaju. Konspekt posiada wiele pytań dzieleniowych i~taki charakter nadaje również całemu spotkaniu.
 
 .. note::  Jeżeli na spotkaniu uczestniczy z~animatorem 7 osób oznacza to, że próba zrealizowania konspektu od deski do deski będzie zawierała 210 wypowiedzi ludzi. Zakładając, że każda trwa minutę będzie to dwukrotnie przekraczało czas na spotkanie. Podejdźcie do tego rozsądnie!
 
@@ -14,7 +14,7 @@ Celem spotkania jest przekonanie się, że moje pragnienia są ważne i~nie musz
 Wprowadzenie
 ============
 
-Abram zdecydował się na opuszczenie swojej krainy i~wędrówkę. Czasami sprowadzamy wybór do jednego, krótkiego aktu - jakby życie było matematyką czy programem komputerowym w~którym rzeczy się nie zmieniają. Św. Augustyn powie jednak, że „Raz wybrawszy, ciągle wybierać muszę”. Życie jest serią wyborów, a~każdy z~wyborów będzie rodził kolejne. Nie inaczej jest z~Abramem. Staje wraz z~Lotem przed wyborem czy iść razem czy się rozdzielić. Gdy wybierają, że pójdą osobno to trzeba wybrać kto gdzie pójdzie…
+Abram zdecydował się na opuszczenie swojej krainy i~wędrówkę. Czasami sprowadzamy wybór do jednego, krótkiego aktu - jakby życie było matematyką czy programem komputerowym, w~którym rzeczy się nie zmieniają. Św. Augustyn powie jednak, że „Raz wybrawszy, ciągle wybierać muszę”. Życie jest serią wyborów, a~każdy z~wyborów będzie rodził kolejne. Nie inaczej jest z~Abramem. Staje wraz z~Lotem przed wyborem, czy iść razem, czy się rozdzielić. Gdy wybierają, że pójdą osobno, to trzeba wybrać, kto gdzie pójdzie…
 
 Przeczytajmy:
 
@@ -26,13 +26,13 @@ Przeczytajmy:
 
 * Wierzysz w~to, że Bóg błogosławi Twoim decyzjom?
 
-Omawialiśmy ten fragment w~czasie konferencji. Taka pewność i~zaufanie do Boga budzi podziw. Z~drugiej strony nie zawsze tak tego doświadczamy. Wiara ma w~sobie radość z~bliskości ale też i~doświadczenie trudności i~milczenia Boga.
+Omawialiśmy ten fragment w~czasie konferencji. Taka pewność i~zaufanie do Boga budzi podziw. Z~drugiej strony nie zawsze tak tego doświadczamy. Wiara ma w~sobie radość z~bliskości, ale też i~doświadczenie trudności i~milczenia Boga.
 
 
 Pocieszenia i~strapienia
 ========================
 
-Pytanie czy wychodzi tak “przez przypadek”, albo dlatego, że “jesteśmy nieudolni” czy dlatego, że tak być powinno. Możemy mieć różne prywatne zdania na ten temat i~dyskutować do białego rana. Spróbujmy zajrzeć do Pisma Świętego:
+Pytanie, czy wychodzi tak “przez przypadek”, albo dlatego, że “jesteśmy nieudolni” czy dlatego, że tak być powinno. Możemy mieć różne prywatne zdania na ten temat i~dyskutować do białego rana. Spróbujmy zajrzeć do Pisma Świętego:
 
 Przeczytajmy:
 
@@ -57,7 +57,7 @@ Przeczytajmy:
 
 * Bóg prowadzi po “właściwych ścieżkach”, ale mimo to od razu w~następnej linijce jest mowa o~“ciemnej dolinie”. Co sugeruje takie zestawienie w~psalmie?
 
-Ciemna dolina może być częścią drogi Pana. Co więcej może to być właściwa ścieżka. Odruchowo często gdy jej doświadczamy przypisujemy to czyjejś winie (naszej - bo za mało się modlimy, szatana - bo chce nas zaatakować). Oczywiście tak też może być. Ciemna dolina może być jednak po prostu ciemną doliną - miejscem mniej pogodnym przez które chcemy przejść. Ważne, że z~naszym Pasterzem.
+Ciemna dolina może być częścią drogi Pana. Co więcej, może to być właściwa ścieżka. Odruchowo często, gdy jej doświadczamy, przypisujemy to czyjejś winie (naszej - bo za mało się modlimy, szatana - bo chce nas zaatakować). Oczywiście tak też może być. Ciemna dolina może być jednak po prostu ciemną doliną - miejscem mniej pogodnym, przez które chcemy przejść. Ważne, że z~naszym Pasterzem.
 
 Przeczytajmy:
 
@@ -65,11 +65,11 @@ Przeczytajmy:
 
     -- Iz 55,6
 
-* Skoro pozwala tzn. że czasami nie pozwala?
+* Skoro pozwala, tzn. że czasami nie pozwala?
 
 * Bóg chce być “blisko i~daleko”, chce “mówić i~milczeć” - jak to rozumiesz?
 
-Czas pocieszenia i~czas strapienia (jak nazywa je św. Ignacy Loyola) jest czymś naturalnym w~wierze. Wiara nie jest i~nie może być pasmem radosnych uniesień i~pląsania na cześć Boga. Czas strapień i~pocieszeń przychodzą i~odchodzą niczym fale (sinusoida). Św. Ignacy Loyola w~322 punkcie Ćwiczeń Duchowych pisze o~strapieniach tak:
+Czas pocieszenia i~czas strapienia (jak nazywa je św. Ignacy Loyola) jest czymś naturalnym w~wierze. Wiara nie jest i~nie może być pasmem radosnych uniesień i~pląsania na cześć Boga. Czasy strapień i~pocieszeń przychodzą i~odchodzą niczym fale (sinusoida). Św. Ignacy Loyola w~322 punkcie Ćwiczeń Duchowych pisze o~strapieniach tak:
 
    | Dla trzech głównych racji znajdujemy się w~strapieniu.
    |
@@ -81,13 +81,13 @@ Czas pocieszenia i~czas strapienia (jak nazywa je św. Ignacy Loyola) jest czym�
 
 Można by rację drugą i~trzecią uprościć: Bóg swoim milczeniem też chce nam coś powiedzieć.
 
-* Czy są sprawy w~których Bóg wydaje się milczeć? Jak na to reagujesz?
+* Czy są sprawy, w~których Bóg wydaje się milczeć? Jak na to reagujesz?
 
 * Która z~trzech racji św. Ignacego wydaje się mieć miejsce w~Twoim życiu najczęściej, a~która najrzadziej? Dlaczego?
 
-* Czy umiesz określić w~jakim stanie jesteś teraz?
+* Czy umiesz określić, w~jakim stanie jesteś teraz?
 
-* Na podstawie czego oceniasz na jakim jesteś etapie?
+* Na podstawie czego oceniasz, na jakim jesteś etapie?
 
 
 Wołanie pragnienia
@@ -103,13 +103,13 @@ Przeczytajmy:
 
     -- Rdz 15,1-3
 
-Abram otrzymuje zapewnienie o~“sowitej nagrodzie”. Normalnie gdy słyszymy takie wieści jest w~nas radość, spontaniczny okrzyk radości. Ton Abrama jest inny - odpowiada sucho, może z~lekkim wyrzutem. Wizja wielkiej nagrody jest dla niego drugorzędna - wykorzystuje okazję, aby upomnieć się o~daną mu obietnicę. Takie teksty czyta się “prosto”. Zastanówmy się nad tym chwilę dłużej:
+Abram otrzymuje zapewnienie o~“sowitej nagrodzie”. Normalnie, gdy słyszymy takie wieści, jest w~nas radość, spontaniczny okrzyk radości. Ton Abrama jest inny - odpowiada sucho, może z~lekkim wyrzutem. Wizja wielkiej nagrody jest dla niego drugorzędna - wykorzystuje okazję, aby upomnieć się o~daną mu obietnicę. Takie teksty czyta się “prosto”. Zastanówmy się nad tym chwilę dłużej:
 
 * Gdyby taka sytuacja miała miejsce pomiędzy ludźmi, że ktoś komuś wręcza kosztowny prezent, a~przyjmujący zamiast podziękować to wypomina brak innego prezentu - jak byśmy to ocenili?
 
 * Abram się “nie patyczkuje” w~swojej pretensji - o~czym to świadczy?
 
-Abram czuje się z~Bogiem tak blisko, że “pozwala sobie” na wyrażanie swoich uczuć bez filtrowania ich przez to co “wypada”, a~co nie. Pozwala, aby przemówiło przez niego to co leży na dnie jego serca.
+Abram czuje się z~Bogiem tak blisko, że “pozwala sobie” na wyrażanie swoich uczuć bez filtrowania ich przez to, co “wypada”, a~co nie. Pozwala, aby przemówiło przez niego to, co leży na dnie jego serca.
 
 .. note:: Do wiadomości: Podobną myśl będziemy rozważać jutro, ale w~innej odsłonie - pozytywnej. Bycie “za pan brat” z~Bogiem to nie tylko umiejętność złoszczenia się na niego, ale to też śmiech Sary na Jego słowa.
 
@@ -117,7 +117,7 @@ Abram czuje się z~Bogiem tak blisko, że “pozwala sobie” na wyrażanie swoi
 
 * Czym jest proponowane przez Abrama przekazanie spadku słudze?
 
-Przekazanie spadku słudze to wyraz braku wiary w~to, że będzie mieć syna. Abram chce podjąć decyzję, chce wiedzieć na czym stoi, porządkować sobie rzeczywistość wokół siebie. Abram mówi Bogu: zaczynam układać swoje życie tak, że zakładam, że tego pragnienia serca nie zaspokoję.
+Przekazanie spadku słudze to wyraz braku wiary w~to, że będzie mieć syna. Abram chce podjąć decyzję, chce wiedzieć, na czym stoi, porządkować sobie rzeczywistość wokół siebie. Abram mówi Bogu: zaczynam układać swoje życie tak, że zakładam, że tego pragnienia serca nie zaspokoję.
 
 Przeczytajmy:
 
@@ -131,9 +131,9 @@ Abram znał obietnicę daną od Boga. Nie przeszkodziło mu to jednak, aby “wy
 
 * Czy jest we mnie pokusa, aby w~strapieniu udawać przed Bogiem, że wszystko jest ok? Skąd się ona bierze?
 
-* Czy powiedziałeś/aś kiedyś Bogu co leży Ci na dnie serca? Co jest w~tym trudnego?
+* Czy powiedziałeś/aś kiedyś Bogu, co leży Ci na dnie serca? Co jest w~tym trudnego?
 
-Abram przełamał się, spontanicznie zwrócił się do Boga z~tym kim jest i~co w~sobie nosił. Nie myślał o~tym czy Bóg nie wypomni mu “przecież tyle dla Ciebie Abramie robię!”. To najlepszy możliwy sposób na wykorzystanie czasu strapienia. Pragnienia można Bogu wyszeptać, można wykrzyczeć - nie warto trzymać ich w~sobie.
+Abram przełamał się, spontanicznie zwrócił się do Boga z~tym, kim jest i~co w~sobie nosił. Nie myślał o~tym, czy Bóg nie wypomni mu “przecież tyle dla Ciebie Abramie robię!”. To najlepszy możliwy sposób na wykorzystanie czasu strapienia. Pragnienia można Bogu wyszeptać, można wykrzyczeć - nie warto trzymać ich w~sobie.
 
 
 Moje pragnienia
@@ -149,11 +149,11 @@ Przeczytajmy:
 
 * Czy masz w~sobie ten niepokój serca? Po czym go poznajesz?
 
-Naszym ostatecznym pragnieniem jest poznanie Boga twarzą w~twarz. To będzie miejsce, w~którym znajdziemy pokój. Jaka będzie nasza droga do tego miejsca jest już sprawą szalenie bardziej indywidualną. Wędrówka Abrama to czas w~którym mógł on poznać co dla niego jest naprawdę ważne. Wiele doświadczył - zobaczył daleką krainę o~której wcześniej tylko słyszał, zgromadził ogromne bogactwo, otoczył się kochającą rodziną. Coś jednak pozostawało w~nim wciąż niezaspokojone - pragnienie posiadania syna.
+Naszym ostatecznym pragnieniem jest poznanie Boga twarzą w~twarz. To będzie miejsce, w~którym znajdziemy pokój. Jaka będzie nasza droga do tego miejsca, jest już sprawą szalenie bardziej indywidualną. Wędrówka Abrama to czas, w~którym mógł on poznać, co dla niego jest naprawdę ważne. Wiele doświadczył - zobaczył daleką krainę, o~której wcześniej tylko słyszał, zgromadził ogromne bogactwo, otoczył się kochającą rodziną. Coś jednak pozostawało w~nim wciąż niezaspokojone - pragnienie posiadania syna.
 
 Strapienie porusza nas, aby wyruszyć - to doświadczenie jakiegoś braku, które chcemy zaspokoić. Dodaje nam odwagi, sprawia, że chcemy zmiany, a~zmiana to szanse. Św. Augustyn właśnie w~tym niepokoju widzi naszą dynamikę wiary.
 
-Wędrówka tworzy przestrzeń, aby znaleźć odpowiedź na pytanie co dla mnie jest ważne. Człowiek wierzący to człowiek poszukujący.
+Wędrówka tworzy przestrzeń, aby znaleźć odpowiedź na pytanie, co dla mnie jest ważne. Człowiek wierzący to człowiek poszukujący.
 
 * Czy w~ogóle zastanawiam się nad swoimi pragnieniami? Czy mam ich świadomość?
 
@@ -169,9 +169,9 @@ Przeczytajmy:
 
 * O~co prosiła matka synów Zebedeusza?
 
-* Jak myślisz czemu Ewangelista ujmuje to w~taki sposób?
+* Jak myślisz, czemu Ewangelista ujmuje to w~taki sposób?
 
-Matka pytała o~rzeczy mało istotne. Jezus widzi, że tak naprawdę to nie o~to jej chodzi i~zadaje pytanie prosto z~mostu.
+Matka o~coś prosiła, ale nie powiedziała wprost, o~co. Jezus widzi, że tak naprawdę to nie o~to jej chodzi i~zadaje pytanie prosto z~mostu - dopiero wtedy matka wypowiada swoją prośbę.
 
 * Czym się różni “zachcianka” od pragnienia?
 
@@ -191,11 +191,11 @@ Przeczytajmy:
 
 * Czy ktoś sięgnął kiedyś do Twoich głębokich pragnień? Kto?
 
-Twoje pragnienia są ważne. Są ważne dla Boga, są ważne dla Kościoła, powinny być ważne dla Ciebie i~Twoich bliskich. Żeby były jednak w~tych wszystkich przestrzeniach ważne musisz dać szansę je poznać. To oznacza, że sam/sama powinnaś je umieć nazwać.
+Twoje pragnienia są ważne. Są ważne dla Boga, są ważne dla Kościoła, powinny być ważne dla Ciebie i~Twoich bliskich. Żeby były jednak w~tych wszystkich przestrzeniach ważne musisz dać szansę je poznać. To oznacza, że sam/sama powinieneś/powinnaś je umieć nazwać.
 
 .. note:: Animatorze to miejsce gdzie czekamy na Twoje świadectwo np. o~tym, że Kościół nie narzuca Ci w~jaki sposób w~nim posługujesz, ale słucha Twoich pragnień i~pozwala Ci rozeznawać zgodnie z~nimi oraz Twoimi talentami.
 
-Zróbmy razem proste ćwiczenie indywidualnie. Weźmy kartkę i~podzielmy na 4 obszary: Bóg, Kościół, bliscy, ja sam. Wypiszmy własne pragnienia które są związane z~każdym z~tych obszarów. Postarajmy się, aby wszędzie było co najmniej jedno. Obiecuję, że nie będziemy się dzielili tym co napisaliśmy.
+Zróbmy razem proste ćwiczenie indywidualnie. Weźmy kartkę i~podzielmy na 4 obszary: Bóg, Kościół, bliscy, ja sam. Wypiszmy własne pragnienia, które są związane z~każdym z~tych obszarów. Postarajmy się, aby wszędzie było co najmniej jedno. Obiecuję, że nie będziemy się dzielili tym, co napisaliśmy.
 
 * Czy udało Ci się wpisać pragnienie do każdego z~pól?
 
@@ -212,7 +212,7 @@ Obietnica - nasza reakcja
 
 Przeczytajmy:
 
-     Ale oto usłyszał słowa: «Nie on będzie twoim spadkobiercą, lecz ten po tobie dziedziczyć będzie, który od ciebie będzie pochodził». I~poleciwszy Abramowi wyjść z~namiotu, rzekł: «Spójrz na niebo i~policz gwiazdy, jeśli zdołasz to uczynić»; potem dodał: «Tak liczne będzie twoje potomstwo». Abram uwierzył i~Pan poczytał mu to za zasługę. Potem zaś rzekł do niego: «Ja jestem Pan, który ciebie wywiodłem z~Ur chaldejskiego, aby ci dać ten oto kraj na własność». A~na to Abram: «O Panie, mój Boże, jak będę mógł się upewnić, że otrzymam go na własność?»
+    Ale oto usłyszał słowa: «Nie on będzie twoim spadkobiercą, lecz ten po tobie dziedziczyć będzie, który od ciebie będzie pochodził». I~poleciwszy Abramowi wyjść z~namiotu, rzekł: «Spójrz na niebo i~policz gwiazdy, jeśli zdołasz to uczynić»; potem dodał: «Tak liczne będzie twoje potomstwo». Abram uwierzył i~Pan poczytał mu to za zasługę. Potem zaś rzekł do niego: «Ja jestem Pan, który ciebie wywiodłem z~Ur chaldejskiego, aby ci dać ten oto kraj na własność». A~na to Abram: «O Panie, mój Boże, jak będę mógł się upewnić, że otrzymam go na własność?»
 
     -- Rdz 15,4-8
 
@@ -220,7 +220,7 @@ Przeczytajmy:
 
 * Jak Abram zareagował na słowa Boga? Co to dla Ciebie znaczy?
 
-Czytamy, że “Abram uwierzył”, ale chwilę później widzimy jego pytanie “Jak będę mógł się upewnić, że otrzymam go na własność”. Abram jest dalej sobą! Wierzy w~to, że będzie mieć syna, ale twardo chce wiedzieć co z~następną umową. Nie ma postawy “jakoś to będzie” albo “nie wiem o~co chodzi, ale idę”. Traktuje obietnicę Boga na serio więc chce wiedzieć co i~jak.
+Czytamy, że “Abram uwierzył”, ale chwilę później widzimy jego pytanie “Jak będę mógł się upewnić, że otrzymam go na własność”. Abram jest dalej sobą! Wierzy w~to, że będzie mieć syna, ale twardo chce wiedzieć, co z~następną umową. Nie ma postawy “jakoś to będzie” albo “nie wiem, o~co chodzi, ale idę”. Traktuje obietnicę Boga na serio, więc chce wiedzieć, co i~jak.
 
 * Po czym poznajesz, że jesteś na drodze realizującej Twoje pragnienia?
 
@@ -233,7 +233,7 @@ Dla wielu z~nas taka postawa stawiania Bogu pytań konkretnych, życiowych, prag
 
 Przeczytajmy:
 
-    Lecz anioł rzekł do Niej: «Nie bój się, Maryjo, znalazłaś bowiem łaskę u~Boga. Oto poczniesz i~porodzisz Syna, któremu nadasz imię Jezus. Będzie On wielki i~będzie nazwany Synem Najwyższego, a~Pan Bóg da Mu tron Jego praojca, Dawida. Będzie panował nad domem Jakuba na wieki, a~Jego panowaniu nie będzie końca». Na to Maryja rzekła do anioła: «**Jakże się to stanie, skoro nie znam męża**?» Anioł Jej odpowiedział: «Duch Święty zstąpi na Ciebie i~moc Najwyższego osłoni Cię. Dlatego też Święte, które się narodzi, będzie nazwane Synem Bożym.
+    Lecz anioł rzekł do Niej: «Nie bój się, Maryjo, znalazłaś bowiem łaskę u~Boga. Oto poczniesz i~porodzisz Syna, któremu nadasz imię Jezus. Będzie On wielki i~będzie nazwany Synem Najwyższego, a~Pan Bóg da Mu tron Jego praojca, Dawida. Będzie panował nad domem Jakuba na wieki, a~Jego panowaniu nie będzie końca». Na to Maryja rzekła do anioła: «**Jakże się to stanie, skoro nie znam męża**?» Anioł Jej odpowiedział: «Duch Święty zstąpi na Ciebie i~moc Najwyższego osłoni Cię. Dlatego też Święte, które się narodzi, będzie nazwane Synem Bożym».
 
     -- Łk 1,30-35
 
@@ -254,9 +254,9 @@ Przeczytajmy:
 
     “Człowiek, który chce zrozumieć siebie do końca — nie wedle jakichś tylko doraźnych, częściowych, czasem powierzchownych, a~nawet pozornych kryteriów i~miar swojej własnej istoty — musi ze swoim niepokojem, niepewnością, a~także słabością i~grzesznością, ze swoim życiem i~śmiercią, przybliżyć się do Chrystusa. Musi niejako w~Niego wejść z~sobą samym, musi sobie „przyswoić”, zasymilować całą rzeczywistość Wcielenia i~Odkupienia, aby siebie odnaleźć. Jeśli dokona się w~człowieku ów dogłębny proces, wówczas owocuje on nie tylko uwielbieniem Boga, ale także głębokim zdumieniem nad sobą samym. Jakąż wartość musi mieć w~oczach Stwórcy człowiek, skoro zasłużył na takiego i~tak potężnego Odkupiciela.”
 
-    Redemptor Hominis
+    -- Redemptor hominis 10
 
-Na modlitwie wieczornej będzie dzisiaj możliwość takiego zwrócenia się do Boga. Pomódlmy się za siebie nawzajem, abyśmy nie ukrywali swojego niepokoju, niepewności, słabości i~grzeszności lecz byśmy powiedzieli Jezusowi wprost o~naszych pragnieniach.
+Na modlitwie wieczornej będzie dzisiaj możliwość takiego zwrócenia się do Boga. Pomódlmy się za siebie nawzajem, abyśmy nie ukrywali swojego niepokoju, niepewności, słabości i~grzeszności, lecz byśmy powiedzieli Jezusowi wprost o~naszych pragnieniach.
 
 Zastosowaniem z~tego spotkania niech będzie wypisanie sobie w~notatniku konkretnych pragnień.
 

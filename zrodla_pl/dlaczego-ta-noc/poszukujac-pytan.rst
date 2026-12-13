@@ -33,7 +33,7 @@ Przeczytajmy:
 
     -- J 3,1-13
 
-Nikodem zadaje Jezusowi pytania i~zauważając, że nie rozumie odpowiedzi dopytuje dalej. W~końcu Jezus tłumaczy mu, że nie pojmie w~pełni tego, o~co pyta bez DOŚWIADCZENIA. Wskazuje jasno, że nikt nie wstąpił do nieba, oprócz Tego, który z~nieba zstąpił - Syna Człowieczego. Jezus pokazuje, że czasem, nawet posiadając odpowiedzi, nie potrafimy ich przyjąć ze względu na brak doświadczenia.
+Nikodem zadaje Jezusowi pytania i~zauważając, że nie rozumie odpowiedzi, dopytuje dalej. W~końcu Jezus tłumaczy mu, że nie pojmie w~pełni tego, o~co pyta, bez DOŚWIADCZENIA. Wskazuje jasno, że nikt nie wstąpił do nieba, oprócz Tego, który z~nieba zstąpił - Syna Człowieczego. Jezus pokazuje, że czasem, nawet posiadając odpowiedzi, nie potrafimy ich przyjąć ze względu na brak doświadczenia.
 
 Zatem poszukując doświadczenia, relacji z~Chrystusem, pytania są nam niezbędne. To one pozwalają nam nie zbaczać ze ścieżki wiodącej do doświadczenia. Czasem jednak musimy poczekać cierpliwie na zmianę perspektywy, aby zrozumieć lepiej, inaczej, na nowo.
 
@@ -56,7 +56,7 @@ Pozostawienie miejsca
 
 Już powiedzieliśmy o~tym, jakie mamy pytania, co wnosiły do naszego życia. Spróbowaliśmy spojrzeć na treści biblijne pytającym okiem.
 
-Wolnością w~zadawaniu pytań jest to, że pytania pozwalają nam nie być nadmiernie przywiązanymi do odpowiedzi. Potrzeba nam uznać, że jesteśmy w~ciągłym procesie, że to, co już odkryliśmy nadal jest żywe. Jeśli zabetonujemy nasze odkrycia, będą nam ciążyć, z~kolei jeśli uznamy ich dynamizm, będziemy mogli w~pełni korzystać z~ich potencjału. Pozostaje przestrzeń na ciągłe działanie Boga.
+Wolnością w~zadawaniu pytań jest to, że pytania pozwalają nam nie być nadmiernie przywiązanymi do odpowiedzi. Potrzeba nam uznać, że jesteśmy w~ciągłym procesie, że to, co już odkryliśmy, nadal jest żywe. Jeśli zabetonujemy nasze odkrycia, będą nam ciążyć, z~kolei jeśli uznamy ich dynamizm, będziemy mogli w~pełni korzystać z~ich potencjału. Pozostaje przestrzeń na ciągłe działanie Boga.
 
 Przeczytajmy:
 

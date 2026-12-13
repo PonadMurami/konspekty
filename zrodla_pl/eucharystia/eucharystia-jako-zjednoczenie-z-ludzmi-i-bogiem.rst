@@ -14,7 +14,7 @@ Celem dzisiejszego spotkania jest:
 
 Dzisiejsze spotkanie odbywa się po niedzielnej Eucharystii, dlatego wnioski i~postanowienia dotyczyć będą każdej następnej mszy św. po powrocie do domu, bez wspólnoty rekolekcyjnej. Dlatego najważniejszą rzeczą jest, abyśmy uświadomili uczestnikom te nowe wspólnoty, często przypadkowych ludzi, abyśmy przede wszystkim pokazali na dzisiejszym spotkaniu jedność i~równość ludzi uczestniczących we mszy św. i~karmiących się Ciałem i~Krwią Chrystusa. Drugim ważnym punktem jest ukazanie mszy św. jako źródła postaw i~wzór do naśladowania w~naszym codziennym życiu, ukazanie Eucharystii, gdzie ma miejsce doskonała wspólnota ludzi w~Bogu, którą powinniśmy starać się tworzyć również poza kościołem.
 
-Dziś najważniejsze jest odwołanie do przeżyć, odczuć uczestników. Niech opowiedzą jak przeżyli te msze podczas tych rekolekcji, czy różniły się one od innych dotychczasowych przez nich przeżywanych. Ta refleksja może przebiegać wg pytań w~konspekcie, ale może także poruszać inne momenty mszy. Najważniejszą rzeczą w~tej części jest wydobycie konkretnych postaw, które postaramy się wprowadzać w~nasze życie po powrocie. To spotkanie ma przede wszystkim charakter dzieleniowy. Należy "pomagać" uczestnikom w~przypomnieniu ważnych fragmentów Eucharystii, a~nawet szukać dziury w~całym, prowokować do wypowiedzenia swojej opinii.
+Dziś najważniejsze jest odwołanie do przeżyć, odczuć uczestników. Niech opowiedzą, jak przeżyli te msze podczas tych rekolekcji, czy różniły się one od innych dotychczasowych przez nich przeżywanych. Ta refleksja może przebiegać wg pytań w~konspekcie, ale może także poruszać inne momenty mszy. Najważniejszą rzeczą w~tej części jest wydobycie konkretnych postaw, które postaramy się wprowadzać w~nasze życie po powrocie. To spotkanie ma przede wszystkim charakter dzieleniowy. Należy "pomagać" uczestnikom w~przypomnieniu ważnych fragmentów Eucharystii, a~nawet szukać dziury w~całym, prowokować do wypowiedzenia swojej opinii.
 
 Eucharystia jako zbawcza obecność Jezusa we wspólnocie wiernych
 ===============================================================
@@ -29,11 +29,11 @@ Podczas ostatniej wieczerzy wokół Jezusa zgromadziło się 12 apostołów. Oni
 
 Przeczytajmy:
 
-    Chleb, który łamiemy, czyż nie jest udziałem w~Ciele Chrystusa? Ponieważ jeden jest chleb, przeto my, liczni, tworzymy jedno Ciało. Wszyscy bowiem bierzemy z~tego samego chleba
+    Chleb, który łamiemy, czyż nie jest udziałem w~Ciele Chrystusa? Ponieważ jeden jest chleb, przeto my, liczni, tworzymy jedno Ciało. Wszyscy bowiem bierzemy z~tego samego chleba.
 
     -- 1 Kor 10,16-17
 
-    Czym w~rzeczywistości jest chleb? Jest Ciałem Chrystusa. Kim stają się ci, którzy go przyjmują? Ciałem Chrystusa; ale nie wieloma ciałami, lecz jednym ciałem. Faktycznie, jak chleb jest jednością, choć składa się nań wiele ziaren, które choć się nie znają, w~nim się znajdują, tak że ich różnorodność zanika w~ich doskonałym zjednoczeniu — w~ten sam sposób również my jesteśmy wzajemnie ze sobą zjednoczeni, a~wszyscy razem z~Chrystusem
+    Czym w~rzeczywistości jest chleb? Jest Ciałem Chrystusa. Kim stają się ci, którzy go przyjmują? Ciałem Chrystusa; ale nie wieloma ciałami, lecz jednym ciałem. Faktycznie, jak chleb jest jednością, choć składa się nań wiele ziaren, które choć się nie znają, w~nim się znajdują, tak że ich różnorodność zanika w~ich doskonałym zjednoczeniu — w~ten sam sposób również my jesteśmy wzajemnie ze sobą zjednoczeni, a~wszyscy razem z~Chrystusem.
 
     -- Komentarz św. Jana Chryzostoma
 
@@ -49,9 +49,9 @@ Eucharystia, a~zwłaszcza przyjęcie Jezusa w~Komunii św., sprawia, że stajemy
 
     -- Mt 5,23-24
 
-Jezus wzywa nas, abyśmy potrafili sobie wzajemnie wybaczać. Abyśmy mogli bez gniewu uczestniczyć w~Ofierze Chrystusa. Żydzi zanim usiedli do wieczerzy z~rodziną, przyjaciółmi, obmywali sobie ręce. Oprócz względów higienicznych sprawiało to, że trzeba było rozluźnić rękę. Nie można już było mieć ręki zaciśniętej w~pięść. Rozluźnienie ręki powodowało, że wszystkie złe emocje odchodziły, człowiek się uspokajał. Obecnie tę samą funkcję, a~może jeszcze większą wyraża przekazanie "znaku pokoju". Poprzez ten gest jednoczymy się z~innymi ludźmi, przekazujemy sobie wzajemnie pokój, pokój chrystusowy – czyli uwolnienie od wszelkich zmartwień, trosk, złości, gniewu itp.
+Jezus wzywa nas, abyśmy potrafili sobie wzajemnie wybaczać. Abyśmy mogli bez gniewu uczestniczyć w~Ofierze Chrystusa. Żydzi, zanim usiedli do wieczerzy z~rodziną, przyjaciółmi, obmywali sobie ręce. Oprócz względów higienicznych sprawiało to, że trzeba było rozluźnić rękę. Nie można już było mieć ręki zaciśniętej w~pięść. Rozluźnienie ręki powodowało, że wszystkie złe emocje odchodziły, człowiek się uspokajał. Obecnie tę samą funkcję, a~może jeszcze większą, wyraża przekazanie "znaku pokoju". Poprzez ten gest jednoczymy się z~innymi ludźmi, przekazujemy sobie wzajemnie pokój, pokój Chrystusowy – czyli uwolnienie od wszelkich zmartwień, trosk, złości, gniewu itp.
 
-* Czy potrafię przebaczyć i~pojednać się zanim wejdę do kościoła?
+* Czy potrafię przebaczyć i~pojednać się, zanim wejdę do kościoła?
 
 * Jaką rolę w~moim przeżywaniu Eucharystii pełni "znak pokoju"? Czy jest to tylko podanie ręki, bo tak wypada? Czy potrafię na mszy podać rękę tym, których skrzywdziłem, tym, którzy mnie skrzywdzili?
 
@@ -62,7 +62,7 @@ Uczestnictwo we mszy musi być czynne. Nie można być tylko słuchaczem, kimś,
 
 * Jakie są moje odpowiedzi na wezwania kapłana?
 
-* Czy w~ogóle odpowiadam, czy nie przysłuchuję się tylko co mówią inni? Jakie jest moje zaangażowanie w~śpiew podczas liturgii?
+* Czy w~ogóle odpowiadam, czy nie przysłuchuję się tylko, co mówią inni? Jakie jest moje zaangażowanie w~śpiew podczas liturgii?
 
 Przeczytajmy:
 
@@ -74,7 +74,7 @@ Przeczytajmy:
 
 *Warto tutaj zapytać uczestników o~uroczystości rodzinne (lub jakiekolwiek inne), które mają miejsce przy stole. Jak one wyglądają, jak zachowują się ludzie, którzy na nie przychodzą. Jak takie uroczystości są odbierane przez nas, przez uczestników (nie podejmować tematu alkoholu). Co sprawia, że ludzie zasiadają przy jednym stole, gromadzą się na uroczystości? Dlaczego to robią? Jaki jest cel tego spotkania? Czy podobny cel ma zgromadzenie eucharystyczne? Co podczas niego nas przyciąga? Co sprawia, że gromadzimy się w~jednym miejscu i~czasie?*
 
-Podczas Eucharystii stajemy się braćmi, jednoczymy się, nie sami z~siebie, ale dzięki uczestnictwu w~jednym Ciele i~Krwi. Uczta Pańska nie jest zwykła ucztą. Od zawsze ludzie, aby być bliżej siebie, aby się jednoczyć organizują uczty. Najważniejsze wydarzenia w~życiu każdego człowieka, radość, smutek przeżywamy właśnie podczas uczty, kolacji itp. Tam ludzie się spotykają, otwierają na siebie wzajemnie. Także te spotkania z~osobą najbliższą odbywają się przy stole. Jednym z~elementów doskonałego, romantycznego spędzenia czasu z~ukochanym jest właśnie wspólna kolacja.
+Podczas Eucharystii stajemy się braćmi, jednoczymy się, nie sami z~siebie, ale dzięki uczestnictwu w~jednym Ciele i~Krwi. Uczta Pańska nie jest zwykłą ucztą. Od zawsze ludzie, aby być bliżej siebie, aby się jednoczyć, organizują uczty. Najważniejsze wydarzenia w~życiu każdego człowieka, radość, smutek przeżywamy właśnie podczas uczty, kolacji itp. Tam ludzie się spotykają, otwierają na siebie wzajemnie. Także te spotkania z~osobą najbliższą odbywają się przy stole. Jednym z~elementów doskonałego, romantycznego spędzenia czasu z~ukochanym jest właśnie wspólna kolacja.
 
 Eucharystia przenosi nas jednak na wyższy poziom. Tutaj jednoczy nas pokarm, który wspólnie spożywamy. To On pozwala nam dostrzegać jedność między nami, to On nas jednoczy. Należy zauważyć, że wszyscy ludzie gromadzą się dla tego Pokarmu, to on jest tym, co nas jednoczy. Uczta Pańska stanowi źródło wzajemnego zrozumienia,
 poszanowania, źródło wspólnoty ludzi, odradza jedność między ludźmi, którą rozbił grzech. Eucharystia uczy nas miłości do naszych braci:
@@ -92,7 +92,7 @@ Spróbujmy w~tej części spotkania zastanowić się nad praktycznymi rzeczami w
 
     Dlatego warunkiem wejścia w~zgromadzenie liturgiczne jest pojednanie z~braćmi, odrzucenie ze swojego serca tego wszystkiego, co nas oddziela. "Jeżeli przynosisz dar swój do ołtarza - mówi Chrystus - a~wspomnisz sobie po drodze, że brat twój ma coś przeciwko tobie, to idź najpierw pojednaj się z~twoim bratem, a~potem dopiero przyjdź i~złóż Bogu ofiarę". Otóż to słowo Chrystusa odnosi się przede wszystkim do naszego uczestnictwa w~zgromadzeniu Eucharystycznym. Nikt z~nas nie powinien wchodzić w~to zgromadzenie, jeżeli jest skłócony z~drugim człowiekiem, jeżeli ma w~sercu do kogoś pretensje, jeżeli kogoś nienawidzi, jeżeli jeszcze komuś nie przebaczył, nie darował krzywdy.
 
-    Chrystus daje nam siebie i~czeka na naszą odpowiedź wiary i~miłości. Przyjmując komunię, czyli przyjmując Ciało Chrystusa, wyznaję przez to, że jestem w~jedności z~Chrystusem i~ze wszystkimi, którzy przy tym samym stole ten sam Chleb pożywają. To jest znak jedności. Podobnie jak w~naszym ludzkim życiu zasiadanie przy wspólnym stole jest znakiem przyjaźni, znakiem miłości. Ktoś, kto jest wrogo usposobiony, kto ma w~sercu nienawiść, nie będzie proszony do stołu, nie zasiądzie przy wspólnym stole w~gronie rodziny. Podobnie Eucharystia: spożywanie Ciała Pańskiego we wspólnocie ludu Bożego, sakrament - znak jedności. Jeżeli przystępuję do Stołu Pańskiego, przyjmuję Ciało Chrystusa, to tym samym wyrażam na zewnątrz to, że jestem w~jedności z~Chrystusem i~ze wszystkimi, którzy są też w~jedności z~Chrystusem, którzy z~tego samego Chleba pożywają. Jeżeli teraz przystępuje ktoś do tej zewnętrznej, sakramentalnej, komunii, a~w~sercu nie ma wiary ani miłości wobec Chrystusa, nie ma w~swoim sercu miłości wobec braci, nie jest gotów wszystkim przebaczyć, nie jest ze wszystkimi pojednany, to spełnia wtedy zewnętrznie znak, który jest zakłamaniem, któremu nie odpowiadają wewnętrzne przeżycia i~postawy
+    Chrystus daje nam siebie i~czeka na naszą odpowiedź wiary i~miłości. Przyjmując komunię, czyli przyjmując Ciało Chrystusa, wyznaję przez to, że jestem w~jedności z~Chrystusem i~ze wszystkimi, którzy przy tym samym stole ten sam Chleb pożywają. To jest znak jedności. Podobnie jak w~naszym ludzkim życiu zasiadanie przy wspólnym stole jest znakiem przyjaźni, znakiem miłości. Ktoś, kto jest wrogo usposobiony, kto ma w~sercu nienawiść, nie będzie proszony do stołu, nie zasiądzie przy wspólnym stole w~gronie rodziny. Podobnie Eucharystia: spożywanie Ciała Pańskiego we wspólnocie ludu Bożego, sakrament - znak jedności. Jeżeli przystępuję do Stołu Pańskiego, przyjmuję Ciało Chrystusa, to tym samym wyrażam na zewnątrz to, że jestem w~jedności z~Chrystusem i~ze wszystkimi, którzy są też w~jedności z~Chrystusem, którzy z~tego samego Chleba pożywają. Jeżeli teraz przystępuje ktoś do tej zewnętrznej, sakramentalnej, komunii, a~w~sercu nie ma wiary ani miłości wobec Chrystusa, nie ma w~swoim sercu miłości wobec braci, nie jest gotów wszystkim przebaczyć, nie jest ze wszystkimi pojednany, to spełnia wtedy zewnętrznie znak, który jest zakłamaniem, któremu nie odpowiadają wewnętrzne przeżycia i~postawy.
 
     -- ks. Franciszek Blachnicki -- Fragmenty konferencji o~liturgii skierowanej do uczestników oazy w~Krościenku w~dniu 28 VII 1973 r.
 

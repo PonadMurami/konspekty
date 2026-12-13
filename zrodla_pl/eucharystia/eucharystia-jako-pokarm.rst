@@ -8,7 +8,7 @@ Wprowadzenie dla Animatora
 
 Celem dzisiejszego spotkania jest:
 
-1. zwrócenie uwagi na chleb, który jest podstawowym pokarmem i~wyjaśnienie dlaczego właśnie pod tym symbolem Jezus zostawił nam siebie;
+1. zwrócenie uwagi na chleb, który jest podstawowym pokarmem i~wyjaśnienie, dlaczego właśnie pod tym symbolem Jezus zostawił nam siebie;
 2. ukazanie sytuacji w~Starym Testamencie, znaczenia chleba, pokarmu od Boga dla Izraelitów;
 3. uświadomienie, jakie zmiany do tej relacji wprowadza Jezus Chrystus, który jest **prawdziwym** pokarmem;
 4. zadanie pytania o~rolę Eucharystii, przyjęcia Jezusa w~komunii, w~moim życiu i~tym samym pogłębienie świadomości tego momentu Eucharystii.
@@ -24,7 +24,7 @@ Przeczytajmy:
 
     -- Wj 16,1-18.35
 
-Izraelici szemrają przeciw Panu, gdyż nie mają pokarmu, nie mają chleba. Uważają, że lepiej dla nich byłoby żyć w~Egipcie, gdzie przynajmniej mieli zagwarantowany pokarm. Przy tej okazji warto porozmawiać z~uczestnikami o~tym, jak wygląda chleb, z~czego jest robiony. W~Izraelu chleb (podpłomyk) był robiony z~wody, soli i~mąki (ew. jeszcze oliwy). Są to podstawowe składniki. Najprostsze. Chleb przaśny, używany podczas Paschy był robiony bez zakwasu (czyli reszty ciasta pozostałej z~poprzedniego wypieku), tylko z~wody i~mąki. Po pieczeniu chleba uczestnicy powinni mieć świadomość prostoty chleba. Niech na początku tego spotkania podzielą się doświadczeniami, przemyśleniami, jakich doznali podczas pieczenia chleba. Poprzez tę prostotę chleb jest podstawowym pożywieniem wielu ludzi, zwłaszcza ubogich (gdzie jednocześnie jest jedynym składnikiem pożywienia). Zapytajmy o~co najczęściej proszą ludzie ubodzy (oprócz pieniędzy).
+Izraelici szemrają przeciw Panu, gdyż nie mają pokarmu, nie mają chleba. Uważają, że lepiej dla nich byłoby żyć w~Egipcie, gdzie przynajmniej mieli zagwarantowany pokarm. Przy tej okazji warto porozmawiać z~uczestnikami o~tym, jak wygląda chleb, z~czego jest robiony. W~Izraelu chleb (podpłomyk) był robiony z~wody, soli i~mąki (ew. jeszcze oliwy). Są to podstawowe składniki. Najprostsze. Chleb przaśny, używany podczas Paschy, był robiony bez zakwasu (czyli reszty ciasta pozostałej z~poprzedniego wypieku), tylko z~wody i~mąki. Po pieczeniu chleba uczestnicy powinni mieć świadomość prostoty chleba. Niech na początku tego spotkania podzielą się doświadczeniami, przemyśleniami, jakich doznali podczas pieczenia chleba. Poprzez tę prostotę chleb jest podstawowym pożywieniem wielu ludzi, zwłaszcza ubogich (gdzie jednocześnie jest jedynym składnikiem pożywienia). Zapytajmy, o~co najczęściej proszą ludzie ubodzy (oprócz pieniędzy).
 
 Następnie porozmawiajmy o~tym, jak traktowany jest chleb w~naszych domach.
 
@@ -80,9 +80,9 @@ Przeczytajmy:
 
     -- J 1,10-14
 
-W oparciu o~powyższy fragment oraz Namiot Spotkania porozmawiajmy o~Eucharystii, o~Chlebie jaki możemy dziś spożywać. Niech uczestnicy podzielą się swoimi przemyśleniami z~Namiotu Spotkania.
+W oparciu o~powyższy fragment oraz Namiot Spotkania porozmawiajmy o~Eucharystii, o~Chlebie, jaki możemy dziś spożywać. Niech uczestnicy podzielą się swoimi przemyśleniami z~Namiotu Spotkania.
 
-* Jakie są analogie pomiędzy naszym życiem, a~wędrówką Izraelitów? Zwróćmy uwagę, że manna była odpowiedzią Boga na szemranie ludzi. Scena z~Namiotu Spotkania odbywa się po rozmnożeniu chleba, kiedy Jezus wyrzuca ludziom, że idą za nim tylko dlatego, że najedli się do syta, natomiast nie troszczą się o~życie wieczne. Jaka następuje tutaj różnica pomiędzy Starym Testamentem a~Nowym? Zastanówmy się jak jest w~naszym życiu – czy przystępujemy do komunii tylko dlatego, żeby się najeść do syta?
+* Jakie są analogie pomiędzy naszym życiem a~wędrówką Izraelitów? Zwróćmy uwagę, że manna była odpowiedzią Boga na szemranie ludzi. Scena z~Namiotu Spotkania odbywa się po rozmnożeniu chleba, kiedy Jezus wyrzuca ludziom, że idą za nim tylko dlatego, że najedli się do syta, natomiast nie troszczą się o~życie wieczne. Jaka następuje tutaj różnica pomiędzy Starym Testamentem a~Nowym? Zastanówmy się, jak jest w~naszym życiu – czy przystępujemy do komunii tylko dlatego, żeby się najeść do syta?
 
 Nawiążmy do przemyśleń z~Namiotu Spotkania:
 
@@ -93,7 +93,7 @@ Nawiążmy do przemyśleń z~Namiotu Spotkania:
 
 Bóg pragnął pozostać między nami, nie chciał zostawić nas sierotami - "A~Słowo stało się ciałem i~zamieszkało wśród nas." Zastanówmy się przez chwilę, dlaczego Bóg pozostał z~nami, dlaczego pozwolił nam spożywać się.
 
-    Pan nasz Jezus Chrystus chciał zostawić nam zbawienie w~swoim Ciele i~Krwi. Dlaczego zaś każe nam spożywać swoje Ciało i~Krew? Bo jest pokorny. Gdyby nie był pokorny, nie moglibyśmy Go spożywać ani pić. Patrz na Jego nieskończoność: "Na początku było Słowo i~Słowo było u~Boga i~Bogiem było Słowo" (J~1,1). Oto Pokarm wiekuisty: lecz spożywają Go aniołowie, spożywają moce najwyższe i~duchy niebieskie. Spożywając, nabierają mocy, a~Ten, który obdarza ich nasyceniem i~radością, pozostaje nie naruszony. Otóż, co człowiekowi do tego Pokarmu? Kto znajdzie serce dostosowane do takiego Pokarmu? Zatem w~mleko się On przemienił i~dostosował do maluczkich. Oto w~jaki sposób Mądrość Boża karmi nas tym Pokarmem: "Słowo ciałem się stało i~zamieszkało wśród nas" (J 1,14). Patrzcie, co za pokora! "Dałeś im Chleb z~nieba, Chleb aniołów spożywa człowiek" (Ps~77,24). Słowo Przedwieczne, którym żywią się aniołowie, równe Ojcu, jest spożywane przez człowieka. Ponieważ "istniejąc w~postaci Bożej, nie skorzystał ze sposobności, aby być na równi z~Bogiem" — takim właśnie żywią się aniołowie — "lecz ogołocił samego siebie" — aby człowiek mógł spożywać Chleb aniołów — "przyjąwszy postać sługi, stawszy się podobnym do ludzi. A~w~zewnętrznym przejawie uznany za człowieka, uniżył samego siebie, stawszy się posłusznym aż do śmierci, i~to śmierci na krzyżu" (Flp~2,6—8) — abyśmy z~krzyża otrzymali Ciało i~Krew Pańską jako nową ofiarę.
+    Pan nasz Jezus Chrystus chciał zostawić nam zbawienie w~swoim Ciele i~Krwi. Dlaczego zaś każe nam spożywać swoje Ciało i~Krew? Bo jest pokorny. Gdyby nie był pokorny, nie moglibyśmy Go spożywać ani pić. Patrz na Jego nieskończoność: "Na początku było Słowo i~Słowo było u~Boga i~Bogiem było Słowo" (J~1,1). Oto Pokarm wiekuisty: lecz spożywają Go aniołowie, spożywają moce najwyższe i~duchy niebieskie. Spożywając, nabierają mocy, a~Ten, który obdarza ich nasyceniem i~radością, pozostaje nie naruszony. Otóż, co człowiekowi do tego Pokarmu? Kto znajdzie serce dostosowane do takiego Pokarmu? Zatem w~mleko się On przemienił i~dostosował do maluczkich. Oto w~jaki sposób Mądrość Boża karmi nas tym Pokarmem: "Słowo ciałem się stało i~zamieszkało wśród nas" (J 1,14). Patrzcie, co za pokora! "Dałeś im Chleb z~nieba, Chleb aniołów spożywa człowiek" (Ps~77,24). Słowo Przedwieczne, którym żywią się aniołowie, równe Ojcu, jest spożywane przez człowieka. Ponieważ "istniejąc w~postaci Bożej, nie skorzystał ze sposobności, aby być na równi z~Bogiem" — takim właśnie żywią się aniołowie — "lecz ogołocił samego siebie" — aby człowiek mógł spożywać Chleb aniołów — "przyjąwszy postać sługi, stawszy się podobnym do ludzi. A~w~zewnętrznym przejawie uznany za człowieka, uniżył samego siebie, stawszy się posłusznym aż do śmierci, i~to śmierci na krzyżu" (Flp~2,6-8) — abyśmy z~krzyża otrzymali Ciało i~Krew Pańską jako nową ofiarę.
 
     -- św. Augustyn
 
@@ -101,22 +101,22 @@ Jezus pragnie pozostać z~nami, gdyż jest to przejaw Jego miłości do nas. On 
 
 * Czy współczesny człowiek pragnie zjednoczenia z~Bogiem? Czy jest to także nasze największe pragnienie?
 
-Nie może być Eucharystia źródłem i~szczytem życia chrześcijanina, jego najważniejszym momentem, jeśli nie pragnie on przede wszystkim zjednoczenia ze swoim Zbawcą, jeśli nie będzie to jego najważniejszym celem. Stawiamy sobie tutaj pytanie o~to, czy Bóg jest dla mnie najważniejszy. Jeśli popatrzymy na tę sytuację od strony Boga dostrzeżemy, że dla Niego nie ma nic ważniejszego jak zjednoczyć się ze swoim ludem, ze swoim stworzeniem. On ogołocił samego siebie, aby móc być z~nami!
+Nie może być Eucharystia źródłem i~szczytem życia chrześcijanina, jego najważniejszym momentem, jeśli nie pragnie on przede wszystkim zjednoczenia ze swoim Zbawcą, jeśli nie będzie to jego najważniejszym celem. Stawiamy sobie tutaj pytanie o~to, czy Bóg jest dla mnie najważniejszy. Jeśli popatrzymy na tę sytuację od strony Boga, dostrzeżemy, że dla Niego nie ma nic ważniejszego jak zjednoczyć się ze swoim ludem, ze swoim stworzeniem. On ogołocił samego siebie, aby móc być z~nami!
 
     W~Eucharystii, w~odróżnieniu od każdego innego sakramentu, tajemnica [komunii] jest tak doskonała, iż prowadzi do szczytu wszelkich dóbr: to tu znajduje kres wszelkie pragnienie, ponieważ tu otrzymujemy Boga i~Bóg wchodzi w~doskonałe zjednoczenie z~nami.
 
-    -- Jan Paweł II
+    -- Mikołaj Kabasilas (cyt. za: Jan Paweł II, Ecclesia de Eucharistia, 34)
 
 **To właśnie znaczy, że Eucharystia jest szczytem życia chrześcijanina, ponieważ w~niej dokonuje się największe pragnienie chrześcijanina: jednoczy się z~Bogiem.**
 
 Podsumowanie
 ============
 
-    Posłuchajcie o~małej dziewczynce, którą znalazłam na jednej z~ulic Kalkuty. Miała może sześć lat, a~po jej twarzy poznałam, że jest głodna i~nie jadła od kilku dni. Dałam jej kromkę chleba, a~ona zaczęła ją jeść, powoli, po jednym okruszku. Powiedziałam: Jedz chleb, nie bój się, jedz. Dziecko powiedziało: Boję się, bo jak chleb się skończy, znowu będę głodna
+    Posłuchajcie o~małej dziewczynce, którą znalazłam na jednej z~ulic Kalkuty. Miała może sześć lat, a~po jej twarzy poznałam, że jest głodna i~nie jadła od kilku dni. Dałam jej kromkę chleba, a~ona zaczęła ją jeść, powoli, po jednym okruszku. Powiedziałam: Jedz chleb, nie bój się, jedz. Dziecko powiedziało: Boję się, bo jak chleb się skończy, znowu będę głodna.
 
     -- Matka Teresa z~Kalkuty
 
-Człowiek nie może żyć bez codziennego pokarmu, chrześcijanin nie może żyć bez Ciała i~Krwi Chrystusa. Spożywając je już nie my żyjemy, ale żyje w~nas Chrystus.
+Człowiek nie może żyć bez codziennego pokarmu, chrześcijanin nie może żyć bez Ciała i~Krwi Chrystusa. Spożywając je, już nie my żyjemy, ale żyje w~nas Chrystus.
 
 * Czy w~nas jest także obawa, że jak chleb się skończy, to znów będziemy głodni?
 

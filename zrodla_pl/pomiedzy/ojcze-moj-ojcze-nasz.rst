@@ -12,7 +12,7 @@ Od ostatniego spotkania grupowego wiele się działo - Seder, Msza z~Biskupem, d
 
 **Celem** tego spotkania jest przejście z~roli odbiorcy treści do bycia głoszącym Ewangelię.
 
-.. note:: Bardzo możliwe, że spora część Twojej grupy to przejście ma za sobą dawno temu i~od lat jest już animatorami. To tylko lepiej! Nie musisz zmieniać tego celu. Potraktujcie to wtedy jako odnowienie zapału, żarliwości i~pasji. Nawet jak ktoś jest animatorem z~funkcji (posługa we wspólnocie czy parafii) to nigdy dość integralności poprzez rozszerzenie animatorstwa z~"salek" do wspólnego picia kawy. A~jeśli masz kogoś na spotkaniu kto jest od lat w~pełni integralnym animatorem, który zjada na śniadanie Ewangelię - on nie tylko nie będzie miał nic przeciwko takiemu celowi, ale jeszcze Cię w~nim wesprze :).
+.. note:: Bardzo możliwe, że spora część Twojej grupy to przejście ma za sobą dawno temu i~od lat jest już animatorami. To tylko lepiej! Nie musisz zmieniać tego celu. Potraktujcie to wtedy jako odnowienie zapału, żarliwości i~pasji. Nawet jak ktoś jest animatorem z~funkcji (posługa we wspólnocie czy parafii), to nigdy dość integralności poprzez rozszerzenie animatorstwa z~"salek" do wspólnego picia kawy. A~jeśli masz kogoś na spotkaniu, kto jest od lat w~pełni integralnym animatorem, który zjada na śniadanie Ewangelię - on nie tylko nie będzie miał nic przeciwko takiemu celowi, ale jeszcze Cię w~nim wesprze :).
 
 To przejście ma dokonać się na tym spotkaniu niejako mimochodem, w~sposób dyskretny i~naturalny. Składają się na nie następujące etapy:
 
@@ -23,7 +23,7 @@ To przejście ma dokonać się na tym spotkaniu niejako mimochodem, w~sposób dy
 
 **Na to spotkanie przynieś z~sobą** „karty pracy Awinu”. Potrzebujesz po 5 kart dla każdego z~Twoich uczestników.
 
-.. note:: Karty będą do odebrania u~diakonii poligrafii, najprawdopodobniej już na samych rekolekcjach. Znajdzie się na nich to, co w~konspekcie opisano w~punkcie 4.
+.. note:: Karty będą do odebrania u~diakonii poligrafii, najprawdopodobniej już na samych rekolekcjach. Znajdzie się na nich to, co w~konspekcie opisano w~części „Awinu”.
 
 Zatrzymać się i~nazwać dobro
 ============================
@@ -46,9 +46,9 @@ Nasza modlitwa
 
 *Zaczynamy od krótkiej części merytorycznej. Animator może ją dowolnie przemodelować, np. w~formie osobistego świadectwa.*
 
-Podczas dzisiejszej konferencji usłyszeliśmy, że gdy odmawiamy Modlitwę Pańską, w~gruncie rzeczy mówimy: „Ojcze mój, który jesteś nasz". Czasem pojawia się w~nas pokusa, by wiarę "indywidualną" i~wiarę "wspólnotową" rozdzielać — niemal traktować je jako dwie osobne przestrzenie. Lubimy porządkować i~kategoryzować: Amida jako modlitwa indywidualna, Kadisz jako modlitwa wspólnotowa.
+Podczas dzisiejszej konferencji usłyszeliśmy, że gdy odmawiamy Modlitwę Pańską, w~gruncie rzeczy mówimy: „Ojcze mój, który jesteś nasz”. Czasem pojawia się w~nas pokusa, by wiarę "indywidualną" i~wiarę "wspólnotową" rozdzielać — niemal traktować je jako dwie osobne przestrzenie. Lubimy porządkować i~kategoryzować: Amida jako modlitwa indywidualna, Kadisz jako modlitwa wspólnotowa.
 
-Jezus pokazuje jednak inną drogę. Tworzy „Ojcze nasz", łącząc modlitwę osobistą i~wspólnotową w~jedną całość. To nie jest przypadek — to wyraźny plan, a~dla nas bardzo konkretna konfrontacja.
+Jezus pokazuje jednak inną drogę. Tworzy „Ojcze nasz”, łącząc modlitwę osobistą i~wspólnotową w~jedną całość. To nie jest przypadek — to wyraźny plan, a~dla nas bardzo konkretna konfrontacja.
 
 Przeczytajmy:
 
@@ -56,7 +56,7 @@ Przeczytajmy:
 
     -- Rz 14,1-5
 
-To jest punkt wyjścia do tego, co za chwilę zrobimy. Jesteśmy wezwani, by przyjmować siebie nawzajem życzliwie — bez sporów, bez pogardy. Jako wierzący mamy tworzyć taką atmosferę, w~której **nikt nie boi się wejść do wspólnoty ze swoją indywidualną duchowością. Taką, w~której nikt nie musi „przełączać serca w~tryb wspólnotowy".**
+To jest punkt wyjścia do tego, co za chwilę zrobimy. Jesteśmy wezwani, by przyjmować siebie nawzajem życzliwie — bez sporów, bez pogardy. Jako wierzący mamy tworzyć taką atmosferę, w~której **nikt nie boi się wejść do wspólnoty ze swoją indywidualną duchowością. Taką, w~której nikt nie musi „przełączać serca w~tryb wspólnotowy”.**
 
 Przeczytajmy:
 
@@ -70,7 +70,7 @@ Z~takim nastawieniem wejdźmy w~kolejny punkt naszego spotkania.
 
 *Animator wyciąga wydrukowane wersje modlitwy Ojcze Nasz, każdy z~uczestników odnajduje swoją i~zabiera.*
 
-.. note:: Wydrukowane wersje modlitw otrzymasz od diakonii „drukarzy” przed spotkaniem. Możesz spotkać się z~tym, że ktoś z~różnych powodów nie oddał w~ogóle swojej modlitwy (np. nie chciał jej oddać, bo dziecko płakało, czuł się z~tym niekomfortowo itd.). To jest OK. Spróbuj zachęcić taką osobę do podzielenia się swoimi refleksjami.
+.. note:: Wydrukowane wersje modlitw otrzymasz od diakonii poligrafii przed spotkaniem. Możesz spotkać się z~tym, że ktoś z~różnych powodów nie oddał w~ogóle swojej modlitwy (np. nie chciał jej oddać, bo dziecko płakało, czuł się z~tym niekomfortowo itd.). To jest OK. Spróbuj zachęcić taką osobę do podzielenia się swoimi refleksjami.
 
 - Jak się czułem/czułam w~trakcie pisania tej modlitwy?
 - Dlaczego napisałeś/-aś ją właśnie w~ten sposób? Co było trudne? Czy od początku taki był plan?
@@ -137,11 +137,11 @@ Bądźmy animatorami!
 
 - Jak myślisz, dlaczego daję Ci kilka kartek z~tym samym?
 
-**To jest moment bardzo prosty, ale ważny**: nie tyle „prowadzimy spotkanie", ile zaczynamy współtworzyć miejsce, w~którym inni mogą poczuć się bezpiecznie, swobodnie i~prawdziwie. Przestrzeń nie powstaje z~gotowego planu, ale z~naszej obecności, uważności i~życzliwości wobec siebie nawzajem.
+**To jest moment bardzo prosty, ale ważny**: nie tyle „prowadzimy spotkanie”, ile zaczynamy współtworzyć miejsce, w~którym inni mogą poczuć się bezpiecznie, swobodnie i~prawdziwie. Przestrzeń nie powstaje z~gotowego planu, ale z~naszej obecności, uważności i~życzliwości wobec siebie nawzajem.
 
 Zabierzcie to spotkanie z~sobą do waszych domów, środowisk, znajomych i~przyjaciół. Porozmawiajcie z~nimi o~„Ojcze mój, który jesteś nasz”, o~tym, co tutaj przeżyliście, i~o~tym, co oni przeżywają w~wierze.
 
-To nie jest zadanie dla „wybranych". Każdy z~nas może tworzyć tę przestrzeń: swoją postawą, cierpliwością, tym, że nie ocenia, nie poprawia, nie przyspiesza. W~ten sposób zaczynamy doświadczać, że **bycie animatorem to nie rola, ale sposób bycia przy drugim człowieku**.
+To nie jest zadanie dla „wybranych”. Każdy z~nas może tworzyć tę przestrzeń: swoją postawą, cierpliwością, tym, że nie ocenia, nie poprawia, nie przyspiesza. W~ten sposób zaczynamy doświadczać, że **bycie animatorem to nie rola, ale sposób bycia przy drugim człowieku**.
 
 **Wsparcie uczestnika:**
 

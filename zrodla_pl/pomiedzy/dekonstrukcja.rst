@@ -62,7 +62,7 @@ Na przykład:
 
 #. **[skala rodziny]** Abram ma wyruszyć z~Ur chaldejskiego i~poszerzyć swój świat.
 #. **[skala plemienia]** Egipt, choć początkowo dawał wiele dobra Żydom, z~czasem staje się zbyt ograniczający i~dlatego z~Mojżeszem idą oni do Ziemi Obiecanej.
-#. **[skala narodu]** Wiele miast i~osad cieszy i~daje pokój, ale Bóg wzbudza pragnienie identyfikacji z~narodem. Dlatego Dawid i~Salomon budują świątynię.
+#. **[skala narodu]** Wiele miast i~osad cieszy i~daje pokój, ale Bóg wzbudza pragnienie identyfikacji z~narodem. Dlatego Dawid przygotowuje budowę świątyni, a~Salomon ją buduje.
 #. **[skala ludzkości]** Naród Wybrany jest błogosławieństwem dla świata, ale Bóg chce, aby ludzie każdego języka byli zjednoczeni. Dlatego Jezus zakłada Kościół.
 
 Rozszerzanie serca odbywa się w~dwóch skalach - makro i~mikro. Skala makro to historia zbawienia. Bóg stopniowo uczy nas coraz większej „pojemności serca”. Skala mikro to to, co dzieje się w~sercu każdego wierzącego.
@@ -71,7 +71,7 @@ Rozszerzanie serca odbywa się w~dwóch skalach - makro i~mikro. Skala makro to 
 
 .. note:: Jest ich znacznie więcej: Sobór Watykański II rozszerza dostęp do liturgii przez języki narodowe; od jakiegoś czasu wyświęcamy diakonów stałych, co rozszerza pulę doświadczeń osób głoszących kazania; ruch ekumeniczny rozszerza nasze myślenie o~Kościele itd. Animator powinien dobrać przykłady najbliższe sobie.
 
-- Czego uczysz się od tej osoby, która rozszerzyła swoje serce?
+- Kto w~Twoim otoczeniu rozszerzył swoje serce? Czego uczysz się od tej osoby?
 
 Przeczytajmy:
 
@@ -106,9 +106,9 @@ Wróćmy do przykładu Abrama.
 
 Przeczytajmy:
 
-    Pan rzekł do Abrama: «Wyjdź z~twojej ziemi rodzinnej i~z~domu twego ojca do kraju, który ci ukażę. Uczynię bowiem z~ciebie wielki naród, będę ci błogosławił i~twoje imię rozsławię: staniesz się błogosławieństwem. Będę błogosławił tym, którzy ciebie błogosławić będą, a~tym, którzy tobie będą złorzeczyli, i~ja będę złorzeczył. Przez ciebie będą otrzymywały błogosławieństwo ludy całej ziemi». A~był Abram już bardzo zasobny w~trzody, srebro i~złoto.
+    Pan rzekł do Abrama: «Wyjdź z~twojej ziemi rodzinnej i~z~domu twego ojca do kraju, który ci ukażę. Uczynię bowiem z~ciebie wielki naród, będę ci błogosławił i~twoje imię rozsławię: staniesz się błogosławieństwem. Będę błogosławił tym, którzy ciebie błogosławić będą, a~tym, którzy tobie będą złorzeczyli, i~ja będę złorzeczył. Przez ciebie będą otrzymywały błogosławieństwo ludy całej ziemi». (...) I~zabrał Abram z~sobą swoją żonę Saraj, swego bratanka Lota i~cały dobytek, jaki obaj posiadali, oraz służbę, którą nabyli w~Charanie, i~wyruszyli, aby się udać do Kanaanu.
 
-    -- Rdz 12,1-3; 13,2
+    -- Rdz 12,1-3.5
 
 *Animator otwiera „pudełko 4”, a~w~środku znajduje się torf. Na nim umieszczony jest zakryty napis: „Nadzieja”.*
 
@@ -141,11 +141,11 @@ Przeczytajmy:
 
     -- Wj 15,22-27
 
-**Rapha - Pan leczy.** Idą trzy dni bez wody, potem mają zatrutą wodę. Bóg ją uzdatnia, a~potem daje doświadczyć aż 12 źródeł.
+**Rapha - Pan leczy.** Idą trzy dni bez wody, potem mają gorzką wodę. Bóg ją uzdatnia, a~potem daje doświadczyć aż 12 źródeł.
 
 Przeczytajmy:
 
-    «Proś dla siebie o~znak od Pana, Boga twego, czy to głęboko w~Szeolu, czy to wysoko w~górze!» Lecz Achaz odpowiedział: «Nie będę prosił, i~nie będę wystawiał Pana na próbę». Wtedy rzekł [Izajasz]: «Słuchajcie więc, domu Dawidowy: Czyż mało wam naprzykrzać się ludziom, iż naprzykrzacie się także mojemu Bogu? Dlatego Pan sam da wam znak: Oto Panna pocznie i~porodzi Syna, i~nazwie Go imieniem Emmanuel.
+    «Proś dla siebie o~znak od Pana, Boga twego, czy to głęboko w~Szeolu, czy to wysoko w~górze!» Lecz Achaz odpowiedział: «Nie będę prosił, i~nie będę wystawiał Pana na próbę». Wtedy rzekł [Izajasz]: «Słuchajcie więc, domu Dawidowy: Czyż mało wam naprzykrzać się ludziom, iż naprzykrzacie się także mojemu Bogu? Dlatego Pan sam da wam znak: Oto Panna pocznie i~porodzi Syna, i~nazwie Go imieniem Emmanuel».
 
     -- Iz 7,11-14
 
@@ -176,7 +176,7 @@ Każdy z~nas narysował drogę rozszerzania pojmowania Niepojętego. Jeśli mamy
 
 - Co wyciągasz dla siebie z~tego, co widzisz przed sobą, patrząc na oś?
 - Jak reagowałeś/aś w~przeszłości na zmiany obrazu Boga?
-- Co możemy zrobić, aby nie zabetonować naszej duchowości uznając ją za "skończoną"?
+- Co możemy zrobić, aby nie zabetonować naszej duchowości, uznając ją za "skończoną"?
 
 Troska o~przestrzeń
 ===================

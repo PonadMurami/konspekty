@@ -62,7 +62,7 @@ Zacznijmy nasze spotkanie od przeczytania:
 
 Podejmij refleksję nad ołówkiem analogiczną do wykładu noblisty Miltona Friedmana (`obejrzyj film <https://youtu.be/TUZPBws9pGE>`_, do 1:30). Możesz przygotować ten element w~wersji bardziej interaktywnej, w~zależności od Twojej grupy. Celem jest pokazanie, jak z~pozoru prosty przedmiot angażuje długi łańcuch dostaw i~usług we współpracy nad finalnym produktem.
 
-.. note:: Innym obrazem naczyń połączonych jest cytat z~pewnego współczesnego myśliciela - "Jak ktoś się mnie kiedyś zapyta co to jest «efekt motyla» to mu powiem, że jak w~styczniu jakiś Chińczyk je nietoperza, to w~marcu trzeba w~Polsce windę wzywać łokciem."
+.. note:: Innym obrazem naczyń połączonych jest cytat z~pewnego współczesnego myśliciela - "Jak ktoś się mnie kiedyś zapyta, co to jest «efekt motyla» to mu powiem, że jak w~styczniu jakiś Chińczyk je nietoperza, to w~marcu trzeba w~Polsce windę wzywać łokciem."
 
 - Na jakie osoby masz największy wpływ za pomocą swoich wyborów?
 - Jakie osoby mają największy wpływ na Ciebie za pomocą swoich wyborów?
@@ -115,9 +115,9 @@ Zaczynamy jako w~pełni zależni od innych (dzieci), potem stajemy się niezale�
 
 Szczególne miejsce na tej drodze pokory zajmuje wiara. Początkowo wiara jest zdeterminowana przez „Ty” naszych rodziców. Potem następuje moment, w~którym nawiązujemy **naszą osobistą** relację z~Jezusem. Wtedy czasami budujemy się - przez jakiś czas - w~kontrze do tego, co wcześniej znaliśmy, czyli „niedzielnego katolicyzmu”, „mówienia zdrowasiek” itd. Ale także w~kwestii wiary dochodzimy do miejsca, w~którym po doświadczeniu całego dobra wynikającego z~odnalezienia swojej tożsamości oraz niezależności duchowej i~religijnej zaczynamy dostrzegać wartość „my” - wspólnoty Kościoła.
 
-.. note:: To świetne miejsce na świadectwo animatora. Przemodlone i~przemyślane w~duchu odpowiedzialności za Kościół. Okazja, aby opowiedzieć o~tym jak można zakorzenić (konieczny) zachwyt osobistą relacją z~Jezusem we wspólnocie Kościoła. Ks. Franciszek Blachnicki pisał o~tym w~sposób następujący: „U podstaw rozważań leży pragnienie, aby ruchy w~Kościele nie stawały się zalążkiem nowego Kościoła, ale pozostawały zawsze przejawem Kościoła w~ruchu, Kościoła żywego, czyli Kościoła w~odnowie, odnowionego Kościoła".
+.. note:: To świetne miejsce na świadectwo animatora. Przemodlone i~przemyślane w~duchu odpowiedzialności za Kościół. Okazja, aby opowiedzieć o~tym, jak można zakorzenić (konieczny) zachwyt osobistą relacją z~Jezusem we wspólnocie Kościoła. Ks. Franciszek Blachnicki pisał o~tym w~sposób następujący: „U podstaw rozważań leży pragnienie, aby ruchy w~Kościele nie stawały się zalążkiem nowego Kościoła, ale pozostawały zawsze przejawem Kościoła w~ruchu, Kościoła żywego, czyli Kościoła w~odnowie, odnowionego Kościoła”.
 
-Modlitwa „Ojcze NASZ"
+Modlitwa „Ojcze NASZ”
 ======================
 
 Przeczytajmy:
@@ -128,9 +128,9 @@ Przeczytajmy:
 
 Prawdopodobnie jest to najczęściej powtarzany przez ludzi fragment Pisma Świętego. Czy z~tego powodu jest też najlepiej znany? Skoncentrujmy się na razie na dwóch pierwszych słowach tej modlitwy.
 
-**„Ojcze** nasz"
+**„Ojcze** nasz”
 
-    „Przyczyny, dla których modlitwy żydowskie nie zwracają się do Boga jako do Abba, stają się jasne, gdy się rozważy tło lingwistyczne tego słowa. Początkowo wchodziło ono w~skład słownictwa dziecięcego. (…) Nazywać Boga imieniem tak poufałym byłoby dla mentalności żydowskiej dowodem braku szacunku, a~więc czymś nie do pomyślenia. Było to więc absolutne novum, niepowtarzalne i~wyjątkowe, że Jezus odważył się na zwracanie się do Boga tak prosto, tak intymnie, bez strachu, jak dziecko do swego ojca. Dlatego też jest niewątpliwe, że słowo Abba, którym Jezus zwraca się do Boga, ukazuje najgłębszy sens Jego z~Nim związku"
+    „Przyczyny, dla których modlitwy żydowskie nie zwracają się do Boga jako do Abba, stają się jasne, gdy się rozważy tło lingwistyczne tego słowa. Początkowo wchodziło ono w~skład słownictwa dziecięcego. (…) Nazywać Boga imieniem tak poufałym byłoby dla mentalności żydowskiej dowodem braku szacunku, a~więc czymś nie do pomyślenia. Było to więc absolutne novum, niepowtarzalne i~wyjątkowe, że Jezus odważył się na zwracanie się do Boga tak prosto, tak intymnie, bez strachu, jak dziecko do swego ojca. Dlatego też jest niewątpliwe, że słowo Abba, którym Jezus zwraca się do Boga, ukazuje najgłębszy sens Jego z~Nim związku”
 
     -- Joachim Jeremias (luterański biblista, który niejako "odkrył" imię Abba dla chrześcijaństwa w~XX w.), "Abba" 1966 r.
 
@@ -143,7 +143,7 @@ Rolą modlitwy jest stworzenie przestrzeni do wejścia w~intymną, osobistą rel
 
 Drugim słowem modlitwy jest "nasz". Modlitwa Pańska uczy nas dojrzewania do trzeciego etapu z~naszego ćwiczenia! To także rola modlitwy - wychodzenie ze swojej indywidualnej perspektywy i~spoglądanie na świat przez pryzmat "my".
 
-Zobaczmy gdzie Jezus zaleca, abyśmy te słowa wypowiadali.
+Zobaczmy, gdzie Jezus zaleca, abyśmy te słowa wypowiadali.
 
 Przeczytajmy:
 
@@ -160,7 +160,7 @@ Z~jednej strony mamy „prywatną izdebkę” i~„Tatusiu” (indywidualizm), a
 7 próśb
 =======
 
-Wiemy, że są różne sposoby modlitwy (technika) i~różne formy modlitwy (treść). Co do rodzajów modlitw możemy wyróżnić 4 podstawowe: dziękczynienie, prośba, przebłaganie i~uwielbienie. W~Kościele mamy różne tradycje duchowe, a~tymi, którzy niewątpliwie duchowość chrześcijańską zgłębili w~wyjątkowy sposób są karmelici. Przeczytajmy wypowiedź jednego z~ojców:
+Wiemy, że są różne sposoby modlitwy (technika) i~różne formy modlitwy (treść). Co do rodzajów modlitw możemy wyróżnić 4 podstawowe: dziękczynienie, prośba, przebłaganie i~uwielbienie. W~Kościele mamy różne tradycje duchowe, a~tymi, którzy niewątpliwie duchowość chrześcijańską zgłębili w~wyjątkowy sposób, są karmelici. Przeczytajmy wypowiedź jednego z~ojców:
 
     Cztery formy relacji człowieka z~Bogiem nie stanowią czterech jakościowo różnych rodzajów modlitwy. Są jedynie wyrazem osobistych sytuacji, w~jakich znajduje się człowiek modlitwy. Natomiast podstawowa modlitewna relacja człowieka z~Bogiem, niezależna od stanu ducha wierzącego, pozostaje niezmienna. Bóg zawsze będzie Stwórcą i~Ojcem, a~człowiek zawsze jego stworzeniem i~dzieckiem. Te właśnie sytuacje w~jakiś sposób determinują charakter modlitwy. Sprowadza się je do czterech: uwielbienia z~adoracją, prośby, przebłagania i~dziękczynienia. (...)
 
@@ -180,7 +180,7 @@ Spróbujmy rozszerzyć teraz patrzenie na Modlitwę Pańską i~popatrzeć na ni�
 
 .. note:: Do rozważenia dla animatora: powszechną sytuacją jest to, że jako wierzący wypowiadamy w~Kościele wiele słów niejako automatycznie, jako formę rytuału (co samo w~sobie nie musi być złe). Świadectwo dojrzewania, którego wymierną zmianą jest zwiększenie świadomości wypowiadanych słów rytualnych, będzie umocnieniem dla grupy - szczególnie gdy uczestnicy zobaczą, że nie tylko oni mają takie trudności.
 
-- Co może oznaczać każda z~próśb? O~co się modlimy gdy się modlimy?
+- Co może oznaczać każda z~próśb? O~co się modlimy, gdy się modlimy?
 
 (Animator z~grupą przechodzi przez poszczególne prośby. Nie jest celem tego spotkania dojście do „klucza poprawnych odpowiedzi” i~bynajmniej konspekt nie rości sobie pretensji do bycia takim kluczem. Zebrane informacje - patrz notatki pomocnicze w~załączniku - niech posłużą jako inspiracje i~ewentualne nadanie kierunku. Pamiętajcie o~kontroli czasu. Najważniejsze jest, abyśmy razem z~grupą podjęli krytyczne czytanie tekstu, tzn. czytanie go z~refleksją nad tym, co czytamy. Modlitwa Ojcze Nasz będzie punktem kulminacyjnym modlitwy wieczornej. Staramy się teraz zaangażować intelekt w~analizę tych treści, by wieczorem móc koncentrować się już nie tyle na faktach, co na intencjach.)
 
@@ -254,10 +254,10 @@ Prośby to coś znacznie więcej niż tylko przekazanie informacji o~potrzebie. 
 
     *Panie, daj mi cierpliwość, abym umiał znieść to, czego zmienić nie mogę; daj mi odwagę, abym umiał konsekwentnie i~wytrwale dążyć do zmiany tego, co zmienić mogę; i~daj mi mądrość, abym umiał odróżnić jedno od drugiego*
 
-Jak mocno inna jest taka modlitwa od wołania: "Boże spraw by było lepiej"!
+Jak mocno inna jest taka modlitwa od wołania: "Boże, spraw, by było lepiej"!
 
-- Co by się stało gdybyś zamiast 10 próśb do Boga mógł/mogła zanieść tylko jedną?
-- Co się zmienia we mnie gdy zanim wypowiem prośbę jasno przypomnę sobie w~głowie fakt: "celem tej modlitwy nie jest przekonanie do czegoś Boga"?
+- Co by się stało, gdybyś zamiast 10 próśb do Boga mógł/mogła zanieść tylko jedną?
+- Co się zmienia we mnie, gdy, zanim wypowiem prośbę, jasno przypomnę sobie w~głowie fakt: "celem tej modlitwy nie jest przekonanie do czegoś Boga"?
 
 Polubić prośby
 ===============
@@ -267,7 +267,7 @@ Prośby zatem nie muszą być „nielubianą, ostateczną formą radzenia sobie 
 - Jakie prośby lubisz? Jakie sprawiają Ci przyjemność?
 - Jak reagujesz, gdy ktoś przychodzi do Ciebie z~prośbą?
 
-Ten wspólnototwórczy charakter próśb często nam umyka w~Kościele. Gdy przychodzimy na Mszę Świętą to jest ona sprawowana w~jakiejś intencji. Najczęściej jest to intencja, z~którą osoba wierząca przyszła prosić księdza o~modlitwę, a~na samej Mszy prosi nas wszystkich, abyśmy dołączyli się do jej pragnienia i~ofiarowali je Bogu. Prośba jest zaproszeniem do współpracy, drogi, bliskości.
+Ten wspólnototwórczy charakter próśb często nam umyka w~Kościele. Gdy przychodzimy na Mszę Świętą, to jest ona sprawowana w~jakiejś intencji. Najczęściej jest to intencja, z~którą osoba wierząca przyszła prosić księdza o~modlitwę, a~na samej Mszy prosi nas wszystkich, abyśmy dołączyli się do jej pragnienia i~ofiarowali je Bogu. Prośba jest zaproszeniem do współpracy, drogi, bliskości.
 
 - W~jaki sposób czyjaś prośba zbliżyła Cię do kogoś? Masz takie doświadczenie?
 - Z~kim podzieliłeś się swoimi pragnieniami i~poprosiłeś, aby pomógł Ci je osiągnąć?
@@ -318,16 +318,16 @@ Zdania charakterystyczne
 Definicje determinantów
 ------------------------
 
-Determinant „TY"
+Determinant „TY”
     Zaczynamy życie jako uzależnieni od innych, jesteśmy nastawieni na to, że inni (rodzice) będą zaspokajać nasze potrzeby. Z~czasem zaczynamy powoli osiągać sprawność nastawiania organów zmysłowych na działające bodźce. Wyodrębniamy części z~całości, poznajemy całość jako zbudowaną z~części. Zaczyna się różnicowanie: dziś, wczoraj i~jutro. Powstaje już historia, jednak przyszłość jest nieokreślona. Staramy się poznawać otaczający świat. Kształtujemy swój własny, częściowo zorganizowany świat, w~którym pojawia się poczucie odpowiedzialności i~samodzielności. Zdobywana wiedza pokazuje granicę między fantazją a~rzeczywistością, umożliwia odróżnianie prawdy od fałszu. Uczymy się liczenia z~faktami, kształtujemy krytycyzm. Przedstawione elementy na skali dojrzałości obejmujące determinant „TY” kształtują się od urodzenia do około 7. roku życia, kiedy zaczynamy chodzić do szkoły. Okres od 7. do 14. roku życia to kształtowanie „JA” (okres przejściowy).
 
-Determinant „JA"
+Determinant „JA”
     **Niezależność jest determinantem „JA”**. Oznacza to, że próbujemy coś zrobić, uczynić, czymś zarządzać - odpowiadam, **polegam na sobie, dokonuję wyborów.** Młody człowiek zaczyna świadomie porównywać siebie z~innymi ludźmi, widzieć siebie w~odniesieniu do innych. Narastają doświadczenie życiowe i~wiedza o~życiu, szczególnie o~ludziach i~ich sprawach. **Obraz świata i~życia ludzkiego jest wciąż jeszcze bardzo fragmentaryczny** i~często naiwny. Nieusystematyzowany, bardziej wyuczony niż przemyślany. Wciąż jeszcze tkwimy w~wiadomościach szkolnych.
 
-Determinant „MY"
+Determinant „MY”
     Młody człowiek staje się jednak dorosły. Coraz bardziej docenia **współzależność z~innymi** ludźmi. Współzależność oznacza, że MY możemy współpracować, my możemy współtworzyć, my - to znaczy razem - możemy **zrobić coś wspaniałego, czego nie uda się osiągnąć w~pojedynkę**. Zaczynamy potrzebować innych. Gdy młody człowiek staje się dorosły, zaczyna szukać swojego miejsca w~życiu. Z~rzeczywistego zetknięcia zamierzeń z~życiem rodzi się wiele zagadnień stanowiących treść życia ludzkiego. Kształtuje się odporność i~wytrwałość w~przezwyciężaniu trudności psychicznych i~fizycznych. To czas realizacji planów życiowych. Zaczynamy zastanawiać się nad swoim życiem. Próbujemy je bilansować, rozważać, co udało nam się osiągnąć, a~czego nie. Stawiamy sobie pytania o~sens naszego życia i~o~finał naszej egzystencji tu, na ziemi.
 
-Modlitwa „Ojcze nasz"
+Modlitwa „Ojcze nasz”
 ----------------------
 
 .. list-table::
@@ -393,7 +393,7 @@ Realizacja Bożego planu zbawienia na ziemi; podmiot wykonawczy: Bóg. Ludzkie d
 
 **4. "chleba naszego powszedniego daj nam dzisiaj"**
 
-*Artos epiousios* gr. - chleb niezbędny do istnienia, powszedni = "należący do Dnia Pańskiego", chleb uczty Niebieskiej; dosłownie *epiousios* - nad-zwyczajny. Chleb w~tradycji biblijnej przywołuje wszelki dar zbawczy Boga: chleb słowa, chleb Eucharystyczny, chleb powszedni.
+*Artos epiousios* gr. - chleb niezbędny do istnienia, powszedni = "należący do Dnia Pańskiego", chleb uczty Niebieskiej; dosłownie *epi-ousios* - "nad-substancjalny" (KKK 2837). Chleb w~tradycji biblijnej przywołuje wszelki dar zbawczy Boga: chleb słowa, chleb Eucharystyczny, chleb powszedni.
 
 **2837** Ojciec niebieski zachęca nas, abyśmy jako dzieci nieba prosili o~Chleb z~nieba.
 

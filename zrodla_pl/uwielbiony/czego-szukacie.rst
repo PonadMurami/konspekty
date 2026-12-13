@@ -25,11 +25,11 @@ Aby ułatwić uczestnikom przełamanie się, możemy zaproponować jeden konkret
 
 - Mam na imię/Mówcie mi/Lubię, gdy ludzie zwracają się do mnie...
 - Jestem z…
-- Dzieło kultury, które ostatnio szczególnie mnie zainspirowało to…
-- Ostatni film, który oglądałem to…
-- Ostatnia książka, którą czytałam to…
-- Ostatnia piosenka, której słuchałem to...
-- Gdybym miał opisać to kim jestem za pomocą jakiegoś dzieła kultury, to byłoby to…
+- Dzieło kultury, które ostatnio szczególnie mnie zainspirowało, to…
+- Ostatni film, który oglądałem, to…
+- Ostatnia książka, którą czytałam, to…
+- Ostatnia piosenka, której słuchałem, to...
+- Gdybym miał opisać to, kim jestem, za pomocą jakiegoś dzieła kultury, to byłoby to…
 
 .. note:: Można wybrać według uznania.
 
@@ -51,7 +51,7 @@ Czasami zamiast czegoś doświadczyć i~zaangażować się w~coś, wolimy przygl
 
 Przeczytajmy:
 
-    Następnego dnia Jan stał tam ponownie, a~wraz z~nim dwóch jego uczniów. A~gdy przyjrzał się przechodzącemu Jezusowi, rzekł: „Oto Baranek Boży!". Obaj uczniowie usłyszeli, jak mówił, i~poszli za Nim. Gdy Jezus odwrócił się i~spostrzegł, że idą za Nim, zapytał ich: „Czego szukacie?". Oni rzekli: „Rabbi – to znaczy nauczycielu – gdzie mieszkasz?". Odpowiedział im: „Chodźcie, zobaczcie". Poszli więc i~zobaczyli gdzie mieszkał. I~w~tym dniu pozostali u~Niego.
+    Następnego dnia Jan stał tam ponownie, a~wraz z~nim dwóch jego uczniów. A~gdy przyjrzał się przechodzącemu Jezusowi, rzekł: „Oto Baranek Boży!”. Obaj uczniowie usłyszeli, jak mówił, i~poszli za Nim. Gdy Jezus odwrócił się i~spostrzegł, że idą za Nim, zapytał ich: „Czego szukacie?”. Oni rzekli: „Rabbi – to znaczy nauczycielu – gdzie mieszkasz?”. Odpowiedział im: „Chodźcie, zobaczcie”. Poszli więc i~zobaczyli, gdzie mieszkał. I~w~tym dniu pozostali u~Niego.
 
     -- J 1,35-39
 
@@ -60,7 +60,7 @@ Uczniowie po usłyszeniu świadectwa Jana o~Jezusie mogli nabrać pewnego dystan
 - Jak często ja wychodzę z~inicjatywą w~codziennych sytuacjach?
 - W~jaki sposób ja przeżywam swoje uczestnictwo w~relacjach z~innymi?
 - Gdyby Jezus zapytał mnie, czego szukam, to co bym odpowiedział?
-- Kiedy ja doświadczyłem momentu, że sam chcę się przekonać jaki naprawdę jest Bóg? Kiedy zdecydowałem, że chcę Go bliżej poznać?
+- Kiedy ja doświadczyłem momentu, że sam chcę się przekonać, jaki naprawdę jest Bóg? Kiedy zdecydowałem, że chcę Go bliżej poznać?
 
 Uczniowie rozpoczęli swoją drogę od uczestnictwa w~relacji z~Jezusem. Dzięki temu stali się uczestnikami historii zbawienia, częścią czegoś znacznie większego niż oni sami. Nie wiemy, czy właśnie tego spodziewali się odnaleźć, ale na pewno by do tego nie doszło, gdyby nie mieli w~sobie otwartości na zrobienie czegoś nieco dziwnego (w~końcu, jakby nie było, zaczęli śledzić obcego człowieka) i~na to, kim może okazać się ten człowiek.
 
@@ -77,7 +77,7 @@ Przeczytajmy:
 
     Przystąpili do Niego uczniowie i~zapytali: «Dlaczego w~przypowieściach mówisz do nich?» On im odpowiedział: «Wam dano poznać tajemnice królestwa niebieskiego, im zaś nie dano. Bo kto ma, temu będzie dodane, i~nadmiar mieć będzie; kto zaś nie ma, temu zabiorą również to, co ma. Dlatego mówię do nich w~przypowieściach, że otwartymi oczami nie widzą i~otwartymi uszami nie słyszą ani nie rozumieją. Tak spełnia się na nich przepowiednia Izajasza: Słuchać będziecie, a~nie zrozumiecie, patrzeć będziecie, a~nie zobaczycie. Bo stwardniało serce tego ludu, ich uszy stępiały i~oczy swe zamknęli, żeby oczami nie widzieli ani uszami nie słyszeli, ani swym sercem nie rozumieli: i~nie nawrócili się, abym ich uzdrowił. Lecz szczęśliwe oczy wasze, że widzą, i~uszy wasze, że słyszą. Bo zaprawdę, powiadam wam: Wielu proroków i~sprawiedliwych pragnęło ujrzeć to, na co wy patrzycie, a~nie ujrzeli; i~usłyszeć to, co wy słyszycie, a~nie usłyszeli.
 
-    -- Mt 13,13-17
+    -- Mt 13,10-17
 
 - Co w~świetle tego fragmentu znaczy prawdziwa otwartość? Z~czego się składa?
 - Dlaczego niektórych rzeczy nie dostrzegam?
@@ -92,7 +92,7 @@ Otwartość nie jest cechą stałą, daną raz na zawsze. Nie przychodzi do nas 
 - Jakie doświadczenia (Twoje lub cudze) wpłynęły na Twoją rzeczywistość albo zmieniły coś w~sposobie postrzegania świata?
 - Czy otwartość jest równoznaczna z~nieustannym poszukiwaniem "niezbadanych lądów"?
 
-Trochę tak i~trochę nie. Nowe doświadczenia otwierają drogę do nowych możliwości i~poszerzają horyzonty (np. historia lotów w~kosmos; historia odkrywania przez naukowców pierwiastków, które następnie wykorzystywano w~chemioterapii i~radioterapii - polonu i~radu; moje własne doświadczenia życiowe, które zaprowadziły mnie do miejsca, w~którym jestem dzisiaj). Jednak otwartość to nie tylko sztuka odkrywania nowych rzeczy, ale także umiejętność dostrzegania oraz eksplorowania szczegółów w~przestrzeniach i~zjawiskach, które już poznaliśmy. To odnajdywanie „smaczków” i~czerpanie z~nich radości. Żeby zdecydować się na uczestnictwo w~czymś, potrzebna jest otwartość, a~żeby się na nią zdobyć, musimy mieć w~sobie odwagę.
+Trochę tak i~trochę nie. Nowe doświadczenia otwierają drogę do nowych możliwości i~poszerzają horyzonty (np. historia lotów w~kosmos; historia odkrycia przez naukowców polonu i~radu - rad wykorzystywano następnie w~radioterapii; moje własne doświadczenia życiowe, które zaprowadziły mnie do miejsca, w~którym jestem dzisiaj). Jednak otwartość to nie tylko sztuka odkrywania nowych rzeczy, ale także umiejętność dostrzegania oraz eksplorowania szczegółów w~przestrzeniach i~zjawiskach, które już poznaliśmy. To odnajdywanie „smaczków” i~czerpanie z~nich radości. Żeby zdecydować się na uczestnictwo w~czymś, potrzebna jest otwartość, a~żeby się na nią zdobyć, musimy mieć w~sobie odwagę.
 
 Odwaga
 ======
@@ -110,7 +110,7 @@ Odwaga
 
 .. note:: W~tym kontekście brawura jest postawą lekceważącą niebezpieczeństwo, odwagą na pokaz.
 
-Odwaga ma różne oblicza (przezwyciężanie strachu, przyznawanie się do błędu, wyrażanie własnego zdania), motywuje, popycha nas do działania i~pozwala doświadczać. Jezus na kartach Pisma Świętego bardzo często wzywa i~zachęca do przełamywania strachu (różne formy Bożych wezwań do odwagi występują w~Piśmie Świętym 366 razy). Czy to znaczy, że już nigdy nie mogę czuć strachu? Nie - strach to naturalny element życia, ale należy tutaj rozróżnić pojęcie strachu od pojęcia lęku.
+Odwaga ma różne oblicza (przezwyciężanie strachu, przyznawanie się do błędu, wyrażanie własnego zdania), motywuje, popycha nas do działania i~pozwala doświadczać. Jezus na kartach Pisma Świętego bardzo często wzywa i~zachęca do przełamywania strachu (różne formy Bożych wezwań do odwagi występują w~Piśmie Świętym wiele razy). Czy to znaczy, że już nigdy nie mogę czuć strachu? Nie - strach to naturalny element życia, ale należy tutaj rozróżnić pojęcie strachu od pojęcia lęku.
 
 W~terminologii psychologicznej uczucia lęku i~strachu to odmienne stany emocjonalne. Strach pojawia się w~obliczu realnego zagrożenia, natomiast lęk wynika z~wyobrażonego niebezpieczeństwa albo przewidywanego zagrożenia.
 
@@ -142,7 +142,7 @@ Na początku spotkania mówiliśmy o~tym, że Bóg jest źródłem. Zobaczmy jed
 
     -- J 4,14
 
-Jesteśmy powołani do tego, żebyśmy sami stali się źródłem! Bycie blisko Boga owocuje tym, że sami już nie tyle szukamy, co dajemy z~siebie - w~tym wyraża się nasze uczestnictwo, dzięki otwartości, poprzez odwagę. Pięknie mówi o~tym modlitwa św. Franciszka - pomódlmy się nią wspólnie na koniec.
+Jesteśmy powołani do tego, żebyśmy sami stali się źródłem! Bycie blisko Boga owocuje tym, że sami już nie tyle szukamy, co dajemy z~siebie - w~tym wyraża się nasze uczestnictwo, dzięki otwartości, poprzez odwagę. Pięknie mówi o~tym modlitwa przypisywana św. Franciszkowi - pomódlmy się nią wspólnie na koniec.
 
 Modlitwa
 ========

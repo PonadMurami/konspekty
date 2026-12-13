@@ -8,7 +8,7 @@ Cel spotkania
 
 Spotkania w~grupach “Na Brzegu” mają stworzyć przede wszystkim przestrzeń dialogu i~wzajemnego wsłuchiwania się w~głos innych członków Kościoła. Temu celowi zostały podporządkowane konferencje poprzedzające spotkania - by zainspirować, stworzyć wspólne doświadczenie, do którego teraz razem będziemy mogli się odnieść.
 
-Dzisiejsza modlitwa to rozbudowana Modlitwa Pańska. Chcemy “poszukać tam gdzie wydaje się, że wszystko już znamy”. Celem tego spotkania jest eksploracja takich przestrzeni w~naszym życiu duchowym, które być może “stały się oczywiste” i~poprzez wspólne spojrzenie poszukać w~tym czegoś, co ciągle będzie dla nas ożywcze.
+Dzisiejsza modlitwa to rozbudowana Modlitwa Pańska. Chcemy “poszukać tam, gdzie wydaje się, że wszystko już znamy”. Celem tego spotkania jest eksploracja takich przestrzeni w~naszym życiu duchowym, które być może “stały się oczywiste” i~poprzez wspólne spojrzenie poszukać w~tym czegoś, co ciągle będzie dla nas ożywcze.
 
 Zawiązanie wspólnoty - dlaczego jesteśmy na brzegu?
 ===================================================
@@ -29,7 +29,7 @@ Mówiliśmy dzisiaj sporo o~granicach, które samoczynnie wprowadzamy do naszego
 .. image:: kolory_tabela.*
    :align: center
 
-* Jakie budzą się we mnie uczucia gdy coś, co jest ciągłe (spektrum), zostało poszatkowane?
+* Jakie budzą się we mnie uczucia, gdy coś, co jest ciągłe (spektrum), zostało poszatkowane?
 
 * Na ile potrafię zrekonstruować sobie obraz całości poprzez patrzenie przez szczegóły (fragmenty)?
 
@@ -48,7 +48,7 @@ Gdy chcemy coś poznać, zarówno ogląd całości, jak i~szczegółu jest istot
 
 * Co z~tego ćwiczenia możemy wyciągnąć dla siebie w~przestrzeni naszej duchowości?
 
-Tak samo jest w~kwestii wiary i~duchowości. Jeśli przyjrzymy się rozmowom o~religii, najczęściej dotyczą one bardzo szczegółowych kwestii: Czy religii powinniśmy nauczać w~szkole czy salkach? Czy zażywanie lekarstw łamie post Eucharystyczny? Co w~sytuacji, gdy odmawiając różaniec pominiemy jedno Zdrowaś Maryjo?
+Tak samo jest w~kwestii wiary i~duchowości. Jeśli przyjrzymy się rozmowom o~religii, najczęściej dotyczą one bardzo szczegółowych kwestii: Czy religii powinniśmy nauczać w~szkole czy salkach? Czy zażywanie lekarstw łamie post eucharystyczny? Co w~sytuacji, gdy, odmawiając różaniec, pominiemy jedno Zdrowaś Maryjo?
 Czy jednak nadmierne eksplorowanie takich szczegółów nie zwiększa szans, że ucieknie nam coś znacznie ważniejszego?
 
 Granice nieistniejące
@@ -58,7 +58,7 @@ Przeczytajmy:
 
     | “Panie, przenikasz i~znasz mnie,
     | Ty wiesz, kiedy siadam i~wstaję.
-    | daleka przenikasz moje zamysły,
+    | z~daleka przenikasz moje zamysły,
     | widzisz moje działanie i~mój spoczynek
     | i~wszystkie moje drogi są Ci znane.
     | Choć jeszcze nie ma słowa na języku:
@@ -133,13 +133,13 @@ Przeczytajmy:
     | Jak niemowlę u~swej matki,
     | jak niemowlę - tak we mnie jest moja dusza
     |
-    | -- Ps 131
+    | -- Ps 131,1-2
 
 * W~jaki sposób spotykam Boga w~mojej zwyczajności?
 
-* Gdzie czuję się w~Kościele/Wierze “jak niemowlę u~swej matki”? Jak myślę dlaczego?
+* Gdzie czuję się w~Kościele/Wierze “jak niemowlę u~swej matki”? Jak myślę, dlaczego?
 
-* Co najtrudniej przychodzi mi odpuszczać w~napięciu pomiędzy moim wyobrażeniem człowieka wierzącego, a~świadomością tego jak mi to wychodzi?
+* Co najtrudniej przychodzi mi odpuszczać w~napięciu pomiędzy moim wyobrażeniem człowieka wierzącego a~świadomością tego, jak mi to wychodzi?
 
 To dobre miejsce na świadectwo animatora dotyczące odpuszczenia czegoś w~wierze, co tak naprawdę nie prowadziło nas do pogłębionej relacji z~Jezusem.
 

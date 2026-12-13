@@ -9,7 +9,7 @@ Cel spotkania + wprowadzenie dla animatora
 Cele spotkania:
     - analiza psalmu 22 w~kontekście historycznym i~kulturowym oraz refleksja nad nim
     - przygotowanie do przeżycia Namiotu Spotkania i~spowiedzi
-    - ukazanie i~zaznaczenie różnicy pomiędzy czytaniem Słowa Bożego jedynie pod kątem  interpretacji tekstu, a~namiotem spotkania, który jest rozmową z~Bogiem twarzą w~twarz
+    - ukazanie i~zaznaczenie różnicy pomiędzy czytaniem Słowa Bożego jedynie pod kątem interpretacji tekstu, a~namiotem spotkania, który jest rozmową z~Bogiem twarzą w~twarz
 
 To spotkanie jest w~pełni poświęcone psalmowi 22. Dlatego ważne jest, aby przeczytać go w~całości, a~następnie zapoznać się z~kontekstem historycznym i~podzielić się tym, co nas w~nim porusza i~zastanawia. To spotkanie wprowadza także do Namiotu Spotkania i~ma za zadanie pomóc w~przeżyciu go jako rozmowy z~Panem Bogiem, a~nie czasu, kiedy skupiamy się jedynie na samej interpretacji Słowa.
 
@@ -17,7 +17,7 @@ To spotkanie jest w~pełni poświęcone psalmowi 22. Dlatego ważne jest, aby pr
 Wprowadzenie w~kontekst psalmu
 ==============================
 
-Na tym spotkaniu będziemy rozważać słowo Jezusa "Boże mój, Boże mój, czemuś mnie opuścił?" (Mt 27,46 ; Mk 15,34). Jezus wypowiada je w~momencie, kiedy cały ciężar wszystkich popełnionych przez nas grzechów odczuwa z~całą mocą. Sam nigdy przedtem nie doświadczył grzechu, rozłąki z~Ojcem, zerwania relacji, która jest dla Niego czymś najbardziej naturalnym. Na poziomie emocjonalnym czuje się całkowicie opuszczony. Jednak tak się składa, że Słowa te są także początkiem psalmu 22, napisanego na ok. 600 lat przed Narodzeniem Chrystusa. Żydzi przywiązywali wielką wagę do Słowa Bożego i~znali jego fragmenty na pamięć. Jedną z~form modlitwy tekstem psalmu było wypowiadanie pierwszych jego słów, w~zamyśle mając całość, która wszystkim była dobrze znana. Prawdopodobne jest zatem, że Jezus wypowiadając te słowa na krzyżu wyraża nie tylko swoje opuszczenie spowodowane przygnieceniem ciężarem grzechów, ale i~to wszystko, co niesie ze sobą całościowy wydźwięk psalmu 22. Niesamowite jest także to, że według żydowskiej tradycji był to psalm, który wypowiadano nad umierającymi. Nikt nie wypowiedział Go nad Jezusem, więc sam zrobił to dla siebie. Ale nie tylko. Wypowiedział go także w~naszym imieniu, za nas - umierających z~powodu grzechu.
+Na tym spotkaniu będziemy rozważać słowo Jezusa "Boże mój, Boże mój, czemuś mnie opuścił?" (Mt 27,46; Mk 15,34). Jezus wypowiada je w~momencie, kiedy cały ciężar wszystkich popełnionych przez nas grzechów odczuwa z~całą mocą. Sam nigdy przedtem nie doświadczył grzechu, rozłąki z~Ojcem, zerwania relacji, która jest dla Niego czymś najbardziej naturalnym. Na poziomie emocjonalnym czuje się całkowicie opuszczony. Jednak tak się składa, że Słowa te są także początkiem psalmu 22, przypisywanego Dawidowi. Żydzi przywiązywali wielką wagę do Słowa Bożego i~znali jego fragmenty na pamięć. Jedną z~form modlitwy tekstem psalmu było wypowiadanie pierwszych jego słów, w~zamyśle mając całość, która wszystkim była dobrze znana. Prawdopodobne jest zatem, że Jezus wypowiadając te słowa na krzyżu wyraża nie tylko swoje opuszczenie spowodowane przygnieceniem ciężarem grzechów, ale i~to wszystko, co niesie ze sobą całościowy wydźwięk psalmu 22. Niesamowite jest także to, że według żydowskiej tradycji był to psalm, który wypowiadano nad umierającymi. Nikt nie wypowiedział go nad Jezusem, więc sam zrobił to dla siebie. Ale nie tylko. Wypowiedział go także w~naszym imieniu, za nas - umierających z~powodu grzechu.
 
 
 Przeczytajmy więc go teraz i~zastanówmy się, co sprawia, że jest tak wyjątkowy.
@@ -30,7 +30,7 @@ Charakter prorocki
 - Co wskazuje na to, że słowa psalmu odnoszą się bezpośrednio do Jezusa?
 - Co czyni ten psalm mesjańskim i~prorockim?
 
-Psalm, mimo iż powstał na około 6 wieków przed narodzeniem Chrystusa, podaje szczegóły, które bardzo wyraźnie wskazują na to, że są zapowiedzią Jego męki. Król Dawid uznawany za autora psalmu, pisząc go, powołując się być może na własne doświadczenia, prawdopodobnie nie miał jednak pojęcia, że tak naprawdę tworzy proroctwo, które wypełni się w~osobie Mesjasza.
+Psalm, mimo iż powstał wiele wieków przed narodzeniem Chrystusa, podaje szczegóły, które bardzo wyraźnie wskazują na to, że są zapowiedzią Jego męki. Król Dawid uznawany za autora psalmu, pisząc go, powołując się być może na własne doświadczenia, prawdopodobnie nie miał jednak pojęcia, że tak naprawdę tworzy proroctwo, które wypełni się w~osobie Mesjasza.
 
     | Drwią ze mnie wszyscy, którzy na mnie patrzą, wykrzywiają usta i~potrząsają głowami:
     | „Zaufał PANU, niechże go ocali, niech go wybawi, jeśli go kocha!”.
@@ -39,9 +39,9 @@ Psalm, mimo iż powstał na około 6 wieków przed narodzeniem Chrystusa, podaje
 
 Zestawmy to z~fragmentem:
 
-    | Inni jednak mówili: „Poczekaj! Zobaczymy, czy przyjdzie Eliasz, aby Go wybawić”.
+    | „Zaufał Bogu: niechże Go teraz wybawi, jeśli Go miłuje. Przecież powiedział: «Jestem Synem Bożym»”.
 
-    -- Mt 27,49
+    -- Mt 27,43
 
 Zwróćmy także uwagę na:
 
@@ -65,7 +65,7 @@ Jeżeli mowa tu o~zmarłym, to jest to wizja zupełnie nietypowa jak na Stary Te
 
     -- Ps 22,31-32
 
-Potomstwem i~ludem, który się narodzi jesteśmy my - Kościół, lud nowego przymierza głoszący Dobrą Nowinę o~zmartwychwstaniu kolejnym pokoleniom. Na początku psalmu mamy wspomnienie o~przodkach ufających Panu, czyli o~ludzie starego przymierza. Tym samym psalm ten łączy w~jedno całą historię zbawienia.
+Potomstwem i~ludem, który się narodzi, jesteśmy my - Kościół, lud nowego przymierza głoszący Dobrą Nowinę o~zmartwychwstaniu kolejnym pokoleniom. Na początku psalmu mamy wspomnienie o~przodkach ufających Panu, czyli o~ludzie starego przymierza. Tym samym psalm ten łączy w~jedno całą historię zbawienia.
 
 Trzy postawy
 ============
@@ -73,7 +73,7 @@ Trzy postawy
 - Jak zmienia się nastawienie psalmisty na przestrzeni całego psalmu?
 - Jakie części możemy w~tym psalmie wyodrębnić? Czy jest widoczna granica między nimi?
 
-Możemy zaobserwować w~tym psalmie 3 części, a~zarazem 3 rodzaje modlitw - lamentacja (wersety 1-19), błagalna (wersety 20-23) i~dziękczynna/uwielbienia (24-32).
+Możemy zaobserwować w~tym psalmie 3 części, a~zarazem 3 rodzaje modlitw - lamentacja (wersety 2-19), błagalna (wersety 20-22) i~dziękczynna/uwielbienia (23-32).
 
 - W~jakich proporcjach są one opisane? Jakie to może mieć znaczenie?
 - Co odróżnia poszczególne części od siebie? Co jest charakterystyczne dla każdej z~nich?
@@ -85,7 +85,7 @@ Moja postawa
 ============
 
 - Która z~tych trzech postaw/rodzajów modlitw jest mi najbliższa?
-- Jak wygląda moja modlitwa gdy cierpię, a~jak gdy doświadczam radości i~spełnienia?
+- Jak wygląda moja modlitwa, gdy cierpię, a~jak, gdy doświadczam radości i~spełnienia?
 - W~jakim stopniu moje samopoczucie i~nastrój determinują moją modlitwę? Jak sobie z~tym radzę?
 
 Na podstawie tych trzech części wyróżnionych w~psalmie, możemy się zastanowić nad tym, jaką postawę my przyjmujemy wtedy, kiedy odczuwamy pustkę, kiedy czujemy się opuszczeni czy cierpimy.

@@ -6,18 +6,18 @@ Spotkanie 4. - "Aby byli jedno"
 Wprowadzenie dla animatora
 ==========================
 
-Dzisiejsze spotkanie inspirowane jest przez Wspólnotę Odnowy w~Duchu Świętym. Odczytując ich intencje rozpoznaliśmy takie elementy: odwaga do zadawania prostych pytań, kreatywne podejście do czytania Pisma, mocna próba dotarcia do istoty pragnienia Jezusa. Próbowaliśmy ująć to w~tym konspekcie, ale ważnym elementem będzie Twoja rola jako animatora: odwaga do zostawienia dłuższej chwili po zadaniu pozornie prostego pytania i~pozwolenie grupie na zmierzenie się z~odpowiedzią.
+Dzisiejsze spotkanie inspirowane jest przez Wspólnotę Odnowy w~Duchu Świętym. Odczytując ich intencje, rozpoznaliśmy takie elementy: odwaga do zadawania prostych pytań, kreatywne podejście do czytania Pisma, mocna próba dotarcia do istoty pragnienia Jezusa. Próbowaliśmy ująć to w~tym konspekcie, ale ważnym elementem będzie Twoja rola jako animatora: odwaga do zostawienia dłuższej chwili po zadaniu pozornie prostego pytania i~pozwolenie grupie na zmierzenie się z~odpowiedzią.
 
-Najważniejszym momentem spotkania jest jego zastosowanie - próba realnego budowania jedności “tu i~teraz” pomiędzy członkami małej grupy. Jedności na taką skalę i~głębokość na jaką każdy z~uczestników jest teraz gotowy. Bezpośrednio przed tym musimy skonfrontować się z~pytaniem czym jest jedność dla mnie i~na ile oddziaływuje na mnie w~codziennym życiu chrześcijańskim.
+Najważniejszym momentem spotkania jest jego zastosowanie - próba realnego budowania jedności “tu i~teraz” pomiędzy członkami małej grupy. Jedności na taką skalę i~głębokość, na jaką każdy z~uczestników jest teraz gotowy. Bezpośrednio przed tym musimy skonfrontować się z~pytaniem, czym jest jedność dla mnie i~na ile oddziałuje na mnie w~codziennym życiu chrześcijańskim.
 
 Modlitwa
 ========
 
-Modlitwa przed spotkaniem co do treści - zostawiamy to rozeznaniu animatora grupy. Poprzednie spotkania rozpoczynaliśmy od zapalenia świecy. Na dzisiejszym spotkaniu nie wprowadzamy tego elementu. Świeca jest znakiem obecności Ducha Świętego pośród nas. Dzisiaj taką rolę będzie pełniło Pismo Święte.
+Modlitwa przed spotkaniem co do treści - zostawiamy to rozeznaniu animatora grupy. Zwykle spotkania rozpoczynamy od zapalenia świecy. Na dzisiejszym spotkaniu nie wprowadzamy tego elementu. Świeca jest znakiem obecności Ducha Świętego pośród nas. Dzisiaj taką rolę będzie pełniło Pismo Święte.
 
-Rozpoczynając modlitwę przeczytajmy fragment J 17,20-26, a~następnie połóżmy Pismo Święte na środku stołu (podobnie jak zrobilibyśmy ze świecą).
+Rozpoczynając modlitwę, przeczytajmy fragment J 17,20-26, a~następnie połóżmy Pismo Święte na środku stołu (podobnie jak zrobilibyśmy ze świecą).
 
-    Nie tylko za nimi proszę, ale i~za tymi, którzy dzięki ich słowu będą wierzyć we Mnie; aby wszyscy stanowili jedno, jak Ty, Ojcze, we Mnie, a~Ja w~Tobie, aby i~oni stanowili w~Nas jedno, aby świat uwierzył, żeś Ty Mnie posłał. I~także chwałę, którą Mi dałeś, przekazałem im, aby stanowili jedno, tak jak My jedno stanowimy. Ja w~nich, a~Ty we Mnie! Oby się tak zespolili w~jedno, aby świat poznał, żeś Ty Mnie posłał i~żeś Ty ich umiłował tak, jak Mnie umiłowałeś. Ojcze, chcę, aby także ci, których Mi dałeś, byli ze Mną tam, gdzie Ja jestem, aby widzieli chwałę moją, którą Mi dałeś, bo umiłowałeś Mnie przed założeniem świata. Ojcze sprawiedliwy! Świat Ciebie nie poznał, lecz Ja Ciebie poznałem i~oni poznali, żeś Ty Mnie posłał. Objawiłem im Twoje imię i~nadal będę objawiał, aby miłość, którą Ty Mnie umiłowałeś, w~nich była i~Ja w~nich».
+    Nie tylko za nimi proszę, ale i~za tymi, którzy dzięki ich słowu będą wierzyć we Mnie; aby wszyscy stanowili jedno, jak Ty, Ojcze, we Mnie, a~Ja w~Tobie, aby i~oni stanowili w~Nas jedno, aby świat uwierzył, żeś Ty Mnie posłał. I~także chwałę, którą Mi dałeś, przekazałem im, aby stanowili jedno, tak jak My jedno stanowimy. Ja w~nich, a~Ty we Mnie! Oby się tak zespolili w~jedno, aby świat poznał, żeś Ty Mnie posłał i~żeś Ty ich umiłował tak, jak Mnie umiłowałeś. Ojcze, chcę, aby także ci, których Mi dałeś, byli ze Mną tam, gdzie Ja jestem, aby widzieli chwałę moją, którą Mi dałeś, bo umiłowałeś Mnie przed założeniem świata. Ojcze sprawiedliwy! Świat Ciebie nie poznał, lecz Ja Ciebie poznałem i~oni poznali, żeś Ty Mnie posłał. Objawiłem im Twoje imię i~nadal będę objawiał, aby miłość, którą Ty Mnie umiłowałeś, w~nich była i~Ja w~nich.
 
     -- J 17,20-26
 
@@ -27,7 +27,7 @@ Rozpoczynając modlitwę przeczytajmy fragment J 17,20-26, a~następnie połóż
 Animator wyciąga arkusz z~tekstem Ewangelii i~kładzie przed Pismem Świętym na stole.
 Całe dzisiejsze spotkanie będzie opierało się na tekście z~J 17,20-26, którym przed chwilą rozpoczęliśmy nasze spotkanie. Niech ten tekst towarzyszy nam jako znak obecności Jezusa na spotkaniu.
 
-Chcemy dzisiaj, aby tekst ten był dla nas źródłem i~narzędziem jedności między nami. Wszystko, co robimy i~mówimy na spotkaniu, niech z~niego wypływa i~do niego nawiązuje. Każdy z~nas ma swój zakreślacz/mazak różnych kolorów. Po każdej wypowiedzi, dzieleniu na tym spotkaniu zastanówmy się do jakiego fragmentu Ewangelii nawiązaliśmy i~zakreślmy go naszym kolorem. Zaczynamy od teraz.
+Chcemy dzisiaj, aby tekst ten był dla nas źródłem i~narzędziem jedności między nami. Wszystko, co robimy i~mówimy na spotkaniu, niech z~niego wypływa i~do niego nawiązuje. Każdy z~nas ma swój zakreślacz/mazak różnych kolorów. Po każdej wypowiedzi, dzieleniu na tym spotkaniu zastanówmy się, do jakiego fragmentu Ewangelii nawiązaliśmy i~zakreślmy go naszym kolorem. Zaczynamy od teraz.
 
 .. note:: Tak, będzie wiele takich samych kolorów wokół tego samego słowa. Można też samemu wielokrotnie zaznaczać to samo - wszystko jest dobrze. O~to chodzi. Niech ta kartka stanie się swoistą mapą ciepła pokazująca które fragmenty najczęściej “eksploatujemy”. Ta metoda “czytania Pisma” jest zainspirowana nieszablonowym podejściem od Odnowy w~Duchu Świętym.
 
@@ -52,7 +52,7 @@ Wróćmy więc do tekstu naszego rozesłania!
     Zaprawdę jesteś Święty, Królu wieków i~źródło jedności, który różnorakie narody zjednoczyłeś w~wyznawaniu Twojego imienia; Święty jest jednorodzony Syn Twój, Pan nasz, Jezus Chrystus; Święty jest także Duch Twój, przez którego chciałeś powołać i~zgromadzić lud nowego przymierza w~jedności wiary, nadziei i~miłości. Prosimy Cię więc, Panie, miłośniku ludzi, wylej na tych katechumenów dzisiaj nową i~pełniejszą łaskę Twego Ducha, aby postępowali zgodnie z~powołaniem, do którego ich wezwałeś: znosząc się wzajemnie w~miłości z~cierpliwością, pokorą i~łagodnością oraz starając się zachować jedność Ducha dzięki więzi, jaką jest pokój. Oddal od nich wszelkie wpływy złego ducha i~przeciwnika jedności. Wysłuchaj przeto Panie i~okaż nad nimi obfitość Twego dawnego miłosierdzia, w~mocy przychodzącego Ducha Twego usuń podział Kościoła, odnów piękno Oblubienicy Chrystusa, udziel obficiej Twojego pokoju i~miłości, aby Kościół bardziej zajaśniał jako znak wyniesiony ponad narody, a~świat – oświecony Twym Duchem – zaczął wierzyć w~Chrystusa, którego zesłałeś nam wszystkim, by nas uczynić synami światła i~pokoju. Daj, abyśmy przewidując rzeczy przyszłe jednymi ustami i~jednym sercem mogli chwalić Twe niezbadane Imię: Ojca i~Syna, i~Ducha Świętego Teraz i~zawsze, i~na wieki wieków. Amen.
 
 
-- Gdzie w~tym rozesłaniu odnajduje siebie?
+- Gdzie w~tym rozesłaniu odnajduję siebie?
 
 - Co daje mi świadomość bycia posłanym do Jedności?
 
@@ -75,11 +75,11 @@ Kluczowe dla nas jest słowo “pragnienie”. Jezus tak po ludzku jest motywowa
 “Aby świat poznał, żeś Ty Mnie posłał!”
 =======================================
 
-Jezus modląc się mówi “Oby się tak zespolili w~jedno, aby świat poznał, żeś Ty Mnie posłał”. Chrystus zdaje się sugerować, że wiara w~autentyczność Jego misji jest zależna od naszego zjednoczenia. To poważna odpowiedzialność.
+Jezus, modląc się, mówi “Oby się tak zespolili w~jedno, aby świat poznał, żeś Ty Mnie posłał”. Chrystus zdaje się sugerować, że wiara w~autentyczność Jego misji jest zależna od naszego zjednoczenia. To poważna odpowiedzialność.
 
 - Co możemy zrobić, aby jedność była dla nas ważniejsza?
 
-Jedność chce być sprawcza. Ostatecznym owocem jedności ma być rozpoznanie Jezusa przez ludzkość. Potrzebna jest nam weryfikacja na ile pragnienie/marzenie o~jedności “zmienia rzeczy”. Jedność “nie zrobi się sama”. Troska o~nią wymaga weryfikowania, pewnego oglądu świata, refleksji nad nim, czułości, świadomości i~wrażliwości. Z~jedną osobą będę budował jedność siadając w~zasłuchaniu jej opowieści, z~inną zacznę od przeprosin za wyrządzone zło, jeszcze z~inną się pomodlę. Jedność nie jest rzemiosłem i~nigdy nie będzie. Nie ma “przepisu na jedność”. Jest nieustannym poszukiwaniem, stanem ducha, motywacją.
+Jedność chce być sprawcza. Ostatecznym owocem jedności ma być rozpoznanie Jezusa przez ludzkość. Potrzebna jest nam weryfikacja, na ile pragnienie/marzenie o~jedności “zmienia rzeczy”. Jedność “nie zrobi się sama”. Troska o~nią wymaga weryfikowania, pewnego oglądu świata, refleksji nad nim, czułości, świadomości i~wrażliwości. Z~jedną osobą będę budował jedność, siadając w~zasłuchaniu jej opowieści, z~inną zacznę od przeprosin za wyrządzone zło, jeszcze z~inną się pomodlę. Jedność nie jest rzemiosłem i~nigdy nie będzie. Nie ma “przepisu na jedność”. Jest nieustannym poszukiwaniem, stanem ducha, motywacją.
 
 - Co doświadczenie jedności zmieniło we mnie?
 

@@ -48,7 +48,7 @@ Czas na konkrety i~wejście we właściwą część spotkania. Stwórzmy atmosfe
 
 * Czy potrafisz wskazać sytuację w~twoim życiu, kiedy miałeś potrzebę zmiany perspektywy? Po co? Czy przyniosło to efekt, czy raczej nic się nie zmieniło?
 
-* Czy zgadzasz się ze zdaniem: "Zmiana perspektywy przynosi nowe spojrzenie, a~więc i~nowe rozwiązania?" Jak je rozumiesz?
+* Czy zgadzasz się ze zdaniem: "Zmiana perspektywy przynosi nowe spojrzenie, a~więc i~nowe rozwiązania"? Jak je rozumiesz?
 
 Praktyczne ćwiczenia na zmianę perspektywy
 ==========================================
@@ -57,7 +57,7 @@ Proponujemy przeprowadzenie kilku ćwiczeń, w~celu pokazania naszych teorii w~p
 
 **Spojrzenie na różne wydarzenia z~perspektywy różnego położenia w~czasie (czyli na przykład będąc dorosłym, dzieckiem itd.).**
 
-Całe ćwiczenie polega na tym, żebyśmy potrafili spojrzeć na określoną sytuację stawiając się w~innej roli. Dobrze jest to sobie zwizualizować, więc można stworzyć na podłodze oś czasu. Określamy początek i~koniec oraz wiek, np. gdzie na osi znajduje się 18. rok życia. Następnie prosimy chętnego uczestnika, by przemieszczał się po osi, wcielając się w~różne role (10-latka, 50-latka lub 75-latka) i~opisywał, jak widzi tę sytuację w~danym momencie. Dwa pierwsze przykłady będą lepsze dla młodszych grup, a~dwa kolejne dla starszych.
+Całe ćwiczenie polega na tym, żebyśmy potrafili spojrzeć na określoną sytuację, stawiając się w~innej roli. Dobrze jest to sobie zwizualizować, więc można stworzyć na podłodze oś czasu. Określamy początek i~koniec oraz wiek, np. gdzie na osi znajduje się 18. rok życia. Następnie prosimy chętnego uczestnika, by przemieszczał się po osi, wcielając się w~różne role (10-latka, 50-latka lub 75-latka) i~opisywał, jak widzi tę sytuację w~danym momencie. Dwa pierwsze przykłady będą lepsze dla młodszych grup, a~dwa kolejne dla starszych.
 
 * Sytuacja 1.
     16-letnia Marta chce iść na imprezę w~towarzystwie swojej koleżanki. Na miejsce muszą dojechać autobusem i~tak samo wrócić nad ranem. Przykładowe role: 16~lat -- sama Marta lub jej koleżanka, 40~lat -- na przykład ich rodzice, 65~lat -- dziadek, 7~lat -- młodszy brat.
@@ -92,7 +92,7 @@ Przeczytajmy uczestnikom takie dwa zdania:
 
 .. note:: raczej dla młodszych
 
-Celem ćwiczenia jest pokazanie, że od tego jak podejdziemy do sytuacji, zależy jakie mamy potem do niej podejście. Chodzi tu o~przypadki, gdy ktoś prosi nas o~pomoc w~konflikcie, a~my, nie zastanawiając się nad stanowiskiem drugiego zainteresowanego, kierowani dobrymi chęciami od razu stajemy po jego stronie. Warto jednak poznać inne okoliczności sprawy, żeby podejść do niej najbardziej obiektywnie jak to możliwe.
+Celem ćwiczenia jest pokazanie, że od tego, jak podejdziemy do sytuacji, zależy, jakie mamy potem do niej podejście. Chodzi tu o~przypadki, gdy ktoś prosi nas o~pomoc w~konflikcie, a~my, nie zastanawiając się nad stanowiskiem drugiego zainteresowanego, kierowani dobrymi chęciami, od razu stajemy po jego stronie. Warto jednak poznać inne okoliczności sprawy, żeby podejść do niej najbardziej obiektywnie, jak to możliwe.
 
 Do wykonania ćwiczenia potrzebne są cztery osoby. Dwie będą w~jakimś konflikcie, a~dwie pomocnikami (po jednym na stronę konfliktu). Zadanie polega na odegraniu sceny kłótni, a~następnie poproszeniu o~pomoc.
 
@@ -102,7 +102,7 @@ Do wykonania ćwiczenia potrzebne są cztery osoby. Dwie będą w~jakimś konfli
     #. wychodzi jedna z~osób skonfliktowanych, wchodzi jeden pomocnik;
     #. druga strona konfliktu przekazuje pomocnikowi całą sytuację i~prosi go o~przekonanie oponenta do swojej racji;
     #. następuje zamiana: te osoby wychodzą, wchodzą kolejne dwie -- powtarza się sytuacja z~prośbą o~pomoc;
-    #. na koniec wszyscy wchodzą i~pomocnicy relacjonują jak widzą sytuację, która się wydarzyła.
+    #. na koniec wszyscy wchodzą i~pomocnicy relacjonują, jak widzą sytuację, która się wydarzyła.
 
 * Temat scenki:
     Podczas spaceru Michała i~Natalii wyniknął spór. Okazało się, że Natalia chciałaby iść z~Michałem w~sobotni wieczór na urodziny znajomego, a~Michał w~tym czasie chce iść z~nią do teatru na spektakl, który jest odgrywany tylko tego dnia. W~trakcie kłótni używają odpowiedniej argumentacji, ale wywlekają też wiele brudów z~przeszłości.
@@ -122,13 +122,13 @@ Podsumowanie i~zastosowanie
 
 Celem tego punktu jest krótkie podsumowanie oraz przedstawienie, dlaczego tak krótkie spotkanie warsztatowe jest ważne dla całości rekolekcji.
 
-**Dyskusja Końcowa**
+**Dyskusja końcowa**
 
 * Jaki element dzisiejszego spotkania był dla Was najbardziej wartościowy?
 
 * Jesteśmy na początku rekolekcji. Jak podchodzicie do tego, żeby odkryć coś nowego, żeby wynieść z~tego czasu jak najwięcej?
 
-* Czy jesteście gotowi na to, żeby już dziś na modlitwie wieczornej spojrzeć na swoje życie z~troszkę innej perspektywy? (Jeżeli jest czas, animator może zachęcić do jak najpełniejszego włączenia się w~modlitwę wieczorną. To od nas animatorów zależy to, jak uczestnicy wejdą w~rekolekcje).
+* Czy jesteście gotowi na to, żeby już dziś na modlitwie wieczornej spojrzeć na swoje życie z~troszkę innej perspektywy? (Jeżeli jest czas, animator może zachęcić do jak najpełniejszego włączenia się w~modlitwę wieczorną. To od nas, animatorów, zależy to, jak uczestnicy wejdą w~rekolekcje).
 
 * Wena animatorska :)
 

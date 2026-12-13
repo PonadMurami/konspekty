@@ -21,13 +21,13 @@ W piątek szukaliśmy niezwykłych rzeczy, miejsc w~naszym życiu, tego, co kszt
 Akceptacja codzienności, uświęcenie przez codzienność
 =====================================================
 
-Oddaliśmy Bogu to, co niezwykłe i~to co codzienne. Dla Niego nie trzeba oddzielać jakichś lepszych, szlachetniejszych sfer życia, ale oddać Mu wszystko, bo On chce być obecny w~naszej codzienności. On jest w~niej obecny od samego początku.
+Oddaliśmy Bogu to, co niezwykłe, i~to, co codzienne. Dla Niego nie trzeba oddzielać jakichś lepszych, szlachetniejszych sfer życia, ale oddać Mu wszystko, bo On chce być obecny w~naszej codzienności. On jest w~niej obecny od samego początku.
 
 Przeczytajmy:
 
    | Panie, przenikasz i~znasz mnie,
    | Ty wiesz, kiedy siadam i~wstaję.
-   | daleka przenikasz moje zamysły,
+   | Z~daleka przenikasz moje zamysły,
    | widzisz moje działanie i~mój spoczynek
    | i~wszystkie moje drogi są Ci znane.
    | Choć jeszcze nie ma słowa na języku:
@@ -37,31 +37,31 @@ Przeczytajmy:
    | Zbyt dziwna jest dla mnie Twa wiedza,
    | zbyt wzniosła: nie mogę jej pojąć.
 
-   --  Ps 139,1-6
+   -- Ps 139,1-6
 
 Bóg wie, kiedy siadam i~wstaję, widzi moje działanie i~spoczynek; w~określeniu tym widać semicki sposób (zwany "polaryzmem") ogarnięcia całej rzeczywistości i~życia zawierającego się między dwoma skrajnymi biegunami.
 
-* Czy Bóg wybiera sobie jakąś część mojego życia i~w niej działa a~w~innych nie?
+* Czy Bóg wybiera sobie jakąś część mojego życia i~w niej działa, a~w~innych nie?
 
 * Co to znaczy, że Bóg kładzie na mnie rękę?
 
-* Jak Bóg nam daje łaski na co dzień to one są mimo tej codzienności czy może są w~niej?
+* Jak Bóg nam daje łaski na co dzień, to one są mimo tej codzienności czy może są w~niej?
 
 Taka łaska, Boży dar, jest zawarta w~najzwyklejszych wydarzeniach szarego życia, która trwa dopóty, dopóki trwa ich zwyczajność i~szarość.
 
-* Jak Bóg może działać przez codzienność? Czy On wkłada w~tę codzienność jakieś rzeczy, które są niecodzienne, takie cudowne i~dlatego nas poruszą czy właśnie działa posługując się tą codziennością?
+* Jak Bóg może działać przez codzienność? Czy On wkłada w~tę codzienność jakieś rzeczy, które są niecodzienne, takie cudowne i~dlatego nas poruszą, czy właśnie działa, posługując się tą codziennością?
 
    Bóg kieruje nami za pomocą powszedniego dnia z~niezwykłą celnością
 
    -- Karl Rahner
 
-* Czy kiedykolwiek myliście naczynia, obieraliście ziemniaki itp? Myślę, że tak...
+* Czy kiedykolwiek myliście naczynia, obieraliście ziemniaki itp.? Myślę, że tak...
 
 * To jak wam się wydaje, ta czynność należy do sfery sacrum czy do profanum?
 
 * Czy nie jest tak, że każda czynność ma nas zbliżać do Boga?
 
-* Czy codzienność może być środkiem do uświęcenia? Ale w~takim sensie, że podczas wykonywania jakiejś czynności się modlimy lub ofiarowujemy za kogoś czy już sama ta czynność może uświęcić?
+* Czy codzienność może być środkiem do uświęcenia? Ale w~takim sensie, że podczas wykonywania jakiejś czynności się modlimy lub ofiarowujemy za kogoś, czy już sama ta czynność może uświęcić?
 
 Dla chrześcijanina żyjącego w~stanie łaski wszystko może stać się wydarzeniem tej łaski.
 
@@ -73,7 +73,7 @@ Jak robię coś z~miłością, to nawet najdrobniejsza rzecz mnie uświęca.
 
 * Czy takie rzeczy mogą rozwijać mnie jako osobę?
 
-* Czy jak uciekam od tej codzienności to tylko nie wypełniam woli Bożej?
+* Czy jak uciekam od tej codzienności, to tylko nie wypełniam woli Bożej?
 
 Uciekanie od codzienności jest uciekaniem od samego siebie, od własnego człowieczeństwa, które nieodłącznie wypełnione jest również elementami powszedniej rutyny, nudy, powtarzalności.
 
@@ -84,9 +84,9 @@ Uciekanie od codzienności jest uciekaniem od samego siebie, od własnego człow
 Gdzie jest miejsce na zachwyt?
 ==============================
 
-Jak codzienność jest taka super to po co właściwie ten zachwyt? Gdzie jest na niego miejsce?
+Jak codzienność jest taka super, to po co właściwie ten zachwyt? Gdzie jest na niego miejsce?
 
-  Zachwyt jest początkiem w~pełni chrześcijańskiego przeżywania codzienności
+   Zachwyt jest początkiem w~pełni chrześcijańskiego przeżywania codzienności
 
    -- Zbigniew Nosowski
 
@@ -101,7 +101,7 @@ Jezus mówi, że mamy stać się jak dzieci.
 
    Życie można przeżyć tylko na dwa sposoby: albo tak, jakby nic nie było cudem, albo tak, jakby cudem było wszystko.
 
-   -- Albert Einstein
+   -- (przypisywane A. Einsteinowi)
 
    Widzieć góry jako góry i~wodę jako wodę. Nie ma w~tym nic nadzwyczajnego i~dlatego jest to takie nadzwyczajne. Powiedzieć, że coś jest zwyczajne, to bluźnierstwo wobec Absolutu
 
@@ -127,9 +127,9 @@ Chyba nie można nazwać zwykłą rzeczą tego, że Bóg zstępuje na ziemię i~
 W chwilach najdrobniejszych ukryty jest smak życia
 ==================================================
 
-* Jak myślicie, czy takie rzeczy nadzwyczajne - jaką jest każda Eucharystia - i~zwyczajnej - jak fakt, że jest ona codziennie - można połączyć?
+* Jak myślicie, czy takie rzeczy nadzwyczajne - jaką jest każda Eucharystia - i~zwyczajne - jak fakt, że jest ona codziennie - można połączyć?
 
-* Czy łatwo jest żyć tak, żeby były połączone inne skrajne rzeczywistości, np nasza pasja i~rutynowy plan dnia?
+* Czy łatwo jest żyć tak, żeby były połączone inne skrajne rzeczywistości, np. nasza pasja i~rutynowy plan dnia?
 
 .. centered:: "Pasja wymaga poświęceń"
 
@@ -137,7 +137,7 @@ Musimy się zdobyć na wysiłek zadawania pytań, poszukiwania. Nasze pasje same
 
 * Czy ja walczę o~to, aby nadać smak mojemu życiu?
 
-* Jakich wyborów dokonuję tak na co dzień (bo te wybory też mają wpływ na kształt mojego życia)? Wybieram rzeczy na poziomie, które mnie rozwiną czy takie "kultury niższej"? (Wartościowy film czy jakiś głupi czy może teatr albo filharmonia?)
+* Jakich wyborów dokonuję tak na co dzień (bo te wybory też mają wpływ na kształt mojego życia)? Wybieram rzeczy na poziomie, które mnie rozwiną, czy takie "kultury niższej"? (Wartościowy film czy jakiś głupi czy może teatr albo filharmonia?)
 
 .. note:: Nie chodzi tu o~to, żeby wciskać, że teatr jest lepszy od kina, jak ktoś się fascynuje kinem, to ono będzie dla niego lepsze. Pójście na głupi film też nie jest niczym złym
 
@@ -153,7 +153,7 @@ Podsumowanie
 Zastosowanie
 ============
 
-Zastosowaniem tego spotkania niech będzie modlitwa za siebie nawzajem. Jest tak, że nie mamy pogodzonej do końca tej codzienności z~niezwykłością. Niech każdy zastanowi się na jakiej konkretnie rzeczy, sferze najbardziej w~tej chwili mu zależy, żeby to pogodzić i~w tej intencji będziemy się za niego modlić przez najbliższy tydzień.
-(animator musi rozeznać czy grupa jest na tyle otwarta, żeby mówić to na forum, czy każdy mówi jednej osobie tylko)
+Zastosowaniem tego spotkania niech będzie modlitwa za siebie nawzajem. Jest tak, że nie mamy pogodzonej do końca tej codzienności z~niezwykłością. Niech każdy zastanowi się, na jakiej konkretnie rzeczy, sferze najbardziej w~tej chwili mu zależy, żeby to pogodzić, i~w tej intencji będziemy się za niego modlić przez najbliższy tydzień.
+(animator musi rozeznać, czy grupa jest na tyle otwarta, żeby mówić to na forum, czy każdy mówi jednej osobie tylko)
 
 W modlitwie: podziękowanie Bogu za to, że dał nam umiejętność zachwycania się, że w~codzienności możemy realizować to, co nas zachwyca, prośba o~siły, żebyśmy umieli zdobyć się na wysiłek i~podejmowali dobre wybory.

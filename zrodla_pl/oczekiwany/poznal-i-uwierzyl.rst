@@ -6,11 +6,11 @@ Spotkanie 2. - Poznał i~uwierzył
 Cele spotkania + wprowadzenie dla animatora
 ===========================================
 
-Część treści tego spotkania prawdopodobnie pokrywać się będzie z~Homilią, którą wygłosi Biskup. Jest to zamierzone. Wsłuchajmy się w~Homilię i~nawiążmy do niej w~trakcie tego spotkania wzmacniając w~ten sposób przyswojenie treści. Nawet jeżeli część pytań wprost zostanie poruszona przez Biskupa, to nie bójmy się na spotkaniu ich ponownie poruszyć, tworząc przestrzeń do twórczego podzielenia się osobistym spojrzeniem.
+Część treści tego spotkania prawdopodobnie pokrywać się będzie z~Homilią, którą wygłosi Biskup. Jest to zamierzone. Wsłuchajmy się w~Homilię i~nawiążmy do niej w~trakcie tego spotkania, wzmacniając w~ten sposób przyswojenie treści. Nawet jeżeli część pytań wprost zostanie poruszona przez Biskupa, to nie bójmy się na spotkaniu ich ponownie poruszyć, tworząc przestrzeń do twórczego podzielenia się osobistym spojrzeniem.
 
 Cele spotkania:
-    - Pokazanie dojrzewania w~wierze jako nie tyle poszukiwania nowych treści co nasłuchiwania swoim życiem prawd już znanych.
-    - Próba stworzenia nawyku, by w~życiu religijnym znajdować krótkie chwile na przypominanie sobie po co coś robimy.
+    - Pokazanie dojrzewania w~wierze jako nie tyle poszukiwania nowych treści, co nasłuchiwania swoim życiem prawd już znanych.
+    - Próba stworzenia nawyku, by w~życiu religijnym znajdować krótkie chwile na przypominanie sobie, po co coś robimy.
 
 Bóg jest pośród ludzi...
 ========================
@@ -25,19 +25,19 @@ Przeczytajmy:
 
     -- Wj 3,13-14
 
-* Jaka jest pierwsza rzecz, którą wierzący Izraelici dowiedzieli się o~Bogu? Dlaczego tak niewiele?
+* Jaka jest pierwsza rzecz, której wierzący Izraelici dowiedzieli się o~Bogu? Dlaczego tak niewiele?
 
-* Jak Ty byś przedstawił się Bogu, gdyby Cię zapytał kim jesteś?
+* Jak Ty byś przedstawił się Bogu, gdyby Cię zapytał, kim jesteś?
 
-W człowieku ta myśl jest niejako wpisana w~serce - intuicja, że istnieje Bóg, który nie jest oderwany i~daleki, ale jest kimś kto czuwa i~się troszczy. Ktoś kto jest.
+W człowieku ta myśl jest niejako wpisana w~serce - intuicja, że istnieje Bóg, który nie jest oderwany i~daleki, ale jest kimś, kto czuwa i~się troszczy. Ktoś, kto jest.
 
-Przeczytajmy
+Przeczytajmy:
 
-     Zabrali go i~zaprowadzili na Areopag*, i~zapytali: «Czy moglibyśmy się dowiedzieć, jaką to nową naukę głosisz? Bo jakieś nowe rzeczy wkładasz nam do głowy*. Chcielibyśmy więc dowiedzieć się, o~co właściwie chodzi». A~wszyscy Ateńczycy i~mieszkający tam przybysze poświęcają czas jedynie albo mówieniu o~czymś, albo wysłuchiwaniu czegoś nowego*. «Mężowie ateńscy - przemówił Paweł stanąwszy w~środku Areopagu widzę, że jesteście pod każdym względem bardzo religijni*. Przechodząc bowiem i~oglądając wasze świętości jedną po drugiej, znalazłem też ołtarz z~napisem: **"Nieznanemu Bogu"*. Ja wam głoszę to, co czcicie, nie znając**.
+     Zabrali go i~zaprowadzili na Areopag, i~zapytali: «Czy moglibyśmy się dowiedzieć, jaką to nową naukę głosisz? Bo jakieś nowe rzeczy wkładasz nam do głowy. Chcielibyśmy więc dowiedzieć się, o~co właściwie chodzi». A~wszyscy Ateńczycy i~mieszkający tam przybysze poświęcają czas jedynie albo mówieniu o~czymś, albo wysłuchiwaniu czegoś nowego. «Mężowie ateńscy - przemówił Paweł, stanąwszy w~środku Areopagu - widzę, że jesteście pod każdym względem bardzo religijni. Przechodząc bowiem i~oglądając wasze świętości jedną po drugiej, znalazłem też ołtarz z~napisem: **"Nieznanemu Bogu". Ja wam głoszę to, co czcicie, nie znając**.»
 
     -- Dz 17,19-23
 
-* W~czym ateńczycy są podobni do izraelitów?
+* W~czym Ateńczycy są podobni do Izraelitów?
 
 * Co w~moim życiu sprawiło, że uznałem, że jest Bóg?
 
@@ -50,7 +50,7 @@ W każdym wieku, miejscu i~czasie Bóg poszukuje człowieka i~drogi do jego serc
 
 Przeczytajmy:
 
-    Zapytali go: «Cóż zatem? Czy jesteś Eliaszem?»* Odrzekł: «Nie jestem». «Czy ty jesteś prorokiem?» Odparł: «Nie!» Powiedzieli mu więc: «Kim jesteś, abyśmy mogli dać odpowiedź tym, którzy nas wysłali? Co mówisz sam o~sobie?» Odpowiedział: «Jam głos wołającego na pustyni: Prostujcie drogę Pańską*, jak powiedział prorok Izajasz». **A wysłannicy byli spośród faryzeuszów**. I~zadawali mu pytania, mówiąc do niego: «Czemu zatem chrzcisz, skoro nie jesteś ani Mesjaszem, ani Eliaszem, ani prorokiem?» Jan im tak odpowiedział: «Ja chrzczę wodą. **Pośród was stoi Ten, którego wy nie znacie, który po mnie idzie**, a~któremu ja nie jestem godzien odwiązać rzemyka u~Jego sandała».
+    Zapytali go: «Cóż zatem? Czy jesteś Eliaszem?» Odrzekł: «Nie jestem». «Czy ty jesteś prorokiem?» Odparł: «Nie!» Powiedzieli mu więc: «Kim jesteś, abyśmy mogli dać odpowiedź tym, którzy nas wysłali? Co mówisz sam o~sobie?» Odpowiedział: «Jam głos wołającego na pustyni: Prostujcie drogę Pańską, jak powiedział prorok Izajasz». **A wysłannicy byli spośród faryzeuszów**. I~zadawali mu pytania, mówiąc do niego: «Czemu zatem chrzcisz, skoro nie jesteś ani Mesjaszem, ani Eliaszem, ani prorokiem?» Jan im tak odpowiedział: «Ja chrzczę wodą. **Pośród was stoi Ten, którego wy nie znacie, który po mnie idzie**, a~któremu ja nie jestem godzien odwiązać rzemyka u~Jego sandała».
 
     -- J 1,21-27
 
@@ -60,32 +60,32 @@ Przeczytajmy:
 
 * Kim byli wysłannicy?
 
-Obecnie Faryzeusze kojarzą nam się głównie z~czymś negatywnym. Jak w~każdej społeczności i~pośród Faryzeuszy nie brakowało osób obłudnych, nieprawdziwych. Warto jednak, abyśmy przez chwilę zastanowili się kim byli Faryzeusze.
+Obecnie faryzeusze kojarzą nam się głównie z~czymś negatywnym. Jak w~każdej społeczności i~pośród faryzeuszy nie brakowało osób obłudnych, nieprawdziwych. Warto jednak, abyśmy przez chwilę zastanowili się, kim byli faryzeusze.
 
-.. note:: To taki moment spotkania, który może “uderzać” w~mocno utrwalone sposoby myślenia. Polecam, abyśmy jako animatorzy sami się z~tym zmierzyli i~poczytali zanim podejdziemy do spotkania.
+.. note:: To taki moment spotkania, który może “uderzać” w~mocno utrwalone sposoby myślenia. Polecam, abyśmy jako animatorzy sami się z~tym zmierzyli i~poczytali, zanim podejdziemy do spotkania.
 
 Przeczytajmy:
 
-    Faryzeusze byli **ekspertami od rozumienia i~interpretacji Pisma Świętego**. Byli w~zasadzie stronnictwem ludzi świeckich, w~odróżnieniu od kapłańskiej arystokracji saduceuszów, starali się jednak w~swoim postępowaniu przestrzegać świątynnych reguł czystości. Faryzeusze wywodzili się z~biedniejszych warstw społeczeństwa żydowskiego i~reprezentowali żydowską religijność ludową. **Ustanawiali wszędzie szkoły i~synagogi**. Pouczali też ojców rodzin, aby dokładali starań, by ich **synowie otrzymali wykształcenie w~Prawie**. Również codzienne odmawianie “Słuchaj, Izraelu” oraz inne części synagogalnej służby Bożej są zasługą faryzeuszy. Wierzyli w~nadejście Mesjasza. **Nadzieje mesjańskie – w~odróżnieniu od poglądów saduceuszy, którym były one obce – były najważniejszą częścią ich nauczania**, widoczną we wszystkich częściach liturgii synagogalnej. Oznaczało to oczekiwanie królestwa Bożego. Ruch faryzejski rozwijał się od końca III w. p.n.e.
+    Faryzeusze byli **ekspertami od rozumienia i~interpretacji Pisma Świętego**. Byli w~zasadzie stronnictwem ludzi świeckich, w~odróżnieniu od kapłańskiej arystokracji saduceuszów, starali się jednak w~swoim postępowaniu przestrzegać świątynnych reguł czystości. Faryzeusze wywodzili się z~biedniejszych warstw społeczeństwa żydowskiego i~reprezentowali żydowską religijność ludową. **Ustanawiali wszędzie szkoły i~synagogi**. Pouczali też ojców rodzin, aby dokładali starań, by ich **synowie otrzymali wykształcenie w~Prawie**. Również codzienne odmawianie “Słuchaj, Izraelu” oraz inne części synagogalnej służby Bożej są zasługą faryzeuszy. Wierzyli w~nadejście Mesjasza. **Nadzieje mesjańskie – w~odróżnieniu od poglądów saduceuszy, którym były one obce – były najważniejszą częścią ich nauczania**, widoczną we wszystkich częściach liturgii synagogalnej. Oznaczało to oczekiwanie królestwa Bożego. Ruch faryzejski rozwijał się od II w. p.n.e.
 
-    (na podstawie “Józef Flawiusz: Dawne dzieje Izraela”. Zygmunt Kubiak, Jan Radożycki)
+    (opracowanie własne, częściowo na podstawie: “Józef Flawiusz: Dawne dzieje Izraela”, tłum. Zygmunt Kubiak, Jan Radożycki)
 
-Kto był zatem lepiej na ziemi przygotowany intelektualnie i~duchowo do rozpoznania Mesjasza jak nie Faryzeusze? Od ponad 200 lat kilka pokoleń czytało Pismo, aby przygotować się na Jego nadejście. Robili to gorliwie - szerząc nauczanie wśród zwykłych ludzi z~przekonaniem i~oddaniem. Byli ekspertami.
+Kto był zatem lepiej na ziemi przygotowany intelektualnie i~duchowo do rozpoznania Mesjasza jak nie faryzeusze? Od ok. 150 lat kilka pokoleń czytało Pismo, aby przygotować się na Jego nadejście. Robili to gorliwie - szerząc nauczanie wśród zwykłych ludzi z~przekonaniem i~oddaniem. Byli ekspertami.
 
-* Jak mogli czuć się Faryzeusze słysząc od św. Jana zapowiedź, że nie poznali Mesjasza, który nie tyle nadchodzi co już jest pośród nich?
+* Jak mogli czuć się faryzeusze, słysząc od św. Jana zapowiedź, że nie poznali Mesjasza, który nie tyle nadchodzi, co już jest pośród nich?
 
 * Dlaczego Jezus nie jest rozpoznawany przez współczesnych nam ludzi?
 
 * Co dla nas współcześnie oznacza przykład opisany w~Ewangelii?
 
-Można założyć Ruch, który przetrwa 200 lat i~zbudować setki szkół. Można codziennie w~modlitwach wyrażać nadzieję na przyjście Mesjasza. Można przestrzegać wielu reguł. Można robić to wszystko i~przeoczyć Jezusa...
+Można założyć Ruch, który przetrwa 150 lat i~zbudować setki szkół. Można codziennie w~modlitwach wyrażać nadzieję na przyjście Mesjasza. Można przestrzegać wielu reguł. Można robić to wszystko i~przeoczyć Jezusa...
 
 Dostrajanie duchowe
 ===================
 
 Niektórzy jednak Jezusa rozpoznali.
 
-* Jak myślisz dlaczego św. Jan rozpoznał Jezusa? Co takiego miał w~sobie?
+* Jak myślisz, dlaczego św. Jan rozpoznał Jezusa? Co takiego miał w~sobie?
 
 * Na jakie rzeczy duchowe jesteś wrażliwy?
 
@@ -119,30 +119,30 @@ Między innymi takie:
 
     -- Ml 3,1
 
-* Jakiego Mesjasza mogli spodziewać się izraelici na podstawie tych fragmentów? Kim on jest?
+* Jakiego Mesjasza mogli spodziewać się Izraelici na podstawie tych fragmentów? Kim on jest?
 
-* Która z~tych zapowiedzi okazałą się nieprawdziwa?
+* Która z~tych zapowiedzi okazała się nieprawdziwa?
 
-Wszystkie są prawdziwe! Ale jak bardzo Jezus wszystkich zaskoczył. On przyszedł jak Król i~prawdziwie królował - z~Krzyża oraz obmywając apostołom nogi. Pierwsi chrześcijanie mieli w~sobie gotowość do zmiany swojego sposobu myślenia - do **dostrojenia się** do tego o~czym Mesjasz mówił. Słuchając nauk Jezusa próbowali je zrozumieć ze świeżym spojrzeniem. Byli gotowi na zmianę rozumienia co to znaczy być królem.
+Wszystkie są prawdziwe! Ale jak bardzo Jezus wszystkich zaskoczył. On przyszedł jak Król i~prawdziwie królował - z~Krzyża oraz obmywając apostołom nogi. Pierwsi chrześcijanie mieli w~sobie gotowość do zmiany swojego sposobu myślenia - do **dostrojenia się** do tego, o~czym Mesjasz mówił. Słuchając nauk Jezusa, próbowali je zrozumieć ze świeżym spojrzeniem. Byli gotowi na zmianę rozumienia, co to znaczy być królem.
 
 * Na jakiego Mesjasza czekasz? Z~jakim chcesz się spotkać dzisiaj na modlitwie wieczornej?
 
 Uważność
 ========
 
-Na naszych rekolekcjach chcemy razem spróbować wejść w~taką gotowość i~otwartość na Boga. Chcemy **oczekiwać** na Jezusa takiego, jaki chce do nas przyjść. Widzimy na przykładzie faryzeuszów jak kluczowa to sprawa. Żeby to się udało, musimy nie utracić tej świadomości. Musimy być **uważni**.
+Na naszych rekolekcjach chcemy razem spróbować wejść w~taką gotowość i~otwartość na Boga. Chcemy **oczekiwać** na Jezusa takiego, jaki chce do nas przyjść. Widzimy na przykładzie faryzeuszów, jak kluczowa to sprawa. Żeby to się udało, musimy nie utracić tej świadomości. Musimy być **uważni**.
 
 * Czym dla Ciebie jest uważność? Kiedy Ci łatwo być uważnym/uważną?
 
-* Jaka wizja jest Ci bliższa: rozwoju duchowego jako systematycznego przechodzenia z~pokoju do pokoju czy do rozglądania się po wielkiej katedrze stojąc w~jej środku?
+* Jaka wizja jest Ci bliższa: rozwoju duchowego jako systematycznego przechodzenia z~pokoju do pokoju czy do rozglądania się po wielkiej katedrze, stojąc w~jej środku?
 
 .. note:: Obie odpowiedzi są dobre!
 
-Wchodzimy w~trudną przestrzeń wiary gdzie nazywanie rzeczy jest mocno zależne od naszej wrażliwości i~wcześniejszych doświadczeń. Rozwój duchowy opisują w~zależności od perspektywy oba te obrazy.
+Wchodzimy w~trudną przestrzeń wiary, gdzie nazywanie rzeczy jest mocno zależne od naszej wrażliwości i~wcześniejszych doświadczeń. Rozwój duchowy opisują w~zależności od perspektywy oba te obrazy.
 
-Z perspektywy osoby, w~procesie rozwoju często czujemy się jakbyśmy przechodzili z~pokoju do pokoju odkrywając nowe Tajemnice, aspekty, powiązania. Czytamy księgi Starego Testamentu i~nagle odsłania się przed nami typiczność Mojżesza względem Jezusa, Ewy względem Maryi. To jak schodzenie na kolejne kręgi wtajemniczenia, a~każde przejście rozszerza nasze serce i~powoduje większą wdzięczność wobec Planu Zbawienia , przez który Dobry Bóg nas prowadzi.
+Z perspektywy osoby, w~procesie rozwoju często czujemy się, jakbyśmy przechodzili z~pokoju do pokoju, odkrywając nowe Tajemnice, aspekty, powiązania. Czytamy księgi Starego Testamentu i~nagle odsłania się przed nami typiczność Mojżesza względem Jezusa, Ewy względem Maryi. To jak schodzenie na kolejne kręgi wtajemniczenia, a~każde przejście rozszerza nasze serce i~powoduje większą wdzięczność wobec Planu Zbawienia, przez który Dobry Bóg nas prowadzi.
 
-Z drugiej strony to wszystko odbywa się z~naszym pełnym dostępem do Tajemnicy. Stoimy od razu w~środku katedry i~możemy widzieć i~poznawać wszystko. Nie, nie formujemy chrześcijan tak, że zanim przyjdą na Mszę Świętą, wymagamy od nich przejścia przez 50 pokoi i~zrozumienia w~pełni co w~nich się dzieje. Mamy dostęp “od razu” do “Szczytu i~źródła”. Nie ma “Adwentu dla początkujących” i~“Adwentu dla mistyków” - jest Adwent.
+Z drugiej strony to wszystko odbywa się z~naszym pełnym dostępem do Tajemnicy. Stoimy od razu w~środku katedry i~możemy widzieć i~poznawać wszystko. Nie, nie formujemy chrześcijan tak, że zanim przyjdą na Mszę Świętą, wymagamy od nich przejścia przez 50 pokoi i~zrozumienia w~pełni, co w~nich się dzieje. Mamy dostęp “od razu” do “Szczytu i~źródła”. Nie ma “Adwentu dla początkujących” i~“Adwentu dla mistyków” - jest Adwent.
 
 Msza, Adwent, Pismo Święte się nie zmienia. Jednak my mamy poczucie, że “przechodzimy dalej” - dlaczego? Coś w~nas się zmienia. Zmienia się właśnie nasza uważność na Tajemnicę. Wchodzimy w~nią, wypływamy na głębię.
 
@@ -155,13 +155,13 @@ Ujął ten temat wspaniale Pieter Bruegel w~swoich obrazach. Chcielibyśmy teraz
 
 * Co przedstawia ten obraz?
 
-.. note:: Dopiero po dokładnym przyjrzeniu się można dostrzec sceny nowotestamentalne. W~centralnej części, zaraz nad jeźdźcem na białym koniu, zauważyć można upadek Chrystusa pod ciężarem krzyża. Jego oprawcy kłócą się czy go podnieść, czy pozostawić na ziemi. Ich niezdecydowanie związane jest z~drugą sceną rozgrywającą się równocześnie nieco niżej po lewej stronie. Z~grupy chłopów powracających do domu, zostaje wyciągnięty mężczyzna. Jego żona trzyma męża nie chcąc go puścić. Żołnierz na koniu toruje miejsce wśród gapiów i~oglądając się za siebie ponagla go do podejścia do krzyża i~upadłego Jezusa. Mężczyzną opierającym się oprawcom jest Szymon Cyrenejczyk. (Wikipedia)
+.. note:: Dopiero po dokładnym przyjrzeniu się można dostrzec sceny nowotestamentalne. W~centralnej części, zaraz nad jeźdźcem na białym koniu, zauważyć można upadek Chrystusa pod ciężarem krzyża. Jego oprawcy kłócą się, czy go podnieść, czy pozostawić na ziemi. Ich niezdecydowanie związane jest z~drugą sceną rozgrywającą się równocześnie nieco niżej po lewej stronie. Z~grupy chłopów powracających do domu, zostaje wyciągnięty mężczyzna. Jego żona trzyma męża, nie chcąc go puścić. Żołnierz na koniu toruje miejsce wśród gapiów i~oglądając się za siebie ponagla go do podejścia do krzyża i~upadłego Jezusa. Mężczyzną opierającym się oprawcom jest Szymon Cyrenejczyk. (Wikipedia)
 
 Zapytajmy:
 
-* Jak myślisz co artysta w~ten sposób chce nam przekazać?
+* Jak myślisz, co artysta w~ten sposób chce nam przekazać?
 
-Moglibyśmy być jedną z~wielu postaci na obrazie, które nie zauważają jak ważny moment w~historii właśnie ma miejsce. Możemy jednak spojrzeć na samo funkcjonowanie obrazu - Breugel stworzył dzieło, które samo stało się tym co opisuje - moglibyśmy też być jedną z~wielu osób przechodzącą koło płótna nie poświęcając mu za wiele uwagi i~nie zastanawiając się nad tym co przedstawia. Historia faryzeuszy jak echo powtarza się na przestrzeni wieków.
+Moglibyśmy być jedną z~wielu postaci na obrazie, które nie zauważają, jak ważny moment w~historii właśnie ma miejsce. Możemy jednak spojrzeć na samo funkcjonowanie obrazu - Bruegel stworzył dzieło, które samo stało się tym, co opisuje - moglibyśmy też być jedną z~wielu osób przechodzącą koło płótna, nie poświęcając mu za wiele uwagi i~nie zastanawiając się nad tym, co przedstawia. Historia faryzeuszy jak echo powtarza się na przestrzeni wieków.
 
 * **Co możemy zrobić, aby być bardziej uważnymi?**
 
@@ -176,13 +176,13 @@ Bóg czasami przychodzi spektakularnie. Część z~nas bardzo to lubi - aniołow
 Poznał i~uwierzył
 =================
 
-Opieramy całe rekolekcje o~fragment z~1 listu Św. Jana:
+Opieramy całe rekolekcje o~fragment z~1 Listu św. Jana:
 
     Myśmy poznali i~uwierzyli miłości, jaką Bóg ma ku nam.
 
     -- 1 J 4,16a
 
-Św. Jan kieruje swoje listy i~Ewangelię do chrześcijan, którzy już mają ugruntowaną wiarę. W~miejsce opisów narodzenia Jezusa u~św. Łukasza znajdziemy więc prolog Janowy. Jak bardzo różnie ewangeliście rozpoczynają swoje dzieła! Św. Jan nie tyle chce nas zafascynować postacią Jezusa co kierować nas w~stronę głębszego Jego zrozumienia. Znając pisma janowe fragment powyższy budzi pewne skojarzenia.
+Św. Jan kieruje swoje listy i~Ewangelię do chrześcijan, którzy już mają ugruntowaną wiarę. W~miejsce opisów narodzenia Jezusa u~św. Łukasza znajdziemy więc prolog Janowy. Jak bardzo różnie ewangeliści rozpoczynają swoje dzieła! Św. Jan nie tyle chce nas zafascynować postacią Jezusa, co kierować nas w~stronę głębszego Jego zrozumienia. Znając pisma janowe, fragment powyższy budzi pewne skojarzenia.
 
 Przeczytajmy kilka fragmentów:
 
@@ -206,11 +206,11 @@ Przeczytajmy kilka fragmentów:
 
     -- J 17,8
 
-    Jeżeli jednak dokonuję, to choćbyście Mnie nie wierzyli, **wierzcie moim dziełom, abyście poznali i~wiedzieli**, że Ojciec jest we Mnie, a~Ja w~Ojcu».
+    Jeżeli jednak dokonuję, to choćbyście Mnie nie wierzyli, **wierzcie moim dziełom, abyście poznali i~wiedzieli**, że Ojciec jest we Mnie, a~Ja w~Ojcu.
 
     -- J 10,38
 
-Popatrzmy teraz na te 6 fragmentów i~zobaczmy co mają wspólnego.
+Popatrzmy teraz na te 6 fragmentów i~zobaczmy, co mają wspólnego.
 
 * Dlaczego poznanie i~wiara są tak ściśle powiązane?
 
@@ -223,7 +223,7 @@ Popatrzmy teraz na te 6 fragmentów i~zobaczmy co mają wspólnego.
 Duch Święty
 ===========
 
-Dużo treści jak na godzinne spotkanie, prawda? Wszystko to wydaje się być zbyt duże i~zbyt trudne dla człowieka. I~tak jest. Bóg o~tym wie dlatego przychodzi z~pomocą. Jest taki fragment, który może wielu z~nas już słyszało, ale jakże inaczej się go odczytuje w~tym momencie w~którym teraz jesteśmy!
+Dużo treści jak na godzinne spotkanie, prawda? Wszystko to wydaje się być zbyt duże i~zbyt trudne dla człowieka. I~tak jest. Bóg o~tym wie, dlatego przychodzi z~pomocą. Jest taki fragment, który może wielu z~nas już słyszało, ale jakże inaczej się go odczytuje w~tym momencie, w~którym teraz jesteśmy!
 
 Przeczytajmy:
 
@@ -231,13 +231,13 @@ Przeczytajmy:
 
     -- 1 Kor 12,3
 
-Zanim pierwszy raz w~życiu powiedzieliśmy “Jezus jest moim Panem” już Duch Święty w~nas działał. To On uzdalnia nas do modlitwy i~wiary.
+Zanim pierwszy raz w~życiu powiedzieliśmy “Jezus jest moim Panem”, już Duch Święty w~nas działał. To On uzdalnia nas do modlitwy i~wiary.
 
 * Jak często rozpoczynasz Mszę Świętą od modlitwy do Ducha Świętego?
 
 * Jak często rozpoczynasz jakąkolwiek modlitwę od modlitwy do Ducha Świętego?
 
-Współpraca z~łaską jest kluczowa dla wzrostu duchowego. To umiejętność jak każda inna - trzeba ją trenować, aby wzrastała. Na początku utrzymamy uważność, skupienie na 10 sekund w~czasie Mszy gdy pomyślimy sobie “o czym Ty myślisz? Jest przeistoczenie!”. Potem będzie to minuta, potem dwie… A~potem?
+Współpraca z~łaską jest kluczowa dla wzrostu duchowego. To umiejętność jak każda inna - trzeba ją trenować, aby wzrastała. Na początku utrzymamy uważność, skupienie na 10 sekund w~czasie Mszy, gdy pomyślimy sobie “o czym Ty myślisz? Jest przeistoczenie!”. Potem będzie to minuta, potem dwie… A~potem?
 
 Przeczytajmy:
 

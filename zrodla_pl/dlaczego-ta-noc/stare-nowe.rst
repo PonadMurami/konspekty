@@ -35,7 +35,7 @@ Za nami wieczór sederowy - szczytowy punkt rekolekcji. Chcieliśmy przez kolacj
 +------+------+------+
 
 
-Weszliśmy w~te rekolekcje rozbudzając w~sobie uważność i~ciekawość. Spróbujmy zatem na tym spotkaniu “zbierać” to, co leży przed nami. Pierwsza przestrzeń, którą chcemy rozpatrzyć, to Seder-Eucharystia.
+Weszliśmy w~te rekolekcje, rozbudzając w~sobie uważność i~ciekawość. Spróbujmy zatem na tym spotkaniu “zbierać” to, co leży przed nami. Pierwsza przestrzeń, którą chcemy rozpatrzyć, to Seder-Eucharystia.
 
 - Co w~samym Sederze było dla mnie żywe?
 - Jaka wartość płynie dla mnie z~połączenia Seder-Eucharystia?
@@ -50,15 +50,15 @@ Drugą przestrzenią, którą chcemy rozpatrzyć, są Prorocy-Apostołowie.
 To Haggada - wzajemnie opowiadaliśmy sobie o~wielkich dziełach naszego Boga! Tym właśnie jest przecież bycie Apostołem. Stanęliśmy wszyscy razem obok Izajasza, Jeremiasza, Ezechiela, Daniela, Ozeasza, Joela, Amosa, Abdiasza, Jonasza, Micheasza, Nahuma, Habakuka, Sofoniasza, Aggeusza, Zachariasza i~Malachiasza… obok Szymona Piotra, Andrzeja, Jakuba, Jana, Filipa, Bartłomieja, Tomasza, Mateusza, Szymona Gorliwego, Jakuba syna Alfeusza i~Judy… aby mówić, że Bóg jest dobry!
 
 - Jak się czułem w~roli opowiadającego Historię Zbawienia?
-- Czym się różni dla mnie sytuacja, że opowiadaliśmy swoimi słowami od czytania z~Pisma Świętego?
+- Czym się różni dla mnie sytuacja, że opowiadaliśmy swoimi słowami, od czytania z~Pisma Świętego?
 
 Otwórzcie notatnik na wstępie. Znajduje się tam deklaracja diakonii Ponad Murami, że tworzymy te rekolekcje z~głęboką nadzieją, że Dobry Bóg pozwoli nam tutaj połączyć zasłuchanie w~proroków i~apostołów, i~że tylko poprzez akt łączenia możemy przybliżyć się do Boga-Wspólnoty.
 
 W ostatnim wierszu pierwszego akapitu brakuje kropki, prawda? To nasz celowy zabieg. Jeśli chcesz, to dopisz tam po przecinku teraz swoje imię i/lub zakończ kropką.
 
-.. note:: Można nawiązać do zaproszeń na rekolekcje. Umieszczaliśmy cytaty, pytając, czy powiedział to ktoś z~diakonii czy ktoś “mądry i~sławny” (jak Benedykt XVI czy św. Teresa od Krzyża). Było to trudne doświadczenie dla wielu z~nas, aby “pozwolić sobie” nawet na możliwość pomyślenia, że ktoś może pomylić nasze słowa z~“kimś tak wielkim”.
+.. note:: Można nawiązać do zaproszeń na rekolekcje. Umieszczaliśmy cytaty, pytając, czy powiedział to ktoś z~diakonii czy ktoś “mądry i~sławny” (jak Benedykt XVI czy św. Teresa Benedykta od Krzyża). Było to trudne doświadczenie dla wielu z~nas, aby “pozwolić sobie” nawet na możliwość pomyślenia, że ktoś może pomylić nasze słowa z~“kimś tak wielkim”.
 
-- [dla tych, którzy wpisali] Jak się czujesz wpisując siebie w~takie grono?
+- [dla tych, którzy wpisali] Jak się czujesz, wpisując siebie w~takie grono?
 - [dla tych, którzy nie wpisali] Co by się musiało wydarzyć, abyś umiała/umiał się tam wpisać?
 
 Klej
@@ -93,7 +93,7 @@ Przeczytajmy:
 
 Przeczytajmy:
 
-    Ponieważ Chrystus jest światłością narodów, obecny Sobór święty, w~Duchu Świętym zgromadzony, pragnie gorąco oświecić wszystkich ludzi blaskiem Jego jaśniejącym na obliczu Kościoła, głosząc Ewangelię wszelkiemu stworzeniu. A~że Kościół jest w~Chrystusie niejako sakramentem, czyli znakiem i~narzędziem wewnętrznego zjednoczenia z~Bogiem i~jedności całego rodzaju ludzkiego, przeto podejmując naukę poprzednich Soborów, pragnie on wyjaśnić dokładniej swoim wiernym i~całemu światu naturę swoją i~powszechne posłannictwo. Warunki naszej epoki nadają temu zadaniu kościoła szczególnie pilny charakter, chodzi o~to, aby wszyscy ludzie złączeni dziś ściślej więzami społecznymi, technicznymi, kulturalnymi, osiągnęli pełną jedność również w~Chrystusie.
+    Ponieważ Chrystus jest światłością narodów, obecny Sobór święty, w~Duchu Świętym zgromadzony, pragnie gorąco oświecić wszystkich ludzi blaskiem Jego jaśniejącym na obliczu Kościoła, głosząc Ewangelię wszelkiemu stworzeniu. A~że Kościół jest w~Chrystusie niejako sakramentem, czyli znakiem i~narzędziem wewnętrznego zjednoczenia z~Bogiem i~jedności całego rodzaju ludzkiego, przeto podejmując naukę poprzednich Soborów, pragnie on wyjaśnić dokładniej swoim wiernym i~całemu światu naturę swoją i~powszechne posłannictwo. Warunki naszej epoki nadają temu zadaniu Kościoła szczególnie pilny charakter, chodzi o~to, aby wszyscy ludzie złączeni dziś ściślej więzami społecznymi, technicznymi, kulturalnymi, osiągnęli pełną jedność również w~Chrystusie.
 
     -- Lumen Gentium 1
 
@@ -121,29 +121,29 @@ Przyjrzyjmy się ikonie:
 - Kim są osoby w~wodzie Jordanu?
 - Do czego nawiązuje kształt wody?
 
-Chrystus w~czasie chrztu w~Jordanie łączy dzieje potopu [woda zmazuje grzech] ze “źródłem wody żywej”. Jordan jest zarówno grobem, jak i~łonem. Łączy świat aniołów ze światem ludzi. Łączy początek swojej misji, ze śmiercią i~zmartwychwstaniem, które nadejdzie. Jezus łączy życie i~śmierć.
+Chrystus w~czasie chrztu w~Jordanie łączy dzieje potopu [woda zmazuje grzech] ze “źródłem wody żywej”. Jordan jest zarówno grobem, jak i~łonem. Łączy świat aniołów ze światem ludzi. Łączy początek swojej misji ze śmiercią i~zmartwychwstaniem, które nadejdą. Jezus łączy życie i~śmierć.
 
 - Co to znaczy dla mnie zanurzyć się w~śmierci Jezusa?
 
-Potrzebujemy tego zanurzenia. Tylko ono może dać nam szansę na “zobaczenie inaczej świata”. Oddali pokusę “urządzania świata od początku” i~może rozbudzić pragnienie zrozumienia czemu jest taki, a~nie inny. Musimy umierać i~powstawać do życia z~Chrystusem! "Zbudź się, o~śpiący, i~powstań z~martwych, a~zajaśnieje ci Chrystus" (Ef 5, 14). W~tym ubóstwie duchowym zdaje się, że jest umiejętność do łączenia.
+Potrzebujemy tego zanurzenia. Tylko ono może dać nam szansę na “zobaczenie inaczej świata”. Oddali pokusę “urządzania świata od początku” i~może rozbudzić pragnienie zrozumienia, czemu jest taki, a~nie inny. Musimy umierać i~powstawać do życia z~Chrystusem! "Zbudź się, o~śpiący, i~powstań z~martwych, a~zajaśnieje ci Chrystus" (Ef 5,14). W~tym ubóstwie duchowym zdaje się, że jest umiejętność do łączenia.
 
 Triduum
 =======
 
-Niedawno zmarł człowiek, który napisał ponad 60 książek, 3 encykliki i~4 adhortacje. Był czas gdy prawdopodobnie miał największą wiedzę teologiczną wśród żyjących na ziemi. Jego ostatnie słowa to:
+Niedawno zmarł człowiek, który napisał ponad 60 książek, 3 encykliki i~4 adhortacje. Był czas, gdy prawdopodobnie miał największą wiedzę teologiczną wśród żyjących na ziemi. Jego ostatnie słowa to:
 
-    Kocham Cię Jezu!
+    Signore, ti amo! (Panie, kocham Cię!)
 
     -- Benedykt XVI
 
 Ta umiejętność upraszczania, wyciągania esencji jest dla nas niezbędna. Nie zależy nam, abyś z~tych rekolekcji wyjechał z~20 stronami notatek. Zależy nam, abyś zabrał jedno zdanie, ale takie, które usłyszałeś od Boga.
 
-Przed nami Triduum Paschalne. Czas gdzie będzie niewyobrażalnie więcej treści niż w~czasie naszego spotkania.
+Przed nami Triduum Paschalne. Czas, gdzie będzie niewyobrażalnie więcej treści niż w~czasie naszego spotkania.
 
 - Czy Triduum jest jeszcze dla nas źródłem pytań?
 - Na jakie moje pytanie odpowiedzią jest Triduum?
 - Jak poprzez moje przeżywanie Triduum mogę mocniej kochać osobę obok mnie?
 
-Zastosowaniem z~tego spotkania niech będzie zanotowane dzisiaj jedno zdanie w~notatniku. Autorem może być Izajasz, Jeremiasz, Jezus - jak najbardziej…. możesz też być to Ty. Nie podpisuj czyje to jest zdanie. To nie ma takiego znaczenia!
+Zastosowaniem z~tego spotkania niech będzie zanotowane dzisiaj jedno zdanie w~notatniku. Autorem może być Izajasz, Jeremiasz, Jezus - jak najbardziej… może też to być Ty. Nie podpisuj, czyje to jest zdanie. To nie ma takiego znaczenia!
 
 

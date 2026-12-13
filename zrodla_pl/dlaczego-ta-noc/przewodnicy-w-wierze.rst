@@ -26,7 +26,7 @@ Otwórzmy nasze notatniki na przebiegu sederu - jest tam sekcja “cztery pytani
 
 Przeczytajmy takie zdanie:
 
-    Dlatego, że Ci to uczyniłem będziesz co roku otwierał Księgę Mojżeszową na rozdziale 12 i~czytał swoim dzieciom co uczyniłem dla mojego ludu
+    Dlatego, że Ci to uczyniłem, będziesz co roku otwierał Księgę Mojżeszową na rozdziale 12 i~czytał swoim dzieciom, co uczyniłem dla mojego ludu.
 
     -- Autor nieznany
 
@@ -47,7 +47,7 @@ Istnieje pokusa, aby szukać Boga, który przychodzi zawsze z~jasnym sposobem ra
 Relacje
 =======
 
-Wróćmy jeszcze raz do Wj 13,8
+Wróćmy jeszcze raz do Wj 13,8.
 
 - Dla kogo Bóg chce, abyśmy byli przewodnikami?
 
@@ -55,7 +55,7 @@ Dosłownie dla swoich dzieci, ale w~szerszym znaczeniu - wobec tych, z~którymi 
 
 - [do wszystkich] Jakie możliwości stwarza taki kontekst?
 
-Wszystko przyśpiesza - kiedyś wykłady trwały 1.5h, potem trzeba było “zmieścić się” w~15 minut, aby ktokolwiek chciał posłuchać. Obecnie próbujemy przekazywać ważne rzeczy w~60s, aby zmieścić się w~wymogi internetowych algorytmów. Uczymy się ewangelizować w~kilka minut poświęconego nam czasu. Czy to złe? Nie! Ale warto nie zapominać, że to nie jest jedyna droga.
+Wszystko przyśpiesza - kiedyś wykłady trwały 1,5 h, potem trzeba było “zmieścić się” w~15 minut, aby ktokolwiek chciał posłuchać. Obecnie próbujemy przekazywać ważne rzeczy w~60 s, aby zmieścić się w~wymogi internetowych algorytmów. Uczymy się ewangelizować w~kilka minut poświęconego nam czasu. Czy to złe? Nie! Ale warto nie zapominać, że to nie jest jedyna droga.
 
 Rozmowa o~wierze bazująca na relacji! Gdzie nie goni nas czas. Gdzie mój rozmówca może zadawać pytania, więc mamy dialog. Gdzie rozmowa nie jest publiczna, więc może być intymna. Rozmowa dostosowana do percepcji odbiorcy. To jest pragnienie Boga Jahwe - “będziesz opowiadał synowi swojemu”.
 
@@ -73,7 +73,7 @@ Przeczytajmy:
 
     -- Wj 3,10-11 oraz Wj 4,10
 
-Nawet Mojżesz, który był przewodnikiem narodu bał się podjąć tego zadania. Może niektórzy z~nas gdy usłyszeli pytanie dla kogo jesteśmy “przewodnikami w~wierze” to poczuli się właśnie jak Mojżesz: “Kimże jestem, abym miał być przewodnikiem?”.
+Nawet Mojżesz, który był przewodnikiem narodu, bał się podjąć tego zadania. Może niektórzy z~nas, gdy usłyszeli pytanie, dla kogo jesteśmy “przewodnikami w~wierze”, to poczuli się właśnie jak Mojżesz: “Kimże jestem, abym miał być przewodnikiem?”.
 
 Ten opór jest tak stary, jak stara jest Historia Zbawienia. Jest naturalny i~trudny zarazem. Często jest w~nim ukryty błąd fałszywych wyobrażeń.
 
@@ -82,7 +82,7 @@ Ten opór jest tak stary, jak stara jest Historia Zbawienia. Jest naturalny i~tr
 .. image:: moj_dom.png
 .. image:: przewodnik_w_wierze.png
 
-- [do wszystkich] Jakie mamy pomysły na to co można by umieścić w~poszczególnych polach?
+- [do wszystkich] Jakie mamy pomysły na to, co można by umieścić w~poszczególnych polach?
 - Co dla mnie znaczy być przewodnikiem w~wierze?
 - Co jest w~tym trudnego?
 
@@ -90,7 +90,7 @@ Pojęcia takie jak “wiara”, “Bóg” czy “duchowość” są piękne, do
 
 Nie musi go zawierać!
 
-- Jaki fragment Pisma Świętego, w~którym nie dzieje się żaden cud szczególnie lubię?
+- Jaki fragment Pisma Świętego, w~którym nie dzieje się żaden cud, szczególnie lubię?
 
 “Inni zrobią to lepiej”
 =======================
@@ -118,17 +118,17 @@ Ewangelia nie jest o~cudach, ale o~relacjach. Dlatego Jezus w~tak ważnym momenc
 
 .. note:: To kluczowy moment spotkania. Jeśli w~to nie wierzymy, to po co mamy aktorów w~Chorzowskim Teatrze Rozrywki, a~nie oglądamy wszystkich transmisji z~Broadway'u? Jeśli w~to nie wierzymy, to po co sami śpiewamy w~kościołach pieśni zamiast używać mp3 itd.
 
-- Czy wierzysz, że Twoja opowieść tu i~teraz będzie lepsza dla zbawienia innych na rekolekcjach niż odtworzenie im z~multimediów “lepszych mówców” (np. Langusty na Palmie, Zielone pastwisko)?
+- Czy wierzysz, że Twoja opowieść tu i~teraz będzie lepsza dla zbawienia innych na rekolekcjach niż odtworzenie im z~multimediów “lepszych mówców” (np. Langusta na palmie, Zielone pastwisko)?
 
 .. centered:: W~chrześcijaństwie “średnia” odpowiedź brata lub siostry obok jest znacznie lepsza niż wybitna odpowiedź niedostępnego profesora - chrześcijaństwo jest o~relacji!
 
 Zastosowanie - Haggada
 ======================
 
-W czasie dzisiejszego wieczoru nasza grupa będzie odpowiedzialna za opowieść fragmentu Haggady. Inni nie zrobią tego lepiej od nas. Stańmy dzisiaj przed sobą jako przewodnicy w~wierze. Tacy jacy jesteśmy. Duch Święty zatroszczy się, aby było to najlepszym, co mogło nas spotkać.
+W czasie dzisiejszego wieczoru nasza grupa będzie odpowiedzialna za opowieść fragmentu Haggady. Inni nie zrobią tego lepiej od nas. Stańmy dzisiaj przed sobą jako przewodnicy w~wierze. Tacy, jacy jesteśmy. Duch Święty zatroszczy się, aby było to najlepszym, co mogło nas spotkać.
 
-Nasz fragment Historii Zbawienia, który mamy opowiedzieć innym, to ten sam fragment z~którym pracowaliśmy na poprzednim spotkaniu.
+Nasz fragment Historii Zbawienia, który mamy opowiedzieć innym, to ten sam fragment, z~którym pracowaliśmy na poprzednim spotkaniu.
 
-W ramach zastosowania tego spotkania porozmawiajmy teraz, w~jaki sposób chcemy ją opowiedzieć (wszyscy mówimy? Kilka osób? Jedna?). Co wydaje nam się najważniejsze w~historii do uwypuklenia? Chcemy przedstawić to jako opowieść? (“Dawno temu, około 2600 lat temu żył bardzo wierzący człowiek o~imieniu….”) Co będzie wstępem? To nawet nie musi być opowieść werbalna! Pamiętamy, że oryginalnie Haggada angażowała i~była skierowana do najmłodszych uczestników spotkania. Możemy zainscenizować jakiś dialog itd.
+W ramach zastosowania tego spotkania porozmawiajmy teraz, w~jaki sposób chcemy ją opowiedzieć (wszyscy mówimy? Kilka osób? Jedna?). Co wydaje nam się najważniejsze w~historii do uwypuklenia? Chcemy przedstawić to jako opowieść? (“Dawno temu, około 2600 lat temu żył bardzo wierzący człowiek o~imieniu…”) Co będzie wstępem? To nawet nie musi być opowieść werbalna! Pamiętamy, że oryginalnie Haggada angażowała i~była skierowana do najmłodszych uczestników spotkania. Możemy zainscenizować jakiś dialog itd.
 
 Nic nie narzucamy poza jednym aspektem - czasem opowieści. Ze względów organizacyjnych prosimy, aby opowieść naszej grupy zamknęła się bez wyjątków w~4 minutach.

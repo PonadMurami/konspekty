@@ -13,11 +13,11 @@ Cel spotkania
 Połowa za nami
 ==============
 
-Na początku tego spotkania chcemy podzielić się wrażeniami z~tego, co za nami (Namiot spotkania, pisanie listu jedności, śledzenie relacji podróżników, konferencje):
+Na początku tego spotkania chcemy podzielić się wrażeniami z~tego, co za nami (Namiot Spotkania, pisanie listu jedności, śledzenie relacji podróżników, konferencje):
 
 * Jak przeżyłem/łam Namiot Spotkania?
 
-* Jak pisało mi się list jedności? Co było trudne? Co łatwe? Jeśli chcę się tym podzielić to - do kogo napisałem?
+* Jak pisało mi się list jedności? Co było trudne? Co łatwe? Jeśli chcę się tym podzielić, to - do kogo napisałem?
 
 * Co jest dla mnie najciekawsze w~relacjach uczestników? Czyja wypowiedź na temat jedności w~Kościele trafiła do mnie najbardziej?
 
@@ -26,7 +26,7 @@ Na początku tego spotkania chcemy podzielić się wrażeniami z~tego, co za nam
 Więź
 ====
 
-Do tej pory mówiliśmy dużo o~różnych obrazach Kościoła, o~tym co go buduje i~dzięki czemu jego jedność staje się możliwa. Czasem jednak trwanie w~nim staje się trudne. Nie bójmy się tego przyznać. Tym bardziej jednak uświadamiamy sobie co nas trzyma w~nim najmocniej:
+Do tej pory mówiliśmy dużo o~różnych obrazach Kościoła, o~tym, co go buduje i~dzięki czemu jego jedność staje się możliwa. Czasem jednak trwanie w~nim staje się trudne. Nie bójmy się tego przyznać. Tym bardziej jednak uświadamiamy sobie, co nas trzyma w~nim najmocniej:
 
 * Czy zauważam w~sobie pragnienie, by odciąć się od tego, z~czym trudno jest mi się utożsamić w~Kościele? Co mówi o~mnie to pragnienie?
 
@@ -37,7 +37,7 @@ Do tej pory mówiliśmy dużo o~różnych obrazach Kościoła, o~tym co go buduj
 Modlitwa - echo Słowa
 =====================
 
-Sprawcą jedności Kościoła jest spajający go Duch. Dzisiaj przeżywamy wigilię Zesłania Ducha Świętego. Dlatego na to spotkanie proponujemy jako modlitwę Litanię do Ducha Świętego lub echo słowa z~wykorzystaniem Sekwencji “Przybądź Duchu Święty”. Wybór zarówno tekstu jak i~formy należy do animatora. Jeśli w~danej grupie jest to możliwe, to zachęcamy by pójść jeszcze o~krok dalej w~stronę modlitwy spontanicznej i~w zależności od tekstu:
+Sprawcą jedności Kościoła jest spajający go Duch. Dzisiaj przeżywamy wigilię Zesłania Ducha Świętego. Dlatego na to spotkanie proponujemy jako modlitwę Litanię do Ducha Świętego lub echo słowa z~wykorzystaniem Sekwencji “Przybądź Duchu Święty”. Wybór zarówno tekstu, jak i~formy należy do animatora. Jeśli w~danej grupie jest to możliwe, to zachęcamy, by pójść jeszcze o~krok dalej w~stronę modlitwy spontanicznej i~w zależności od tekstu:
 
 #. w~przypadku Litanii, na koniec jednej z~serii wezwań (najlepiej tej pierwszej, z~odpowiedzią “zmiłuj się nad nami”) dać możliwość wypowiadania w~modlitwie spontanicznej własnych wezwań
 #. w~przypadku Sekwencji, po jej przeczytaniu, oprócz modlitwy z~wykorzystaniem fragmentów tekstu, zachęcić do wypowiadania własnych wezwań inspirowanych Sekwencją.
@@ -58,7 +58,7 @@ Oczywiście, w~razie potrzeby, można też pomodlić się litanią “klasycznie
 | słodkie orzeźwienie.
 | W~pracy Tyś ochłodą
 | W~skwarze żywą wodą,
-| W~płaczu utuleniem.
+| W~płaczu utulenie.
 |
 | 3.Światłości najświętsza,
 | serc wierzących wnętrza,
@@ -75,11 +75,11 @@ Oczywiście, w~razie potrzeby, można też pomodlić się litanią “klasycznie
 | Prowadź zabłąkane.
 |
 | 5.Daj Twoim wierzącym,
-| Tobie ufającym,
+| W~Tobie ufającym,
 | siedmiorakie dary.
 | Daj zasługę męstwa,
 | Daj wieniec zwycięstwa,
-| Daj szczęścia bez miary.
+| Daj szczęście bez miary.
 
 **Litania do Ducha Świętego**
 
@@ -99,6 +99,6 @@ Po modlitwie proponujemy dzielenie na temat roli Ducha Świętego w~naszej codzi
 Podzielenie się intencjami
 ==========================
 
-Za chwilę wspólnie będziemy uczestniczyć w~transmisji Mszy świętej. Wczoraj mówiliśmy o~tym, że w~listach jedności chodzi nie tylko o~same słowa, ale też o~konkretne wsparcie, dlatego też nasi podróżnicy odwiedzając różne osoby, pytają o~intencje, w~których będziemy ofiarowywać Eucharystię. Zróbmy teraz to samo w~przestrzeni naszej małej grupki, podzielmy się tym, o~co chcemy żeby inni się modlili dla nas:
+Za chwilę wspólnie będziemy uczestniczyć w~transmisji Mszy świętej. Wczoraj mówiliśmy o~tym, że w~listach jedności chodzi nie tylko o~same słowa, ale też o~konkretne wsparcie, dlatego też nasi podróżnicy, odwiedzając różne osoby, pytają o~intencje, w~których będziemy ofiarowywać Eucharystię. Zróbmy teraz to samo w~przestrzeni naszej małej grupki, podzielmy się tym, o~co chcemy, żeby inni się modlili dla nas:
 
 * O~modlitwę w~jakiej intencji chciałbyś poprosić naszą grupę?

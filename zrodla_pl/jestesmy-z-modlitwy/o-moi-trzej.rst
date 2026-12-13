@@ -12,7 +12,7 @@ Kluczowe dla tego spotkania jest podjęcie myśli św. Augustyna o~zmianie oczek
 Wprowadzenie
 ============
 
-Jest możliwy wariant, że wszyscy w~grupie się znają. Niezależnie jednak czy się znamy czy nie chciejmy zacząć nasze spotkania od pytań które pozwolą nam się poznać:
+Jest możliwy wariant, że wszyscy w~grupie się znają. Niezależnie jednak, czy się znamy, czy nie, chciejmy zacząć nasze spotkanie od pytań, które pozwolą nam się poznać:
 
 - [jeśli się nie wszyscy znają] Powiedz proszę kilka słów o~sobie, czym się zajmujesz w~życiu, co robisz w~Kościele?
 
@@ -20,7 +20,7 @@ Jest możliwy wariant, że wszyscy w~grupie się znają. Niezależnie jednak czy
 
 W trakcie naszych rekolekcji chcemy wsłuchiwać się w~głos innych wspólnot/ludzi z~Kościoła. Będziemy starać się przyjąć słowa Innego z~serdecznością i~życzliwością. Bóg mówi do nas nie tylko bezpośrednio w~modlitwie, w~Liturgii, poprzez Pismo Święte czy Magisterium Kościoła - Jego głos brzmi także w~Mistycznym Ciele.
 
-Dzisiejsze spotkanie inspirowane jest Lectio Divina rekolekcjonisty Salwatorianina, tekstami św. Augustyna oraz modlitwą bł. Elżbiety od Trójcy Przenajświętszej.
+Dzisiejsze spotkanie inspirowane jest Lectio Divina rekolekcjonisty Salwatorianina, tekstami św. Augustyna oraz modlitwą św. Elżbiety od Trójcy Przenajświętszej.
 
 .. note:: W~zasadzie konspekt jest zbudowany w~oparciu o~schemat Lectio Divina, choć interpretując go dość swobodnie. Poszczególne części to: Lectio (Ewangelia), Meditatio (pogłębienie św. Augustyn), Contemplatio (Modlitwa, poezja, mistyka), Actio (Zastosowanie), Oratio (Modlitwa wieczorna)
 
@@ -29,7 +29,7 @@ Ewangelia
 
 Przeczytajmy:
 
-    Jeszcze wiele mam wam do powiedzenia, ale teraz [jeszcze] znieść nie możecie. Gdy zaś przyjdzie On, Duch Prawdy, doprowadzi was do całej prawdy. Bo nie będzie mówił od siebie, ale powie wszystko, cokolwiek usłyszy, i~oznajmi wam rzeczy przyszłe. On Mnie otoczy chwałą, ponieważ z~mojego weźmie i~wam objawi. Wszystko, co ma Ojciec, jest moje. Dlatego powiedziałem, że z~mojego weźmie i~wam objawi. Jeszcze chwila, a~nie będziecie Mnie widzieć, i~znowu chwila, a~ujrzycie Mnie»*. Wówczas niektórzy z~Jego uczniów mówili między sobą: «Co to znaczy, co nam mówi: "Chwila, a~nie będziecie Mnie widzieć, i~znowu chwila, a~ujrzycie Mnie"; oraz: "Idę do Ojca?"» Powiedzieli więc: «Co znaczy ta chwila, o~której mówi? Nie rozumiemy tego, co mówi». Jezus poznał, że chcieli Go pytać, i~rzekł do nich: «Pytacie się jeden drugiego o~to, że powiedziałem: "Chwila, a~nie będziecie Mnie widzieć, i~znowu chwila, a~ujrzycie Mnie?" Zaprawdę, zaprawdę, powiadam wam: Wy będziecie płakać i~zawodzić, a~świat się będzie weselił. Wy będziecie się smucić, ale smutek wasz zamieni się w~radość. Kobieta, gdy rodzi, doznaje smutku, bo przyszła jej godzina. Gdy jednak urodzi dziecię, już nie pamięta o~bólu z~powodu radości, że się człowiek narodził na świat. Także i~wy teraz doznajecie smutku. Znowu jednak was zobaczę, i~rozraduje się serce wasze, a~radości waszej nikt wam nie zdoła odebrać. W~owym zaś dniu o~nic Mnie nie będziecie pytać. Zaprawdę, zaprawdę, powiadam wam: O~cokolwiek byście prosili Ojca, da wam w~imię moje. Do tej pory o~nic nie prosiliście w~imię moje: Proście, a~otrzymacie, aby radość wasza była pełna. Mówiłem wam o~tych sprawach w~przypowieściach. Nadchodzi godzina, kiedy już nie będę wam mówił w~przypowieściach, ale całkiem otwarcie oznajmię wam o~Ojcu. W~owym dniu będziecie prosić w~imię moje, i~nie mówię, że Ja będę musiał prosić Ojca za wami. Albowiem Ojciec sam was miłuje, bo wyście Mnie umiłowali i~uwierzyli, że wyszedłem od Boga. Wyszedłem od Ojca i~przyszedłem na świat; znowu opuszczam świat i~idę do Ojca». Rzekli uczniowie Jego: «Patrz! Teraz mówisz otwarcie i~nie opowiadasz żadnej przypowieści. Teraz wiemy, że wszystko wiesz i~nie trzeba, aby Cię kto pytał*. Dlatego wierzymy, że od Boga wyszedłeś». Odpowiedział im Jezus: «Teraz wierzycie? Oto nadchodzi godzina, a~nawet już nadeszła, że się rozproszycie - każdy w~swoją stronę, a~Mnie zostawicie samego. Ale Ja nie jestem sam, bo Ojciec jest ze Mną. To wam powiedziałem, abyście pokój we Mnie mieli. Na świecie doznacie ucisku, ale miejcie odwagę: Jam zwyciężył świat».
+    «Jeszcze wiele mam wam do powiedzenia, ale teraz [jeszcze] znieść nie możecie. Gdy zaś przyjdzie On, Duch Prawdy, doprowadzi was do całej prawdy. Bo nie będzie mówił od siebie, ale powie wszystko, cokolwiek usłyszy, i~oznajmi wam rzeczy przyszłe. On Mnie otoczy chwałą, ponieważ z~mojego weźmie i~wam objawi. Wszystko, co ma Ojciec, jest moje. Dlatego powiedziałem, że z~mojego weźmie i~wam objawi. Jeszcze chwila, a~nie będziecie Mnie widzieć, i~znowu chwila, a~ujrzycie Mnie». Wówczas niektórzy z~Jego uczniów mówili między sobą: «Co to znaczy, co nam mówi: "Chwila, a~nie będziecie Mnie widzieć, i~znowu chwila, a~ujrzycie Mnie"; oraz: "Idę do Ojca?"» Powiedzieli więc: «Co znaczy ta chwila, o~której mówi? Nie rozumiemy tego, co mówi». Jezus poznał, że chcieli Go pytać, i~rzekł do nich: «Pytacie się jeden drugiego o~to, że powiedziałem: "Chwila, a~nie będziecie Mnie widzieć, i~znowu chwila, a~ujrzycie Mnie?" Zaprawdę, zaprawdę, powiadam wam: Wy będziecie płakać i~zawodzić, a~świat się będzie weselił. Wy będziecie się smucić, ale smutek wasz zamieni się w~radość. Kobieta, gdy rodzi, doznaje smutku, bo przyszła jej godzina. Gdy jednak urodzi dziecię, już nie pamięta o~bólu z~powodu radości, że się człowiek narodził na świat. Także i~wy teraz doznajecie smutku. Znowu jednak was zobaczę, i~rozraduje się serce wasze, a~radości waszej nikt wam nie zdoła odebrać. W~owym zaś dniu o~nic Mnie nie będziecie pytać. Zaprawdę, zaprawdę, powiadam wam: O~cokolwiek byście prosili Ojca, da wam w~imię moje. Do tej pory o~nic nie prosiliście w~imię moje: Proście, a~otrzymacie, aby radość wasza była pełna. Mówiłem wam o~tych sprawach w~przypowieściach. Nadchodzi godzina, kiedy już nie będę wam mówił w~przypowieściach, ale całkiem otwarcie oznajmię wam o~Ojcu. W~owym dniu będziecie prosić w~imię moje, i~nie mówię, że Ja będę musiał prosić Ojca za wami. Albowiem Ojciec sam was miłuje, bo wyście Mnie umiłowali i~uwierzyli, że wyszedłem od Boga. Wyszedłem od Ojca i~przyszedłem na świat; znowu opuszczam świat i~idę do Ojca». Rzekli uczniowie Jego: «Patrz! Teraz mówisz otwarcie i~nie opowiadasz żadnej przypowieści. Teraz wiemy, że wszystko wiesz i~nie trzeba, aby Cię kto pytał. Dlatego wierzymy, że od Boga wyszedłeś». Odpowiedział im Jezus: «Teraz wierzycie? Oto nadchodzi godzina, a~nawet już nadeszła, że się rozproszycie - każdy w~swoją stronę, a~Mnie zostawicie samego. Ale Ja nie jestem sam, bo Ojciec jest ze Mną. To wam powiedziałem, abyście pokój we Mnie mieli. Na świecie doznacie ucisku, ale miejcie odwagę: Jam zwyciężył świat».
 
 
     -- J 16,12-33
@@ -51,22 +51,27 @@ Przeczytajmy:
 
     -- św. Augustyn, Homilia 96
 
-- Co tak bardzo konkretnie oznacza dla nas wyjście od wzrastania w~miłości? Jak możemy sobie pomóc w~“nie oczekiwaniu usłyszenia tego, czego jeszcze znieść nie możemy”?
+- Co tak bardzo konkretnie oznacza dla nas wyjście od wzrastania w~miłości? Jak możemy sobie pomóc w~“nieoczekiwaniu usłyszenia tego, czego jeszcze znieść nie możemy”?
 
 - Św. Augustyn mówi, że miłuje się to, co się “nieco zna”. Co u~mnie było tym, co wiedziałem o~Bogu, i~co w~konsekwencji doprowadziło mnie do gorliwej miłości Jezusa?
 
-Św. Augustyn pokazuje wspaniały proces dojrzewania. Pierwsza przed poznaniem ma być miłość (“Nie oczekujcie, że usłyszycie od nas…raczej wzrastajcie w~miłości”). Jednak, aby realnie móc miłować trzeba wpierw “trochę poznać” (“Nie miłuje się bowiem tego, czego wcale się nie zna”). Jak trochę poznamy, a~potem będziemy miłować, to dojdziemy do pełnego poznania! (“Jeśli zaś miłuje to, co się nieco zna, to ta miłość sprawia, iż można to poznać coraz lepiej i~coraz pełniej”), a~przez to będziemy czynić “postępy w~miłości”!
+Św. Augustyn pokazuje wspaniały proces dojrzewania. Pierwsza przed poznaniem ma być miłość (“Nie oczekujcie, że usłyszycie od nas… raczej wzrastajcie w~miłości”). Jednak, aby realnie móc miłować, trzeba wpierw “trochę poznać” (“Nie miłuje się bowiem tego, czego wcale się nie zna”). Jak trochę poznamy, a~potem będziemy miłować, to dojdziemy do pełnego poznania! (“Jeśli zaś miłuje to, co się nieco zna, to ta miłość sprawia, iż można to poznać coraz lepiej i~coraz pełniej”), a~przez to będziemy czynić “postępy w~miłości”!
 
 Miłość i~poznanie dla św. Augustyna są splecione, nierozerwalne.
 
 Modlitwa
 ========
 
-Chcąc wyjść od miłości natrafiamy na wyraźną przeszkodę. Trudno jest opisywać miłość. Nie chcemy jednak zrobić uniku i~spróbujemy się z~tym zmierzyć. Wejdźmy w~doświadczenie kochania i~wyrażania miłości, inspirując się tym, jak zrobiła to bł. Elżbieta.
+Chcąc wyjść od miłości, natrafiamy na wyraźną przeszkodę. Trudno jest opisywać miłość. Nie chcemy jednak zrobić uniku i~spróbujemy się z~tym zmierzyć. Wejdźmy w~doświadczenie kochania i~wyrażania miłości, inspirując się tym, jak zrobiła to św. Elżbieta.
 
 Przeczytajmy:
 
-    | O~mój wieczny Boże,
+    | O~Boże mój, Trójco Przenajświętsza, którą uwielbiam,
+    | dopomóż mi zapomnieć zupełnie o~sobie samej,
+    | abym mogła zamieszkać w~Tobie nieporuszona i~spokojna,
+    | jakby moja dusza była już w~wieczności.
+    | Oby nic nie zmąciło mego pokoju
+    | i~nie wyprowadziło mnie z~Ciebie, o~mój Niezmienny,
     | ale niech każda minuta pogrąża mnie
     | coraz głębiej w~Twoje tajemnice.
     | Uspokój moją duszę.
@@ -89,7 +94,7 @@ Przeczytajmy:
     | czekając na wejście w~Twoją światłość
     | i~w przepaść Twego bezmiaru.
 
-    -- Bł. Elżbieta od Trójcy Przenajświętszej
+    -- św. Elżbieta od Trójcy Przenajświętszej
 
 - Który fragment tej modlitwy jest w~tej chwili życia mi najbliższy? Dlaczego?
 
@@ -102,4 +107,4 @@ Zastosowanie
 
 Każdy z~uczestników wybiera i~nazywa jedną rzecz, którą chce zrobić po tym spotkaniu.
 
-- Czy chcesz powiedzieć co wybrałeś/wybrałaś? Jeśli tak to do czego Cię nasz wspólny czas zainspirował?
+- Czy chcesz powiedzieć, co wybrałeś/wybrałaś? Jeśli tak, to do czego Cię nasz wspólny czas zainspirował?

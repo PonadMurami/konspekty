@@ -10,7 +10,7 @@ Dydaktyczny:
    Uczestnicy uświadamiają sobie, że pomimo licznych ograniczeń, barier, słabości są w~stanie wznieść się ponad mury, "wspiąć się na sykomorę", by dostrzec z~niej to, czego do tej pory nie widzieli.
 
 Wychowawczy:
-   Z~tej perspektywy powinni zacząć zmieniać swoje życie, traktować je jako przestrzeń realizacji swoich pragnień i~przemiany świata na lepsze, co możliwe jest tylko po otwarciu się na Jezusa, oddaniu Mu swoich słabości i~wyruszenie razem z~Nim w~drogę.
+   Z~tej perspektywy powinni zacząć zmieniać swoje życie, traktować je jako przestrzeń realizacji swoich pragnień i~przemiany świata na lepsze, co możliwe jest tylko po otwarciu się na Jezusa, oddaniu Mu swoich słabości i~wyruszeniu razem z~Nim w~drogę.
 
 Wprowadzenie dla animatora
 ==========================
@@ -80,7 +80,7 @@ Zacheusz był zwierzchnikiem celników - to bardzo wysoka pozycja w~społeczeńs
 
 * Spróbujmy wyobrazić sobie człowieka tak poważanego społecznie wdrapującego się na wielkie drzewo. Jakie reakcje mogło to wzbudzić?
 
-Sykomora to ogromne drzewo (można dla zobrazowania pokazać zdjęcie). Widok niskiego człowieka, próbującego wdrapać się na nie musiał więc być naprawdę komiczny. Biorąc pod uwagę, że Zacheusz pełnił wysokie stanowisko, decydując się na to narażał się nie tylko na zdziwienie ze strony ludu, ale liczne szyderstwa i~kpiny.
+Sykomora to ogromne drzewo (można dla zobrazowania pokazać zdjęcie). Widok niskiego człowieka, próbującego wdrapać się na nie, musiał więc być naprawdę komiczny. Biorąc pod uwagę, że Zacheusz pełnił wysokie stanowisko, decydując się na to, narażał się nie tylko na zdziwienie ze strony ludu, ale liczne szyderstwa i~kpiny.
 
 * Dlaczego Zacheusz mimo wszystko zdecydował się to zrobić?
 
@@ -95,7 +95,7 @@ Tu można podać różne przykłady - postaci biblijne (św. Piotr, św. Paweł.
 Ponad murami
 ============
 
-Każdy z~nas ma jakiś swój "niski wzrost", takie przestrzenie w~życiu, które go blokują, ograniczają, nie pozwalają mu na to, by iść do przodu, choć bardzo by chciał. Spróbujmy na chwilę przyjrzeć się tym naszym murom, barierom - to bardzo ważne, ponieważ dopiero, gdy coś dostrzeżemy, będziemy wstanie wspiąć się ponad to.
+Każdy z~nas ma jakiś swój "niski wzrost", takie przestrzenie w~życiu, które go blokują, ograniczają, nie pozwalają mu na to, by iść do przodu, choć bardzo by chciał. Spróbujmy na chwilę przyjrzeć się tym naszym murom, barierom - to bardzo ważne, ponieważ dopiero, gdy coś dostrzeżemy, będziemy w~stanie wspiąć się ponad to.
 
 Animator przedstawia zagadnienie samoograniczających przekonań na podstawie załączonych w~materiałach dla animatorów (na końcu konspektu) tekstów, które przestudiował przed spotkaniem - można wybrać jeden lub dwa z~zaprezentowanych przykładów i~krótko opowiedzieć o~nich grupie:
 
@@ -109,7 +109,7 @@ Animator prosi uczestników, by stworzyli listę przekonań na swój temat, któ
 
 Człowiek posiada różne bariery i~ograniczenia - fizyczne, psychiczne, takie, które sam na siebie nałożył, czy takie, które zostały mu w~pewien sposób nadane przez innych. Jest jednak dla wszystkich ludzi jedno ograniczenie, które tak naprawdę jest tym, co paraliżuje nas najbardziej i~często jest źródłem innych słabości. Przeczytajmy fragment listu do Rzymian:
 
-   Ale teraz jawną się stała sprawiedliwość Boża niezależna od Prawa, poświadczona przez Prawo i~Proroków. Jest to sprawiedliwość Boża przez wiarę w~Jezusa Chrystusa dla wszystkich, którzy wierzą. Bo nie ma tu różnicy: wszyscy bowiem zgrzeszyli i~pozbawieni są chwały Bożej, a~dostępują usprawiedliwienia darmo, z~Jego łaski, przez odkupienie które jest w~Chrystusie Jezusie.
+   Ale teraz jawną się stała sprawiedliwość Boża niezależna od Prawa, poświadczona przez Prawo i~Proroków. Jest to sprawiedliwość Boża przez wiarę w~Jezusa Chrystusa dla wszystkich, którzy wierzą. Bo nie ma tu różnicy: wszyscy bowiem zgrzeszyli i~pozbawieni są chwały Bożej, a~dostępują usprawiedliwienia darmo, z~Jego łaski, przez odkupienie, które jest w~Chrystusie Jezusie.
 
    -- Rz 3,21-24
 
@@ -119,13 +119,13 @@ Człowiek posiada różne bariery i~ograniczenia - fizyczne, psychiczne, takie, 
 
 * W~jaki sposób staram się z~tym walczyć?
 
-   Niestety większość z~nas dorosłych nie ma już takiego przekonania, że moglibyśmy się Bogu podobać, że rzeczywiście jesteśmy dla Niego najpiękniejszym, najdoskonalszym i~najbardziej upragnionym stworzeniem. Właśnie w~ten sposób oszukuje nas szatan, a~my wierzymy w~jego kłamstwo, że nasze grzechy, słabości i~podłości są czymś, co określa naszą tożsamość i~przyszłość."
+   Niestety większość z~nas dorosłych nie ma już takiego przekonania, że moglibyśmy się Bogu podobać, że rzeczywiście jesteśmy dla Niego najpiękniejszym, najdoskonalszym i~najbardziej upragnionym stworzeniem. Właśnie w~ten sposób oszukuje nas szatan, a~my wierzymy w~jego kłamstwo, że nasze grzechy, słabości i~podłości są czymś, co określa naszą tożsamość i~przyszłość.
 
    -- o. A. Szustak -- Osioł w~Raju
 
 Grzech to ten element naszego życia, z~którym będziemy się zmagać już do końca naszego przebywania na ziemi. Istotne jest to, żeby swoją grzeszną naturę zaakceptować, ale jednocześnie wciąż robić wszystko, by te konkretne skłonności w~sobie zwalczać. Sami jednak nie będziemy w~stanie sobie z~tym poradzić.
 
-.. warning:: Bardzo ważne jest odpowiednie wyjaśnienie tego pojęcia, by nie zostało ono przez uczestników źle zrozumiane. Skłonność do grzechu KKK opisuje w~następujący sposób: "Człowiek... za poduszczeniem Złego, już na początku historii nadużył swojej wolności". Uległ pokusie i~popełnił zło. Zachowuje pragnienie dobra, ale jego natura nosi ranę grzechu pierworodnego. Stał się skłonny do zła i~podatny na błąd: Człowiek jest wewnętrznie rozdarty. Z~tego też powodu całe życie ludzi, czy to jednostkowe, czy zbiorowe, przedstawia się jako wałka, i~to walka dramatyczna, między dobrem i~złem, między światłem i~ciemnością." (KKK 1707). Zaakceptowanie swojej grzesznej natury oznacza zgodę na to, że całe moje życie jest walką między dobrem a~złem, na to, że na ziemi wciąż powinien dokonywać się w~nas proces nawrócenia. Akceptuję to, że nie jestem idealny, jednocześnie wciąż do tego ideału dążąc i~powierzając się na tej drodze Bogu. Muszę przy tym pamiętać, że popełniam grzechy, grzech jest częścią mojej tożsamości, ale nie wypełnia jej w~całości.
+.. warning:: Bardzo ważne jest odpowiednie wyjaśnienie tego pojęcia, by nie zostało ono przez uczestników źle zrozumiane. Skłonność do grzechu KKK opisuje w~następujący sposób: "Człowiek... za poduszczeniem Złego, już na początku historii nadużył swojej wolności". Uległ pokusie i~popełnił zło. Zachowuje pragnienie dobra, ale jego natura nosi ranę grzechu pierworodnego. Stał się skłonny do zła i~podatny na błąd: "Człowiek jest wewnętrznie rozdarty. Z~tego też powodu całe życie ludzi, czy to jednostkowe, czy zbiorowe, przedstawia się jako walka, i~to walka dramatyczna, między dobrem i~złem, między światłem i~ciemnością." (KKK 1707). Zaakceptowanie swojej grzesznej natury oznacza zgodę na to, że całe moje życie jest walką między dobrem a~złem, na to, że na ziemi wciąż powinien dokonywać się w~nas proces nawrócenia. Akceptuję to, że nie jestem idealny, jednocześnie wciąż do tego ideału dążąc i~powierzając się na tej drodze Bogu. Muszę przy tym pamiętać, że popełniam grzechy, grzech jest częścią mojej tożsamości, ale nie wypełnia jej w~całości.
 
 Przeczytajmy:
 
@@ -145,11 +145,11 @@ Warto zrobić tu jakąś burzę mózgów, mapę myśli i~spisać to wszystko, co
 2. "Nigdy nie nauczę się grać na gitarze." => "Jeśli będę systematycznie ćwiczyć, wkrótce nauczę się grać na gitarze."
 3. "Nie jestem interesującą osobą, więc lepiej nie będę się odzywał." => "Jestem jedyną i~niepowtarzalną osobą, jeśli odważę się częściej odzywać przy innych ludziach, będę mógł ukazać swoje interesujące wnętrze."
 
-Niemożliwe jest wznoszenie się ponad mury bez Jezusa - tylko On jest w~stanie każdą naszą słabość nie tylko pokonać, ale przemienić w~coś dobrego. To On dziś staje przy mnie i~mówi, że chce zjeść ze mną kolację w~moim domu. Jezus nie chce porywać nas z~tego świata - chce wejść w~nasz świat, w~nim się zatrzymać i~w nim z~nami pozostać. W~doskonały sposób ujęła to bł. Matka Teresa z~Kalkuty (tekst ten zamieszczony jest w~notatniku):
+Niemożliwe jest wznoszenie się ponad mury bez Jezusa - tylko On jest w~stanie każdą naszą słabość nie tylko pokonać, ale przemienić w~coś dobrego. To On dziś staje przy mnie i~mówi, że chce zjeść ze mną kolację w~moim domu. Jezus nie chce porywać nas z~tego świata - chce wejść w~nasz świat, w~nim się zatrzymać i~w nim z~nami pozostać. W~doskonały sposób ujął to św. Franciszek Salezy (tekst ten zamieszczony jest w~notatniku):
 
    Ten sam nieskończenie dobry i~miłosierny Bóg, który opiekuje się tobą dzisiaj, będzie się tobą opiekował także jutro i~każdego następnego dnia. Albo odwróci od ciebie cierpienie, albo da ci siłę do jego przetrwania. Dlatego zachowaj spokój i~odrzuć od siebie cały strach, bojaźń i~niepokój, który podpowiada ci twoja wyobraźnia.
 
-   -- bł. Matka Teresa z~Kalkuty
+   -- św. Franciszek Salezy
 
 Dostrzec horyzont
 =================
@@ -166,7 +166,7 @@ Spróbujmy na chwilę uruchomić wyobraźnię. Zamknijmy oczy i~spróbujmy przyw
    | W~dowolnie wybranym czasie.
    |
    | Odległość od horyzontu,
-   | Bezwładna z~racji przypuszczeń,
+   | Bezładna z~racji przypuszczeń,
    | Pozwala obserwującym,
    | Nabierać kolejnych złudzeń,
    | I~zmieniać je w~przekonania,
@@ -178,15 +178,15 @@ Spróbujmy na chwilę uruchomić wyobraźnię. Zamknijmy oczy i~spróbujmy przyw
    | Wiodą w~przód, ślady stóp.
    |
    | Cierpliwie kusząc z~oddali,
-   | Tych którzy chcieli by przebrnąć,
+   | Tych, którzy chcieliby przebrnąć,
    | Odwieczną w~swej własnej skali,
    | I~rozciągłości odległość,
-   | Horyzont tkwi nie wzruszenie,
+   | Horyzont tkwi niewzruszenie,
    | W~bezbronnej oka źrenicy,
    | Pozostawiając nadzieję,
-   | Zbyt wielka na jedno życie.
+   | Zbyt wielką na jedno życie.
 
-   --  Raz, dwa, trzy -- Dalej niż sięga myśl
+   -- Raz Dwa Trzy -- Dalej niż sięga myśl
 
 * Jaki ten obraz jest?
 
@@ -196,9 +196,9 @@ Spróbujmy na chwilę uruchomić wyobraźnię. Zamknijmy oczy i~spróbujmy przyw
 
 * Czym charakteryzuje się horyzont?
 
-Horyzont to "miejsce", gdzie niebo styka się z~ziemią - obraz piękny i~wyjątkowy. Można go potraktować jako alegorię naszego życia, które powinniśmy przeżywać mocno stąpając po ziemi jednocześnie mając wciąż przed oczami perspektywę nieba. To wizja, która nieustannie powinna rodzić w~nas zachwyt.
+Horyzont to "miejsce", gdzie niebo styka się z~ziemią - obraz piękny i~wyjątkowy. Można go potraktować jako alegorię naszego życia, które powinniśmy przeżywać, mocno stąpając po ziemi, jednocześnie mając wciąż przed oczami perspektywę nieba. To wizja, która nieustannie powinna rodzić w~nas zachwyt.
 
-* Czy mam doświadczenie sytuacji, w~której początkowe trudności, cierpienia przerodziły się w~coś dobrego, które postrzegam, jako owoc Bożej ingerencji?
+* Czy mam doświadczenie sytuacji, w~której początkowe trudności, cierpienia przerodziły się w~coś dobrego, które postrzegam jako owoc Bożej ingerencji?
 
 * Co to była za sytuacja?
 
@@ -207,7 +207,7 @@ Horyzont to "miejsce", gdzie niebo styka się z~ziemią - obraz piękny i~wyjąt
 Wyjątkowe spotkanie
 ===================
 
-Spotkania są ważnym elementem naszego życia. Trudno jest nam sobie w~ogóle wyobrazić życie bez wyjątkowych osób, z~którymi możemy się widywać, rozmawiać, przeżywać dobre i~wartościowe chwile. Spróbujmy teraz przypomnieć sobie jedno wyjątkowe spotkanie, które było dla nas na tyle ważne, że zapadło nam głęboko w~pamięć. Spróbujmy korzystając z~tabelki, która znajduje się w~naszych notatnikach, przypomnieć sobie i~wypisać elementy, które były dla nas najistotniejsze w~tym spotkaniu:
+Spotkania są ważnym elementem naszego życia. Trudno jest nam sobie w~ogóle wyobrazić życie bez wyjątkowych osób, z~którymi możemy się widywać, rozmawiać, przeżywać dobre i~wartościowe chwile. Spróbujmy teraz przypomnieć sobie jedno wyjątkowe spotkanie, które było dla nas na tyle ważne, że zapadło nam głęboko w~pamięć. Spróbujmy, korzystając z~tabelki, która znajduje się w~naszych notatnikach, przypomnieć sobie i~wypisać elementy, które były dla nas najistotniejsze w~tym spotkaniu:
 
 * Z~kim się spotkałem?
 
@@ -225,7 +225,7 @@ Jezus w~ciągu całego swojego ziemskiego życia spotykał wielu ludzi - przebyw
 
    Gdy to mówił do nich, pewien zwierzchnik [synagogi] przyszedł do Niego i, oddając pokłon, prosił: «Panie, moja córka dopiero co skonała, lecz przyjdź i~włóż na nią rękę, a~żyć będzie». Jezus wstał i~wraz z~uczniami poszedł za nim. Wtem jakaś kobieta, która dwanaście lat cierpiała na krwotok, podeszła z~tyłu i~dotknęła się frędzli Jego płaszcza. Bo sobie mówiła: Żebym się choć Jego płaszcza dotknęła, a~będę zdrowa. Jezus obrócił się, i~widząc ją, rzekł: «Ufaj, córko! Twoja wiara cię ocaliła». I~od tej chwili kobieta była zdrowa. Gdy Jezus przyszedł do domu zwierzchnika i~zobaczył fletnistów oraz tłum zgiełkliwy, rzekł: «Usuńcie się, bo dziewczynka nie umarła, tylko śpi». A~oni wyśmiewali Go. Skoro jednak usunięto tłum, wszedł i~ujął ją za rękę, a~dziewczynka wstała. Wieść o~tym rozeszła się po całej tamtejszej okolicy.
 
-   -- Mt 9,18-25
+   -- Mt 9,18-26
 
 * Co wydarzyło się w~czasie tego spotkania?
 
@@ -235,12 +235,12 @@ Jezus w~ciągu całego swojego ziemskiego życia spotykał wielu ludzi - przebyw
 
 * Czy widzę jakiś związek tego spotkania z~innymi, które przed chwilą wymieniliśmy?
 
-Każde spotkanie Jezusa z~człowiekiem jest wyjątkowe - każde przebiega inaczej, każde ma inny skutek. Jezus każdego traktuje indywidualnie (nawet kiedy uzdrawia, to każdego w~inny sposób). Dokładnie tak samo dzieje się w~naszym życiu. Moja relacja z~Jezusem jest taka, jakiej nie ma nikt inny, moje spotkania z~nim są jedyne i~niepowtarzalne. Przygoda z~Jezusem zawsze zaczyna się od spotkania, dialogu. Dokładnie to będzie miało miejsce na dzisiejszej modlitwie wieczornej. Dobrze jest przygotować się na to spotkanie, uświadomić sobie, jakie ograniczenia, jakie małości i~słabości chcę Jemu powierzyć tak, by to On je przemienił w~nieograniczone możliwości.
+Każde spotkanie Jezusa z~człowiekiem jest wyjątkowe - każde przebiega inaczej, każde ma inny skutek. Jezus każdego traktuje indywidualnie (nawet kiedy uzdrawia, to każdego w~inny sposób). Dokładnie tak samo dzieje się w~naszym życiu. Moja relacja z~Jezusem jest taka, jakiej nie ma nikt inny, moje spotkania z~Nim są jedyne i~niepowtarzalne. Przygoda z~Jezusem zawsze zaczyna się od spotkania, dialogu. Dokładnie to będzie miało miejsce na dzisiejszej modlitwie wieczornej. Dobrze jest przygotować się na to spotkanie, uświadomić sobie, jakie ograniczenia, jakie małości i~słabości chcę Jemu powierzyć tak, by to On je przemienił w~nieograniczone możliwości.
 
 Zastosowanie
 ============
 
-Jedyne, co można zrobić z~naszymi ograniczeniami, to oddać je bardzo konkretnie Jezusowi. Niech to będzie zastosowaniem z~dzisiejszego spotkania. Zróbmy to  w~modlitwie indywidualnej (można w~czasie dzisiejszej adoracji) rozpoczynając za każdym razem od słów: "W~imię Jezusa, rezygnuję z~przyjmowania za prawdę, że...", a~następnie powierzając Mu swoich możliwość poprzez wyrażenie: "Jezu Chryste, z~Tobą i~dla Ciebie chcę przyjąć, że..." Jest to oczywiście propozycja (bo przecież już doszliśmy do tego, że każde spotkanie z~Jezusem, każda modlitwa jest wyjątkowa i~niepowtarzalna).
+Jedyne, co można zrobić z~naszymi ograniczeniami, to oddać je bardzo konkretnie Jezusowi. Niech to będzie zastosowaniem z~dzisiejszego spotkania. Zróbmy to  w~modlitwie indywidualnej (można w~czasie dzisiejszej adoracji), rozpoczynając za każdym razem od słów: "W~imię Jezusa, rezygnuję z~przyjmowania za prawdę, że...", a~następnie powierzając Mu swoje możliwości poprzez wyrażenie: "Jezu Chryste, z~Tobą i~dla Ciebie chcę przyjąć, że..." Jest to oczywiście propozycja (bo przecież już doszliśmy do tego, że każde spotkanie z~Jezusem, każda modlitwa jest wyjątkowa i~niepowtarzalna).
 
 Modlitwa
 ========
@@ -266,7 +266,7 @@ Skrypt o~samoograniczających przekonaniach - do zapoznania się dla animatora p
 
    Drugim elementem poczucia własnej wartości jest świadomość, że zasługuję. Ludzie, którzy wiedzą, że zasługują na szczęście w~życiu, i~wierzą, że zasługują na nagrody za swoje działanie, nagrody te z~reguły zdobywają. Ludzie, którzy wewnętrznie przekonani są o~swojej małej wartości, nie mają wiary w~siebie i~automatycznie z~góry stawiają się w~pozycji przegranych. Ten aspekt poczucia własnej wartości był w~historii często wykorzystywany do manipulowania ludźmi. Przez wmawianie człowiekowi, jak bardzo jest marnym i~niedoskonałym stworzeniem, rozwija się przekonanie, że nie zasługuje on na nagrody wynikające z~jego pracy. Dlatego oczekuje się od niego, że owoce swojej pracy odda tym, którzy nim manipulują (i którzy tylko na to czekają).
 
-   Ludzie zewnętrznie sterowani, o~których była mowa w~rozdziale 5, dobrowolnie oddają innym prawo oceniania, w~jakim stopniu zasługują na nagrody oferowane przez życie. Odzyskanie tego prawa może nastąpić poprzez podniesienie poczucia własnej wartości. Przeprogramowanie na "zasługuję" nie może być jednak skutecznie wykonane za pomocą zwykłej propagandy, jak to często obserwuje się w~Ameryce. Nauczenie się mówienia "jestem genialny" samo w~sobie nie rozwiązuje problemu, jeśli nie kryją się za tym rzeczywiste umiejętności, czyli "potrafię". Musi wystąpić równowaga między "potrafię" i~"zasługuję".
+   Ludzie zewnętrznie sterowani dobrowolnie oddają innym prawo oceniania, w~jakim stopniu zasługują na nagrody oferowane przez życie. Odzyskanie tego prawa może nastąpić poprzez podniesienie poczucia własnej wartości. Przeprogramowanie na "zasługuję" nie może być jednak skutecznie wykonane za pomocą zwykłej propagandy, jak to często obserwuje się w~Ameryce. Nauczenie się mówienia "jestem genialny" samo w~sobie nie rozwiązuje problemu, jeśli nie kryją się za tym rzeczywiste umiejętności, czyli "potrafię". Musi wystąpić równowaga między "potrafię" i~"zasługuję".
 
    Należy tutaj podkreślić, że wysokie poczucie własnej wartości nie oznacza zarozumialstwa, a~przeciwnie, zarozumiałość oraz kompleksy wyższości są objawami niskiego poczucia własnej wartości i~usiłowaniem kompensowania jego braku. Doktor Nathaniel Branden odkrył, że poczucie własnej wartości nie jest wrodzoną i~niezmienną cechą człowieka. Można je doskonalić i~ćwiczyć, podobnie jak wykonując ćwiczenia fizyczne, rozwija się mięśnie. Tak jak praktycznie nie ma limitu rozwijania swoich zdolności fizycznych, tak proces podnoszenia poczucia własnej wartości nie ma ograniczeń. Każdy z~nas może nieustannie rozwijać poczucie własnej wartości, odkrywając coraz ciekawsze i~piękniejsze aspekty swojego JA. Nie ma osoby, która nie mogłaby skorzystać z~rozwijania "mięśni intelektualnych", wystarczy tylko zrozumieć, na czym to zjawisko polega i~poznać ćwiczenia, które służą rozwojowi tych "mięśni".
 
@@ -280,7 +280,7 @@ Skrypt o~samoograniczających przekonaniach - do zapoznania się dla animatora p
 
    Pamiętam, jak jeszcze będąc na studiach, zrobiłem prawo jazdy, bo była okazja, ale nie jeździłem samochodem z~tej prostej przyczyny, że go nie miałem. Kiedy moja siostra kupiła wreszcie małego fiata, miałem okazję popisać się swoimi umiejętnościami. Na wszelki wypadek koleżanka siostry jechała za mną drugim samochodem. Jedziemy, wszystko pięknie, ale w~pewnym momencie widzę w~lusterku, że koleżanka macha mi ręką. Zatrzymałem samochód, ona też się zatrzymała. Wysiadam, idę do niej: "Co się stało?". A~ona mówi, że nic, wszystko dobrze, tylko tak mi po prostu machała. No to jedziemy dalej, ale już trochę jakby jestem speszony. Po wrzuceniu jedynki samochód gaśnie. Mówię sobie: "Spokojnie". Jeszcze raz, znowu gaśnie. Za trzecim razem ruszam na jedynce. Wrzucam dwójkę — znowu gaśnie. Robię się coraz bardziej nerwowy, ale nie załamuję się. Wreszcie jadę na trójce. Dziwnie ciężko się jakoś jedzie...
 
-   Jak się później okazało, nawyki miałem od początku aż za dobre — wysiadając, odruchowo zaciągnąłem ręczny hamulec, tylko go potem zapomniałem zwolnić i~pół Łodzi przejechałem na ręcznym hamulcu! Podobnie jest z~samoograniczającymi wierzeniami — można z~nimi żyć i~można nawet nie zauważyć, że nas hamują. Trochę ciężko się tylko jedzie.Wielu ludzi żyje z~"zaciągniętym ręcznym hamulcem". Następnym razem, kiedy ktoś Ci się będzie skarżył, że mu się ciężko żyje, przyjrzyj się, gdzie ma zaciągnięty ręczny hamulec.
+   Jak się później okazało, nawyki miałem od początku aż za dobre — wysiadając, odruchowo zaciągnąłem ręczny hamulec, tylko go potem zapomniałem zwolnić i~pół Łodzi przejechałem na ręcznym hamulcu! Podobnie jest z~samoograniczającymi wierzeniami — można z~nimi żyć i~można nawet nie zauważyć, że nas hamują. Trochę ciężko się tylko jedzie. Wielu ludzi żyje z~"zaciągniętym ręcznym hamulcem". Następnym razem, kiedy ktoś Ci się będzie skarżył, że mu się ciężko żyje, przyjrzyj się, gdzie ma zaciągnięty ręczny hamulec.
 
 **"Dobra" pamięć**
 
@@ -292,11 +292,11 @@ Skrypt o~samoograniczających przekonaniach - do zapoznania się dla animatora p
 
 **Prawo oczekiwania**
 
-   Czegokolwiek z~przekonaniem oczekujemy, staje się to naszą samospełniającą przepowiednią. W~czasie wojny wróżka przepowiedziała mojej mamie, że będzie miała troje dzieci i~że drugi raz wyjdzie za mąż. Pamiętam, że wróżba ta była często, niby w~żartach, w~domu opowiadana. Mam szczęście być tym trzecim dzieckiem i~ani jednego więcej rodzice nie mieli. Po śmierci ojca, mając prawie 70 lat, mama wyszła drugi raz za mąż, zupełnie bez sensu, bo natychmiast się rozwiodła. Czy wróżka miała zdolność przepowiadania przyszłości, czy też zasiała w~umyśle mojej mamy pewien plan życiowy?"Tereska się boi pieska" zdaje się być niewinnym wierszykiem, ale moja siostra, Teresa, panicznie bała się psów. Tak się składa, że moja żona, Teresa, też boi się psów. Są ludzie, którzy zawsze w~listopadzie mają grypę — tak jakby  bakterie czekały cierpliwie na listopad i~hyc — "a nie mówiłem?" — jest grypa. Czy widząc czarnego kota, oczekujesz nieszczęścia? Jeśli tak, to zgodnie z~prawem oczekiwania, możesz nieszczęścia naprawdę oczekiwać! Mówią, że jeśli wierzysz, że coś potrafisz, albo jeśli wierzysz, że nie potrafisz, to w~obu przypadkach masz rację. Umysły nasze w~zadziwiający sposób powodują, że zdarzenia, których oczekujemy, spełniają się. Od nas tylko zależy, czy oczekiwać będziemy pozytywnych, czy negatywnych zdarzeń. Tajemnica polega na tym, żeby zawsze oczekiwać czego chcemy, a~nie czego nie chcemy.
+   Czegokolwiek z~przekonaniem oczekujemy, staje się to naszą samospełniającą przepowiednią. W~czasie wojny wróżka przepowiedziała mojej mamie, że będzie miała troje dzieci i~że drugi raz wyjdzie za mąż. Pamiętam, że wróżba ta była często, niby w~żartach, w~domu opowiadana. Mam szczęście być tym trzecim dzieckiem i~ani jednego więcej rodzice nie mieli. Po śmierci ojca, mając prawie 70 lat, mama wyszła drugi raz za mąż, zupełnie bez sensu, bo natychmiast się rozwiodła. Czy wróżka miała zdolność przepowiadania przyszłości, czy też zasiała w~umyśle mojej mamy pewien plan życiowy? "Tereska się boi pieska" zdaje się być niewinnym wierszykiem, ale moja siostra, Teresa, panicznie bała się psów. Tak się składa, że moja żona, Teresa, też boi się psów. Są ludzie, którzy zawsze w~listopadzie mają grypę — tak jakby  bakterie czekały cierpliwie na listopad i~hyc — "a nie mówiłem?" — jest grypa. Czy widząc czarnego kota, oczekujesz nieszczęścia? Jeśli tak, to zgodnie z~prawem oczekiwania, możesz nieszczęścia naprawdę oczekiwać! Mówią, że jeśli wierzysz, że coś potrafisz, albo jeśli wierzysz, że nie potrafisz, to w~obu przypadkach masz rację. Umysły nasze w~zadziwiający sposób powodują, że zdarzenia, których oczekujemy, spełniają się. Od nas tylko zależy, czy oczekiwać będziemy pozytywnych, czy negatywnych zdarzeń. Tajemnica polega na tym, żeby zawsze oczekiwać czego chcemy, a~nie czego nie chcemy.
 
 **Genialne szczury**
 
-   "Jeśli prawo oczekiwania jest prawdziwe, to dlaczego nie sprawdzić go na szczurach?" — mógłby ktoś zażartować. Okazuje się, że to nie żarty, bo na Harvardzie dokładnie taki eksperyment wykonano. Trzy grupy studentów trenowały trzy grupy szczurów w~przechodzeniu przez labirynt. Mierzono przy tym, jak szybko szczury uczyły się znajdywać najkrótszą drogę przez labirynt do pożywienia. Pierwszej grupie studentów dano grupę szczurów, które określono jako "genialne". Miały one mieć wyjątkowe zdolności uczenia się. Druga grupa studentów otrzymała szczury "przeciętne", a~trzecia — szczury "niedorozwinięte umysłowo". W~czasie eksperymentu obserwowano nie tylko szczury, ale przede wszystkim studentów, którzy je trenowali. Zauważono, że studenci uczący szczury "głupie" komentowali ich wysiłki przejścia przez labirynt takimi stwierdzeniami, jak: "No, gdzie ty, idioto, wchodzisz", "Rusz się, ślamazaro", "Och, ty przygłupie" itd. Natomiast opiekunowie "genialnych" szczurów gładzili je i~zachęcali, używając przy domków w~rodzaju "błyskawica", "Einstein" czy "szybki Gonzales". Rzeczywiście, wyniki w~trzech grupach były wyraźnie różne: najszybciej uczyły się szczury "genialne", potem te "normalne", a~najgorzej wypadły szczury "głupie". Co w~tym dziwnego? Przede wszystkim to, że tak naprawdę wszystkie szczury były jednakowe, a~to tylko studentów poinformowano, że mają one różne zdolności. Jedyną różnicą między trzema grupami były oczekiwania trenerów
+   "Jeśli prawo oczekiwania jest prawdziwe, to dlaczego nie sprawdzić go na szczurach?" — mógłby ktoś zażartować. Okazuje się, że to nie żarty, bo na Harvardzie dokładnie taki eksperyment wykonano. Trzy grupy studentów trenowały trzy grupy szczurów w~przechodzeniu przez labirynt. Mierzono przy tym, jak szybko szczury uczyły się znajdywać najkrótszą drogę przez labirynt do pożywienia. Pierwszej grupie studentów dano grupę szczurów, które określono jako "genialne". Miały one mieć wyjątkowe zdolności uczenia się. Druga grupa studentów otrzymała szczury "przeciętne", a~trzecia — szczury "niedorozwinięte umysłowo". W~czasie eksperymentu obserwowano nie tylko szczury, ale przede wszystkim studentów, którzy je trenowali. Zauważono, że studenci uczący szczury "głupie" komentowali ich wysiłki przejścia przez labirynt takimi stwierdzeniami, jak: "No, gdzie ty, idioto, wchodzisz", "Rusz się, ślamazaro", "Och, ty przygłupie" itd. Natomiast opiekunowie "genialnych" szczurów gładzili je i~zachęcali, używając przydomków w~rodzaju "błyskawica", "Einstein" czy "szybki Gonzales". Rzeczywiście, wyniki w~trzech grupach były wyraźnie różne: najszybciej uczyły się szczury "genialne", potem te "normalne", a~najgorzej wypadły szczury "głupie". Co w~tym dziwnego? Przede wszystkim to, że tak naprawdę wszystkie szczury były jednakowe, a~to tylko studentów poinformowano, że mają one różne zdolności. Jedyną różnicą między trzema grupami były oczekiwania trenerów.
 
 **Genialni uczniowie**
 

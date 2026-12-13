@@ -22,25 +22,25 @@ Modlitwa do Ducha Świętego z~prośbą o~jego światło i~prowadzenie na czas t
 Wprowadzenie
 ============
 
-Tematem rekolekcje jest "Wolność". Pojęcie to jest bardzo szerokie i~pozostawia olbrzymią swobodę interpretacji. Dlatego, aby lepiej się rozumieć, postaramy się zastanowić nad tym, czym dla nas jest wolność? Jaka jest definicja wolności odpowiadająca naszemu doświadczeniu, światopoglądowi, wierze...
+Tematem rekolekcji jest "Wolność". Pojęcie to jest bardzo szerokie i~pozostawia olbrzymią swobodę interpretacji. Dlatego, aby lepiej się rozumieć, postaramy się zastanowić nad tym, czym dla nas jest wolność? Jaka jest definicja wolności odpowiadająca naszemu doświadczeniu, światopoglądowi, wierze...
 
-Czym dla mnie osobiście	jest wolność?
+Czym dla mnie osobiście jest wolność?
 =====================================
 
 .. note:: W~grupach młodszych przed tworzeniem "indywidualnych definicji wolności" proponuję użyć metody "słoneczko" zadając pytanie: "Z~czym mi się kojarzy wolność?". Można też (w~przypadku trudności ze~zdefiniowaniem tego słowa) poprosić o~to by narysowali lub w~inny sposób wyrazili co kojarzy się im ze słowem wolność. A~dopiero później przechodzimy do tworzenia indywidualnych definicji – jak poniżej.
 
-Każdy uczestnik grupy stara się zapisać na kartce swoją definicję wolności. Następnie prezentuje ją na forum. Grupa wspólnie stara się zastanowić czym wolność jest, ewentualnie czym nie jest (jeśli pojawią się zdania, z~którymi reszta grupy się nie zgodzi). Można zadawać pytania, jednak nie należy prowadzić wielkich dyskusji.
+Każdy uczestnik grupy stara się zapisać na kartce swoją definicję wolności. Następnie prezentuje ją na forum. Grupa wspólnie stara się zastanowić, czym wolność jest, ewentualnie czym nie jest (jeśli pojawią się zdania, z~którymi reszta grupy się nie zgodzi). Można zadawać pytania, jednak nie należy prowadzić wielkich dyskusji.
 
 .. warning:: Nie tworzymy jednej definicji wolności dla całej grupy. Każdy ma mieć **"Swoją"** definicję. Każdy z~uczestników, ma prawo do swojej definicji i~nikogo nie należy przekonywać, żeby zmieniał zdanie.
 
 Po wypowiedzeniu się wszystkich uczestników przechodzimy do dalszej części spotkania, zaznaczając jednak, że każdy może zmodyfikować swoją definicję w~czasie spotkania.
 
-Jak kościół rozumie wolność?
+Jak Kościół rozumie wolność?
 ============================
 
 KKK podaje następującą definicję wolności:
 
-    Wolność jest zakorzenioną w~rozumie i~woli możliwością działania lub niedziałania, czynienia tego lub czegoś innego, a~więc podejmowania przez siebie dobrowolnych działań. Dzięki wolnej woli każdy decyduje o~sobie."
+    Wolność jest zakorzenioną w~rozumie i~woli możliwością działania lub niedziałania, czynienia tego lub czegoś innego, a~więc podejmowania przez siebie dobrowolnych działań. Dzięki wolnej woli każdy decyduje o~sobie.
 
     -- Katechizm Kościoła Katolickiego 1731
 
@@ -79,7 +79,7 @@ Bóg dał nam wolność, ale nie dał nam wszechmocy. Wszechmoc zarezerwował dl
 
     Wie Bóg, że gdy spożyjecie owoc z~tego drzewa otworzą się wam oczy i~tak jak Bóg będziecie znali dobro i~zło.
 
-    -- Rdz 3, 5
+    -- Rdz 3,5
 
 Tę obietnicę wszechmocy - możliwość robienia wszystkiego, przekraczania granic, chęć bycia jak Bóg - nazwali ludzie "wolnością".
 
@@ -87,7 +87,7 @@ Tę obietnicę wszechmocy - możliwość robienia wszystkiego, przekraczania gra
 
     Wszystko mi wolno, ale nie wszystko przynosi korzyść. Wszystko mi wolno, ale ja niczemu nie oddam się w~niewolę.
 
-    -- 1 Kor 6, 12
+    -- 1 Kor 6,12
 
 * Jak rozumiem te słowa?
 
@@ -95,25 +95,25 @@ Tę obietnicę wszechmocy - możliwość robienia wszystkiego, przekraczania gra
 
 Zauważmy, że św. Paweł pisze tu "wszystko mi wolno", a~nie "wszystko mogę". Jest więc różnica między tym, że mamy wolną wolę, a~tym, że możemy wszystko. Nie możemy wszystkiego - mamy ograniczone możliwości tzn. nie jesteśmy wszechmocni. Należy odróżnić określenia "wszystko mi wolno" i~"wszystko mogę".
 
-* Czego zatem nie mogę choć mi wolno?
+* Czego zatem nie mogę, choć mi wolno?
 
-* Czy podejmując wybór myślę o~tym, jakie mogą być konsekwencje?
+* Czy podejmując wybór, myślę o~tym, jakie mogą być konsekwencje?
 
 * Czy w~życiu kieruję się postawą "mogę", czy raczej "wolno mi"?
 
 Poniżej jeszcze kilka fragmentów Nowego Testamentu na temat wolności i~niewoli.
 
-    Każdy kto popełnia grzech jest niewolnikiem grzechu.
+    Każdy, kto popełnia grzech, jest niewolnikiem grzechu.
 
     -- J 8,34
 
-    To wiedzcie, że dla zniszczenia grzesznego ciała dawny nasz człowiek został razem z~Nim ukrzyżowany po to, byśmy już więcej nie byli w~niewoli grzechu. [...] Niech więc grzech nie króluje w~waszym śmiertelnym ciele, poddając was swoim pożądliwościom. [...] Albowiem grzech nie powinien nad Wami panować. [...] Kiedy bowiem byliście niewolnikami grzechu byliście wolni od służby sprawiedliwości. Jakiż jednak pożytek mieliście wówczas z~tych czynów, których się teraz wstydzicie? Przecież końcem ich jest śmierć.
+    To wiedzcie, że dla zniszczenia grzesznego ciała dawny nasz człowiek został razem z~Nim ukrzyżowany po to, byśmy już więcej nie byli w~niewoli grzechu. [...] Niech więc grzech nie króluje w~waszym śmiertelnym ciele, poddając was swoim pożądliwościom. [...] Albowiem grzech nie powinien nad Wami panować. [...] Kiedy bowiem byliście niewolnikami grzechu, byliście wolni od służby sprawiedliwości. Jakiż jednak pożytek mieliście wówczas z~tych czynów, których się teraz wstydzicie? Przecież końcem ich jest śmierć.
 
-    -- Rz 6,7.12.14.20
+    -- Rz 6,6.12.14.20-21
 
 * Czy patrzyłem kiedyś tak na własną wolność?
 
-* Czy mam takie doświadczenie o~jakim pisze św. Paweł?
+* Czy mam takie doświadczenie, o~jakim pisze św. Paweł?
 
 Podsumowanie uczestników
 ========================
@@ -133,7 +133,7 @@ Przeczytajmy:
 
     Ku wolności wyswobodził nas Chrystus. A~zatem trwajcie w~niej i~nie poddawajcie się na nowo pod jarzmo niewoli.
 
-    -- Gal 5,1
+    -- Ga 5,1
 
 * Czy potrafię spojrzeć na Jezusa, jako na osobę, dzięki której mogę być wolny?
 
@@ -143,7 +143,7 @@ Przeczytajmy:
 
     Jeżeli będziecie trwać w~nauce mojej, będziecie prawdziwie moimi uczniami i~poznacie prawdę, a~prawda was wyzwoli.
 
-    -- J 8,31
+    -- J 8,31-32
 
 * Czy staram się poznać prawdę o~Bogu i~o~sobie samym?
 
@@ -154,4 +154,4 @@ Przeczytajmy:
 Modlitwa
 ========
 
-Modlitwa dziękczynna za dar wolności. Każdy z~uczestników może powiedzieć (bazując na swojej definicji) za co dokładnie dziękuje – za jaką wolność. Czym ona dla niego jest.
+Modlitwa dziękczynna za dar wolności. Każdy z~uczestników może powiedzieć (bazując na swojej definicji), za co dokładnie dziękuje – za jaką wolność. Czym ona dla niego jest.
