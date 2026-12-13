@@ -1,19 +1,19 @@
-Réunion 1. - “Sur le Rivage du Mystère”
-***************************************
+Rencontre 1. - “Sur le Rivage du Mystère”
+*****************************************
 
 .. tags:: contenu|priere|Prière, contenu|spiritualite|Spiritualité, contenu|verite|Vérité, contenu|recherche|Recherche, methode|travail-sur-image|Travail sur image, methode|travail-en-groupes|Travail en groupes, type|atelier|Atelier
 
-Objectif de la réunion
-======================
+Objectif de la rencontre
+========================
 
-Les réunions en groupes “Sur le Rivage” ont pour but principal de créer un espace de dialogue et d'écoute mutuelle de la voix des autres membres de l'Église. Les conférences précédant les réunions ont été subordonnées à cet objectif : inspirer, créer une expérience commune à laquelle nous pourrons désormais nous référer ensemble.
+Les rencontres en groupes “Sur le Rivage” ont avant tout pour but de créer un espace de dialogue et d'écoute mutuelle de la voix des autres membres de l'Église. Les conférences qui précèdent les rencontres sont au service de ce but : inspirer, créer une expérience commune à laquelle nous pourrons maintenant nous référer ensemble.
 
-La prière d'aujourd'hui est une Prière du Seigneur développée. Nous voulons “chercher là où il semble que nous savons déjà tout”. L'objectif de cette réunion est d'explorer des espaces de notre vie spirituelle qui sont peut-être “devenus évidents” et, par un regard commun, d'y chercher quelque chose qui sera toujours vivifiant pour nous.
+La prière d'aujourd'hui est une prière du Notre Père développée. Nous voulons “chercher là où nous croyons déjà tout connaître”. Le but de cette rencontre est d'explorer des domaines de notre vie spirituelle qui sont peut-être “devenus évidents” et, en les regardant ensemble, d'y chercher quelque chose qui restera vivifiant pour nous.
 
-Constitution de la communauté - pourquoi sommes-nous sur le rivage ?
-====================================================================
+Former la communauté - pourquoi sommes-nous sur le rivage ?
+===========================================================
 
-Il y a un instant, lors de la conférence, nous avons entendu parler de millions d'offres qui rivalisent pour notre temps et chacune promet d'être importante. Cependant, nous avons choisi d'être ici - pourquoi ? Utilisons la réponse à cette question pour mieux nous connaître.
+Pendant la conférence, nous venons d'entendre parler des millions d'offres qui se disputent notre temps et qui prétendent toutes être importantes. Nous, pourtant, nous avons choisi d'être ici - pourquoi ? Servons-nous de la réponse à cette question pour faire un peu mieux connaissance.
 
 * Comment te décrirais-tu en 5 phrases ?
 
@@ -22,63 +22,63 @@ Il y a un instant, lors de la conférence, nous avons entendu parler de millions
 Limites floues
 ==============
 
-Nous avons beaucoup parlé aujourd'hui des limites que nous introduisons automatiquement dans notre vie. C'est souvent très raisonnable et utile. Essayons de faire un exercice ensemble.
+Nous avons beaucoup parlé aujourd'hui des limites que nous introduisons spontanément dans notre vie. C'est souvent très raisonnable et utile. Essayons de faire un exercice ensemble.
 
-.. note:: L'animateur sort les planches préparées avec des carrés de couleur. Les participants essaient d'arranger les couleurs dans l'ordre de la palette de couleurs en notant les numéros dans le carnet - la clé de réponse se trouve également dans le carnet.
+.. note:: L'animateur sort les planches préparées avec des carrés de couleur. Les participants essaient de remettre les couleurs dans l'ordre du spectre en notant les numéros dans leur carnet - le carnet contient aussi le corrigé.
 
 .. image:: kolory_tabela.*
    :align: center
 
-* Quels sentiments naissent en moi quand quelque chose qui est continu (spectre) a été fragmenté ?
+* Qu'est-ce que je ressens quand quelque chose de continu (un spectre) a été découpé en morceaux ?
 
-* Dans quelle mesure suis-je capable de reconstruire l'image de l'ensemble en regardant à travers les détails (fragments) ?
+* Dans quelle mesure suis-je capable de reconstituer l'image de l'ensemble à partir des détails (des fragments) ?
 
-.. note:: L'animateur sort les planches préparées avec des bandes de couleur. On y voit l'élément manquant du spectre que nous n'avions pas sur les carrés.
+.. note:: L'animateur sort les planches préparées avec des bandes de couleur. On y voit l'élément du spectre qui manquait dans les carrés.
 
 .. image:: kolory_gradient.*
    :align: center
 
 * Avons-nous été capables de remarquer qu'il manquait un élément important parmi les 30 carrés ?
 
-* Quelle expérience de la vie privée pourrions-nous comparer à l'exercice d'il y a un instant ?
+* Quelle expérience de notre vie personnelle pourrions-nous rapprocher de cet exercice ?
 
-Lorsque nous voulons connaître quelque chose, la vue d'ensemble et le détail sont tous deux importants. Diviser la question compliquée de l'histoire de la Pologne en fragments plus petits de 20 ans nous facilitera l'entrée dans les détails et une réelle connaissance approfondie des événements spécifiques. Cependant, nous ne devrions pas nous arrêter là - changer de perspective et aborder le sujet plus largement peut être critique pour voir les problèmes et les motifs récurrents.
+Quand nous voulons connaître quelque chose, la vue d'ensemble compte autant que le détail. Découper la question complexe de l'histoire de la Pologne en tranches de 20 ans nous aidera à entrer dans les détails et à acquérir une connaissance réelle et approfondie de chaque événement. Mais nous ne devrions pas nous arrêter là - changer de perspective et aborder le sujet plus largement peut être décisif pour voir les problèmes et les motifs qui reviennent.
 
-.. note:: C'est un bon endroit pour le témoignage de l'animateur. L'auteur des schémas a l'expérience des soi-disant “Écoles de Liturgie” où il s'est passionné pour les directives détaillées, a fait des dizaines de pages de notes, s'est “sensibilisé” (car principalement aux “erreurs”) à la liturgie paroissiale et… a perdu très fortement en même temps le sens de l'ensemble.
+.. note:: C'est un bon moment pour le témoignage de l'animateur. L'auteur des schémas a fait l'expérience des “Écoles de liturgie”, où il s'est passionné pour les règles détaillées, a pris des dizaines de pages de notes, est devenu “sensible” à la liturgie paroissiale (surtout à ses “erreurs”)... et a en même temps complètement perdu le sens de l'ensemble.
 
-* Que pouvons-nous tirer de cet exercice pour nous-mêmes dans l'espace de notre spiritualité ?
+* Que pouvons-nous tirer de cet exercice pour notre vie spirituelle ?
 
-Il en va de même pour la foi et la spiritualité. Si nous regardons les conversations sur la religion, elles concernent le plus souvent des questions très détaillées : Devrions-nous enseigner la religion à l'école ou dans les salles paroissiales ? La prise de médicaments rompt-elle le jeûne eucharistique ? Que se passe-t-il si, en récitant le chapelet, nous oublions un Je vous salue Marie ?
-Cependant, l'exploration excessive de tels détails n'augmente-t-elle pas les chances que quelque chose de beaucoup plus important nous échappe ?
+Il en va de même pour la foi et la spiritualité. Si nous regardons les conversations sur la religion, elles portent le plus souvent sur des questions très pointues : Faut-il enseigner la religion à l'école ou dans les salles paroissiales ? Prendre des médicaments rompt-il le jeûne eucharistique ? Que faire si, en récitant le chapelet, on saute un Je vous salue Marie ?
+Mais à force d'explorer ces détails, ne risquons-nous pas davantage de laisser échapper quelque chose de bien plus important ?
 
 Limites inexistantes
 ====================
 
 Lisons :
 
-    | “Seigneur, tu me sondes et me connais ;
-    | que je me lève ou m'asseye, tu le sais,
-    | tu perces de loin mes pensées ;
-    | que je marche ou me couche, tu le sens,
-    | mes chemins te sont tous familiers.
-    | La parole n'est pas encore sur ma langue,
-    | et voici, Seigneur, tu la sais tout entière.
-    | Tu me devances et me poursuis,
-    | tu mets sur moi ta main.
-    | Savoir prodigieux, qui me dépasse,
-    | hauteur que je ne puis atteindre.”
+    | “Tu me scrutes, Seigneur, et tu sais !
+    | Tu sais quand je m'assois, quand je me lève ;
+    | de très loin, tu pénètres mes pensées.
+    | Que je marche ou me repose, tu le vois,
+    | tous mes chemins te sont familiers.
+    | Avant qu'un mot ne parvienne à mes lèvres,
+    | déjà, Seigneur, tu le sais.
+    | Tu me devances et me poursuis, tu m'enserres,
+    | tu as mis la main sur moi.
+    | Savoir prodigieux qui me dépasse,
+    | hauteur que je ne puis atteindre !”
     |
     | -- Ps 139, 1-6
 
-Le psalmiste ne divise pas sa vie en “carrés”. Il n'y a pas en lui d'espace “religieux” et “ordinaire”. Il a une conscience profonde que Dieu imprègne toute sa vie.
+Le psalmiste ne découpe pas sa vie en “carrés”. Il n'y a pas chez lui d'espace “religieux” et d'espace “ordinaire”. Il a profondément conscience que Dieu pénètre toute sa vie.
 
-* À quel moment commence la prière ? À quel moment finit-elle ?
+* À quel moment commence la prière ? À quel moment se termine-t-elle ?
 
-* Nous décrivons comme “sacrées” les choses qui ont un lien avec notre religion. Quelles choses ou quels lieux sont notre sacrum ?
+* Nous appelons “sacrées” les choses qui ont un lien avec notre religion. Quelles choses ou quels lieux forment notre sacré ?
 
-* Au fil de la vie, notre profanum est-il devenu sacrum ? Quelles mesures peut-on prendre pour qu'il en soit ainsi ?
+* Au fil de notre vie, ce qui était profane est-il devenu sacré ? Que peut-on faire pour que cela arrive ?
 
-De nombreuses limites que nous avons définies dans notre vie nous servent - elles sont utiles. Par exemple, nous fonctionnons mieux lorsque nous fixons un temps pour la détente et le repos, car il y a moins de chances que nous y renoncions. Dieu lui-même, au moment de la création du monde, a fait des divisions importantes - il a séparé les eaux de la terre, le jour de la nuit, les jours ouvrables du septième jour. Cependant, nous avons introduit une partie de divisions qui ne nous servent plus - elles nous éloignent de la sagesse. Nous trouverons la nostalgie de l'absence de tension résultant de l'“affectation” chez Isaïe :
+Beaucoup de limites que nous avons fixées dans notre vie nous rendent service - elles sont utiles. Par exemple, nous fonctionnons mieux quand nous réservons un temps pour la détente et le repos, car nous risquons moins d'y renoncer. Dieu lui-même, lors de la création du monde, a fait d'importantes séparations - il a séparé les eaux de la terre ferme, le jour de la nuit, les jours ordinaires du septième jour. Mais nous avons aussi introduit des séparations qui ne nous servent plus - elles nous éloignent de la sagesse. Chez Isaïe, nous trouvons la nostalgie d'un monde sans les tensions nées de ces “classements” :
 
 Lisons :
 
@@ -86,66 +86,64 @@ Lisons :
     | le léopard se couchera près du chevreau,
     | le veau et le lionceau seront nourris ensemble,
     | un petit garçon les conduira.
-    | La vache et l'ourse auront même pâturage,
-    | leurs petits même gîte.
-    | Le lion, comme le bœuf, mangera de la paille.
+    | La vache et l'ourse auront même pâture,
+    | leurs petits auront même gîte.
+    | Le lion, comme le bœuf, mangera du fourrage.
     | Le nourrisson s'amusera sur le nid du cobra ;
     | sur le trou de la vipère, l'enfant étendra la main.
-    | Il ne se fera ni mal ni destruction
-    | sur toute ma montagne sainte,
-    | car le pays sera rempli de la connaissance du Seigneur,
-    | comme la mer que comblent les eaux.”
+    | Il n'y aura plus de mal ni de corruption
+    | sur toute ma montagne sainte ;
+    | car la connaissance du Seigneur remplira le pays
+    | comme les eaux recouvrent le fond de la mer.”
     |
     | -- Is 11, 6-9
 
-* Quelle catégorisation est présente dans ma vie si fortement que j'ai même cessé d'essayer de l'inverser bien que je le veuille beaucoup ?
+* Quel classement est si fortement ancré dans ma vie que j'ai même cessé d'essayer de le dépasser, alors que je le voudrais vraiment ?
 
-* Quelle affectation de catégorie ne nous sert pas dans la vie spirituelle ?
+* Quelles catégories ne nous aident pas dans la vie spirituelle ?
 
-La capacité de lâcher prise
-===========================
+Savoir lâcher prise
+===================
 
-    “La sainteté ne signifie pas faire des choses extraordinaires, mais faire les choses ordinaires avec amour et foi.”
+    “La sainteté ne consiste pas à faire des choses extraordinaires, mais à faire les choses ordinaires avec amour et avec foi.”
 
     -- Pape François (Twitter, décembre 2013)
 
-Comme nous l'avons entendu lors de la conférence, beaucoup de choses se présentent de manière attrayante. Elles sont “grandes”, “folles”, “extrêmes”, etc. C'est exactement ce qui peut arriver à notre foi et à notre expérience de Dieu. Nous en faisons l'expérience très souvent dans des questions inoffensives telles que : “comment c'était aujourd'hui à la prière ?” “comment c'était à la messe ?”. Si nous comparions ces questions à nos autres réalités, nous remarquerions très facilement que quelque chose ne va pas avec elles. Comment réagirions-nous à la question : “comment c'était aujourd'hui dans ton mariage ?”. Si c'est juste “bien”, cela signifie que nous vivons une croissance lente, notre routine devient le terreau du développement. On ne peut pas croître de manière stable si notre ambition est de vivre une révolution quotidienne.
+Comme nous l'avons entendu pendant la conférence, beaucoup de choses nous sont présentées de manière attrayante. Elles sont “grandes”, “folles”, “extrêmes”, etc. Exactement la même chose peut arriver à notre foi et à notre expérience de Dieu. Nous le vivons très souvent à travers des questions anodines comme : “c'était comment, la prière aujourd'hui ?”, “c'était comment, la messe ?”. Si nous posions ces questions à propos des autres réalités de notre vie, nous verrions très vite que quelque chose cloche. Comment réagirions-nous à la question : “c'était comment, ton mariage, aujourd'hui ?” ? Si c'est tout simplement “bien”, cela veut dire que nous connaissons une croissance lente, que notre routine devient un terreau pour grandir. On ne peut pas grandir de façon stable si l'on a l'ambition de vivre une révolution chaque jour.
 
 
 Lisons :
 
-    “La quotidienneté des choses ordinaires est la demeure du mystère silencieux de Dieu et de Sa grâce.”
+    “La banalité des choses quotidiennes est le lieu où habitent le mystère silencieux de Dieu et sa grâce.”
 
     -- Karl Rahner
 
-* De quelle manière cette déclaration résonne-t-elle avec mon expérience de Dieu ?
+* Comment cette parole résonne-t-elle avec mon expérience de Dieu ?
 
-* Dans quelle mesure est-ce que j'attends de ma foi qu'elle soit extraordinaire ?
+* Dans quelle mesure est-ce que j'attends de ma foi qu'elle sorte de l'ordinaire ?
 
-Le chemin de l'humilité et de la croissance lente dans l'amour auprès de Dieu et des hommes nous est montré par le Seigneur Jésus lui-même. Nous pouvons le trouver non seulement dans sa vie publique, mais aussi, et peut-être surtout, dans la grande majorité de sa vie passée à Nazareth. Trente années ordinaires, simples - l'enfance, l'adolescence et l'âge adulte, dont nous savons très peu. Jésus était alors un homme ordinaire, vivant comme tout autre Palestinien. Par sa “vie cachée”, Jésus sanctifie nos cœurs qui veulent vivre de grandes impressions religieuses. Quand nous vivons notre vie quotidienne, nous vivons comme Jésus.
+Le Seigneur Jésus lui-même nous montre le chemin de l'humilité et d'une lente croissance dans l'amour, devant Dieu et devant les hommes. Nous pouvons le découvrir non seulement dans sa vie publique, mais aussi, et peut-être surtout, dans la plus grande partie de sa vie, passée à Nazareth. Trente années ordinaires et simples - l'enfance, l'adolescence et l'âge adulte, dont nous savons très peu de chose. Jésus était alors un homme ordinaire, qui vivait comme n'importe quel autre habitant de Palestine. Par sa “vie cachée”, Jésus sanctifie nos cœurs avides de grandes émotions religieuses. Quand nous vivons notre vie de tous les jours, nous vivons comme Jésus.
 
 Lisons :
 
-    | Seigneur, je n'ai pas le cœur fier
-    | ni le regard ambitieux ;
-    | je ne poursuis ni grands desseins,
+    | Je ne poursuis ni grands desseins,
     | ni merveilles qui me dépassent.
     | Non, mais je tiens mon âme
     | égale et silencieuse ;
     | mon âme est en moi comme un enfant,
     | comme un petit enfant contre sa mère.
     |
-    | -- Ps 131
+    | -- Ps 131,1-2
 
-* De quelle manière est-ce que je rencontre Dieu dans mon quotidien ?
+* Comment est-ce que je rencontre Dieu dans mon quotidien ?
 
-* Où est-ce que je me sens dans l'Église/la Foi “comme un petit enfant contre sa mère” ? Pourquoi je pense que c'est ainsi ?
+* Où est-ce que je me sens, dans l'Église / dans la Foi, “comme un petit enfant contre sa mère” ? À mon avis, pourquoi ?
 
-* Qu'est-ce qui m'est le plus difficile à lâcher dans la tension entre mon image de personne croyante et la conscience de la façon dont je m'en sors ?
+* Qu'est-ce que j'ai le plus de mal à lâcher, dans la tension entre l'image que je me fais d'un croyant et la conscience de la manière dont je le vis ?
 
-C'est un bon endroit pour le témoignage de l'animateur concernant le fait de lâcher quelque chose dans la foi qui ne nous conduisait pas vraiment à une relation approfondie avec Jésus.
+C'est un bon moment pour un témoignage de l'animateur : avoir lâché dans sa foi quelque chose qui, en réalité, ne le conduisait pas à une relation plus profonde avec Jésus.
 
 Application
 ===========
 
-* Que puis-je lâcher cette année pour me donner une plus grande chance de rencontrer Dieu dans ma vie ?
+* Que puis-je lâcher cette année pour me donner davantage de chances de rencontrer Dieu dans ma vie ?

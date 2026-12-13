@@ -6,26 +6,26 @@ Rencontre 1. - Mon aujourd'hui, grand aujourd'hui
 Objectif
 ========
 
-Réflexion introduisant le thème et l'atmosphère de la retraite. Essayons de répondre aux questions: Savons-nous **regarder** notre vie "avec nos propres yeux", de manière personnelle? À quoi ressemble ma vie "ici et maintenant", en ce moment? Comment perçois-je les changements qui se produisent dans ma vie?
+Réflexion d'introduction au thème et à l'atmosphère de la retraite. Essayons de répondre aux questions : Savons-nous **regarder** notre vie "avec nos propres yeux", de manière personnelle ? À quoi ressemble ma vie "ici et maintenant", en ce moment ? Comment perçois-je les changements qui se produisent dans ma vie ?
 
 Prière
 ======
 
-Invocation à l'Esprit Saint. Prière de demande pour s'ouvrir à son action, ouvrir mes yeux, mes pensées et mon cœur, sagesse du jugement.
+Invocation à l'Esprit Saint. Prière pour demander de nous ouvrir à son action, d'ouvrir mes yeux, mes pensées et mon cœur, et la sagesse du jugement.
 
 Introduction
 =============
 
-   "[...] nous avons besoin de foi en la force des enchantements qui peuvent nous rencontrer, si seulement nous sommes prêts à nous y soumettre. Dans les moments les plus petits, dans des lieux bien connus, parmi ceux qui sont avec nous depuis des années..., est caché le phénomène de la vie, son goût. Et tout se décide vraiment non dans les cabinets des politiciens, mais lors du choix d'un livre, d'un film au cinéma ou d'un programme télévisé. Tout se décide au moment où nous décidons de faire une visite au théâtre ou à la philharmonie, quand nous planifions une promenade, des vacances ou une soirée avec des amis. Ce sont les choses les plus simples, les plus petites et les plus quotidiennes, mais c'est précisément de ces moments et de ces choses les plus simples que dépend le plus. Et c'est pourquoi nous ne vivons certainement pas à des époques pires que d'autres. Au contraire, nous vivons dans le moment le plus merveilleux de notre vie, car c'est notre »maintenant« et en lui nous pouvons choisir la beauté, le bien et la vérité
+   "[...] nous avons besoin de croire en la force des émerveillements qui peuvent nous arriver, pour peu que nous soyons prêts à nous y abandonner. Dans les moments les plus infimes, dans des lieux que nous connaissons bien, parmi ceux qui sont avec nous depuis des années..., se cache le phénomène de la vie, sa saveur. Et en réalité, tout se décide non dans les bureaux des hommes politiques, mais quand nous choisissons un livre, un film au cinéma ou une émission de télévision. Tout se décide au moment où nous décidons d'aller au théâtre ou au concert, quand nous planifions une promenade, des vacances ou une soirée avec des amis. Ce sont les choses les plus simples, les plus petites et les plus quotidiennes, mais c'est précisément de ces moments et de ces choses les plus simples que dépend le plus. Et c'est pourquoi nous ne vivons certainement pas à des époques pires que d'autres. Au contraire, nous vivons dans le moment le plus merveilleux de notre vie, car c'est notre « maintenant », et en lui nous pouvons choisir la beauté, le bien et la vérité
 
    -- Jacek Kurek -- Au moment le plus merveilleux de notre vie. Pensées sur la Silésie.
 
 "Mon aujourd'hui"
 =================
 
-.. note:: possibilité de reproduire la chanson. Chaque participant doit avoir sa propre version du texte
+.. note:: possibilité de faire écouter la chanson. Chaque participant devrait avoir son propre exemplaire du texte
 
-Lisons un certain poème:
+Lisons un poème :
 
    | Mon demain pourquoi je sais
    | tout sur lui, bien qu'il
@@ -65,46 +65,46 @@ Lisons un certain poème:
 
    -- Mon aujourd'hui -- Basia Stępniak-Wilk
 
-Posons-nous des questions sur ce poème:
+Posons-nous quelques questions sur ce poème :
 
    | Mon demain pourquoi je sais
    | tout sur lui, bien qu'il
    | ne se soit pas produit
 
-* Sais-je ce qui se passera demain dans ma vie? Dans quelle mesure cela dépend-il de moi?
+* Sais-je ce qui se passera demain dans ma vie ? Dans quelle mesure cela dépend-il de moi ?
 
-* Est-ce que j'établis des plans de vie, des plans pour les prochains jours, mois?
+* Est-ce que je fais des projets de vie, des projets pour les jours, les mois à venir ?
 
-* Le temps planifié est-il pour moi une joie ou un fardeau?
+* Le temps planifié est-il pour moi une joie ou un fardeau ?
 
-Lisons le fragment:
+Lisons cet extrait :
 
    | que le bon sort envoie,
    | quand il ne peut pas donner le coup
    | bien que ce soit compliqué
 
-* Les complications des plans peuvent-elles être positives, de développement?
+* Les complications dans nos projets peuvent-elles être positives, nous faire grandir ?
 
-Lisons:
+Lisons :
 
-   Entrez par la porte étroite! Car large est la porte et spacieux le chemin qui mène à la perdition, et nombreux sont ceux qui entrent par là. Qu'elle est étroite la porte et resserré le chemin qui mène à la vie! Et il en est peu qui le trouvent.
+   Entrez par la porte étroite. Elle est grande, la porte, il est large, le chemin qui conduit à la perdition ; et ils sont nombreux, ceux qui s'y engagent. Mais elle est étroite, la porte, il est resserré, le chemin qui conduit à la vie ; et ils sont peu nombreux, ceux qui le trouvent.
 
    -- Mt 7,13-14
 
-* Qu'est-ce qui peut être dans ma vie la "porte étroite"?
+* Que peut être la "porte étroite" dans ma vie ?
 
-Lisons le fragment:
+Lisons cet extrait :
 
    | Et pendant ce temps il me protège
    | tant du bien que du mal
    | Et dans l'offre il a depuis des années
    | une nouveauté changement de date
 
-* Suis-je ouvert aux changements de vie?
+* Suis-je ouvert aux changements dans ma vie ?
 
-* Suis-je très attaché à "ma vie", à sa stabilité, au sentiment de sécurité?
+* Suis-je très attaché à "ma vie", à sa stabilité, au sentiment de sécurité qu'elle me donne ?
 
-Lisons le fragment:
+Lisons cet extrait :
 
    | Mon aujourd'hui, grand aujourd'hui
    | doit enfin venir
@@ -115,19 +115,19 @@ Lisons le fragment:
    | Et ainsi je me réveille depuis des années
    | pour lui donner une nouvelle chance
 
-* Qu'est-ce que ce "mon aujourd'hui, grand aujourd'hui"?
+* Qu'est-ce que ce "mon aujourd'hui, grand aujourd'hui" ?
 
-* Qu'est-ce que cela signifie de vivre le présent?
+* Que signifie vivre le présent ?
 
-* Quelle influence le passé et l'avenir ont-ils sur mon présent? Est-il dominé par eux?
+* Quelle influence le passé et l'avenir ont-ils sur mon présent ? Est-il dominé par eux ?
 
-* Suis-je réconcilié avec le passé?
+* Suis-je réconcilié avec le passé ?
 
-* L'idée de mon avenir éveille-t-elle en moi la peur?
+* La pensée de mon avenir me fait-elle peur ?
 
-* Qu'est-ce qui m'empêche de regarder "maintenant"?
+* Qu'est-ce qui m'empêche de regarder le "maintenant" ?
 
-Lisons le fragment:
+Lisons cet extrait :
 
    | Matins avec café tête-à-tête
    | pour donner de l'élan à la vie
@@ -135,13 +135,13 @@ Lisons le fragment:
    | Bien qu'hier, demain, aujourd'hui
    | notoire déjà vu
 
-* Qu'est-ce que cela signifie "donner de l'élan à la vie"?
+* Que signifie "donner de l'élan à la vie" ?
 
-* Qu'est-ce que j'attends de la vie?
+* Qu'est-ce que j'attends de la vie ?
 
-* Est-ce que je sens que je vis? La monotonie m'écrase-t-elle?
+* Est-ce que je sens que je vis ? La monotonie m'écrase-t-elle ?
 
-Lisons le fragment:
+Lisons cet extrait :
 
    | Je crois qu'il me trouvera
    | différent de tous les jours un jour
@@ -151,26 +151,26 @@ Lisons le fragment:
    | et fasciner, que c'est moi
    | Mon aujourd'hui, grand aujourd'hui
 
-* "Être soi-même" – qu'est-ce que cela signifie pour moi?
+* "Être soi-même" – qu'est-ce que cela signifie pour moi ?
 
-* As-tu l'expérience de la fascination que "c'est toi"?
+* As-tu déjà vécu cet émerveillement : "c'est toi" ?
 
-Lisons:
+Lisons :
 
-   Vous êtes le sel de la terre. Mais si le sel perd sa saveur, avec quoi la salera-t-on? Il ne sert plus qu'à être jeté dehors et foulé aux pieds par les hommes. Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée. Et on n'allume pas une lampe pour la mettre sous le boisseau, mais bien sur le chandelier, et elle brille pour tous ceux qui sont dans la maison. De même, que votre lumière brille devant les hommes, afin qu'ils voient vos bonnes œuvres et glorifient votre Père qui est dans les cieux.
+   Vous êtes le sel de la terre. Mais si le sel devient fade, comment lui rendre de la saveur ? Il ne vaut plus rien : on le jette dehors et il est piétiné par les gens. Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée. Et l'on n'allume pas une lampe pour la mettre sous le boisseau ; on la met sur le lampadaire, et elle brille pour tous ceux qui sont dans la maison. De même, que votre lumière brille devant les hommes : alors, voyant ce que vous faites de bien, ils rendront gloire à votre Père qui est aux cieux.
 
    -- Mt 5,13-16
 
-* Qu'est-ce que l'"authenticité vitale" pour moi?
+* Que signifie pour moi être "authentique dans la vie" ?
 
-* Y a-t-il en moi une ouverture au temps qui m'est donné, à la différence de ce temps?
+* Suis-je ouvert au temps qui m'est donné, à sa nouveauté ?
 
-* Y a-t-il en moi une ouverture à être trouvé par le Seigneur Dieu, à entendre sa voix?
+* Suis-je prêt à me laisser trouver par le Seigneur, à entendre sa voix ?
 
 Résumé et application
 =====================
 
-Prière commune avec le fragment:
+Prions ensemble avec ce passage :
 
    | J'ai entendu, ô Seigneur, ton message,
    | j'ai vu, ô Seigneur, ton œuvre.

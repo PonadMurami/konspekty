@@ -1,32 +1,32 @@
-Rencontre 2 - Ouverture surnaturelle
-************************************
+Rencontre 2. - Ouverture surnaturelle
+*************************************
 
 .. tags:: contenu|ouverture|Ouverture, contenu|eglise|Église, contenu|verite|Vérité, contenu|eucharistie|Eucharistie, contenu|conversion|Conversion, methode|travail-avec-image|Travail avec image, methode|travail-avec-texte|Travail avec texte, type|atelier|Atelier
 
 Introduction pour l'animateur
 =============================
 
-Lors de cette rencontre, nous voulons approfondir le thème de l'ouverture. Montrer deux types d'ouverture : l'ouverture humaniste et l'ouverture surnaturelle, qui est le contenu du service Effatha que nous vivrons aujourd'hui. La rencontre a principalement pour but de préparer les participants à comprendre et à vivre ce moment de la retraite. Lors de cette rencontre, nous voulons également encourager les participants à noter que l'ouverture humaniste complétée par l'ouverture surnaturelle forment un tout, grâce auquel nous avons la capacité de nous nourrir de ce que nous connaissons déjà, de regarder plus profondément et de percevoir les choses avec une autre qualité de regard.
+Lors de cette rencontre, nous voulons approfondir le thème de l'ouverture et en montrer deux types : l'ouverture humaniste et l'ouverture surnaturelle, qui est au cœur de la célébration de l'Effatha que nous vivrons aujourd'hui. La rencontre doit avant tout préparer les participants à comprendre et à vivre ce moment de la retraite. Nous voulons aussi aider les participants à remarquer que l'ouverture humaniste, complétée par l'ouverture surnaturelle, forme un tout grâce auquel nous devenons capables de nous nourrir de ce que nous connaissons déjà, de regarder plus profondément et de voir les choses avec un regard d'une autre qualité.
 
 Introduction
 ============
 
-Nous avons derrière nous beaucoup de contenus intéressants. Nous avons parlé d'élargir le cœur, de Dieu qui inspire, de l'ouverture de Jésus, nous étions à la prière du soir, où nous pouvions en un sens incarner Nicodème, nous avons écouté la conférence d'Ariel. Partageons ce qui s'est passé jusqu'à présent :
+Nous avons déjà reçu beaucoup de contenus intéressants. Nous avons parlé de l'élargissement du cœur, de Dieu qui inspire, de l'ouverture de Jésus ; nous avons vécu la prière du soir, où nous avons pu en quelque sorte nous mettre à la place de Nicodème ; nous avons écouté la conférence d'Ariel. Partageons ce que nous avons vécu jusqu'ici :
 
 * Comment la prière d'hier a-t-elle influencé ma spiritualité ?
 * Qu'est-ce qui m'a touché dans la conférence d'Ariel ?
 * Qu'est-ce que l'ouverture surnaturelle pour moi ?
 
-Nous avons beaucoup parlé hier de l'ouverture au monde, de l'ouverture les uns aux autres, à Dieu ; de la curiosité qu'il vaut la peine d'éveiller encore et encore. Aujourd'hui, nous voulons regarder l'ouverture un peu plus profondément.
+Hier, nous avons beaucoup parlé de l'ouverture au monde, de l'ouverture les uns aux autres, à Dieu ; de la curiosité qu'il vaut la peine de réveiller sans cesse. Aujourd'hui, nous voulons regarder l'ouverture d'un peu plus près.
 
-.. note:: Nous parlons ici de l'ouverture humaine, telle que nous la comprenons intuitivement, l'ouverture rationnelle. Dans la partie suivante du plan, l'ouverture surnaturelle est discutée, celle qui ne découle pas de l'homme et de sa volonté d'avoir une attitude d'ouverture envers quelque chose, mais de Dieu qui nous ouvre de manière plus profonde et plus complète.
+.. note:: Il s'agit ici de l'ouverture humaine, telle que nous la comprenons intuitivement, de l'ouverture de la raison. La partie suivante du schéma traite de l'ouverture surnaturelle, celle qui ne vient pas de l'homme et de sa volonté d'adopter une attitude d'ouverture envers quelque chose, mais de Dieu qui nous ouvre de manière plus profonde et plus complète.
 
 Deux ouvertures
 ===============
 
-Penchons-nous à nouveau sur l'ouverture et voyons qu'elle peut être divisée (ou plutôt élargie) en deux phénomènes. Le premier est l'ouverture humaniste - elle est revenue plusieurs fois hier. Nous savons que c'est une attitude qu'il faut cultiver et dont il faut prendre soin.
+Penchons-nous encore une fois sur l'ouverture et voyons qu'on peut la diviser (ou plutôt l'élargir) en deux réalités. La première est l'ouverture humaniste - il en a été question plusieurs fois hier. Nous savons que c'est une attitude qu'il faut cultiver et entretenir.
 
-.. note:: À cet endroit, l'animateur distribue aux participants un sondage (joint au plan). Les questions du sondage proviennent du Rapport sur l'Église (publié en 2023). Les questions concernent divers aspects de la vie de l'Église, qui sont souvent l'objet de déformations, de sous-entendus, voire de mensonges. La réalité semble parfois beaucoup plus positive que ce à quoi nous nous attendrions. L'animateur doit se familiariser avec les questions et les réponses avant le début de la réunion, afin que les résultats du sondage ne soient pas une surprise pour lui-même. Après avoir mené le sondage, l'animateur montre les vraies réponses (graphiques joints au plan), qui seront très probablement aussi une grande surprise dans le groupe de partage. Les graphiques montrent les résultats d'une des communautés de Knurów, où le même atelier a été mené il y a quelques mois, ainsi que les indications des réponses correctes. Le but de cet exercice est de montrer que bien que nous soyons membres de l'Église, nous en savons souvent très peu sur elle, et nos connaissances sur de nombreux éléments ne sont pas complètes.
+.. note:: À ce moment-là, l'animateur distribue aux participants un sondage (joint au schéma). Les questions du sondage proviennent du Rapport sur l'Église (publié en 2023). Elles concernent divers aspects de la vie de l'Église qui font souvent l'objet de déformations, de non-dits, voire de mensonges. La réalité est parfois bien plus positive que nous ne le pensons. L'animateur doit prendre connaissance des questions et des réponses avant le début de la rencontre, afin que les résultats du sondage ne le surprennent pas lui-même. Une fois le sondage rempli, l'animateur montre les bonnes réponses (graphiques joints au schéma), qui surprendront très probablement aussi le groupe de partage. Les graphiques présentent les résultats d'une communauté de Knurów, où le même atelier a été mené il y a quelques mois, et indiquent les bonnes réponses. Le but de cet exercice est de montrer que, bien que nous soyons membres de l'Église, nous la connaissons souvent très peu, et que notre connaissance est incomplète sur bien des points.
 
 À ton avis, comment le nombre de personnes se déclarant pratiquants réguliers a-t-il changé au cours des 20 dernières années ?
     1. A augmenté de 10%
@@ -40,7 +40,7 @@ Penchons-nous à nouveau sur l'ouverture et voyons qu'elle peut être divisée (
     3. A diminué de moitié
     4. A augmenté de 50%
 
-À ton avis, combien de bénévoles dans le pays sont engagés dans des organisations ecclésiales ?
+À ton avis, quel pourcentage des bénévoles du pays est engagée dans des organisations d'Église ?
     1. 25%
     2. 50%
     3. 75%
@@ -56,32 +56,32 @@ Penchons-nous à nouveau sur l'ouverture et voyons qu'elle peut être divisée (
    :align: center
 
 * Qu'est-ce qui m'a surpris dans cet exercice ?
-* Comment est-ce que je regarde l'Église, qui semble en réalité peut-être meilleure que dans mes convictions ?
-* Quel espace de ma vie a besoin de cet atelier actuellement ?
+* Quel regard est-ce que je porte sur une Église qui, en réalité, va peut-être mieux que je ne le pensais ?
+* Quel domaine de ma vie a besoin de cet atelier en ce moment ?
 
-L'**ouverture humaniste** est étroitement liée à la disposition aux choses nouvelles, inexplorées. L'homme ouvert est prêt à "tester" continuellement ses convictions. Comme nous avons pu le remarquer dans le sondage, les aspects de notre vie qui étaient naturels pour nous, bien connus, ne sont pas toujours évidents, et nos connaissances avec le temps peuvent devenir obsolètes et avoir besoin d'un regard neuf.
+L'**ouverture humaniste** est étroitement liée à la disponibilité aux choses nouvelles, inexplorées. Une personne ouverte est prête à "mettre à l'épreuve" sans cesse ses convictions. Comme nous l'avons vu dans le sondage, des aspects de notre vie qui nous paraissaient naturels, bien connus, ne sont pas toujours évidents, et nos connaissances peuvent avec le temps devenir dépassées et demander un regard neuf.
 
-Dans le sondage, nous n'avons pu remarquer qu'un seul type de vérification de nos connaissances et convictions, à savoir la transformation de notre pessimisme et de notre manque de passion en un regard nouveau et frais sur la réalité. Lorsque nous inversons la situation donnée dans le sondage, nous remarquerons que l'optimisme excessif et les attentes excessives (lorsque nous nous attendons à des feux d'artifice) peuvent également être vérifiés par la réalité de manière assez claire.
+Le sondage ne nous a montré qu'une seule façon de remettre en question nos connaissances et nos convictions : transformer notre pessimisme et notre manque d'enthousiasme en un regard neuf sur la réalité. Si nous inversons la situation du sondage, nous remarquerons qu'un optimisme exagéré et des attentes excessives (quand nous attendons des feux d'artifice) peuvent eux aussi être assez nettement démentis par la réalité.
 
-La vie spirituelle se compose de ces deux aspects, il vaut la peine que cet atelier nous aide à l'assimiler. Pour montrer le deuxième aspect de la vérification de nos convictions, prêtons attention à l'histoire du chef Naaman :
+La vie spirituelle comporte ces deux aspects ; il serait bon que cet atelier nous aide à le comprendre. Pour montrer le second aspect de cette remise en question de nos convictions, arrêtons-nous sur l'histoire du général Naaman :
 
 Lisons :
     Naaman, général de l’armée du roi d’Aram, était un homme de grande valeur et hautement estimé par son maître, car c’est par lui que le Seigneur avait donné la victoire au royaume d’Aram. Or, ce guerrier valeureux était lépreux. Des Araméens, partis en razzia, avaient ramené captive du pays d’Israël une fillette qui entra au service de la femme de Naaman. Elle dit à sa maîtresse : « Ah ! si mon maître s’adressait au prophète qui est à Samarie, celui-ci le délivrerait de sa lèpre. » Naaman arriva avec ses chevaux et son char, et s’arrêta à la porte de la maison d’Élisée. Élisée envoya un messager lui dire : « Va te laver sept fois dans le Jourdain, ta chair redeviendra nette, et tu seras purifié. » Naaman se mit en colère et s’en alla en disant : « Je me disais : Sûrement, il va sortir, il se tiendra debout, il invoquera le nom du Seigneur son Dieu, il agitera sa main au-dessus de l’endroit malade et délivrera de la lèpre. Est-ce que les fleuves de Damas, l’Abana et le Parpar, ne valent pas mieux que toutes les eaux d’Israël ? Si je m’y baignais, est-ce que je ne serais pas purifié ? » Il tourna bride et partit en colère. Mais ses serviteurs s’approchèrent pour lui dire : « Père ! Si le prophète t’avait ordonné quelque chose de difficile, tu l’aurais fait, n’est-ce pas ? Combien plus, lorsqu’il te dit : “Lave-toi, et tu seras purifié.” » Il descendit donc au Jourdain et s’y plongea sept fois, pour obéir à la parole de l’homme de Dieu ; sa chair redevint semblable à celle d’un petit enfant, et il fut purifié !
 
-    -- 2 R 5,1-4.9-14
+    -- 2 R 5,1-3.9-14
 
 * Quelles manifestations de la grâce de Dieu sont pour moi "trop ordinaires" ? Où m'arrive-t-il d'attendre des feux d'artifice ?
 * À quoi ressemble mon ouverture aux choses que je connais déjà spirituellement ?
 * À quoi ressemble mon ouverture à l'Eucharistie / au sacrement de pénitence et de réconciliation ?
 
-.. note:: C'est un bon moment pour un témoignage concernant les deux aspects de l'ouverture à la nouvelle connaissance. Dans la vie spirituelle de chacun de nous, il y a eu des situations où nos convictions ont rencontré de nouvelles connaissances ou circonstances qui nous ont enrichis d'une manière que nous n'attendions pas, ou qui nous semblait trop normale. Le témoignage sera une bonne conclusion de ce module et une transition vers le suivant.
+.. note:: C'est un bon moment pour un témoignage sur les deux aspects de l'ouverture à de nouvelles connaissances. Dans la vie spirituelle de chacun de nous, il y a eu des situations où nos convictions se sont heurtées à de nouvelles connaissances ou à des circonstances qui nous ont enrichis d'une manière inattendue, ou d'une manière qui nous semblait trop ordinaire. Le témoignage conclura bien cette partie et fera la transition vers la suivante.
 
-L'ouverture commence par se tenir dans la Vérité avec soi-même et voir où je me trouve spirituellement en ce moment. Cela nécessite de regarder en soi, quel est mon bagage que je porte spirituellement avec moi. Il arrive souvent que notre nostalgie repose sur un aspect choisi du passé, qui avec le temps a pris une forme idéalisée. Il est alors facile pour nous de perdre de vue où nous sommes en ce moment et de nous fermer à ce qui est ici et maintenant, à ce qui est vrai. Cette nostalgie concerne aussi notre quotidien spirituel, car les sacrements peuvent aussi être victimes de la "banalisation". Cependant, lorsque nous ouvrons les yeux et permettons au quotidien de nous enrichir, nous apercevrons que la Sainte Messe célébrée par un prêtre charismatique de l'autre bout du monde est un sacrement où la grâce et la bénédiction de Dieu se déversent exactement de la même manière que la messe célébrée par un prêtre dans une petite église de village.
+L'ouverture commence quand je me tiens dans la Vérité face à moi-même et que je vois où j'en suis spirituellement en ce moment. Cela demande de regarder en soi : quel bagage est-ce que je porte spirituellement avec moi ? Il arrive souvent que notre nostalgie s'attache à un aspect du passé qui, avec le temps, a été idéalisé. Il nous est alors facile de perdre de vue où nous sommes en ce moment et de nous fermer à ce qui est ici et maintenant, à ce qui est vrai. Cette nostalgie touche aussi notre quotidien spirituel, car les sacrements peuvent eux aussi devenir "routiniers". Mais lorsque nous ouvrons les yeux et que nous nous laissons enrichir par le quotidien, nous voyons que la messe célébrée par un prêtre charismatique venu de l'autre bout du monde est un sacrement où la grâce et la bénédiction de Dieu se répandent exactement de la même manière qu'à la messe célébrée par un prêtre dans une petite église de village.
 
 Ouverture surnaturelle
 ======================
 
-Aujourd'hui, nous participerons au service Effatha, qui est centré sur un tout autre type d'ouverture que celle dont nous avons parlé tout à l'heure. Le service Effatha est un élément de la préparation au baptême des catéchumènes. Lors de ce rite, on bénit les oreilles (en signe d'écoute plus attentive de la Parole de Dieu) et la bouche (en signe d'envoi pour annoncer l'Évangile) des catéchumènes. Lors de ce rite, nous lisons un fragment de l'Évangile selon saint Marc sur la guérison du sourd-muet.
+Aujourd'hui, nous participerons à la célébration de l'Effatha, centrée sur un tout autre type d'ouverture que celle dont nous venons de parler. Le rite de l'Effatha fait partie de la préparation des catéchumènes au baptême. Au cours de ce rite, on bénit les oreilles (en signe d'une écoute plus attentive de la Parole de Dieu) et la bouche (en signe de l'envoi pour annoncer l'Évangile) des catéchumènes. On y lit le passage de l'Évangile selon saint Marc sur la guérison du sourd-muet.
 
 Lisons :
 
@@ -89,28 +89,28 @@ Lisons :
     
     -- Mc 7,31-37
 
-Jésus guérit le sourd-muet. Bien que dans le fragment apparaisse l'expression "il fait entendre les sourds et parler les muets", souvenons-nous qu'en réalité Jésus **introduit** le guéri dans un monde tout à fait différent.
+Jésus guérit le sourd-muet. Bien que le passage contienne l'expression "il fait entendre les sourds et parler les muets", souvenons-nous qu'en réalité Jésus **fait entrer** l'homme guéri dans un monde tout à fait différent.
 
-De plus, il le fait avec sa délicatesse et sa sensibilité propres, utilisant des sensations qui sont le quotidien du sourd-muet - le toucher, la chaleur, le regard, le soupir. De plus, il l'a pris "à l'écart de la foule", dans un endroit qui ne l'accablera pas de sons (!). Jusqu'à présent, la réalité des sons n'existait pas dans la vie du guéri, de plus, s'il ne pouvait pas entendre, le monde du langage parlé lui était totalement étranger. Il communiquait probablement avec son entourage par signes, mais il était exclu d'une grande partie de la vie qui se déroulait pour ainsi dire à côté de lui. Jésus ne "rend" pas l'ouïe à cet homme, il fait entrer dans sa vie une nouvelle réalité - il lui donne l'ouïe, la lui remet, enseigne à tout son corps ce que c'est que d'entendre, introduit quelque chose de l'extérieur du monde actuel. Jusqu'à présent, les choses avaient des couleurs, des odeurs, des goûts, maintenant elles ont pris du son. Le sens de l'ouïe nous donne une orientation dans l'espace, nous entendons des bruits de loin, nous nous orientons à distance qu'il se passe quelque chose, justement grâce à l'ouïe. Jésus élargit la perception du guéri à des choses inimaginables, dépassant son expérience. Jésus entre là où l'homme ne peut pas s'ouvrir davantage - après tout, le sourd-muet utilisait tous les autres sens pour se débrouiller dans le monde, il faisait ce qu'il pouvait, il ne pouvait rien faire de plus lui-même - une nouvelle dimension lui a été donnée.
+De plus, il le fait avec la délicatesse et le tact qui Lui sont propres, en utilisant des sensations qui font partie du quotidien du sourd-muet - le toucher, la chaleur, le regard, le soupir. Bien plus, il l'emmène "à l'écart, loin de la foule", dans un endroit où les sons ne l'accableront pas (!). Jusque-là, la réalité des sons n'existait pas dans la vie de cet homme ; et puisqu'il ne pouvait pas entendre, le monde de la langue parlée lui était totalement étranger. Il communiquait sans doute avec son entourage par signes, mais il était exclu d'une grande partie de la vie, qui se déroulait pour ainsi dire à côté de lui. Jésus ne "rend" pas l'ouïe à cet homme, il fait entrer dans sa vie une réalité nouvelle - il lui donne l'ouïe, lui en fait cadeau, apprend à tout son corps ce que c'est qu'entendre, fait entrer quelque chose qui dépasse le monde qu'il connaissait jusque-là. Jusqu'ici, les choses avaient des couleurs, des odeurs, des goûts ; maintenant elles ont aussi un son. L'ouïe nous permet de nous orienter dans l'espace : nous entendons des bruits de loin, c'est justement grâce à l'ouïe que nous savons à distance qu'il se passe quelque chose. Jésus élargit la perception de cet homme à des choses inimaginables, qui dépassent son expérience. Jésus entre là où l'homme ne peut pas s'ouvrir davantage - le sourd-muet utilisait déjà tous ses autres sens pour se débrouiller dans le monde, il faisait ce qu'il pouvait, il ne pouvait rien faire de plus par lui-même - une nouvelle dimension lui a été donnée.
 
-Cependant, ce fragment ne parle pas seulement de cela. Lisons le commentaire :
+Pourtant, ce passage ne parle pas seulement de cela. Lisons ce commentaire :
 
-    Mais nous savons tous que la fermeture de l'homme, son isolement, ne dépend pas seulement des organes des sens. Il existe une fermeture intérieure, qui concerne le centre profond de la personne, ce que la Bible appelle le « cœur ». C'est cela que Jésus est venu « ouvrir », libérer, pour nous rendre capables de vivre pleinement la relation avec Dieu et avec les autres. C'est pourquoi j'ai dit que ce petit mot « effatha – ouvre-toi », résume en soi toute la mission du Christ. Il s'est fait homme pour que l'homme, rendu intérieurement sourd et muet par le péché, soit capable d'entendre la voix de Dieu, la voix de l'Amour qui parle à son cœur, et apprenne ainsi à parler à son tour le langage de l'amour, à communiquer avec Dieu et avec les autres. C'est pourquoi la parole et le geste « effatha » ont été insérés dans le rite du Baptême, comme l'un des signes qui en expliquent la signification : le prêtre, en touchant la bouche et les oreilles du nouveau baptisé, dit « Effatha », priant pour qu'il puisse bientôt écouter la Parole de Dieu et professer la foi. Par le baptême, la personne humaine commence, pour ainsi dire, à « respirer » l'Esprit Saint, celui-là même que Jésus a invoqué du Père avec ce profond soupir, pour guérir le sourd-muet.
+    Mais nous savons tous que la fermeture de l'homme, son isolement, ne dépend pas seulement des organes des sens. Il y a une fermeture intérieure qui concerne le noyau profond de la personne, celui que la Bible appelle le « cœur ». C'est lui que Jésus est venu « ouvrir », libérer, pour nous rendre capable de vivre pleinement la relation avec Dieu et avec les autres. C'est pour cela que je disais que ce petit mot « effatà - ouvre-toi », résume toute la mission du Christ. Il s'est fait homme afin que l'homme, rendu intérieurement sourd et muet par le péché, devienne capable d'écouter la voix de Dieu, la voix de l'Amour qui parle à son cœur, et qu'ainsi il apprenne à parler à son tour le langage de l'amour, à communiquer avec Dieu, et avec les autres. C'est pour cette raison que le mot et le geste de l'« effatà » ont été insérés dans le rite du baptême, comme l'un des signes qui en expliquent la signification : le prêtre, en touchant la bouche et les oreilles du nouveau baptisé dit : « Effatà », en priant pour qu'il puisse vite écouter la Parole de Dieu et professer sa foi. Par le baptême, la personne humaine commence, pour ainsi dire à « respirer » l'Esprit Saint, celui que Jésus avait demandé au Père à travers ce profond soupir, pour guérir le sourd-muet.
 
-    -- Benoît XVI, Angélus (du 09.09.2012)
+    -- Benoît XVI, Angélus du 09.09.2012
 
-La rencontre entre Jésus et le sourd-muet se produit continuellement. Nous pouvons nous voir dans cette situation - spirituellement sourds et muets à cause du péché, nous pouvons rencontrer Jésus qui nous prend à l'écart, loin de la foule, s'adresse à nous avec le message le plus proche de nous et introduit un nouvel espace, une nouvelle qualité, qui est accessible de manière surnaturelle, donnée par Dieu qui opère cette ouverture.
+La rencontre entre Jésus et le sourd-muet se renouvelle sans cesse. Nous pouvons nous reconnaître dans cette situation - spirituellement sourds et muets à cause du péché ; nous pouvons rencontrer Jésus qui nous prend à l'écart, loin de la foule, qui nous parle dans le langage qui nous est le plus proche et nous fait entrer dans un nouvel espace, une nouvelle qualité, accessible de manière surnaturelle, donnée par Dieu qui opère cette ouverture.
 
-* Quel espace de ma vie a été ouvert par Dieu ? À quoi ressemblaient les premiers moments de la nouvelle réalité ?
+* Quel domaine de ma vie Dieu a-t-il ouvert ? À quoi ressemblaient les premiers moments de cette nouvelle réalité ?
 
-L'ouverture surnaturelle complète l'ouverture humaniste. C'est aussi quelque chose qui nous dépasse, et que nous, en tant qu'humains, ne sommes pas capables de faire jaillir de nous-mêmes.
+L'ouverture surnaturelle complète l'ouverture humaniste. Elle est aussi quelque chose qui nous dépasse et que nous, humains, ne sommes pas capables de faire jaillir de nous-mêmes.
 
 Effatha comme pré-sacrement
 ===========================
 
-L'intuition de l'Église est que l'ouverture complétée de cette manière devrait précéder le sacrement - le premier, mais aussi chaque suivant. Regardons à quoi ressemble la préparation directe au sacrement du baptême des adultes et dans quel contexte apparaît le rite Effatha.
+L'Église a l'intuition que l'ouverture ainsi complétée doit précéder le sacrement - le premier, mais aussi chacun des suivants. Regardons comment se déroule la préparation immédiate des adultes au baptême et dans quel contexte apparaît le rite de l'Effatha.
 
-.. note:: L'animateur sort des cartes avec les noms de trois rites - La remise et la reddition du symbole de la foi, Effatha, Le choix du nom chrétien, plus le mot "catéchèse" et "baptême", comme début et fin du processus. Ils doivent être sur des cartes séparées découpées. L'animateur explique brièvement en quoi consiste un rite donné (descriptions jointes au plan). La tâche des participants est de les organiser dans l'ordre dans lequel ils pensent que ces rites se succèdent. par ex. catéchèse -> effatha -> attribution du nom -> reddition du symbole de la foi -> baptême. L'ordre correct est : catéchèse -> reddition du symbole de la foi -> effatha -> attribution du nom -> baptême. Le but de cet exercice est de montrer que dans ce processus, la connaissance rationnelle se produit d'abord, ce qui nécessite une ouverture humaine - Les catéchumènes apprennent d'abord le Credo, l'apprennent, travaillent consciemment son contenu dans leur tête, le confessent lors du rite de reddition du symbole de la foi. Ensuite vient l'Effatha et le complément par l'ouverture surnaturelle, ce qui conduit à l'attribution du nom, et donc à marquer un certain changement dans l'identité de l'homme, et finalement au baptême.
+.. note:: L'animateur sort des cartes portant les noms de trois rites - la remise et la reddition du Symbole de la foi, l'Effatha, le choix du nom chrétien -, ainsi que les mots "catéchèse" et "baptême", comme début et fin du processus. Chacun doit figurer sur une carte découpée séparément. L'animateur explique brièvement en quoi consiste chaque rite (descriptions jointes au schéma). Les participants doivent les ranger dans l'ordre dans lequel, selon eux, ces rites se succèdent, par ex. catéchèse -> effatha -> attribution du nom -> reddition du Symbole de la foi -> baptême. L'ordre correct est : catéchèse -> reddition du Symbole de la foi -> effatha -> attribution du nom -> baptême. Le but de cet exercice est de montrer que, dans ce processus, vient d'abord la connaissance rationnelle, qui demande une ouverture humaine - les catéchumènes découvrent d'abord le Credo, l'apprennent, en assimilent consciemment le contenu et le professent lors du rite de la reddition du Symbole de la foi. Vient ensuite l'Effatha, qui complète par l'ouverture surnaturelle ; elle conduit à l'attribution du nom, qui marque un certain changement dans l'identité de la personne, et enfin au baptême.
 
 +------------------------------+
 | RITE DE REDDITION DU SYMBOLE |
@@ -124,12 +124,12 @@ L'intuition de l'Église est que l'ouverture complétée de cette manière devra
 | BAPTÊME                      |
 +------------------------------+
 
-* Quelles pensées suscite en moi un tel ordre de ces rites ?
+* Quelles pensées suscite en moi cet ordre des rites ?
 
 Plus tu regardes longtemps, plus tu vois - résumé
 =================================================
 
-La pleine ouverture (humaniste complétée par la surnaturelle) nous est nécessaire pour nous tenir dans la vérité avec le monde et l'accepter pleinement. Elle nous est également nécessaire pour savoir regarder maintes fois ce qui est connu, entendu et voir encore et encore de plus en plus. Nous avons besoin de sortir du schéma selon lequel seules les choses nouvelles peuvent nous inspirer. Dans notre cœur, l'Effatha devrait s'opérer chaque fois que nous recevons des sacrements si connus. Même le sermon le plus révélateur ne nous donnera rien si nous n'avons pas en nous l'ouverture au quotidien de Dieu. Ce n'est pas le nouveau qui doit inspirer, pas la nouvelle série, le nouveau produit, parfois il vaut mieux regarder, mais avec l'ouverture qui nous est donnée, car plus on regarde longtemps, plus on voit.
+La pleine ouverture (humaniste complétée par la surnaturelle) nous est nécessaire pour nous tenir dans la vérité face au monde et l'accueillir pleinement. Elle nous est aussi nécessaire pour savoir regarder encore et encore ce qui est connu, souvent entendu, et y voir chaque fois davantage. Nous avons besoin de sortir de l'idée toute faite selon laquelle seules les choses nouvelles peuvent nous inspirer. L'Effatha devrait s'opérer dans notre cœur chaque fois que nous recevons les sacrements que nous connaissons si bien. Même l'homélie la plus originale ne nous apportera rien si nous ne sommes pas ouverts au quotidien de Dieu. Ce n'est pas forcément la nouveauté qui doit nous inspirer, ni une nouvelle série, ni un nouveau produit ; parfois il vaut mieux contempler longuement, mais avec l'ouverture qui nous est donnée, car plus on regarde longtemps, plus on voit.
 
 Conclusion - prière
 ===================
@@ -137,11 +137,11 @@ Conclusion - prière
 Nous proposons pour finir de prier avec la prière de sainte Thérèse :
 
     | Que rien ne te trouble,
-    | que rien ne t'effraie.
+    | que rien ne t'épouvante.
     | Tout passe,
     | Dieu ne change pas.
     | La patience obtient tout ;
     | celui qui possède Dieu ne manque de rien.
     | Dieu seul suffit.
 
-Cette prière doit souligner l'expression du fait que nous voulons chercher en profondeur, dans ce qui est connu - Dieu seul suffit, Dieu est immuable.
+Cette prière veut exprimer notre désir de chercher en profondeur, dans ce qui est connu - Dieu seul suffit, Dieu ne change pas.

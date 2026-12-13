@@ -6,7 +6,7 @@ Rencontre 1. - Le monde habité
 Introduction pour l'animateur et objectifs
 ==========================================
 
-La rencontre du vendredi a pour but de créer la communion dans le petit groupe. Elle s'articule autour de Dieu, qui crée pour nous un espace et nous appelle en même temps à le découvrir. Elle a en grande partie un caractère de partage et se divise en deux grands blocs : l'espace connu et l'espace inconnu. **Pour l'activation qui aide le groupe à faire connaissance, il faudra des photographies de paysages, qui seront remises aux animateurs avant le début de la rencontre.** Les questions du plan ne sont qu'une proposition de direction : nous laissons à l'intuition de l'animateur le choix de celles qui porteront le plus de fruit dans un groupe donné (nous n'aurons pas le temps d'aborder toutes les questions ;)). La rencontre a lieu juste avant la prière du soir ; elle y conduit donc par son contenu comme par sa forme.
+La rencontre du vendredi a pour but de créer la communion dans le petit groupe. Elle s'articule autour de Dieu, qui crée pour nous un espace et nous appelle en même temps à le découvrir. Elle a en grande partie un caractère de partage et se divise en deux grands blocs : l'espace connu et l'espace inconnu. **Pour l'activité qui aidera le groupe à faire connaissance, il faudra des photographies de paysages, qui seront remises aux animateurs avant le début de la rencontre.** Les questions du schéma ne sont qu'une proposition de direction : nous laissons à l'intuition de l'animateur le choix de celles qui porteront le plus de fruit dans un groupe donné (nous n'aurons pas le temps d'aborder toutes les questions ;)). La rencontre a lieu juste avant la prière du soir ; elle y conduit donc par son contenu comme par son application.
 
 Introduction
 ============
@@ -22,7 +22,7 @@ Dès que nous aurons trouvé la salle où se déroulera la rencontre, encourageo
 L'espace connu
 ==============
 
-Nous commençons cette première rencontre par un long passage sur la création du monde. Ce sera l'ouverture de toute la retraite et de cette rencontre. Nous voulons contempler à nouveau le Créateur divin et regarder encore une fois le monde - celui qui a été fait pour nous et qui nous a été confié avec sollicitude. Le cœur de cette partie est de prendre conscience que c'est moi - l'être humain - qui suis enfant dans le monde créé par Dieu. Tout le monde a été créé et soigné avec attention pour que je puisse grandir et agir. Les parents vivent quelque chose de très semblable pendant la grossesse et après la naissance de l'enfant. Ils offrent l'espace de leur maison - souvent un bureau ou une chambre - pour que leur enfant puisse grandir. C'est la belle intuition d'un parent qui crée un espace par amour.
+Nous commençons cette première rencontre par un long passage sur la création du monde. Ce sera l'ouverture de toute la retraite et de cette rencontre. Nous voulons contempler à nouveau le Créateur divin et regarder encore une fois le monde - celui qui a été fait pour nous et qui nous a été confié avec sollicitude. Le cœur de cette partie est de prendre conscience que c'est moi - l'être humain - qui suis enfant dans le monde créé par Dieu. Le monde entier a été créé et soigné avec attention pour que je puisse grandir et agir. Les parents vivent quelque chose de très semblable pendant la grossesse et après la naissance de l'enfant. Ils offrent l'espace de leur maison - souvent un bureau ou une chambre - pour que leur enfant puisse grandir. C'est la belle intuition d'un parent qui crée un espace par amour.
 
 Lisons : Gn 1,1-31
 
@@ -46,7 +46,7 @@ Questions pour aller vers l'essentiel (librement pour le groupe) :
 
 **Dans ma vie :**
 
-- Quel est mon espace quotidien ? Où suis-je *chez moi*, vraiment *à ma place* ?
+- Quel est mon espace quotidien ? Où suis-je « habitant », chez moi ?
 - Dans quelle sphère Dieu me construit-il une « maison » ? Quel rôle Dieu joue-t-il dans cet espace ? Et moi, quel rôle y ai-je ?
 - Qu'est-ce que Dieu a construit dans ma vie « en commençant par le toit », de façon contre-intuitive ?
 - Quel espace, dans ma vie, est encore « en chantier » ? Quelle est mon attitude dans le temps de l'attente ?
@@ -62,7 +62,7 @@ Nous venons de parler de ce qui constitue aujourd'hui notre espace connu et appr
 
     « Athéniens, je vois que vous êtes, en toutes choses, des hommes particulièrement religieux. En me promenant et en observant vos monuments sacrés, j'ai même trouvé un autel portant cette inscription : “Au dieu inconnu”. Or, ce que vous vénérez sans le connaître, voilà ce que, moi, je viens vous annoncer. Le Dieu qui a fait le monde et tout ce qu'il contient, lui qui est le Seigneur du ciel et de la terre, n'habite pas dans des sanctuaires faits de main d'homme et il n'est pas servi par des mains humaines, comme s'il avait besoin de quoi que ce soit, lui qui donne à tous la vie, le souffle et toutes choses. À partir d'un seul homme, il a fait toute l'humanité pour qu'elle habite sur toute la face de la terre ; il a fixé les temps déterminés et les limites de leur habitation, afin que les hommes cherchent Dieu, pour voir s'ils peuvent le trouver à tâtons. Or il n'est pas loin de chacun de nous. En lui nous avons la vie, le mouvement et l'être, comme l'ont dit certains de vos poètes : “Oui, nous sommes de sa race.” »
 
-    -- Ac 17,22-27
+    -- Ac 17,22-28
 
 - Quand est-ce que j'éprouve le plus fortement qu'il existe quelque chose de plus que ce que j'ai connu jusqu'ici ?
 - De quoi ai-je le plus la nostalgie ?
@@ -91,11 +91,11 @@ Très souvent, nous ressentons le besoin de nommer ce qui n'a pas encore de nom,
 
     -- 1 R 19,7-8
 
-**Les apôtres (Mt 4,18-22)**
+**Les apôtres (Mt 4,18-20)**
 
-    « Comme il marchait le long de la mer de Galilée, il vit deux frères, Simon, appelé Pierre, et son frère André, qui jetaient leurs filets dans la mer ; car c'étaient des pêcheurs. Il leur dit : “Venez à ma suite, et je vous ferai pêcheurs d'hommes.” Aussitôt, laissant leurs filets, ils le suivirent. Plus loin, il vit deux autres frères, Jacques, fils de Zébédée, et Jean son frère, dans la barque avec leur père Zébédée, en train de réparer leurs filets. Il les appela. Aussitôt, laissant la barque et leur père, ils le suivirent. »
+    « Comme il marchait le long de la mer de Galilée, il vit deux frères, Simon, appelé Pierre, et son frère André, qui jetaient leurs filets dans la mer ; car c'étaient des pêcheurs. Il leur dit : “Venez à ma suite, et je vous ferai pêcheurs d'hommes.” Aussitôt, laissant leurs filets, ils le suivirent. »
 
-    -- Mt 4,18-22
+    -- Mt 4,18-20
 
 Réfléchissons ensemble :
 
@@ -108,7 +108,7 @@ Nous employons souvent l'expression selon laquelle la foi est un chemin - nous n
 
     C'est pourquoi je tombe à genoux devant le Père, de qui toute paternité au ciel et sur la terre reçoit son nom. Qu'il daigne, selon la richesse de sa gloire, vous armer de puissance par son Esprit pour que se fortifie en vous l'homme intérieur. Que le Christ habite en vos cœurs par la foi ; demeurez enracinés et fondés dans l'amour. Ainsi vous serez capables de comprendre avec tous les saints quelle est la largeur, la longueur, la hauteur et la profondeur ; vous connaîtrez l'amour du Christ qui surpasse toute connaissance, et vous entrerez par votre plénitude dans toute la Plénitude de Dieu. À Celui qui peut réaliser, par la puissance qui agit en nous, infiniment au-delà de tout ce que nous demandons ou même concevons, à lui la gloire dans l'Église et dans le Christ Jésus pour toutes les générations, dans les siècles des siècles. Amen.
 
-    -- Ep 3,14-20
+    -- Ep 3,14-21
 
 - De quelle manière est-ce que je voyage le plus souvent ? En planifiant tout du début à la fin, ou en laissant aussi de la place à la spontanéité ?
 - Qu'est-ce qui me guide plus souvent - l'intuition ou des indications très précises ? D'où cela vient-il ?
@@ -122,7 +122,7 @@ Le Créateur devenu habitant
 
 Le lieu premier de l'habitation de l'homme était le paradis ; depuis que nous en sommes sortis, nous ressentons un manque douloureux. En un sens, toute notre vie est un voyage que l'on pourrait appeler un retour à la maison. Pourtant, Dieu n'est pas seulement pour nous Celui qui nous a préparé un lieu de vie. Lisons :
 
-    Le Verbe était dans le monde,
+    Le Verbe était dans le monde, et le monde était venu par lui à l'existence, mais le monde ne l'a pas reconnu. Il est venu chez lui, et les siens ne l'ont pas reçu. Mais à tous ceux qui l'ont reçu, il a donné de pouvoir devenir enfants de Dieu, eux qui croient en son nom. Ils ne sont pas nés du sang, ni d'une volonté charnelle, ni d'une volonté d'homme : ils sont nés de Dieu. Et le Verbe s'est fait chair, il a habité parmi nous, et nous avons vu sa gloire, la gloire qu'il tient de son Père comme Fils unique, plein de grâce et de vérité.
 
     -- Jn 1,10-14
 

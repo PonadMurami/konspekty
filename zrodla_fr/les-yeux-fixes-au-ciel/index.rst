@@ -8,9 +8,9 @@ Lieu des premières retraites :
 Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Retraites ouvertes pour les personnes de 13 à 23 ans
+    Retraite ouverte aux personnes de 13 à 23 ans
 Description des retraites :
-    AUCUNE
+    La retraite -- partant de la question « pourquoi restez-vous là à regarder vers le ciel ? » -- mène d'un développement intégral dans le quotidien à la découverte de sa propre spiritualité et du charisme de sa vie. Elle s'achève par une méditation sur le Cénacle, l'envoi, la Pentecôte et la collaboration de notre volonté avec l'action de l'Esprit dans l'Église.
 
 .. only:: html
 

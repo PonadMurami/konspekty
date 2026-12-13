@@ -6,14 +6,14 @@ Rencontre 4. - Vieux-Nouveau
 Introduction pour l'animateur
 =============================
 
-La quatrième rencontre est l'un des derniers points de la retraite - elle constitue donc un lieu de résumé. L'image que nous voulons que les participants emportent avec eux de la rencontre est la connexion du Vieux et du Nouveau, qui est effectuée par des croyants conscients. Une dynamique simple sert à cela [les matériaux imprimés et les "clips" seront fournis aux animateurs - à la fin du schéma se trouvent des images pour établir le contexte].
+La quatrième rencontre est l'un des derniers temps de la retraite : c'est donc le moment de faire la synthèse. L'image que nous voulons que les participants emportent de cette rencontre est celle de l'union de l'Ancien et du Nouveau, que réalisent des croyants conscients. Une animation simple y contribue [le matériel imprimé et les « pinces » seront fournis aux animateurs ; à la fin du schéma se trouvent des images qui donnent le contexte].
 
 Introduction
 ============
 
-Derrière nous se trouve la soirée du Seder - le point culminant de la retraite. Nous voulions expérimenter à travers le repas du Seder la profonde connexion entre l'Eucharistie et le Seder. Ce n'était cependant pas la seule "connexion" que nous voulions vivre ! Toute notre retraite orbite autour de trois espaces.
+La soirée du Seder, point culminant de la retraite, est derrière nous. À travers le repas du Seder, nous voulions faire l'expérience du lien profond entre l'Eucharistie et le Seder. Mais ce n'était pas le seul « lien » que nous voulions vivre ! Toute notre retraite gravite autour de trois espaces.
 
-.. note:: L'animateur sort sur la table des cartes avec les mots écrits : Ancien Testament, Nouveau Testament, Seder, Eucharistie, Prophètes et Apôtres.
+.. note:: L'animateur pose sur la table des cartes portant les mots : Ancien Testament, Nouveau Testament, Seder, Eucharistie, Prophètes et Apôtres.
 
 .. |d1| image:: seder.jpg
    :scale: 33%
@@ -35,61 +35,61 @@ Derrière nous se trouve la soirée du Seder - le point culminant de la retraite
 +------+------+------+
 
 
-Nous sommes entrés dans cette retraite en éveillant en nous l'attention et la curiosité. Essayons donc lors de cette rencontre de "rassembler" ce qui se trouve devant nous. Le premier espace que nous voulons considérer est Seder-Eucharistie.
+Nous sommes entrés dans cette retraite en éveillant en nous l'attention et la curiosité. Essayons donc, pendant cette rencontre, de « rassembler » ce qui est posé devant nous. Le premier espace que nous voulons considérer est celui du Seder et de l'Eucharistie.
 
-- Qu'est-ce qui était vivant pour moi dans le Seder lui-même ?
-- Quelle valeur découle pour moi de la connexion Seder-Eucharistie ?
+- Qu'est-ce qui a été vivant pour moi dans le Seder lui-même ?
+- Qu'est-ce que le lien entre le Seder et l'Eucharistie m'apporte ?
 
 Pas pire que...
 ===============
 
-Le deuxième espace que nous voulons considérer sont Prophètes-Apôtres.
+Le deuxième espace que nous voulons considérer est celui des prophètes et des apôtres.
 
-- [Question à tous] Où cet espace était-il perceptible lors de la retraite ?
+- [Question à tous] Où cet espace a-t-il été visible pendant la retraite ?
 
-C'est la Haggadah - nous nous racontions mutuellement les grandes œuvres de notre Dieu ! C'est précisément cela être un Apôtre. Nous nous sommes tenus tous ensemble aux côtés d'Isaïe, Jérémie, Ézéchiel, Daniel, Osée, Joël, Amos, Abdias, Jonas, Michée, Nahum, Habacuc, Sophonie, Aggée, Zacharie et Malachie... aux côtés de Simon Pierre, André, Jacques, Jean, Philippe, Barthélemy, Thomas, Matthieu, Simon le Zélote, Jacques fils d'Alphée et Jude... pour dire que Dieu est bon !
+C'est la Haggadah : nous nous sommes raconté les uns aux autres les grandes œuvres de notre Dieu ! C'est précisément cela, être apôtre. Nous nous sommes tenus tous ensemble aux côtés d'Isaïe, Jérémie, Ézéchiel, Daniel, Osée, Joël, Amos, Abdias, Jonas, Michée, Nahum, Habacuc, Sophonie, Aggée, Zacharie et Malachie... aux côtés de Simon Pierre, André, Jacques, Jean, Philippe, Barthélemy, Thomas, Matthieu, Simon le Zélote, Jacques fils d'Alphée et Jude... pour dire que Dieu est bon !
 
-- Comment je me sentais dans le rôle de raconter l'Histoire du Salut ?
-- En quoi diffère pour moi la situation où nous racontions avec nos propres mots de la lecture de la Sainte Écriture ?
+- Comment me suis-je senti dans le rôle de celui qui raconte l'Histoire du Salut ?
+- Pour moi, quelle différence y a-t-il entre raconter avec nos propres mots et lire la Sainte Écriture ?
 
-Ouvrez le carnet à l'introduction. Il y a là une déclaration de la diaconie Ponad Murami que nous créons ces retraites avec le profond espoir que le Bon Dieu nous permettra ici de connecter l'écoute des prophètes et des apôtres, et que seulement par l'acte de connecter nous pouvons nous approcher de Dieu-Communauté.
+Ouvrez le carnet à l'introduction. On y trouve une déclaration de la diaconie Ponad Murami : nous préparons cette retraite avec la profonde espérance que le bon Dieu nous permettra ici d'unir l'écoute des prophètes et celle des apôtres, et que c'est seulement en unissant que nous pouvons nous approcher du Dieu-Communauté.
 
-Dans la dernière ligne du premier paragraphe, il manque un point, n'est-ce pas ? C'est notre démarche délibérée. Si tu veux, écris là après la virgule maintenant ton prénom et/ou termine par un point.
+Dans la dernière ligne du premier paragraphe, il manque un point, n'est-ce pas ? C'est voulu de notre part. Si tu le souhaites, écris maintenant ton prénom après la virgule et/ou termine la phrase par un point.
 
-.. note:: On peut faire référence aux invitations à la retraite. Nous placions des citations, demandant si c'est quelqu'un de la diaconie qui l'a dit ou quelqu'un de "sage et célèbre" (comme Benoît XVI ou Sainte Thérèse de la Croix). C'était une expérience difficile pour beaucoup d'entre nous de "nous permettre" même la possibilité de penser que quelqu'un peut confondre nos paroles avec "quelqu'un d'aussi grand".
+.. note:: On peut évoquer les invitations à la retraite. Nous y avions mis des citations en demandant si elles venaient de quelqu'un de la diaconie ou de quelqu'un de « sage et célèbre » (comme Benoît XVI ou sainte Thérèse-Bénédicte de la Croix). Pour beaucoup d'entre nous, il a été difficile de « s'autoriser » ne serait-ce qu'à penser que quelqu'un puisse confondre nos paroles avec celles de « quelqu'un d'aussi grand ».
 
-- [pour ceux qui ont écrit] Comment te sens-tu en t'inscrivant dans un tel groupe ?
-- [pour ceux qui n'ont pas écrit] Que devrait-il se passer pour que tu puisses t'y inscrire ?
+- [pour ceux qui ont écrit leur prénom] Que ressens-tu en t'inscrivant dans un tel groupe ?
+- [pour ceux qui ne l'ont pas écrit] Que faudrait-il pour que tu puisses t'y inscrire ?
 
 Colle
 =====
 
-Le troisième espace est l'Ancien Testament et le Nouveau Testament. Nous avons médité aujourd'hui l'image du vieillard et du jeune homme. La relation Vieux-Nouveau est très importante pour nous. Il y a en elle une tentation de reconnaître par réflexe que "le nouveau est meilleur ! Pourquoi s'occuper de ce qui est vieux ?".
+Le troisième espace est celui de l'Ancien et du Nouveau Testament. Nous avons médité aujourd'hui l'image du vieillard et du jeune homme. La relation entre le vieux et le nouveau est très importante pour nous. Elle comporte une tentation : penser par réflexe que « le nouveau est meilleur ! Pourquoi s'occuper de ce qui est vieux ? ».
 
 Lisons :
 
-    Car nous connaissons en partie, et nous prophétisons en partie, mais quand ce qui est parfait sera venu, ce qui est partiel disparaîtra. Lorsque j'étais enfant, je parlais comme un enfant, je pensais comme un enfant, je raisonnais comme un enfant; lorsque je suis devenu homme, j'ai fait disparaître ce qui était de l'enfant. Aujourd'hui nous voyons au moyen d'un miroir, d'une manière obscure, mais alors nous verrons face à face; aujourd'hui je connais en partie, mais alors je connaîtrai comme j'ai été connu. Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité.
+    En effet, notre connaissance est partielle, nos prophéties sont partielles. Quand viendra l'achèvement, ce qui est partiel sera dépassé. Quand j'étais petit enfant, je parlais comme un enfant, je pensais comme un enfant, je raisonnais comme un enfant. Maintenant que je suis un homme, j'ai dépassé ce qui était propre à l'enfant. Nous voyons actuellement de manière confuse, comme dans un miroir ; ce jour-là, nous verrons face à face. Actuellement, ma connaissance est partielle ; ce jour-là, je connaîtrai parfaitement, comme j'ai été connu. Ce qui demeure aujourd'hui, c'est la foi, l'espérance et la charité ; mais la plus grande des trois, c'est la charité.
 
     -- 1 Co 13,9-13
 
-- [À tous] Saint Paul suggère-t-il qu'étant dans le NT tout est déjà découvert ?
+- [À tous] Saint Paul laisse-t-il entendre que, dans le NT, tout est déjà dévoilé ?
 - Qu'est-ce que cela me dit ?
 
-L'Ancien Testament ne parle pas de quelque chose de complètement différent du Nouveau Testament. De même, la vie sur terre en tant que peuple pèlerin ne consiste pas en quelque chose de radicalement différent que d'être au ciel ! Il y a des différences importantes dont il vaut la peine de se rendre compte - n'est-il pas vrai cependant qu'il y a beaucoup plus de similitudes qui nous "échappent" ? Nous voyons et regardons la même chose - seulement le degré auquel nous sommes capables de le faire est différent (nous voyons obscurément).
+L'Ancien Testament ne parle pas de tout autre chose que le Nouveau Testament. De même, vivre sur terre en peuple pèlerin n'est pas radicalement différent de vivre au ciel ! Il y a des différences importantes dont il vaut la peine d'être conscient ; mais n'y a-t-il pas bien plus de ressemblances qui nous « échappent » ? Nous voyons et contemplons la même chose ; seul diffère le degré auquel nous en sommes capables (nous voyons de manière confuse).
 
 - Quelle signification a pour moi la continuité dans la foi ?
 
 Lisons :
 
-    Il se rendit à Nazareth, où il avait été élevé, et, selon sa coutume, il entra dans la synagogue le jour du sabbat. Il se leva pour faire la lecture, et on lui remit le livre du prophète Ésaïe. L'ayant déroulé, il trouva l'endroit où il était écrit: L'Esprit du Seigneur est sur moi, Parce qu'il m'a oint pour annoncer une bonne nouvelle aux pauvres; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la délivrance, Et aux aveugles le recouvrement de la vue, Pour renvoyer libres les opprimés, Pour publier une année de grâce du Seigneur. Ensuite, il roula le livre, le remit au serviteur, et s'assit. Tous ceux qui se trouvaient dans la synagogue avaient les regards fixés sur lui. Alors il commença à leur dire: Aujourd'hui cette parole de l'Écriture, que vous venez d'entendre, est accomplie.
+    Il vint à Nazareth, où il avait été élevé. Selon son habitude, il entra dans la synagogue le jour du sabbat, et il se leva pour faire la lecture. On lui remit le livre du prophète Isaïe. Il ouvrit le livre et trouva le passage où il est écrit : L'Esprit du Seigneur est sur moi parce que le Seigneur m'a consacré par l'onction. Il m'a envoyé porter la Bonne Nouvelle aux pauvres, annoncer aux captifs leur libération, et aux aveugles qu'ils retrouveront la vue, remettre en liberté les opprimés, annoncer une année favorable accordée par le Seigneur. Jésus referma le livre, le rendit au servant et s'assit. Tous, dans la synagogue, avaient les yeux fixés sur lui. Alors il se mit à leur dire : « Aujourd'hui s'accomplit ce passage de l'Écriture que vous venez d'entendre. »
 
     -- Lc 4,16-21
 
-- Comment Jésus connecte et assure la continuité ?
+- Comment Jésus fait-il le lien et assure-t-il la continuité ?
 
-.. note:: L'animateur sort un grand clip et prend 6 cartes de la table en les pliant par paires de manière à former une "brochure" composée de 6 cartes. Nous plions ensemble deux cartes "inscriptions vers soi" - "Ancien Testament" et "Nouveau Testament", puis "Seder" et "Eucharistie" et à la fin "Prophètes" "Apôtres". Nous plaçons ces trois paires l'une après l'autre et avec le grand clip ["Jésus"] nous les connectons le long du bord le plus long.
+.. note:: L'animateur sort une grosse pince et prend les 6 cartes sur la table en les assemblant deux par deux, de manière à former un « livret » de 6 cartes. On met ensemble deux cartes, faces écrites l'une contre l'autre : « Ancien Testament » et « Nouveau Testament », puis « Seder » et « Eucharistie », et enfin « Prophètes » et « Apôtres ». On pose ces trois paires l'une derrière l'autre et on les réunit avec la grosse pince [« Jésus »] le long du grand côté.
 
-- Qu'est-ce qui dans ma foi "se sépare" et j'aimerais que ce soit connecté par Jésus ?
+- Qu'est-ce qui, dans ma foi, « se sépare », et que j'aimerais voir réuni par Jésus ?
 
 Lisons :
 
@@ -97,21 +97,21 @@ Lisons :
 
     -- Lumen Gentium 1
 
-.. note:: L'animateur sort un deuxième grand clip ["Église"] et renforce en plus la connexion.
+.. note:: L'animateur sort une deuxième grosse pince [« Église »] qui renforce encore l'assemblage.
 
-- Où est-ce que je vois que l'Église connecte ces espaces ?
+- Où est-ce que je vois que l'Église relie ces espaces ?
 
-L'Église est "toute tissée" de connexion ! À la Messe, nous lisons l'Ancien et le Nouveau Testament. La structure de l'Église est simultanément hiérarchique et synodale. L'Église renforce l'individu et parle de la nécessité d'une relation personnelle avec Dieu, mais au sein d'une large communauté, etc.
+L'Église est « tout entière tissée » de liens ! À la messe, nous lisons l'Ancien et le Nouveau Testament. La structure de l'Église est à la fois hiérarchique et synodale. L'Église fortifie la personne et parle de la nécessité d'une relation personnelle avec Dieu, mais au sein d'une large communauté, etc.
 
-.. note:: L'animateur sort quelques petits clips et les distribue à chacun des participants. Nous les ajoutons aux deux existants.
+.. note:: L'animateur sort quelques petites pinces et en donne une à chacun des participants. On les ajoute aux deux grosses.
 
-- Comment est-ce que je connecte les choses dans la spiritualité ?
-- Quelles choses aimerais-je connecter ?
+- Comment est-ce que je relie les choses dans ma vie spirituelle ?
+- Qu'est-ce que j'aimerais relier ?
 
 S'immerger dans la mort
 =======================
 
-Connecter est difficile ! Il est difficile de se débarrasser du jugement, de la tentation de choisir et de promouvoir. Il m'est difficile de me voir moi-même à la fois dans le jeune homme et dans le sage **en même temps**. Peut-être que tout le temps nous sentons quelque part l'impératif de "prendre parti". Qu'est-ce que Jésus dit à cela ?
+Relier est difficile ! Il est difficile de renoncer à juger, à la tentation de choisir et de privilégier. J'ai du mal à me voir à la fois dans le jeune homme et dans le sage, **en même temps**. Peut-être ressentons-nous sans cesse, quelque part, l'impératif de « prendre parti ». Qu'en dit Jésus ?
 
 Regardons l'icône :
 
@@ -121,27 +121,27 @@ Regardons l'icône :
 - Qui sont les personnes dans l'eau du Jourdain ?
 - À quoi fait allusion la forme de l'eau ?
 
-Le Christ lors du baptême dans le Jourdain connecte l'histoire du déluge [l'eau efface le péché] avec la "source d'eau vive". Le Jourdain est à la fois un tombeau et un sein. Il connecte le monde des anges avec le monde des hommes. Il connecte le début de sa mission, avec la mort et la résurrection qui viendra. Jésus connecte la vie et la mort.
+Lors de son baptême dans le Jourdain, le Christ relie l'histoire du déluge [l'eau efface le péché] à la « source d'eau vive ». Le Jourdain est à la fois un tombeau et un sein maternel. Le Christ relie le monde des anges au monde des hommes. Il relie le début de sa mission à la mort et à la résurrection qui viendront. Jésus relie la vie et la mort.
 
 - Qu'est-ce que cela signifie pour moi de m'immerger dans la mort de Jésus ?
 
-Nous avons besoin de cette immersion. Elle seule peut nous donner la chance de "voir le monde autrement". Elle éloignera la tentation "d'organiser le monde depuis le début" et peut éveiller le désir de comprendre pourquoi il est ainsi et pas autrement. Nous devons mourir et ressusciter à la vie avec le Christ ! "Réveille-toi, toi qui dors, Relève-toi d'entre les morts, Et Christ t'éclairera" (Ep 5, 14). Dans cette pauvreté spirituelle, il semble qu'il y ait la capacité de connecter.
+Nous avons besoin de cette immersion. Elle seule peut nous donner la chance de « voir le monde autrement ». Elle éloignera la tentation de « refaire le monde à partir de zéro » et peut éveiller le désir de comprendre pourquoi il est tel qu'il est. Nous devons mourir et ressusciter à la vie avec le Christ ! « Réveille-toi, ô toi qui dors, relève-toi d'entre les morts, et le Christ t'illuminera » (Ep 5,14). Il semble que ce soit dans cette pauvreté spirituelle que se trouve la capacité de relier.
 
 Triduum
 =======
 
-Récemment est mort un homme qui a écrit plus de 60 livres, 3 encycliques et 4 exhortations. Il fut un temps où il avait probablement la plus grande connaissance théologique parmi les vivants sur terre. Ses dernières paroles furent :
+Il y a peu est mort un homme qui a écrit plus de 60 livres, 3 encycliques et 4 exhortations. Il fut un temps où il était probablement, de tous les vivants, celui qui avait la plus grande connaissance théologique. Ses dernières paroles ont été :
 
-    Je t'aime Jésus !
+    Signore, ti amo ! (Seigneur, je t'aime !)
 
     -- Benoît XVI
 
-Cette capacité de simplifier, d'extraire l'essence est indispensable pour nous. Nous ne tenons pas à ce que tu partes de cette retraite avec 20 pages de notes. Nous tenons à ce que tu emportes une phrase, mais une que tu as entendue de Dieu.
+Cette capacité à simplifier, à aller à l'essentiel nous est indispensable. Nous ne tenons pas à ce que tu repartes de cette retraite avec 20 pages de notes. Nous tenons à ce que tu emportes une seule phrase, mais une phrase que tu as entendue de Dieu.
 
-Devant nous se trouve le Triduum Pascal. Un temps où il y aura inimaginablement plus de contenu que lors de notre rencontre.
+Le Triduum pascal est devant nous. Un temps qui sera infiniment plus riche que notre rencontre.
 
 - Le Triduum est-il encore pour nous une source de questions ?
-- À quelle question de ma part le Triduum est-il la réponse ?
-- Comment à travers mon vécu du Triduum puis-je aimer plus fort la personne à côté de moi ?
+- À laquelle de mes questions le Triduum répond-il ?
+- Comment, à travers ma manière de vivre le Triduum, puis-je aimer davantage la personne à côté de moi ?
 
-Que l'application de cette rencontre soit une phrase notée aujourd'hui dans le carnet. L'auteur peut être Isaïe, Jérémie, Jésus - bien sûr... cela peut aussi être Toi. Ne signe pas de qui est la phrase. Cela n'a pas une telle importance !
+Que l'application de cette rencontre soit une phrase notée aujourd'hui dans le carnet. Son auteur peut être Isaïe, Jérémie, Jésus, bien sûr... mais ce peut aussi être toi. N'indique pas de qui est la phrase. Cela n'a pas tant d'importance !

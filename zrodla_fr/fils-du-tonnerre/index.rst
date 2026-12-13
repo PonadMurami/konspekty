@@ -8,13 +8,13 @@ Lieu des premières retraites :
 Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Retraites ouvertes aux personnes de 13 à 23 ans
+    Retraite ouverte aux personnes de 13 à 23 ans
 Description de la retraite :
-    Retraites de Pâques sur le radicalisme évangélique
+    Retraite pascale sur le radicalisme évangélique
 
 .. only:: html
 
-    .. rubric:: Table des matières des schémas de rencontres en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    document-de-programme.rst

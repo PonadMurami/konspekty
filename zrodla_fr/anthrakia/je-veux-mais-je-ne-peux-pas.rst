@@ -6,12 +6,12 @@ Rencontre 3. - "Je veux, mais je ne peux pas"
 Credo
 =====
 
-Nous avons médité aujourd'hui le Credo. Un texte fondamental pour notre foi, mais en même temps peut-être traité par nous comme "évident", car comment justifier autrement que nous ne rencontrons pas couramment l'explication de sa signification pendant la formation ?
+Nous avons médité aujourd'hui le Credo. Un texte fondamental pour notre foi, mais que nous considérons sans doute en même temps comme "évident" : comment expliquer autrement qu'on nous en explique si rarement le sens pendant la formation ?
 
 - Quelles questions le Credo me pose-t-il ?
 - Qu'ai-je découvert aujourd'hui pendant la méditation ?
 
-Après l'expérience de la Dernière Cène, qu'on pourrait dire être un lieu d'"apprentissage", nous passons avec Saint Pierre au Jardin des Oliviers et à la maison du grand prêtre. C'est un lieu de "pratique" où Saint Pierre se confronte à l'application de la Parole entendue dans la vie.
+Après l'expérience de la Dernière Cène, qui fut, pourrait-on dire, un lieu d'"apprentissage", nous passons avec saint Pierre au jardin des Oliviers et à la maison du grand prêtre. C'est un lieu de "pratique", où saint Pierre doit mettre en pratique dans sa vie la Parole entendue.
 
 Annonce - Il sait
 =================
@@ -22,15 +22,15 @@ Lisons :
 
     -- Lc 22, 31-34
 
-Le temps d'incarner la lumière dans la vie par Saint Pierre commence par l'expérience de la sincérité désarmante de Jésus envers nous. Jésus sait que l'amour nous dépasse et qu'il nous dépassera. Dieu sait que nous le renierons, et en même temps il nous donne la tâche d'affermir la foi de nos frères.
+Le moment où saint Pierre doit incarner la lumière dans sa vie commence par l'expérience de la sincérité désarmante de Jésus envers nous. Jésus sait que l'amour nous dépasse et qu'il nous dépassera. Dieu sait que nous le renierons, et en même temps il nous donne la tâche d'affermir la foi de nos frères.
 
-- Quels éléments de la vie spirituelle ce fragment peut-il purifier d'une compréhension erronée ?
-- Dans quelle mesure, dans les questions de foi, ai-je en moi le consentement à "ne pas être à la hauteur" de l'amour ?
+- Quels éléments de la vie spirituelle ce passage peut-il purifier d'une compréhension erronée ?
+- Dans quelle mesure, dans les questions de foi, est-ce que j'accepte de "ne pas être à la hauteur" de l'amour ?
 
 Jardin
 ======
 
-.. note:: Pendant ce point de la rencontre, ayons sous les yeux l'image de la conférence.
+.. note:: Pendant ce point de la rencontre, ayons sous les yeux l'image présentée pendant la conférence.
 
 .. image:: Andrea_Mantegna1.jpg
    :align: center
@@ -46,9 +46,9 @@ Lisons :
 
 - Qu'est-ce qui, dans cette image, résonne le plus actuellement avec ma vie ?
 
-Très souvent, le fragment ci-dessus est interprété dans la clé de la persévérance dans la prière. Cependant, essayons de le regarder à travers le prisme de la relation avec Jésus. Nous savons que Jésus ressentait une énorme angoisse au Jardin. Cela signifie que les disciples n'ont absolument pas "senti" la tension de Jésus, avec qui ils ont pourtant partagé la plupart des moments de leur vie et qu'ils aimaient sincèrement !
+Très souvent, ce passage est lu sous l'angle de la persévérance dans la prière. Essayons pourtant de le regarder à travers le prisme de la relation avec Jésus. Nous savons que Jésus ressentait une immense angoisse à Gethsémani. Cela signifie que les disciples n'ont absolument pas "senti" la tension de Jésus, avec qui ils ont pourtant partagé la plupart des moments de leur vie et qu'ils aimaient sincèrement !
 
-- À quelle fréquence est-ce que je me sens "seul parmi les proches" ?
+- Combien de fois est-ce que je me sens "seul au milieu de mes proches" ?
 
 Épée
 ====
@@ -59,11 +59,11 @@ Lisons :
 
     -- Jn 18, 3-11
 
-Si tout à l'heure Saint Pierre a commis un "péché d'omission" par manque d'activité, maintenant il tombe dans l'autre extrême : une activité trop violente et désordonnée. Saint Pierre veut clairement remplir l'espace que créent pour lui les événements de l'histoire du salut, mais il "applique continuellement le ciseau au mauvais endroit".
+Si tout à l'heure saint Pierre a commis un "péché d'omission" par manque d'activité, maintenant il tombe dans l'autre extrême : une activité trop violente et désordonnée. Saint Pierre veut manifestement remplir l'espace que créent pour lui les événements de l'histoire du salut, mais il "applique continuellement le ciseau au mauvais endroit".
 
 - Quelles idées pour mon activité dans la vie ai-je éteintes à juste titre, parce que j'ai considéré que ce n'était pas mon chemin ?
 - Qu'est-ce que j'aimerais faire maintenant dans l'Église pour que ce soit en harmonie avec moi ?
-- Comment pouvons-nous nous aider à évaluer si mon choix n'est pas trop violent (épée) ni trop passif ("rester près de Jésus comme dormir") ?
+- Comment pouvons-nous nous aider à évaluer si mon choix n'est pas trop violent (épée) ni trop passif ("rester près de Jésus" en dormant) ?
 
 Feu
 ===
@@ -76,23 +76,23 @@ Lisons :
 
 - De quoi ai-je peur dans l'appartenance à la communauté des croyants ?
 
-Saint Pierre, une fois de plus, "veut aimer, mais ne peut pas". Cette fois, il ne se trompe pas "un peu" en choisissant la mauvaise méthode, mais il nie directement tout ce en quoi il croyait. On regarde toute la scène avec peine, car on voit presque que Saint Pierre "n'a aucune chance" et que dans un instant il sera enfoncé. Tout s'effondre.
+Saint Pierre, une fois de plus, "veut aimer, mais ne peut pas". Cette fois, il ne se trompe pas "un peu" en choisissant la mauvaise méthode, mais il nie directement tout ce en quoi il croyait. On regarde toute la scène avec peine, car on voit presque que saint Pierre "n'a aucune chance" et qu'il va sombrer d'un instant à l'autre. Tout s'effondre.
 
-Saint Pierre est seul. Séparé du Maître, séparé des disciples. Dans la nuit. Ai-je l'attente au niveau émotionnel que "mon premier pape", même dans de telles conditions, se révèle être un héros ? Je l'ai. Cependant, il ne se produit pas de "miracle de la foi" mais il se produit la "conséquence de la situation". Dieu ne donne pas un Ange de Feu qui dissipe les ténèbres autour de Saint Pierre en lui donnant une foi surhumaine. Il y a de la logique, de la conséquence, il y a la vie.
+Saint Pierre est seul. Séparé du Maître, séparé des disciples. Dans la nuit. Est-ce que, sur le plan émotionnel, j'attends que "mon premier pape", même dans de telles conditions, se révèle un héros ? Oui. Pourtant, il ne se produit pas de "miracle de la foi", mais ce qui "découle de la situation". Dieu n'envoie pas un Ange de Feu qui dissiperait les ténèbres autour de saint Pierre en lui donnant une foi surhumaine. Il y a une logique, un enchaînement, il y a la vie.
 
-- De quelle manière concrète pouvons-nous nous aider à ne pas nous retrouver souvent dans une situation aussi difficile que Saint Pierre ?
-- La foi, l'amour et la lumière de qui est-ce que j'entoure de mon soin dans ma vie ? (cela ne signifie pas que j'en assume la responsabilité !)
+- De quelle manière concrète pouvons-nous nous aider à ne pas nous retrouver souvent dans une situation aussi difficile que celle de saint Pierre ?
+- Sur la foi, l'amour et la lumière de qui est-ce que je veille dans ma vie ? (cela ne signifie pas que j'en assume la responsabilité !)
 
-Remarquons l'égarement de plus en plus profond de Saint Pierre :
+Remarquons l'égarement de plus en plus profond de saint Pierre :
 
 1. Il s'est endormi au lieu de veiller
 2. Il a voulu se battre au lieu de pardonner
 3. Il a voulu être croyant, et en même temps il a menti
 
-Si, comme nous l'avons dit au début, le Cénacle était un lieu d'"apprentissage" et le Jardin des Oliviers et la maison du grand prêtre un lieu d'"examen pratique", alors Saint Pierre n'a pas réussi cet examen. Cette expérience de ne pas être à la hauteur, de briser l'image de soi-même est une expérience clé dans la foi.
+Si, comme nous l'avons dit au début, le Cénacle était un lieu d'"apprentissage" et le Jardin des Oliviers et la maison du grand prêtre un lieu d'"examen pratique", alors saint Pierre a échoué à cet examen. Cette expérience de ne pas être à la hauteur, de voir se briser l'image qu'on a de soi, est une expérience clé dans la foi.
 
-Tombeau vide
-============
+Le tombeau vide
+===============
 
 Lisons :
 
@@ -102,19 +102,19 @@ Lisons :
 
 Nous ne sommes pas croyants parce que nous avons réussi l'examen de Dieu avec mention. Le christianisme est une rencontre avec le Ressuscité.
 
-- Qu'est-ce qui m'a surpris dernièrement dans la foi, a dépassé l'horizon de mes imaginations ?
+- Qu'est-ce qui m'a surpris dernièrement dans la foi, a dépassé ce que j'imaginais ?
 
-Le tombeau vide est interpellant, mais de telle manière qu'il oblige Saint Pierre à relier tout ce qu'il a entendu de Jésus en un tout. C'est une ouverture à la foi, qui bouleverse la façon de penser actuelle, et change ainsi le cœur.
+Le tombeau vide est une confrontation, mais une confrontation qui oblige saint Pierre à rassembler en un tout ce qu'il a entendu de Jésus. C'est une ouverture à la foi, qui bouleverse la façon de penser d'avant, et change ainsi le cœur.
 
 - Quelle expérience dans ma spiritualité pourrait être l'équivalent du "tombeau vide" ?
 
-Ce soir, nous partagerons l'expérience de la rencontre avec le Ressuscité. Par définition, nous essaierons donc de raconter quelque chose qui est difficile à saisir et qui dépasse nos imaginations.
+Ce soir, nous partagerons l'expérience de la rencontre avec le Ressuscité. Par définition, nous essaierons donc de raconter quelque chose qui est difficile à saisir et qui dépasse ce que nous imaginons.
 
-- Pourquoi partageons-nous mutuellement la foi en Jésus-Christ ? Qu'est-ce que cela apporte ?
+- Pourquoi partageons-nous entre nous notre foi en Jésus-Christ ? Qu'est-ce que cela apporte ?
 
 Application
 ===========
 
-Nous ne voulons pas imposer aux participants une application de cette rencontre. **Cependant, nous avons cette fois une demande : que pendant le récit d'aujourd'hui sur la rencontre avec Jésus-Christ par chacun de nous, nous traitions ce temps comme un temps d'Annonce, et donc un temps spirituel/de prière. Cela signifie, par exemple, que pendant que nous écoutons quelqu'un qui raconte, nous sommes en même temps bienveillants envers lui et nous le confions au Très-Haut**.
+Nous ne voulons pas imposer aux participants une application de cette rencontre. **Cependant, nous avons cette fois une demande : que pendant le partage de ce soir, où chacun racontera sa rencontre avec Jésus-Christ, nous considérions ce temps comme un temps d'Annonce, et donc un temps spirituel/de prière. Cela signifie, par exemple, que pendant que nous écoutons quelqu'un qui raconte, nous sommes en même temps bienveillants envers lui et nous le confions au Très-Haut**.
 
-L'auteur du schéma note en même temps des avantages significatifs à chercher une application réalisable dans les prochaines 48 heures.
+L'auteur du schéma voit par ailleurs un réel avantage à chercher une application réalisable dans les prochaines 48 heures.

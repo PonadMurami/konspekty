@@ -10,11 +10,11 @@ Lieu de création des schémas :
 Groupe cible :
     Retraite ouverte aux personnes à partir de 14 ans
 Description de la retraite :
-    Retraite en ligne organisée pendant les restrictions de réunions publiques dues à la pandémie de covid-19.
+    Retraite en ligne organisée pendant les restrictions des rassemblements publics dues à la pandémie de covid-19.
 
 .. only:: html
 
-    .. rubric:: Liste des schémas de réunions en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    d-un-seul-coeur-et-d-une-seule-voix.rst

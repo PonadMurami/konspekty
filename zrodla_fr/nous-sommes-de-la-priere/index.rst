@@ -8,13 +8,13 @@ Lieu de la première retraite :
 Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
-    Retraite propre pour la communauté Ponad Murami
+    Retraite propre à la communauté Ponad Murami
 Description de la retraite :
-    MANQUANT.
+    Cette retraite propre à la communauté suit la prière sacerdotale de Jésus : de l'amour et de l'Esprit de vérité jusqu'à la vie éternelle, qui consiste à connaître le Père et le Fils, en passant par l'unité et la joie dans toute sa plénitude, jusqu'au testament de l'unité, dont dépend – selon Jésus – la foi du monde.
 
 .. only:: html
 
-    .. rubric:: Table des matières des schémas de rencontres en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    o-mes-trois.rst

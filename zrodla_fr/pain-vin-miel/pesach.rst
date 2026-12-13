@@ -6,42 +6,42 @@ Rencontre 3. - Pessah
 Introduction pour l'animateur
 =============================
 
-La rencontre concerne la **présence**. Le thème principal est divisé en trois parties : le pèlerinage, le rite de passage et la présence. Nous voulons commencer par la temporalité et le pèlerinage que nous avons vécus en construisant les tentes. Ensuite, chaque fin d'étape et début d'une nouvelle est liée au rite de passage. Communément, nous disons "quelque chose se termine, quelque chose commence". Nous voulons en parler. À la fin, nous voulons ancrer les participants dans le seder et indiquer où ils se trouvent actuellement.
+La rencontre porte sur la **présence**. Le thème principal est divisé en trois parties : le pèlerinage, le rite de passage et la présence. Nous voulons commencer par le provisoire et le pèlerinage, dont nous avons fait l'expérience en construisant les tentes. Ensuite, chaque fin d'étape et chaque début d'une nouvelle étape est lié à un rite de passage. On dit couramment « quelque chose se termine, quelque chose commence ». Nous voulons en parler. Enfin, nous voulons situer les participants dans le seder et leur montrer où ils en sont.
 
 Introduction
 ============
 
-Nous approchons du point culminant des retraites, qui sera le Seder vécu en combinaison avec l'Eucharistie. Nous avons commencé les retraites en approfondissant la fête de Soukkot, puis avant le déjeuner, nous avons écouté une conférence sur Pessah. Notre rencontre sera une exploration commune de ce thème.
+Nous approchons du point culminant de la retraite : le Seder vécu en lien avec l'Eucharistie. Nous avons commencé la retraite en approfondissant la fête de Soukkot, puis, avant le déjeuner, nous avons écouté une conférence sur Pessah. Notre rencontre sera l'occasion d'approfondir ensemble ce thème.
 
 - Qu'est-ce que j'ai retiré pour moi de la conférence ?
-- Qu'ai-je découvert jusqu'à présent dans ces retraites ?
+- Qu'ai-je découvert jusqu'à présent pendant la retraite ?
 
 Pèlerinage
 ===============
 
-Actuellement, il nous est difficile de penser à la temporalité dans le contexte de l'habitation. Notre culture et nos coutumes, ainsi que le climat, font que nos bâtiments sont construits sur des fondations solides avec des matériaux durables. Nous créons des villes et des agglomérations en béton, acier et verre.
+Aujourd'hui, il nous est difficile d'imaginer un habitat provisoire. Notre culture et nos coutumes, ainsi que le climat, font que nos bâtiments sont construits sur des fondations solides, avec des matériaux durables. Nous bâtissons des villes et des agglomérations de béton, d'acier et de verre.
 
-L'expérience de Soukkot - la Fête des Cabanes - nous montre que cela ne doit pas toujours être ainsi. La tente/cabane, dans sa construction, n'est pas construite avec des matériaux durables. Nous en avons fait l'expérience nous-mêmes en construisant notre tente en bois et en tissu. Sa constitution rappelle aux Juifs, et maintenant à nous aussi, la temporalité.
+L'expérience de Soukkot - la fête des Tentes (ou des Cabanes) - nous montre qu'il n'en est pas forcément ainsi. La tente ou la cabane n'est pas faite de matériaux durables. Nous en avons fait nous-mêmes l'expérience en construisant notre tente avec du bois et du tissu. Sa structure rappelle aux Juifs, et maintenant à nous aussi, le caractère provisoire des choses.
 
-.. note:: Certains d'entre nous vivent en Silésie - un endroit où la conscience de la fugacité de la vie était présente au quotidien. La plupart de la société savait parfaitement que la descente d'un membre de la famille aujourd'hui pourrait être sa dernière. Une expérience similaire est vécue par tous les secouristes. Cette expérience autrefois commune devient maintenant plus lointaine.
+.. note:: Certains d'entre nous vivent en Silésie - une région où la conscience de la fragilité de la vie était présente au quotidien. La plupart des gens savaient parfaitement que la descente à la mine d'un membre de la famille, aujourd'hui, pouvait être la dernière. Tous les sauveteurs vivent une expérience semblable. Cette expérience, autrefois très répandue, devient aujourd'hui plus lointaine.
 
-- Quelles sont mes premières associations avec la temporalité ?
+- Quelles sont mes premières associations avec le mot « provisoire » ?
 
-La temporalité ne doit pas nécessairement se référer à la médiocrité ou à un produit avec des paramètres "inférieurs", mais peut parler de chemin, d'étapes, de possibilité de changement rapide de lieu. Du point de vue de la foi, une telle temporalité nous est proche - c'est le **pèlerinage**.
+Le provisoire ne renvoie pas forcément à la médiocrité ou à un produit de « moins bonne » qualité ; il peut évoquer un chemin, des étapes, la possibilité de changer rapidement de lieu. Du point de vue de la foi, ce provisoire nous est familier - c'est le **pèlerinage**.
 
 Lisons :
 
-    Jésus, voyant la foule autour de lui, donna l'ordre de passer à l'autre bord. Un scribe s'approcha et lui dit : « Maître, je te suivrai partout où tu iras. » Jésus lui répondit : « Les renards ont des tanières et les oiseaux du ciel ont des nids ; le Fils de l'homme, lui, n'a pas où reposer la tête. » Un autre de ses disciples lui dit : « Seigneur, permets-moi d'aller d'abord enterrer mon père. » Mais Jésus lui répondit : « Suis-moi, et laisse les morts enterrer leurs morts. »
+    Jésus, voyant une foule autour de lui, donna l'ordre de partir vers l'autre rive. Un scribe s'approcha et lui dit : « Maître, je te suivrai partout où tu iras. » Mais Jésus lui dit : « Les renards ont des terriers, les oiseaux du ciel ont des nids ; mais le Fils de l'homme n'a pas d'endroit où reposer la tête. » Un autre de ses disciples lui dit : « Seigneur, permets-moi d'aller d'abord enterrer mon père. » Jésus lui dit : « Suis-moi, et laisse les morts enterrer leurs morts. »
 
-    -- Mt 8,18-20
+    -- Mt 8,18-22
 
-- Comment j'interprète le fragment "Jésus lui répondit : « Les renards ont des tanières et les oiseaux du ciel ont des nids ; le Fils de l'homme, lui, n'a pas où reposer la tête. »"
+- Comment est-ce que je comprends ce passage : « Mais Jésus lui dit : “Les renards ont des terriers, les oiseaux du ciel ont des nids ; mais le Fils de l'homme n'a pas d'endroit où reposer la tête.” » ?
 
-Le pèlerinage est une caractéristique de la personne croyante et concerne à la fois la sphère physique, sociale et spirituelle. Nous acceptons généralement la phrase sur le fait d'être pèlerins sans résistance. Il arrive souvent cependant que nous voulions pèleriner, c'est-à-dire être en mouvement, mais en même temps nous aimerions que rien ne change.
+Le pèlerinage est une caractéristique du croyant et concerne aussi bien la dimension physique que sociale et spirituelle. Nous acceptons généralement sans difficulté l'idée que nous sommes des pèlerins. Mais il arrive souvent que nous voulions être en pèlerinage, c'est-à-dire en mouvement, tout en souhaitant que rien ne change.
 
-.. note:: Animateur, il vaut la peine de considérer si tu n'as pas ici un court exemple de ta propre vie à partager.
+.. note:: Animateur, demande-toi si tu n'as pas ici un court exemple de ta propre vie à partager.
 
-*L'animateur sort les cartes de personnages. Nous nous familiarisons avec chaque personnage, puis pour chacun d'eux nous posons une question, en apportant des modifications directement sur la carte avec un marqueur.*
+*L'animateur sort les cartes de personnages. Nous découvrons chaque personnage, puis, pour chacun, nous posons une question, en apportant les modifications directement sur la carte avec un feutre.*
 
 .. list-table::
    :widths: 40 60
@@ -50,29 +50,29 @@ Le pèlerinage est une caractéristique de la personne croyante et concerne à l
    * - .. figure:: persona1.png
 
        Jan Nowak
-       
+
        **Âge** : 15 ans
-       **Devise** : "beaucoup de choses m'intéressent…"
+       **Devise** : « beaucoup de choses m'intéressent… »
        **Centres d'intérêt** : un peu de football et de volley-ball
        **Paroisse** : lecteur depuis l'année dernière
 
-     - ☑  Chaîne prière profonde
+     - ☑  Chaîne Prière profonde
 
-       ☐  "Après la Parole" chaîne pour couples
+       ☐  « Après la Parole » chaîne pour couples
 
-       ☐  Voyages avec saint Paul – les lettres comme guide
+       ☐  Voyages avec saint Paul – les lettres comme boussole
 
-       ☐  Le Carmel et Toi
+       ☐  Le Carmel et toi
 
-       ☑   Histoires bibliques avec l'agneau Anna
+       ☑   Histoires bibliques avec la brebis Anna
 
        ☐  Spiritualité bénédictine pour laïcs
 
-       ☑  Confirmés – chaîne dominicaine pour jeunes
+       ☑  Confirmés – chaîne dominicaine pour les jeunes
 
-       ☐  Prière ANGELUS en direct
+       ☐  Prière de l'ANGÉLUS en direct
 
-       ☐  Parole de Dieu aujourd'hui
+       ☐  La Parole de Dieu du jour
 
        ☐  Sw Szarbel_offical
 
@@ -85,27 +85,27 @@ Le pèlerinage est une caractéristique de la personne croyante et concerne à l
        Elżbieta Wiśniewska
 
        **Âge** : 64 ans
-       **Devise** : "Je suis à la retraite, grand-mère à plein temps"
-       **Centres d'intérêt** : jardinage
-       **Paroisse** : Apostolat Margaretka, Rosaire,
+       **Devise** : « Je suis à la retraite, grand-mère à plein temps »
+       **Centres d'intérêt** : le jardin
+       **Paroisse** : Apostolat Margaretka, Rose du Rosaire vivant,
 
-     - ☑  Chaîne prière profonde
+     - ☑  Chaîne Prière profonde
 
-       ☑  "Après la Parole" chaîne pour couples
+       ☑  « Après la Parole » chaîne pour couples
 
-       ☑  Voyages avec saint Paul – les lettres comme guide
+       ☑  Voyages avec saint Paul – les lettres comme boussole
 
-       ☑  Le Carmel et Toi
+       ☑  Le Carmel et toi
 
-       ☑   Histoires bibliques avec l'agneau Anna
+       ☑   Histoires bibliques avec la brebis Anna
 
        ☑  Spiritualité bénédictine pour laïcs
 
-       ☑  Confirmés – chaîne dominicaine pour jeunes
+       ☑  Confirmés – chaîne dominicaine pour les jeunes
 
-       ☑  Prière ANGELUS en direct
+       ☑  Prière de l'ANGÉLUS en direct
 
-       ☑  Parole de Dieu aujourd'hui
+       ☑  La Parole de Dieu du jour
 
        ☑  Sw Szarbel_offical
 
@@ -118,27 +118,27 @@ Le pèlerinage est une caractéristique de la personne croyante et concerne à l
        Mateusz Nowakowski
 
        **Âge** : 31 ans
-       **Devise** : "La corporation, c'est mon truc"
-       **Centres d'intérêt** : anime et manga, RPG sur table, courants philosophiques orientaux
-       **Paroisse** : Il y a une semaine, pour la première fois depuis des années, j'ai été à la confession de moi-même
+       **Devise** : « Le monde de l'entreprise, c'est mon truc »
+       **Centres d'intérêt** : anime et manga, jeux de rôle sur table, courants philosophiques orientaux
+       **Paroisse** : Il y a une semaine, pour la première fois depuis des années, je suis allé me confesser de moi-même
 
-     - ☐  Chaîne prière profonde
+     - ☐  Chaîne Prière profonde
 
-       ☐  "Après la Parole" chaîne pour couples
+       ☐  « Après la Parole » chaîne pour couples
 
-       ☐  Voyages avec saint Paul – les lettres comme guide
+       ☐  Voyages avec saint Paul – les lettres comme boussole
 
-       ☐  Le Carmel et Toi
+       ☐  Le Carmel et toi
 
-       ☐  Histoires bibliques avec l'agneau Anna
+       ☐  Histoires bibliques avec la brebis Anna
 
        ☐  Spiritualité bénédictine pour laïcs
 
-       ☐  Confirmés – chaîne dominicaine pour jeunes
+       ☐  Confirmés – chaîne dominicaine pour les jeunes
 
-       ☐  Prière ANGELUS en direct
+       ☐  Prière de l'ANGÉLUS en direct
 
-       ☐  Parole de Dieu aujourd'hui
+       ☐  La Parole de Dieu du jour
 
        ☐  Sw Szarbel_offical
 
@@ -151,189 +151,189 @@ Le pèlerinage est une caractéristique de la personne croyante et concerne à l
        Leon Jeziorański
 
        **Âge** : 45 ans
-       **Devise** : "Je travaille pour la famille, j'ai une femme et deux enfants"
+       **Devise** : « Je travaille pour ma famille, j'ai une femme et deux enfants »
        **Centres d'intérêt** : voitures de sport
-       **Paroisse** : ministre extraordinaire de la Communion depuis 10 ans
+       **Paroisse** : ministre extraordinaire de la communion depuis 10 ans
 
-     - ☑  Chaîne prière profonde
+     - ☑  Chaîne Prière profonde
 
-       ☑  "Après la Parole" chaîne pour couples
+       ☑  « Après la Parole » chaîne pour couples
 
-       ☐  Voyages avec saint Paul – les lettres comme guide
+       ☐  Voyages avec saint Paul – les lettres comme boussole
 
-       ☐  Le Carmel et Toi
+       ☐  Le Carmel et toi
 
-       ☐  Histoires bibliques avec l'agneau Anna
+       ☐  Histoires bibliques avec la brebis Anna
 
        ☐  Spiritualité bénédictine pour laïcs
 
-       ☑  Confirmés – chaîne dominicaine pour jeunes
+       ☑  Confirmés – chaîne dominicaine pour les jeunes
 
-       ☐  Prière ANGELUS en direct
+       ☐  Prière de l'ANGÉLUS en direct
 
-       ☑  Parole de Dieu aujourd'hui
+       ☑  La Parole de Dieu du jour
 
        ☐  Sw Szarbel_offical
 
-.. note:: Cet exercice suppose une simplification de la complexité des chemins de l'homme. Il vaut peut-être la peine de le mentionner au groupe si l'animateur estime que tout le monde ne peut pas le comprendre et qu'il y a une crainte de "mettre les gens dans des cases". Les personnes dans l'exercice sont fictives.
+.. note:: Cet exercice simplifie la complexité des chemins humains. Il vaut peut-être la peine de le dire au groupe si l'animateur estime que tout le monde ne le comprendra pas et que l'on risque de « mettre les gens dans des cases ». Les personnages de l'exercice sont fictifs.
 
-- Si cette personne te demandait comme mentor, quels changements d'abonnement conseilleriez-vous à cette personne ? (Important : nous voulons conseiller directement la personne donnée. Nous ne prenons pas en compte les autres membres de la famille)
+- Si cette personne vous demandait conseil, comme à un mentor, quels changements d'abonnements lui conseilleriez-vous ? (Important : nous voulons conseiller cette personne elle-même. Nous ne tenons pas compte des autres membres de sa famille)
 
-Les abonnements sont une belle image contemporaine du chemin (bien que souvent anti-chemin, car nous nous abonnons à beaucoup, mais il est plus difficile de se désabonner). Peut-être est-il temps d'abandonner l'un de tes abonnements/tentes pour aller plus loin ?… Dans quelle tente t'es-tu installé trop longtemps ?…
+Les abonnements sont une belle image moderne du chemin (même si c'est souvent un « anti-chemin », car nous nous abonnons à beaucoup de choses, mais il est plus difficile de se désabonner). Peut-être est-il temps d'abandonner l'un de tes abonnements, l'une de tes tentes, pour aller plus loin ?… Sous quelle tente t'es-tu installé(e) trop longtemps ?…
 
-- Qu'est-ce qui me vient plus facilement dans la vie spirituelle : entrer dans quelque chose ou en sortir ?
-- Quand as-tu examiné tes abonnements pour la dernière fois (littéralement et au sens figuré) ?
-- De quoi as-tu renoncé récemment dans la vie spirituelle ?
+- Qu'est-ce qui m'est le plus facile dans la vie spirituelle : entrer dans quelque chose ou en sortir ?
+- Quand as-tu passé en revue tes abonnements pour la dernière fois (au sens propre et au sens figuré) ?
+- À quoi as-tu renoncé récemment dans ta vie spirituelle ?
 - Comment t'es-tu senti(e) ?
 
-La Pâque de Jésus-Christ est le moment central de notre foi. Le suivre ne peut pas ignorer cet aspect - nous devons être "passants". Cela doit nous être si proche qu'il nous définit. En tant que chrétiens, nous devenons de notre vivant des Homo Paschalis.
+La Pâque de Jésus Christ est le moment central de notre foi. On ne peut pas le suivre en laissant de côté cet aspect - nous devons être des gens « de passage ». Cela doit nous être si familier que cela nous définisse. En tant que chrétiens, nous devenons dès cette vie des Homo Paschalis.
 
 Rite de passage
 ================
 
-En regardant les personnes auxquelles nous avons proposé de mettre fin à un abonnement ou d'en ajouter un nouveau, par cette action, elles ont terminé une certaine étape de leur vie. Maintenant, selon notre suggestion, elles auront accès à d'autres contenus. Désormais, une nouvelle étape a commencé dans leur activité sur YouTube, et nous avons été participants au rite de passage, dans lequel elles ont elles-mêmes modifié la liste des chaînes auxquelles elles s'abonnent. C'est une sorte de passage - une nouvelle étape.
+Les personnes à qui nous avons proposé de résilier un abonnement ou d'en ajouter un nouveau ont, par ce geste, terminé une étape de leur vie. Désormais, sur notre conseil, elles auront accès à d'autres contenus. Une nouvelle étape a commencé dans leur activité sur YouTube, et nous avons participé à un rite de passage au cours duquel elles ont elles-mêmes modifié la liste des chaînes auxquelles elles sont abonnées. C'est une sorte de passage - une nouvelle étape.
 
-Dans les tribus autochtones, le concept de "rite de passage" est très fortement lié à l'étapement, c'est-à-dire à la fin solennelle d'une certaine étape et au début d'une nouvelle. Dans notre culture, nous utilisons plus souvent le terme "cérémonie". Il n'en était pas autrement avec Jésus.
+Chez les peuples traditionnels, la notion de « rite de passage » est très fortement liée aux étapes de la vie, c'est-à-dire à la clôture solennelle d'une étape et au début d'une nouvelle. Dans notre culture, nous employons plus souvent le terme de « cérémonie ». Il n'en allait pas autrement pour Jésus.
 
 Lisons :
 
-    Le troisième jour, il y eut un mariage à Cana en Galilée. La mère de Jésus était là. Jésus aussi fut invité à ce mariage, ainsi que ses disciples. Or, il n'y avait plus de vin, car le vin des noces était épuisé. La mère de Jésus lui dit : « Ils n'ont plus de vin. » Jésus lui répondit : « Femme, que me veux-tu ? Mon heure n'est pas encore venue. » Sa mère dit à ceux qui servaient : « Tout ce qu'il vous dira, faites-le. » Or, il y avait là six jarres de pierre pour les purifications des Juifs ; chacune contenait deux à trois mesures. Jésus dit à ceux qui servaient : « Remplissez d'eau les jarres. » Et ils les remplirent jusqu'au bord. Il leur dit : « Maintenant, puisez et portez-en au maître du repas. » Ils lui en portèrent. Le maître du repas goûta l'eau changée en vin. Il ne savait pas d'où venait ce vin, mais ceux qui servaient le savaient, eux qui avaient puisé l'eau. Alors le maître du repas appelle le marié et lui dit : « Tout le monde sert le bon vin en premier et, lorsque les gens ont bien bu, on apporte le moins bon. Toi, tu as gardé le bon vin jusqu'à maintenant. » Tel fut le commencement des signes que Jésus accomplit. C'était à Cana en Galilée. Il manifesta sa gloire, et ses disciples crurent en lui.
+    Le troisième jour, il y eut un mariage à Cana de Galilée. La mère de Jésus était là. Jésus aussi avait été invité au mariage avec ses disciples. Or, on manqua de vin. La mère de Jésus lui dit : « Ils n'ont pas de vin. » Jésus lui répond : « Femme, que me veux-tu ? Mon heure n'est pas encore venue. » Sa mère dit à ceux qui servaient : « Tout ce qu'il vous dira, faites-le. » Or, il y avait là six jarres de pierre pour les purifications rituelles des Juifs ; chacune contenait deux à trois mesures. Jésus dit à ceux qui servaient : « Remplissez d'eau les jarres. » Et ils les remplirent jusqu'au bord. Il leur dit : « Maintenant, puisez, et portez-en au maître du repas. » Ils lui en portèrent. Et celui-ci goûta l'eau changée en vin. Il ne savait pas d'où venait ce vin, mais ceux qui servaient le savaient bien, eux qui avaient puisé l'eau. Alors le maître du repas appelle le marié et lui dit : « Tout le monde sert le bon vin en premier et, lorsque les gens ont bien bu, on apporte le moins bon. Mais toi, tu as gardé le bon vin jusqu'à maintenant. » Tel fut le commencement des signes que Jésus accomplit. C'était à Cana de Galilée. Il manifesta sa gloire, et ses disciples crurent en lui.
 
     -- Jn 2,1-11
 
-Jésus fait directement référence à "l'heure" qui n'est pas encore venue - le moment d'entrer sur le chemin d'être reconnu comme celui qui fait des miracles, et par conséquent, aussi comme celui qui rassemble autour de lui des foules et enseigne.
+Jésus parle explicitement de « l'heure » qui n'est pas encore venue - le moment où il commencera à être reconnu comme celui qui fait des miracles, et donc aussi à rassembler des foules autour de lui et à enseigner.
 
-- En regardant le groupe : Quelles étapes du chemin de vie avons-nous probablement en commun dans notre groupe ?
+- En regardant notre groupe : quelles étapes de la vie avons-nous probablement en commun ?
 
-Les cérémonies ne sont pas pour nous une pure théorie. Nous en faisons l'expérience. Quelles sont nos cérémonies qui nous viennent à l'esprit en premier quand nous y pensons ? Partageons cela.
+Les cérémonies ne sont pas pour nous une pure théorie. Nous les vivons. Quelles cérémonies de notre vie nous viennent à l'esprit en premier quand nous y pensons ? Partageons-les.
 
 - Quelles pensées ont accompagné cette période et cette décision ?
 
-Cependant, ce n'est pas tout. D'où la question à laquelle nous répondons nous-mêmes.
+Mais ce n'est pas tout. D'où une question à laquelle chacun répondra pour soi.
 
-- Y a-t-il un rite/cérémonie que j'accomplis quand je suis seul ?
+- Y a-t-il un rite, une cérémonie que j'accomplis quand je suis seul(e) ?
 
-L'idée d'une cérémonie sans "public" semble à première vue contre-intuitive - la plupart des cérémonies canoniques sont un acte public. Essayons donc d'approfondir cela :
+L'idée d'une cérémonie sans « public » semble à première vue peu intuitive - la plupart des cérémonies officielles sont des actes publics. Essayons donc d'approfondir :
 
-- Quelle est cette cérémonie ? Quel est son but ? A-t-elle un caractère religieux ? Me rapproche-t-elle de Dieu, ou peut-être a-t-elle seulement un caractère humain et me fait-elle me sentir mieux ?
+- Quelle est cette cérémonie ? Quel est son but ? A-t-elle un caractère religieux ? Me rapproche-t-elle de Dieu, ou bien a-t-elle seulement un caractère humain et m'aide-t-elle à me sentir mieux ?
 
-Pour résumer cette partie et indiquer que les deux coutumes sont nécessaires, lisons les fragments :
+Pour résumer cette partie et montrer que les deux pratiques sont nécessaires, lisons ces passages :
 
-    Passant le long de la mer de Galilée, il vit Simon et André, le frère de Simon, en train de jeter les filets dans la mer ; car c'étaient des pêcheurs. Jésus leur dit : « Venez à ma suite, et je vous ferai devenir pêcheurs d'hommes. » Aussitôt, laissant leurs filets, ils le suivirent. Un peu plus loin, il vit Jacques, fils de Zébédée, et Jean son frère, qui étaient dans leur barque en train d'arranger les filets. Aussitôt, il les appela. Alors, laissant dans la barque leur père Zébédée avec ses ouvriers, ils partirent à sa suite.
+    Passant le long de la mer de Galilée, Jésus vit Simon et André, le frère de Simon, en train de jeter les filets dans la mer, car c'étaient des pêcheurs. Il leur dit : « Venez à ma suite. Je vous ferai devenir pêcheurs d'hommes. » Aussitôt, laissant leurs filets, ils le suivirent. Jésus avança un peu et il vit Jacques, fils de Zébédée, et son frère Jean, qui étaient dans la barque et réparaient les filets. Aussitôt, Jésus les appela. Alors, laissant dans la barque leur père Zébédée avec ses ouvriers, ils partirent à sa suite.
 
     -- Mc 1,16-20
 
 et :
 
-    Il gravit la montagne et il appela ceux qu'il voulait. Ils vinrent auprès de lui, et il en institua douze pour qu'ils soient avec lui et pour les envoyer proclamer la Bonne Nouvelle
+    Jésus gravit la montagne, et il appela ceux qu'il voulait. Ils vinrent auprès de lui, et il en institua Douze pour qu'ils soient avec lui et pour les envoyer proclamer la Bonne Nouvelle
 
     -- Mc 3,13-14
 
-Les exemples présentés et la description de la scène biblique montrent les cérémonies comme un signe extérieur, accentué pour la communauté. Cependant, le chrétien mature n'utilise pas seulement cette méthode. En accomplissant des rites/ signes et gestes individuels, il stimule lui-même son cœur. Le rite de la cérémonie tourne notre esprit/cœur vers Dieu, et c'est l'essentiel.
+Les exemples présentés et la scène biblique décrite montrent les cérémonies comme un signe extérieur, mis en valeur pour la communauté. Mais le chrétien adulte ne se limite pas à cela. Par des rites, des signes et des gestes personnels, il réveille lui-même son cœur. Le rite tourne notre esprit et notre cœur vers Dieu, et c'est cela l'essentiel.
 
-.. note:: S'il était nécessaire de quitter la partie choisie, le fragment ci-dessous peut être omis. Cet élément a un caractère informatif (facilite la compréhension de la partie du seder) et non de partage.
+.. note:: S'il fallait sauter une partie, le passage ci-dessous peut être omis. Cet élément a un caractère informatif (il aide à comprendre une partie du seder) et ne sert pas au partage.
 
-Le rite de passage nous accompagnera pendant le dîner solennel du seder.
-Parmi de nombreux rites et rituels, nous aimerions indiquer les 4 coupes que nous lèverons.
+Le rite de passage nous accompagnera pendant le repas solennel du seder.
+Parmi les nombreux rites, nous aimerions présenter les 4 coupes que nous lèverons.
 
 
 Première coupe – Kiddouch
-    | bénédiction solennelle sur la fête
-    | "Je vous ferai sortir" – se réfère à la sortie des Israélites
+    | bénédiction solennelle qui sanctifie la fête
+    | « Je vous ferai sortir » – fait référence à la sortie d'Égypte des Israélites
 
 Deuxième coupe – Maguid
-    | bue après le récit de l'histoire de la sortie d'Égypte.
-    | "Je vous libérerai" – symbolise la délivrance du travail d'esclave.
+    | bue après le récit de la sortie d'Égypte.
+    | « Je vous délivrerai » – symbolise la délivrance de l'esclavage.
 
 Troisième coupe – Birkat ha-Mazon
-    | après la fin du repas, lors de la prière d'action de grâce.
-    | "Je vous sauverai" – indique le salut miraculeux du peuple juif.
+    | après la fin du repas, pendant la prière d'action de grâce.
+    | « Je vous rachèterai » – évoque le salut miraculeux du peuple juif.
 
 Quatrième coupe – Hallel
-    | concluant le seder, accompagnée d'hymnes et de prières d'action de grâce.
-    | "Je vous prendrai" – souligne la conclusion de l'alliance entre Dieu et Israël.
+    | elle conclut le seder, accompagnée d'hymnes et de prières d'action de grâce.
+    | « Je vous prendrai » – souligne l'alliance conclue entre Dieu et Israël.
 
-Les rites de passage nous permettront de donner l'accent approprié et de **demeurer dans la présence - ici et maintenant.**
+Les rites de passage nous permettront de mettre l'accent au bon endroit et de **demeurer dans la présence - ici et maintenant.**
 
 Présence
 ========
 
-Nous allons vivre aujourd'hui la mémoire de la Pâque. La traduction littérale est "passer par-dessus". Nous avons déjà beaucoup parlé de "passer". Cependant, les Juifs ont une merveilleuse intuition - la fête du "passage par-dessus" est célébrée… assis à table - on pourrait dire "très statiquement" pour un "passage". Ce n'est pas un manque de cohérence ou de commodité !
+Nous allons vivre aujourd'hui le mémorial de la Pâque. Le mot signifie littéralement « passer par-dessus ». Nous avons déjà beaucoup parlé de « passage ». Mais les Juifs ont une merveilleuse intuition : la fête du « passage par-dessus », ils la célèbrent… assis à table - on pourrait dire de manière « très statique » pour un « passage ». Ce n'est ni de l'incohérence ni de la paresse !
 
-L'étapement n'est pas une "nécessité désagréable". Le choix conscient de l'endroit où l'on se trouve maintenant nous permet de consacrer notre cœur, notre temps, notre esprit à cela. Nous pouvons être présents dans notre passage. C'est ce qu'est la table du seder.
+Avancer par étapes n'est pas une « triste nécessité ». Choisir consciemment l'endroit où l'on se trouve maintenant nous permet d'y consacrer notre cœur, notre temps, notre esprit. Nous pouvons être présents dans notre passage. C'est cela, la table du seder.
 
-- Qu'est-ce qui me touche dans la conscience que la foi est très concrète, et non symbolique : à côté il y a des frères et sœurs, nous mangeons vraiment un repas, parfois le vin se renverse sur la nappe, des particules de matsa tombent sur l'assiette, et le raifort fait couler des larmes ?
-- De quelle manière pouvons-nous être mieux présents à nos tables ?
+- Qu'est-ce que cela éveille en moi de savoir que la foi est très concrète, et non symbolique : à côté de moi, il y a des frères et des sœurs, nous mangeons vraiment un repas, parfois le vin se renverse sur la nappe, des miettes de matsa tombent dans l'assiette, et le raifort fait monter les larmes aux yeux ?
+- Comment pouvons-nous être davantage présents à nos tables ?
 
-Souvent, notre cœur est ailleurs que là où est notre corps. La concrétude de la table, comme lieu de vivre la foi, en fait une "école de non-fuite". Un lieu d'où aucune partie de nous ne veut fuir vers d'autres s'appelle une "maison spirituelle".
+Trop souvent, notre cœur est ailleurs que là où se trouve notre corps. Le caractère concret de la table, en tant que lieu où l'on vit la foi, en fait une « école où l'on ne fuit pas ». Un lieu d'où aucune part de nous-mêmes ne veut s'échapper ailleurs s'appelle une « maison spirituelle ».
 
-.. note:: L'animateur distribue des pions de petites maisons/tentes, puis sort une carte sur la table. Et donne un moment pour se familiariser avec la carte.
+.. note:: L'animateur distribue des pions en forme de petites maisons/tentes, puis étale une carte sur la table. Il laisse un moment pour la découvrir.
 
-Nous avons préparé pour vous une carte du pays de la spiritualité. Nous n'avons pas l'ambition de saisir ici toutes les subtilités possibles de la spiritualité de l'homme. Cependant, nous pensons qu'une partie d'entre nous pourra déjà s'y retrouver.
+Nous avons préparé pour vous une carte du pays de la spiritualité. Nous n'avons pas la prétention d'y saisir toutes les subtilités possibles de la spiritualité humaine. Nous pensons cependant que certains d'entre nous pourront déjà s'y retrouver.
 
 .. image:: mapa_duchowosci.jpg
    :align: center
    :target: ../_images/mapa_duchowosci.jpg
 
-Demandons :
+Demandons-nous :
 
-- Où se trouve actuellement "le lieu de ta résidence" ? Place ta tente là-bas.
+- Où se trouve actuellement « l'endroit où tu habites » ? Plantes-y ta tente.
 
-.. note:: Chaque endroit sur la carte est bon - pas seulement les "lieux forts" qui sont signés.
-
-*Quand tous ont fait l'exercice.*
-
-- Comment te sens-tu ici ? Depuis combien de temps es-tu ici ?
-
-Si nous sommes des personnes en pèlerinage, vérifions si nous avons toujours habité cet endroit, ou si c'était différent autrefois.
-
-- Dans quels endroits as-tu trouvé autrefois une maison spirituelle ? Place ta tente là-bas.
+.. note:: Tous les endroits de la carte sont bons - pas seulement les « hauts lieux » qui y sont indiqués.
 
 *Quand tous ont fait l'exercice.*
 
-- Qu'est-ce que cela t'a apporté de faire cet exercice ?
+- Comment te sens-tu ici ? Depuis combien de temps y es-tu ?
+
+Si nous sommes des pèlerins, vérifions si nous avons toujours habité cet endroit, ou s'il en était autrement autrefois.
+
+- Dans quels endroits as-tu trouvé autrefois une maison spirituelle ? Plantes-y ta tente.
+
+*Quand tous ont fait l'exercice.*
+
+- Qu'est-ce que cet exercice t'a apporté ?
 - Que vois-tu en regardant la carte ?
 
-Regardons maintenant où nous avions autrefois nos refuges spirituels et où nous habitons maintenant. Regardons où les autres ont placé leurs maisons/tentes. Ce chemin et cette diversité sont **un don de la communauté**. Ayant en nous la gratitude pour cela et prenant ce fait comme un défi, essayons de nous confronter à la question :
+Regardons maintenant où nous avions autrefois nos refuges spirituels et où nous habitons aujourd'hui. Regardons où les autres ont placé leurs maisons/tentes. Ce chemin et cette diversité sont **un don de la communauté**. Avec gratitude pour cela, et en prenant ce fait comme un défi, essayons de répondre à la question :
 
-- De quelle manière pouvons-nous nous aider mutuellement à bien vivre le Seder et l'Eucharistie en étant proches les uns des autres, présents les uns pour les autres ?
+- Comment pouvons-nous nous aider les uns les autres à bien vivre le Seder et l'Eucharistie, en étant proches et présents les uns aux autres ?
 
-.. centered:: **Le pèlerinage dans la vie spirituelle ne signifie pas l'absence de maison ou de lieu d'arrêt. Dans l'approche dont nous avons parlé, c'est une présence profonde et un enracinement dans les lieux qui ne sont pas notre destination ultime.**
+.. centered:: **Le pèlerinage dans la vie spirituelle ne signifie pas l'absence de maison ou de lieu où s'arrêter. Dans le sens dont nous avons parlé, c'est une présence profonde et un enracinement dans des lieux qui ne sont pas notre destination ultime.**
 
 Haggada
 =======
 
-Nous allons vivre aujourd'hui le Seder. Pendant le Seder, Ariel - notre invité d'Israël - racontera la Haggada - le récit de la manière dont Dieu nous guide à travers l'histoire. C'est l'accomplissement de l'une des tâches les plus importantes du croyant pieux selon :
+Nous allons vivre aujourd'hui le Seder. Pendant le Seder, Ariel - notre invité venu d'Israël - racontera la Haggada : le récit de la manière dont Dieu nous conduit à travers l'histoire. C'est l'accomplissement de l'un des devoirs les plus importants du croyant, selon ce verset :
 
-    Ce jour-là, tu **raconteras** à ton fils : C'est en mémoire de ce que l'Éternel a fait pour moi, quand je suis sorti d'Égypte.
+    Ce jour-là, tu feras pour ton fils ce **récit** : « Voici pourquoi j'agis ainsi : à cause de ce que le Seigneur a fait pour moi, lors de ma sortie d'Égypte. »
 
     -- Ex 13,8
 
-Chaque croyant doit raconter. Nous voulons apprendre cela et en faire partie. C'est pourquoi nous nous rencontrerons après la Méditation de la Parole de Dieu, pour raconter la Haggada en groupe. Que chacun de nous choisisse soit son fragment préféré de l'Histoire du Salut, soit l'une des propositions ci-dessous. Essayons de faire en sorte que chacun en ait un différent.
+Chaque croyant doit raconter. Nous voulons l'apprendre et y prendre part. C'est pourquoi, après la méditation de la Parole de Dieu, nous nous retrouverons pour raconter la Haggada en groupe. Que chacun de nous choisisse soit son passage préféré de l'histoire du salut, soit l'une des propositions ci-dessous. Essayons de faire en sorte que chacun ait un passage différent.
 
-#. Création du monde [Gn 1]
-#. Promesse de Dieu à Abram [Gn 15]
-#. Histoire de Noé [Gn 6,9- 9,17]
-#. Histoire de Moïse – nourriture et eau dans le désert [Ex 15,22-17,7]
+#. La création du monde [Gn 1]
+#. La promesse de Dieu à Abram [Gn 15]
+#. L'histoire de Noé [Gn 6,9- 9,17]
+#. L'histoire de Moïse – la nourriture et l'eau au désert [Ex 15,22-17,7]
 #. Daniel dans la fosse aux lions [Dn 6,1-28]
-#. Jésus trouvé dans le temple [Lc 2,41-52]
-#. Guérison de 10 lépreux [Lc 17,11-19]
+#. Jésus retrouvé au Temple [Lc 2,41-52]
+#. La guérison des dix lépreux [Lc 17,11-19]
 #. Jésus rencontre Zachée [Lc 19,1-10]
-#. Libération miraculeuse de Pierre de prison [Ac 12,1-17]
+#. Pierre miraculeusement délivré de prison [Ac 12,1-17]
 
 - Qu'as-tu choisi ?
 
-Établissons maintenant l'ordre des personnes qui raconteront (selon l'ordre d'apparition dans l'Écriture Sainte).
+Fixons maintenant l'ordre dans lequel chacun racontera (selon l'ordre où les passages apparaissent dans l'Écriture sainte).
 
-Nous allons à la Méditation de la Parole de Dieu avec ce fragment choisi (chacun avec un différent). Nous voulons d'abord rencontrer la Parole avec notre cœur. Notre Haggada ultérieure grâce à cela ne sera pas un récit technique, mais une proclamation. Une proclamation non pas de ce que Dieu a fait autrefois, mais de ce qu'Il fait pour nous.
+Nous allons à la méditation de la Parole de Dieu avec le passage choisi (chacun avec le sien). Nous voulons d'abord rencontrer la Parole avec notre cœur. Ainsi, la Haggada que nous raconterons ensuite ne sera pas un récit technique, mais une annonce. L'annonce non pas de ce que Dieu a fait autrefois, mais de ce qu'il fait pour nous.
 
 Résumé
 ============
 
-Nous sommes passés aujourd'hui par 3 thèmes dans notre rencontre : Pèlerinage, Rite et Présence. La Haggada est la meilleure application possible de ces contenus. Elle est :
+Pendant notre rencontre, nous avons parcouru aujourd'hui 3 thèmes : le pèlerinage, le rite et la présence. La Haggada est la meilleure application possible de ces contenus. Elle est :
 
-#. Montrer aux autres les étapes de l'Histoire du Salut (Pèlerinage)
-#. Le récit n'est pas "en passant", mais a une manière officielle (Rite)
-#. C'est une rencontre vivante et trouver du temps pour soi (Présence)
+#. une manière de montrer aux autres les étapes de l'histoire du salut (Pèlerinage)
+#. un récit qui n'est pas fait « en passant », mais selon une forme établie (Rite)
+#. une rencontre vivante, où l'on prend du temps les uns pour les autres (Présence)
 
 .. centered:: **Soyons des conteurs !**

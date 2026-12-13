@@ -1,199 +1,199 @@
-Rencontre 2 - L'attente qui est courage
+Rencontre 2. - L'attente qui est courage
 *****************************************
 
 .. tags:: contenu|temps|Temps, contenu|decisions|Décisions, contenu|discernement|Discernement, contenu|esperance|Espérance, contenu|recherche|Recherche, methode|travail-sur-texte|Travail sur texte, methode|questions-de-partage|Questions de partage, type|formation|De formation
 
-Objectif de la Rencontre
+Objectif de la rencontre
 =========================
 
-Révision de nos doutes - analyse de leur structure. Montrer que les décisions courageuses (non pensées sous tous les angles) sont un meilleur chemin que la paralysie liée au manque de décision. Introduction au thème de la capacité d'attendre les fruits.
+Passer nos doutes en revue - analyser leur structure. Montrer que des décisions courageuses (sans avoir tout pesé sous tous les angles) sont un meilleur chemin que la paralysie qui vient de l'incapacité à décider. Introduire le thème : savoir attendre les fruits.
 
 Introduction pour l'animateur
 ===============================
 
-La rencontre a un caractère fortement partagé. Il faut contrôler très consciemment le temps de la rencontre - **il est plus important que les personnes partagent réellement leur vie que de réaliser même ½ de ce schéma**. Le schéma est vaste - il contient 39 questions de partage (!), choisissez parmi elles ce qui sera de la plus grande valeur pour votre groupe - n'essayez pas de toutes les poser. Il peut s'avérer qu'une partie de ces contenus soit abordée dans des conférences/témoignages précédemment - nous ne pouvons pas prédire comment soufflera l'Esprit Saint - ce schéma est un tampon qui permet d'ajuster la ligne programmatique.
+Cette rencontre repose avant tout sur le partage. Il faut gérer le temps de manière très consciente - **il est plus important que les participants partagent réellement leur vie que de faire ne serait-ce que la moitié de ce schéma**. Le schéma est long - il contient 41 questions de partage (!) : choisis celles qui auront le plus de valeur pour ton groupe, n'essaie pas de toutes les poser. Il se peut qu'une partie de ces contenus ait déjà été abordée plus tôt dans des conférences ou des témoignages - nous ne pouvons pas prévoir comment soufflera l'Esprit Saint - ce schéma sert de réserve qui permet d'ajuster le programme.
 
 Prière initiale
 ================
 
 .. note:: ~5 minutes
 
-La prière doit tendre dans un climat d'ouverture à l'Esprit Saint, mais aussi d'ouverture au partage. La rencontre a décidément un caractère partagé - sans créer dès le début une atmosphère d'ouverture, de confiance, touchant des choses importantes cela ne fonctionnera pas. La prière peut remplir excellemment une telle "fonction".
+Que la prière soit marquée par l'ouverture à l'Esprit Saint, mais aussi par l'ouverture au partage. Cette rencontre repose clairement sur le partage : si l'on ne crée pas dès le début un climat d'ouverture, de confiance, où l'on ose toucher des choses importantes, cela ne marchera pas. La prière peut parfaitement remplir cette « fonction ».
 
 Partage sur la Tente de la Rencontre
 =====================================
 
 .. note:: ~10 minutes
 
-* Qu'est-ce qui dans ce texte était particulièrement important pour toi?
+* Qu'est-ce qui, dans ce texte, a été particulièrement important pour toi ?
 
-* Quelles questions ce texte a-t-il suscitées en toi?
+* Quelles questions ce texte a-t-il fait naître en toi ?
 
-* Comment le lis-tu dans ta place actuelle dans la vie?
+* Comment le lis-tu, là où tu en es aujourd'hui dans ta vie ?
 
-* Qu'est-ce que ce texte a en commun avec les doutes?
+* Qu'est-ce que ce texte a à voir avec les doutes ?
 
 Introduction à la rencontre
 ============================
 
 .. note:: ~10 minutes
 
-Réalisons une petite expérience: que chacun écrive sur trois cartes un espace de vie dans lequel selon vous les gens ont souvent des doutes et les pose au centre de la table. Par exemple:
+Faisons une petite expérience : que chacun écrive sur trois cartes des domaines de la vie où, selon lui, les gens ont souvent des doutes, et les pose au milieu de la table. Par exemple :
 
 #. Le déroulement du match Pologne-Allemagne
 
 #. La fidélité de Basia envers Karol
 
-#. La quantité d'animaux sur l'Arche de Noé
+#. Le nombre d'animaux dans l'arche de Noé
 
-#. La comparaison du téléphone Nokia avec Samsung
+#. La comparaison entre un téléphone Nokia et un Samsung
 
-Ensuite que chacun choisisse trois cartes (pas les siennes) et réponde à chacune les questions suivantes:
+Ensuite, que chacun choisisse trois cartes (pas les siennes) et réponde pour chacune aux questions suivantes :
 
-* En quoi peut consister le doute dans cet espace?
+* En quoi peut consister le doute dans ce domaine ?
 
-* Est-ce un doute du type:
+* Est-ce un doute de type :
 
-    * Incertitude des prémisses historiques?
+    * incertitude sur des données historiques ?
 
-    * Incertitude du discernement du présent?
+    * incertitude dans le discernement du présent ?
 
-    * Incertitude de l'avenir?
+    * incertitude face à l'avenir ?
 
-* (optionnellement) Ce doute t'est-il proche?
+* (facultatif) Ce doute te parle-t-il ?
 
-Résumons:
+Faisons le point :
 
-* Quel type de doutes y avait-il le plus?
+* Quel type de doute est revenu le plus souvent ?
 
-* Est-ce pareil dans ta vie? Comment est-ce?
+* En est-il de même dans ta vie ? Qu'en est-il ?
 
-* Quelqu'un a-t-il été surpris par "l'exemple donné de doute" pour cet espace? De quoi cela témoigne-t-il?
+* Quelqu'un a-t-il été surpris par « l'exemple de doute » donné pour un domaine ? Qu'est-ce que cela montre ?
 
-Mes doutes, ou peut-être simplement le manque de décision?
-==========================================================
+Mes doutes, ou peut-être simplement le manque de décision ?
+============================================================
 
 .. note:: ~25 minutes
 
-Lisons la déclaration:
+Lisons ce passage :
 
-    Paul Tillich considérait que la frontière la plus importante ne passe pas entre ceux qui se considèrent croyants et ceux qui se considèrent athées, mais entre le groupe de ceux qui se rapportent avec indifférence aux questions que suggère la foi - qu'il s'agisse d'athées conventionnels ou de croyants conventionnels - et ceux qui posent ces questions - qu'il s'agisse de croyants pour qui la foi ne cesse d'être "une aventure extraordinaire de recherche", ou d'athées qui d'une manière ou d'une autre "luttent avec Dieu".
+    Paul Tillich estimait que la frontière la plus importante ne passe pas entre ceux qui se considèrent comme croyants et ceux qui se considèrent comme athées, mais entre ceux qui restent indifférents aux questions que pose la foi - qu'il s'agisse d'athées conventionnels ou de croyants conventionnels - et ceux qui se posent ces questions - qu'il s'agisse de croyants pour qui la foi ne cesse d'être « une extraordinaire aventure de recherche », ou d'athées qui, d'une manière ou d'une autre, « luttent avec Dieu ».
 
-    -- P. Tomasz Halik
+    -- père Tomáš Halík
 
-* Dans quelles sphères de ta vie vis-tu actuellement des doutes?
+* Dans quels domaines de ta vie traverses-tu des doutes en ce moment ?
 
-* Qu'en fais-tu?
+* Qu'en fais-tu ?
 
-* Veux-tu t'en débarrasser?
+* Veux-tu t'en débarrasser ?
 
-Les doutes ne sont certainement rien de confortable. Cependant, ils nous montrent qu'une chose est précieuse pour nous. Si quelque chose ne m'intéresse pas, je ne m'en préoccupe pas.
+Les doutes n'ont certes rien de confortable. Ils nous montrent pourtant que la chose en question a de la valeur pour nous. Si quelque chose m'est indifférent, je ne m'en inquiète pas.
 
-Cependant, nous avons une telle nature que parfois nous disons/pensons que nous attendons quelque chose, mais en réalité avec très peu de foi que nous l'obtiendrons finalement ;). Vérifions comment c'est chez nous - au moyen d'une expérience de pensée:
+Mais nous sommes ainsi faits que parfois nous disons ou pensons attendre quelque chose, alors qu'en réalité nous croyons bien peu que cela finira par arriver ;). Voyons ce qu'il en est chez nous - grâce à une expérience de pensée :
 
 .. note::
-    Un fragment de poésie de Jacek Kaczmarski le reflète bien - on peut citer:
+    Un extrait d'un poème de Jacek Kaczmarski l'exprime bien - on peut le citer :
 
-    | En captivité - pleure pour la liberté
-    | Sans croire qu'il l'obtiendrait un jour,
-    | C'est pourquoi quand il se voit libre
-    | Il lui asperge de l'eau bénite.
-    | Il voulait seulement crier en sécurité
-    | Et rêver romantiquement d'elle,
-    | Et voilà que les mots sont devenus chair
-    | Et Dieu sait ce qui peut arriver!
+    | En captivité, il pleure la liberté
+    | Sans croire l'obtenir un jour,
+    | Aussi, quand il se voit libre,
+    | Il l'asperge d'eau bénite.
+    | Il voulait juste la réclamer sans risque
+    | Et en rêver romantiquement,
+    | Et voilà que les mots se sont faits chair
+    | Et Dieu sait ce qui peut arriver !
 
-    "Selon Gombrowicz l'offense de la nation", 1993
+    « L'outrage à la nation selon Gombrowicz », 1993
 
-* Supposons que tu puisses poser deux questions auxquelles tu reçois une réponse complète et exhaustive sur n'importe quel sujet - quelles questions poses-tu? Pourquoi?
+* Imaginons que tu puisses poser deux questions, sur n'importe quel sujet, et recevoir chaque fois une réponse complète et exhaustive : quelles questions poses-tu ? Pourquoi ?
 
-.. note:: La question n'est pas triviale. Ma première pensée fut la question: "comment aimer vraiment?" - un moment plus tard je me sentis très bête, car je regardai la réponse de plus de 1000 pages qui se trouve maintenant sur mon bureau au moment d'écrire ce schéma et à laquelle je jette souvent un coup d'œil.
+.. note:: La question n'est pas anodine. Ma première idée a été la question : « comment aimer vraiment ? » - un instant plus tard, je me suis senti très bête, car j'ai regardé la réponse de plus de 1000 pages qui est posée sur mon bureau au moment où j'écris ce schéma, et que je consulte souvent.
 
-Faites attention que ce fragment de la rencontre ne devienne pas un jeu de "policiers et voleurs" - nous ne voulons pas "attraper" les participants sur rien. Pour cette raison je propose que l'animateur commence exceptionnellement comme le premier à partager sa réponse. Supposition supplémentaire pour les curieux: en supposant que la réponse sera si adaptée et transmise que vous la comprendrez à 100%.
+Faites attention à ce que ce moment de la rencontre ne tourne pas au jeu du « gendarme et du voleur » - nous ne voulons « prendre » les participants en défaut sur rien. C'est pourquoi je propose que, exceptionnellement, l'animateur soit le premier à partager sa réponse. Précision pour les plus pointilleux : on suppose que la réponse sera adaptée et transmise de telle sorte que vous la compreniez à 100 %.
 
-Les choix dans notre vie sont quelque chose de très important, mais ne nous paralysent-ils pas? N'avons-nous pas telle chose que nous avons peur de décider parce que nous cherchons tant de questions que les doutes prennent le dessus sur tout?
+Les choix sont quelque chose de très important dans notre vie, mais ne nous paralysent-ils pas ? Ne nous arrive-t-il pas d'avoir peur de décider, parce que nous nous posons tant de questions que les doutes l'emportent sur tout le reste ?
 
-* Qu'est-ce que cela signifie pour toi d'être sûr de ton choix?
+* Que signifie pour toi être sûr de ton choix ?
 
-* Prends-tu toujours une décision seulement quand tu n'as aucun doute?
+* Ne prends-tu une décision que lorsque tu n'as plus aucun doute ?
 
-Descendons un moment fortement sur terre et observons quelque chose de très "ordinaire":
-Une des (importantes) décisions à prendre liée à notre séjour ici est le choix du menu de demain pour le petit-déjeuner du dimanche! La liste des choix possibles semble énorme (bien que significativement limitée par le budget ;)). Cela fait que nous pouvons avoir des doutes: est-ce sûr que notre choix est bon? Quelqu'un pourrait s'y fixer tellement qu'il passerait 2 jours sur la question: "mieux des œufs brouillés ou de la saucisse bouillie?".
+Revenons un instant les pieds sur terre et regardons quelque chose de très « ordinaire » :
+L'une des décisions (importantes) à prendre pendant notre séjour ici, c'est le choix du menu du petit-déjeuner de demain, dimanche ! La liste des choix possibles semble énorme (même si le budget la limite sérieusement ;)). Nous pouvons donc avoir des doutes : notre choix est-il vraiment le bon ? Quelqu'un pourrait s'y fixer au point de passer deux jours sur la question : « Plutôt des œufs brouillés ou des saucisses bouillies ? ».
 
-* Considères-tu qu'une telle personne se comporte de manière responsable?
+* Penses-tu qu'une telle personne se comporte de manière responsable ?
 
-* Peux-tu indiquer un exemple d'un tel comportement chez toi?
+* Peux-tu donner un exemple de ce genre de comportement chez toi ?
 
-* Que devrait-on faire?
+* Que faudrait-il faire ?
 
-Écrivons quelque part sur une carte:
+Écrivons quelque part sur une feuille :
 
 .. centered:: Choisi = précieux
 
-* Es-tu d'accord avec cette équation?
+* Es-tu d'accord avec cette équation ?
 
-L'effort lié à prendre une décision donne de la valeur au chemin choisi. C'est l'homme qui donne de la valeur à ses choix et aux espaces avec lesquels il entre en contact - **chaque affaire/chose qui est choisie est témoignage d'une bataille gagnée avec les doutes, c'est-à-dire avec soi-même**. Même si seulement cela est une valeur!
+L'effort que demande une décision donne de la valeur au chemin choisi. C'est l'homme qui donne de la valeur à ses choix et aux domaines qu'il touche - **toute chose choisie est le signe d'un combat gagné contre les doutes, c'est-à-dire contre soi-même**. Rien que cela, c'est déjà une valeur !
 
-* Quelles choses dans ma vie, normalement "ordinaires", sont devenues très précieuses pour moi grâce à mon choix?
+* Quelles choses de ma vie, plutôt « ordinaires » en soi, sont devenues très précieuses pour moi parce que je les ai choisies ?
 
 L'attente qui est courage
 ==========================
 
 .. note:: ~20 minutes
 
-Lisons:
+Lisons :
 
-    Le royaume des cieux sera alors semblable à dix vierges qui prirent leurs lampes et sortirent à la rencontre de l'époux. Cinq d'entre elles étaient folles, cinq étaient sages. Les folles prirent leurs lampes, mais ne prirent pas d'huile avec elles. Les sages, au contraire, prirent de l'huile dans leurs vases avec leurs lampes. Comme l'époux tardait, toutes s'assoupirent et s'endormirent. Soudain, au milieu de la nuit, un cri retentit: "Voici l'époux! Sortez à sa rencontre". Alors toutes ces vierges se réveillèrent et préparèrent leurs lampes. Les folles dirent aux sages: "Donnez-nous de votre huile, car nos lampes s'éteignent". Mais les sages répondirent: "Non, de peur qu'il n'y en ait pas assez pour nous et pour vous; allez plutôt chez les vendeurs et achetez-en pour vous". Pendant qu'elles allaient en acheter, l'époux arriva et celles qui étaient prêtes entrèrent avec lui au festin de noces. Et la porte fut fermée. Plus tard arrivèrent aussi les autres vierges en disant: "Seigneur, seigneur, ouvre-nous!" Mais il répondit: "En vérité je vous le dis: je ne vous connais pas". Veillez donc, car vous ne savez ni le jour ni l'heure.
+    Alors, le royaume des Cieux sera comparable à dix jeunes filles invitées à des noces, qui prirent leur lampe pour sortir à la rencontre de l'époux. Cinq d'entre elles étaient insouciantes, et cinq étaient prévoyantes : les insouciantes avaient pris leur lampe sans emporter d'huile, tandis que les prévoyantes avaient pris, avec leurs lampes, des flacons d'huile. Comme l'époux tardait, elles s'assoupirent toutes et s'endormirent. Au milieu de la nuit, il y eut un cri : « Voici l'époux ! Sortez à sa rencontre. » Alors toutes ces jeunes filles se réveillèrent et se mirent à préparer leur lampe. Les insouciantes demandèrent aux prévoyantes : « Donnez-nous de votre huile, car nos lampes s'éteignent. » Les prévoyantes leur répondirent : « Jamais cela ne suffira pour nous et pour vous, allez plutôt chez les marchands vous en acheter. » Pendant qu'elles allaient en acheter, l'époux arriva. Celles qui étaient prêtes entrèrent avec lui dans la salle des noces, et la porte fut fermée. Plus tard, les autres jeunes filles arrivèrent à leur tour et dirent : « Seigneur, Seigneur, ouvre-nous ! » Il leur répondit : « Amen, je vous le dis : je ne vous connais pas. » Veillez donc, car vous ne savez ni le jour ni l'heure.
 
     -- Mt 25,1-13
 
-* Quelle décision prennent ici les femmes? (sortir à la rencontre de l'époux)
+* Quelle décision les jeunes filles prennent-elles ici ? (sortir à la rencontre de l'époux)
 
-* Qu'est-ce qui suit après la décision? (attente)
+* Qu'est-ce qui suit la décision ? (l'attente)
 
-* Comment te sens-tu quand tu dois attendre quelque chose?
+* Comment te sens-tu quand tu dois attendre quelque chose ?
 
-Essayons de créer une liste de choses que nous attendons - toutes - séculières, spirituelles, personnelles, du cœur, etc. Écrivons chaque chose sur une carte et posons-la/épinglons-la dans un endroit visible pour tous.
+Essayons de dresser la liste des choses que nous attendons - toutes : profanes, spirituelles, personnelles, affaires de cœur, etc. Écrivons chaque chose sur une feuille et posons-la ou épinglons-la à un endroit visible par tous.
 
-* Quelle "attente" aimez-vous le moins?
+* Quelle « attente » aimez-vous le moins ?
 
-* Quelle "attente" considérez-vous précieuse et laquelle non? Pourquoi?
+* Quelle « attente » trouvez-vous précieuse, et laquelle non ? Pourquoi ?
 
-* Que penses-tu de l'affirmation: "l'homme qui doit attendre est un homme faible"? (Attendent dans la file du médecin les pauvres - les riches vont en privé. Attendent à l'aéroport au contrôle les petits - d'autres ont un contrôle prioritaire. Attendent l'arrivée du train ceux qui n'ont pas leur Lamborghini dans le garage, etc.)
+* Que penses-tu de l'affirmation : « l'homme qui doit attendre est un homme faible » ? (Ce sont les pauvres qui attendent dans la file chez le médecin - les riches vont dans le privé. Ce sont les petites gens qui attendent à l'enregistrement à l'aéroport - les autres ont un enregistrement prioritaire. Ce sont ceux qui n'ont pas de Lamborghini au garage qui attendent le train, etc.)
 
-Il y a dans le monde une tendance à éliminer l'attente - pour que tout soit "instantané". Nous le connaissons bien: Livres - seulement avec la méthode de lecture rapide. Soupe - poudre + eau bouillante. On peut étudier 4h, mais on peut aussi avoir une antisèche. Et ainsi de suite.
+Il existe dans le monde une tendance à éliminer l'attente - pour que tout soit « instantané ». Nous connaissons bien cela : les livres - uniquement en lecture rapide. La soupe - de la poudre + de l'eau bouillante. On peut réviser 4 heures, mais on peut aussi avoir une antisèche. Et ainsi de suite.
 
-Regardez ce que fait l'Église (l'animateur sort les cartes préparées):
+Regardez ce que fait l'Église (l'animateur sort les feuilles préparées) :
 
 #. Le Carême est l'**attente** du Triduum
 
-#. Le Temps Pascal est l'**attente** de la Pentecôte
+#. Le Temps pascal est l'**attente** de la Pentecôte
 
 #. L'Avent est l'**attente** de Noël
 
-#. Avec la cohabitation nous devons **attendre** jusqu'au mariage
+#. Pour les relations sexuelles, nous devons **attendre** le mariage
 
-#. Vivant ici sur Terre nous **attendons** le retour de Jésus
+#. En vivant ici sur la Terre, nous **attendons** le retour de Jésus
 
-* Pourquoi penses-tu que l'**attente** est si importante?
+* À ton avis, pourquoi l'**attente** est-elle si importante ?
 
-Un voyage de vacances à la montagne avec des amis, que nous attendons depuis janvier, très souvent est l'aventure de la vie même s'il a plu 90% du temps.
+Des vacances à la montagne avec des amis, attendues depuis janvier, sont très souvent l'aventure d'une vie, même s'il a plu 90 % du temps.
 
-Ajoutons sur la carte avec l'inscription "choisi = précieux" un nouvel élément:
+Sur la feuille où est écrit « choisi = précieux », nous ajoutons un nouvel élément :
 
 .. centered:: attendu = précieux
 
-* Es-tu d'accord avec cette équation?
+* Es-tu d'accord avec cette équation ?
 
-* As-tu ta propre expérience que quelque chose qui était attendu avait meilleur goût?
+* As-tu fait l'expérience que quelque chose de longtemps attendu avait meilleur goût ?
 
-Tout cela sonne assez joliment comme théorie, mais n'ayons pas peur de le confronter avec notre vie:
+Tout cela est bien joli en théorie, mais n'ayons pas peur de le confronter à notre vie :
 
-* Pour quelles choses attends-tu actuellement par ton propre choix, et non par obligation?
+* Quelles choses attends-tu en ce moment par choix, et non par obligation ?
 
-Sauter des étapes dans sa vie que soi-même n'a pas vécues est une tromperie. N'ayons pas peur de le dire. On ne peut pas apprendre à jouer de la guitare en deux semaines. De même c'est avec la vie spirituelle - il y a en nous une grande tentation de "sauter" le chemin et voir immédiatement le monde depuis le sommet. Nous voulons toucher la profondeur, simultanément sans nous exercer dans la sensibilité au souffle du vent, la beauté, ou la parole. C'est impossible.
+Brûler dans sa vie des étapes qu'on n'a pas vécues soi-même, c'est tricher. N'ayons pas peur de le dire. On ne peut pas apprendre à jouer de la guitare en deux semaines. Il en va de même pour la vie spirituelle - nous sommes fortement tentés de « sauter » le chemin et de contempler tout de suite le monde depuis le sommet. Nous voulons toucher la profondeur, sans nous exercer en même temps à être sensibles au souffle du vent, à la beauté ou à la parole. C'est impossible.
 
-.. warning:: Animateur - cet endroit de la rencontre attend ton témoignage. Témoignage courageux, ouvert, sincère de ton chemin. Je ne te dirai pas de quoi tu dois parler - je peux dire de quoi j'essaierai de parler: du fait que je voulais commencer la lecture de l'Écriture depuis l'Apocalypse, car elle me semblait la plus "pro". Je raconterai que j'ai essayé d'aimer les autres en évitant le sujet gênant de m'aimer moi-même. Je raconterai que j'ai demandé des dons épiphaniques simultanément sans avoir jamais prié régulièrement chaque soir pendant trois semaines auparavant. Je suis convaincu que pour chacun de nous l'Avent est un défi.
+.. warning:: Animateur - ce moment de la rencontre attend ton témoignage. Un témoignage courageux, ouvert, sincère sur ton chemin. Je ne te dirai pas de quoi parler - je peux dire de quoi, moi, j'essaierai de parler : du fait que je voulais commencer la lecture de l'Écriture par l'Apocalypse, parce qu'elle me semblait la plus « pro ». Je raconterai que j'ai essayé d'aimer les autres en évitant le sujet gênant de l'amour de soi. Je raconterai que je demandais des dons charismatiques spectaculaires, alors que je n'avais encore jamais prié régulièrement chaque soir pendant trois semaines. Je suis convaincu que pour chacun de nous l'Avent est un défi.
 
 
 L'attente qui change et nous permet de changer
@@ -201,55 +201,55 @@ L'attente qui change et nous permet de changer
 
 .. note:: ~15 minutes
 
-L'animateur montre l'image de Raphaël "La Transfiguration"
+L'animateur montre le tableau de Raphaël « La Transfiguration »
 
 .. image:: przemienienie.jpg
    :align: center
 
 
-* Devinez-vous quelle scène c'est?
+* Devinez-vous quelle scène est représentée ?
 
-* Que se passe-t-il dans la partie supérieure de l'image?
+* Que se passe-t-il dans la partie supérieure du tableau ?
 
-* Que se passe-t-il dans la partie inférieure?
+* Que se passe-t-il dans la partie inférieure ?
 
-Lisons le fragment:
+Lisons ce passage :
 
-    Six jours après, Jésus prit avec lui Pierre, Jacques et son frère Jean, et les emmena à l'écart sur une haute montagne. Là il fut transfiguré devant eux: son visage devint brillant comme le soleil et ses vêtements devinrent blancs comme la lumière. Et Moïse et Élie leur apparurent conversant avec lui. Pierre dit à Jésus: "Seigneur, qu'il est bon d'être ici! Si tu veux, je ferai ici trois tentes: une pour toi, une pour Moïse et une pour Élie". Il parlait encore quand une nuée lumineuse les couvrit de son ombre, et de la nuée sortit une voix qui disait: "Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection. Écoutez-le". En entendant cela, les disciples tombèrent face contre terre, remplis de crainte. Jésus s'approcha et, les touchant, leur dit: "Relevez-vous, n'ayez pas peur". Levant les yeux, ils ne virent personne d'autre que Jésus seul.
+    Six jours après, Jésus prend avec lui Pierre, Jacques et Jean son frère, et il les emmène à l'écart, sur une haute montagne. Il fut transfiguré devant eux ; son visage devint brillant comme le soleil, et ses vêtements, blancs comme la lumière. Voici que leur apparurent Moïse et Élie, qui s'entretenaient avec lui. Pierre alors prit la parole et dit à Jésus : « Seigneur, il est bon que nous soyons ici ! Si tu le veux, je vais dresser ici trois tentes, une pour toi, une pour Moïse, et une pour Élie. » Il parlait encore, lorsqu'une nuée lumineuse les couvrit de son ombre, et voici que, de la nuée, une voix disait : « Celui-ci est mon Fils bien-aimé, en qui je trouve ma joie : écoutez-le ! » Quand ils entendirent cela, les disciples tombèrent face contre terre et furent saisis d'une grande crainte. Jésus s'approcha, les toucha et leur dit : « Relevez-vous et soyez sans crainte ! » Levant les yeux, ils ne virent plus personne, sinon lui, Jésus, seul.
 
     -- Mt 17,1-8
 
-C'est la description de la partie supérieure de l'image - la description de la Transfiguration. Normalement en le lisant nous nous concentrons sur les événements extraordinaires qui eurent lieu là - regardons cependant aujourd'hui un peu différemment.
+Voilà ce que représente la partie supérieure du tableau : la Transfiguration du Seigneur. D'habitude, en lisant ce récit, nous nous concentrons sur les événements extraordinaires qui s'y sont produits - mais aujourd'hui, regardons-le un peu autrement.
 
-* Comment penses-tu que se sont sentis les autres 9 apôtres qui ne sont pas allés avec Jésus?
+* À ton avis, comment se sont sentis les 9 autres apôtres, qui ne sont pas montés avec Jésus ?
 
-* Combien de temps pensez-vous que tout l'événement a duré? (nous savons que la montagne était haute ;))
+* Combien de temps, selon vous, tout cela a-t-il duré ? (nous savons que la montagne était haute ;))
 
-* Que restait-il à faire aux 9 apôtres pendant ce temps? (Attendre!)
+* Que restait-il à faire aux 9 apôtres pendant ce temps ? (Attendre !)
 
-Jésus "ne se préoccupe pas" que les disciples attendront. Cependant, que se passait-il pendant ce temps? Nous pouvons l'inférer en lisant le fragment:
+Jésus « ne se soucie pas » du fait que les disciples vont devoir attendre. Mais que s'est-il passé pendant ce temps ? Nous pouvons le deviner en lisant ce passage :
 
-    Quand ils arrivèrent près de la foule, un homme s'approcha de lui et, se mettant à genoux devant lui, lui dit: "Seigneur, aie pitié de mon fils, car il est épileptique et souffre beaucoup; il tombe souvent dans le feu et souvent dans l'eau. Je l'ai amené à tes disciples, mais ils n'ont pas pu le guérir". Jésus répondit: "Génération incrédule et perverse! Jusqu'à quand serai-je avec vous? Jusqu'à quand vous supporterai-je? Amenez-le-moi ici". Jésus le réprimanda sévèrement, et le démon sortit de lui. Et dès ce moment le garçon fut guéri. Alors les disciples s'approchèrent de Jésus en privé et lui demandèrent: "Pourquoi n'avons-nous pas pu l'expulser?" Il leur répondit: "À cause de votre peu de foi. En vérité je vous le dis: si vous avez la foi comme un grain de moutarde, vous direz à cette montagne: 'Déplace-toi d'ici là-bas', et elle se déplacera. Rien ne vous sera impossible. <Ce genre de démons ne s'expulse que par la prière et le jeûne>".
+    Quand ils eurent rejoint la foule, un homme s'approcha de lui, et tombant à ses genoux, il dit : « Seigneur, prends pitié de mon fils. Il est épileptique et il souffre beaucoup. Souvent il tombe dans le feu et, souvent aussi, dans l'eau. Je l'ai amené à tes disciples, mais ils n'ont pas pu le guérir. » Prenant la parole, Jésus dit : « Génération incroyante et dévoyée, combien de temps devrai-je rester avec vous ? Combien de temps devrai-je vous supporter ? Amenez-le-moi. » Jésus menaça le démon, et il sortit de lui. À l'heure même, l'enfant fut guéri. Alors les disciples s'approchèrent de Jésus et lui dirent en particulier : « Pour quelle raison est-ce que nous, nous n'avons pas réussi à l'expulser ? » Jésus leur répond : « En raison de votre peu de foi. Amen, je vous le dis : si vous avez de la foi gros comme une graine de moutarde, vous direz à cette montagne : “Transporte-toi d'ici jusque là-bas”, et elle se transportera ; rien ne vous sera impossible. <Mais ce genre de démon ne sort que par la prière et le jeûne.> »
 
     -- Mt 17,14-21
 
-* Basé sur la description et l'image, dis, les apôtres ont-ils différé l'action ou ont-ils décidé courageusement?
+* D'après le récit et le tableau, dis si les apôtres ont tardé à agir ou s'ils ont pris courageusement une décision ?
 
-* Ont-ils commis une erreur? Jésus les critique-t-il pour la décision?
+* Se sont-ils trompés ? Jésus leur reproche-t-il leur décision ?
 
-* Comment réagis-tu quand après avoir pris une décision les choses ne se déroulent pas selon tes suppositions?
+* Comment réagis-tu quand, après avoir pris une décision, les choses ne se passent pas comme tu l'avais prévu ?
 
-Les apôtres ont décidé courageusement (choisi = précieux) et de plus malgré la difficulté, et le cours inattendu de la situation (ils avaient déjà expulsé des démons auparavant!) ils ont su attendre! Ils ne se sont pas enfuis, n'ont pas essayé de cacher "l'échec", n'ont pas essayé de combiner avec des mots comme: "en réalité ça a fonctionné, mais ça ne fonctionnera que quand Jésus viendra". Bien qu'il les ait peut-être affectés qu'ils n'aient pas été choisis pour aller avec Jésus sur la montagne, cela ne les a pas bloqués pour agir. Ils ont attendu avec foi et sont arrivés à une bonne fin (attendu = précieux). Ils ont accepté que ce n'était pas encore leur temps, qu'ils ne savaient encore quelque chose - Jésus leur donne des indications très précises pour l'avenir: "Ce genre de démons ne s'expulse que par la prière et le jeûne". Il change alors leur état de connaissance, l'étape spirituelle où ils se trouvent.
+Les apôtres ont pris courageusement une décision (choisi = précieux) et, de plus, malgré la difficulté et la tournure inattendue de la situation (ils avaient déjà chassé des démons auparavant !), ils ont su attendre ! Ils ne se sont pas enfuis, n'ont pas essayé de cacher leur « échec », ni de s'en tirer par des formules du genre : « En fait, ça a marché, mais ça n'agira que quand Jésus viendra ». Même s'ils ont peut-être été blessés de ne pas avoir été choisis pour monter sur la montagne avec Jésus, cela ne les a pas empêchés d'agir. Ils ont attendu, même si leur foi était encore petite (Jésus le leur reproche), et ont vu une issue heureuse (attendu = précieux). Ils ont accepté que ce n'était pas encore leur heure, qu'il leur manquait encore quelque chose - Jésus leur donne des indications très précises pour l'avenir : « Ce genre de démon ne sort que par la prière et le jeûne ». Il change ainsi ce qu'ils savent et l'étape spirituelle où ils se trouvent.
 
-.. centered:: Ils ont changé tant eux que la situation dans laquelle ils étaient
+.. centered:: Ils ont changé, eux, et la situation dans laquelle ils se trouvaient
 
-* Vois-tu dans cette image une situation de ta vie?
+* Retrouves-tu dans ce tableau une situation de ta propre vie ?
 
 Application + prière
 ====================
 
 .. note:: ~5 minutes
 
-Essayons de nommer par leur nom trois affaires dans notre vie dans lesquelles nous essayons de prendre des raccourcis, dans lesquelles nous sommes de mauvaise manière impatients.
+Essayons d'appeler par leur nom trois domaines de notre vie où nous cherchons à prendre des raccourcis, où nous faisons preuve d'une mauvaise impatience.
 
-Si le groupe est assez mûr que chacun donne des intentions liées à "l'attente", et ensuite tous prions dans cette intention par exemple le Notre Père.
+Si le groupe est assez mûr, que chacun confie une intention liée à « l'attente », puis prions tous ensemble à ces intentions, par exemple un Notre Père.

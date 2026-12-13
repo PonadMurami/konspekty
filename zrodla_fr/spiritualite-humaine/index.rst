@@ -10,7 +10,7 @@ Lieu de création des schémas :
 Groupe cible :
     Oasis paroissiale, de la pré-oasis à la formation avant le IIIe degré
 Description des retraites :
-    Retraites paroissiales organisées par la diaconie locale ayant pour but l'intégration et l'augmentation de la conscience de responsabilité pour sa communauté. Se déroulant pendant le Carême, ce qui justifie le thème. Le but de la diaconie était de conduire les participants vers le Sacrement de Pénitence et de Réconciliation.
+    Retraites paroissiales organisées par la diaconie locale, visant l'intégration du groupe et une plus grande conscience de la responsabilité de chacun pour sa communauté. Elles se déroulaient pendant le Carême, ce qui explique le thème. Le but de la diaconie était de conduire les participants vers le Sacrement de Pénitence et de Réconciliation.
 
 .. only:: html
 

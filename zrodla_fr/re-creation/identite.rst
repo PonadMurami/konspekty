@@ -11,7 +11,7 @@ Feuilles (une pour chaque participant - celles d'un cahier suffisent), stylos/fe
 Objectif
 ========
 
-Nous devons faire prendre conscience/rappeler aux participants qui ils sont -> des êtres uniques planifiés et créés par Dieu. Ensuite, nous voulons leur montrer que de qui ils sont (voir phrase précédente) découle leur valeur extraordinaire.
+Nous devons faire prendre conscience aux participants (ou leur rappeler) qui ils sont -> des êtres uniques, voulus et créés par Dieu. Ensuite, nous voulons leur montrer que leur valeur extraordinaire découle de ce qu'ils sont (voir phrase précédente).
 
 Prière
 ======
@@ -27,9 +27,9 @@ Nous faisons une petite expérience d'imagination :
 .. note:: Nous attendons quelques réponses ; s'ils réfléchissent, qu'ils réfléchissent un moment de plus ; s'ils ont du mal à répondre, nous continuons.
 
 "Citoyen de l'Univers" :
-   Nous distribuons des feuilles aux participants. Sur les feuilles, ils ont pour tâche de dessiner qui ils sont, dans le concept de "Citoyen de l'Univers", c'est-à-dire qu'ils dessinent des cercles, et à côté de chaque cercle, ils écrivent qui ils sont. Plus les cercles sont petits, plus ils reflètent une plus grande spécification de la façon dont on peut s'appeler soi-même.
+   Nous distribuons des feuilles aux participants. Sur les feuilles, ils ont pour tâche de dessiner qui ils sont, selon l'idée du "Citoyen de l'Univers" : ils dessinent des cercles et, à côté de chaque cercle, ils écrivent qui ils sont. Plus les cercles sont petits, plus la manière de se nommer est précise.
 
-.. warning:: l'ordre de donner les noms est important. Le nombre de cercles n'est pas imposé à l'avance - chacun peut en avoir un différent - mais nous encourageons à ce que ce ne soit pas une excuse pour négliger la tâche.
+.. warning:: l'ordre dans lequel on donne les noms est important. Le nombre de cercles n'est pas imposé à l'avance - chacun peut en avoir un nombre différent - mais veillons à ce que ce ne soit pas une excuse pour bâcler la tâche.
 
 Dessin illustratif :
 
@@ -46,63 +46,63 @@ Les réponses peuvent être vraiment très variées. Présentation de ce qu'ils 
 
 .. centered:: **Comment sais-je qui je suis ?**
 
-Nous pouvons avoir du mal à définir qui nous sommes. Parfois, nous demandons à quelqu'un de nous dire qui nous sommes, de nous dire ce qu'il pense de nous et ainsi nous recueillons des informations qui peuvent nous aider à définir qui nous sommes. Nous entendons aussi comment les autres parlent de qui ils sont et nous essayons que notre "nous nommer nous-mêmes" soit d'une certaine manière similaire, mais en même temps original, "nôtre".
+Nous pouvons avoir du mal à définir qui nous sommes. Parfois, nous demandons à quelqu'un de nous dire qui nous sommes, de nous dire ce qu'il pense de nous et ainsi nous recueillons des informations qui peuvent nous aider à définir qui nous sommes. Nous entendons aussi comment les autres parlent de qui ils sont et nous essayons de nous nommer nous-mêmes d'une manière un peu semblable, mais en même temps originale, "nôtre".
 
-La plupart du temps, ce sont d'autres personnes qui nous donnent une identité, par la façon dont ils nous appellent. Les parents ont fait de même à la naissance -> on nous a donné un nom. Ensuite, en remplissant différents rôles sociaux, nous avons été appelés élève, fille, étudiant, voisin, etc. (Il vaut la peine de souligner ici aussi le pouvoir des mots en nommant quelqu'un, par exemple, si quelqu'un me dit tout le temps que je suis bête, il y a un grand danger que je considère cela comme vrai !).
+La plupart du temps, ce sont d'autres personnes qui nous donnent une identité, par la façon dont elles nous appellent. Les parents ont fait de même à la naissance -> on nous a donné un nom. Ensuite, en remplissant différents rôles sociaux, nous avons été appelés élève, fille, étudiant, voisin, etc. (Il vaut la peine de souligner ici aussi le pouvoir des mots en nommant quelqu'un, par exemple, si quelqu'un me dit tout le temps que je suis bête, il y a un grand danger que je considère cela comme vrai !).
 
-Il est possible que d'autres idées surgissent sur d'où nous pouvons savoir qui nous sommes - cependant, je pense que vous arriverez à la question :
+Il est possible que d'autres idées surgissent sur la façon dont nous pouvons savoir qui nous sommes - je pense cependant que vous arriverez de toute façon à la question :
 
 .. note:: Question-pont vers le point principal suivant
 
-* Les gens (ou autre chose ?) qui nous appellent et nous donnent ainsi une identité, ont-ils raison sur qui nous sommes vraiment ?
+* Les gens (ou autre chose ?) qui nous appellent et nous donnent ainsi une identité, ont-ils vraiment raison sur ce que nous sommes ?
 
 Si nécessaire :
 
-* Si nous reconnaissons que nous nous donnons nous-mêmes une identité, avons-nous la certitude de ne pas nous tromper ?
+* Si nous estimons que nous nous donnons nous-mêmes notre identité, sommes-nous sûrs de ne pas nous tromper ?
 
 La valeur de qui je suis
 ========================
 
 Dieu-Créateur de l'homme :
 
-   | Éternel ! tu me sondes et tu me connais,
-   | Tu sais quand je m'assieds et quand je me lève,
-   | Tu pénètres de loin ma pensée ;
-   | Tu sais quand je marche et quand je me couche,
-   | Et tu pénètres toutes mes voies.
-   | Car la parole n'est pas sur ma langue,
-   | Que déjà, ô Éternel ! tu la connais entièrement.
-   | C'est toi qui as formé mes reins,
-   | Qui m'as tissé dans le sein de ma mère.
-   | Je te loue de ce que je suis une créature si merveilleuse.
-   | Tes œuvres sont admirables,
-   | Et mon âme le reconnaît bien.
-   | Mon corps n'était point caché devant toi,
-   | Lorsque j'ai été fait dans un lieu secret,
-   | Tissé dans les profondeurs de la terre.
-   | Quand je n'étais qu'une masse informe, tes yeux me voyaient ;
-   | Et sur ton livre étaient tous inscrits
-   | Les jours qui m'étaient destinés,
-   | Avant qu'aucun d'eux existât.
+   | Tu me scrutes, Seigneur, et tu sais !
+   | Tu sais quand je m'assois, quand je me lève ;
+   | de très loin, tu pénètres mes pensées.
+   | Que je marche ou me repose, tu le vois,
+   | tous mes chemins te sont familiers.
+   | Avant qu'un mot ne parvienne à mes lèvres,
+   | déjà, Seigneur, tu le sais.
+   | C'est toi qui as créé mes reins,
+   | qui m'as tissé dans le sein de ma mère.
+   | Je reconnais devant toi le prodige, l'être étonnant que je suis :
+   | étonnantes sont tes œuvres,
+   | toute mon âme le sait.
+   | Mes os n'étaient pas cachés pour toi
+   | quand j'étais façonné dans le secret,
+   | modelé aux entrailles de la terre.
+   | J'étais encore inachevé, tu me voyais ;
+   | sur ton livre, tous mes jours étaient inscrits,
+   | recensés
+   | avant qu'un seul ne soit !
 
    -- Ps 139,1-4.13-16
 
-Dieu est celui qui m'a créé. En tant que Créateur, il sait le mieux ce qu'est/qui est Son œuvre. Il a aussi une proposition pour ma vie (que je peux accepter ou rejeter), qui contient ce qu'il y a de mieux pour Sa création unique.
+Dieu est celui qui m'a créé. En tant que Créateur, il sait mieux que quiconque ce qu'est son œuvre, qui elle est. Il a aussi une proposition pour ma vie (que je peux accepter ou rejeter), qui contient ce qu'il y a de mieux pour Sa création unique.
 
 Le poids du nom :
 
-   | Que celui qui a des oreilles entende ce que l'Esprit dit aux Églises :
-   | À celui qui vaincra je donnerai de la manne cachée,
-   | et je lui donnerai un caillou blanc ;
-   | et sur ce caillou est écrit un nom nouveau,
-   | que personne ne connaît, si ce n'est celui qui le reçoit.
+   | Celui qui a des oreilles, qu'il entende ce que l'Esprit dit aux Églises :
+   | au vainqueur je donnerai de la manne cachée,
+   | je lui donnerai un caillou blanc,
+   | et, inscrit sur ce caillou, un nom nouveau
+   | que nul ne connaît, sinon celui qui le reçoit.
 
    -- Ap 2,17
 
 Dieu est aussi celui qui me connaît le mieux et qui (attention !) a un nom pour moi - unique, destiné seulement à moi.
 
 Il vaut la peine de rappeler ici :
-1. le poids des noms donnés par Dieu à différentes personnes, par exemple, Pierre=Roc, Abraham=père d'une multitude, changement de nom Saul-> Paul ; chacun signifie quelque chose et définit d'une manière ou d'une autre la personne donnée, sa mission ou sa tâche.
+1. le poids des noms donnés par Dieu à différentes personnes, par exemple, Pierre=Roc, Abraham=père d'une multitude, changement de nom Jacob -> Israël (Gn 32,29) ; chacun signifie quelque chose et définit d'une manière ou d'une autre la personne donnée, sa mission ou sa tâche.
 2. sur la façon dont Dieu s'adressait aux gens dans l'AT, c'est-à-dire directement, PAR LEUR NOM, par exemple, "Samuel, Samuel...", "Moïse...". Cela témoigne d'un lien réel et direct entre Dieu et ces personnes.
 
 Approfondissement - signification de nos noms - questions :
@@ -113,8 +113,8 @@ Approfondissement - signification de nos noms - questions :
 
 * Savez-vous pourquoi on vous a appelé ainsi ?
 
-Brainstorming :
-   Voyons ce que Dieu dit d'autre sur qui nous sommes et comment Il nous appelle. Nous faisons un brainstorming sur une feuille, c'est-à-dire que nous prenons une grande feuille, au milieu nous écrivons : "Qui suis-je pour Dieu ?", nous donnons à chaque participant une référence à chercher dans la Sainte Écriture (ils peuvent aussi le faire par deux - à la discrétion de l'animateur) avec l'instruction de chercher comment nous sommes appelés dans ce fragment. Ensuite, chacun lit la citation, dit comment nous y sommes appelés, fait une flèche sur la feuille depuis l'inscription et écrit ce qu'il a trouvé ;)
+Remue-méninges :
+   Voyons ce que Dieu dit d'autre sur qui nous sommes et comment Il nous appelle. Nous faisons un remue-méninges sur une feuille, c'est-à-dire que nous prenons une grande feuille, au milieu nous écrivons : "Qui suis-je pour Dieu ?", nous donnons à chaque participant une référence biblique à chercher dans la Sainte Écriture (ils peuvent aussi le faire par deux - à la discrétion de l'animateur) avec l'instruction de chercher comment nous sommes appelés dans ce fragment. Ensuite, chacun lit la citation, dit comment nous y sommes appelés, fait une flèche sur la feuille depuis l'inscription et écrit ce qu'il a trouvé ;)
 
 Dessin illustratif :
 
@@ -123,57 +123,53 @@ Dessin illustratif :
 
 La créativité dans la réalisation est la bienvenue ;). Il est très important d'expliquer les formulations qui peuvent ne pas être claires, par exemple, cohéritiers du Christ :O. Dans certaines références, il peut y avoir plusieurs termes.
 
-   Je ne vous appelle plus serviteurs, parce que le serviteur ne sait pas ce que fait son maître ; mais je vous ai appelés amis, parce que je vous ai fait connaître tout ce que j'ai appris de mon Père.
+   Je ne vous appelle plus serviteurs, car le serviteur ne sait pas ce que fait son maître ; je vous appelle mes amis, car tout ce que j'ai entendu de mon Père, je vous l'ai fait connaître.
 
    -- Jn 15,15
 
-   | Voyez quel amour le Père nous a témoigné,
-   | pour que nous soyons appelés enfants de Dieu !
-   | Et nous le sommes.
-   | Si le monde ne nous connaît pas,
-   | c'est qu'il ne l'a pas connu.
-   | Bien-aimés, nous sommes maintenant enfants de Dieu,
-   | et ce que nous serons n'a pas encore été manifesté ;
-   | mais nous savons que, lorsque cela sera manifesté,
-   | nous serons semblables à lui,
-   | parce que nous le verrons tel qu'il est.
+   | Bien-aimés, dès maintenant, nous sommes enfants de Dieu,
+   | mais ce que nous serons
+   | n'a pas encore été manifesté.
+   | Nous le savons : quand cela sera manifesté,
+   | nous lui serons semblables
+   | car nous le verrons tel qu'il est.
 
-   -- 1 Jn 3,1-2
+   -- 1 Jn 3,2
 
-   Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi.
+   Puisque vous avez été choisis par Dieu, que vous êtes sanctifiés, aimés par lui, revêtez-vous de tendresse et de compassion, de bonté, d'humilité, de douceur et de patience. Supportez-vous les uns les autres, et pardonnez-vous mutuellement si vous avez des reproches à vous faire. Le Seigneur vous a pardonné : faites de même.
 
    -- Col 3,12-13
 
-   Car tous ceux qui sont conduits par l'Esprit de Dieu sont fils de Dieu. Et vous n'avez point reçu un esprit de servitude, pour être encore dans la crainte ; mais vous avez reçu un Esprit d'adoption, par lequel nous crions : Abba ! Père !
+   Tous ceux qui se laissent conduire par l'Esprit de Dieu, ceux-là sont fils de Dieu. Vous n'avez pas reçu un esprit qui fait de vous des esclaves et vous ramène à la peur ; mais vous avez reçu un Esprit qui fait de vous des fils ; et c'est en lui que nous crions « Abba ! », c'est-à-dire : Père !
 
    -- Rm 8,14-15
 
-   L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers : héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui.
+   C'est donc l'Esprit Saint lui-même qui affirme à notre esprit que nous sommes enfants de Dieu. Puisque nous sommes ses enfants, nous sommes aussi ses héritiers : héritiers de Dieu, héritiers avec le Christ, si du moins nous souffrons avec lui pour être avec lui dans la gloire.
 
    -- Rm 8,16-17
 
-   Puis Dieu dit : Faisons l'homme à notre image, selon notre ressemblance, et qu'il domine sur les poissons de la mer, sur les oiseaux du ciel, sur le bétail, sur toute la terre, et sur tous les reptiles qui rampent sur la terre. Dieu créa l'homme à son image, il le créa à l'image de Dieu, il créa l'homme et la femme.
+   Dieu dit : « Faisons l'homme à notre image, selon notre ressemblance. Qu'il soit le maître des poissons de la mer, des oiseaux du ciel, des bestiaux, de toutes les bêtes sauvages, et de toutes les bestioles qui vont et viennent sur la terre. » Dieu créa l'homme à son image, à l'image de Dieu il le créa, il les créa homme et femme.
 
    -- Gn 1,26-27
 
 Demandons :
 
-* Est-ce que j'aime comment Dieu m'appelle ? Pourquoi ?
+* Est-ce que j'aime la manière dont Dieu m'appelle ? Pourquoi ?
 
 * Y a-t-il quelque chose qui ne me convient pas, quelque chose avec quoi je ne suis pas d'accord ?
 
 * Suis-je prêt à reconnaître que c'est Dieu qui me définit ? (=qu'il est "plus grand" que moi ?)
 
-.. warning:: Affirmation importante !!!! (c'est à cela que doivent mener les fragments du brainstorming !) : Il faut souligner ici que grâce à la façon dont Dieu nous appelle (ce que nous avons vu ci-dessus) nous gagnons une valeur énorme -> nous sommes SEMBLABLES à Dieu !!! Nous sommes choisis par Lui et importants pour Lui et nous avons une tâche à accomplir = notre vie a un sens et doit apporter beaucoup à ce monde. De ces fragments, il doit ressortir pour les participants que Dieu donne de la valeur à leur existence. Et c'est une valeur indépendante des circonstances, des situations ou des événements aléatoires, ni de s'ils font quelque chose ou non. Leur valeur réside simplement dans le fait que Dieu a créé chacun d'eux et a voulu chacun d'eux.
+.. warning:: Affirmation importante !!!! (c'est à cela que doivent mener les fragments du brainstorming !) : Il faut souligner ici que grâce à la façon dont Dieu nous appelle (ce que nous avons vu ci-dessus) nous gagnons une valeur énorme -> nous sommes SEMBLABLES à Dieu !!! Nous sommes choisis par Lui et importants pour Lui et nous avons une tâche à accomplir = notre vie a un sens et doit apporter beaucoup à ce monde. De ces fragments, il doit ressortir pour les participants que Dieu donne de la valeur à leur existence. Et c'est une valeur indépendante des circonstances, des situations ou des événements fortuits, ni du fait qu'ils fassent quelque chose ou non. Leur valeur réside simplement dans le fait que Dieu a créé chacun d'eux et a voulu chacun d'eux.
 
 Témoignage de l'animateur :
-   Je pense qu'ici c'est un moment très approprié pour le témoignage de l'animateur - vous saurez sur quoi ;) (moi personnellement, le sujet qui s'impose est que l'on découvre sa propre valeur dans la relation avec Dieu ;) ; chacun de nous a des expériences différentes, alors écoutez le Saint-Esprit ;)
+   Je pense qu'ici c'est un moment très approprié pour le témoignage de l'animateur - vous saurez de quoi parler ;) (personnellement, le sujet qui s'impose à moi est que l'on découvre sa propre valeur dans la relation avec Dieu ;) ; chacun de nous a des expériences différentes, alors écoutez l'Esprit Saint ;)
 
-Fin
-===
+Conclusion
+==========
 
 Résumé :
-   Je suis une créature de Dieu ; Dieu en tant que mon Créateur sait le mieux qui je suis ; en Lui permettant d'entrer en relation avec moi, et ainsi en acceptant Son nom pour moi, je peux découvrir ma vraie valeur et qui je suis.
+   Je suis une créature de Dieu ; Dieu, mon Créateur, sait mieux que quiconque qui je suis ; en Le laissant entrer en relation avec moi, et donc en acceptant le nom qu'Il me donne, je peux découvrir ma vraie valeur et qui je suis.
 
 Les laisser avec la question :
    Est-ce que je veux que ce soit Dieu qui m'appelle ? Que ce soit Lui qui définisse qui je suis ?

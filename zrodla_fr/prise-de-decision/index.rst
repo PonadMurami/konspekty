@@ -14,8 +14,9 @@ Description des retraites :
 
 .. only:: html
 
-    .. rubric:: Liste des schémas de réunions en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    quelles-decisions-prenons-nous.rst
    etapes-de-la-prise-de-decision-ce-qui-me-guide.rst
+   consequences-des-choix.rst

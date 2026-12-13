@@ -1,20 +1,20 @@
 Je veux que tu sois
 ###################
 
-Temps de création des plans :
+Date de création des schémas :
     Automne 2017
 Lieu de la première retraite :
     Kokotek, diocèse de Gliwice
-Lieu de création des plans :
+Lieu de création des schémas :
     Diocèse de Gliwice
 Groupe cible :
     Retraite ouverte aux personnes de 13 à 32 ans
 Description de la retraite :
-    AUCUNE.
+    La retraite suit les traces d'Abraham et de Sara : le départ vers l'inconnu, les désirs sincères confiés à Dieu, les moments de consolation et de silence sur le chemin de la foi. Elle veut faire vivre l'expérience d'être là pour l'autre et d'entendre : « je veux que tu sois » -- devant Dieu et dans les relations avec les autres.
 
 .. only:: html
 
-    .. rubric:: Liste des plans de rencontres en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    le-debut-du-voyage.rst

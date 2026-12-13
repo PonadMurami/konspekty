@@ -6,7 +6,7 @@ Rencontre 2. - Le désert nous façonne
 Objectif
 ========
 
-Montrer le bon côté de l'expérience du désert – c'est pour nous un don potentiel qui peut être utilisé ou rejeté. Partager notre expérience de "manque" dans la vie et lors du Chemin de Croix d'aujourd'hui. Le désert façonne !
+Montrer le bon côté de l'expérience du désert – c'est pour nous un don potentiel que l'on peut accueillir ou rejeter. Partager notre expérience de "manque" dans la vie et lors du chemin de croix d'aujourd'hui. Le désert façonne !
 
 Prière
 ======
@@ -16,29 +16,29 @@ Adaptée aux possibilités du groupe.
 Introduction
 ============
 
-Hier, nous parlions du désert comme d'un endroit dangereux et menaçant, c'est un réflexe naturel en le percevant. Aujourd'hui, nous sommes après l'"étrange expérience" du Chemin de Croix en silence. Nous avons expérimenté des "conditions difficiles de manque de mouvement" – cela jette une certaine lumière sur notre vécu du désert. Lors de la rencontre d'aujourd'hui, nous ne voulons pas référer des livres savants, mais parler de ce que nous avons vu/vécu.
+Hier, nous avons parlé du désert comme d'un endroit dangereux et menaçant : c'est ainsi qu'on le perçoit spontanément. Aujourd'hui, nous avons derrière nous l'"étrange expérience" du chemin de croix en silence. Nous avons fait l'expérience de "conditions difficiles d'immobilité" – cela jette une certaine lumière sur notre manière de vivre le désert. Lors de la rencontre d'aujourd'hui, nous ne voulons pas résumer des livres savants, mais parler de ce que nous avons vu/vécu.
 
-* Quelles sensations avons-nous du Chemin de Croix du matin ? (pas seulement spirituelles)
+* Quelles impressions nous a laissées le chemin de croix de ce matin ? (pas seulement spirituelles)
 
 * Est-ce que quelque chose nous a surpris ou est resté particulièrement en mémoire ?
 
 * Avez-vous eu l'expérience de l'ennui ou de la perte de temps ? Que faisiez-vous alors ?
 
-.. note:: animateurs : détruisons immédiatement les tendances aux "bonnes réponses que l'animateur veut entendre" et provoquons une conversation ouverte
+.. note:: animateurs : coupons court d'emblée à la tendance aux "bonnes réponses que l'animateur veut entendre" et suscitons une conversation ouverte
 
 "La vie se déroule toute seule, nous nous y adaptons habilement"
 ================================================================
 
-D'où résultent nos sensations lors du Chemin de Croix d'une certaine fatigue/ennui/impatience/compte des stations jusqu'à la fin ? Qu'y avait-il de différent dans ces 1h30 de notre vie par rapport aux moments où "nous sentons que nous vivons" ? Nous ressentions quelque chose que nous essayons tant d'éviter au quotidien. Essayons de réfléchir à la source de ces sensations.
+D'où viennent les impressions de lassitude/d'ennui/d'impatience/de décompte des stations jusqu'à la fin que nous avons eues pendant le chemin de croix ? Qu'y avait-il de différent dans ces 1h30 de notre vie par rapport aux moments où "nous sentons que nous vivons" ? Nous avons ressenti quelque chose que nous essayons tant d'éviter au quotidien. Essayons de réfléchir à la source de ces sensations.
 
 .. image:: piramida.*
    :align: center
 
-L'animateur distribue au groupe des impressions et essaie de les analyser avec eux. Ci-dessous je joins un schéma exemplaire :
+L'animateur distribue au groupe des feuilles imprimées et essaie de les analyser avec eux. Voici ci-dessous un exemple de déroulement :
 
-* De quoi est cette pyramide ? Pyramide des besoins de Maslow. Comment la lisez-vous ?
+* Quelle est cette pyramide ? La pyramide des besoins de Maslow. Comment la lisez-vous ?
 
-(que l'homme a différents besoins et qu'il lui est difficile de se concentrer sur la satisfaction d'autres quand les précédents ne sont pas réalisés.)
+(l'homme a différents besoins, et il lui est difficile de se concentrer sur la satisfaction des suivants tant que les précédents ne sont pas satisfaits.)
 
 * À quoi associez-vous le diagramme dessiné sur chaque couche de la pyramide ?
 
@@ -46,33 +46,33 @@ L'animateur distribue au groupe des impressions et essaie de les analyser avec e
 
 * Pouvez-vous donner un exemple d'un tel schéma de décision pour les différentes couches de la pyramide ?
 
-(Par exemple, pour le besoin physiologique quand je ressens la soif, je décide d'aller au magasin, quand j'y arrive je dois choisir si j'achète du Coca ou un jus.)
+(Par exemple, pour le besoin physiologique : quand j'ai soif, je décide d'aller au magasin ; une fois arrivé, je dois choisir si j'achète du Coca ou du Kubuś.)
 
-(Par exemple, pour le besoin de sécurité, pour me l'assurer je dois choisir dans quelle banque je mettrai de l'argent pour l'avenir, quand je la choisirai je dois décider quel montant je verserai là-bas chaque mois, et quel montant je laisserai "pour vivre", ensuite je dois faire le choix de quand j'utiliserai cet argent)
+(Par exemple, pour le besoin de sécurité : pour l'assurer, je dois choisir dans quelle banque j'épargnerai pour l'avenir ; une fois la banque choisie, je dois décider quel montant j'y verserai chaque mois et combien je garderai "pour vivre" ; ensuite, je dois choisir quand j'utiliserai cet argent)
 
 "La vie se déroule toute seule, nous nous y adaptons habilement" – c'est pourquoi le désert !
 =============================================================================================
 
-* Je comprends. De quoi s'agit-il alors dans ces ciseaux ? Comment se rapportent-ils au Chemin de Croix du matin ?
+* Je comprends. Alors, que signifient ces ciseaux ? Quel rapport ont-ils avec le chemin de croix de ce matin ?
 
-Cette question est la plus importante. Hier et aujourd'hui lors de la conférence, nous parlions du fait que le Désert est un "manque de quelque chose", tout comme le Chemin de Croix "abondait en manque d'activités". Dans la vie, l'homme développe certains schémas d'action – quand il lui manque quelque chose, il fait ceci et ceci et cela. Ce schéma fonctionne sur chacun des plans de la pyramide. Le désert, par le changement des conditions de notre vie, détruit ces habitudes et ces sentiers battus d'action. C'est pourquoi les ciseaux – certains choix effectués par nous normalement sont maintenant inaccessibles. Cela nous oblige à emprunter un nouveau chemin, cela nous oblige à expérimenter davantage.
+Cette question est la plus importante. Hier, et aujourd'hui pendant la conférence, nous avons dit que le désert est un "manque de quelque chose", tout comme le chemin de croix "abondait en manque d'activités". Dans la vie, l'homme développe certains schémas d'action – quand il lui manque quelque chose, il fait ceci et ceci et cela. Ce schéma fonctionne sur chacun des plans de la pyramide. Le désert, par le changement des conditions de notre vie, détruit ces habitudes et ces manières d'agir toutes tracées. D'où les ciseaux – certains choix que nous faisons normalement nous sont maintenant inaccessibles. Cela nous oblige à emprunter un nouveau chemin, cela nous oblige à découvrir davantage.
 
-* Avez-vous déjà regardé de cette manière les moments de désert dans votre vie ? Avez-vous eu l'expérience dans votre vie d'une telle "coupure de la possibilité qui était normalement choisie par vous" ? Qu'est-ce que c'était ? Comment vous en souvenez-vous ? (il s'agit de choses pas seulement des "couches supérieures")
+* Avez-vous déjà regardé ainsi les moments de désert dans votre vie ? Avez-vous vécu une telle "suppression d'une possibilité que vous choisissiez normalement" ? Qu'est-ce que c'était ? Comment vous en souvenez-vous ? (il ne s'agit pas seulement des "couches supérieures")
 
-* Avez-vous l'expérience de "voir plus" grâce au fait qu'on vous a "forcé" à choisir un autre chemin par les circonstances du désert ?
+* Avez-vous déjà fait l'expérience de "voir plus" parce que les circonstances du désert vous ont "forcés" à choisir un autre chemin ?
 
-* Avez-vous été reconnaissants à Dieu pour cela plus tard ?
+* Avez-vous ensuite été reconnaissants à Dieu pour cela ?
 
 Désert – difficulté, sable dans les yeux
 ========================================
 
-Nous serons tous d'accord, cependant, que si "après" il est encore facile d'être reconnaissant à Dieu, quand nous sommes conduits au désert par l'Esprit, ce n'est pas agréable. Souvent nous nous comportons de telle manière que dès que nous sentons avec nos pieds le sable brûlant, nous commençons immédiatement à essayer d'en sauter en nous agitant et souvent en nous enterrant dedans à ce moment-là jusqu'aux genoux. On "fuit" le désert.
+Nous serons tous d'accord cependant : s'il est encore facile d'être reconnaissant à Dieu "après", quand l'Esprit nous conduit au désert, ce n'est guère agréable. Souvent, dès que nous sentons sous nos pieds le sable brûlant, nous essayons aussitôt d'en sortir d'un bond, en nous débattant, et bien souvent nous nous y enfonçons alors jusqu'aux genoux. On "fuit" le désert.
 
-* Êtes-vous capables de "vivre" les déserts comme quelque chose de bon ? Quand il apparaît, l'aborder ainsi immédiatement ?
+* Êtes-vous capables de "vivre" le désert comme quelque chose de bon ? De l'aborder ainsi dès qu'il se présente ?
 
-L'homme a alternativement un temps de désert/désolation et un temps de consolation. C'est le rythme de notre vie spirituelle. Souvent nous pensons que le plus grand développement a lieu dans les moments de consolation, que ce sont ces "succès" qui nous tirent vers l'avant – expérience de l'amour de Dieu, joie d'être dans l'Église, etc. Indubitablement cela rapproche de Dieu. Cependant, une telle approche suggère que tout le reste en dehors de cette période est une "perte de temps".
+L'homme connaît tour à tour des temps de désert/désolation et des temps de consolation. C'est le rythme de notre vie spirituelle. Souvent, nous pensons que la plus grande croissance a lieu dans les moments de consolation, que ce sont ces "succès" qui nous tirent vers l'avant – expérience de l'amour de Dieu, joie d'être dans l'Église, etc. Sans aucun doute, cela rapproche de Dieu. Cependant, une telle approche suggère que tout le reste en dehors de cette période est une "perte de temps".
 
-* Si tu devais définir ce qui a façonné ta personnalité, ton caractère à un plus grand degré - le temps de désert ou le temps de joie, que choisirais-tu ? Pourquoi ?
+* Si tu devais dire ce qui a le plus façonné ta personnalité, ton caractère - le temps du désert ou le temps de la joie -, que choisirais-tu ? Pourquoi ?
 
 .. note:: une des questions les plus importantes de cette rencontre
 
@@ -80,22 +80,22 @@ L'homme a alternativement un temps de désert/désolation et un temps de consola
 
 * Comment comprends-tu cette phrase ? Comment expliques-tu ce paradoxe ?
 
-* Peux-tu partager une expérience d'un tel façonnement dans ta vie ? (ne pas insister pour la réponse !)
+* Peux-tu partager une expérience d'un tel façonnement dans ta vie ? (ne pas insister pour obtenir une réponse !)
 
-La réaction des gens face à la crise/désert est parfois étrange. Peut-être avons-nous eu maintes fois l'expérience que lorsque nous voulons partager avec nos proches "notre désert", ils réagissent comme les pompiers, qui font immédiatement tout pour "réparer" cette situation, c'est-à-dire l'éliminer. De même, le désir d'aller indépendamment au désert (retraite) peut parfois rencontrer, pour le dire doucement, de l'incompréhension.
+La réaction des gens face à la crise/au désert est parfois déroutante. Peut-être avons-nous souvent constaté que lorsque nous voulons partager avec nos proches "notre désert", ils réagissent comme les pompiers, qui font immédiatement tout pour "réparer" cette situation, c'est-à-dire l'éliminer. De même, le désir de partir de soi-même au désert (en retraite) peut parfois rencontrer, pour le dire doucement, de l'incompréhension.
 
 * Comment est-ce que je réagis quand quelqu'un partage avec moi l'expérience du désert ?
 
-* Est-ce que je connais une personne qui n'a pas essayé dans son aide d'"éliminer" la crise, mais s'est efforcée pour que je passe à travers elle le plus fructueusement possible ?
+* Est-ce que je connais quelqu'un qui, pour m'aider, n'a pas essayé d'"éliminer" la crise, mais a fait en sorte que je la traverse de la manière la plus féconde possible ?
 
-.. note:: Cette question peut se référer à des relations très intimes, par exemple homme-femme. Exemple : Le garçon essaie d'éliminer les coups de blues de l'élue le plus rapidement possible, pour que ce soit à nouveau génial et qu'ils puissent passer du temps "comme toujours". C'est donc un lieu important de rencontre de groupe.
+.. note:: Cette question peut toucher des relations très intimes, par exemple entre un garçon et une fille. Exemple : le garçon essaie de chasser au plus vite les coups de blues de sa bien-aimée, pour que tout redevienne sympa et qu'ils puissent passer du temps "comme d'habitude". C'est donc un moment important de la rencontre de groupe.
 
 Persévérer jusqu'au bout
 ========================
 
-Il ne faut donc pas fuir le temps de désert, mais l'utiliser le mieux possible. Je pense que l'erreur la plus fréquente dans le désert est le manque de patience. Le désert est une "expérience limite" qui permet d'ouvrir un nouveau chapitre, de donner un nouveau regard sur une étape de la vie. Un exemple ici peut être le désespoir et le désert spirituel de Judas après avoir trahi Jésus. Cette expérience de vide l'a conduit à la décision fatale de s'ôter la vie. S'il avait réussi à survivre à cette nuit et à se relever... Voyons à quel point triompherait la Miséricorde, quel grand témoignage ce serait s'il enseignait sur le pardon des péchés, etc. Qui sait – peut-être serait-il l'un des plus grands saints.
+Il ne faut donc pas fuir le temps de désert, mais l'utiliser le mieux possible. Je pense que l'erreur la plus fréquente dans le désert est le manque de patience. Le désert est une "expérience limite" qui permet d'ouvrir un nouveau chapitre, de donner un nouveau regard sur une étape de la vie. On peut citer ici en exemple le désespoir et le désert spirituel de Judas après sa trahison de Jésus. Cette expérience de vide l'a conduit à la décision fatale de s'ôter la vie. S'il avait réussi à traverser cette nuit et à se relever... Imaginons combien la Miséricorde aurait triomphé, quel grand témoignage cela aurait été s'il avait enseigné le pardon des péchés, etc. Qui sait – il serait peut-être l'un des plus grands saints.
 
-Lisons maintenant le poème de Jacek Kaczmarski "À un pas". Que chacun de nous marque en lui les "vers les plus proches de lui".
+Lisons maintenant le poème de Jacek Kaczmarski "O krok" ("À un pas"). Que chacun y souligne les "vers qui lui parlent le plus".
 
    | "À un pas de la source ils meurent de soif.
    | À un pas de l'enfer ils enragent de plaisir.
@@ -121,24 +121,24 @@ Lisons maintenant le poème de Jacek Kaczmarski "À un pas". Que chacun de nous 
    | Ainsi pendant une heure, un jour, un mois, une année
    | Jusqu'à ce qu'ils fassent ce seul pas inévitable."
    |
-   | -- Jacek Kaczmarski (traduction littérale)
+   | -- Jacek Kaczmarski
 
 * Quels vers as-tu choisis ? Peux-tu dire pourquoi ?
 
-* Avons-nous confiance dans le temps de désert et de difficulté que nous arriverons finalement à l'Oasis si cela est bon pour nous ?
+* Dans le temps du désert et des difficultés, avons-nous confiance que nous arriverons finalement à l'Oasis, si c'est bon pour nous ?
 
 Rien n'est plus pareil
 ======================
 
-Ceux qui ont expérimenté le désert et sont passés à travers changent leur regard sur beaucoup de choses. Souvent le fruit est le respect et l'humilité envers Dieu, la nature, les autres. Ce sont des fruits de base par lesquels on peut discerner comment on a utilisé le désert.
+Ceux qui ont fait l'expérience du désert et l'ont traversé changent de regard sur beaucoup de choses. Souvent, le fruit en est le respect et l'humilité envers Dieu, la nature, les autres. Ce sont les fruits essentiels à partir desquels on peut discerner comment on a mis à profit le désert.
 
-* Y a-t-il eu une situation où après une expérience de désert ton regard sur une affaire a fortement changé ?
+* Y a-t-il eu une situation où après une expérience de désert ton regard sur quelque chose a fortement changé ?
 
-* Étant dans le désert, te permets-tu le courage du "changement de Toi" ou te défends-tu contre cela ?
+* Étant dans le désert, te donnes-tu le courage de "te laisser changer" ou t'en défends-tu ?
 
 Résumé
 ======
 
-Le désert nous façonne. Ce sont ces moments de notre vie qui ont peut-être l'influence la plus forte sur la totalité de notre personne. Le désert nous provoque à sortir au-delà des schémas battus donnant satisfaction.
+Le désert nous façonne. Ce sont ces moments de notre vie qui ont peut-être l'influence la plus forte sur l'ensemble de notre personne. Le désert nous pousse à sortir des schémas tout faits qui nous donnent satisfaction.
 
-Comme application après cette rencontre, remercions maintenant dans la prière pour chaque expérience dans notre vie et essayons de ne demander aucune concrète, mais celles que Dieu veut nous donner en ce moment.
+Comme application de cette rencontre, rendons grâce maintenant dans la prière pour chaque expérience de notre vie, et essayons de ne demander aucune expérience précise, mais celles que Dieu veut nous donner en ce moment.

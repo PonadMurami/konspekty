@@ -1,79 +1,79 @@
-Rencontre 2. - Je suis Oasien - qu'est-ce que cela signifie ?
+Rencontre 2. - Je suis oasien - qu'est-ce que cela signifie ?
 **************************************************************
 
 .. tags:: contenu|identite|Identité, contenu|communaute|Communauté, contenu|eglise|Église, methode|travail-spatial|Travail spatial, methode|questions-de-partage|Questions de partage, methode|discussion|Discussion, type|formation|De formation
 
-Objectif de la Rencontre
+Objectif de la rencontre
 =========================
 
-Ne pas en faire une liste de règles à réaliser mais une rencontre de partage. Entreprendre une réflexion sur la qualité de notre être dans le Mouvement.
+Ne pas en faire une liste de règles à appliquer, mais une rencontre de partage. Réfléchir à la qualité de notre présence dans le Mouvement.
 
-Réfléchir sur ce sur quoi nous fondons notre propre identité.
+Réfléchir à ce sur quoi nous fondons notre propre identité.
 
-Analogie : Notre cadeau se compose de plusieurs parties. Il faut essayer de comprendre chacune d'elles, leur rôle, pour connaître ce que nous avons reçu. Quand cesse la première joie liée au fait d'avoir reçu quelque chose, nous demandons : à quoi sert ce cadeau ?
+Analogie : notre cadeau se compose de plusieurs parties. Il faut essayer de comprendre chacune d'elles et son rôle pour savoir ce que nous avons reçu. Quand la première joie d'avoir reçu quelque chose retombe, nous nous demandons : à quoi sert ce cadeau ?
 
 Prière
 ======
 
 Adaptée aux possibilités du groupe.
 
-Qu'est-ce que cela signifie d'être Oasien ? – théorie
+Qu'est-ce que cela signifie d'être oasien ? – théorie
 =====================================================
 
-* *Notons sur une grande feuille les éléments de vie liés à l'être Oasien*
+* *Notons sur une grande feuille les éléments de notre vie liés au fait d'être oasien*
 
-Réponses probables : Tente de la Rencontre, Eucharistie, Retraites, Krościenko, petit groupe, Père Blachnicki, service de la paroisse, charisme, congrégations, Concile Vatican II
+Réponses probables : Tente de la Rencontre, Eucharistie, retraites, Krościenko, petit groupe, père Blachnicki, service de la paroisse, charisme, congrégations, concile Vatican II
 
-(important de noter le plus possible de ces choses)
+(il est important d'en noter le plus possible)
 
-Qu'est-ce que cela signifie d'être Oasien ? – partage de vie
+Qu'est-ce que cela signifie d'être oasien ? – partage de vie
 ============================================================
 
-Puisque les rencontres ont maintenant un caractère de partage, nous voulons partager notre vie.
+Comme ces rencontres reposent sur le partage, nous voulons maintenant, nous aussi, partager notre vie.
 
-L'animateur dans un endroit approprié (choisi à l'avance) étend sur le sol une corde (au moins 3 mètres) et marque dessus 3 points :
+À un endroit adapté (choisi à l'avance), l'animateur tend sur le sol une corde (d'au moins 3 mètres) et y marque 3 points :
 
 .. image:: arrow.*
    :align: center
 
-*Nous lisons successivement les éléments "Oasis" (de la feuille) et les participants se placent "sur l'axe". Ensuite chacun répond pourquoi il a choisi précisément cette place. Pendant les interventions, les autres peuvent changer leur place.*
+*Nous lisons un par un les éléments « oasiens » (notés sur la feuille) et les participants se placent « sur l'axe ». Ensuite, chacun explique pourquoi il a choisi précisément cet endroit. Pendant que les uns parlent, les autres peuvent changer de place.*
 
-Réflexion sur la qualité de notre propre vécu du Mouvement
-===========================================================
+Réflexion sur la qualité de notre propre manière de vivre le Mouvement
+======================================================================
 
-*Réfléchissons si nous nous sommes sentis inférieurs en devant nous placer plus près du "moins" ? (individuellement, pas en forum)*
+*Réfléchissons : nous sommes-nous sentis moins bons parce que nous devions nous placer plus près du « moins » ? (chacun pour soi, pas devant le groupe)*
 
-Parfois c'est simplement ainsi. Il est important de distinguer les choses qui sont "facultatives" et celles qui sont fondamentales. D'autre part, on ne peut probablement pas éviter qu'à certains moments de notre vie (plus courts ou plus longs) certaines choses soient pour nous "indifférentes". Le plus important est cependant notre attitude ! Essayons-nous de faire quelque chose avec cela, essayons-nous de persévérer.
+Parfois, c'est tout simplement comme ça. Il est important de distinguer les choses « facultatives » des choses fondamentales. Par ailleurs, on ne peut sans doute pas éviter qu'à certains moments de notre vie (plus ou moins longs) certaines choses nous laissent « indifférents ». Mais le plus important, c'est notre attitude ! Essayons-nous d'y faire quelque chose, nous efforçons-nous de tenir bon ?
 
 Hypothèse :
-    *"C'est beaucoup pire si au lieu de nous avouer à nous-mêmes que quelque chose est "en moins", nous rejetions ces choses de la conscience en essayant de nous illusionner que tout est en plus"*
+    *« Ce serait bien pire si, au lieu de reconnaître devant nous-mêmes que quelque chose est "dans le moins", nous chassions ces choses de notre conscience en nous berçant de l'illusion que tout est dans le plus »*
 
-* Êtes-vous d'accord avec cette phrase ? Pouvons-nous dresser une "liste de conséquences" d'un tel "rejet" ?
+* Êtes-vous d'accord avec cette phrase ? Pouvons-nous dresser une « liste des conséquences » d'un tel « refoulement » ?
 
-Nous créons ensemble sur une feuille une liste. Voici des exemples de choses qui peuvent s'y trouver :
+Dressons ensemble une liste sur une feuille. Voici des exemples de ce qu'on peut y trouver :
 
-1. Avant tout, nous éliminons alors certains points totalement de la vie qui ont été créés pour notre bien
-2. le rejet tôt ou tard revient (car les autres ne l'ont pas rejeté) ce qui peut provoquer une vie dans le mensonge (oui, oui.....je fais la Tente de la Rencontre quotidiennement une heure et demie)
-3. Sans conscience des choses sur lesquelles nous devons travailler, il n'y a pratiquement pas de possibilité de ne pas tomber dans l'Orgueil
+1. Avant tout, nous éliminons alors complètement de notre vie certains éléments qui ont été conçus pour notre bien
+2. ce qu'on a chassé revient tôt ou tard (car les autres ne l'ont pas chassé), ce qui peut pousser à vivre dans le mensonge (oui, oui... je fais la Tente de la Rencontre tous les jours, une heure et demie)
+3. Sans avoir conscience de ce sur quoi nous devons travailler, il est pratiquement impossible de ne pas tomber dans l'orgueil
 
-Parabole de l'éléphant et des aveugles (origine 2000 ans avant le Christ) qui nous enseigne sur les conséquences de "choisir" des éléments de l'ensemble :
+La parabole de l'éléphant et des aveugles (originaire de l'Inde ancienne), qui nous montre les conséquences du fait de « choisir » certains éléments d'un tout :
 
-    Trois aveugles voulaient connaître ce qu'est un éléphant. L'un saisit l'oreille et déclara : "l'éléphant est comme une feuille de chou". Le second enlaça de ses bras sa jambe et dit : "l'éléphant est comme un tronc d'arbre". Le troisième saisit l'éléphant par la queue et dit : "l'éléphant est comme une corde". Alors – comme le dit la parabole – ils commencèrent à se disputer, et en criant : "l'éléphant est comme ceci et comme cela", ils se jetèrent les uns sur les autres et commencèrent à se battre à coups de poing.
+    Trois aveugles voulaient savoir ce qu'est un éléphant. Le premier saisit une oreille et déclara : « L'éléphant est comme une feuille de chou. » Le deuxième entoura de ses bras une de ses pattes et dit : « L'éléphant est comme un tronc d'arbre. » Le troisième attrapa l'éléphant par la queue et dit : « L'éléphant est comme une corde. » Alors – raconte la parabole – ils se mirent à se disputer et, en criant : « L'éléphant est comme ceci et comme cela ! », ils se jetèrent les uns sur les autres et en vinrent aux poings.
 
 Sur quoi construisons-nous notre propre identité ?
 ==================================================
 
 Demandons :
 
-* D'où avons-nous pris ces éléments que nous avons notés au tout début ? D'Internet ? Nous souvenions-nous de ce que disaient nos animateurs autrefois ? De livres ? **De l'expérience ?**
+* D'où avons-nous tiré les éléments que nous avons notés au tout début ? D'Internet ? De ce que nos animateurs nous ont dit autrefois ? Des livres ? **De l'expérience ?**
 
-L'identité est une affaire importante. Nous devrions donc "faire attention" sur quoi nous la construisons. C'est le moment de partager dans quelle mesure nous puisons largement (donc sûrement) aux sources.
+L'identité est une chose importante. Nous devons donc « faire attention » à ce sur quoi nous la construisons. C'est le moment de partager : dans quelle mesure puisons-nous largement (et donc sûrement) aux sources ?
 
-* Y a-t-il en nous un désir de découvrir qui nous devons être ? Essayons-nous d'approfondir cette identité ou supposons-nous "que c'est quand même mieux que les autres" ?
+* Y a-t-il en nous le désir de découvrir ce que nous sommes appelés à être ? Cherchons-nous à approfondir notre identité, ou partons-nous du principe que « de toute façon, nous valons mieux que les autres » ?
 
-* Avons-nous conscience qu'il faut découvrir ? Que tout n'est pas donné sur papier. Que "ce n'est pas créé jusqu'au bout" et que beaucoup de choses attendent la collaboration avec nous ?
+* Sommes-nous conscients qu'il faut chercher et découvrir ? Que tout n'est pas écrit noir sur blanc. Que « tout n'est pas achevé » et que beaucoup de choses attendent notre collaboration ?
 
 Application
 ===========
 
-Chacun des participants essaie de se le fixer lui-même.
+Chaque participant essaie de la définir lui-même.

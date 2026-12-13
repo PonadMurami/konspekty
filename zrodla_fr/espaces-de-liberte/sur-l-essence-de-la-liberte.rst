@@ -8,32 +8,32 @@ Objectif
 
 Tentative de trouver une réponse aux questions :
 
-1. Comment je comprends la liberté ? Qu'est-ce qu'elle est ?
+1. Comment est-ce que je comprends la liberté ? Qu'est-ce que la liberté ?
 2. Le libre arbitre = la licence (l'arbitraire) ?
 3. Est-ce que je distingue la liberté de la licence ?
-4. Comment trouver une approche saine pour être libre, est-ce que cela signifie le chaos total et "fais ce que tu veux" ?
-5. Qu'est-ce que le dépassement de la liberté, c'est-à-dire de facto se "libérer" d'elle ?
+4. Comment trouver une approche saine du fait d'être libre ? Est-ce que cela signifie le chaos total et le "chacun fait ce qu'il veut" ?
+5. Qu'est-ce qui constitue un dépassement de la liberté, c'est-à-dire de facto le fait de s'en "libérer" ?
 
 Prière
 ======
 
-Prière au Saint-Esprit demandant sa lumière et sa conduite pour le temps de cette retraite. Prière adaptée aux possibilités du groupe, on propose cependant une prière spontanée.
+Prière au Saint-Esprit pour demander sa lumière et sa conduite pendant cette retraite. Prière adaptée aux possibilités du groupe ; on propose cependant une prière spontanée.
 
 Introduction
 ============
 
-Le thème de la retraite est "La Liberté". Ce concept est très large et laisse une énorme liberté d'interprétation. C'est pourquoi, pour mieux se comprendre, nous essaierons de réfléchir à ce qu'est la liberté pour nous ? Quelle est la définition de la liberté correspondant à notre expérience, notre vision du monde, notre foi...
+Le thème de la retraite est "La Liberté". Ce concept est très large et laisse une énorme liberté d'interprétation. C'est pourquoi, pour mieux nous comprendre, essayons de réfléchir : qu'est-ce que la liberté pour nous ? Quelle est la définition de la liberté correspondant à notre expérience, notre vision du monde, notre foi...
 
 Qu'est-ce que la liberté pour moi personnellement ?
 ===================================================
 
-.. note:: Dans les groupes plus jeunes, avant de créer des "définitions individuelles de la liberté", je propose d'utiliser la méthode "soleil" en posant la question : "À quoi j'associe la liberté ?". On peut aussi (en cas de difficulté à définir ce mot) demander de dessiner ou d'exprimer d'une autre manière ce qui est associé au mot liberté. Et seulement plus tard nous passons à la création de définitions individuelles - comme ci-dessous.
+.. note:: Dans les groupes plus jeunes, avant de créer des "définitions individuelles de la liberté", je propose d'utiliser la méthode "soleil" en posant la question : "À quoi j'associe la liberté ?". On peut aussi (en cas de difficulté à définir ce mot) demander aux participants de dessiner ou d'exprimer d'une autre manière ce que le mot liberté évoque pour eux. Ce n'est qu'ensuite que nous passons à la création de définitions individuelles - comme ci-dessous.
 
-Chaque participant du groupe essaie d'écrire sur une feuille sa définition de la liberté. Ensuite, il la présente au forum. Le groupe essaie de réfléchir ensemble à ce qu'est la liberté, ou éventuellement à ce qu'elle n'est pas (si des phrases apparaissent avec lesquelles le reste du groupe n'est pas d'accord). On peut poser des questions, mais il ne faut pas mener de grandes discussions.
+Chaque participant du groupe essaie d'écrire sur une feuille sa définition de la liberté. Ensuite, il la présente au groupe. Le groupe essaie de réfléchir ensemble à ce qu'est la liberté, ou éventuellement à ce qu'elle n'est pas (si certaines affirmations ne recueillent pas l'accord du reste du groupe). On peut poser des questions, mais il ne faut pas mener de grandes discussions.
 
 .. warning:: Nous ne créons pas une seule définition de la liberté pour tout le groupe. Chacun doit avoir **"Sa"** définition. Chacun des participants a droit à sa définition et on ne doit convaincre personne de changer d'avis.
 
-Après que tous les participants se soient exprimés, nous passons à la suite de la rencontre, en notant cependant que chacun peut modifier sa définition pendant la rencontre.
+Lorsque tous les participants se sont exprimés, nous passons à la suite de la rencontre, en précisant cependant que chacun peut modifier sa définition pendant la rencontre.
 
 Comment l'Église comprend-elle la liberté ?
 ===========================================
@@ -46,11 +46,11 @@ Le CEC donne la définition suivante de la liberté :
 
 * Êtes-vous d'accord avec cette définition ? Est-elle complète ?
 
-* Donc, toute action humaine, la possibilité de faire n'importe quoi est-elle toujours la liberté ?
+* Toute action humaine, la possibilité de faire n'importe quoi, est-elle donc toujours liberté ?
 
 * La liberté a-t-elle ses limites ?
 
-Dans les points suivants du CEC, nous obtenons des indications supplémentaires :
+Dans les paragraphes suivants du CEC, nous trouvons des indications supplémentaires :
 
     Plus l’homme fait le bien, plus il devient libre. Il n’y a de liberté vraie qu’au service du bien et de la justice. Le choix de la désobéissance et du mal est un abus de la liberté et conduit à "l’esclavage du péché".
 
@@ -60,11 +60,11 @@ Dans les points suivants du CEC, nous obtenons des indications supplémentaires 
 
     -- Catéchisme de l'Église Catholique 1734
 
-* Ta définition de la liberté nécessite-t-elle un complément ?
+* Ta définition de la liberté a-t-elle besoin d'être complétée ?
 
 * La définition formulée de cette manière (CEC) concerne-t-elle uniquement les catholiques ou uniquement les chrétiens ?
 
-* Dans ce contexte, est-ce que je perçois la différence entre la liberté et la licence (l'arbitraire) ? (limite du péché, des commandements, de la loi de Dieu, de la responsabilité pour l'autre personne....)
+* Dans ce contexte, est-ce que je perçois la différence entre la liberté et la licence (l'arbitraire) ? (limite du péché, des commandements, de la loi de Dieu, de la responsabilité envers autrui....)
 
 Liberté et licence (arbitraire)
 ===============================
@@ -75,9 +75,9 @@ Dans la suite de la rencontre, nous n'éviterons pas les concepts de "péché" e
 
 * Est-ce une vraie liberté, puisque les commandements nous dictent ce qu'il nous est permis de faire et ce qui ne l'est pas ?
 
-Dieu nous a donné la liberté, mais ne nous a pas donné l'omnipotence. Il a réservé l'omnipotence pour Lui-même. En revanche, l'omnipotence nous est promise par Satan, qui tente les premiers hommes :
+Dieu nous a donné la liberté, mais ne nous a pas donné l'omnipotence. Il s'est réservé l'omnipotence à Lui seul. En revanche, l'omnipotence nous est promise par Satan, qui tente les premiers hommes :
 
-    Dieu sait que, le jour où vous en mangerez, vos yeux s'ouvriront, et que vous serez comme des dieux, connaissant le bien et le mal.
+    Dieu sait que, le jour où vous en mangerez, vos yeux s'ouvriront, et vous serez comme des dieux, connaissant le bien et le mal.
 
     -- Gn 3, 5
 
@@ -85,11 +85,11 @@ Cette promesse d'omnipotence - la possibilité de tout faire, de franchir les li
 
 Saint Paul écrit dans sa lettre :
 
-    Tout m'est permis, mais tout n'est pas utile ; tout m'est permis, mais je ne me laisserai asservir par quoi que ce soit.
+    "Tout m'est permis", dit-on, mais je dis : "Tout n'est pas bon". "Tout m'est permis", mais moi, je ne me laisserai dominer par rien.
 
     -- 1 Co 6, 12
 
-* Comment je comprends ces mots ?
+* Comment est-ce que je comprends ces paroles ?
 
 * De quel esclavage parle saint Paul ?
 
@@ -101,47 +101,47 @@ Remarquons que saint Paul écrit ici "tout m'est permis", et non "je peux tout".
 
 * Dans la vie, suis-je guidé par l'attitude "je peux", ou plutôt "il m'est permis" ?
 
-Ci-dessous encore quelques fragments du Nouveau Testament sur la liberté et l'esclavage.
+Voici encore quelques passages du Nouveau Testament sur la liberté et l'esclavage.
 
-    Quiconque se livre au péché est esclave du péché.
+    Qui commet le péché est esclave du péché.
 
     -- Jn 8,34
 
-    Sachant que notre vieil homme a été crucifié avec lui, afin que le corps du péché fût détruit, pour que nous ne soyons plus esclaves du péché. [...] Que le péché ne règne donc point dans votre corps mortel, et n'obéissez pas à ses convoitises. [...] Car le péché n'aura point de pouvoir sur vous. [...] Car, lorsque vous étiez esclaves du péché, vous étiez libres à l'égard de la justice. Quels fruits portiez-vous alors ? Des fruits dont vous rougissez aujourd'hui. Car la fin de ces choses, c'est la mort.
+    Nous le savons : l'homme ancien qui est en nous a été fixé à la croix avec lui pour que le corps du péché soit réduit à l'impuissance, et qu'ainsi nous ne soyons plus esclaves du péché. [...] Il ne faut donc pas que le péché règne dans votre corps mortel et vous fasse obéir à ses désirs. [...] Car le péché n'aura plus de pouvoir sur vous. [...] Quand vous étiez esclaves du péché, vous étiez libres par rapport aux exigences de la justice. Qu'avez-vous récolté alors, à commettre des actes dont vous avez honte maintenant ? Ces actes-là aboutissent à la mort.
 
     -- Rm 6,6.12.14.20-21
 
 * Ai-je déjà regardé ma propre liberté de cette façon ?
 
-* Ai-je une telle expérience dont parle saint Paul ?
+* Ai-je fait l'expérience dont parle saint Paul ?
 
-Résumé des participants
+Bilan des participants
 =======================
 
-Au début de la rencontre, chacun de nous a créé une définition de la liberté. Partageons maintenant si nous avons changé quelque chose dans ces définitions ? Est-ce que cette rencontre nous a changés d'une certaine manière, nous a donné un autre regard sur la liberté ?
+Au début de la rencontre, chacun de nous a créé une définition de la liberté. Partageons maintenant : avons-nous changé quelque chose dans ces définitions ? Est-ce que cette rencontre nous a changés d'une manière ou d'une autre, nous a donné un autre regard sur la liberté ?
 
 Questions (sans réponse ?)
 ==========================
 
-.. warning:: Je propose de laisser les questions de la suite de la rencontre sans réponse au forum, afin que chaque participant puisse s'y confronter lui-même. Cependant, il faut se rappeler que c'est l'animateur qui a le contact avec le groupe et en cas de besoin peut en décider autrement.
+.. warning:: Je propose de laisser les questions de la suite de la rencontre sans réponse en groupe, afin que chaque participant puisse s'y confronter lui-même. Il faut cependant se rappeler que c'est l'animateur qui connaît le groupe et qui peut, si besoin, en décider autrement.
 
-Il est très important de comprendre correctement le mot difficile "liberté" par opposition au désir d'omnipotence. La promesse de Satan doit être appelée par le mot "licence" (ou arbitraire/swawola). C'est un excellent mot pour décrire l'aspiration de l'homme à décider de ce qui est bien et de ce qui est mal tel que nous l'a promis le Serpent au Paradis. Réservons le mot "liberté" pour décrire la possibilité de choisir ce que nous désirons vraiment le plus, dans l'essence la plus profonde de notre cœur.
+Il est très important de comprendre correctement le mot difficile "liberté" par opposition au désir d'omnipotence. Il faut appeler la promesse de Satan par son nom : "licence". C'est un excellent mot pour décrire l'aspiration de l'homme à décider de ce qui est bien et de ce qui est mal, comme nous l'a promis le Serpent au Paradis. Réservons le mot "liberté" pour décrire la possibilité de choisir ce que nous désirons vraiment le plus, dans l'essence la plus profonde de notre cœur.
 
 * Comment donc distinguer la liberté du désir d'omnipotence, de la licence ? Comment être un homme libre ?
 
 Lisons :
 
-    C'est pour la liberté que Christ nous a affranchis. Demeurez donc fermes, et ne vous laissez pas mettre de nouveau sous le joug de la servitude.
+    C'est pour que nous soyons libres que le Christ nous a libérés. Alors tenez bon, ne vous mettez pas de nouveau sous le joug de l'esclavage.
 
     -- Ga 5,1
 
 * Suis-je capable de regarder Jésus comme la personne grâce à laquelle je peux être libre ?
 
-* Ou peut-être Dieu est-il pour moi seulement une personne posant des ordres et des interdits limitant ma liberté ?
+* Ou peut-être Dieu est-il pour moi seulement quelqu'un qui impose des ordres et des interdits limitant ma liberté ?
 
 Lisons :
 
-    Si vous demeurez dans ma parole, vous êtes vraiment mes disciples ; vous connaîtrez la vérité, et la vérité vous affranchira.
+    Si vous demeurez fidèles à ma parole, vous êtes vraiment mes disciples ; alors vous connaîtrez la vérité, et la vérité vous rendra libres.
 
     -- Jn 8,31-32
 
@@ -149,7 +149,7 @@ Lisons :
 
 * Est-ce que je vois dans la connaissance de la Vérité le chemin vers la liberté ?
 
-.. note:: La dernière question est l'une des plus importantes de cette retraite. Il ne faut absolument pas l'omettre. Si le groupe s'avère assez mûr et ouvert, on peut essayer de partager la réponse à cette question.
+.. note:: La dernière question est l'une des plus importantes de cette retraite. Il ne faut absolument pas l'omettre. Si le groupe s'avère assez mûr et ouvert, on peut essayer de partager les réponses à cette question.
 
 Prière
 ======

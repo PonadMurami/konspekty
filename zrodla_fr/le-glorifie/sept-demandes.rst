@@ -8,7 +8,7 @@ Introduction pour l'animateur et objectifs
 
 Aujourd'hui, dans le cadre de la formation, nous passons par différents « aspects » de la vie. Le matin, pendant la conférence, nous avons parlé de l'action de grâce et de la gratitude. Le soir, pendant la veillée et la prière du soir, nous aborderons le thème de la demande de pardon et de la disponibilité à reconnaître que nous sommes en chemin, en processus. La rencontre de groupe se concentre sur la demande. La messe d'aujourd'hui est devenue un lien entre l'action de grâce et la demande.
 
-L'art de demander a un caractère très dynamique dans notre vie. Parfois il nous est difficile ; parfois, au contraire, trop facile — et ce n'est pas bon non plus. Cette rencontre veut saisir cette dynamique, apprivoiser et nommer les trois étapes du développement de la « dépendance aux autres », afin d'être prêt à aimer la « demande » (et donc aussi la dépendance aux autres).
+L'art de demander a un caractère très dynamique dans notre vie. Parfois il nous est difficile ; parfois, au contraire, trop facile — et ce n'est pas bon non plus. Cette rencontre veut saisir cette dynamique, apprivoiser et nommer les trois étapes du développement de la « dépendance aux autres », afin que nous soyons prêts à aimer la « demande » (et donc aussi la dépendance aux autres).
 
 La première partie de la rencontre est centrée sur la compréhension et les contenus ; la seconde met davantage l'accent sur le partage.
 
@@ -50,7 +50,7 @@ Que la prière avant la rencontre soit une prière de demande typique - telle qu
 Personne n'est une île
 ======================
 
-Commençons notre rencontre par lire :
+Commençons notre rencontre en lisant :
 
     *Personne n'est une île. Nous sommes reliés les uns aux autres même lorsque nous l'ignorons. Le paysage nous relie, le corps et le sang nous relient - le travail et la parole nous relient. Pourtant nous n'avons pas toujours conscience de ces liens. Quand naît la solidarité, la conscience s'éveille, et alors apparaissent la parole et le mot - alors aussi ce qui était caché vient au jour. Tous nos liens deviennent visibles. Alors l'homme porte sur ses épaules le poids d'un autre homme.*
 
@@ -72,7 +72,7 @@ Le fait que nous soyons tous reliés est une observation, la mise en mots de ce 
 
 Lisons :
 
-    Il y a diversité de dons de la grâce, mais c'est le même Esprit ; diversité de services, mais c'est le même Seigneur ; diversité d'opérations, mais c'est le même Dieu qui opère tout en tous. À chacun est donnée la manifestation de l'Esprit en vue du bien [commun]. À l'un est donnée par l'Esprit une parole de sagesse ; à un autre, selon le même Esprit, une parole de connaissance ; à un autre, dans le même Esprit, la foi ; à un autre, dans l'unique Esprit, le don des guérisons ; à un autre, le pouvoir d'opérer des miracles ; à un autre, la prophétie ; à un autre, le discernement des esprits ; à un autre, diverses sortes de langues ; à un autre encore, l'interprétation des langues.
+    Les dons de la grâce sont variés, mais c'est le même Esprit. Les services sont variés, mais c'est le même Seigneur. Les activités sont variées, mais c'est le même Dieu qui agit en tout et en tous. À chacun est donnée la manifestation de l'Esprit en vue du bien. À celui-ci est donnée, par l'Esprit, une parole de sagesse ; à un autre, une parole de connaissance, selon le même Esprit ; un autre reçoit, dans le même Esprit, un don de foi ; un autre encore, dans l'unique Esprit, des dons de guérison ; à un autre est donné d'opérer des miracles, à un autre de prophétiser, à un autre de discerner les inspirations ; à l'un, de parler diverses langues mystérieuses ; à l'autre, de les interpréter.
 
     -- 1 Co 12,4-10
 
@@ -87,7 +87,7 @@ Le fait que le fonctionnement en réseau de dépendances, de relations et d'infl
 
 Lisons :
 
-    Ne dis pas : « De quoi ai-je besoin, et quels biens pourrai-je encore avoir désormais ? » Ne dis pas : « Je me suffis à moi-même ; quel mal pourrait maintenant m'arriver ? » Au temps du bonheur, on oublie les malheurs ; au temps du malheur, on ne se souvient plus du bonheur.
+    Ne dis pas : « De quoi pourrais-je avoir besoin ? Quels biens puis-je avoir encore ? » Ne dis pas non plus : « J'ai tout ce qu'il me faut. Quel mal pourrait encore m'atteindre ? » Au jour du bonheur, on oublie le malheur ; au jour du malheur, on oublie le bonheur.
 
     -- Si 11,23-25
 
@@ -122,17 +122,17 @@ Prière du "Notre Père"
 
 Lisons :
 
-    Dans votre prière, ne rabâchez pas comme les païens : ils s'imaginent qu'à force de paroles ils seront exaucés. Ne leur ressemblez donc pas, car votre Père sait de quoi vous avez besoin avant même que vous le lui demandiez. Vous donc, priez ainsi : Notre Père, qui es aux cieux, que ton nom soit sanctifié ; que ton règne vienne ; que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd'hui notre pain de ce jour ; pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés ; et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal !
+    Lorsque vous priez, ne rabâchez pas comme les païens : ils s'imaginent qu'à force de paroles ils seront exaucés. Ne les imitez donc pas, car votre Père sait de quoi vous avez besoin, avant même que vous l'ayez demandé. Vous donc, priez ainsi : **Notre** Père, qui es aux cieux, que ton nom soit sanctifié, que ton règne vienne, que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd'hui notre pain de ce jour. Remets-nous nos dettes, comme nous-mêmes nous remettons leurs dettes à nos débiteurs. Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal.
 
     -- Mt 6,7-13
 
-C'est probablement le passage de l'Écriture Sainte le plus souvent répété par les hommes. Est-ce pour autant le plus connu ? Concentrons-nous pour l'instant sur... les deux premiers mots de cette prière.
+C'est probablement le passage de l'Écriture Sainte le plus souvent répété par les hommes. Est-ce pour autant le plus connu ? Concentrons-nous pour l'instant sur les deux premiers mots de cette prière.
 
 **« Père »**
 
     « Les raisons pour lesquelles les prières juives ne s'adressent pas à Dieu en l'appelant Abba deviennent claires lorsqu'on considère le contexte linguistique de ce mot. À l'origine, il appartenait au vocabulaire enfantin. (...) Appeler Dieu d'un nom si familier aurait, pour la mentalité juive, signifié un manque de respect - donc quelque chose d'inconcevable. Ce fut donc une nouveauté absolue, unique et exceptionnelle, que Jésus ose s'adresser à Dieu de manière si simple, si intime, sans peur, comme un enfant à son père. C'est pourquoi il ne fait aucun doute que le mot Abba, par lequel Jésus s'adresse à Dieu, révèle le sens le plus profond de sa relation avec lui »
 
-    -- Joachim Jeremias (bibliste luthérien qui, en un sens, a « redécouvert » le nom Abba pour le christianisme au XXe siècle), *Abba*, 1966
+    -- Joachim Jeremias (bibliste luthérien qui, en un sens, a « découvert » le nom Abba pour le christianisme au XXe siècle), *Abba*, 1966
 
 - Dans nos prières, nous adressons-nous plus souvent au Créateur comme à « Dieu » ou comme à « Père » ?
 - Qu'est-ce que cela signifie pour toi que Jésus veuille que nous commencions nos prières de cette manière ? Quel est le rôle de la prière ?
@@ -147,11 +147,11 @@ Voyons où Jésus nous recommande de prononcer ces paroles.
 
 Lisons :
 
-    Mais toi, quand tu veux prier, entre dans ta chambre, ferme la porte, et prie ton Père qui est là, dans le secret. Et ton Père, qui voit dans le secret, te le rendra.
+    Mais toi, quand tu pries, retire-toi dans ta pièce la plus retirée, ferme la porte, et prie ton Père qui est présent dans le secret ; ton Père qui voit dans le secret te le rendra.
 
     -- Mt 6,6
 
-D'un côté, nous avons la « chambre retirée » et le « papa » (individualisme), et de l'autre, nous avons simultanément « Notre Père » ainsi qu'une forme commune de prière donnée par Jésus (communauté) !
+D'un côté, nous avons la « pièce la plus retirée » et le « papa » (individualisme), et de l'autre, nous avons simultanément « Notre Père » ainsi qu'une forme commune de prière donnée par Jésus (communauté) !
 
 - Comment interprètes-tu ce rapprochement de faits voulu par Jésus ?
 - Quel rôle, en dehors de la rencontre avec Dieu, la prière a-t-elle encore ?
@@ -184,7 +184,7 @@ Essayons maintenant d'élargir notre regard sur le Notre Père et de le regarder
 
 (L'animateur parcourt avec le groupe chacune des demandes. Le but de cette rencontre n'est pas d'arriver à une « clé de bonnes réponses » et, certainement, ce schéma ne prétend pas être une telle clé. Les informations rassemblées - voir les notes d'appui dans l'annexe - servent d'inspiration et éventuellement d'orientation. Souvenez-vous de surveiller le temps. Le plus important est que, avec le groupe, nous nous engagions dans une lecture critique du texte, c'est-à-dire une lecture réfléchie de ce que nous lisons. Le Notre Père sera le point culminant de la prière du soir. Nous cherchons à engager maintenant l'intelligence dans l'analyse de ces contenus, afin que le soir nous puissions nous concentrer moins sur les faits que sur les intentions.)
 
-Revenons cependant à notre schéma. Sur sa droite, nous avons une colonne vide. Mettons en relation le groupe I et le groupe II des demandes avec les trois déterminants de notre premier exercice. (Pendant l'échange, l'animateur complète en direct les éléments manquants.) À quel déterminant relierions-nous les demandes 4 à 7 ? Bien sûr au « nous » ! À quel déterminant relierions-nous les demandes 1 à 3 ? Bien sûr au « toi ». Y a-t-il donc quelque part le déterminant « je » ? Nous en avons déjà parlé aujourd'hui... dans l'ancrage concret de cette prière - entrer dans SA chambre pour prier.
+Revenons cependant à notre schéma. Sur sa droite, nous avons une colonne vide. Mettons en relation le groupe I et le groupe II des demandes avec les trois déterminants de notre premier exercice. (Pendant l'échange, l'animateur complète en direct les éléments manquants.) À quel déterminant relierions-nous les demandes 4 à 7 ? Bien sûr au « nous » ! À quel déterminant relierions-nous les demandes 1 à 3 ? Bien sûr au « toi ». Y a-t-il donc quelque part le déterminant « je » ? Nous en avons déjà parlé aujourd'hui... dans le cadre de cette prière - entrer dans SA pièce la plus retirée pour prier.
 
 .. list-table::
    :widths: 20 12 53 15
@@ -192,7 +192,7 @@ Revenons cependant à notre schéma. Sur sa droite, nous avons une colonne vide.
 
    * - Contexte
      -
-     - Mais toi, quand tu veux prier, entre dans ta chambre, ferme la porte et prie...
+     - Mais toi, quand tu pries, retire-toi dans ta pièce la plus retirée, ferme la porte, et prie...
      - JE
    * - Invocation
      -
@@ -216,7 +216,7 @@ Revenons cependant à notre schéma. Sur sa droite, nous avons une colonne vide.
      - NOUS
    * -
      - Ve demande
-     - Et pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés ;
+     - Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés ;
      -
    * -
      - VIe demande
@@ -235,13 +235,13 @@ Prière de demande
 Il est légitime de se demander pourquoi la prière la plus importante est une prière de demande. Les demandes ne sont-elles pas, d'une certaine manière, trop intéressées pour pouvoir être parfaites ? Une partie d'entre nous n'aime pas du tout demander aux autres.
 
 - Que demandons-nous le plus souvent à Dieu en tant qu'Église ? (par exemple les intentions de messe, les pèlerinages, etc.)
-- De quoi est-ce que je demande à Dieu pour moi-même ?
+- Et moi, qu'est-ce que je demande à Dieu ?
 
 Les demandes adressées à Dieu portent en elles un certain paradoxe qui, à première vue, peut sembler très sérieux. Si Dieu est tout-puissant, omniscient et miséricordieux, cela signifie qu'il sait le mieux ce dont j'ai besoin, qu'il veut me le donner et qu'il n'est limité par aucun manque de moyens pour le faire. Qu'est-ce donc que ma demande change ? Pourquoi ai-je encore besoin de demander ?
 
 Lisons :
 
-    Car je le sais : en moi, c'est-à-dire dans ma chair, le bien n'habite pas. Vouloir le bien est à ma portée, mais non pas l'accomplir.
+    Je sais que le bien n'habite pas en moi, c'est-à-dire dans l'être de chair que je suis. En effet, ce qui est à ma portée, c'est de vouloir le bien, mais pas de l'accomplir.
 
     -- Rm 7,18
 
@@ -262,7 +262,7 @@ Comme une telle prière est différente d'un cri : « Mon Dieu, fais que ça ail
 Apprendre à aimer les demandes
 ==============================
 
-Les demandes n'ont donc pas besoin d'être « cette dernière forme de gestion d'une situation que l'on n'aime pas ». Quand nous demandons, nous dévoilons à quelqu'un nos désirs, et cela crée de la communauté ! Ce changement de perspective est important. Imaginons un monde où personne ne prépare de thé à personne, ne verse de l'eau à personne et ne demande à personne un câlin. Les demandes n'ont pas besoin d'être exigeantes ; elles peuvent être un langage de l'amour. Après tout, une demande en mariage est aussi une demande !
+Les demandes n'ont donc pas besoin d'être « un dernier recours, mal aimé, pour se sortir d'une situation ». Quand nous demandons, nous dévoilons à quelqu'un nos désirs, et cela crée la communauté. Ce changement de perspective est important. Imaginons un monde où personne ne prépare de thé à personne, ne verse de l'eau à personne et ne demande à personne un câlin. Les demandes n'ont pas besoin d'être revendicatrices ; elles peuvent être un langage de l'amour. Après tout, une demande en mariage est aussi une demande !
 
 - Quelles demandes aimes-tu ? Lesquelles te font plaisir ?
 - Comment réagis-tu quand quelqu'un vient te demander quelque chose ?
@@ -277,13 +277,13 @@ Dieu qui demande
 
 Lisons :
 
-    Et j'ai dit : « Malheur à moi ! Je suis perdu ! Car je suis un homme aux lèvres impures, et j'habite au milieu d'un peuple aux lèvres impures, et mes yeux ont vu le Roi, le Seigneur de l'univers ! » Alors l'un des séraphins vola vers moi, tenant à la main une braise qu'il avait prise avec des pincettes sur l'autel. Il en toucha ma bouche et dit : « Ceci a touché tes lèvres : ta faute est enlevée, ton péché est effacé. » J'entendis alors la voix du Seigneur qui disait : « Qui enverrai-je ? Qui ira pour nous ? » Je répondis : « Me voici : envoie-moi ! » Il me dit : « Va, et dis à ce peuple : Écoutez bien, mais sans comprendre ; regardez bien, mais sans discerner. »
+    Je dis alors : « Malheur à moi ! je suis perdu, car je suis un homme aux lèvres impures, j'habite au milieu d'un peuple aux lèvres impures : et mes yeux ont vu le Roi, le Seigneur de l'univers ! » L'un des séraphins vola vers moi, tenant un charbon brûlant qu'il avait pris avec des pinces sur l'autel. Il l'approcha de ma bouche et dit : « Ceci a touché tes lèvres, et maintenant ta faute est enlevée, ton péché est pardonné. » J'entendis alors la voix du Seigneur qui disait : « Qui enverrai-je ? qui sera notre messager ? » Et j'ai répondu : « Me voici : envoie-moi ! » Il me dit : « Va dire à ce peuple : Écoutez bien, mais sans comprendre ; regardez bien, mais sans reconnaître. »
 
     -- Is 6,5-9
 
-Ce n'est pas seulement nous qui demandons à Dieu toutes sortes de choses. La demande est un outil pour construire la relation, manifester la confiance et partager ses désirs. Même si nous crions ostensiblement : « Malheur à moi ! Je suis perdu ! », le Dieu tout-puissant veut nous demander de l'aide, lui qui peut tout. Dans la relation de foi, Dieu n'écoute pas seulement nos demandes, mais il veut aussi être écouté (!). Il demande quelque chose - ici, aujourd'hui... essayons de l'entendre ensemble aujourd'hui.
+Ce n'est pas seulement nous qui demandons à Dieu toutes sortes de choses. La demande est un outil pour construire la relation, manifester la confiance et partager ses désirs. Même si nous crions ostensiblement : « Malheur à moi ! Je suis perdu ! », le Dieu tout-puissant veut nous demander de l'aide, lui qui peut tout. Dans la relation de foi, Dieu n'écoute pas seulement nos demandes, mais il veut aussi être écouté lui-même. Il demande quelque chose - ici, aujourd'hui... essayons de l'entendre ensemble aujourd'hui.
 
-L'application de cette rencontre pourrait être de planifier (ou de réaliser) trois demandes qui auront pour seul but de rendre quelqu'un plus proche de nous.
+Que l'application de cette rencontre soit de planifier (ou de réaliser) trois demandes qui auront pour seul but de rendre quelqu'un plus proche de nous.
 
 Pour conclure, une prière de demande. Chaque participant prononce exactement une seule demande, puis nous prions le « Gloire au Père ».
 
@@ -319,13 +319,13 @@ Définitions des déterminants
 ----------------------------
 
 Déterminant « TOI »
-    Nous commençons la vie dépendants des autres ; nous partons du principe que d'autres (nos parents) satisferont nos besoins. Avec le temps, nous acquérons peu à peu la capacité d'orienter nos organes sensoriels vers les stimuli qui agissent sur nous. Nous distinguons des parties dans un tout, puis nous reconnaissons le tout comme composé de parties. Les différences apparaissent : aujourd'hui, hier et demain. Une histoire se forme déjà, mais l'avenir reste indéterminé. Nous essayons de connaître le monde qui nous entoure. Nous façonnons notre monde propre, partiellement organisé, où commence à agir un sens de responsabilité et d'autonomie. Le savoir acquis montre la frontière entre l'imaginaire et la réalité, permet de distinguer le vrai du faux. Les éléments présentés sur l'échelle de maturité relevant du déterminant « TOI » se développent de la naissance jusqu'à environ 7 ans, lorsque nous commençons à aller à l'école. La période de 7 à 14 ans correspond à la formation du JE (période de transition).
+    Nous commençons la vie dépendants des autres ; nous partons du principe que d'autres (nos parents) satisferont nos besoins. Avec le temps, nous acquérons peu à peu la capacité d'orienter nos organes sensoriels vers les stimuli qui agissent sur nous. Nous distinguons des parties dans un tout, puis nous reconnaissons le tout comme composé de parties. Une différenciation apparaît : aujourd'hui, hier et demain. Une histoire se forme déjà, mais l'avenir reste indéterminé. Nous essayons de connaître le monde qui nous entoure. Nous façonnons notre monde propre, partiellement organisé, où apparaît le sens de la responsabilité et de l'autonomie. Le savoir acquis montre la frontière entre l'imaginaire et la réalité, permet de distinguer le vrai du faux. Nous apprenons à tenir compte des faits, nous développons l'esprit critique. Les éléments présentés sur l'échelle de maturité relevant du déterminant « TOI » se développent de la naissance jusqu'à environ 7 ans, lorsque nous commençons à aller à l'école. La période de 7 à 14 ans correspond à la formation du JE (période de transition).
 
 Déterminant « JE »
     **L'indépendance est le déterminant du « JE ».** Cela signifie que nous essayons de faire quelque chose, d'agir, de gérer - je réponds, **je compte sur moi-même, je fais des choix.** Le jeune commence consciemment à se comparer aux autres, à se voir par rapport à eux. L'expérience de la vie grandit, de même que le savoir sur la vie, surtout sur les personnes et leurs affaires. **L'image du monde et de la vie humaine reste encore très fragmentaire** et souvent naïve. Elle n'est pas structurée, plus apprise que pensée. Nous restons encore très marqués par les connaissances scolaires.
 
 Déterminant « NOUS »
-    Le jeune devient pourtant adulte. Il apprécie de plus en plus **l'interdépendance avec les autres**. L'interdépendance signifie que : NOUS pouvons coopérer, nous pouvons co-créer, nous - c'est-à-dire ensemble - pouvons **faire quelque chose de magnifique qu'il est impossible d'accomplir seul**. Nous commençons à avoir besoin des autres. Quand le jeune devient adulte, il commence à chercher sa place dans la vie. De la rencontre réelle entre ses projets et la vie naissent de nombreuses questions, qui deviennent le contenu même de l'existence humaine. Se forment la résistance et la persévérance pour surmonter les difficultés psychiques et physiques. C'est le temps de la réalisation des projets de vie. Nous commençons à nous demander ce qu'est notre vie. Nous essayons d'en faire le bilan, de voir ce que nous avons réussi à atteindre et ce que nous n'avons pas atteint. Nous nous posons des questions sur le sens de notre vie, sur l'aboutissement de notre existence ici sur terre.
+    Le jeune devient pourtant adulte. Il apprécie de plus en plus **l'interdépendance avec les autres**. L'interdépendance signifie que : NOUS pouvons coopérer, nous pouvons co-créer, nous - c'est-à-dire ensemble - pouvons **faire quelque chose de magnifique qu'il est impossible d'accomplir seul**. Nous commençons à avoir besoin des autres. Quand le jeune devient adulte, il commence à chercher sa place dans la vie. De la rencontre réelle entre ses projets et la vie naissent de nombreuses questions, qui deviennent le contenu même de l'existence humaine. Se forment la résistance et la persévérance pour surmonter les difficultés psychiques et physiques. C'est le temps de la réalisation des projets de vie. Nous commençons à réfléchir à notre vie. Nous essayons d'en faire le bilan, de voir ce que nous avons réussi à atteindre et ce que nous n'avons pas atteint. Nous nous posons des questions sur le sens de notre vie, sur l'aboutissement de notre existence ici sur terre.
 
 Prière du "Notre Père"
 ----------------------
@@ -355,7 +355,7 @@ Prière du "Notre Père"
      -
    * -
      - Ve demande
-     - Et pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés ;
+     - Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés ;
      -
    * -
      - VIe demande
@@ -393,7 +393,7 @@ La réalisation du dessein de salut de Dieu sur la terre ; sujet agissant : Dieu
 
 **4. "donne-nous aujourd'hui notre pain de ce jour"**
 
-*Artos epiousios* (grec) - le pain nécessaire pour exister ; quotidien = « appartenant au Jour du Seigneur », pain du banquet céleste ; littéralement *epiousios* - au-dessus de l'ordinaire. Le pain, dans la tradition biblique, évoque tout don salutaire de Dieu : le pain de la parole, le pain eucharistique, le pain quotidien.
+*Artos epiousios* (grec) - le pain nécessaire pour exister ; quotidien = « appartenant au Jour du Seigneur », pain du banquet céleste ; littéralement *epi-ousios* - « sur-essentiel » (CEC 2837). Le pain, dans la tradition biblique, évoque tout don salutaire de Dieu : le pain de la parole, le pain eucharistique, le pain quotidien.
 
 **2837** Le Père céleste nous invite, comme enfants du ciel, à demander le Pain du ciel.
 

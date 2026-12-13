@@ -3,8 +3,10 @@
 Ce fichier est une **liste des étiquettes canoniques** utilisées dans les schémas (`.rst`) via la directive :
 
 ```rst
-.. tags:: etiquette1, etiquette2, etiquette3
+.. tags:: categorie|identifiant|Libellé, categorie|identifiant|Libellé
 ```
+
+Chaque étiquette a le format `categorie|identifiant|Libellé`, où la catégorie est `contenu`, `methode` ou `type` (ex. `contenu|saint-esprit|Saint-Esprit`).
 
 ## Règles
 
@@ -21,7 +23,7 @@ Ce fichier est une **liste des étiquettes canoniques** utilisées dans les sch�
   - 1–3 étiquettes de méthode (comment nous travaillons)
   - 0–2 étiquettes de type/caractère
   - (optionnel) 1 étiquette auxiliaire
-- **On n'étiquette pas les noms des cycles de retraite** (cela découle déjà de la structure des répertoires dans `zrodla/`).
+- **On n'étiquette pas les noms des cycles de retraite** (cela découle déjà de la structure des répertoires dans `zrodla_fr/`).
 
 ## Contenu (de quoi s'agit-il)
 

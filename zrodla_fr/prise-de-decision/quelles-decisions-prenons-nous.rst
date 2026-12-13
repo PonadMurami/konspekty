@@ -12,9 +12,7 @@ Montrer les décisions suivantes :
 
 * matérielles
 * morales
-* spirituelles (pourquoi êtes-vous allés à ces retraites ?)
 * tactiques (pourquoi avez-vous choisi cet endroit où vous êtes assis maintenant ?)
-* sentimentales
 
 Tous ces types de décisions peuvent être divisés en décisions personnelles et communautaires.
 

@@ -10,11 +10,11 @@ Lieu de création des schémas :
 Groupe cible :
     Retraite ouverte pour adultes et enfants
 Description de la retraite :
-    Le pape François dit : « L'unité n'est pas comme un miracle tombant du ciel, mais elle est le fruit d'un voyage patient et persévérant ». Face à un monde divisé, l'Unité devient notre plus grand défi et notre tâche. C'est un défi auquel nous sommes confrontés tant en tant que communauté qu'en tant qu'Église universelle.
+    Le pape François dit : « L'unité n'est pas comme un miracle tombant du ciel, mais elle est le fruit d'un voyage patient et persévérant ». Face à un monde divisé, l'Unité devient notre plus grand défi et notre tâche. C'est un défi auquel nous sommes confrontés aussi bien comme communauté que comme Église universelle.
 
 .. only:: html
 
-    .. rubric:: Liste des schémas de réunions en groupes
+    .. rubric:: Liste des schémas de rencontres en groupes
 
 .. toctree::
    comme-jai-ete-connu.rst

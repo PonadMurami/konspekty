@@ -6,32 +6,32 @@ Rencontre 4. - Chavouot
 Introduction pour l'animateur
 =============================
 
-Cette rencontre est la dernière rencontre de groupe des retraites. Son objectif principal est de présenter l'idée de "vision spirituelle" et de montrer aux participants qu'il n'y a pas de place dans l'Église pour la division entre public et artistes, que la transmission de la foi, des réflexions, le partage de la façon dont Dieu agit en nous n'est pas réservé à un petit groupe de personnes, mais nous sommes tous appelés, comme l'écrit saint Pierre :
+Cette rencontre est la dernière rencontre de groupe de la retraite. Son objectif principal est de présenter l'idée de "vision spirituelle" et de montrer aux participants qu'il n'y a pas de place dans l'Église pour une division entre public et artistes, que la transmission de la foi et des réflexions, le partage de la façon dont Dieu agit en nous ne sont pas réservés à un petit groupe de personnes, mais que nous sommes tous appelés, comme l'écrit saint Pierre :
 
-    Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de Celui qui vous a appelés des ténèbres à son admirable lumière
+    Mais vous, vous êtes une descendance choisie, un sacerdoce royal, une nation sainte, un peuple destiné au salut, pour que vous annonciez les merveilles de celui qui vous a appelés des ténèbres à son admirable lumière.
 
     -- 1 P 2,9
 
-De plus, c'est précisément la **proclamation** des œuvres de Dieu qui est vitale pour ceux à qui nous parlons, mais aussi pour nous-mêmes - cela implique la responsabilité et l'autonomie du chrétien. L'approfondissement de la foi, les changements de façon de penser dans le monde, la metanoia constante devraient découler de chacun de nous. C'est avec cette idée que nous voulons conclure les rencontres de groupe.
+De plus, c'est précisément la **proclamation** des œuvres de Dieu qui est vitale pour ceux à qui nous parlons, mais aussi pour nous-mêmes - cela implique la responsabilité et l'autonomie du chrétien. L'approfondissement de la foi, le changement de la façon de penser dans le monde, la metanoia constante devraient partir de chacun de nous. C'est avec cette idée que nous voulons conclure les rencontres de groupe.
 
 Partage
 =========
 
-Nous sommes au moment des retraites où les éléments commencent à se composer en un tout. La conférence nous a montré que les trois fêtes, malgré leurs thèmes, temps, rituels et sens distincts, peuvent être liées ensemble. Pendant la tente de rencontre, nous avons pu essayer en pratique de lier non seulement les fêtes, mais aussi les moments clés de l'histoire de l'Église.
+Nous sommes au moment de la retraite où les éléments commencent à former un tout. La conférence nous a montré que les trois fêtes, malgré leurs thèmes, temps, rituels et sens distincts, peuvent être reliées entre elles. Pendant la Tente de la Rencontre, nous avons pu essayer en pratique de relier non seulement les fêtes, mais aussi les moments clés de l'histoire de l'Église.
 
-- Où dans ma vie discerne-je certaines connexions ? /vie spirituelle
-- Qu'est-ce qui me semble à l'heure actuelle comme l'élément qui m'a donné le plus ?
+- Où est-ce que je perçois certains liens dans ma vie / ma vie spirituelle ?
+- Quel élément me semble, pour l'instant, m'avoir apporté le plus ?
 
 Vision spirituelle
 ==================
 
-Au cours de nos retraites, nous cherchons les racines chrétiennes. Nous l'avons fait ensemble, ce qui est toujours une merveilleuse aventure. Les retraites se terminent aujourd'hui, c'est pourquoi nous voulons parler maintenant d'une certaine compétence qui nous aidera à chercher indépendamment la profondeur et les racines. Commençons donc par une certaine expérience.
+Au cours de notre retraite, nous cherchons les racines chrétiennes. Nous l'avons fait ensemble, ce qui est toujours une merveilleuse aventure. La retraite se termine aujourd'hui, c'est pourquoi nous voulons parler maintenant d'une capacité qui nous aidera à chercher par nous-mêmes la profondeur et les racines. Commençons donc par une expérience.
 
-.. note:: L'animateur divise le groupe en paires, mais au maximum en 4 groupes (s'il y a plus de 8 personnes, certaines groupes peuvent être de trois personnes).
+.. note:: L'animateur divise le groupe en paires, mais au maximum en 4 groupes (s'il y a plus de 8 personnes, certains groupes peuvent être de trois personnes).
 
-Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir et un fragment caché. Avant de travailler dessus, nous écouterons ensemble un fragment musical. Quand chaque groupe aura terminé sa tâche, il pose les cartes au centre avec une brève discussion sur quel fragment il a reçu et quelles informations il a complétées.
+Dans un instant, chacun de nous recevra son texte, avec des espaces à compléter et un fragment caché. Avant de travailler dessus, nous écouterons ensemble un fragment musical. Quand chaque groupe aura terminé sa tâche, il pose ses feuilles au centre en expliquant brièvement quel fragment il a reçu et quelles informations il a complétées.
 
-.. note:: Nous avons 4 fragments musicaux. Les trois premiers sont des voix individuelles successives de la même œuvre "Ubi Caritas" d'Ola Gjeilo. Le fragment 4 montre comment elles sonnent toutes simultanément. Cela illustre le changement qualitatif de vision des choses connectées. Coupe les tableaux horizontalement en 8 paires de fragments, et colle les fragments du côté droit avec des post-it, afin qu'ils ne soient pas visibles pour les participants pendant la première partie de la tâche. Détache les post-it au moment indiqué dans le schéma.
+.. note:: Nous avons 4 fragments musicaux. Les trois premiers sont des voix individuelles successives de la même œuvre "Ubi Caritas" d'Ola Gjeilo. Le fragment 4 montre comment elles sonnent toutes simultanément. Cela illustre le changement qualitatif dans la manière de voir les choses une fois reliées. Coupe les tableaux horizontalement en 7 paires de fragments, et recouvre les fragments de droite avec des post-it, afin qu'ils ne soient pas visibles pour les participants pendant la première partie de la tâche. Détache les post-it au moment indiqué dans le schéma.
 
 .. important:: nous nous basons sur Dan Stevers "True and better"
 
@@ -39,9 +39,9 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
    :widths: 50 50
    :header-rows: 0
 
-   * - Le serpent était le plus rusé de tous les animaux des champs que l'Éternel Dieu avait faits. Il dit à la femme : « Est-ce que Dieu a vraiment dit : "Vous ne mangerez pas de tous les arbres du jardin" ? » La femme répondit au serpent : « Nous mangeons les fruits des arbres du jardin. Mais pour ce qui est du fruit de l'arbre qui est au milieu du jardin, Dieu a dit : "Vous n'en mangerez pas et vous n'y toucherez pas, sinon vous mourrez." » Le serpent dit à la femme : « Vous ne mourrez pas du tout ! Mais Dieu sait que, le jour où vous en mangerez, vos yeux s'ouvriront et vous serez comme Dieu : vous connaîtrez le bien et le mal. » La femme vit que l'arbre était bon à manger, agréable à la vue et précieux pour ouvrir l'intelligence. Elle prit de son fruit et en mangea. Elle en donna aussi à son mari qui était avec elle, et il en mangea.
+   * - Le serpent était le plus rusé de tous les animaux des champs que le Seigneur Dieu avait faits. Il dit à la femme : « Alors, Dieu vous a vraiment dit : "Vous ne mangerez d'aucun arbre du jardin" ? » La femme répondit au serpent : « Nous mangeons les fruits des arbres du jardin. Mais, pour le fruit de l'arbre qui est au milieu du jardin, Dieu a dit : "Vous n'en mangerez pas, vous n'y toucherez pas, sinon vous mourrez." » Le serpent dit à la femme : « Pas du tout ! Vous ne mourrez pas ! Mais Dieu sait que, le jour où vous en mangerez, vos yeux s'ouvriront, et vous serez comme des dieux, connaissant le bien et le mal. » La femme s'aperçut que le fruit de l'arbre devait être savoureux, qu'il était agréable à regarder et qu'il était désirable, cet arbre, puisqu'il donnait l'intelligence. Elle prit de son fruit, et en mangea. Elle en donna aussi à son mari, et il en mangea.
 
-       -- Gn 3, 1-6
+       -- Gn 3,1-6
 
        **Dans quel lieu se déroule l'action ?**
 
@@ -51,13 +51,13 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
 
        ...
 
-     - Il s'éloigna d'eux à la distance d'environ un jet de pierre, se mit à genoux et pria en disant : « Père, si tu veux, éloigne de moi cette coupe ! Cependant, que ce ne soit pas ma volonté qui se fasse, mais la tienne. » Alors un ange du ciel lui apparut et le fortifia.
+     - Puis il s'écarta de ses disciples à la distance d'un jet de pierre environ. S'étant mis à genoux, il priait en disant : « Père, si tu le veux, éloigne de moi cette coupe ; cependant, que soit faite non pas ma volonté, mais la tienne. » Alors, du ciel, lui apparut un ange qui le réconfortait.
 
        -- Lc 22,41-43
 
        **Dans quel lieu se déroule l'action ?**
 
-       Jardin
+       Dans un jardin
 
        **Quelle était l'attitude de Jésus ?**
 
@@ -67,11 +67,11 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
    :widths: 50 50
    :header-rows: 0
 
-   * - Il leur répondit : « Prenez-moi et jetez-moi à la mer, et la mer s'apaisera envers vous, car je sais que c'est à cause de moi que cette grande tempête est venue sur vous. » Ces hommes ramaient pour regagner la terre ferme, mais ils ne le purent pas, car la mer était de plus en plus déchaînée contre eux. Alors ils invoquèrent l'Éternel et dirent : « Ah ! Éternel, ne nous fais pas périr à cause de la vie de cet homme, et ne nous charge pas du sang innocent, car toi, Éternel, tu fais comme tu veux. » Ils prirent Jonas et le jetèrent à la mer, et la fureur de la mer s'arrêta. Ces hommes furent saisis d'une grande crainte de l'Éternel. Ils offrirent un sacrifice à l'Éternel et firent des vœux.
+   * - Il leur répondit : « Prenez-moi, jetez-moi à la mer, et la mer se calmera autour de vous. Car, je le sais, c'est à cause de moi que cette grande tempête vous assaille. » Les hommes ramèrent pour regagner la terre ferme, mais ils n'y parvinrent pas, car la mer était de plus en plus forte autour d'eux. Ils invoquèrent alors le Seigneur : « Ah ! Seigneur, nous ne voulons pas périr à cause de cet homme ; ne nous rends pas responsables de la mort d'un innocent, car toi, Seigneur, tu agis comme il te plaît. » Puis ils prirent Jonas et le jetèrent à la mer. Alors la fureur de la mer s'apaisa. Les hommes furent saisis par la crainte du Seigneur ; ils offrirent un sacrifice au Seigneur, et firent des vœux.
 
        -- Jon 1,12-16
 
-       L'Éternel fit venir un grand poisson pour engloutir Jonas, et Jonas fut dans le ventre du poisson trois jours et trois nuits. Du ventre du poisson, Jonas pria l'Éternel, son Dieu.
+       Le Seigneur donna l'ordre à un grand poisson d'engloutir Jonas. Jonas demeura trois jours et trois nuits dans les entrailles du poisson. Depuis les entrailles du poisson, il pria le Seigneur son Dieu.
 
        -- Jon 2,1-2
 
@@ -83,9 +83,9 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
 
        ...
 
-     - Vous savez ce qui s'est passé dans toute la Judée, depuis le commencement, après le baptême proclamé par Jean : vous avez appris comment Dieu a oint de l'Esprit Saint et de puissance Jésus de Nazareth, qui allait de lieu en lieu en faisant le bien et en guérissant tous ceux qui étaient sous le pouvoir du diable, car Dieu était avec lui. Nous sommes témoins de tout ce qu'il a fait dans le pays des Juifs et à Jérusalem. Ils l'ont fait mourir en le pendant au bois. Dieu l'a ressuscité le troisième jour et il lui a donné de se manifester, non à tout le peuple, mais aux témoins que Dieu avait choisis d'avance, à nous qui avons mangé et bu avec lui après sa résurrection d'entre les morts.
+     - Vous savez ce qui s'est passé à travers tout le pays des Juifs, depuis les commencements en Galilée, après le baptême proclamé par Jean : Jésus de Nazareth, Dieu lui a donné l'onction d'Esprit Saint et de puissance. Là où il passait, il faisait le bien et guérissait tous ceux qui étaient sous le pouvoir du diable, car Dieu était avec lui. Et nous, nous sommes témoins de tout ce qu'il a fait dans le pays des Juifs et à Jérusalem. Celui qu'ils ont supprimé en le suspendant au bois du supplice, Dieu l'a ressuscité le troisième jour. Il lui a donné de se manifester, non pas à tout le peuple, mais à des témoins que Dieu avait choisis d'avance, à nous qui avons mangé et bu avec lui après sa résurrection d'entre les morts.
 
-       -- Ac 10, 37-41
+       -- Ac 10,37-41
 
 
        **Pourquoi Jésus a-t-il été déposé dans le tombeau ?**
@@ -100,23 +100,23 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
    :widths: 50 50
    :header-rows: 0
 
-   * - Isaac parla à son père Abraham et dit : « Mon père ! » Il répondit : « Me voici, mon fils. » Isaac reprit : « Voici le feu et le bois, mais où est l'agneau pour l'holocauste ? » Abraham répondit : « Mon fils, Dieu pourvoira lui-même à l'agneau pour l'holocauste. » Et ils continuèrent à marcher tous les deux ensemble. Lorsqu'ils furent arrivés au lieu que Dieu lui avait indiqué, Abraham y éleva un autel et rangea le bois. Il lia son fils Isaac et le mit sur l'autel, par-dessus le bois. Puis Abraham étendit la main et prit le couteau pour égorger son fils. Alors l'ange de l'Éternel l'appela du ciel et dit : « Abraham ! Abraham ! » Il répondit : « Me voici. » L'ange dit : « N'avance pas ta main sur l'enfant et ne lui fais rien, car je sais maintenant que tu crains Dieu et que tu ne m'as pas refusé ton fils, ton unique. » Abraham leva les yeux et vit derrière lui un bélier retenu par les cornes dans un buisson. Il alla prendre le bélier et l'offrit en holocauste à la place de son fils.
+   * - Isaac dit à son père Abraham : « Mon père ! – Eh bien, mon fils ? » Isaac reprit : « Voilà le feu et le bois, mais où est l'agneau pour l'holocauste ? » Abraham répondit : « Dieu saura bien trouver l'agneau pour l'holocauste, mon fils. » Et ils s'en allaient tous les deux ensemble. Ils arrivèrent à l'endroit que Dieu avait indiqué. Abraham y bâtit l'autel et disposa le bois ; puis il lia son fils Isaac et le mit sur l'autel, par-dessus le bois. Abraham étendit la main et saisit le couteau pour immoler son fils. Mais l'ange du Seigneur l'appela du haut du ciel et dit : « Abraham ! Abraham ! » Il répondit : « Me voici ! » L'ange lui dit : « Ne porte pas la main sur le garçon ! Ne lui fais aucun mal ! Je sais maintenant que tu crains Dieu : tu ne m'as pas refusé ton fils, ton unique. » Abraham leva les yeux et vit un bélier retenu par les cornes dans un buisson. Il alla prendre le bélier et l'offrit en holocauste à la place de son fils.
 
        -- Gn 22,7-13
 
-       **Qui dans cette scène devait être la victime et par qui offerte ?**
+       **Dans cette scène, qui devait être offert en sacrifice, et par qui ?**
 
        ...
 
-     - Mes petits enfants, je vous écris cela pour que vous ne péchiez pas. Mais si quelqu'un a péché, nous avons un défenseur auprès du Père : Jésus-Christ le juste. Il est lui-même la victime expiatoire pour nos péchés, et non seulement pour les nôtres, mais aussi pour ceux du monde entier.
+     - Mes petits enfants, je vous écris cela pour que vous évitiez le péché. Mais si l'un de nous vient à pécher, nous avons un défenseur devant le Père : Jésus Christ, le Juste. C'est lui qui, par son sacrifice, obtient le pardon de nos péchés, non seulement des nôtres, mais encore de ceux du monde entier.
 
        -- 1 Jn 2,1-2
 
-       Voici comment l'amour de Dieu s'est manifesté envers nous : Dieu a envoyé son Fils unique dans le monde afin que nous vivions par lui. Voici en quoi consiste l'amour : ce n'est pas nous qui avons aimé Dieu, mais c'est lui qui nous a aimés et qui a envoyé son Fils comme victime expiatoire pour nos péchés.
+       Voici comment l'amour de Dieu a été manifesté parmi nous : Dieu a envoyé son Fils unique dans le monde pour que nous vivions par lui. Voici en quoi consiste l'amour : ce n'est pas nous qui avons aimé Dieu, c'est lui qui nous a aimés, et il a envoyé son Fils en sacrifice de pardon pour nos péchés.
 
        -- 1 Jn 4,9-10
 
-       **Qui dans cette scène devait être la victime et par qui offerte ?**
+       **Dans cette scène, qui devait être offert en sacrifice, et par qui ?**
 
        Le Fils offert en sacrifice par le Père.
 
@@ -124,11 +124,11 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
    :widths: 50 50
    :header-rows: 0
 
-   * - Tout le peuple entendait les coups de tonnerre et le son de la trompette ; il voyait les flammes de la montagne et la fumée qui s'en élevait. Le peuple tremblait et se tenait à distance. Ils dirent à Moïse : « Parle-nous toi-même, et nous écouterons ; mais que Dieu ne nous parle pas, sinon nous mourrons. » Moïse répondit au peuple : « N'ayez pas peur ! Dieu est venu pour vous mettre à l'épreuve et pour que vous ayez de la crainte devant lui, afin que vous ne péchiez pas. » Le peuple se tint à distance, mais Moïse s'approcha de la nuée où se trouvait Dieu.
+   * - Tout le peuple voyait les coups de tonnerre, les éclairs, la sonnerie du cor et la montagne fumante. Le peuple voyait, il tremblait et se tenait à distance. Ils dirent à Moïse : « Parle-nous, toi, et nous t'écouterons. Mais que Dieu ne nous parle pas, car ce serait notre mort ! » Moïse dit au peuple : « Soyez sans crainte, car Dieu est venu pour vous mettre à l'épreuve, pour que vous ayez sa crainte devant les yeux, et que vous ne péchiez pas. » Le peuple se tint à distance, Moïse s'approcha de la nuée obscure où Dieu était.
 
        -- Ex 20,18-21
 
-       L'Éternel vous a parlé face à face sur la montagne, du milieu du feu. Moi, je me tenais alors entre l'Éternel et vous, pour vous faire connaître la parole de l'Éternel, car vous aviez peur du feu et vous n'étiez pas montés sur la montagne.
+       Face à face, sur la montagne, au milieu du feu, le Seigneur vous a parlé. Et moi, je me tenais entre le Seigneur et vous pour vous communiquer la parole du Seigneur, car vous aviez peur du feu et vous n'étiez pas montés sur la montagne.
 
        -- Dt 5,4-5
 
@@ -137,19 +137,19 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
 
        ...
 
-     - Mais le Christ est venu comme grand-prêtre des biens à venir. Il a traversé un tabernacle plus grand et plus parfait, qui n'est pas construit par la main de l'homme, c'est-à-dire qui n'appartient pas à cette création. Il est entré une fois pour toutes dans le lieu très saint, non pas avec le sang de boucs et de veaux, mais avec son propre sang. Il nous a ainsi obtenu un rachat éternel. En effet, si le sang des boucs et des taureaux et la cendre d'une vache, répandus sur des personnes impures, les sanctifient de manière à procurer la pureté du corps, le sang du Christ, qui s'est offert lui-même à Dieu par l'Esprit éternel comme une victime sans défaut, purifiera d'autant plus votre conscience des œuvres mortes pour que vous serviez le Dieu vivant. Voilà pourquoi il est le médiateur d'une alliance nouvelle : sa mort est intervenue pour libérer de leurs péchés ceux qui avaient transgressé la première alliance, afin que ceux qui sont appelés reçoivent l'héritage éternel promis.
+     - Mais le Christ, lui, est venu, grand prêtre des biens à venir. Par la tente plus grande et plus parfaite, celle qui n'est pas œuvre de mains humaines et n'appartient pas à cette création, il est entré une fois pour toutes dans le sanctuaire, en répandant, non pas le sang de boucs et de jeunes taureaux, mais son propre sang. De cette manière, il a obtenu une libération définitive. S'il est vrai qu'une simple aspersion avec le sang de boucs et de taureaux, et avec de la cendre de génisse, sanctifie ceux qui sont souillés, leur rendant la pureté de la chair, le sang du Christ fait bien davantage, car le Christ, poussé par l'Esprit éternel, s'est offert lui-même à Dieu comme une victime sans défaut ; son sang purifiera donc notre conscience des actes qui mènent à la mort, pour que nous puissions rendre un culte au Dieu vivant. Voilà pourquoi il est le médiateur d'une alliance nouvelle, d'un testament nouveau : puisque sa mort a permis le rachat des transgressions commises sous le premier Testament, ceux qui sont appelés peuvent recevoir l'héritage éternel jadis promis.
 
        -- He 9,11-15
 
        **Qui était Jésus pour le peuple dans cette scène ?**
 
-       Médiateur entre Dieu et le Père.
+       Médiateur entre Dieu et les hommes.
 
 .. list-table::
    :widths: 50 50
    :header-rows: 0
 
-   * - Parlez à toute l'assemblée d'Israël et dites : Le dixième jour de ce mois, que chacun prenne un agneau pour sa famille, un agneau par maison. Si la famille est trop peu nombreuse pour manger un agneau, elle le partagera avec son voisin le plus proche, selon le nombre de personnes. Vous compterez combien de personnes peuvent manger l'agneau. Vous prendrez un agneau ou un chevreau sans défaut, mâle, âgé d'un an. Vous le garderez jusqu'au quatorzième jour de ce mois, et toute l'assemblée d'Israël l'immolera entre les deux soirs. On prendra de son sang et on en mettra sur les deux poteaux et sur le linteau de la porte des maisons où on le mangera. [...] Cette nuit-là, je passerai dans le pays d'Égypte et je frapperai tous les premiers-nés du pays d'Égypte, depuis les hommes jusqu'aux animaux, et j'exercerai des jugements contre tous les dieux de l'Égypte. Je suis l'Éternel. Le sang vous servira de signe sur les maisons où vous serez : je verrai le sang et je passerai par-dessus vous, et il n'y aura pas de fléau qui vous détruise quand je frapperai le pays d'Égypte.
+   * - Parlez ainsi à toute la communauté d'Israël : le dix de ce mois, que l'on prenne un agneau par famille, un agneau par maison. Si la maisonnée est trop peu nombreuse pour un agneau, elle le prendra avec son voisin le plus proche, selon le nombre des personnes. Vous choisirez l'agneau d'après ce que chacun peut manger. Ce sera une bête sans défaut, un mâle, de l'année. Vous prendrez un agneau ou un chevreau. Vous le garderez jusqu'au quatorzième jour du mois. Dans toute l'assemblée de la communauté d'Israël, on l'immolera au coucher du soleil. On prendra du sang, que l'on mettra sur les deux montants et le linteau des maisons où on le mangera. [...] Je traverserai le pays d'Égypte, cette nuit-là ; je frapperai tout premier-né au pays d'Égypte, depuis les hommes jusqu'au bétail. Contre tous les dieux de l'Égypte j'exercerai mes jugements : Je suis le Seigneur. Le sang sera pour vous un signe, sur les maisons où vous serez. Je verrai le sang, et je passerai : vous ne serez pas atteints par le fléau dont je frapperai le pays d'Égypte.
 
        -- Ex 12,3-7.12-13
 
@@ -157,11 +157,11 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
 
        ...
 
-       **Quel était l'effet de l'aspersion des montants de porte avec le sang de l'agneau ?**
+       **Qu'a produit le sang de l'agneau mis sur les montants des portes ?**
 
        ...
 
-     - Si vous invoquez comme Père celui qui juge impartialement chacun selon ses œuvres, conduisez-vous avec crainte pendant le temps de votre séjour sur la terre. Vous savez que ce n'est pas par des choses périssables, par de l'argent ou de l'or, que vous avez été rachetés de la vaine manière de vivre que vous aviez héritée de vos pères, mais par le sang précieux de Christ, comme d'un agneau sans défaut et sans tache. Il a été prédestiné avant la fondation du monde, et manifesté à la fin des temps à cause de vous. Par lui, vous croyez en Dieu qui l'a ressuscité et lui a donné la gloire, de sorte que votre foi et votre espérance reposent en Dieu.
+     - Si vous invoquez comme Père celui qui juge impartialement chacun selon son œuvre, vivez donc dans la crainte de Dieu, pendant le temps où vous résidez ici-bas en étrangers. Vous le savez : ce n'est pas par des biens corruptibles, l'argent ou l'or, que vous avez été rachetés de la conduite superficielle héritée de vos pères ; mais c'est par un sang précieux, celui d'un agneau sans défaut et sans tache, le Christ. Dès avant la fondation du monde, Dieu l'avait désigné d'avance et il l'a manifesté à cause de vous, en ces temps qui sont les derniers. C'est bien par lui que vous croyez en Dieu, qui l'a ressuscité d'entre les morts et qui lui a donné la gloire ; ainsi vous mettez votre foi et votre espérance en Dieu.
 
        -- 1 P 1,17-21
 
@@ -169,7 +169,7 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
 
        Pour sauver les gens.
 
-       **Quel est l'effet de l'aspersion dans le Sang de Jésus ?**
+       **Que produit le fait d'être lavé dans le Sang de Jésus ?**
 
        La vie éternelle
 
@@ -177,7 +177,7 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
    :widths: 50 50
    :header-rows: 0
 
-   * - L'Éternel dit à Abram : « Quitte ton pays, ta famille et la maison de ton père, et va dans le pays que je te montrerai. Je ferai de toi une grande nation, je te bénirai, je rendrai ton nom grand, et tu seras une source de bénédiction. Je bénirai ceux qui te béniront, et je maudirai ceux qui te maudiront. Toutes les familles de la terre seront bénies en toi. » Abram partit, comme l'Éternel le lui avait dit, et Lot partit avec lui. Abram était âgé de soixante-quinze ans lorsqu'il sortit de Charan. Abram prit Saraï, sa femme, et Lot, le fils de son frère, avec tous les biens qu'ils possédaient et les serviteurs qu'ils avaient acquis à Charan. Ils partirent pour aller dans le pays de Canaan.
+   * - Le Seigneur dit à Abram : « Pars de ton pays, de ta parenté et de la maison de ton père, vers le pays que je te montrerai. Je ferai de toi une grande nation, je te bénirai, je rendrai grand ton nom, et tu deviendras une bénédiction. Je bénirai ceux qui te béniront ; celui qui te maudira, je le réprouverai. En toi seront bénies toutes les familles de la terre. » Abram s'en alla, comme le Seigneur le lui avait dit, et Loth s'en alla avec lui. Abram avait soixante-quinze ans lorsqu'il sortit de Harane. Il prit sa femme Saraï, son neveu Loth, tous les biens qu'ils avaient acquis, et les personnes dont ils s'étaient entourés à Harane ; ils se mirent en route pour Canaan.
 
        -- Gn 12,1-5
 
@@ -185,18 +185,18 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
 
        ...
 
-     - La Parole a été faite chair, et elle a habité parmi nous, pleine de grâce et de vérité ; et nous avons contemplé sa gloire, une gloire comme celle du Fils unique venu du Père.
+     - Et le Verbe s'est fait chair, il a habité parmi nous, et nous avons vu sa gloire, la gloire qu'il tient de son Père comme Fils unique, plein de grâce et de vérité.
 
-       -- Jn 1, 14
+       -- Jn 1,14
 
-       Ayez en vous les sentiments qui étaient en Jésus-Christ : lui qui est de condition divine, il n'a pas considéré comme une proie à saisir d'être égal à Dieu. Mais il s'est dépouillé lui-même, en prenant une condition de serviteur, en devenant semblable aux hommes. Reconnu comme homme tout à fait, il s'est humilié lui-même en se rendant obéissant jusqu'à la mort, même jusqu'à la mort de la croix.
+       Ayez en vous les dispositions qui sont dans le Christ Jésus : le Christ Jésus, ayant la condition de Dieu, ne retint pas jalousement le rang qui l'égalait à Dieu. Mais il s'est anéanti, prenant la condition de serviteur, devenant semblable aux hommes. Reconnu homme à son aspect, il s'est abaissé, devenant obéissant jusqu'à la mort, et la mort de la croix.
 
-       -- Ph 2,1-8
+       -- Ph 2,5-8
 
 
        **Comment Jésus a-t-il accompli l'ordre de Dieu ?**
 
-       En devenant obéissant et en établissant le Nouveau Peuple de Dieu.
+       En se faisant obéissant et en fondant le nouveau Peuple de Dieu.
 
 .. list-table::
    :widths: 50 50
@@ -214,11 +214,11 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
 
        ...
 
-     - Moi, je suis le bon berger. Le bon berger donne sa vie pour ses brebis.
+     - Moi, je suis le bon pasteur, le vrai berger, qui donne sa vie pour ses brebis.
 
        -- Jn 10,11
 
-       Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse pas, mais qu'il ait la vie éternelle.
+       Car Dieu a tellement aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne se perde pas, mais obtienne la vie éternelle.
 
        -- Jn 3,16
 
@@ -239,54 +239,54 @@ Dans un instant, chacun de nous recevra son texte, avec des espaces à remplir e
 | *L'animateur joue le 3e fragment musical et nous passons aux questions.*
 | `👉 Écoute <https://konspekty.ponadmurami.pl/_static/chleb_wino_miod_3.mp3>`__
 
-Laissons pour l'instant les cartes que nous avons préparées.
+Laissons pour l'instant de côté les feuilles que nous avons préparées.
 
-- Laquelle des Fêtes de Pèlerinage m'est intuitivement proche ? Qu'est-ce que cela me dit sur ma spiritualité ?
-- Préfère-je lire l'Écriture Sainte plutôt par chapitres entiers ou par péricopes individuelles ?
+- Laquelle des fêtes de pèlerinage m'est intuitivement la plus proche ? Qu'est-ce que cela dit de ma spiritualité ?
+- Est-ce que je préfère lire l'Écriture Sainte par chapitres entiers ou par péricopes isolées ?
 
 | *L'animateur joue le 4e fragment musical. Nous détachons les post-it qui cachent les fragments sur les cartes de travail.*
 | `👉 Écoute <https://konspekty.ponadmurami.pl/_static/chleb_wino_miod_4.mp3>`__
 
-Après un moment de lecture spontanée de ce que nous avons découvert sur les cartes, passons immédiatement à la lecture :
+Après avoir lu spontanément ce que nous avons découvert sur les cartes, passons tout de suite à la lecture :
 
-    Le même jour, deux disciples se rendaient à un village appelé Emmaüs, à une douzaine de kilomètres de Jérusalem. Ils parlaient entre eux de tout ce qui s'était passé. Pendant qu'ils parlaient et discutaient, Jésus s'approcha et fit route avec eux. Mais leurs yeux étaient empêchés de le reconnaître. Il leur dit : « De quoi discutez-vous en marchant ? » Ils s'arrêtèrent, tout tristes. L'un d'eux, appelé Cléopas, lui répondit : « Tu es bien le seul de passage à Jérusalem qui ne sache pas ce qui s'y est passé ces jours-ci ! » Il leur dit : « Quoi donc ? » Ils lui répondirent : « Ce qui concerne Jésus de Nazareth, qui était un prophète puissant en œuvres et en paroles devant Dieu et devant tout le peuple. Comment les principaux sacrificateurs et nos chefs l'ont livré pour le faire condamner à mort et l'ont crucifié. Nous espérions que ce serait lui qui délivrerait Israël ; mais avec tout cela, voici le troisième jour que ces choses se sont passées. Il est vrai que quelques femmes d'entre nous nous ont fort étonnés : s'étant rendues de grand matin au tombeau et n'ayant pas trouvé son corps, elles sont venues dire que des anges leur sont apparus et ont annoncé qu'il est vivant. Quelques-uns de ceux qui étaient avec nous sont allés au tombeau et ont trouvé les choses comme les femmes l'avaient dit ; mais lui, ils ne l'ont pas vu. » Alors Jésus leur dit : « Ô hommes sans intelligence et dont le cœur est lent à croire tout ce qu'ont dit les prophètes ! Ne fallait-il pas que le Christ souffre ces choses et qu'il entre dans sa gloire ? » Et, commençant par Moïse et par tous les prophètes, il leur expliqua dans toutes les Écritures ce qui le concernait. Quand ils furent près du village où ils allaient, il parut vouloir aller plus loin. Mais ils le pressèrent en disant : « Reste avec nous, car le soir approche et le jour baisse déjà. » Il entra donc pour rester avec eux. Pendant qu'il était à table avec eux, il prit le pain, prononça la bénédiction, puis le rompit et le leur donna. Alors leurs yeux s'ouvrirent et ils le reconnurent ; mais il disparut de devant eux. Ils se dirent l'un à l'autre : « Notre cœur ne brûlait-il pas en nous, lorsqu'il nous parlait en chemin et nous expliquait les Écritures ? » Ils se levèrent au même instant et retournèrent à Jérusalem. Ils trouvèrent les onze et ceux qui étaient avec eux rassemblés. Ils disaient : « Le Seigneur est réellement ressuscité et il est apparu à Simon. » Et ils racontèrent ce qui leur était arrivé en chemin et comment ils l'avaient reconnu quand il avait rompu le pain.
+    Le même jour, deux disciples faisaient route vers un village appelé Emmaüs, à deux heures de marche de Jérusalem, et ils parlaient entre eux de tout ce qui s'était passé. Or, tandis qu'ils s'entretenaient et s'interrogeaient, Jésus lui-même s'approcha, et il marchait avec eux. Mais leurs yeux étaient empêchés de le reconnaître. Jésus leur dit : « De quoi discutez-vous en marchant ? » Alors, ils s'arrêtèrent, tout tristes. L'un des deux, nommé Cléophas, lui répondit : « Tu es bien le seul étranger résidant à Jérusalem qui ignore les événements de ces jours-ci. » Il leur dit : « Quels événements ? » Ils lui répondirent : « Ce qui est arrivé à Jésus de Nazareth, cet homme qui était un prophète puissant par ses actes et ses paroles devant Dieu et devant tout le peuple : comment les grands prêtres et nos chefs l'ont livré, ils l'ont fait condamner à mort et ils l'ont crucifié. Nous, nous espérions que c'était lui qui allait délivrer Israël. Mais avec tout cela, voici déjà le troisième jour qui passe depuis que c'est arrivé. À vrai dire, des femmes de notre groupe nous ont remplis de stupeur. Quand, dès l'aurore, elles sont allées au tombeau, elles n'ont pas trouvé son corps ; elles sont venues nous dire qu'elles avaient même eu une vision : des anges, qui disaient qu'il est vivant. Quelques-uns de nos compagnons sont allés au tombeau, et ils ont trouvé les choses comme les femmes l'avaient dit ; mais lui, ils ne l'ont pas vu. » Il leur dit alors : « Esprits sans intelligence ! Comme votre cœur est lent à croire tout ce que les prophètes ont dit ! Ne fallait-il pas que le Christ souffrît cela pour entrer dans sa gloire ? » Et, partant de Moïse et de tous les Prophètes, il leur interpréta, dans toute l'Écriture, ce qui le concernait. Quand ils approchèrent du village où ils se rendaient, Jésus fit semblant d'aller plus loin. Mais ils s'efforcèrent de le retenir : « Reste avec nous, car le soir approche et déjà le jour baisse. » Il entra donc pour rester avec eux. Quand il fut à table avec eux, ayant pris le pain, il prononça la bénédiction et, l'ayant rompu, il le leur donna. Alors leurs yeux s'ouvrirent, et ils le reconnurent, mais il disparut à leurs regards. Ils se dirent l'un à l'autre : « Notre cœur n'était-il pas brûlant en nous, tandis qu'il nous parlait sur la route et nous ouvrait les Écritures ? » À l'instant même, ils se levèrent et retournèrent à Jérusalem. Ils y trouvèrent réunis les onze Apôtres et leurs compagnons, qui leur dirent : « Le Seigneur est réellement ressuscité : il est apparu à Simon. » À leur tour, ils racontaient ce qui s'était passé sur la route, et comment le Seigneur s'était fait reconnaître par eux à la fraction du pain.
 
-    -- Lc 24, 13-35
+    -- Lc 24,13-35
 
-- Que signifie pour moi une telle connexion d'exemples musicaux, de cartes de travail et de l'Évangile sur les disciples d'Emmaüs ?
-- Quand et où était mon Emmaüs, le moment de "l'ouverture des yeux" quand certaines choses se sont connectées ensemble ?
-- Qu'est-ce qui est difficile dans la vision des choses connectées ?
+- Que signifie pour moi ce rapprochement entre les extraits musicaux, les cartes de travail et l'Évangile des disciples d'Emmaüs ?
+- Quand et où a eu lieu mon Emmaüs, ce moment où « mes yeux se sont ouverts », où certaines choses se sont reliées entre elles ?
+- Qu'est-ce qui est difficile quand on veut voir les choses dans leurs liens ?
 
-Dans Hamlet, William Shakespeare présente une scène dans laquelle le personnage principal confie à Horatio qu'il voit le fantôme de son père décédé. À la question "Où ?" il répond : **"Devant les yeux de mon âme"**. Pour percevoir la réalité cachée en profondeur, une vision spirituelle est nécessaire. C'est une intuition clé dans la spiritualité. Cette intuition du poète, bien qu'exprimée dans un contexte complètement différent, se rapporte à notre foi :
+Dans Hamlet, William Shakespeare présente une scène dans laquelle le personnage principal confie à Horatio qu'il voit son père décédé (il ne sait encore rien de son fantôme). À la question "Où ?" il répond : **"Devant les yeux de mon âme"**. Pour percevoir la réalité cachée en profondeur, il faut une vision spirituelle. C'est une intuition clé dans la spiritualité. Cette intuition du poète, bien qu'exprimée dans un contexte complètement différent, se rapporte à notre foi :
 
-    Quand nous faisons cela pendant la célébration de l'Eucharistie, nous avons devant les yeux de notre âme le mystère pascal.
+    Et tandis que nous le faisons dans la célébration de l'Eucharistie, les yeux de l'âme se reportent au Triduum pascal.
 
-    -- Ecclesia de Eucharistia
+    -- Jean-Paul II, Ecclesia de Eucharistia, 3
 
 - Qu'est-ce que la vision spirituelle pour moi ?
-- De quelle manière prends-je soin de ma vision spirituelle ?
+- Comment est-ce que je prends soin de ma vision spirituelle ?
 
 Lisons :
 
-    Les disciples s'approchèrent et lui dirent : « Pourquoi leur parles-tu en paraboles ? » Il répondit : « Parce qu'il vous a été donné de connaître les mystères du royaume des cieux, et que cela ne leur a pas été donné. Car on donnera à celui qui a, et il sera dans l'abondance ; mais à celui qui n'a pas, on ôtera même ce qu'il a. C'est pourquoi je leur parle en paraboles, parce qu'en voyant ils ne voient point, et qu'en entendant ils n'entendent ni ne comprennent. Et pour eux s'accomplit cette prophétie d'Ésaïe : Vous entendrez de vos oreilles, et vous ne comprendrez point ; vous regarderez de vos yeux, et vous ne verrez point. »
+    Les disciples s'approchèrent de Jésus et lui dirent : « Pourquoi leur parles-tu en paraboles ? » Il leur répondit : « À vous il est donné de connaître les mystères du royaume des Cieux, mais ce n'est pas donné à ceux-là. À celui qui a, on donnera, et il sera dans l'abondance ; à celui qui n'a pas, on enlèvera même ce qu'il a. Si je leur parle en paraboles, c'est parce qu'ils regardent sans regarder, et qu'ils écoutent sans écouter ni comprendre. Ainsi s'accomplit pour eux la prophétie d'Isaïe : Vous aurez beau écouter, vous ne comprendrez pas. Vous aurez beau regarder, vous ne verrez pas. »
 
     -- Mt 13,10-14
 
-Parfois, nous pouvons vouloir crier "pourquoi personne ne nous a-t-il jamais expliqué la connexion de ces fêtes ?" ou "pourquoi personne ne m'a-t-il montré dès le début de quoi il s'agit ?".
+Parfois, nous pouvons vouloir crier « pourquoi personne ne nous a-t-il jamais expliqué le lien entre ces fêtes ? » ou « pourquoi personne ne m'a-t-il montré tout de suite de quoi il s'agit ? ».
 
-Le mystère chrétien ne consiste pas en ce qu'il existe un livre gardé dont seuls quelques-uns connaissent le contenu (et c'est pourquoi c'est un mystère). Le mystère chrétien consiste en ce que tout "est sur la table" et est manifeste, mais peu le comprennent. Jésus lui-même le voyait ainsi. Pour atteindre le mystère, il faut avoir une vision spirituelle, il faut en prendre soin, il faut l'entraîner.
+Le mystère chrétien ne tient pas à l'existence d'un livre bien gardé dont seuls quelques-uns connaîtraient le contenu (ce qui en ferait un mystère). Le mystère chrétien, c'est que tout « est sur la table », tout est manifeste, mais peu le comprennent. Jésus lui-même le voyait ainsi. Pour atteindre le mystère, il faut avoir une vision spirituelle, il faut en prendre soin, il faut l'entraîner.
 
 - Comment pouvons-nous nous aider mutuellement à entraîner notre vision spirituelle ?
 - Quel est pour moi le plus grand défi dans l'entraînement de la vision spirituelle ?
 
-Il serait plus facile si "quelqu'un" venait et nous expliquait tout, et nous le "consommerions" et nous en réjouirions. Il semble cependant que ce ne soit pas l'intention du Très-Haut.
+Ce serait plus facile si « quelqu'un » venait nous expliquer tout, et que nous n'avions plus qu'à le « consommer » et à nous en réjouir. Il semble cependant que ce ne soit pas l'intention du Très-Haut.
 
 Il n'y a pas de public et d'artiste
 ===================================
 
 Lisons :
 
-    Simon Pierre, serviteur et apôtre de Jésus-Christ, à ceux qui ont reçu en partage une foi du même prix que la nôtre, par la justice de notre Dieu et Sauveur Jésus-Christ : Que la grâce et la paix vous soient multipliées par la connaissance de Dieu et de Jésus notre Seigneur ! Comme sa divine puissance nous a donné tout ce qui contribue à la vie et à la piété, au moyen de la connaissance de celui qui nous a appelés par sa propre gloire et par sa vertu, lesquelles nous assurent de sa part les plus grandes et les plus précieuses promesses, afin que par elles vous deveniez participants de la nature divine, en fuyant la corruption qui existe dans le monde par la convoitise, à cause de cela même, faites tous vos efforts pour joindre à votre foi la vertu, à la vertu la science, à la science la tempérance, à la tempérance la patience, à la patience la piété, à la piété l'amour fraternel, à l'amour fraternel la charité. Car si ces choses sont en vous et y croissent, elles ne vous laisseront point oisifs ni stériles pour la connaissance de notre Seigneur Jésus-Christ. Mais celui en qui ces choses ne sont point est aveugle, il ne voit pas de loin, et il a mis en oubli la purification de ses anciens péchés. C'est pourquoi, frères, appliquez-vous d'autant plus à affermir votre vocation et votre élection ; car, en faisant cela, vous ne broncherez jamais. C'est ainsi que l'entrée dans le royaume éternel de notre Seigneur et Sauveur Jésus-Christ vous sera pleinement accordée.
+    Syméon Pierre, serviteur et apôtre de Jésus Christ, à ceux qui ont reçu une foi d'aussi grand prix que la nôtre par la justice de notre Dieu et Sauveur Jésus Christ. Que la grâce et la paix vous soient accordées en abondance par la vraie connaissance de Dieu et de Jésus notre Seigneur. Sa divine puissance nous a fait don de tout ce qui permet de vivre avec piété, grâce à la vraie connaissance de Celui qui nous a appelés par la gloire et la force qui lui appartiennent. De la sorte nous sont accordés les biens promis, si précieux et si grands, pour que vous deveniez participants de la nature divine, et que vous échappiez à la dégradation produite dans le monde par la convoitise. Pour cette raison même, faites tous vos efforts pour joindre à votre foi la vertu, à la vertu la connaissance de Dieu, à la connaissance de Dieu la maîtrise de soi, à la maîtrise de soi la persévérance, à la persévérance la piété, à la piété la fraternité, à la fraternité l'amour. Si vous possédez tout cela en abondance, vous ne serez pas inactifs ni stériles pour la vraie connaissance de notre Seigneur Jésus Christ. Mais celui qui n'en dispose pas est aveugle, il a la vue courte, il oublie qu'il a été purifié de ses péchés d'autrefois. Ainsi, frères, redoublez d'efforts pour confirmer l'appel et le choix dont vous avez bénéficié ; en agissant de la sorte, vous ne risquez pas de tomber. C'est ainsi que vous sera généreusement accordée l'entrée dans le royaume éternel de notre Seigneur et Sauveur Jésus Christ.
 
     -- 2 P 1,1-11
 
@@ -295,21 +295,21 @@ Commençons par deux questions rapides :
 - À qui saint Pierre écrit-il ces mots ?
 - Que souligne-t-il en parlant du groupe destinataire ?
 
-Il écrit à tous ceux qui ont reçu "une foi du même prix que la nôtre". Saint Pierre, le premier pape, évêque, ne met aucun mur entre sa foi et celle de quiconque a cru.
+Il écrit à tous ceux qui ont reçu « une foi d'aussi grand prix que la nôtre ». Saint Pierre, premier pape et évêque, ne dresse aucun mur entre sa foi et celle de quiconque a cru.
 
-.. note:: Le fragment suivant peut être omis s'il est présenté sous forme de témoignage de l'animateur
+.. note:: Le fragment suivant peut être omis si l'animateur en reprend le contenu sous forme de témoignage
 
-Parfois, il nous semble que pour donner quelque chose à l'Église, il faut être quelqu'un de spécial. Il nous semble qu'il y a dans la foi une division entre les "artistes" sur scène, qui peuvent parler, être des leaders, changer le monde, définir de nouvelles directions, influencer la réalité, et la soi-disant "reste", qui est assise dans le public et ne peut que se prononcer pour ou contre certaines idées. Dans la foi, l'appel est adressé à tous, il n'y a pas de scène et de public, nous sommes tous envoyés pour développer notre relation avec Dieu, contempler, discerner, discuter, et transmettre plus loin les fruits de ces processus. Nous n'avons pas besoin d'avoir un mandat pour activer la vision spirituelle et commencer à connecter les points. De plus, cela se produit non seulement dans des situations telles que la Méditation de la Parole de Dieu, où nous avons fait exactement cela, mais simplement dans chaque sphère de la vie. Chacun de nous a le potentiel d'aller en profondeur, de regarder entre les lignes, de chercher le sens et de partager ce qu'il découvre. Nous sommes envoyés pour être le sel de la terre, et donc aussi ceux qui provoqueront ces excursions en profondeur.
+Parfois, il nous semble que pour donner quelque chose à l'Église, il faut être quelqu'un de spécial. Il nous semble qu'il y a dans la foi une division entre les "artistes" sur scène, qui peuvent parler, être des leaders, changer le monde, définir de nouvelles directions, influencer la réalité, et le soi-disant « reste », qui est assis dans le public et ne peut que se prononcer pour ou contre certaines idées. Dans la foi, l'appel est adressé à tous, il n'y a pas de scène et de public, nous sommes tous envoyés pour développer notre relation avec Dieu, contempler, discerner, discuter, et transmettre plus loin les fruits de ces processus. Nous n'avons pas besoin d'avoir un mandat pour mettre en marche notre vision spirituelle et commencer à relier les points. De plus, cela se produit non seulement dans des situations telles que la Méditation de la Parole de Dieu, où nous avons fait exactement cela, mais simplement dans chaque sphère de la vie. Chacun de nous a le potentiel d'aller en profondeur, de regarder entre les lignes, de chercher le sens et de partager ce qu'il découvre. Nous sommes envoyés pour être le sel de la terre, et donc aussi pour susciter ces plongées en profondeur.
 
-- Quels sentiments l'image qu'il n'y a pas d'opposition public-artiste éveille-t-elle en moi ?
-- Que pouvons-nous faire pour surmonter le sentiment présent en nous que le presbytère est la scène et les nefs sont le public ?
-- Qui a pris la responsabilité pour que je voie l'ensemble, et pas seulement les parties de la foi ?
-- Pour qui prends-je la responsabilité, pour qu'il voie l'ensemble, et pas seulement les parties de la foi ?
+- Quels sentiments éveille en moi l'idée qu'il n'y a pas d'opposition entre public et artistes ?
+- Que pouvons-nous faire pour surmonter le sentiment, présent en nous, que le chœur est la scène et la nef le public ?
+- Qui a pris la responsabilité de m'aider à voir l'ensemble, et pas seulement des parties de la foi ?
+- De qui est-ce que je prends la responsabilité, pour qu'il voie l'ensemble, et pas seulement des parties de la foi ?
 
 Les deux mers d'Israël
 ======================
 
-.. note:: Nous sortons la carte représentant le cours du Jourdain avec les deux mers : la mer (lac) de Galilée et la mer Morte. Coupe-la en bandes marquées par des lignes pointillées (la carte doit être préparée et coupée avant la rencontre). Ensuite, avec les participants, assemblez la carte en commençant par le haut (les sources du Jourdain) en prêtant attention aux points caractéristiques décrits en orange. Il s'agit que les participants voient les lieux qui leur sont familiers de divers fragments de l'Évangile.
+.. note:: Nous sortons la carte représentant le cours du Jourdain avec les deux mers : la mer (lac) de Galilée et la mer Morte. Coupe-la en bandes marquées par des lignes pointillées (la carte doit être préparée et coupée avant la rencontre). Ensuite, avec les participants, assemblez la carte en commençant par le haut (les sources du Jourdain) en prêtant attention aux points caractéristiques décrits en orange. Il s'agit que les participants voient des lieux qu'ils connaissent par divers passages de l'Évangile.
 
 .. image:: dwa_morza.jpg
    :align: center
@@ -348,9 +348,9 @@ Après avoir assemblé la carte, ayant déjà l'image de l'ensemble, lisons le f
 
     En Israël, il y a deux mers : la mer de Galilée (Kinneret) et la mer Morte. Elles sont aussi différentes qu'on peut l'imaginer. La mer de Galilée est pleine de vie, et la mer Morte, comme son nom l'indique, n'a pas de vie du tout. Il est étrange que les deux mers soient alimentées par le même fleuve – le Jourdain. Quelle est la différence entre ces deux mers ? La réponse est que la mer de Galilée reçoit l'eau, mais la donne aussi à l'autre bout, tandis que la mer Morte reçoit l'eau, mais ne la donne pas.
 
-    -- fragment - Rabbi Lord Jonathan Sacks : To heal a fractured world, Conférence Sinai Indaba 2015.
+    -- fragment - Rabbi Lord Jonathan Sacks : To heal a fractured world, Conférence Sinai Indaba 2013 (Johannesburg).
 
-Nous avons déjà attiré l'attention sur le fait que nous sommes tous appelés à une foi féconde, à ce que de notre vie spirituelle découlent des fruits qu'il vaut la peine de partager avec les autres. Les deux mers sont une image du fait que c'est précisément la foi qui reçoit et transmet plus loin qui est vivante et édifiante, tandis que si nous recevons seulement et rien ne découle de nous plus loin, nous pouvons tomber dans la stagnation.
+Nous avons déjà attiré l'attention sur le fait que nous sommes tous appelés à une foi féconde, à ce que de notre vie spirituelle découlent des fruits qu'il vaut la peine de partager avec les autres. Les deux mers montrent que c'est précisément la foi qui reçoit et qui transmet qui est vivante et édifiante ; si, en revanche, nous ne faisons que recevoir sans que rien ne s'écoule de nous, nous risquons de stagner.
 
 - De quelle manière puis-je réellement prendre soin d'être plutôt comme la mer de Galilée ?
 - Qu'est-ce qui dans ma vie spirituelle est tombé dans la mer Morte ?
@@ -358,14 +358,14 @@ Nous avons déjà attiré l'attention sur le fait que nous sommes tous appelés 
 Conclusion et application
 ==========================
 
-Nous avons été convaincus lors de cette rencontre que nous pouvons entraîner notre vision spirituelle, en apprenant à discerner le sens plus profond des événements et les connexions non évidentes dans le monde. Rappelons-nous aussi qu'il vaut la peine de transmettre plus loin ce que nous découvrons.
+Au cours de cette rencontre, nous avons vu que nous pouvons entraîner notre vision spirituelle, en apprenant à discerner le sens plus profond des événements et les connexions non évidentes dans le monde. Rappelons-nous aussi qu'il vaut la peine de transmettre plus loin ce que nous découvrons.
 
 Lisons :
 
-    C'est pourquoi moi aussi, ayant entendu parler de votre foi au Seigneur Jésus et de votre amour pour tous les saints, je ne cesse de rendre grâces pour vous, faisant mention de vous dans mes prières, afin que le Dieu de notre Seigneur Jésus-Christ, le Père de gloire, vous donne un esprit de sagesse et de révélation dans sa connaissance, et qu'il illumine les yeux de votre cœur, pour que vous sachiez quelle est l'espérance qui s'attache à son appel, quelle est la richesse de la gloire de son héritage qu'il réserve aux saints.
+    Depuis que j'ai entendu parler de la foi que vous avez dans le Seigneur Jésus, et de votre amour pour tous les fidèles, je ne cesse pas de rendre grâce, quand je fais mention de vous dans mes prières : que le Dieu de notre Seigneur Jésus Christ, le Père dans sa gloire, vous donne un esprit de sagesse qui vous le révèle et vous le fasse vraiment connaître. Qu'il ouvre à sa lumière les yeux de votre cœur, pour que vous sachiez quelle espérance vous ouvre son appel, la gloire sans prix de l'héritage que vous partagez avec les saints.
 
     -- Ep 1,15-18
 
-- Avec quel espoir reviens-je de ces retraites ?
+- Avec quelle espérance est-ce que je rentre de cette retraite ?
 
-Comme application de cette rencontre, revenons à la question : **De quelle manière puis-je réellement prendre soin d'être plutôt comme la mer de Galilée ?** et à nos réponses. Si nous ne les avons pas encore, revenons à cette question en temps libre et planifions des étapes réelles que nous ferons dans un proche avenir.
+Comme application de cette rencontre, revenons à la question : **De quelle manière puis-je réellement prendre soin d'être plutôt comme la mer de Galilée ?** et à nos réponses. Si nous ne les avons pas encore, revenons-y pendant le temps libre et prévoyons des pas concrets à faire dans un proche avenir.
