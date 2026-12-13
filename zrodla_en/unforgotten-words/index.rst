@@ -10,7 +10,7 @@ Place of creation:
 Target group:
     Open retreat for people aged 13 to 23
 Retreat description:
-    The retreat sensitizes to the power of the everyday word and to the Word of God: from the words we await, through their creative weight, to Christ as the Word incarnate. The last meeting invites to persevere in the fight for the Word -- to listen, inquire, and incarnate it in life.
+    The retreat makes participants more aware of the power of everyday words and of the Word of God: from the words we wait for, through their creative weight, to Christ as the Word made flesh. The last meeting invites them to keep up the struggle for the Word -- to listen to it, search into it and put it into practice in their lives.
 
 .. only:: html
 
