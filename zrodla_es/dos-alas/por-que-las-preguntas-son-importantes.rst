@@ -8,78 +8,78 @@ Compartir el Evangelio
 
 Fragmento:
 
-    No digas: «El Señor me hizo pecar», porque lo que Él aborrece, Él no lo hará. No digas: «Él me extravió», porque Él no necesita al pecador. El Señor aborrece todo lo abominable y no permite que quienes le temen tengan contacto con ello. Él al principio creó al hombre y lo dejó en su propio poder de decisión. Si quieres, guardarás los mandamientos: y ser fiel es [Su] agrado. Puso delante de ti fuego y agua, lo que quieras, para eso extenderás la mano. Ante los hombres vida y muerte, lo que te plazca, eso te será dado. Porque grande es la sabiduría del Señor, poderoso es en autoridad y ve todo. Sus ojos miran a quienes le temen - Él mismo conoce cada acto del hombre. A nadie Él mandó ser impío y a nadie permitió pecar.
+    No digas: «Por el Señor me he apartado», porque no hace lo que él detesta. No digas: «Él me ha extraviado», porque no tiene necesidad del pecador. El Señor odia toda abominación, y los que le temen no la aman. Él fue quien al principio creó al hombre, y lo dejó en manos de su albedrío. Si quieres, guardarás los mandamientos y permanecerás fiel a su voluntad. Él te ha puesto delante fuego y agua, extiende tu mano a lo que quieras. Ante los hombres está la vida y la muerte, y a cada uno se le dará lo que prefiera. Porque grande es la sabiduría del Señor, fuerte es su poder y lo ve todo. Sus ojos miran a los que le temen, y conoce todas las obras del hombre. A nadie obligó a ser impío, y a nadie dio permiso para pecar.
 
     -- Eclo 15,11-20
 
-Preguntas del Tabernáculo del Encuentro:
+Preguntas de la Tienda del Encuentro:
 
-* Ejemplos de decisiones importantes de mi vida (cuáles fueron recientemente, qué me espera aún). ¿Cuáles fueron sus consecuencias?
+* Ejemplos de decisiones importantes de mi vida (cuáles he tomado últimamente, cuáles me esperan todavía). ¿Qué consecuencias tuvieron?
 
-* ¿Qué influye en mis decisiones? ¿A quién escucho consejos y a quién rechazo de inmediato?
+* ¿Qué influye en mis decisiones? ¿De quién escucho los consejos y de quién los rechazo de inmediato?
 
-* ¿No tengo miedo a las decisiones?
+* ¿Me dan miedo las decisiones?
 
-Adicionales para compartir:
+Preguntas adicionales para compartir:
 
 * ¿Qué decisiones te gusta tomar? ¿Cuáles son fáciles y agradables, y cuáles difíciles?
 
-* **¿Por qué** actúo así? - ¿lo hago conscientemente o permito que "se decida solo"? (si cualquiera o cualquier cosa decide por mí, entonces la vida se me escapa entre los dedos, me convierto en un observador pasivo)
+* **¿Por qué** actúo así? - ¿lo hago conscientemente o dejo que "se decida solo"? (si alguien o algo decide por mí, la vida se me escapa entre los dedos y me convierto en un observador pasivo)
 
-* ¿Qué desafíos encuentro al tomar decisiones?
+* ¿Con qué desafíos me encuentro al tomar decisiones?
 
 Objetivo del encuentro e introducción para el animador
 =======================================================
 
-Este encuentro grupal está ubicado en medio del retiro. Es el momento en que ya deberíamos tener formada la comunidad y estar listos para navegar en aguas profundas. Durará más de 1,5 horas. Utiliza este tiempo para construir un espacio de entrada personal en el tema de cada uno de los participantes de tu grupo. Recuerda qué salió bien y "funcionó", y qué fue pesado y transmítelo a la moderadora y al diaconado de espiritualidad en cualquier forma antes de esta noche.
+Este encuentro de grupo se sitúa en mitad del retiro. Es el momento en que ya deberíamos haber formado una comunidad y estar listos para remar mar adentro. Durará más de hora y media. Aprovecha este tiempo para crear un espacio en el que cada participante de tu grupo pueda entrar personalmente en el tema. Fíjate en qué salió bien y "enganchó", y en qué costó, y transmíteselo a la moderadora y a la diaconía de espiritualidad, de la forma que quieras, antes de esta noche.
 
-El esquema tiene momentos más difíciles intelectualmente (textos del Libro del Levítico o textos del siglo II). No quisiera que este encuentro grupal fuera alguna forma de talleres activadores. Luchamos por una atmósfera de conversación libre e intercambio de pensamientos. **Necesitamos absolutamente un momento así del retiro donde los participantes puedan hablar, y no solo escucharnos**. Por esta razón en el esquema hay más de 25 preguntas para compartir. No las hagas todas (100 minutos / 25 preguntas / 6 personas en el grupo = 40s por respuesta si no hiciéramos nada más), están para ayudarte a dar forma al encuentro a tu manera.
+El esquema tiene momentos intelectualmente más difíciles (textos del libro del Levítico o textos del siglo II). No quisiera que este encuentro de grupo fuera una especie de taller de dinámicas. Buscamos un ambiente de conversación libre e intercambio de ideas. **Necesitamos sin falta un momento del retiro en el que sean los participantes quienes hablen, y no solo nos escuchen**. Por eso en el esquema hay más de 25 preguntas para compartir. No las hagas todas (100 minutos / 25 preguntas / 6 personas en el grupo = 40 s por respuesta, sin hacer nada más); están para ayudarte a dar forma al encuentro a tu manera.
 
 * crear un espacio en el que los participantes puedan decir lo que piensan
 
-* responder a la pregunta ¿qué significa buscar la verdad?
+* responder a la pregunta: ¿qué significa buscar la verdad?
 
-* mostrar cuán importante es hacerse preguntas sobre nuestra fe
+* mostrar lo importante que es hacerse preguntas sobre nuestra fe
 
-* mostrar que la fe es un proceso! y que requiere un esfuerzo consciente
+* mostrar que la fe es un proceso, ¡y que requiere un esfuerzo consciente!
 
 Introducción
 ============
 
-.. note:: conexión con lo que sucedió antes del encuentro grupal
+.. note:: enlace con lo que ha sucedido antes del encuentro de grupo
 
-El viernes hablamos de libertad. Hoy todo el día abordamos el tema de que la fe es una elección. Cristo nos eligió y nos hace cierta oferta. ¿La aceptamos? ¿Cómo respondemos a esta llamada?
+El viernes hablamos de la libertad. Hoy, durante todo el día, hemos tratado el tema de que la fe es una elección. Cristo nos ha elegido y nos hace una propuesta. ¿La aceptamos? ¿Cómo respondemos a esta llamada?
 
-* ¿Cómo te sientes en el retiro? ¿Qué te ha sorprendido más hasta ahora?
+* ¿Cómo te va en el retiro? ¿Qué es lo que más te ha sorprendido hasta ahora?
 
-* ¿Crees que Dios tiene una oferta para ti que será buena para ti?
+* ¿Crees que Dios tiene para ti una propuesta que será buena para ti?
 
-* ¿Qué es difícil en la elección de la fe? ¿Cuándo es fácil la elección de la fe?
+* ¿Qué tiene de difícil elegir la fe? ¿Cuándo es fácil elegirla?
 
-* ¿Cómo se ve actualmente mi relación con Jesús?
+* ¿Cómo es actualmente mi relación con Jesús?
 
-.. note:: Este es un momento importante para la totalidad del retiro. El grupo trabaja junto ya varias horas. **Es un buen momento para intentar compartir no solo hechos e historias, sino lo que hay en nosotros**. Para ti animador es un momento en el que debes escuchar mucho y hablar lo menos posible, y totalmente desactivar el deseo de explicar todo.
+.. note:: Es un momento importante para todo el retiro. El grupo lleva ya bastantes horas trabajando junto. **Es un buen momento para intentar compartir no solo hechos e historias, sino lo que llevamos dentro**. Para ti, animador, es un momento en el que debes escuchar mucho y hablar lo menos posible, y apagar del todo las ganas de explicarlo todo.
 
 Elección sincera y consecuente
 ===============================
 
-¿Con qué asociáis el Antiguo Testamento y la Ley Judía? Tal vez con numerosas normas detalladas que no son especialmente interesantes para nosotros los cristianos actualmente :). Intentemos abrir el comienzo del Libro del Levítico donde precisamente se encuentran tales normas. No lo leeremos de cabo a rabo, pero elijamos de él algunos registros:
+¿Con qué asociáis el Antiguo Testamento y la Ley judía? Tal vez con numerosas normas detalladas que hoy en día no nos resultan especialmente interesantes a los cristianos :). Abramos el comienzo del libro del Levítico, donde se encuentran precisamente normas de este tipo. No lo leeremos de cabo a rabo, sino que elegiremos algunos pasajes:
 
     Y si alguien quiere ofrecer un ave como holocausto para el Señor, que ofrezca una tórtola o un pichón.
 
     -- Lv 1,14a
 
 
-    Si quiere ofrecer como holocausto una ofrenda de ganado, que tome un macho sin defecto y lo traiga a la entrada del Tabernáculo del Encuentro, para que el Señor lo acepte favorablemente.
+    Si quiere ofrecer como holocausto una ofrenda de ganado, que tome un macho sin defecto y lo lleve a la entrada de la tienda del encuentro, para que el Señor lo acepte favorablemente.
 
     -- Lv 1,3a
 
 
-    Si alguien quiere ofrecer al Señor una ofrenda de cereal, que ofrezca la harina más pura.
+    Si alguien quiere ofrecer al Señor una ofrenda de cereal, que ofrezca flor de harina.
 
     -- Lv 2,1a
 
-    Si alguien quiere ofrecer una ofrenda de ganado mayor como sacrificio de comunión, que ofrezca un animal sin defecto, macho o hembra ante el Señor.
+    Si alguien quiere ofrecer una ofrenda de ganado mayor como sacrificio de comunión, que ofrezca ante el Señor un animal sin defecto, macho o hembra.
 
     -- Lv 3,1
 
@@ -87,110 +87,110 @@ Elección sincera y consecuente
 
     -- Lv 1,10
 
-    Si quieres ofrecer como ofrenda de cereal una torta horneada en el horno, serán tortas ázimas de harina más pura mezclada con aceite o tortas ázimas untadas con aceite.
+    Si quieres ofrecer como ofrenda de cereal algo cocido al horno, serán panes ázimos de flor de harina amasada con aceite o tortas ázimas untadas con aceite.
 
     -- Lv 2,4
 
-    Si quieres ofrecer como ofrenda quemada para el Señor una ofrenda de cereal de primicias, serán espigas tostadas al fuego o sémola de grano nuevo.
+    Si quieres ofrecer al Señor como ofrenda de cereal las primicias, serán espigas tostadas al fuego o grano nuevo triturado.
 
     -- Lv 2,14
 
-* ¿Cuál es la característica común de estas normas? (Si quieres…)
+* ¿Qué tienen en común estas normas? (Si quieres…)
 
-* ¿De qué da testimonio esto? (Libertad. ¡La Ley de Dios se basa en la voluntad!)
+* ¿Qué nos dice esto? (Libertad. ¡La Ley de Dios se basa en la voluntad!)
 
-* ¿Cuántas reglas que escuchas en la vida comienzan con "Si quieres"? ("Si quieres saca la basura", "Si quieres cepíllate los dientes", "Si quieren hagan la tarea", "Si quieren vengan al examen")
+* ¿Cuántas de las normas que oyes en la vida empiezan con "Si quieres"? ("Si quieres, saca la basura", "Si quieres, lávate los dientes", "Si queréis, haced los deberes", "Si queréis, venid al examen")
 
-* ¿Qué te dice este fragmento sobre Dios? (Oferta, respetando la libertad)
+* ¿Qué te dice este fragmento sobre Dios? (Propuesta, respeto por la libertad)
 
-Este esquema "si quieres" salta a la vista, pero no es la única característica común. La Ley de Moisés habla de dar a Dios cosas muy diversas. Hay de dónde elegir. Sin embargo, las cosas que damos tienen su característica común - deben ser las mejores.
+Este esquema del "si quieres" salta a la vista, pero no es lo único que tienen en común. La Ley de Moisés habla de ofrecer a Dios cosas muy diversas. Hay donde elegir. Sin embargo, las cosas que ofrecemos tienen algo en común: deben ser las mejores.
 
-* ¿Te es cercana la actitud "si hago algo, al máximo"? ¿Cómo la realizas?
+* ¿Te identificas con la actitud de "si hago algo, lo hago a tope"? ¿Cómo la vives?
 
-* Traduciendo esto a tu vida, ¿qué significa para ti dar a Dios lo "más puro"/"sin defecto"?
+* Llevado a tu vida, ¿qué significa para ti dar a Dios lo "más puro"/"sin defecto"?
 
-.. note:: Cuando voy a un restaurante espero recibir un plato de los mejores ingredientes preparados utilizando todas las habilidades del cocinero. ¿Qué significa esto para ti animador? Di un breve testimonio de qué es ser "honesto" ante Dios. ¿Qué es una oración honesta?
+.. note:: Cuando voy a un restaurante, espero que me sirvan un plato hecho con los mejores ingredientes y preparado con todo el arte del cocinero. ¿Qué significa esto para ti, animador? Da un breve testimonio sobre qué es ser "honesto" con Dios. ¿Qué es una oración honesta?
 
-Dios no te obliga a tener contacto con Él. Sin embargo, requiere que si ya decides este contacto, lo trates en serio y no "a medias". Esto es honesto. Nadie de nosotros querría tener un amigo al 50%, o una persona amada que es fiel solo los lunes y martes. Hablemos de una fe que será ardiente, y no tibia.
+Dios no te obliga a relacionarte con él. Sin embargo, te pide que, si decides hacerlo, te lo tomes en serio y no "de cualquier manera". Eso es lo honesto. Ninguno de nosotros querría tener un amigo al 50%, o una persona amada que solo le es fiel los lunes y los martes. Hablemos de una fe ardiente, y no tibia.
 
 ¿De qué (no) se trata esta fe?
 ===============================
 
-Vivimos en Polonia. En una sociedad católica donde la fe cristiana nos rodea desde los primeros días de vida. Por esta razón muchos de nosotros nunca tuvimos que pensar más en ella, es "obvia". Lástima, porque por esta razón muchas cosas son poco claras e incomprensibles. Observando la fe desde fuera podríamos sacar estas conclusiones:
+Vivimos en Polonia, en una sociedad católica donde la fe cristiana nos rodea desde los primeros días de vida. Por eso muchos de nosotros nunca hemos tenido que pensar mucho en ella: es algo "obvio". Es una pena, porque precisamente por eso hay muchas cosas que no están claras y no se entienden. Observando la fe desde fuera, podríamos sacar estas conclusiones:
 
-    En la fe se trata de decir cada noche un versito en tres respiraciones que comienza con "Padre nuestro". Como creyente cada siete días te vistes diferente y vas a una sala grande donde dices lo que otros tratando de mantener el ritmo común. Una característica importante de la fe es también anotar tus malas acciones, para cada mes presentarlas en una cabina de madera y escuchar qué opina la fe al respecto. La fe es también un poco como el estudio, que se deleita en organizar el conocimiento en forma de listas. Debes conocer varias: de sacramentos, de obras respecto al cuerpo y al alma, de mandamientos de la Iglesia, del decálogo, de misterios del rosario. Cuando domines estas cosas una vez, debes recordártelas regularmente hasta el final de la vida. Esto es la fe.
+    La fe consiste en recitar cada noche, de un tirón y casi sin respirar, un versito que empieza por "Padre nuestro". Como creyente, cada siete días te vistes de otra manera y vas a una sala grande donde repites lo mismo que los demás, intentando seguir el mismo ritmo. Otro rasgo importante de la fe es apuntar tus malas acciones para presentarlas cada mes en una caseta de madera y escuchar qué opina la fe al respecto. La fe se parece también un poco a una asignatura a la que le encanta ordenar los conocimientos en listas. Tienes que saberte unas cuantas: los sacramentos, las obras de misericordia corporales y espirituales, los mandamientos de la Iglesia, el decálogo, los misterios del rosario. Y cuando ya te las sabes, tienes que repasarlas regularmente hasta el final de tu vida. Eso es la fe.
 
     Observador racional, 13 años
 
-* ¿Qué piensas de esta descripción? ¿Qué te es cercano? ¿Qué agregarías?
+* ¿Qué piensas de esta descripción? ¿Con qué te identificas? ¿Qué añadirías?
 
-* ¿Te esfuerzas por entender la fe, y no solo participar en ella? ¿De qué manera?
+* ¿Te esfuerzas por entender la fe, y no solo por participar en ella? ¿De qué manera?
 
-* ¿Qué en la fe te viene fácil y es "obvio"? (¿que Dios te ama? ¿que Dios creó el mundo? ¿que Jesús resucitó?)
+* ¿Qué te resulta fácil en la fe y te parece "obvio"? (¿que Dios te ama? ¿que Dios creó el mundo? ¿que Jesús resucitó?)
 
-* ¿Qué en la fe te causa alguna dificultad?
+* ¿Qué te cuesta en la fe?
 
-Esta observación del chico de 13 años es detenerse en cosas externas (No queremos decir con esto que sean irrelevantes y que podamos rechazarlas). Describe lo que se ve a primera vista. Vale la pena decirnos abiertamente que muchos de nosotros así miraban la fe. Es difícil llamar a tal fe "fe al máximo", de la que hablamos después de leer el Libro del Levítico.
+Esta observación del chico de 13 años se queda en lo externo (con ello no queremos decir que sea irrelevante y que podamos rechazarlo). Describe lo que se ve a primera vista. Vale la pena reconocer abiertamente que muchos de nosotros veíamos la fe así. Difícilmente puede llamarse a esa fe "fe a tope", de la que hablamos después de leer el Levítico.
 
-Leamos otro texto de cierto observador de hace 1800 años:
+Leamos otro texto, de un observador de hace 1800 años:
 
 
-    Los cristianos no se diferencian de otras personas ni por el lugar de residencia, ni por el idioma, ni por el vestido. No tienen ciudades propias, no usan algún dialecto extraordinario, su forma de vida no se distingue en nada especial. (...) Se casan como todos y tienen hijos, pero no abandonan a los recién nacidos. Todos comparten una mesa, pero no una cama. Están en el cuerpo, pero viven no según el cuerpo. Habitan en la tierra, pero son ciudadanos del cielo. Escuchan las leyes establecidas, y con su propia vida vencen las leyes. Aman a todas las personas, y todos los persiguen. Son desconocidos y condenados, y condenados a muerte ganan la vida. Son pobres, y enriquecen a muchos. Todo les falta, y abundan en todo. Los desprecian, y ellos en ese desprecio encuentran gloria. Los calumnian, y son justificados. Los ofenden, y ellos muestran respeto a todos. Hacen el bien, y son castigados como criminales. Castigados se alegran como los que despiertan a la vida. Los judíos luchan con ellos como con extranjeros, los helenos los persiguen, y los que los odian no saben decir cuál es la causa de este odio.
+    Los cristianos no se distinguen de los demás hombres ni por su tierra, ni por su lengua, ni por su vestido. Porque no habitan en ciudades propias, ni hablan un dialecto extraño, ni llevan un género de vida fuera de lo común. (...) Se casan como todos y engendran hijos, pero no abandonan a los que nacen. Comparten la mesa, pero no el lecho. Están en la carne, pero no viven según la carne. Viven en la tierra, pero son ciudadanos del cielo. Obedecen las leyes establecidas, pero con su vida superan las leyes. Aman a todos, y todos los persiguen. Se les desconoce y se les condena; se les da muerte, y con ello reciben la vida. Son pobres, y enriquecen a muchos. Carecen de todo, y abundan en todo. Son deshonrados, y en la deshonra encuentran su gloria. Son calumniados, y son justificados. Los insultan, y ellos bendicen. Los ultrajan, y ellos tratan a todos con respeto. Hacen el bien, y son castigados como malhechores. Castigados, se alegran como quienes reciben la vida. Los judíos les hacen la guerra como a extranjeros, los griegos los persiguen, y los que los odian no saben decir el motivo de su odio.
 
     autor desconocido, "Carta a Diogneto", siglo II
 
-* ¿Te gustaría tener tal fuerza, para que alguien escribiera así de ti?
+* ¿Te gustaría tener tanta fuerza como para que alguien escribiera así de ti?
 
-* ¿Ves en la fe algo más que solo gestos externos? ¿Qué es?
+* ¿Ves en la fe algo más que gestos externos? ¿Qué es?
 
-* ¿Por qué actualmente es más fácil encontrarnos con la versión del primer relato y no del segundo? (cuidar que no se convierta en discusión precediendo al Concilio Vaticano III :P)
+* ¿Por qué hoy en día es más fácil encontrarse con la versión del primer texto que con la del segundo? (cuidado con que no se convierta en un debate preparatorio del Concilio Vaticano III :P)
 
-* ¿Por qué vivían así como vivían? (pregunta no para compartir que sirve para salir con resumen)
+* ¿Por qué vivían como vivían? (pregunta que no es para compartir; sirve para pasar a la conclusión)
 
-La fe es siempre el misterio de los corazones de los creyentes. Sabemos con certeza que los primeros cristianos tomaban la fe muy en serio (les amenazaba la muerte por confesarla). También sabemos que se hacían muchas preguntas e indagaban. Estamos seguros de que tal fe es posible también ahora. No tenemos dudas, sin embargo, de que "no se hará solo".
+La fe es siempre un misterio del corazón de los creyentes. Sabemos con certeza que los primeros cristianos se tomaban la fe muy en serio (confesarla podía costarles la vida). Sabemos también que se hacían muchas preguntas e indagaban. Estamos seguros de que una fe así es posible también hoy. Pero no tenemos ninguna duda de que "no se hará sola".
 
-.. note:: desde el año 325 hasta el 787 se celebraron 7 concilios ecuménicos. Es decir, en promedio cada 66 años.
+.. note:: entre los años 325 y 787 se celebraron 7 concilios ecuménicos, es decir, por término medio, uno cada 66 años.
 
-Sigue golpeando la pregunta: **¿por qué vivían así, cuál era su motivación?** Los cristianos son personas que descubrieron algo muy importante. Este descubrimiento tiene tal poder que transforma su vida y todo su entorno. Los cristianos son personas que descubrieron la verdad sobre Dios y sobre sí mismos. Somos buscadores, personas que hacen preguntas y escuchan respuestas. Este mismo buscar es experiencia de fe.
+La pregunta sigue impresionando: **¿por qué vivían así, qué los motivaba?** Los cristianos son personas que han descubierto algo muy importante. Este descubrimiento tiene tal fuerza que transforma su vida y todo su entorno. Los cristianos son personas que han descubierto la verdad sobre Dios y sobre sí mismos. Somos buscadores, personas que se hacen preguntas y escuchan las respuestas. Esta misma búsqueda es una experiencia de fe.
 
-La fe como búsqueda de la verdad - "campanas grandes"
-=====================================================
+La fe como búsqueda de la verdad - "las campanas grandes"
+=========================================================
 
-.. note:: Buscar la verdad fundamental no es la clave de nuestros retiros (a pesar de las apariencias). Tales grandes preguntas a menudo pueden intimidar y en la práctica no serán útiles, e incluso por la simplicidad de reducirlas a la grotesca pueden obstaculizar. Definitivamente más importante será el punto siguiente. (ver: introducción a él)
+.. note:: Buscar la verdad fundamental no es la clave de nuestro retiro (aunque lo parezca). Preguntas tan grandes a menudo pueden intimidar y en la práctica no ayudarán; incluso pueden estorbar, si al simplificarlas se las reduce al absurdo. Mucho más importante será el punto siguiente (ver su introducción).
 
 Leamos:
 
-    Evitamos proceder ocultando asuntos vergonzosos, no recurrimos a ningún engaño ni falsificamos la palabra de Dios, sino que mostrando la verdad nos presentamos a nosotros mismos ante Dios al juicio de la conciencia de cada persona. Y si incluso nuestro Evangelio está oculto, es solo para aquellos que van a la perdición, para los infieles, cuyas mentes cegó el dios de este mundo, para que no los deslumbre el resplandor del Evangelio de la gloria de Cristo, que es imagen de Dios. Porque no nos predicamos a nosotros mismos, sino a Cristo Jesús como Señor, y a nosotros - como siervos vuestros por Jesús.
+    Al contrario, hemos renunciado a la clandestinidad vergonzante, no actuando con intrigas ni falseando la palabra de Dios; sino que, manifestando la verdad, nos recomendamos a la conciencia de todo hombre delante de Dios. Y si nuestro Evangelio está velado, lo está entre los que se pierden, los incrédulos, cuyas mentes ha obcecado el dios de este mundo para que no distingan el resplandor del glorioso evangelio de Cristo, imagen de Dios. Porque no nos predicamos a nosotros mismos, sino a Jesucristo como Señor, y a nosotros como siervos vuestros por Jesús.
 
     --  2 Cor 4,2-5
 
-* ¿Qué preocupación expresa san Pablo en este fragmento? (que la Verdad no sea violada, que las personas que transmiten la fe no modifiquen la Verdad)
+* ¿Qué preocupación expresa san Pablo en este fragmento? (que no se altere la Verdad, que quienes transmiten la fe no modifiquen la Verdad)
 
-* ¿Qué significado tiene para ti si lo que recibes/ves/lees es verdadero? ¿Por qué?
+* ¿Qué importancia tiene para ti que lo que recibes/ves/lees sea verdad? ¿Por qué?
 
-La fe busca respuestas a las preguntas más importantes que podemos hacernos. También es respuesta a estas preguntas. ¿Para qué estamos en el mundo? ¿Por qué tengo los dones que tengo? ¿Por qué estaré en la tierra solo por varias decenas de años y qué es la muerte? ¿Qué es lo más importante de todas las cosas? ¿Por qué yo soy consciente, y los animales tienen instinto? ¿Qué es la libertad y dónde están sus límites? La fe no teme estas preguntas, y lo que es más importante no finge que no existen. Tampoco intenta burlarse de ellas y considerarlas poco contemporáneas. Estas preguntas existen, y la respuesta a ellas es más importante de lo que parece (Para grupos mayores: en el siglo XX hubo dos corrientes filosóficas que muy erróneamente definieron las respuestas a las preguntas fundamentales sobre el sentido de la vida. Esto llevó al mayor sufrimiento en la historia de la humanidad). Las respuestas a tales preguntas no se pueden dar mediante votación democrática. Es un proceso en el corazón de cada uno de nosotros.
+La fe busca respuestas a las preguntas más importantes que podemos plantearnos. Y es también la respuesta a esas preguntas. ¿Para qué estamos en el mundo? ¿Por qué tengo los dones que tengo? ¿Por qué estaré en la tierra solo unas cuantas décadas y qué es la muerte? ¿Qué es lo más importante de todo? ¿Por qué yo tengo conciencia y los animales tienen instinto? ¿Qué es la libertad y dónde están sus límites? La fe no teme estas preguntas y, lo que es más importante, no finge que no existen. Tampoco intenta ridiculizarlas ni tacharlas de anticuadas. Estas preguntas existen, y su respuesta es más importante de lo que parece (para grupos mayores: en el siglo XX hubo dos corrientes ideológicas que respondieron de forma muy equivocada a las preguntas fundamentales sobre el sentido de la vida, y eso condujo al mayor sufrimiento de la historia de la humanidad). La respuesta a estas preguntas no se puede decidir por votación democrática. Es un proceso en el corazón de cada uno de nosotros.
 
-.. note:: Reflexiona si eres capaz de dar testimonio tú mismo de tu camino de búsqueda de Dios y penetración cada vez más profunda en los Misterios de la Fe.. Este es el lugar para transformar creativamente esto en testimonio del animador
+.. note:: Piensa si eres capaz de dar testimonio de tu propio camino de búsqueda de Dios y de tu adentrarte cada vez más en los Misterios de la Fe. Este es el lugar para convertirlo creativamente en el testimonio del animador
 
 * ¿Qué es para ti buscar la verdad?
 
 * ¿Qué preguntas sobre fe/filosofía/sentido te haces?
 
-Imaginad que está ante vosotros un sabio que puede daros una respuesta 100% correcta a las preguntas. Sin embargo, no tiene mucho tiempo para vosotros y solo podéis hacerle una pregunta. ¿Cuál elegiríais?
+Imaginad que tenéis delante a un sabio que puede daros una respuesta 100% correcta a vuestras preguntas. Pero no tiene mucho tiempo para vosotros y solo podéis hacerle una pregunta. ¿Cuál elegiríais?
 
-.. note:: Este punto es un "plan de respaldo" por si alguien en las preguntas anteriores sobre "preguntas importantes" no pudiera indicar ninguna. Queremos concretar qué tipo de preguntas pueden ser. En los demás casos es una buena oportunidad para compartir. En grupos mayores se puede no hacer la lista y pasar directamente a la pregunta qué pregunta harían ellos mismos
+.. note:: Este punto es un "plan B" por si alguien, en las preguntas anteriores sobre las "preguntas importantes", no fue capaz de señalar ninguna. Queremos concretar de qué tipo pueden ser esas preguntas. En los demás casos es una buena ocasión para compartir. En los grupos mayores se puede prescindir de la lista y pasar directamente a preguntarles qué pregunta harían ellos por su cuenta
 
-(El animador lee la lista dos veces, los participantes dicen cuál eligen. La lista se puede adaptar a su grupo de edad)
+(El animador lee la lista dos veces y los participantes dicen cuál eligen. La lista se puede adaptar a la edad del grupo)
 
-#. ¿Por qué el universo es tan enorme si no podemos visitarlo?
+#. ¿Por qué el universo es tan inmenso si no podemos recorrerlo?
 
-#. ¿Qué preguntas recibiremos en el juicio final?
+#. ¿Qué preguntas nos harán en el juicio final?
 
-#. ¿Qué es lo más importante que debería hacer en el próximo año?
+#. ¿Qué es lo más importante que debería hacer durante el próximo año?
 
-#. ¿Cómo será en el cielo? ¿Qué hacen allí a diario los habitantes?
+#. ¿Cómo será el cielo? ¿Qué hacen allí sus habitantes en el día a día?
 
-#. ¿Qué habría que hacer para reconciliar a todos los cristianos nuevamente?
+#. ¿Qué habría que hacer para volver a unir a todos los cristianos?
 
 #. ¿Cómo amar para no herir a la otra persona?
 
@@ -198,22 +198,22 @@ Imaginad que está ante vosotros un sabio que puede daros una respuesta 100% cor
 
 #. ¿Por qué algunos nacen en la pobreza, y otros sin mérito en la riqueza?
 
-#. ¿De dónde en el mundo tantas religiones diferentes?
+#. ¿Por qué hay en el mundo tantas religiones diferentes?
 
-#. ¿Por qué las personas que fueron muy buenas toda la vida, y al final de la vida se volvieron malas tienen peor suerte que los que toda la vida fueron malos, y al final de la vida se convirtieron?
+#. ¿Por qué las personas que fueron muy buenas toda la vida, pero al final se volvieron malas, acaban peor que las que fueron malas toda la vida, pero al final se convirtieron?
 
 Preguntemos:
 
 * ¿Cuál elegiste? ¿Por qué?
 
-* Si no tuvieras que elegir de la lista, ¿harías otra? ¿Cuál?
+* Si no tuvieras que elegir de la lista, ¿harías otra pregunta? ¿Cuál?
 
-La fe tiene en sí estas respuestas. No siempre están disponibles "de inmediato". No siempre nosotros mismos estamos listos para entender la respuesta dirigida a nosotros, pero la Iglesia y la fe esperarán por nosotros. ¡Notadlo en el ejemplo de la liturgia! Participan en ella personas que son creyentes desde hace 2 meses y aquellos que eligieron a Cristo hace 60 años, y sin embargo todos de exactamente las mismas palabras, eventos, homilías, lecturas, oraciones extraen algo que les permite profundizar la fe. Es una señal clara de que las respuestas a menudo están ante nosotros, y nosotros tratamos de percibirlas.
+La fe contiene estas respuestas. No siempre están disponibles "al instante". No siempre estamos preparados para entender la respuesta que se nos da, pero la Iglesia y la fe nos esperarán. ¡Fijaos en el ejemplo de la liturgia! Participan en ella personas que creen desde hace dos meses y otras que eligieron a Cristo hace 60 años, y, sin embargo, todas sacan de exactamente las mismas palabras, acontecimientos, homilías, lecturas y oraciones algo que les permite profundizar en la fe. Es una señal clara de que las respuestas a menudo están delante de nosotros, y nosotros tratamos de descubrirlas.
 
-Preguntas sobre la fe - "campanitas"
-=====================================
+Preguntas sobre la fe - "las campanillas"
+=========================================
 
-Hablamos de las llamadas "Grandes preguntas". Son necesarias, pero… a veces parecen un poco abstractas. Al levantarme por la mañana y beber té no siempre reflexiono sobre estrellas, amor y libertad. A veces las preguntas son más comunes y simplemente se refieren a la cuestión que está justo ante nuestros ojos.
+Hemos hablado de las llamadas "grandes preguntas". Son necesarias, pero… a veces parecen algo abstractas. Cuando me levanto por la mañana y me tomo un té, no siempre me pongo a reflexionar sobre las estrellas, el amor y la libertad. A veces las preguntas son más corrientes y se refieren simplemente al asunto que tenemos delante de los ojos.
 
 Leamos:
 
@@ -225,196 +225,196 @@ Leamos:
 
 * ¿En qué asuntos actualmente "buscas entendimiento"?
 
-Hablamos de libertad y elección de fe. Hacerse preguntas sobre la fe es de alguna manera nuestra obligación. Queremos saber cada vez más sobre lo que elegimos. Funciona así como en el ejemplo cercano de la vida: si mis padres eligieron la escuela a la que iré, puedo quejarme cuando estoy en ella, pero si yo elijo mis estudios, entonces yo asumo la responsabilidad por esta elección. ¿Elijo estudios de informática? Comprensible que deba aplicarme a las matemáticas, y si no lo hago entonces no tengo de qué quejarme. No es diferente en asuntos de fe.
+Hemos hablado de la libertad y de la elección de la fe. Plantearnos preguntas sobre la fe es, en cierto modo, nuestra obligación. Queremos saber cada vez más sobre lo que hemos elegido. Funciona como en un ejemplo cercano de la vida: si mis padres me eligieron el colegio, puedo quejarme mientras estoy en él, pero si soy yo quien elige la carrera, soy yo quien asume la responsabilidad de esa elección. ¿Elijo estudiar informática? Es lógico que tenga que esforzarme en matemáticas, y si no lo hago, no tengo de qué quejarme. Con la fe no es distinto.
 
 .. warning:: Este es un elemento clave del encuentro.
 
-El animador saca tarjetas con preguntas escritas de la lista siguiente y las coloca en la mesa de manera que la escritura no sea visible para los participantes [para que durante el encuentro se concentren en una tarjeta en un momento dado].
+El animador saca las tarjetas con las preguntas de la lista siguiente y las coloca sobre la mesa de modo que los participantes no vean lo que pone [para que durante el encuentro se concentren en una sola tarjeta cada vez].
 
-#. ¿Por qué juntamos las manos y no nos agarramos de las rodillas?
+#. ¿Por qué juntamos las manos y no nos las ponemos sobre las rodillas?
 
-#. ¿En qué se diferencia el agua bendita del agua corriente?
+#. ¿En qué se diferencia el agua bendita del agua mineral?
 
-#. ¿Tiene para Dios tal significado en qué vaqueros voy a la iglesia?
+#. ¿De verdad le importa tanto a Dios con qué vaqueros voy a la iglesia?
 
-#. ¿Debo ser bueno porque Dios lo ordena? ¿o tal vez Dios ordena el bien porque es bueno?
+#. ¿Debo ser bueno porque Dios lo manda? ¿O más bien Dios manda el bien porque es bueno?
 
-#. ¿De dónde sabemos que Jesús nació el 25 de diciembre?
+#. ¿Cómo sabemos que Jesús nació el 25 de diciembre?
 
-#. ¿Por qué nos arrodillamos en la mayoría de las oraciones? ¿En qué esta postura es mejor que sentarse?
+#. ¿Por qué rezamos de rodillas la mayoría de las oraciones? ¿En qué es mejor esta postura que estar sentados?
 
-#. ¿Para qué hacer examen de conciencia si Jesús de todos modos sabe lo que hicimos?
+#. ¿Para qué hacer examen de conciencia si Jesús ya sabe lo que hemos hecho?
 
-#. ¿De dónde sabemos qué dijo Jesús durante la oración en el Huerto si estaba solo?
+#. ¿Cómo sabemos lo que dijo Jesús durante su oración en el Huerto, si estaba solo?
 
-#. ¿Cómo Noé metió tantos animales en el arca construida de madera?
+#. ¿Cómo metió Noé tantos animales en un arca de madera?
 
-#. ¿Por qué tenemos pan eucarístico, y no algo más, por ejemplo, palomitas?
+#. ¿Por qué la Eucaristía es pan y no otra cosa, por ejemplo, palomitas?
 
-#. ¿De dónde la fe sabe tanto qué sucede después de la muerte con el hombre?
+#. ¿Cómo sabe la fe tantas cosas sobre lo que le pasa al hombre después de la muerte?
 
 #. ¿Para qué hacemos la señal de la cruz con agua bendita al entrar a la iglesia?
 
-#. ¿Por qué en el altar se ponen velas si no se necesita su luz?
+#. ¿Por qué se ponen velas en el altar si no hace falta su luz?
 
-#. ¿Para qué los sacerdotes usan alzacuello? ¡Bah! ¿por qué caminan en "faldas"? :|
+#. ¿Para qué llevan alzacuello los curas? ¡Y encima! ¿por qué van con "faldas"? :|
 
 #. ¿Qué significa "amén"? ¿Por qué no lo tradujeron al español?
 
 #. ¿Qué sentido tiene decir 50 veces en 30 minutos la misma oración?
 
-#. ¿Cómo es posible que Dios todo lo sabe, y sin embargo yo tengo libre albedrío?
+#. ¿Cómo es posible que Dios lo sepa todo y que, aun así, yo tenga libre albedrío?
 
-#. ¿Por qué durante la consagración el monaguillo golpea el gong?
+#. ¿Por qué durante la consagración el monaguillo toca el gong?
 
 #. ¿Por qué no puedo ir al cielo con mi perro?
 
-#. ¿Para qué le sirven a Dios nuestros templos adornados, si en el cielo seguramente tiene infinitamente más bonito?
+#. ¿Para qué quiere Dios nuestros templos tan adornados, si en el cielo seguramente lo tiene todo infinitamente más bonito?
 
-El animador pide a los participantes que elijan tarjetas sucesivamente. Leemos juntos la tarjeta, y luego hacemos tres preguntas de la lista siguiente. No tenemos que usar todas las tarjetas - controla el tiempo. El animador puede agregar las suyas adaptándolas al grupo.
+El animador pide a los participantes que vayan eligiendo tarjetas. Leemos juntos la tarjeta y luego hacemos tres preguntas de la lista siguiente. No hace falta usar todas las tarjetas: controla el tiempo. El animador puede añadir otras propias, adaptadas al grupo.
 
-* ¿Quién alguna vez se hizo esta pregunta?
+* ¿Quién se ha hecho alguna vez esta pregunta?
 
-* **¿Qué puede darte conocer la respuesta a esta pregunta?** (esta pregunta es mucho más importante que la siguiente)
+* **¿Qué te puede aportar conocer la respuesta a esta pregunta?** (esta pregunta es mucho más importante que la siguiente)
 
-* ¿Quién conoce la respuesta? ¿Quién quiere intentar inventar la respuesta por intuición?
+* ¿Quién sabe la respuesta? ¿Quién quiere intentar dar con la respuesta por intuición?
 
-No hay malas preguntas. Vale la pena hacerse preguntas incluso sobre las cosas más pequeñas! Podemos ser tales "indagadores en asuntos de fe" :). Esto requiere responsabilidad, para conocer y entender lo que se eligió. **En la fe hay muchísimos detalles, que serán para nosotros pura forma sin contenido si no nos hacemos la pregunta y no buscamos la respuesta sobre su sentido**. Imaginad que tenéis un conocido fuera de Polonia, a quien alguien enseñó que cuando os ve debe decir: "Es un honor para mí que nos encontremos" y vuestro conocido aprendió a pronunciar esta frase, pero totalmente no sabe qué significa. ¿Qué significado tendría para vosotros lo que dice? Probablemente poco.
+No hay preguntas malas. ¡Vale la pena hacerse preguntas incluso sobre las cosas más pequeñas! Podemos ser unos "curiosos de la fe" :). Lo exige la responsabilidad: conocer y entender lo que uno ha elegido. **En la fe hay muchísimos detalles que serán para nosotros pura forma sin contenido si no nos preguntamos por su sentido y no buscamos la respuesta**. Imaginad que tenéis un conocido extranjero al que alguien ha enseñado que, cuando os vea, tiene que decir: "Es un honor para mí que nos encontremos", y vuestro conocido ha aprendido a pronunciar esa frase, pero no tiene ni idea de lo que significa. ¿Qué valor tendría para vosotros lo que dice? Seguramente poco.
 
-* ¿Qué pregunta de las discutidas más te gustó? ¿Por qué?
+* ¿Qué pregunta de las que hemos comentado te ha gustado más? ¿Por qué?
 
-* ¿Te gustaría conocer tales cosas?
+* ¿Te gustaría saber más de estas cosas?
 
-Como ayuda en la respuesta a las preguntas si los participantes indagan proporcionamos una "chuleta":
+Como ayuda para responder a las preguntas, por si los participantes quieren saber más, ofrecemos una "chuleta":
 
-.. note:: Los animadores no tienen que estar de acuerdo con el punto de vista presentado aquí. Pueden mostrar otra perspectiva. Es importante responder a las preguntas de manera clara y directa, como últimamente es popular: "decir como es". Tal estilo de hablar tiene por ejemplo el p. Adam Szustak. La gente quiere información, conocimiento, y no embaucamiento. Detectan el embaucamiento a 5 km.
+.. note:: Los animadores no tienen por qué estar de acuerdo con el punto de vista presentado aquí. Podéis mostrar otra perspectiva. Lo importante es responder a las preguntas con claridad y sin rodeos, como se lleva últimamente: "decir las cosas como son". Así habla, por ejemplo, el padre Adam Szustak. La gente quiere información, conocimiento, y no palabrería. La palabrería la detectan a cinco kilómetros.
 
-¿Por qué juntamos las manos y no nos agarramos de las rodillas?
-    Esta forma de juntar las manos en la oración comenzó a difundirse desde el siglo XIII. Esta costumbre se practicaba en la liturgia y en las oraciones privadas. Este gesto proviene de la forma germánica de rendir homenaje, según la cual el vasallo con las manos así juntas se acercaba a su señor feudal y recibía de él la señal externa de concesión del feudo. A cambio del feudo el vasallo se comprometía a servir fielmente al señor.
+¿Por qué juntamos las manos y no nos las ponemos sobre las rodillas?
+    Esta forma de juntar las manos en la oración empezó a difundirse a partir del siglo XIII. La costumbre se practicaba en la liturgia y en la oración personal. El gesto procede de la forma germánica de rendir homenaje: el vasallo, con las manos juntas así, se presentaba ante su señor y recibía de él el signo externo de la concesión del feudo. A cambio del feudo, el vasallo se comprometía a servir fielmente a su señor.
 
-¿En qué se diferencia el agua bendita del agua corriente?
-    Químicamente en nada. ¡Puede ser agua bendita del grifo! Miremos la oración pronunciada durante la bendición del agua: "Omnipotente, eterno Dios, Tú quieres que por el agua, que sostiene la vida y sirve para la purificación, también nuestras almas sean purificadas y reciban la prenda de la vida eterna, te pedimos, bendice esta agua, con la cual seremos rociados en tu día, Señor. Renueva en nosotros la fuente de tu gracia y protege de todo mal nuestras almas y cuerpos, para que podamos acercarnos a Ti con corazón puro y recibir tu salvación. Por Cristo, nuestro Señor. Amén." El agua bendita "transfiere" esta oración a las personas que la usan.
+¿En qué se diferencia el agua bendita del agua mineral?
+    Químicamente, en nada. ¡Se puede bendecir agua mineral! Fijémonos en la oración que se dice durante la bendición del agua: "Dios todopoderoso y eterno, tú has querido que por medio del agua, que sostiene la vida y sirve para purificar, también nuestras almas fueran purificadas y recibieran la prenda de la vida eterna; dígnate bendecir esta agua, con la que vamos a ser rociados en tu día, Señor. Renueva en nosotros la fuente de tu gracia y defiende de todo mal nuestras almas y nuestros cuerpos, para que podamos acercarnos a ti con un corazón limpio y recibir tu salvación. Por Jesucristo, nuestro Señor. Amén." El agua bendita "traslada" esta oración a las personas que la usan.
 
-¿Tiene para Dios tal significado en qué vaqueros voy a la iglesia?
-    Pregúntale. En serio. Para Dios es importante que distingamos el tiempo festivo del cotidiano, porque Él mismo lo hizo (Creación del Mundo) y nos lo ordenó (decalogo). En nuestra cultura también lo distinguimos mediante el vestido. Para Dios lo más importante es lo que tienes en el corazón. Sin embargo, a veces lo que está afuera puede ayudarnos en lo que está dentro de nosotros. ¿Asocias situaciones que cuando te vistes de traje/hermoso vestido inmediatamente también te sientes más alegre espiritualmente? Es un mecanismo psicológico que conocemos y podemos utilizar para una causa justa.
+¿De verdad le importa tanto a Dios con qué vaqueros voy a la iglesia?
+    Pregúntaselo. En serio. Para Dios es importante que distingamos el tiempo de fiesta del tiempo ordinario, porque él mismo lo hizo (la creación del mundo) y nos lo mandó (el decálogo). En nuestra cultura lo distinguimos también con la ropa. Para Dios lo más importante es lo que tienes en el corazón. Pero a veces lo de fuera puede ayudarnos con lo de dentro. ¿Te suena eso de ponerte un traje o un vestido bonito y sentirte enseguida también más alegre por dentro? Es un mecanismo psicológico que conocemos y que podemos aprovechar para una buena causa.
 
-¿Debo ser bueno porque Dios lo ordena? ¿o tal vez Dios ordena el bien porque es bueno?
-    El bien, la verdad y la belleza son valores universales no relacionados estrictamente con la religión ni mucho menos con la confesión. Para ser una persona buena y decente no necesitamos el mandato del Creador. En base a la pura razón y reflexión filosófica llegamos a que "el bien es bueno". Esto fue escrito en nuestra naturaleza por el Creador.
+¿Debo ser bueno porque Dios lo manda? ¿O más bien Dios manda el bien porque es bueno?
+    El bien, la verdad y la belleza son valores universales, no ligados estrictamente a la religión, y menos aún a una confesión concreta. Para ser una persona buena y decente no necesitamos un mandato del Creador. Con la sola razón y la reflexión filosófica llegamos a que "el bien es bueno". Esto lo inscribió el Creador en nuestra naturaleza.
 
-¿De dónde sabemos que Jesús nació el 25 de diciembre?
-    No lo sabemos. Es una fecha simbólica. El solsticio de invierno es el 21-22 de diciembre. La intuición de los cristianos fue ubicar la celebración del nacimiento del Salvador en el momento en que vemos que los días son cada vez más largos y la luz vence a la oscuridad.
+¿Cómo sabemos que Jesús nació el 25 de diciembre?
+    No lo sabemos. Es una fecha simbólica. El solsticio de invierno es el 21-22 de diciembre. Los cristianos intuyeron que convenía celebrar el nacimiento del Salvador en el momento en que vemos que los días se alargan y la luz vence a la oscuridad.
 
-¿Por qué nos arrodillamos en la mayoría de las oraciones? ¿En qué esta postura es mejor que sentarse?
-    No es mejor. Es cuestión de convención, cultura y nuestra naturaleza. Arrodillarse es expresión en nuestra cultura de enorme entrega de respeto y actitud de amor (¿cómo esperáis que se verán las propuestas de matrimonio? ¿Sin arrodillarse?). La Iglesia occidental gusta de esta postura, porque reconoció que le es cercana. Si tú prefieres orar de pie no hay problema. Esta postura se difundió en la Iglesia junto con el creciente rigorismo - la convicción de qué grandes pecadores somos, cuán indignos del encuentro con Dios. Junto con la profundización en la Iglesia de la conciencia del amor y la misericordia de Dios, que es mayor que nuestro pecado, y que se manifiesta en que Dios mismo entró entre los indignos del encuentro con Él pecadores, aumenta la oración de alabanza, y a ella le conviene más la postura dinámica de pie. La postura sentada favorece la escucha, por eso en tal postura oramos el breviario.
+¿Por qué rezamos de rodillas la mayoría de las oraciones? ¿En qué es mejor esta postura que estar sentados?
+    No es mejor. Es una cuestión de convención, de cultura y de nuestra naturaleza. En nuestra cultura, arrodillarse expresa un enorme respeto y una actitud de amor (¿cómo os imagináis una petición de matrimonio? ¿Sin arrodillarse?). A la Iglesia occidental le gusta esta postura, porque la siente cercana. Si tú prefieres rezar de pie, no hay problema. Esta postura se extendió en la Iglesia junto con un rigorismo creciente: la convicción de lo grandes pecadores que somos y lo indignos que somos de encontrarnos con Dios. A medida que en la Iglesia se profundiza la conciencia del amor y la misericordia de Dios, que es mayor que nuestro pecado y se manifiesta en que Dios mismo vino a estar entre los pecadores, indignos de encontrarse con él, crece la oración de alabanza, y a ella le va mejor la postura dinámica de estar de pie. Estar sentados favorece la escucha; por eso rezamos el breviario sentados.
 
-¿Para qué hacer examen de conciencia si Jesús de todos modos sabe lo que hicimos?
-    Porque el examen de conciencia no es para Jesús solo para nosotros. Nosotros necesitamos detenernos y ver un pedazo de nuestra vida y de alguna manera resumirlo - evaluar, despertar arrepentimiento, sacar conclusiones para el futuro decidiendo cambios. Sin embargo, tenemos experiencia de que Jesús se alegra cuando hacemos esto y nos apoya en ello, porque quiere nuestro bien.
+¿Para qué hacer examen de conciencia si Jesús ya sabe lo que hemos hecho?
+    Porque el examen de conciencia no es para Jesús, sino para nosotros. Somos nosotros quienes necesitamos detenernos, mirar un trozo de nuestra vida y hacer balance: valorar, arrepentirnos, sacar conclusiones para el futuro proponiéndonos cambios. Eso sí, sabemos por experiencia que Jesús se alegra cuando lo hacemos y nos ayuda en ello, porque quiere nuestro bien.
 
-¿De dónde sabemos qué dijo Jesús durante la oración en el Huerto si estaba solo?
-    "Pero el Consolador, el Espíritu Santo, a quien el Padre enviará en mi nombre, Él os enseñará todo* y os recordará todo lo que Yo os he dicho." (Jn 14,26) Dios quiso que conociéramos parte del contenido de esta oración, por eso de manera sobrenatural (cf. "inspiración bíblica") reveló estas palabras a los evangelistas.
+¿Cómo sabemos lo que dijo Jesús durante su oración en el Huerto, si estaba solo?
+    "Pero el Paráclito, el Espíritu Santo, que enviará el Padre en mi nombre, será quien os lo enseñe todo* y os vaya recordando todo lo que os he dicho." (Jn 14,26) Dios quiso que conociéramos parte del contenido de esta oración; por eso reveló estas palabras a los evangelistas de manera sobrenatural (cf. "inspiración bíblica").
 
-¿Cómo Noé metió tantos animales en el arca construida de madera?
-    Lo siento, pero no los metió. El Libro del Génesis es un Libro alegórico en sus primeros 11 capítulos. Es una historia en la que está la Verdad, pero no concerniente a la ciencia y la historia solo a la fe. La historia de Noé habla de que el hombre sigue siendo responsable de toda la creación (recibió esta responsabilidad en el Edén) y no la descuida (literalmente :D). También habla de que Dios a veces pide al hombre cosas que no se pueden abarcar humanamente (¿construir un gran barco en tierra seca?)
+¿Cómo metió Noé tantos animales en un arca de madera?
+    Lo siento, pero no los metió. El libro del Génesis, en sus primeros 11 capítulos, es un libro alegórico. Es un relato que contiene la Verdad, pero no una verdad sobre ciencia e historia, sino sobre la fe. El relato de Noé dice que el hombre sigue siendo responsable de toda la creación (recibió esa responsabilidad en el Edén) y que no la abandona a su suerte, ni siquiera bajo el agua (literalmente :D). Dice también que Dios a veces pide al hombre cosas que humanamente no tienen sentido (¿construir un gran barco en tierra firme?)
 
-¿Por qué tenemos pan eucarístico, y no algo más, por ejemplo, palomitas?
-    El pan es cotidiano y simple. Todos lo necesitan y tienen acceso a él. Dios es precisamente así: quiere estar en la cotidianidad bajo cada casa, y no solo en los palacios. Así lo eligió. Esta señal era muy expresiva para las personas de este círculo cultural (referencia a la Pascua Judía). En Polonia tenemos este aspecto cultural común. El pan es para nosotros lo mismo.
+¿Por qué la Eucaristía es pan y no otra cosa, por ejemplo, palomitas?
+    El pan es cotidiano y sencillo. Todo el mundo lo necesita y tiene acceso a él. Dios es precisamente así: quiere estar en la vida de cada día, en cada casa, y no solo en los palacios. Así lo eligió. Este signo era muy elocuente para las personas de aquel ámbito cultural (referencia a la Pascua judía). En Polonia compartimos este aspecto cultural: el pan significa para nosotros lo mismo.
 
-¿De dónde la fe sabe tanto qué sucede después de la muerte con el hombre?
-    Nos lo dijo el Espíritu Santo, y nosotros lo escuchamos intensamente desde hace 2000 años. Es tiempo suficientemente largo para preguntarle sobre diversos temas. Además nuestro fundador murió y regresó a nosotros. Los apóstoles seguramente le preguntaron "cómo estuvo allí".
+¿Cómo sabe la fe tantas cosas sobre lo que le pasa al hombre después de la muerte?
+    Nos lo ha dicho el Espíritu Santo, y nosotros llevamos 2000 años escuchándolo atentamente. Es tiempo suficiente para preguntarle por muchos temas. Además, nuestro fundador murió y volvió con nosotros. Seguro que los apóstoles le preguntaron "qué tal por allí".
 
 ¿Para qué hacemos la señal de la cruz con agua bendita al entrar a la iglesia?
-    El agua bendita en la iglesia ante todo se refiere al agua del bautismo. La señal de la cruz hecha con ella es recordarnos a nosotros mismos, y a la vez renovar la alianza establecida en el bautismo con Cristo. Confesión de fe, que es condición para vivir fructíferamente la Eucaristía, a la que vamos, o la oración elevada a Dios. También, para recordarnos que entramos a un lugar santo. Simbólicamente lavar lo que no es santo y estar listo para el encuentro con Jesús.
+    El agua bendita de la iglesia remite ante todo al agua del bautismo. La señal de la cruz que hacemos con ella nos recuerda la alianza sellada con Cristo en el bautismo y, a la vez, la renueva. Es una confesión de fe, que es condición para vivir con fruto la Eucaristía a la que vamos o la oración que elevamos a Dios. También sirve para recordar que entramos en un lugar santo: lavar simbólicamente lo que no es santo y estar preparados para el encuentro con Jesús.
 
-¿Por qué en el altar se ponen velas si no se necesita su luz?
-    La luz de la vela simboliza la vigilia, la presencia, y ante todo a Cristo resucitado, que es "la luz del mundo". Tampoco ocultaremos que es simplemente tradición, que nos quedó de los tiempos cuando aún no habíamos dominado la electricidad como humanidad. Nos gustan estas velas, nos ayudan. La vela misma se quema para dar a otros luz y calor - encontramos en esto una verdad importante sobre la vocación de cada uno de nosotros.
+¿Por qué se ponen velas en el altar si no hace falta su luz?
+    La luz de la vela simboliza la vigilancia, la presencia y, sobre todo, a Cristo resucitado, que es "la luz del mundo". Tampoco vamos a ocultar que es sencillamente una tradición que nos ha quedado de los tiempos en que la humanidad aún no había domesticado la electricidad. Nos gustan estas velas, nos ayudan. La vela se consume a sí misma para dar a otros luz y calor: en ello descubrimos una verdad importante sobre la vocación de cada uno de nosotros.
 
-¿Para qué los sacerdotes usan alzacuello? ¡Bah! ¿por qué caminan en "faldas"? :|
-    Lo que el anillo para los cónyuges (muestra la relación, aleja a las personas propensas a buscar pareja de vida) eso el alzacuello para los sacerdotes. Si se trata de caminar en "falda" (en el área de la Iglesia católica llamada básicamente sotana o en el caso del religioso hábito), tenemos algo similar como la institución judicial. El vestido exterioriza nuestra identidad interna: los metaleros caminan en cuero (perdón si soy impreciso en atribuir subculturas), los skinheads de negro y en botas. A veces está relacionado con la tarea cumplida, o función (por ejemplo, uniformes de soldados, o policías). En unas formaciones está sujeto a evolución constante, en otras se detiene en algún momento (cf. guardias que custodian el palacio real en Londres). No conozco la historia completa de la sotana. Espero que en alguna etapa de la historia este vestido se refería directamente a la moda actual. Luego su desarrollo se detuvo y hoy distingue fuertemente a los clérigos de otras personas (cf. togas y pelucas usadas en los tribunales británicos). Así como el alzacuello es una señal legible de que tenemos que ver con una persona clerical - no sirve como candidato a esposo, sirve ayuda en asuntos espirituales.
+¿Para qué llevan alzacuello los curas? ¡Y encima! ¿por qué van con "faldas"? :|
+    El alzacuello es para los sacerdotes lo que la alianza para los esposos (muestra un compromiso y disuade a quienes buscan pareja). En cuanto a ir con "falda" (en el ámbito de la Iglesia católica se llama, en general, sotana o, en el caso de un religioso, hábito), nos pasa algo parecido a lo que ocurre en los tribunales. La ropa expresa nuestra identidad interior: los heavies visten de cuero (perdón si no soy muy preciso al hablar de tribus urbanas) y los skinheads, de negro y con botas militares. A veces está ligada a la tarea o la función que se desempeña (por ejemplo, el uniforme de los soldados o de los policías). En algunos cuerpos evoluciona continuamente; en otros se ha quedado detenida en un momento dado (cf. la guardia del palacio real de Londres). No conozco la historia completa de la sotana. Supongo que en alguna época este vestido seguía directamente la moda del momento. Después su evolución se detuvo y hoy distingue claramente a los clérigos de los demás (cf. las togas y pelucas de los tribunales británicos). Igual que el alzacuello, es un signo claro de que estamos ante un clérigo: no es un candidato a marido y está dispuesto a ayudar en asuntos espirituales.
 
 ¿Qué significa "amén"? ¿Por qué no lo tradujeron al español?
-    del hebr. amen – "que así sea", "fidelidad". Se adoptó muy fuertemente y así quedó. También es genial tener alguna palabra común a pesar de la multitud de idiomas, ¿verdad? Esto construye la unidad entre nosotros. ¿Y por qué no se tradujeron al español palabras como: física, filosofía, música, calculadora, computadora, payaso, paraguas, estudios, sin mencionar palabras "más jóvenes" como chat o pen-drive? Ciertamente hubo tales intentos en el siglo XVIII, pero "no funcionó" porque se reducían más o menos a que siguiendo su rastro hoy diríamos "máquina calculadora" en lugar de "calculadora", o "cerebro electrónico" en lugar de computadora :D
+    del hebr. amen – "así sea", "fidelidad". Arraigó con mucha fuerza y así se quedó. Además, está bien tener alguna palabra común a pesar de la multitud de lenguas, ¿verdad? Eso construye la unidad entre nosotros. ¿Y por qué no se tradujeron al español palabras como física, filosofía, música, calculadora, ordenador, payaso, paraguas o estudios, por no hablar de palabras "más jóvenes", como chat o pendrive? En polaco hubo, de hecho, intentos así en el siglo XVIII, pero "no cuajaron", porque, siguiendo esa línea, hoy diríamos "máquina de contar" en lugar de "calculadora", o "cerebro electrónico" en lugar de "ordenador" :D
 
 ¿Qué sentido tiene decir 50 veces en 30 minutos la misma oración?
-    Decirlo tiene poco sentido; solo tal que se ejercita la dicción. Sin embargo, tras las palabras van las intenciones y la meditación. El rosario permite concentrarse en un pensamiento y buscar en él la respuesta - tiene carácter, se podría decir, meditativo. Pero el rosario no es solo repetir "avemarías" - cada decena es otro Misterio que describe la vida de Cristo - porque a pesar de las apariencias esta oración es muy cristocéntrica de lo cual prueba es "Jesús" en medio de cada "Ave María". Sin embargo, aquí esta vida la consideramos desde la perspectiva de María, que así como nosotros, era una persona común, que todo tuvo que aceptar por la fe.
+    Decirla sin más tiene poco sentido; como mucho, sirve para ejercitar la dicción. Pero tras las palabras van las intenciones y la meditación. El rosario permite concentrarse en un pensamiento y buscar en él una respuesta: tiene, por así decirlo, un carácter meditativo. Pero el rosario no es solo soltar "avemarías" de corrido: cada decena es un Misterio distinto de la vida de Cristo, porque, aunque no lo parezca, esta oración es profundamente cristocéntrica, como lo demuestra el nombre de "Jesús" en el centro de cada Avemaría. Solo que aquí contemplamos esa vida desde la perspectiva de María, que, como nosotros, era una persona normal y tuvo que acogerlo todo por la fe.
 
-¿Cómo es posible que Dios todo lo sabe, y sin embargo yo tengo libre albedrío?
-    Respondió a esto san Agustín y es uno de los frutos más importantes de su vida. Nosotros vivimos en el tiempo, y esto significa que tenemos pasado, presente y futuro. Dios y todo el cielo está fuera del tiempo. Ve simultáneamente el pasado y el futuro. Ve por tanto tu elección actual y la que harás dentro de una hora. El cambio del punto de observación no cambia el hecho de que desde la perspectiva de alguien que vive en el tiempo toma elecciones libres
+¿Cómo es posible que Dios lo sepa todo y que, aun así, yo tenga libre albedrío?
+    Esto lo respondió san Agustín, y es uno de los frutos más importantes de su vida. Nosotros vivimos en el tiempo, y eso significa que tenemos pasado, presente y futuro. Dios y todo el cielo están fuera del tiempo. Ve a la vez el pasado y el futuro. Ve, por tanto, tu elección de ahora y la que harás dentro de una hora. Cambiar el punto de observación no cambia el hecho de que, desde la perspectiva de quien vive en el tiempo, sus elecciones son libres
 
-¿Por qué durante la consagración el monaguillo golpea el gong?
-    Imagínate largos templos en los que la Misa se celebra en latín. El pueblo fiel en este tiempo sin entender mucho ora como sabe a su manera. Con un templo largo y poca iluminación no siempre todos sabían cuál es el momento de la acción litúrgica. Las campanillas o el gong facilitaban el asunto. Nos gustó esto y lo dejamos a pesar de que actualmente en suma se podría renunciar a esto. Sin rodeos: a veces a nosotros mismos nos gusta este gong, porque cuando los pensamientos se van (¡sí! Los cristianos comprometidos no siempre en la Misa están en plena concentración) entonces tal gong lleva en el momento al orden :).
+¿Por qué durante la consagración el monaguillo toca el gong?
+    Imagínate iglesias muy largas en las que la misa se celebra en latín. El pueblo fiel, sin entender gran cosa, reza mientras tanto a su manera, como sabe. En una iglesia larga y con poca luz, no todos sabían siempre en qué momento de la acción litúrgica se estaba. Las campanillas o el gong lo facilitaban. Nos gustó y lo hemos conservado, aunque hoy en día, en realidad, se podría prescindir de ello. Sin rodeos: a veces a nosotros mismos nos gusta ese gong, porque cuando los pensamientos se nos van (¡sí! los cristianos comprometidos no siempre están en misa totalmente concentrados), un gong así nos pone en orden al instante :).
 
 ¿Por qué no puedo ir al cielo con mi perro?
     Porque el perro no tiene alma y no es persona.
 
-¿Para qué le sirven a Dios nuestros templos adornados, si en el cielo seguramente tiene infinitamente más bonito?
-    No le son necesarios. Jesús presentó inequívocamente su punto de vista sobre la opulencia entendida humanamente en el capítulo 6 del Evangelio de san Mateo: "Observad los lirios del campo, cómo crecen: no trabajan ni hilan. Y os digo: ni siquiera Salomón en toda su opulencia estaba vestido como uno de ellos." Construimos templos de esta manera porque hay fieles a quienes esto les ayuda. Queremos dar a Dios así en nuestro entendimiento, lo mejor y más noble (Cf. Jn 12,1-8). Sin embargo, no tenemos dudas de que Dios realmente no quiere nada de nosotros, nos quiere a nosotros.
+¿Para qué quiere Dios nuestros templos tan adornados, si en el cielo seguramente lo tiene todo infinitamente más bonito?
+    No los necesita. Jesús expuso con claridad su punto de vista sobre el lujo, tal como lo entienden los hombres, en el capítulo 6 del Evangelio de san Mateo: "Fijaos cómo crecen los lirios del campo: no trabajan ni hilan. Y os digo que ni Salomón, en todo su esplendor, estaba vestido como uno de ellos." Construimos así los templos porque hay fieles a los que eso les ayuda. Queremos dar a Dios, tal como lo entendemos, lo mejor y lo más noble (cf. Jn 12,1-8). Pero no tenemos ninguna duda de que, en realidad, Dios no quiere nada de nosotros: nos quiere a nosotros.
 
 La fe es un proceso
 ===================
 
-El camino de la fe pasa por muchas preguntas. ¿Cuántas hay que hacer? ¿Cuándo será "suficientemente bien"?
+El camino de la fe pasa por muchas preguntas. ¿Cuántas hay que hacer? ¿Cuándo será "suficiente"?
 
 Leamos:
 
-    | La sabiduría es espléndida e imperecedera:
-    | la percibirán fácilmente quienes la aman,
-    | y la encontrarán quienes la buscan,
-    | porque se anticipa a quienes la desean, dándose a conocer primero.
-    | Quien por ella se levanta al amanecer, no se fatigará,
-    | porque la encontrará sentada a sus puertas.
-    | Reflexionar sobre ella - es la cumbre de la prudencia,
-    | y quien por ella no duerme, pronto se librará de preocupaciones:
-    | porque ella misma recorre y busca a quienes son dignos de ella,
-    | se revela benignamente en los caminos
-    | y sale al encuentro de todos sus proyectos.
-    | Su comienzo más verdadero - es el deseo de aprender,
-    | y el cuidado del aprendizaje - es el amor,
-    | y el amor - es el cumplimiento de sus leyes,
-    | y el respeto de las leyes es garantía de inmortalidad,
-    | y la inmortalidad acerca a Dios.
-    | Así pues el deseo de la Sabiduría conduce al reino.
+    | Radiante e inmarcesible es la sabiduría,
+    | la ven con facilidad los que la aman
+    | y quienes la buscan la encuentran.
+    | Ella misma se da a conocer a los que la desean.
+    | Quien madruga por ella no se cansa:
+    | la encuentra sentada a la puerta.
+    | Meditar en ella es prudencia consumada
+    | y el que vela por ella pronto se ve libre de preocupaciones;
+    | ella misma va de un lado a otro buscando a los que son dignos de ella;
+    | los aborda benigna por los caminos
+    | y les sale al encuentro en cada pensamiento.
+    | Su verdadero comienzo es el deseo de instrucción,
+    | el afán por la instrucción es amor,
+    | el amor es la observancia de sus leyes,
+    | la custodia de las leyes es garantía de inmortalidad
+    | y la inmortalidad acerca a Dios;
+    | por tanto, el deseo de la sabiduría conduce al reino.
 
     -- Sab 6,12-20
 
-* ¿Qué es la sabiduría en el sentido bíblico?
+* ¿Qué es la sabiduría según la Biblia?
 
-* ¿Qué hay que hacer para encontrar la sabiduría? ¿De qué da testimonio el uso de la palabra "buscan"? (la fe es un proceso, algo que dura en el tiempo, no es instantáneo)
+* ¿Qué hay que hacer para encontrar la sabiduría? ¿Qué nos dice el uso de la palabra "buscan"? (la fe es un proceso, algo que se prolonga en el tiempo, no es instantánea)
 
-* ¿Qué significa que "la sabiduría misma recorre y busca a quienes son dignos de ella"? (Dios quiere que tengamos sabiduría. Espera nuestro paso en esta dirección)
+* ¿Qué significa que la sabiduría "misma va de un lado a otro buscando a los que son dignos de ella"? (Dios quiere que tengamos sabiduría. Espera que demos un paso en esa dirección)
 
-Leamos la frase del antiguo pensador cristiano:
+Leamos la frase de un antiguo pensador cristiano:
 
-    "Non nascuntur sed fiunt Christiani!" ("¡No nacemos, sino que nos hacemos cristianos!")
+    "Non nascuntur sed fiunt Christiani!" ("¡Los cristianos no nacen, se hacen!")
 
     Tertuliano
 
 * ¿Cómo entiendes esta frase?
 
-* ¿Por qué la fe es un proceso? ¿Por qué no se puede alcanzar y poner en el estante en la habitación y tener hasta el final de la vida?
+* ¿Por qué la fe es un proceso? ¿Por qué no se puede conseguir de una vez, dejarla en una estantería de tu cuarto y tenerla ahí hasta el final de la vida?
 
-Nos hacemos todo el tiempo y seguiremos haciéndonos cristianos. La fe es un proceso. Requiere esfuerzo consciente y elegir dirección (decisión). De todo esto hablamos desde ayer para ahora poder mirarlo plenamente conscientes. Este proceso comienza como cualquiera: desde el primer paso. La fe abrirá ante nosotros sus misterios.
+Nos vamos haciendo cristianos continuamente y lo seguiremos haciendo. La fe es un proceso. Requiere un esfuerzo consciente y tomar una dirección (una decisión). De todo esto venimos hablando desde ayer, para poder mirarlo ahora con plena conciencia. Este proceso empieza como todos: con el primer paso. La fe nos irá desvelando sus misterios.
 
-Cuando se conoce la fe se rompen ciertas falsas ideas. Similarmente como en el caso de revelar tarjetas hoy en el encuentro. La verdad libera, porque permite entender y creer, y no solo "seguir ciegamente".
+Cuando uno va conociendo la fe, se derrumban algunas ideas falsas, igual que hoy en el encuentro al dar la vuelta a las tarjetas. La verdad libera, porque permite entender y creer, y no solo "seguir a ciegas".
 
 Leamos:
 
-    Cuando alguien afirma que es no creyente, le pregunto: ¿cómo se ve ese Dios en quien no crees? Y cuando esa persona describe a Dios en quien no cree, a menudo debo felicitarlo con alivio: Dios te lo pague, que no crees en tal Dios. En tal Dios tampoco creo yo
+    Cuando alguien me dice que no es creyente, le pregunto: ¿cómo es ese Dios en el que no crees? Y cuando me describe al Dios en el que no cree, a menudo tengo que felicitarle con alivio: gracias a Dios que no crees en un Dios así. En ese Dios tampoco creo yo
 
-    p. Tomáš Halík
+    Padre Tomáš Halík
 
-* ¿Cómo hasta ahora cambió tu mirada sobre la fe y Dios?
+* ¿Cómo ha cambiado hasta ahora tu manera de ver la fe y a Dios?
 
-* ¿Estás abierto a que algo más cambie?
+* ¿Estás abierto a que cambie algo más?
 
-* ¿Cuál puede ser tu primer paso en esta dirección?
+* ¿Cuál puede ser tu primer paso en esa dirección?
 
-El primer paso puede ser elegir una pregunta y decirla a Dios hoy en la oración vespertina. Muchas personas se concentran en escuchar de Dios necesariamente alguna respuesta. Es comprensible. Esperamos que después del encuentro de hoy antes de comenzar a esperar de Dios que nos responda sobre diversos temas unos minutos reflexionemos qué pregunta queremos hacerle y por qué.
+El primer paso puede ser elegir una pregunta y planteársela a Dios hoy en la oración vespertina. Muchas personas se centran en conseguir a toda costa que Dios les dé alguna respuesta. Es comprensible. Esperamos que, después del encuentro de hoy, antes de empezar a esperar que Dios nos responda sobre distintos temas, dediquemos unos minutos a pensar qué pregunta queremos hacerle y por qué.
 
 Aplicación y oración
 ====================
 
-Hablar con una persona del retiro sobre el tema de una pregunta relacionada con la fe que te haces. Puede ser un compañero o compañera, puede ser animador o sacerdote. No se trata de que la otra persona te responda cantando a esta pregunta solo del mismo compartir esto.
+Hablar con alguien del retiro sobre alguna pregunta relacionada con la fe que os planteáis. Puede ser un compañero o una compañera, un animador o un sacerdote. No se trata de que la otra persona os dé una respuesta brillante, sino simplemente de compartirlo.
 
-Para las personas que se preparan para la confirmación recomiendo adicionalmente tal pregunta:
+Para quienes se preparan para la confirmación, recomiendo además esta pregunta:
 
-* ¿En qué después de la confirmación me diferenciaré de mí antes de la confirmación?
+* ¿En qué me diferenciaré, después de la confirmación, de quien era antes de ella?
