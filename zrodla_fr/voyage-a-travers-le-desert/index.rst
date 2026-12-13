@@ -1,16 +1,16 @@
 Voyage à travers le désert
 ##########################
 
-Date de création des plans :
+Date de création des schémas :
     Printemps 2009
 Lieu de la première retraite :
     Babice, diocèse de Gliwice
-Lieu de création des plans :
+Lieu de création des schémas :
     Archidiocèse de Katowice
 Groupe cible :
     Retraite ouverte pour les personnes de 16 à 23 ans
 Description de la retraite :
-    Retraite de Carême sur l'expérience de la difficulté et du vide dans le chemin de vie. Adressée aux personnes plus âgées - principalement des étudiants. Le moment culminant de la retraite était le Chemin de Croix le samedi à l'aube, qui s'est déroulé dans un silence total. C'était une expérience d'immobilité, de silence, de désert pour les participants. Sur la base de cette expérience, nous avons construit la suite de la retraite. L'expérience du désert nous oblige à nous poser des questions, et celles-ci à prendre des décisions. Le désert surprend même s'il pourrait sembler être le plus prévisible. Il est difficile d'être persévérant dans les expériences que la vie nous donne, la décision de durer entraîne diverses conséquences pour nous. Ces conséquences ne doivent cependant pas être effrayantes - il ne s'agit pas d'avoir la capacité de les diminuer, mais la capacité de les regarder différemment.
+    Retraite de Carême sur l'expérience de la difficulté et du vide dans le chemin de vie. Elle s'adressait à des personnes plus âgées - principalement des étudiants. Le moment culminant de la retraite était le chemin de croix du samedi à l'aube, qui s'est déroulé dans un silence total. C'était une expérience d'immobilité, de silence, de désert pour les participants. Sur la base de cette expérience, nous avons construit la suite de la retraite. L'expérience du désert nous oblige à nous poser des questions, et celles-ci à prendre des décisions. Le désert surprend, alors qu'il pourrait sembler ce qu'il y a de plus prévisible. Il est difficile de persévérer dans les épreuves que la vie nous apporte ; la décision de tenir bon entraîne pour nous diverses conséquences. Ces conséquences ne sont cependant pas forcément effrayantes - il ne s'agit pas d'être capables de les diminuer, mais d'être capables de les regarder autrement.
 
 .. only:: html
 
