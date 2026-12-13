@@ -14,7 +14,7 @@ Pendant la rencontre, nous travaillons selon deux dynamiques.
 
 La première consiste à apporter des boîtes fermées. Pendant la rencontre, tu les ouvriras successivement et tu en sortiras des objets - **sans commentaire**. À chacun sera collée une petite étiquette dont nous ne lirons le contenu qu'à la toute fin. Nous voulons ainsi éveiller chez les participants l'expérience de la curiosité pour ce qui se trouve « derrière l'horizon », leur rappeler que, par nature, nous sommes des explorateurs et que les traces de pas mènent plus loin que la pensée. Cette dynamique devient l'icône de toute la rencontre - une seconde ligne d'action, parallèle, qui travaille au niveau des émotions et de l'intuition.
 
-La deuxième dynamique est un exercice personnel de travail sur une ligne du temps (décrit en détail dans le plan). Chaque participant regarde individuellement l'histoire de sa foi et découvre le processus d'élargissement progressif de sa compréhension de Dieu.
+La deuxième dynamique est un exercice personnel de travail sur une ligne du temps (décrit en détail dans le schéma). Chaque participant regarde individuellement l'histoire de sa foi et découvre le processus d'élargissement progressif de sa compréhension de Dieu.
 
 Alef
 ====
@@ -90,7 +90,7 @@ Nous voulons que les autres nous donnent de l'espace. Il n'y a pas, d'un côté,
 Notre élargissement
 ===================
 
-Lisons une telle thèse :
+Lisons cette thèse :
 
 *Si « Alef » répond à la question « pourquoi ? », alors « Bet » nous dit « comment ? ».*
 
@@ -121,7 +121,7 @@ Quelqu'un pourrait dire : « pourquoi aller vers l'inconnu dans de telles condit
 Déconstruction et reconstruction
 ================================
 
-C'est un grand courage. Abram accepte de « casser » quelque chose qui fonctionne bien. C'est l'accord donné à la « déconstruction » pour qu'il y ait ensuite « reconstruction ». Seule une personne animée d'une grande espérance peut faire cela - avec la conviction que ce qui viendra plus tard sera encore meilleur que ce qui est maintenant.
+Cela demande un grand courage. Abram accepte de « casser » quelque chose qui fonctionne bien. C'est l'accord donné à la « déconstruction » pour qu'il y ait ensuite « reconstruction ». Seule une personne animée d'une grande espérance peut faire cela - avec la conviction que ce qui viendra plus tard sera encore meilleur que ce qui est maintenant.
 
 *L'animateur ouvre la « boîte 5 » et en sort une feuille avec un texte. Dessus, une inscription cachée : « Reconstruction ».*
 
@@ -145,7 +145,7 @@ Lisons :
 
 Lisons :
 
-    « Demande pour toi un signe au Seigneur ton Dieu, au fond du séjour des morts ou tout là-haut dans les hauteurs. » Mais Achaz répondit : « Je n'en demanderai pas et je ne mettrai pas le Seigneur à l'épreuve. » Alors Isaïe dit : « Écoutez donc, maison de David ! Est-ce trop peu pour vous de fatiguer les hommes, pour que vous fatiguiez aussi mon Dieu ? C'est pourquoi le Seigneur lui-même vous donnera un signe : voici que la jeune femme est enceinte, elle enfantera un fils et lui donnera le nom d'Emmanuel. »
+    « Demande pour toi un signe au Seigneur ton Dieu, au fond du séjour des morts ou tout là-haut dans les hauteurs. » Mais Achaz répondit : « Je n'en demanderai pas et je ne mettrai pas le Seigneur à l'épreuve. » Alors Isaïe dit : « Écoutez donc, maison de David ! Est-ce trop peu pour vous de fatiguer les hommes, pour que vous fatiguiez aussi mon Dieu ? C'est pourquoi le Seigneur lui-même vous donnera un signe : voici que la vierge est enceinte, elle enfantera un fils, qu'elle appellera Emmanuel. »
 
     -- Is 7,11-14
 
@@ -155,7 +155,7 @@ Lisons :
 
 Nous avons ainsi évoqué aujourd'hui sept appellations de Dieu : Elohim (Dieu), YHWH (Je suis), Adonaï (Seigneur), El Shaddaï (Tout-Puissant), Jireh (Celui qui pourvoit), Rapha (Guérisseur), Emmanuel (Dieu avec nous).
 
-- Combien de désignations différentes de Dieu utilises-tu concrètement dans ta prière ?
+- Combien d'appellations différentes de Dieu utilises-tu concrètement dans ta prière ?
 - Qu'apporte le fait d'en employer plusieurs ?
 
 Faisons maintenant un exercice. Ouvrez le carnet (page 42). Traçons une échelle sur un axe, en marquant 0 an à gauche et votre âge actuel à droite. Réfléchissons maintenant au moment où nous avons connu tel ou tel « aspect de Dieu ». « Connu » au sens biblique !
@@ -168,7 +168,7 @@ Lisons :
 
 *L'animateur ouvre la « boîte 7 » et en sort une tranche de bon pain. Dessus, une inscription cachée : « Expérience ».*
 
-Dans l'original hébreu, le mot « דַּעַת » (daʿat), traduit par « connaissance », désigne l'intégration du savoir, de la relation, de l'expérience et de l'action. C'est un savoir « vécu », et pas seulement lu dans un livre. Nous n'avons pas besoin d'inscrire toutes les désignations - seulement celles que nous avons réellement « connues ».
+Dans l'original hébreu, le mot « דַּעַת » (daʿat), traduit par « connaissance », désigne l'intégration du savoir, de la relation, de l'expérience et de l'action. C'est un savoir « vécu », et pas seulement lu dans un livre. Nous n'avons pas besoin d'inscrire toutes les appellations - seulement celles que nous avons réellement « connues ».
 
 *L'animateur laisse du temps pour faire l'exercice.*
 
@@ -183,7 +183,7 @@ Prendre soin de l'espace
 
 *L'animateur arrache les petites étiquettes des objets posés sur la table. Toutes sauf trois. Il laisse un peu de temps pour que le groupe réagisse spontanément. Si quelqu'un décolle de lui-même les trois étiquettes manquantes, qu'il en soit ainsi.*
 
-N'abdiquons pas devant la responsabilité de l'espace autour de nous - celui qui nous a déjà été confié comme celui qui nous sera confié plus tard. Ne restons pas assis dans notre Ur en Chaldée. Laissons-nous conduire vers de nouveaux territoires qui nous attendent. L'espace, ce ne sont pas seulement des mètres carrés. Ce sont des relations. C'est une manière de penser. Ce sont les limites que nous nous sommes imposées nous-mêmes. Ce sont nos convictions sur qui est « dedans » et qui est « dehors ».
+N'abdiquons pas notre responsabilité pour l'espace qui nous entoure - celui qui nous a déjà été confié comme celui qui nous sera confié plus tard. Ne restons pas assis dans notre Ur en Chaldée. Laissons-nous conduire vers de nouveaux territoires qui nous attendent. L'espace, ce ne sont pas seulement des mètres carrés. Ce sont des relations. C'est une manière de penser. Ce sont les limites que nous nous sommes imposées nous-mêmes. Ce sont nos convictions sur qui est « dedans » et qui est « dehors ».
 
 Toute prière qui invoque l'Esprit Saint porte en elle un certain « risque ». Le risque que l'Esprit vienne - et commence à élargir notre cœur plus loin que nous ne l'avions prévu. Qu'il commence à remettre en question nos frontières. Qu'il nous montre des personnes que nous évitions jusque-là. Qu'il ébranle ce que nous bâtissions depuis des années.
 
@@ -211,6 +211,6 @@ Pierre arrive avec des doutes, commence un long exposé, se prépare lui-même e
 Application
 ===========
 
-Trouve quelqu'un avec qui tu prendras la main et, ensemble, faites un pas en avant.
+Trouve quelqu'un dont tu prendras la main, et faites ensemble un pas en avant.
 
 Ce n'est pas une blague. Vers l'horizon !

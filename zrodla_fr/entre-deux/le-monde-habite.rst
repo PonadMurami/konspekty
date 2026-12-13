@@ -6,7 +6,7 @@ Rencontre 1. - Le monde habité
 Introduction pour l'animateur et objectifs
 ==========================================
 
-La rencontre du vendredi a pour but de créer la communion dans le petit groupe. Elle s'articule autour de Dieu, qui crée pour nous un espace et nous appelle en même temps à le découvrir. Elle a en grande partie un caractère de partage et se divise en deux grands blocs : l'espace connu et l'espace inconnu. **Pour l'activation qui aide le groupe à faire connaissance, il faudra des photographies de paysages, qui seront remises aux animateurs avant le début de la rencontre.** Les questions du plan ne sont qu'une proposition de direction : nous laissons à l'intuition de l'animateur le choix de celles qui porteront le plus de fruit dans un groupe donné (nous n'aurons pas le temps d'aborder toutes les questions ;)). La rencontre a lieu juste avant la prière du soir ; elle y conduit donc par son contenu comme par sa forme.
+La rencontre du vendredi a pour but de créer la communion dans le petit groupe. Elle s'articule autour de Dieu, qui crée pour nous un espace et nous appelle en même temps à le découvrir. Elle a en grande partie un caractère de partage et se divise en deux grands blocs : l'espace connu et l'espace inconnu. **Pour l'activité qui aidera le groupe à faire connaissance, il faudra des photographies de paysages, qui seront remises aux animateurs avant le début de la rencontre.** Les questions du schéma ne sont qu'une proposition de direction : nous laissons à l'intuition de l'animateur le choix de celles qui porteront le plus de fruit dans un groupe donné (nous n'aurons pas le temps d'aborder toutes les questions ;)). La rencontre a lieu juste avant la prière du soir ; elle y conduit donc par son contenu comme par son application.
 
 Introduction
 ============
@@ -22,7 +22,7 @@ Dès que nous aurons trouvé la salle où se déroulera la rencontre, encourageo
 L'espace connu
 ==============
 
-Nous commençons cette première rencontre par un long passage sur la création du monde. Ce sera l'ouverture de toute la retraite et de cette rencontre. Nous voulons contempler à nouveau le Créateur divin et regarder encore une fois le monde - celui qui a été fait pour nous et qui nous a été confié avec sollicitude. Le cœur de cette partie est de prendre conscience que c'est moi - l'être humain - qui suis enfant dans le monde créé par Dieu. Tout le monde a été créé et soigné avec attention pour que je puisse grandir et agir. Les parents vivent quelque chose de très semblable pendant la grossesse et après la naissance de l'enfant. Ils offrent l'espace de leur maison - souvent un bureau ou une chambre - pour que leur enfant puisse grandir. C'est la belle intuition d'un parent qui crée un espace par amour.
+Nous commençons cette première rencontre par un long passage sur la création du monde. Ce sera l'ouverture de toute la retraite et de cette rencontre. Nous voulons contempler à nouveau le Créateur divin et regarder encore une fois le monde - celui qui a été fait pour nous et qui nous a été confié avec sollicitude. Le cœur de cette partie est de prendre conscience que c'est moi - l'être humain - qui suis enfant dans le monde créé par Dieu. Le monde entier a été créé et soigné avec attention pour que je puisse grandir et agir. Les parents vivent quelque chose de très semblable pendant la grossesse et après la naissance de l'enfant. Ils offrent l'espace de leur maison - souvent un bureau ou une chambre - pour que leur enfant puisse grandir. C'est la belle intuition d'un parent qui crée un espace par amour.
 
 Lisons : Gn 1,1-31
 
@@ -46,7 +46,7 @@ Questions pour aller vers l'essentiel (librement pour le groupe) :
 
 **Dans ma vie :**
 
-- Quel est mon espace quotidien ? Où suis-je *chez moi*, vraiment *à ma place* ?
+- Quel est mon espace quotidien ? Où suis-je « habitant », chez moi ?
 - Dans quelle sphère Dieu me construit-il une « maison » ? Quel rôle Dieu joue-t-il dans cet espace ? Et moi, quel rôle y ai-je ?
 - Qu'est-ce que Dieu a construit dans ma vie « en commençant par le toit », de façon contre-intuitive ?
 - Quel espace, dans ma vie, est encore « en chantier » ? Quelle est mon attitude dans le temps de l'attente ?
@@ -93,7 +93,7 @@ Très souvent, nous ressentons le besoin de nommer ce qui n'a pas encore de nom,
 
 **Les apôtres (Mt 4,18-22)**
 
-    « Comme il marchait le long de la mer de Galilée, il vit deux frères, Simon, appelé Pierre, et son frère André, qui jetaient leurs filets dans la mer ; car c'étaient des pêcheurs. Il leur dit : “Venez à ma suite, et je vous ferai pêcheurs d'hommes.” Aussitôt, laissant leurs filets, ils le suivirent. Plus loin, il vit deux autres frères, Jacques, fils de Zébédée, et Jean son frère, dans la barque avec leur père Zébédée, en train de réparer leurs filets. Il les appela. Aussitôt, laissant la barque et leur père, ils le suivirent. »
+    « Comme il marchait le long de la mer de Galilée, il vit deux frères, Simon, appelé Pierre, et son frère André, qui jetaient leurs filets dans la mer ; car c'étaient des pêcheurs. Il leur dit : “Venez à ma suite, et je vous ferai pêcheurs d'hommes.” Aussitôt, laissant leurs filets, ils le suivirent. »
 
     -- Mt 4,18-22
 
