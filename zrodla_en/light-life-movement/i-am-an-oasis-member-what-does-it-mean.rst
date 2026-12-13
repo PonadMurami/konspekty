@@ -6,74 +6,74 @@ Meeting 2 - I am an Oasis Member - What Does It Mean?
 Meeting Goal
 ============
 
-Do not make this a list of rules to implement, but a sharing meeting. Taking up reflection on the quality of our being in the Movement.
+Not to turn this into a list of rules to follow, but to make it a sharing meeting. To reflect on the quality of our life in the Movement.
 
-Wondering on what basis we base our own identity.
+To consider what we base our own identity on.
 
-Analogy: Our gift consists of several parts. We need to try to understand each of them, their roles, to know what we got. When the first joy associated with the fact of receiving something ceases, we ask: what is this gift for?
+Analogy: our present is made up of several parts. We need to try to understand each of them and its role in order to know what we have been given. When the first joy of receiving something fades, we ask: what is this present for?
 
 Prayer
 ======
 
-Adapted to the possibilities of the group.
+Adapted to what the group is able to do.
 
 What Does It Mean to Be an Oasis Member? – Theory
 =================================================
 
-* *We write down on a large sheet of paper elements of life associated with being an Oasis member*
+* *On a large sheet of paper we write down the elements of life connected with being an Oasis member*
 
-Probable answers: Tent of Meeting, Eucharist, Retreats, Krościenko, small group, Fr. Blachnicki, service to the parish, charism, congregations, Second Vatican Council
+Likely answers: Tent of Meeting, Eucharist, retreats, Krościenko, small group, Fr. Blachnicki, service to the parish, charism, congregations, Second Vatican Council
 
-(important to list as many of these things as possible)
+(it is important to list as many of these things as possible)
 
 What Does It Mean to Be an Oasis Member? – Sharing Life
 =======================================================
 
-Since the meetings have a sharing character now, we also want to share our life.
+Since these meetings are about sharing, now we too want to share our life.
 
-The animator in a suitable (previously chosen) place stretches a string on the ground (at least 3 meters) and marks 3 points on it:
+In a suitable (previously chosen) place, the animator lays a string on the ground (at least 3 meters long) and marks 3 points on it:
 
 .. image:: arrow.*
    :align: center
 
-*We read successively "Oasis" elements (from the sheet) and participants stand "on the axis". Then everyone answers why they chose this particular place. While speaking, others can change their place.*
+*We read out the "Oasis" elements (from the sheet) one by one, and participants take their places "on the line". Then each person explains why they chose that particular spot. While someone is speaking, the others may change their places.*
 
 Reflection on the Quality of One's Own Experience of the Movement
 =================================================================
 
-*Let's wonder if we felt worse having to stand closer to the "minus"? (individually, not on the forum)*
+*Let us consider whether we felt worse when we had to stand closer to the "minus" (individually, not out loud in the group).*
 
-Sometimes it just is like that. It is important to distinguish things that are "optional" and which are basic. Another matter is that one probably cannot avoid the fact that at certain moments of our life (shorter or longer) certain things will be "indifferent" to us. The most important thing, however, is our attitude! Do we try to do something about it, do we try to persevere.
+Sometimes that is just how it is. It is important to distinguish between things that are "optional" and things that are fundamental. Besides, we probably cannot avoid certain things becoming "indifferent" to us at certain (shorter or longer) periods of our life. What matters most, though, is our attitude! Are we trying to do something about it, are we trying to persevere?
 
 Hypothesis:
-    *"It would be much worse if instead of admitting to ourselves that something is "on the minus" we threw these things out of consciousness trying to delude ourselves that everything is on the plus"*
+    *"It would be much worse if, instead of admitting to ourselves that something is "in the minus", we pushed these things out of our awareness, trying to fool ourselves that everything is in the plus"*
 
-* Do you agree with this sentence? Can we write down a "list of consequences" of such "throwing out"?
+* Do you agree with this statement? Can we write down a "list of consequences" of such "pushing out"?
 
-We create a list together on some sheet. Here are example things that can be found on it:
+Together we make a list on a sheet of paper. Here are some examples of what might be on it:
 
-1. First of all, we then eliminate some points totally from life which were created for our good
-2. Throwing out sooner or later returns (because others did not throw out) which can provoke living in hypocrisy (yes, yes.....I do the Tent of Meeting everyday for an hour and a half)
-3. Without awareness of things we need to work on, there is practically no possibility that we will not fall into Pride
+1. Above all, we then cut out of our life completely some elements that were created for our good
+2. What we push out comes back sooner or later (because others have not pushed it out), which can lead to living a lie (oh yes, yes.....I do the Tent of Meeting every day for an hour and a half)
+3. Without being aware of the things we need to work on, it is practically impossible not to fall into Pride
 
-The parable of the elephant and the blind men (origin 2000 years before Christ) which teaches us about the consequences of "choosing" elements from the whole:
+The parable of the elephant and the blind men (dating from 2000 years before Christ), which teaches us about the consequences of "picking and choosing" elements from the whole:
 
-    Three blind men wanted to know what an elephant is. One grabbed the ear and stated: "the elephant is like a cabbage leaf". The second embraced his leg with his hands and said: "the elephant is like a tree trunk". The third grabbed the elephant by the tail and said: "the elephant is like a rope". Then – as the parable says – they started to argue, and shouting: "the elephant is such and such", they threw themselves at each other and started to beat each other with fists.
+    Three blind men wanted to find out what an elephant is. One grabbed its ear and declared: "an elephant is like a cabbage leaf". The second put his arms around its leg and said: "an elephant is like a tree trunk". The third grabbed the elephant by the tail and said: "an elephant is like a rope". Then - as the parable says - they began to quarrel, and shouting "an elephant is like this and like that", they threw themselves at one another and started hitting each other with their fists.
 
 On What Do We Build Our Own Identity?
 =====================================
 
-Let's ask:
+Let us ask:
 
-* Where did we get these elements that we listed at the very beginning? From the Internet? Did we remember what our animators said once? From books? **From experience?**
+* Where did we get the elements we listed at the very beginning? From the Internet? Did we remember what our animators once said? From books? **From experience?**
 
-Identity is an important matter. We should therefore "be careful" on what basis we build it. This is the moment to share how widely (so safely) we reach for sources.
+Identity is an important matter. So we should "be careful" about what we build it on. This is the moment to share how widely (and so how safely) we draw on the sources.
 
-* Is there a desire in us to discover who we are to be? Do we try to deepen this identity of ours or do we assume "that it is better than the others anyway"?
+* Is there a desire in us to discover who we are meant to be? Do we try to deepen this identity of ours, or do we assume "that it is better than the others anyway"?
 
-* Do we realize that one has to discover? That not everything is given on paper. That "it is not created to the end" and many things are waiting for cooperation with us?
+* Do we realize that we need to discover? That not everything is set down on paper? That "it is not completely finished" and many things are waiting for us to cooperate?
 
 Application
 ===========
 
-Each of the participants tries to designate them for themselves.
+Each participant tries to work out their own.
