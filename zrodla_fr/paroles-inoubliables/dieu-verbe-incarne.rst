@@ -126,7 +126,7 @@ Nous entendons tous les mêmes paroles de Dieu. Chacun de nous vit dans le même
 
 **Exercice**
 
-.. note:: Cet exercice n'est rien d'autre qu'un Vasteras avancé avec une touche artistique ;)
+.. note:: Cet exercice n'est rien d'autre qu'un Västerås avancé avec une touche artistique ;)
 
 Nous allons maintenant essayer de préparer une "carte des mots". Chacun de vous recevra le même passage. Nous allons essayer de le recopier, mais "à notre manière" - en changeant sa forme graphique, mais pas son contenu.
 

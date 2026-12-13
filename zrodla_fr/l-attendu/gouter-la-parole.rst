@@ -24,7 +24,7 @@ Nous commençons par demander aux participants si l'une des lectures écoutées 
 
 Ensuite, nous demandons à chacun de choisir justement la lecture qui, d'une manière ou d'une autre, l'attire le plus. Nous voulons la regarder de plus près. Demeurer un moment avec cette Parole. La méditer et même la "toucher". En faire l'expérience. On peut le faire de plusieurs manières. Présentons-en maintenant quelques-unes.
 
-**Méthode Vasteras**
+**Méthode Västerås**
 
 Cette méthode consiste à lire un passage donné et à y marquer les pensées qui :
 
