@@ -174,7 +174,7 @@ No Evangelho segundo são Marcos lemos a história de alguém que se deparou com
 
     -- Mc 10,17-22
 
-Interpretemos este fragmento com a ajuda do quadro pintado por Heinrich Hoffmann.
+Interpretemos este fragmento com a ajuda do quadro pintado por Heinrich Hofmann.
 
 .. image:: bogaty.jpg
    :align: center
@@ -217,7 +217,7 @@ Leiamos:
     | Bem-aventurados os que sofrem perseguição por amor da justiça, porque deles é o reino dos Céus.
     | Bem-aventurados sereis, quando, por minha causa, vos insultarem, vos perseguirem e, mentindo, disserem todo o mal contra vós. Alegrai-vos e exultai, porque é grande nos Céus a vossa recompensa. Assim perseguiram os profetas que vos precederam.
 
-    -- Mt 5,3-11
+    -- Mt 5,3-12
 
 Se aderes a algum clube, aceitas todas as suas regras, e não escolhes apenas as que mais te convêm (nada de "self-service" religioso).
 Na oração da noite de hoje pediremos a graça de conseguirmos pôr em prática na vida aquilo de que falámos no encontro. O indicador mais básico de um compromisso radical e sério na fé são os 10 mandamentos. A oração de hoje será a entrega a Deus da nossa resolução de empreender a vida radical do Evangelho.

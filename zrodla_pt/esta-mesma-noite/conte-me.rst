@@ -92,7 +92,7 @@ Ez 16,8
 Ez 37,14
     Infundirei em vós o meu espírito e revivereis; e estabelecer-vos-ei na vossa terra, e sabereis que Eu, o Senhor, o disse e o farei - oráculo do Senhor Deus.
 
-Sir 4,29
+Is 40,31
     Mas os que confiam no Senhor renovam as suas forças, têm asas como as águias, correm sem se cansar, caminham sem se fatigar.
 
 Lv 19,10

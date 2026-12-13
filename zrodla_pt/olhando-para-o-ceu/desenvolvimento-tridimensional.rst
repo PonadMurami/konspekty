@@ -80,7 +80,7 @@ Lista de emergência:
 
 * "A vida sem quantidade suficiente de trabalho e ação está exposta a diversos perigos espirituais" (São Bento)
 
-* "Quão preciosa coisa é a nossa saúde, de que gozamos. Penso que devemos colocá-la ao serviço daqueles que não a têm." (Beato Pier-Giorgio Frassati)
+* "Quão preciosa coisa é a nossa saúde, de que gozamos. Penso que devemos colocá-la ao serviço daqueles que não a têm." (Beato Pier Giorgio Frassati)
 
 * Acontece que um confessor prudente aconselha o penitente a procurar aconselhamento psicológico.
 

@@ -169,7 +169,7 @@ Leiamos uma história bem conhecida:
 
 	Enquanto assim falavam, Jesus apresentou-se no meio deles e disse-lhes: «A paz esteja convosco!» Espantados e cheios de medo, julgavam ver um espírito. Disse-lhes Ele: «Porque estais perturbados e porque se levantam dúvidas nos vossos corações? Vede as minhas mãos e os meus pés: sou Eu mesmo; tocai-me e vede: um espírito não tem carne nem ossos, como vedes que Eu tenho.» Dito isto, mostrou-lhes as mãos e os pés. **E como eles, na sua alegria, não queriam acreditar e estavam admirados**, perguntou-lhes: «Tendes aí alguma coisa que se coma?» Deram-lhe um bocado de peixe assado; e Ele tomou-o e comeu diante deles. (...) Então, prostrando-se diante d'Ele, voltaram para Jerusalém, **cheios de alegria**. E estavam continuamente no templo a bendizer a Deus.
 
-	-- Lc 24,36-42.52-53
+	-- Lc 24,36-43.52-53
 
 Lembramo-nos da situação em que estão os apóstolos depois da morte do Mestre. Sabem que deveria ser diferente, mas sentem-se impotentes. Não veem sentido nos acontecimentos.
 

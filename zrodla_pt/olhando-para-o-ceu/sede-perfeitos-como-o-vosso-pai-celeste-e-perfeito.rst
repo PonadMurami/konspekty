@@ -146,7 +146,7 @@ Por que sinais se pode reconhecer o carisma de vida? - exercício.
 * Quem não lutou pelas relações, é um canalha. (Pe. Jan Kaczkowski)
 * Se O compreendes, não é Deus (Santo Agostinho)
 * Não sejas cristão porque é preciso. Porque foste educado assim. Porque outros são. Porque é tradição. Sê cristão porque assim o escolhes. (Adam Szustak OP)
-* Deus dividiu muito bem a nossa vida, entrelaçando períodos de alegria com tempos de seriedade. (Beato Pierre-Giorgio Frassati)
+* Deus dividiu muito bem a nossa vida, entrelaçando períodos de alegria com tempos de seriedade. (Beato Pier Giorgio Frassati)
 * E nós, tomados pelo amor e cheios de grande temor, supliquemos ao Senhor ajuda, quando o golpe inimigo nos ameaça. (Liturgia das Horas)
 * Torna-Te, Jesus, para a alma alegria da Páscoa eterna e a nós, ressuscitados pelo Teu poder, junta ao Teu cortejo. (Liturgia das Horas)
 * Soberano poderoso, Deus fiel, na Tua mão seguras os destinos do mundo, adornas a manhã com o brilho do sol e dás calor ao meio-dia. (Liturgia das Horas)

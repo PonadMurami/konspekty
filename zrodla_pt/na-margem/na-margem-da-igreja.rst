@@ -105,7 +105,7 @@ Leiamos:
 
     Este mandamento que hoje te imponho não está acima das tuas forças nem fora do teu alcance. Não está no céu, para que digas: «Quem subirá por nós ao céu, para no-lo buscar e no-lo fazer ouvir, a fim de o pormos em prática?» Não está para além do mar, para que digas: «Quem atravessará por nós o mar, para no-lo buscar e no-lo fazer ouvir, a fim de o pormos em prática?» Esta palavra está perto de ti, está na tua boca e no teu coração, para que a possas pôr em prática.
 
-    -- Dt 30, 11-16
+    -- Dt 30, 11-14
 
 * Qual é a causa da minha felicidade na Igreja?
 
@@ -133,7 +133,7 @@ Leiamos:
     | porque deles é o reino dos Céus.
     | Bem-aventurados sereis, quando, por minha causa, vos insultarem, vos perseguirem e, mentindo, disserem todo o mal contra vós. Alegrai-vos e exultai, porque é grande nos Céus a vossa recompensa».
     |
-    | -- Mt 5,3-12
+    | -- Mt 5,2-12
 
 Logo a seguir, Jesus fala aos discípulos da tarefa deles:
 

@@ -7,7 +7,7 @@ Objetivos
 =========
 
 1. Estamos hoje na parte "agir" da nossa Revisão Evangélica de Vida. O encontro **deve terminar com resoluções ou decisões concretas**. De outro modo o nosso esforço não dará frutos.
-2. Os participantes **devem ver que a comunidade da Igreja é real** e ao alcance da mão. Devo ver a realidade concreta de realização do meu caminho de Filho do Trovão.
+2. Os participantes **devem ver que a comunidade da Igreja é real** e ao alcance da mão. Devem ver a realidade concreta de realização do seu caminho de Filho do Trovão.
 3. Vencer a resistência a anunciar o Evangelho - **cada um dos participantes tenta dar testemunho perante o grupo**. Para quem o faz pela primeira vez na vida, será esta a experiência principal do encontro.
 
 Observações para o animador
@@ -213,7 +213,7 @@ Leiamos:
 
     Disse-lhes: «Ide por todo o mundo e pregai o Evangelho a toda a criatura. Quem acreditar e for batizado será salvo; mas quem não acreditar será condenado. Eis os milagres que acompanharão os que acreditarem: expulsarão os demónios em meu nome; falarão novas línguas; se pegarem em serpentes ou beberem veneno, não sofrerão nenhum mal; e quando impuserem as mãos sobre os doentes, eles ficarão curados».
 
-    -- Mc 16,15-20
+    -- Mc 16,15-18
 
 * Quando foi a última vez que contaste a alguém sobre Jesus?
 

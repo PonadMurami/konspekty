@@ -132,7 +132,7 @@ Leiamos:
     | Como criança ao colo de sua mãe,
     | como criança - assim está a minha alma em mim.
     |
-    | -- Sl 131
+    | -- Sl 131,1-2
 
 * De que maneira encontro Deus no meu quotidiano?
 

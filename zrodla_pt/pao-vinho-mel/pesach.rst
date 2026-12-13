@@ -33,7 +33,7 @@ Leiamos:
 
     Vendo Jesus uma grande multidão à sua volta, mandou passar para a outra margem. Aproximou-se então um escriba e disse-Lhe: «Mestre, seguir-Te-ei para onde quer que fores». Jesus respondeu-lhe: «As raposas têm as suas tocas e as aves do céu os seus ninhos; mas o Filho do homem não tem onde reclinar a cabeça». Outro dos discípulos disse-Lhe: «Senhor, deixa-me ir primeiro sepultar meu pai». Jesus respondeu-lhe: «Segue-Me e deixa os mortos sepultar os seus mortos».
 
-    -- Mt 8,18-20
+    -- Mt 8,18-22
 
 - Como interpreto o fragmento "Jesus respondeu-lhe: «As raposas têm as suas tocas e as aves do céu os seus ninhos; mas o Filho do homem não tem onde reclinar a cabeça»"?
 

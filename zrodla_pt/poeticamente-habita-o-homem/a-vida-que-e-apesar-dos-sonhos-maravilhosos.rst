@@ -35,7 +35,7 @@ Responder à última pergunta é muito difícil. Podemos, no entanto, procurar a
 
    Assim foram concluídos os céus e a terra, com todo o seu exército [de criaturas]. Quando, no sexto dia, Deus concluiu a obra que tinha feito, repousou no sétimo dia de todo o trabalho que tinha realizado. Deus abençoou o sétimo dia e santificou-o, porque nesse dia repousou de toda a obra que tinha feito ao criar. Esta é a história das origens, após a criação dos céus e da terra.
 
-   -- Gn 2,1-4
+   -- Gn 2,1-4a
 
 .. note:: Não se pode esconder que a criação do mundo indubitavelmente não foi uma "ocupação quotidiana e cinzenta" :) - no entanto, referimos este fragmento à divisão da nossa semana.
 

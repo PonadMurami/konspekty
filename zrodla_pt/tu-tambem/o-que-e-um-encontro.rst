@@ -157,13 +157,13 @@ Leiamos:
 
    Chegaram a Cafarnaum e, quando estavam em casa, Jesus perguntou-lhes: «Que discutíeis pelo caminho?» Eles ficaram calados, porque, pelo caminho, tinham discutido uns com os outros sobre qual deles era o maior. Então, Jesus sentou-se, chamou os Doze e disse-lhes: «Se alguém quiser ser o primeiro, será o último de todos e o servo de todos.»
 
-   -- Mc 9,33-34
+   -- Mc 9,33-35
 
 Toda esta situação resultou do facto de "sair" dos apóstolos o desejo de dominar, de ser notado ou apreciado por Jesus, de ganhar reconhecimento talvez também aos olhos dos outros apóstolos. Notemos como isto é humano, como também nos é próximo - quem de nós não tem tais necessidades, de ser elogiado, notado, de ser distinguido entre outros? Os Apóstolos eram pessoas comuns...e também não lhes eram estranhos conflitos deste tipo. Mas lemos que "ficaram calados", sabiam que se tinham comportado de forma estúpida, imatura, pouco sensata, e Jesus também o sabe, pois depois os instrui. Reconheceram a sua fraqueza e cessaram a discussão.
 
    Mas, quando Cefas veio a Antioquia, opus-me a ele frontalmente, porque se tinha tornado censurável. De facto, antes de chegarem alguns da parte de Tiago, ele comia com os gentios; mas, quando eles chegaram, retraiu-se e pôs-se à parte, com medo dos da circuncisão. E os outros judeus também o acompanharam nesta hipocrisia, a ponto de até Barnabé se deixar arrastar pela hipocrisia deles. Mas, quando vi que não procediam com retidão, segundo a verdade do Evangelho, disse a Cefas diante de todos: «Se tu, sendo judeu, vives à maneira dos gentios e não dos judeus, como podes obrigar os gentios a viver como judeus?» Nós somos judeus de nascimento e não pecadores vindos dos gentios.
 
-   -- Gl 2,11-14
+   -- Gl 2,11-15
 
 Paulo fala com dureza na carta. Está muito irritado com Pedro - com aquele que foi escolhido, distinguido do grupo dos doze. O que poderia Pedro pensar - que aquele que apenas recentemente se tinha convertido o iria instruir? A ele, que conheceu pessoalmente Jesus e, como se não bastasse, foi escolhido por Ele como guia da Igreja? Ah, não! Mas...aceitou estas acusações; veio a verificar-se que Paulo tinha razão - afinal, já no concílio de Jerusalém (At 15) se deu razão à sua posição. Soube aceitar a crítica.
 

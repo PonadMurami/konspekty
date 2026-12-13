@@ -33,7 +33,7 @@ Leiamos:
 
     Aí não há grego nem judeu, circuncisão ou incircuncisão, bárbaro, cita, escravo ou livre, mas Cristo, que é tudo e está em todos. Como eleitos de Deus, santos e amados, revesti-vos, pois, de sentimentos de misericórdia, de bondade, de humildade, de mansidão, de paciência. Suportai-vos uns aos outros e perdoai-vos mutuamente, se alguém tiver razão de queixa contra outro. Tal como o Senhor vos perdoou, assim também vós. E, acima de tudo isto, revesti-vos do amor, que é o vínculo da perfeição. Reine nos vossos corações a paz de Cristo, para a qual fostes chamados num só Corpo. E sede agradecidos.
 
-    -- Cl 3, 11-14
+    -- Cl 3, 11-15
 
 * Com que frequência me acontece colar rótulos aos outros, arrumá-los em gavetas?
 

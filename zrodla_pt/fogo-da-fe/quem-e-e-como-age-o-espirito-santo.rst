@@ -36,7 +36,7 @@ O Espírito Santo no AT:
 
    O Senhor disse: «Levanta-te e unge-o: é este.» Samuel tomou o chifre do azeite e ungiu-o no meio dos seus irmãos. E, a partir daquele dia, o Espírito do Senhor apoderou-se de David. Depois, Samuel voltou para Ramá.
 
-   -- 1 Sm 16,13
+   -- 1 Sm 16,12-13
 
 O Espírito no NT:
 

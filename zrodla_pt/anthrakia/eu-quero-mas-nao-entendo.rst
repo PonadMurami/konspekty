@@ -26,7 +26,7 @@ Leiamos:
 
     Tendo Jesus chegado à região de Cesareia de Filipe, perguntou aos seus discípulos: «Quem dizem os homens que é o Filho do Homem?» [...] Tomando a palavra, Simão Pedro respondeu: «Tu és o Messias, o Filho de Deus vivo.» Jesus respondeu-lhe: «Feliz de ti, Simão, filho de Jonas, porque não foram a carne e o sangue que to revelaram, mas sim meu Pai que está nos Céus. Também Eu te digo: Tu és Pedro, e sobre esta Pedra edificarei a minha Igreja, e as portas do Abismo nada poderão contra ela. Dar-te-ei as chaves do Reino do Céu; tudo o que ligares na terra ficará ligado no Céu e tudo o que desligares na terra ficará desligado no Céu.» [...] Pedro, tomando-o à parte, começou a repreendê-lo, dizendo: «Deus te livre, Senhor! Isso nunca te há-de acontecer!» Ele, porém, voltando-se, disse a Pedro: «Afasta-te, Satanás! Tu és para mim um estorvo, porque os teus pensamentos não são os de Deus, mas os dos homens!»
 
-    -- Mt 16, 13-23
+    -- Mt 16, 15-23
 
 - Com que é que o Incompreensível me surpreende atualmente na minha vida?
 

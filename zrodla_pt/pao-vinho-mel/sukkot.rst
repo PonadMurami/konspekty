@@ -130,7 +130,7 @@ Leiamos:
 
     Então levantou-se e foi logo a Sarepta. Ao chegar à porta da cidade, estava ali uma viúva a apanhar lenha. Ele chamou-a e disse-lhe: «Traz-me, por favor, um pouco de água numa vasilha, para eu beber». Quando ela ia buscá-la, chamou-a e disse-lhe: «Traz-me também, por favor, um bocado de pão». Ela respondeu: «Pela vida do Senhor, teu Deus! Não tenho pão cozido, mas apenas um punhado de farinha na panela e um pouco de azeite na almotolia. Estou a apanhar uns pedaços de lenha e, quando chegar, vou preparar [a comida] para mim e para o meu filho. Comê-la-emos e depois morreremos». Elias disse-lhe: «Não temas! Vai e faz como disseste; mas primeiro faz com isso um pãozinho para mim e traz-mo. Depois prepararás o resto para ti e para o teu filho. Porque assim fala o Senhor, Deus de Israel: 'Não se esgotará a farinha da panela, nem faltará o azeite da almotolia, até ao dia em que o Senhor mandar chuva sobre a terra'». Ela foi e fez como Elias lhe dissera; e comeram ele, ela e o seu filho, e assim foi todos os dias. Não se esgotou a farinha da panela, nem faltou o azeite da almotolia, conforme a palavra que o Senhor tinha dito pela boca de Elias.
 
-    -- 1 Rs 17,8-16
+    -- 1 Rs 17,10-16
 
 - Qual foi o resultado da sua hospitalidade?
 

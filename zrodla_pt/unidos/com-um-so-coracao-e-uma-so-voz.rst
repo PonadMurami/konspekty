@@ -84,7 +84,7 @@ Notas práticas: Vale a pena convidar os participantes a adotar uma posição co
 
     Que o Deus de Nosso Senhor Jesus Cristo, o Pai da glória, vos dê um espírito de sabedoria e de revelação, para O conhecerdes verdadeiramente.
 
-    -- Ef 1, 17-18
+    -- Ef 1, 17
 
     O Senhor é o Espírito, e onde está o Espírito do Senhor, aí está a liberdade. E todos nós, de rosto descoberto, refletimos a glória do Senhor e somos transformados na sua própria imagem, de glória em glória, pela ação do Senhor, que é Espírito.
 

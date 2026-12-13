@@ -106,6 +106,6 @@ O que significa mal? Jesus dá a resposta:
 
    -- 1 Jo 5,14
 
-Os nossos pedidos não são necessários a Deus. São necessários a nós. Ao pedir, convido Deus para a minha vida. E tudo agora se resume à confiança. Jesus disse que todos os pedidos são atendidos por Deus (Mt 11,24). Portanto, se ACREDITO nestas palavras, significa que não há oração não atendida. Porque é que tantas vezes tenho uma impressão completamente diferente? Porque recebemos, mas de maneira diferente daquela que nós próprios imaginamos. É preciso deixar a Deus a liberdade [assim como Ele no-la deu] de decidir o que nos deve dar. Seja feita a Tua vontade, Deus – significa: Deus, dá-me o que peço, mas da maneira que Tu queres, e não da maneira que eu quero. Segundo as Tuas condições, e não as minhas.
+Os nossos pedidos não são necessários a Deus. São necessários a nós. Ao pedir, convido Deus para a minha vida. E tudo agora se resume à confiança. Jesus disse que todos os pedidos são atendidos por Deus (Mc 11,24). Portanto, se ACREDITO nestas palavras, significa que não há oração não atendida. Porque é que tantas vezes tenho uma impressão completamente diferente? Porque recebemos, mas de maneira diferente daquela que nós próprios imaginamos. É preciso deixar a Deus a liberdade [assim como Ele no-la deu] de decidir o que nos deve dar. Seja feita a Tua vontade, Deus – significa: Deus, dá-me o que peço, mas da maneira que Tu queres, e não da maneira que eu quero. Segundo as Tuas condições, e não as minhas.
 
 .. centered:: **Pedir com fé = pedir segundo a vontade de Deus**

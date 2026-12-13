@@ -68,7 +68,7 @@ A vida espiritual é feita destes dois aspetos; vale a pena que esta oficina nos
 Leiamos:
     Naamã, chefe do exército do rei de Aram, era um homem muito considerado pelo seu senhor e gozava do seu favor, porque por meio dele o Senhor tinha dado a vitória aos arameus. Mas este homem - <valente guerreiro> - era leproso. Certa vez, numa incursão, bandos de arameus tinham levado da terra de Israel uma rapariga, que ficou ao serviço da mulher de Naamã. Ela disse à sua senhora: «Ah, se o meu senhor fosse ter com o profeta que está na Samaria! Ele havia de o livrar da lepra». Naamã chegou com os seus cavalos e o seu carro e parou à porta da casa de Eliseu. Eliseu mandou-lhe dizer por um mensageiro: «Vai lavar-te sete vezes no Jordão, e a tua carne ficará como antes e ficarás purificado». Naamã irritou-se e foi-se embora, dizendo: «Eu pensava que ele sairia, se poria de pé, invocaria o nome do Senhor, seu Deus, passaria a mão sobre o lugar [doente] e me livraria da lepra. Não são o Abana e o Farfar, os rios de Damasco, melhores do que todas as águas de Israel? Não poderia eu lavar-me neles e ficar purificado?» E, cheio de cólera, deu meia-volta para se ir embora. Mas os seus servos aproximaram-se e disseram-lhe: «Se o profeta te tivesse mandado fazer uma coisa difícil, não a farias? Quanto mais agora que ele te disse apenas: Lava-te e ficarás purificado!» Naamã desceu então e mergulhou sete vezes no Jordão, conforme a palavra do homem de Deus, e a sua carne tornou-se como a de uma criança, e ficou purificado.
 
-    -- 2 Rs 5,1-4.9-14
+    -- 2 Rs 5,1-3.9-14
 
 * Que manifestações da graça de Deus são para mim "demasiado comuns"? Em que situações me acontece esperar fogo de artifício?
 * Como é a minha abertura às coisas que espiritualmente já conheço?

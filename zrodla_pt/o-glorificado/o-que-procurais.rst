@@ -77,7 +77,7 @@ Leiamos:
 
     Aproximaram-se d'Ele os discípulos e~perguntaram-Lhe: «Porque lhes falas em parábolas?». Ele respondeu-lhes: «A~vós foi dado conhecer os mistérios do Reino dos Céus, mas a~eles não lhes foi dado. Pois àquele que tem, será dado e~terá em abundância; mas àquele que não tem, até o que tem lhe será tirado. Por isso lhes falo em parábolas, porque, com os olhos abertos, não veem, e, com os ouvidos abertos, não ouvem nem compreendem. Assim se cumpre neles a~profecia de Isaías: Ouvireis com os ouvidos, mas não entendereis; olhareis com os olhos, mas não vereis. Porque o coração deste povo tornou-se insensível, os seus ouvidos endureceram e~fecharam os seus olhos, para que não vejam com os olhos, nem ouçam com os ouvidos, nem compreendam com o coração, nem se convertam, para que Eu os cure. Felizes, porém, os vossos olhos, porque veem, e~os vossos ouvidos, porque ouvem. Em verdade vos digo: muitos profetas e~justos desejaram ver o que vedes e~não viram, e~ouvir o que ouvis e~não ouviram.
 
-    -- Mt 13,13-17
+    -- Mt 13,10-17
 
 - À~luz deste fragmento, o que significa a~verdadeira abertura? De que é feita?
 - Porque é que há coisas que eu não consigo ver?

@@ -191,7 +191,7 @@ Daqui a pouco cada um de nós vai receber o seu texto, com espaços para preench
 
        Tende em vós os mesmos sentimentos que havia em Cristo Jesus. Ele, que era de condição divina, não Se valeu da sua igualdade com Deus, mas aniquilou-Se a Si próprio. Assumindo a condição de servo, tornou-Se semelhante aos homens. Aparecendo como homem, humilhou-Se ainda mais, obedecendo até à morte, e morte de cruz.
 
-       -- Fl 2,1-8
+       -- Fl 2,5-8
 
 
        **Como cumpriu Jesus a ordem de Deus?**

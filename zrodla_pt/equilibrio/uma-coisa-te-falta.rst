@@ -101,7 +101,7 @@ Leiamos:
 
     "Se permanecerdes na minha palavra, sereis verdadeiramente meus discípulos, e conhecereis a verdade, e a verdade vos tornará livres."
 
-    -- Jo 8,32
+    -- Jo 8,31-32
 
 * Qual é a condição fundamental que cada uma das nossas escolhas deve cumprir?
 

@@ -43,7 +43,7 @@ Leiamos:
 
     Estava próxima a Páscoa dos judeus e Jesus subiu a Jerusalém. Encontrou no templo os vendedores de bois, de ovelhas e de pombas e os cambistas sentados às bancas. Fez então um chicote de cordas e expulsou-os a todos do templo, com as ovelhas e os bois; deitou por terra o dinheiro dos cambistas e derrubou-lhes as mesas; e disse aos que vendiam pombas: «Tirai tudo isto daqui; não façais da casa de meu Pai casa de comércio». Os discípulos recordaram-se do que estava escrito: «Devora-me o zelo pela tua casa». Então os judeus tomaram a palavra e perguntaram-Lhe: «Que sinal nos dás de que podes proceder deste modo?». Jesus respondeu-lhes: «Destruí este templo e em três dias o levantarei». Disseram os judeus: «Foram precisos quarenta e seis anos para se construir este templo e Tu vais levantá-lo em três dias?». Jesus, porém, falava do templo do seu corpo. Por isso, quando Ele ressuscitou dos mortos, os discípulos lembraram-se do que tinha dito e acreditaram na Escritura e nas palavras que Jesus dissera.
 
-    -- Jo 2,13-21
+    -- Jo 2,13-22
 
 A expulsão dos vendedores do templo é uma daquelas cenas do Evangelho em que conhecemos um rosto um pouco "diferente" do Mestre. Tentemos primeiro aprofundar o mais possível o significado do Seu comportamento e palavras neste fragmento:
 

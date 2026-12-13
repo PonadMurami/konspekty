@@ -122,7 +122,7 @@ Leiamos:
 
     Então o Rei dirá aos que estiverem à sua direita: "Vinde, benditos de meu Pai; recebei como herança o reino que vos está preparado desde a criação do mundo. Porque tive fome e destes-Me de comer; tive sede e destes-Me de beber; era peregrino e Me recolhestes; não tinha roupa e Me vestistes; estive doente e viestes visitar-Me; estava na prisão e fostes ver-Me". Então os justos Lhe dirão: "Senhor, quando é que Te vimos com fome e Te demos de comer, ou com sede e Te demos de beber? Quando é que Te vimos peregrino e Te recolhemos, ou sem roupa e Te vestimos? Quando é que Te vimos doente ou na prisão e Te fomos ver?" E o Rei lhes responderá: "Em verdade vos digo: Quantas vezes o fizestes a um dos meus irmãos mais pequeninos, a Mim o fizestes".
 
-    -- Mt 25, 34-37
+    -- Mt 25, 34-40
 
 * Em que medida és capaz de viver na perspetiva de que em cada pessoa podemos encontrar Cristo?
 

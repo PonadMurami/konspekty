@@ -225,7 +225,7 @@ Jesus, durante toda a Sua vida terrena, encontrou-Se com muitas pessoas - esteve
 
    Enquanto lhes dizia estas coisas, aproximou-se um chefe [da sinagoga] e, prostrando-se diante d'Ele, disse: "Senhor, a minha filha acaba de morrer; mas vem, impõe-lhe a tua mão e ela viverá". Jesus levantou-se e seguiu-o com os seus discípulos. Então, uma mulher, que padecia de um fluxo de sangue havia doze anos, aproximou-se por detrás e tocou-Lhe na orla do manto, pois dizia consigo: "Se eu conseguir ao menos tocar-Lhe no manto, ficarei curada". Jesus voltou-se e, ao vê-la, disse-lhe: "Coragem, filha! A tua fé te salvou". E, desde aquele instante, a mulher ficou curada. Ao chegar a casa do chefe e ao ver os tocadores de flauta e a multidão em alvoroço, Jesus disse: "Retirai-vos, porque a menina não está morta; está a dormir". E riam-se d'Ele. Mas, depois de terem mandado sair a multidão, Jesus entrou, tomou-a pela mão e a menina levantou-se. E a notícia espalhou-se por toda aquela região.
 
-   -- Mt 9,18-25
+   -- Mt 9,18-26
 
 * O que aconteceu durante este encontro?
 

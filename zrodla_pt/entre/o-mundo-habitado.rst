@@ -62,7 +62,7 @@ Falámos sobre aquilo que hoje é o nosso espaço conhecido e~familiar. Mas, ass
 
     «Homens de Atenas - disse Paulo, de pé no meio do Areópago -, vejo que sois, em tudo, extremamente religiosos. Porque, passando e~observando os vossos lugares sagrados, encontrei também um altar com esta inscrição: "Ao Deus desconhecido". Pois bem, Aquele que adorais sem O~conhecer, é esse que eu vos anuncio. O~Deus que fez o mundo e~tudo o~que nele existe, sendo Senhor do céu e~da~terra, não habita em templos feitos por mãos humanas, nem é servido por mãos humanas, como se precisasse de alguma coisa, pois é Ele quem dá a~todos a~vida, a~respiração e~tudo mais. De um só homem fez nascer todo o género humano, para habitar sobre toda a~face da~terra. Fixou os tempos anteriormente determinados e~os limites da sua habitação, para que procurassem a~Deus e~tentassem encontrá-Lo, ainda que como às apalpadelas. Na verdade, Ele não está longe de cada um de nós. Pois é n'Ele que vivemos, nos movemos e~existimos, como disseram também alguns dos vossos poetas: "Pois nós somos também da sua linhagem".»
 
-    -- At 17,22-27
+    -- At 17,22-28
 
 - Quando experimento mais fortemente a~sensação de que existe algo mais do que aquilo que conheci até agora?
 - Do que sinto mais saudades?
@@ -108,7 +108,7 @@ Muitas vezes dizemos que a~fé é caminho -- não somos chamados a~ficar parados
 
     Por isso dobro os meus joelhos diante do Pai, de quem recebe o nome toda a~família nos céus e~na~terra, para que, segundo a~riqueza da sua glória, vos conceda serdes fortalecidos no homem interior pelo seu Espírito. Que Cristo habite pela fé nos vossos corações, a~fim de que, arraigados e~fundados no amor, possais compreender, com todos os santos, qual é a~largura, o~comprimento, a~altura e~a~profundidade, e~conhecer o amor de Cristo, que excede todo o conhecimento, para que sejais preenchidos com toda a~plenitude de Deus. Àquele que, pelo poder que opera em nós, pode realizar infinitamente mais do que pedimos ou compreendemos, a~Ele a~glória na Igreja e~em Cristo Jesus por todas as gerações, pelos séculos dos séculos! Ámen.
 
-    -- Ef 3,14-20
+    -- Ef 3,14-21
 
 - De que modo costumo viajar? Planeando tudo do princípio ao fim, ou deixando também espaço para a~espontaneidade?
 - Deixo-me guiar mais pela intuição ou por indicações precisas? De onde isso vem?
