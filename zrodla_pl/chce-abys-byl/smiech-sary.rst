@@ -6,7 +6,7 @@ Spotkanie 3. - Śmiech Sary
 Cel spotkania - wprowadzenie dla animatora
 ==========================================
 
-Jesteśmy po znacznej części rekolekcji, więc możemy sobie pewne rzeczy podsumować, jednocześnie podkreślając, że one się jeszcze nie skończyły i~zachęcamy by na koniec wycisnąć jak najwięcej. Patrzymy z~boku na Abrahama, który już nie bardzo wierzy, że jego żona może go obdarować synem. Historia, którą za chwilę przedstawimy jest tak naprawdę piękną opowieścią o~wierności Boga. Oto najważniejsze treści, które chcemy przekazać uczestnikom:
+Jesteśmy po znacznej części rekolekcji, więc możemy sobie pewne rzeczy podsumować, jednocześnie podkreślając, że one się jeszcze nie skończyły i~zachęcamy, by na koniec wycisnąć jak najwięcej. Patrzymy z~boku na Abrahama, który już nie bardzo wierzy, że jego żona może go obdarować synem. Historia, którą za chwilę przedstawimy, jest tak naprawdę piękną opowieścią o~wierności Boga. Oto najważniejsze treści, które chcemy przekazać uczestnikom:
 
 * Jeśli chcesz mieć prawdziwą relację z~Bogiem - musisz być sobą, nie ma innej opcji. Ze wszystkimi swoimi pomysłami, ze swoim temperamentem i~charakterem, ze smutkiem i~rozczarowaniami.
 
@@ -54,11 +54,11 @@ Przeczytajmy:
 
 * Kiedy mam takie momenty, gdy nie jestem w~stanie Jemu uwierzyć na 100%?
 
-Nieważne ile mamy lat, ile z~Bogiem przeszliśmy i~na ile Go poznaliśmy. Może nam się wydawać, że nasza relacja po przekroczeniu pewnego “stopnia zażyłości” będzie pozostawała na tym samym stabilnym poziomie i~nic nas nie zaskoczy. A~jednak, Bóg lubi zdumiewać i~robi to w~całkiem niezłym stylu. Nie ma się przed czym bronić, warto być tak zaskoczonym.
+Nieważne, ile mamy lat, ile z~Bogiem przeszliśmy i~na ile Go poznaliśmy. Może nam się wydawać, że nasza relacja po przekroczeniu pewnego “stopnia zażyłości” będzie pozostawała na tym samym stabilnym poziomie i~nic nas nie zaskoczy. A~jednak, Bóg lubi zdumiewać i~robi to w~całkiem niezłym stylu. Nie ma się przed czym bronić, warto być tak zaskoczonym.
 
 **Temperament w~wierze**
 
-Mówiliśmy o~tożsamości, pragnieniach, szukaniu siebie. Na to wszystko duży wpływ ma temperament, który jednocześnie kształtuje nasz charakter. Zobaczmy jaka jest rola temperamentu w~wierze.
+Mówiliśmy o~tożsamości, pragnieniach, szukaniu siebie. Na to wszystko duży wpływ ma temperament, który jednocześnie kształtuje nasz charakter. Zobaczmy, jaka jest rola temperamentu w~wierze.
 
 * Jaki jest mój charakter? Co lubię, jakie są moje cechy itd.?
 
@@ -68,23 +68,23 @@ Mówiliśmy o~tożsamości, pragnieniach, szukaniu siebie. Na to wszystko duży 
 
 Charakter można temperować, rozwijać itd. Temperament jest rzeczą od nas niezależną, to akurat kwestia genetyczna (wrodzony typ emocjonalny), która nie podlega ocenie moralnej (charakter tak).
 
-Można w~tym miejscu zrobić małą formę aktywizującą (jeśli zależy Ci na czasie możesz sam krótko przedstawić te cztery typy), w~której główną rolę będą odgrywały 4 główne typy temperamentu: choleryk, melancholik, sangwinik, flegmatyk. Można podzielić się na 4 grupy, każda ma jeden temperament do scharakteryzowania na kartce. Naszą wiedzę konfrontuje animator na podstawie swojej wiedzy zaczerpniętej z~informacji, które są przypisane każdemu temperamentowi w~materiałach na końcu konspektu.
+Można w~tym miejscu zrobić małą formę aktywizującą (jeśli zależy Ci na czasie, możesz sam krótko przedstawić te cztery typy), w~której główną rolę będą odgrywały 4 główne typy temperamentu: choleryk, melancholik, sangwinik, flegmatyk. Można podzielić się na 4 grupy, każda ma jeden temperament do scharakteryzowania na kartce. Naszą wiedzę konfrontuje animator na podstawie swojej wiedzy zaczerpniętej z~informacji, które są przypisane każdemu temperamentowi w~materiałach na końcu konspektu.
 
 * Jak temperament może wpływać na moje życie duchowe?
 
 * Jak się odzwierciedla w~bezpośredniej relacji z~Bogiem?
 
-* Czy jest we mnie taka pokusa, aby przed Bogiem udawać (np. na modlitwie) bardziej “pobożnego“. Staję na palcach, na siłę się wywyższam, pomimo tego że upadam, by czuć się bardziej “wybielonym”?
+* Czy jest we mnie taka pokusa, aby przed Bogiem udawać (np. na modlitwie) bardziej “pobożnego”. Staję na palcach, na siłę się wywyższam, pomimo tego, że upadam, by czuć się bardziej “wybielonym”?
 
 Jeśli nie przyznam przed Bogiem swojej grzeszności/słabości, to nigdy nie będę mógł prawdziwie doświadczyć Jego miłości.
 
 * Czy mam czasami takie wrażenie, że nie umiem być do końca sobą przed Bogiem? Dlaczego?
 
-* Czy czuję się wystarczająco godny wobec Boga, by mówić przy nim totalnie szczerze, być sobą ze wszystkimi moimi wadami i~zaletami? Dlaczego tak/nie?
+* Czy czuję się wystarczająco godny wobec Boga, by mówić przy Nim totalnie szczerze, być sobą ze wszystkimi moimi wadami i~zaletami? Dlaczego tak/nie?
 
 * Moglibyśmy nawet zaryzykować stwierdzenie, że Bogu bardziej zależy na prawdzie niż pobożności? Co to dla mnie znaczy?
 
-Jestem taki a~nie inny nie bez powodu. Nie po to mnie takiego stworzył, bym przed Nim udawał kogoś innego. Jaki temperament, charakter - taka relacja z~Bogiem. Jeśli jestem bardzo wrażliwy, jaki jest sens udawania przed Bogiem (co nie zwalnia nas oczywiście z~pracy nad sobą, ona z~owego przyznania, powinna wynikać), że nic mnie nie rusza? Relacja z~Bogiem jest odzwierciedleniem prawdy o~nas.
+Jestem taki, a~nie inny nie bez powodu. Nie po to mnie takiego stworzył, bym przed Nim udawał kogoś innego. Jaki temperament, charakter - taka relacja z~Bogiem. Jeśli jestem bardzo wrażliwy, jaki jest sens udawania przed Bogiem (co nie zwalnia nas oczywiście z~pracy nad sobą, ona z~owego przyznania powinna wynikać), że nic mnie nie rusza? Relacja z~Bogiem jest odzwierciedleniem prawdy o~nas.
 
 Sodoma i~Gomora
 ===============
@@ -95,7 +95,7 @@ Przeczytajmy:
 
     -- Rdz 18,16-33
 
-Widzimy co z~takiej prawdy wynika. Bóg z~Abrahamem są na takim stopniu zażyłości, że to On przychodzi do Abrahama tłumaczyć się ze swoich planów. Jednocześnie, jest to rozmowa, która uczy Abrahama ojcowskiej odpowiedzialności. Bóg liczy się z~opinią dziecka. A~on nie jest bezmyślny, ma swoje zdanie, jest odważny i~potrafi dyskutować z~klasą.
+Widzimy, co z~takiej prawdy wynika. Bóg z~Abrahamem są na takim stopniu zażyłości, że to On przychodzi do Abrahama tłumaczyć się ze swoich planów. Jednocześnie, jest to rozmowa, która uczy Abrahama ojcowskiej odpowiedzialności. Bóg liczy się z~opinią dziecka. A~on nie jest bezmyślny, ma swoje zdanie, jest odważny i~potrafi dyskutować z~klasą.
 
 * Jakie pierwsze zdanie Bóg powiedział do siebie? Dlaczego?
 
@@ -111,7 +111,7 @@ Widzimy co z~takiej prawdy wynika. Bóg z~Abrahamem są na takim stopniu zażył
 
 * Jak wyglądają u~mnie kłótnie z~innymi osobami? Jak się wtedy zachowuję?
 
-Bóg dotrzymał danego słowa, ponieważ ostatecznie, Bóg niszczy miasto, ale Lot, jedyny sprawiedliwy jaki tam mieszkał, opuszcza Sodomę i~przeżywa.
+Bóg dotrzymał danego słowa, ponieważ ostatecznie, Bóg niszczy miasto, ale Lot, jedyny sprawiedliwy, jaki tam mieszkał, opuszcza Sodomę i~przeżywa.
 
 Bóg jest wierny. Daj się Bogu zaskoczyć.
 ========================================
@@ -124,7 +124,7 @@ Przeczytajmy:
 
 * Jak długo Abraham czekał na spełnienie obietnicy? Co to dla niego znaczyło?
 
-25 lat - pierwsza obietnica gdy miał 75, ale tak naprawdę pragnienie posiadania syna było już w~nim zakorzenione wcześniej. W~tym momencie ma 100 lat.
+25 lat - pierwsza obietnica, gdy miał 75, ale tak naprawdę pragnienie posiadania syna było już w~nim zakorzenione wcześniej. W~tym momencie ma 100 lat.
 
 * Jakie znaczenie dla Abrahama miały narodziny syna?
 
@@ -132,7 +132,7 @@ Przeczytajmy:
 
 .. note:: Izaak (Icchak, Jicchak, Icaak) – imię męskie pochodzenia hebrajskiego. Wywodzi się od słowa oznaczającego „śmiech"
 
-Ponownie pojawia się motyw śmiechu. Sara do niego nawiązuje, ale tym razem jest to śmiech szczęścia i~radości, którego doświadczyła rodząc syna. Sara mówiła: *Powód do śmiechu dał mi Bóg. Każdy, kto się o~tym dowie, śmiać się będzie z~mej przyczyny* (Rdz 21,6). Izaak jest „Bożym uśmiechem” do Sary.
+Ponownie pojawia się motyw śmiechu. Sara do niego nawiązuje, ale tym razem jest to śmiech szczęścia i~radości, którego doświadczyła, rodząc syna. Sara mówiła: *Powód do śmiechu dał mi Bóg. Każdy, kto się o~tym dowie, śmiać się będzie z~mej przyczyny* (Rdz 21,6). Izaak jest „Bożym uśmiechem” do Sary.
 
 * W~jaki sposób możemy opisać Boga spełniającego obietnice?
 
@@ -142,7 +142,7 @@ Ponownie pojawia się motyw śmiechu. Sara do niego nawiązuje, ale tym razem je
 
 * Na co czekam w~danej chwili? Na spełnienie jakiej obietnicy?
 
-Bóg nie jest obojętny na dane słowo. Czasami z~jakiegoś powodu każe nam trochę dłużej czekać (no np. 25 lat), ale jak obiecuje, to zawsze spełnia. Ufamy i~wierzymy, że zrobi to w~najodpowiedniejszym dla nas czasie (niezależnie od tego jak bardzo niedorzeczne się wszystko wydaje). A~dzięki takiemu czekaniu, mamy szansę, aby się wielu rzeczy nauczyć.
+Bóg nie jest obojętny na dane słowo. Czasami z~jakiegoś powodu każe nam trochę dłużej czekać (no np. 25 lat), ale jak obiecuje, to zawsze spełnia. Ufamy i~wierzymy, że zrobi to w~najodpowiedniejszym dla nas czasie (niezależnie od tego, jak bardzo niedorzeczne się wszystko wydaje). A~dzięki takiemu czekaniu, mamy szansę, aby się wielu rzeczy nauczyć.
 
 **O smakach, nowościach i~wychodzeniu ze strefy komfortu.**
 
@@ -156,7 +156,7 @@ Bóg nie jest obojętny na dane słowo. Czasami z~jakiegoś powodu każe nam tro
 
 * Jakie przestrzenie w~moim życiu są wyjątkowo zablokowane? Czego się obawiam? (Można w~tym momencie wykorzystać tabelkę do wydrukowania na końcu konspektu i~porozmawiać o~swoich ograniczeniach.)
 
-* Były takie sytuacje, kiedy coś wielkiego mnie ominęło, tylko dlatego że nie potrafiłem opuścić przestrzeni/sytuacji, w~której czuję się wygodnie? Jak się wtedy czułem?
+* Były takie sytuacje, kiedy coś wielkiego mnie ominęło, tylko dlatego, że nie potrafiłem opuścić przestrzeni/sytuacji, w~której czuję się wygodnie? Jak się wtedy czułem?
 
 * Jakie ograniczenia chciałbym pokonać? Co w~ogóle by mi to dało?
 
@@ -164,7 +164,7 @@ Bóg nie jest obojętny na dane słowo. Czasami z~jakiegoś powodu każe nam tro
 
 * Co lubię robić? Jakie są przestrzenie w~moim życiu, które wyjątkowo mnie pociągają/fascynują? W~jaki sposób chciałbym je rozwijać?
 
-* Czy to co robię czyni mnie i~ludzi wokół lepszymi?
+* Czy to, co robię, czyni mnie i~ludzi wokół lepszymi?
 
 * Co chciałbym zmienić po rekolekcjach?
 
