@@ -22,7 +22,7 @@ Zanim sięgniemy po Pismo Święte, spróbujmy "zagaić" temat i~zadać kilka py
 
 * Co na Jego temat powiedzielibyśmy, mając do czynienia z~fanem Wikipedii?
 
-Pismo Święte jest skarbnicą wiedzy, sięgnijmy zatem do Niego, aby co nieco sobie przypomnieć, odświeżyć a~może i~odkryć. Przeczytamy kilka fragmentów ze Starego i~Nowego Testamentu. Animator ma przygotowane kartki z~sygnaturką na każdej z~nich. Wyciąga kolejno kartki (uczestnicy nie widzą, ile ich animator jeszcze ma) i~wszyscy czytają fragment na niej podany, po czym zapisują na kartce "co wiemy o~Duchu Świętym".
+Pismo Święte jest skarbnicą wiedzy, sięgnijmy zatem do Niego, aby co nieco sobie przypomnieć, odświeżyć a~może i~odkryć. Przeczytamy kilka fragmentów ze Starego i~Nowego Testamentu. Animator ma przygotowane puzzle z~sygnaturką na każdym z~nich. Wyciąga kolejno puzzle (uczestnicy nie widzą, ile ich animator jeszcze ma) i~wszyscy czytają fragment na nim podany, po czym zapisują na puzzlu "co wiemy o~Duchu Świętym".
 
 Duch Święty w~ST:
 
@@ -142,7 +142,7 @@ Zastosowanie
 
 Zastanów się i~nazwij po imieniu sprawę/obszar/rzecz w~Twoim życiu, w~którym może nie do końca jesteś jeszcze gotowy być otwartym na działanie Ducha. Jak już nazwiesz to otwarcie, to powiedz o~tym Bogu, że tak jest. Tak po prostu np. "Panie Boże, wiem, że w~sprawie... wydaje mi się, że najmniej potrafię otworzyć się na działanie Twojego Ducha. Mam tego świadomość i~z tym przed Tobą staję." Pan Bóg Cię nie pogoni... On lubi i~ceni szczerość. Dobrze by było, jakby się udało to zrobić w~dowolnej chwili przed modlitwą wieczorną.
 
-Zastosowanie
-============
+Modlitwa
+========
 
 Jest taka osoba, która była radykalnie otwarta na wszystko to, co przynosił jej Duch. To Maryja. Dlatego zakończymy to spotkanie 10 różańca z~dopowiedzeniami.

@@ -108,7 +108,7 @@ Definicje wolności:
 
    7. Wolność jest rdzeniem niezbywalnej godności każdego człowieka, gdyż stanowi jego najgłębsze "ja".
 
-   8. Wolność jest zakorzenioną w~rozumie i~woli możliwością działania lub niedziałania, czynienia tego lub czegoś innego, a~więc podejmowania przez siebie dobrowolnych działań.
+   8. Wolność polega na możności czynienia wszystkiego, co nie szkodzi drugiemu.
 
 * Z~którą z~definicji moglibyście się najbardziej utożsamić? (Tutaj kładziemy powycinane definicje wolności i~zachęcamy do dokonania wyboru.)
 
@@ -117,7 +117,7 @@ Poddanie pod dyskusję stwierdzenia: "wolność od... (brak zasad) vs. wolność
 
 * Co przez to rozumiecie?
 
-   * Wolność do wyboru szkoły, wolność do wyboru towarzystwa, wolność do wyboru żony (można humorystycznie zagaić do Mormonów, gdzie wybór dokonywany jest samoistnie na stadionie. Mąż pierwszy raz widzi na oczy żonę właśnie w~tym miejscu.)
+   * Wolność do wyboru szkoły, wolność do wyboru towarzystwa, wolność do wyboru żony (można humorystycznie zagaić do wyznawców Kościoła Zjednoczeniowego Moona, gdzie wybór dokonywany jest samoistnie na stadionie. Mąż pierwszy raz widzi na oczy żonę właśnie w~tym miejscu.)
 
    * Wolność od szkoły, wolność od nakazów mamy, wolność od chodzenia do kościoła (często chodzenie do kościoła jest nakazem rodziców- trzeba spojrzeć w~tym świetle!),
 

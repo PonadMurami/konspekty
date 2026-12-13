@@ -28,7 +28,7 @@ Cytaty do wykorzystania:
 
    Gdyż ten sam Bóg, który oświadcza, że nie musi nam wcale mówić, czy jest głodny, nie wahał się żebrać u~Samarytanki o~trochę wody. Był spragniony... Lecz mówiąc "Daj mi pić", Stworzyciel domagał się właśnie miłości od swego biednego stworzenia. Był spragniony miłości... Ach! Czuję to bardziej niż kiedykolwiek: Jezusowi chce się pić
 
-   -- św. Matka Teresa z~Kalkuty
+   -- św. Teresa od Dzieciątka Jezus
 
    Jest dla mnie bardzo jasne, że u~Misjonarek i~Misjonarzy Miłości (M.C.) wszystko ma na celu jedynie ugaszenie Pragnienia Jezusa. Jego słowa, zapisane na ścianie każdej kaplicy M.C., nie należą do przeszłości, ale są żywe tu i~teraz, są wypowiadane dla Was. Czy w~to wierzycie? Jeśli tak, to usłyszycie i~odczujecie Jego obecność... jeśli mielibyście zapamiętać z~tego listu tylko jedno, niech to będzie to: "Pragnę" to znacznie głębsze słowo, niż gdyby Jezus powiedział po prostu: "Kocham was". Dopóki nie będziecie wiedzieli, i~to w~bardzo osobisty sposób, że Jezus Was pragnie, nie będziecie w~stanie poznać tego, kim chce On dla Was być; ani tego, kim chce, abyście Wy byli dla Niego
 
@@ -77,7 +77,7 @@ Zmiana perspektywy
 
 Zamykamy oczy i~próbujemy wyobrazić sobie scenę wygnania z~raju, odprowadzając wzrokiem pierwszych rodziców, a~gdy wychodzą z~raju, próbujemy dostrzec BOGA, który samotnie przechadza się po Edenie.
 
-(to, być może naiwnie brzmiące ćwiczenie, dzięki cudownemu darowi empatii, powinno sprawić, że na chwilę zaczniemy myśleć o~grzechu także z~perspektywy Boga. W~tle animator może czytać fragment Rdz 3,21-24, choć trochę obawiałabym się w~związku z~tym fragmentem trudnych pytań natury teologiczno-egzegetycznej i~zejścia na dyskusję nie na temat)
+(to, być może naiwnie brzmiące ćwiczenie, dzięki cudownemu darowi empatii, powinno sprawić, że na chwilę zaczniemy myśleć o~grzechu także z~perspektywy Boga. W~tle animator może czytać fragment Rdz 3,21-24, choć trochę obawiałbym się w~związku z~tym fragmentem trudnych pytań natury teologiczno-egzegetycznej i~zejścia na dyskusję nie na temat)
 
 * Jak wyobrażamy sobie "odczucia" Boga?
 

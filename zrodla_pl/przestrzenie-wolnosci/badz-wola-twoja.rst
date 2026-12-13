@@ -49,7 +49,7 @@ Za KKK:
 
 Bóg zostawia nam wolną przestrzeń do działania => mamy w~końcu wolność. Dostaliśmy drogowskazy, którymi mamy się kierować. Jeżeli ich przestrzegamy, stosujemy, postępujemy według woli Ojca.
 
-Nooo dobra, wszystko pięknie. Jezus mówi "Nieustannie się módlcie" i~"O cokolwiek byście prosili Ojca mego, da wam w~imię moje" (J 16,23). Ok., modlę się, proszę... po czym mówię "Bądź wola Twoja"...
+Nooo dobra, wszystko pięknie. Święty Paweł pisze "Nieustannie się módlcie" (1 Tes 5,17), a~Jezus mówi "O cokolwiek byście prosili Ojca mego, da wam w~imię moje" (J 16,23). Ok., modlę się, proszę... po czym mówię "Bądź wola Twoja"...
 
 * Skoro wolą Bożą jest nasze nawrócenie, dojście do zbawienia, to dlaczego nie wszystkie moje prośby są wysłuchane (przecież czasami wiem, że to, o~co proszę, **jest dobre**)?
 * Po co się modlić, skoro Bóg i~tak będzie postępował po swojemu?

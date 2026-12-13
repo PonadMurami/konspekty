@@ -79,7 +79,7 @@ To samo nie przychodzi. Zanurzenie to trudny etap, który wymaga wysiłku z~nasz
 Bez kadzidła
 ============
 
-Medytowaliśmy dzisiaj fragment Pisma Świętego o~prowadzeniu życia cichego i~spokojnego. Spójrzmy na te słowa przez pryzmat encykliki Evangelii nuntiandi:
+Medytowaliśmy dzisiaj fragment Pisma Świętego o~prowadzeniu życia cichego i~spokojnego. Spójrzmy na te słowa przez pryzmat adhortacji apostolskiej Evangelii nuntiandi:
 
 Przeczytajmy:
 

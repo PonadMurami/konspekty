@@ -40,7 +40,7 @@ Jak myślisz, jak zmieniła się w~ciągu ostatnich 25 lat liczba wspólnot kato
     3. Zmniejszyła się o~połowę
     4. Zwiększyła się o~50%
 
-Jak myślisz, ilu wolontariuszy w~kraju jest zaangażowanych w~organizacje kościelne?
+Jak myślisz, jaki procent wolontariuszy w~kraju jest zaangażowany w~organizacje kościelne?
     1. 25%
     2. 50%
     3. 75%

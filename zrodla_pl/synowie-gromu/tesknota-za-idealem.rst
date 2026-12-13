@@ -38,7 +38,7 @@ Wprowadzenie do spotkania
 
 .. note:: ~10 minut
 
-Na początku spotkania musimy się poznać. Użyjemy do tego metody “niedokończonych zdań”. Animator rozdaje każdemu uczestnikowi kartkę z~10 zdaniami (patrz załącznik). Następnie każdy podpisuje swoją kartkę i~uzupełnia zdania. Informujemy, że to, co wpisujemy, będzie prezentowane innym. Następnie każdy prezentuje swoje odpowiedzi, a~grupa zadaje każdemu pytania o~jedną rzecz, aby rozwinąć. Dla animatora jest to szansa, aby wychwycić pierwsze informacje o~swoich uczestnikach.
+Na początku spotkania musimy się poznać. Użyjemy do tego metody “niedokończonych zdań”. Animator rozdaje każdemu uczestnikowi kartkę z~9 zdaniami (patrz załącznik). Następnie każdy podpisuje swoją kartkę i~uzupełnia zdania. Informujemy, że to, co wpisujemy, będzie prezentowane innym. Następnie każdy prezentuje swoje odpowiedzi, a~grupa zadaje każdemu pytania o~jedną rzecz, aby rozwinąć. Dla animatora jest to szansa, aby wychwycić pierwsze informacje o~swoich uczestnikach.
 
 * Cenię u~innych…
 * Uśmiecham się, gdy…
