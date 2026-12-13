@@ -73,7 +73,7 @@ El tiempo permite el cambio
 
 * ¿Cómo se medía el tiempo antes?
 
-    - Gnomon. Probablemente inventado por los chinos. Aprox. 2500 a.C. Consistía en un poste o varilla colocada verticalmente, en cuya base se marcaban las horas. La sombra que se desplazaba durante el día cumplía la función de aguja.
+    - Gnomon. Conocido en la antigua Babilonia, en Egipto y en China. Consistía en un poste o varilla colocada verticalmente, en cuya base se marcaban las horas. La sombra que se desplazaba durante el día cumplía la función de aguja.
 
     - Reloj de agua. Construido por los egipcios. Era un dispositivo simple pero impreciso. Consistía en un recipiente lleno de agua, del cual el agua se filtraba a través de un orificio en el fondo.
 
@@ -99,7 +99,7 @@ Leamos:
 
     -- Ecl 3,1-11
 
-Pedimos a los participantes que escriban/mencionen del texto todos los tiempos opuestos entre sí (el primero es aquel que queremos cambiar). Luego pedimos que expliquen qué pasos hay que dar, qué debe suceder para que ocurra tal cambio.
+Pedimos a los participantes que escriban/mencionen del texto todos los tiempos opuestos entre sí y que de cada par elijan el tiempo que queremos cambiar. Luego pedimos que expliquen qué pasos hay que dar, qué debe suceder para que ocurra tal cambio.
 
 por ejemplo: tiempo de morir → tiempo de nacer (por ejemplo, abandonar el pensamiento antiguo en favor de una nueva idea - tomar una decisión)
 

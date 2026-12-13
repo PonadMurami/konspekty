@@ -66,11 +66,11 @@ Hoy en día asociamos a los fariseos sobre todo con algo negativo. Como en cualq
 
 Leamos:
 
-    Los fariseos eran **expertos en la comprensión e interpretación de la Sagrada Escritura**. Eran básicamente un partido de laicos, a diferencia de la aristocracia sacerdotal de los saduceos, sin embargo, trataban de observar las reglas de pureza del templo en su conducta. Los fariseos provenían de los estratos más pobres de la sociedad judía y representaban la religiosidad popular judía. **Establecían escuelas y sinagogas en todas partes**. También instruían a los padres de familia para que se esforzaran en que sus **hijos recibieran educación en la Ley**. También el rezo diario del "Shemá Israel" y otras partes del servicio divino de la sinagoga son mérito de los fariseos. Creían en la venida del Mesías. **Las esperanzas mesiánicas – a diferencia de las opiniones de los saduceos, a quienes les eran ajenas – eran la parte más importante de su enseñanza**, visible en todas las partes de la liturgia de la sinagoga. Esto significaba la espera del reino de Dios. El movimiento fariseo se desarrolló desde finales del siglo III a.C.
+    Los fariseos eran **expertos en la comprensión e interpretación de la Sagrada Escritura**. Eran básicamente un partido de laicos, a diferencia de la aristocracia sacerdotal de los saduceos, sin embargo, trataban de observar las reglas de pureza del templo en su conducta. Los fariseos provenían de los estratos más pobres de la sociedad judía y representaban la religiosidad popular judía. **Establecían escuelas y sinagogas en todas partes**. También instruían a los padres de familia para que se esforzaran en que sus **hijos recibieran educación en la Ley**. También el rezo diario del "Shemá Israel" y otras partes del servicio divino de la sinagoga son mérito de los fariseos. Creían en la venida del Mesías. **Las esperanzas mesiánicas – a diferencia de las opiniones de los saduceos, a quienes les eran ajenas – eran la parte más importante de su enseñanza**, visible en todas las partes de la liturgia de la sinagoga. Esto significaba la espera del reino de Dios. El movimiento fariseo se desarrolló desde el siglo II a.C.
     
-    (basado en "Flavio Josefo: Antigüedades judías")
+    (basado en estudios sobre el judaísmo del Segundo Templo; cf. Flavio Josefo, "Antigüedades judías")
 
-¿Quién en la tierra estaba, pues, mejor preparado intelectual y espiritualmente para reconocer al Mesías que los fariseos? Durante más de 200 años, varias generaciones leyeron las Escrituras para prepararse para Su venida. Lo hacían con celo, difundiendo la enseñanza entre la gente común con convicción y dedicación. Eran expertos.
+¿Quién en la tierra estaba, pues, mejor preparado intelectual y espiritualmente para reconocer al Mesías que los fariseos? Durante unos 150 años, varias generaciones leyeron las Escrituras para prepararse para Su venida. Lo hacían con celo, difundiendo la enseñanza entre la gente común con convicción y dedicación. Eran expertos.
 
 * ¿Cómo pudieron sentirse los fariseos al escuchar de San Juan el anuncio de que no habían reconocido al Mesías, que no tanto está por venir como que ya está entre ellos?
 
@@ -78,7 +78,7 @@ Leamos:
 
 * ¿Qué significa para nosotros hoy el ejemplo descrito en el Evangelio?
 
-Se puede fundar un Movimiento que dure 200 años y construir cientos de escuelas. Se puede expresar diariamente en oraciones la esperanza de la venida del Mesías. Se pueden observar muchas reglas. Se puede hacer todo esto y pasar por alto a Jesús...
+Se puede fundar un Movimiento que dure 150 años y construir cientos de escuelas. Se puede expresar diariamente en oraciones la esperanza de la venida del Mesías. Se pueden observar muchas reglas. Se puede hacer todo esto y pasar por alto a Jesús...
 
 Sintonización espiritual
 ========================

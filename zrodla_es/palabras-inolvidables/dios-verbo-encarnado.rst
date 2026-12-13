@@ -27,7 +27,7 @@ Hace un momento estábamos haciendo papel a partir de una masa formada por "pala
 
 *   ¿Cómo te sentiste durante la fabricación del papel? ¿Te recuerda esto alguna otra situación de tu vida en la que "reconstruiste" algo?
 
-En este retiro tratamos de luchar por la palabra. Hay muchas palabras en nuestra vida, nos lo dijimos ayer. El intento de buscar "palabras que esperamos" añadiendo 200 nuevas frases a lo que escuchamos todos los días no serviría de nada. Tal táctica solo causará un aumento de la maraña de palabras en la que nos movemos. No queremos añadir. Queremos cambiar lo que ya hay. Por eso lucharemos en este encuentro.
+En este retiro tratamos de luchar por la palabra. Hay muchas palabras en nuestra vida, nos lo dijimos en el primer encuentro. El intento de buscar "palabras que esperamos" añadiendo 200 nuevas frases a lo que escuchamos todos los días no serviría de nada. Tal táctica solo causará un aumento de la maraña de palabras en la que nos movemos. No queremos añadir. Queremos cambiar lo que ya hay. Por eso lucharemos en este encuentro.
 
 Dios se hizo Palabra
 ====================
@@ -281,7 +281,7 @@ Leemos el prólogo, es decir, alguna parte importante en la que el autor present
 
 *   ¿Cómo es esta descripción en otros evangelistas?
 
-Lc 4,1-13 - descripción larga. Escenarios detallados de las tentaciones. A la misma escena del bautismo se le dedica poca atención.
+Lc 3,21-22; 4,1-13 - descripción larga. Escenarios detallados de las tentaciones. A la misma escena del bautismo se le dedica poca atención.
 
 Mt 3,13 - 4,11 - descripción larga. Similar a Lc. Descripción desarrollada del bautismo.
 
@@ -297,7 +297,7 @@ Intentemos comparar la primera con la última, la segunda con la penúltima, etc
 
 *   ¿Veis algunas partes comunes en el primer y segundo par? subrayémosla
 
-*   ¿Vemos algo común en el tercer par? Miremos también en la Biblia y comprobemos las notas a pie de página de estos dos fragmentos. ¡Ambos fragmentos citan además prácticamente el mismo lugar del Libro de Isaías!
+*   ¿Vemos algo común en el tercer par? Miremos también en la Biblia y comprobemos las notas a pie de página de estos dos fragmentos. ¡Ambos fragmentos citan además prácticamente la misma parte del Libro de Isaías!
 
 *   ¿Vemos algo común en el cuarto par? subrayémoslo
 
@@ -306,7 +306,7 @@ Intentemos comparar la primera con la última, la segunda con la penúltima, etc
 Conclusión - la estructura de este prólogo es:
    **A - B - C -D - E - D’ - C’ - B’ - A’**
 
-Donde C y C’ están reforzados adicionalmente como citas del Libro de Isaías del mismo lugar - lo que indica una acción absolutamente intencionada del autor.
+Donde C y C’ están reforzados adicionalmente como citas de la misma parte del Libro de Isaías - lo que indica una acción absolutamente intencionada del autor.
 
    Una voz grita: «En el desierto preparadle un camino al Señor; allanad en la estepa una calzada para nuestro Dios».
 

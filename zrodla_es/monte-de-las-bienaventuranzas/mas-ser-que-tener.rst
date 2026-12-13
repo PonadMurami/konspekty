@@ -55,7 +55,7 @@ Nuestra tarea es ordenarlas según el orden adecuado desde las que menos me infl
 
 * ¿Qué fue lo más fácil?
 
-Luego vale la pena mostrar que el valor de algo a veces lo asociamos con algo adquirido, con algo que la cosa dada tiene desde el principio, y sin embargo vale la pena cambiar la perspectiva:
+Luego vale la pena mostrar que el valor de algo a veces lo asociamos con algo innato, con algo que la cosa dada tiene desde el principio, y sin embargo vale la pena cambiar la perspectiva:
 
 El valor que algo tiene depende del valor que le demos. Ejemplos:
 
@@ -114,7 +114,7 @@ Leamos:
 
 * ¿Escuchas a menudo sobre Cristo-Siervo? ¿Por qué crees que es así? (Puedes obtener la respuesta a esta pregunta comprobando si acabas de escribir tal término durante el ejercicio).
 
-Pedro dejó que le lavaran los pies. Durante la boda le trajeron agua a Jesús para que resolviera su crisis. ¿Cómo permites tú a Jesús que te sirva también a ti?
+Pedro dejó que le lavaran los pies. Durante la boda los sirvientes, por indicación de Jesús, llenaron de agua las tinajas, y Él resolvió su crisis. ¿Cómo permites tú a Jesús que te sirva también a ti?
 
 Aquí una digresión: las palabras "ser siervo" pueden asociarse actualmente de manera muy negativa. La cultura ha moldeado así nuestro lenguaje. Un siervo no es, después de todo, un hombre libre. A veces el propio lenguaje que escuchamos en la Iglesia puede asustarnos solo porque actualmente es incomprensible para nosotros. Este retiro trata sobre el coraje para cambiar de perspectiva. Con esfuerzo propio se puede uno familiarizar con este lenguaje y llegar al contenido que hay detrás de él.
 

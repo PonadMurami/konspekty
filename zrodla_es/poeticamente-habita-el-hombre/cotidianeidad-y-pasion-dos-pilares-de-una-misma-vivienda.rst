@@ -100,7 +100,7 @@ Jesús dice que tenemos que hacernos como niños.
 
    La vida solo se puede vivir de dos maneras: o como si nada fuera un milagro, o como si todo fuera un milagro.
 
-   -- Albert Einstein
+   -- (atribuido a Albert Einstein)
 
    Ver las montañas como montañas y el agua como agua. No hay en ello nada extraordinario y por eso es tan extraordinario. Decir que algo es ordinario es una blasfemia contra el Absoluto
 

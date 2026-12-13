@@ -117,7 +117,7 @@ Someter a discusión la afirmación: "libertad de... (falta de reglas) vs. liber
 
 * ¿Qué entendéis por esto?
 
-   * Libertad para elegir escuela, libertad para elegir compañía, libertad para elegir esposa (se puede mencionar humorísticamente a los seguidores de la Iglesia de la Unificación de Moon, donde la elección se hace espontáneamente en el estadio. El marido ve por primera vez a la esposa precisamente en este lugar.)
+   * Libertad para elegir escuela, libertad para elegir compañía, libertad para elegir esposa (se puede mencionar humorísticamente a los seguidores de la Iglesia de la Unificación de Moon, donde las parejas las asignaba el propio Moon, y en el estadio solo se celebraba una boda masiva. No pocas veces los novios apenas se conocían.)
 
    * Libertad de la escuela, libertad de los mandatos de mamá, libertad de ir a la iglesia (a menudo ir a la iglesia es un mandato de los padres, ¡hay que mirarlo bajo esta luz!),
 

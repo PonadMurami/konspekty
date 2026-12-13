@@ -85,7 +85,7 @@ La comunión nos une no solo con Jesús, sino también entre nosotros. Nos unen 
 
 Leamos un fragmento de la Constitución Dogmática sobre la Iglesia Lumen Gentium:
 
-    «Fue voluntad de Dios el santificar y salvar a los hombres, no aisladamente, sin conexión alguna de unos con otros, sino constituyendo un pueblo, que le confesara en verdad y le sirviera santamente.»
+    «Fue voluntad de Dios el santificar y salvar a los hombres, no aisladamente, sin conexión alguna de unos con otros, sino constituyendo un pueblo, que le confesara en verdad y le sirviera santamente.» (LG 9)
 
 * ¿Por qué le agradó a Dios santificarnos y salvarnos en comunidad?
 

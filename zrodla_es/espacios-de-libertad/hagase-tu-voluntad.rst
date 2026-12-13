@@ -24,7 +24,7 @@ La oración del Padre nuestro para nosotros, como cristianos, es una oración es
 
 A Dios se le dan muchos títulos: Todopoderoso, Rey, Altísimo, etc. Algunos son más simples y hablan más a nuestra mente humana, otros menos. Jesús comienza de la manera más simple posible: "Padre nuestro". Sencilla y humanamente. Después de todo, "papá" es una de las primeras palabras que pronunciamos en la vida.
 
-Incluso más: Jesús habla de Él como 'Abba', lo que significa "Padre amado" (papá). En este momento desaparecen todos los límites, la rigidez, la distancia. El Padre es alguien bueno, cercano, NO extraño. Alguien a quien queremos hablar. Queremos, no tenemos que hacerlo. Hablar, no recitar.
+Incluso más: Jesús habla de Él como 'Abba', lo que significa "padre", "papá". En este momento desaparecen todos los límites, la rigidez, la distancia. El Padre es alguien bueno, cercano, NO extraño. Alguien a quien queremos hablar. Queremos, no tenemos que hacerlo. Hablar, no recitar.
 
 Al reflexionar sobre la Oración del Señor, esta es la primera cosa a la que debemos prestar atención. Cuando hablo con papá [padre, como prefiráis], cuando le hablo de algo, le pido algo, hablo con todo mi ser, hablo con alguien cercano y, sobre todo, pienso en lo que digo. Pienso, es decir, soy plenamente consciente y estoy convencido de lo que digo. Esto debemos trasladarlo a la relación con el Padre. Esto hay que recordarlo.
 
@@ -90,11 +90,11 @@ Resumamos:
 
 Ok... pido pero no recibo...
 
-   Pedís y no recibís, porque pedís mal
+   Pedís y no recibís, porque pedís mal, con la intención de satisfacer vuestras pasiones
 
    -- Sant 4,3
 
-¿Qué significa mal? Jesús da la respuesta:
+¿Qué significa mal? El mismo versículo da la respuesta: pedimos para satisfacer nuestros propios deseos, y no según la voluntad de Dios. Jesús añade otra idea:
 
    Que te suceda según has creído
 

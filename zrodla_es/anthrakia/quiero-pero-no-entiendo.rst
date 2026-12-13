@@ -54,6 +54,12 @@ Es una fuerte advertencia para nunca perder la vigilancia. San Pedro, aunque est
 Compartir el texto
 ==================
 
+Leamos ahora otra vez en silencio el texto de san Cipriano con el método de Västerås. Cada uno marca en el texto:
+
+#. **con subrayado** - lo que es importante o nuevo para él,
+#. **con una flecha** - lo que percibe como una llamada dirigida a él personalmente,
+#. **con un signo de interrogación** - lo que no entiende o le provoca rechazo.
+
 Probablemente debido a limitaciones de tiempo, solo podremos elegir una de las siguientes preguntas:
 
 - ¿Qué marqué con subrayado? ¿Por qué?

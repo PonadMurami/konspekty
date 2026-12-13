@@ -78,7 +78,7 @@ El animador irá mostrando uno a uno los "requisitos" (lo lee y luego coloca la 
 
     * En los contactos interpersonales domina hoy la mirada analítica, reductora y derivativa. Es analítica — o más bien pseudoanalítica — porque trata todo el ser corporal-espiritual como compuesto y, por tanto, descomponible;(...) La mirada es reductora, porque pretende reducir la diversidad de la persona (...) a estructuras esquemáticas que se repiten en todas partes.
 
-**¡El animador DEBE cambiar estas DOS últimas citas si lo considera apropiado para el grupo!!!**
+**¡El animador PUEDE simplificar estas DOS últimas citas si lo considera apropiado para el grupo!!!**
 
 En busca del Encuentro
 ======================

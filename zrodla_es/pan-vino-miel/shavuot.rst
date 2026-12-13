@@ -31,7 +31,7 @@ Durante nuestro retiro buscamos las raíces cristianas. Lo hicimos juntos, lo cu
 
 Dentro de un momento cada uno de nosotros recibirá su texto, con lugares para completar y un fragmento oculto. Antes de trabajar en él escucharemos juntos un fragmento musical. Cuando cada grupo termine su tarea, pone las fichas en el centro y comenta brevemente qué fragmento le tocó y qué información completó.
 
-.. note:: Tenemos 4 fragmentos musicales. Los primeros tres son voces individuales sucesivas de la misma obra "Ubi Caritas" de Ola Gjeilo. El fragmento 4 muestra cómo suenan todas simultáneamente. Ilustra el cambio cualitativo que supone ver las cosas conectadas. Corta las tablas horizontalmente en 8 pares de fragmentos y tapa los fragmentos del lado derecho con notas post-it, para que no sean visibles para los participantes durante la primera parte de la tarea. Quita las notas en el momento indicado en el esquema.
+.. note:: Tenemos 4 fragmentos musicales. Los primeros tres son voces individuales sucesivas de la misma obra "Ubi Caritas" de Ola Gjeilo. El fragmento 4 muestra cómo suenan todas simultáneamente. Ilustra el cambio cualitativo que supone ver las cosas conectadas. Corta las tablas horizontalmente en 7 pares de fragmentos y tapa los fragmentos del lado derecho con notas post-it, para que no sean visibles para los participantes durante la primera parte de la tarea. Quita las notas en el momento indicado en el esquema.
 
 .. important:: nos basamos en Dan Stevers "True and better"
 
@@ -257,7 +257,7 @@ Después de un momento de lectura espontánea de lo que hemos descubierto en las
 - ¿Cuándo y dónde fue mi Emaús, el momento en que "se me abrieron los ojos" y ciertas cosas encajaron?
 - ¿Qué resulta difícil a la hora de ver las cosas conectadas?
 
-En Hamlet, William Shakespeare muestra una escena en la que el protagonista confiesa a Horacio que ve el fantasma de su padre muerto. A la pregunta "¿Dónde?" responde: **"En los ojos del alma"**. Para percibir la realidad oculta en la profundidad se necesita la vista espiritual. Esta es una intuición clave en la espiritualidad. Esta intuición del poeta, aunque expresada en un contexto completamente diferente, se refiere a nuestra fe:
+En Hamlet, William Shakespeare muestra una escena en la que el protagonista confiesa a Horacio que ve a su padre muerto. A la pregunta "¿Dónde?" responde: **"En los ojos del alma"**. Para percibir la realidad oculta en la profundidad se necesita la vista espiritual. Esta es una intuición clave en la espiritualidad. Esta intuición del poeta, aunque expresada en un contexto completamente diferente, se refiere a nuestra fe:
 
     Y, mientras lo hacemos en la celebración eucarística, los ojos del alma se dirigen al Triduo pascual.
 
@@ -348,7 +348,7 @@ Después de componer el mapa, teniendo ya la imagen de conjunto, leamos el fragm
 
     En Israel hay dos mares: el de Galilea (Kinneret) y el Muerto. No podrían ser más diferentes. El Mar de Galilea está lleno de vida, y el Mar Muerto, como su nombre indica, no tiene vida en absoluto. Es extraño que ambos mares sean alimentados por el mismo río – el Jordán. ¿Cuál es la diferencia entre estos dos mares? La respuesta es que el Mar de Galilea recibe agua, pero también la da por el otro extremo, mientras que el Mar Muerto recibe agua, pero no la da.
 
-    -- fragmento - Rabbi Lord Jonathan Sacks: To heal a fractured world, Conferencia Sinai Indaba 2015.
+    -- fragmento - Rabbi Lord Jonathan Sacks: To heal a fractured world, Conferencia Sinai Indaba 2013 (Johannesburgo).
 
 Ya hemos llamado la atención sobre el hecho de que todos estamos llamados a una fe fructífera, a que de nuestra vida espiritual fluyan frutos que vale la pena compartir con otros. Los dos mares son una imagen de que es precisamente la fe que recibe y transmite a otros la que es viva y edificante; pero cuando solo recibimos y nada sale de nosotros hacia los demás, podemos caer en el estancamiento.
 

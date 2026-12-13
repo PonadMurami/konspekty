@@ -118,7 +118,7 @@ El Evangelio no trata sobre milagros, sino sobre relaciones. Por eso Jesús en u
 
 .. note:: Este es un momento clave del encuentro. Si no creemos en esto, ¿por qué tenemos actores en el Teatro de Entretenimiento de Chorzów y no vemos todas las transmisiones de Broadway? Si no creemos en esto, ¿por qué cantamos nosotros mismos en las iglesias en lugar de poner mp3, etc.?
 
-- ¿Crees que tu relato aquí y ahora será mejor para la salvación de otros en el retiro que reproducirles desde multimedia a "mejores oradores" (por ejemplo, los canales católicos polacos Langusta na Palmie o Zielone Pastwisko)?
+- ¿Crees que tu relato aquí y ahora será mejor para la salvación de otros en el retiro que reproducirles desde multimedia a "mejores oradores" (por ejemplo, los canales católicos polacos Langusta na palmie o Zielone Pastwisko)?
 
 .. centered:: En el cristianismo, la respuesta "promedio" del hermano o hermana de al lado es mucho mejor que la respuesta sobresaliente de un profesor inaccesible: ¡el cristianismo trata sobre la relación!
 

@@ -91,11 +91,11 @@ Con mucha frecuencia sentimos la necesidad de nombrar de algún modo lo que toda
 
     -- 1 Re 19,7-8
 
-**Los apóstoles (Mt 4,18-22)**
+**Los apóstoles (Mt 4,18-20)**
 
     "Mientras [Jesús] caminaba junto al mar de Galilea, vio a dos hermanos, Simón, llamado Pedro, y su hermano Andrés, que echaban la red en el lago, pues eran pescadores. Y les dijo: 'Venid en pos de mí y os haré pescadores de hombres'. Ellos, dejando al instante las redes, lo siguieron".
 
-    -- Mt 4,18-22
+    -- Mt 4,18-20
 
 Pensemos juntos:
 

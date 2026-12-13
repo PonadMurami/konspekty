@@ -11,7 +11,7 @@ Revisión de nuestras dudas - análisis de su estructura. Mostrar que las decisi
 Introducción para el animador
 ==============================
 
-El encuentro se centra mucho en el compartir. Es necesario controlar muy conscientemente el tiempo del encuentro - **es más importante que las personas realmente compartan su vida que realizar incluso ½ de este esquema**. El esquema es extenso - tiene 39 preguntas para compartir (!), elige de ellas lo que será de mayor valor para tu grupo - no intentes hacerlas todas. Puede que parte de estos contenidos ya se hayan tratado antes en charlas/testimonios (no podemos prever cómo soplará el Espíritu Santo); este esquema es un margen de reserva que permite ajustar el hilo del programa.
+El encuentro se centra mucho en el compartir. Es necesario controlar muy conscientemente el tiempo del encuentro - **es más importante que las personas realmente compartan su vida que realizar incluso ½ de este esquema**. El esquema es extenso - tiene más de 40 preguntas para compartir (!), elige de ellas lo que será de mayor valor para tu grupo - no intentes hacerlas todas. Puede que parte de estos contenidos ya se hayan tratado antes en charlas/testimonios (no podemos prever cómo soplará el Espíritu Santo); este esquema es un margen de reserva que permite ajustar el hilo del programa.
 
 Oración inicial
 ===============
@@ -239,7 +239,7 @@ Jesús "no se preocupa" de que los discípulos tengan que esperar. Sin embargo, 
 
 * ¿Cómo reaccionas tú cuando después de tomar una decisión las cosas no se desarrollan según tus suposiciones?
 
-Los apóstoles decidieron valientemente (elegido = valioso) y además a pesar de la dificultad, y el curso inesperado de la situación (¡ya habían expulsado demonios antes!) ¡supieron esperar! No huyeron, no intentaron ocultar el "fracaso", no intentaron salir del paso con frases como: "en realidad sí funcionó, pero solo funcionará cuando Jesús venga". Aunque tal vez les dolió no haber sido elegidos para ir con Jesús a la montaña, eso no les impidió actuar. Esperaron con fe y llegaron a un buen final (esperado = valioso). Aceptaron que todavía no era su tiempo, que todavía no sabían algo - Jesús les da indicaciones muy precisas para el futuro: "Esta especie solo sale con oración y ayuno". Cambia así su estado de conocimiento, la etapa espiritual en la que se encuentran.
+Los apóstoles decidieron valientemente (elegido = valioso) y además a pesar de la dificultad, y el curso inesperado de la situación (¡ya habían expulsado demonios antes!) ¡supieron esperar! No huyeron, no intentaron ocultar el "fracaso", no intentaron salir del paso con frases como: "en realidad sí funcionó, pero solo funcionará cuando Jesús venga". Aunque tal vez les dolió no haber sido elegidos para ir con Jesús a la montaña, eso no les impidió actuar. Aunque Jesús les reprochó su poca fe, supieron esperar y llegaron a un buen final (esperado = valioso). Aceptaron que todavía no era su tiempo, que todavía no sabían algo - Jesús les da indicaciones muy precisas para el futuro: "Esta especie solo sale con oración y ayuno". Cambia así su estado de conocimiento, la etapa espiritual en la que se encuentran.
 
 .. centered:: Cambiaron tanto ellos como la situación en la que estaban
 

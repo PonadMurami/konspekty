@@ -25,7 +25,7 @@ Oración al Espíritu Santo pidiendo el don de comprender su palabra, el don de 
 Análisis del texto
 ==================
 
-La primera parte del encuentro es parecida a la de ayer. Leemos los capítulos del 6 al 8 y tratamos de imaginar una por una las distintas escenas. Vale la pena prestar atención a la escena del hallazgo después de la búsqueda al final del capítulo 5 y analizar las palabras que los enamorados se dicen. Especialmente el amado, que no regaña a su elegida por no haberle abierto el día anterior. La encuentra golpeada, sucia, sin ropa (porque buscaba a su amado de noche – ver Cant 5,7). El segundo elemento al que vale la pena dedicar más atención es el acto mismo de la boda (canto sexto – Cant 8,5ss), en el que los esposos alaban el amor. Un amor que los ha absorbido por completo. (Vale la pena, por ejemplo, enfatizar que las palabras "Grábame como sello en tu corazón, grábame como sello en tu brazo" no las escribió Piotr Rubik (compositor polaco que les puso música), espero que esto no sea una sorpresa para nadie).
+La primera parte del encuentro es parecida a la de ayer. Leemos los capítulos del 6 al 8 y tratamos de imaginar una por una las distintas escenas. Vale la pena prestar atención a la escena del hallazgo después de la búsqueda al final del capítulo 5 y analizar las palabras que los enamorados se dicen. Especialmente el amado, que no regaña a su elegida por no haberle abierto el día anterior. La encuentra golpeada, despojada del manto (porque buscaba a su amado de noche – ver Cant 5,7). El segundo elemento al que vale la pena dedicar más atención es el acto mismo de la boda (canto sexto – Cant 8,5ss), en el que los esposos alaban el amor. Un amor que los ha absorbido por completo. (Vale la pena, por ejemplo, enfatizar que las palabras "Grábame como sello en tu corazón, grábame como sello en tu brazo" no las escribió Piotr Rubik (compositor polaco que les puso música), espero que esto no sea una sorpresa para nadie).
 
 Características del amor
 ========================
@@ -38,7 +38,7 @@ Luego tratemos de escribir, junto con los participantes y basándonos en todo el
 
 * Si no, ¿por qué? ¿Qué más abarca?
 
-Partiendo de estas preguntas tratemos junto con los participantes de determinar si el amor del Cantar de los Cantares divide al hombre en partes que pueden amar y son dignas de ser amadas, o si trata al hombre, a la persona de manera integral. Que la conclusión sean las palabras de Juan Pablo II de la homilía sobre el Cantar de los Cantares:
+Partiendo de estas preguntas tratemos junto con los participantes de determinar si el amor del Cantar de los Cantares divide al hombre en partes que pueden amar y son dignas de ser amadas, o si trata al hombre, a la persona de manera integral. Que la conclusión sean las palabras de Juan Pablo II de las catequesis de los miércoles sobre el Cantar de los Cantares (1984):
 
    La aspiración del amor es la búsqueda de la perfección de la vida, que abarcaría sintéticamente toda la belleza del hombre, la belleza del alma y del cuerpo.
 
@@ -76,7 +76,7 @@ Se puede decir además que el Cantar de los Cantares es también un libro extrao
 
    -- Gn 2,22-24
 
-La admiración de Adán por la mujer es la misma admiración que expresa el amado en el Cantar de los Cantares. En el Génesis, además, no es la mujer la que va a vivir con el esposo, sino que el hombre va a la casa de la mujer. En las primeras culturas eran las mujeres precisamente las que desempeñaban roles dominantes en la vida social e intrigaban a los hombres, los atraían, eran un misterio para ellos. En el Cantar de los Cantares vemos ya un cambio de tradición en cuanto al lugar de residencia después de la boda, pero la mujer sigue siendo tratada como la coronación de la creación.
+La admiración de Adán por la mujer es la misma admiración que expresa el amado en el Cantar de los Cantares. En el Génesis, además, no es la mujer la que va a vivir con el esposo, sino que el hombre va a la casa de la mujer. Según algunas teorías (hoy en gran parte rechazadas), en las primeras culturas eran las mujeres precisamente las que desempeñaban roles dominantes en la vida social; en todo caso, las mujeres intrigaban a los hombres, los atraían, eran un misterio para ellos. En el Cantar de los Cantares vemos ya un cambio de tradición en cuanto al lugar de residencia después de la boda, pero la mujer sigue siendo tratada como la coronación de la creación.
 
 Oración final
 =============

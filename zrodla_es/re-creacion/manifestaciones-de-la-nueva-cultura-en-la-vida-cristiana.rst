@@ -179,5 +179,5 @@ Aplicación
 ==========
 
 1. Ánimo para confiar a Dios la propia vida (quizás una vez más, quizás por primera vez)
-2. Reflexión sobre las propias "máscaras" (¡todavía sin adelantar nada del LM!)
+2. Reflexión sobre las propias "máscaras" (¡todavía sin adelantar nada del leitmotiv!)
 3. Introducción a la oración de la noche

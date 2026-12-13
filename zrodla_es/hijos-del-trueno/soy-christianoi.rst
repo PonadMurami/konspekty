@@ -116,7 +116,7 @@ Hagamos este ejercicio (cada uno individualmente). Escribamos en una hoja una li
 2. No hay divorcios en la Iglesia
 3. Dios es omnisciente
 4. Hay fiestas, memorias y solemnidades
-5. Las grandes solemnidades tienen octava
+5. La Navidad y la Pascua tienen octava
 6. En la Cuaresma no cantamos Aleluya
 7. ...
 

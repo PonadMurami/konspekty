@@ -113,9 +113,9 @@ En este momento vale la pena **abordar el tema de encuentros y Encuentros**
 
 ¿Después de todo lo que nos hemos dicho podemos establecer alguna definición de estas dos palabras, aparentemente similares, pero sin embargo diferentes? ¿En qué se diferencia un encuentro de un Encuentro? Ayuda para ello será...
 
-...presentar la definición de encuentro del diccionario de internet (http://www.sjp.pl/spotkanie) presentada en 4 puntos:
+...presentar la definición del verbo "encontrar(se)", del que procede la palabra "encuentro", del diccionario de internet (http://www.sjp.pl/spotkanie) presentada en 4 puntos:
 
-   | encuentro
+   | encontrar(se)
    | 1. tropezar con alguien o algo, verse con alguien;
    | 2. conocer a alguien;
    | 3. encontrar algo en algún lugar;
@@ -165,7 +165,7 @@ Toda esta situación resultó de que "salió" de los apóstoles el deseo de domi
 
    -- Gal 2,11-15
 
-Pablo habla con dureza en la carta. Está muy enfadado con Pedro - con aquel que, después de todo, fue elegido, distinguido del grupo de los doce. ¿Qué podría pensar Pedro? ¿Que este, que se ha convertido hace nada, lo va a instruir? ¿A él, que conoció personalmente a Jesús y, por si fuera poco, fue elegido por él como guía de la Iglesia? ¡Ah, no! Pero...aceptó estos reproches; resultó que Pablo tenía razón: ya en el concilio de Jerusalén (Hch 15) se había aceptado su postura. Supo aceptar la crítica.
+Pablo habla con dureza en la carta. Está muy enfadado con Pedro - con aquel que, después de todo, fue elegido, distinguido del grupo de los doce. ¿Qué podría pensar Pedro? ¿Que este, el que en otro tiempo persiguió a la Iglesia, lo va a instruir? ¿A él, que conoció personalmente a Jesús y, por si fuera poco, fue elegido por él como guía de la Iglesia? ¡Ah, no! Pero...aceptó estos reproches; resultó que Pablo tenía razón: ya en el concilio de Jerusalén (Hch 15) se había aceptado su postura. Supo aceptar la crítica.
 
    Unos días más tarde, dijo Pablo a Bernabé: «Vayamos de nuevo y visitemos a los hermanos en todas las ciudades en que hemos predicado la palabra de Dios para ver cómo están». Bernabé quería llevar con ellos a Juan, llamado Marcos, pero Pablo opinaba que no debían tomar consigo al que se había separado de ellos en Panfilia y no les había acompañado en la obra. Se produjo una gran tensión, hasta el punto de que se separaron el uno del otro: Bernabé, tomando a Marcos, se embarcó para Chipre; por su parte, Pablo, eligiendo como compañero a Silas, y encomendado por los hermanos a la gracia del Señor, partió.
 
@@ -174,7 +174,7 @@ Pablo habla con dureza en la carta. Está muy enfadado con Pedro - con aquel que
 Disputa prosaica. Pero vale la pena subrayar aquí cómo Pablo y Bernabé salieron de esto - a veces es mejor separarse, para no agravar la situación. Hubo conflicto, "se produjo una gran tensión", pero no se mataron de rabia - encontraron una solución.
 
 NOS DIRIGIMOS HACIA LA CONCLUSIÓN...
-   * Estas situaciones nos hacen ver que los Apóstoles no eran perfectos. Pero también de que nosotros hoy como miembros o futuros miembros de comunidades tampoco lo seremos. Y de eso no se trata en absoluto. Lo importante es DARSE CUENTA DE ESTO Y ACEPTARLO. Es cierto que los conflictos y las dificultades provocan cosas dolorosas: enfados, la convicción de que ya no soy capaz de encontrar un lenguaje común con alguien. Pero en estas historias Jesús también nos deja indicaciones de cómo afrontar lo que es después de todo un elemento inevitable de nuestros encuentros.
+   * Estas situaciones nos hacen ver que los Apóstoles no eran perfectos. Pero también de que nosotros hoy como miembros o futuros miembros de comunidades tampoco lo seremos. Y de eso no se trata en absoluto. Lo importante es DARSE CUENTA DE ESTO Y ACEPTARLO. Es cierto que los conflictos y las dificultades provocan cosas dolorosas: enfados, la convicción de que ya no soy capaz de encontrar un lenguaje común con alguien. Pero estas historias también nos dejan indicaciones de cómo afrontar lo que es después de todo un elemento inevitable de nuestros encuentros.
    * Y en realidad, **paradójicamente, hay que alegrarse de que algo sucede, de que está bien, pero también de que a veces es difícil y doloroso - ¿Por qué? - Porque allí hay vida, verdadera, no edulcorada**. A veces hay que pelearse para encontrarse realmente, para enterarse de algo sobre uno mismo y sobre otros. A veces debe doler - porque, después de todo, la fuerza se realiza en la debilidad, aunque humanamente suene extraño. Pero para aprender tal alegría hay que convencerse a uno mismo de que los encuentros difíciles, también en la comunidad, no son un castigo del Señor Dios, sino enseñanza para cada uno de nosotros y paso hacia la madurez - vital y cristiana.
 
 Reunimos en un todo los contenidos de todo el encuentro (se puede aprovechar el resumen anterior y echar un vistazo a los objetivos del encuentro y según ellos formular algunas palabras para el cierre). Recomiendo terminar con una ronda, oral o escrita, animando a los participantes a responder a la pregunta "¿Con qué termino este encuentro?"

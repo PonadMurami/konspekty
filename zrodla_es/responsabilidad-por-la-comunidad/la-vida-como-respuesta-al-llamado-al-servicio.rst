@@ -8,7 +8,7 @@ Introducción (no) solo para el animador
 
     Cada criatura habla y es llamada a expresar algún aspecto particular del pensamiento de Dios. Allí encuentra su nombre e identidad; confirma y hace segura su libertad y originalidad.
 
-    --  Juan Pablo II -- *Documento Final del Congreso de Vocaciones en Roma*
+    --  *Nuevas vocaciones para una nueva Europa* (documento final del Congreso sobre las vocaciones en Europa, Roma 1997)
 
 Para empezar, vale la pena citar algunos fragmentos que nos aclararán un poco de qué nos ocuparemos. Por supuesto, conviene utilizarlos durante el encuentro. El animador debería meditarlos de antemano: son la base gracias a la cual ganaremos seguridad en el tema.
 

@@ -393,7 +393,7 @@ Realización del plan salvífico de Dios en la tierra; sujeto ejecutor: Dios. Ac
 
 **4. "danos hoy nuestro pan de cada día"**
 
-*Artos epiousios* gr. -- pan necesario para existir, cotidiano = «propio del Día del Señor», pan del banquete celestial; literalmente *epiousios* -- supraesencial. El pan, en la tradición bíblica, evoca todo don salvífico de Dios: el pan de la palabra, el pan eucarístico, el pan cotidiano.
+*Artos epiousios* gr. -- pan necesario para existir, cotidiano; literalmente *epi-ousios* -- «supraesencial» (CEC 2837). El pan, en la tradición bíblica, evoca todo don salvífico de Dios: el pan de la palabra, el pan eucarístico, el pan cotidiano.
 
 **2837** El Padre celestial nos exhorta, como hijos del cielo, a pedir el Pan del cielo.
 

@@ -35,7 +35,7 @@ Toda la conversación comienza por el agua, es decir, por la necesidad de satisf
 
     Pues ese mismo Dios, que declara que no tiene necesidad de decirnos si tiene hambre, no dudó en mendigar a la Samaritana un poco de agua. Estaba sediento... Pero al decir "Dame de beber", el Creador reclamaba precisamente amor de su pobre criatura. Estaba sediento de amor... ¡Ah! Lo siento más que nunca: Jesús tiene sed.
 
-    -- Santa Madre Teresa de Calcuta
+    -- Santa Teresa del Niño Jesús
 
 Cristo muestra al hombre sus deseos. Así como a la Samaritana, se acerca a cada uno de nosotros y dice qué desea. De esta manera provoca en nosotros preguntas importantes sobre qué deseamos nosotros mismos.
 

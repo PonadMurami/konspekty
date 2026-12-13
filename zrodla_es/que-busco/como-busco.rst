@@ -63,7 +63,7 @@ El hombre tibio es el que intenta ocultar sus dudas y preguntas. El que no quier
 Sobre el valor de la búsqueda
 =============================
 
-Nuestras búsquedas despiertan muchas emociones diferentes – hablamos de ello ayer. A menudo es impaciencia, inquietud, tal vez incluso ira, a veces alegría. No dependen de si buscamos algo material o espiritual. Uno puede disfrutar participando en la búsqueda de un tesoro en un juego al aire libre, y puede disfrutar desentrañando la Sagrada Escritura. También puede ponerse muy nervioso al no encontrar un documento importante en casa o al no saber en absoluto responderse a la pregunta sobre la propia vocación.
+Nuestras búsquedas despiertan muchas emociones diferentes. A menudo es impaciencia, inquietud, tal vez incluso ira, a veces alegría. No dependen de si buscamos algo material o espiritual. Uno puede disfrutar participando en la búsqueda de un tesoro en un juego al aire libre, y puede disfrutar desentrañando la Sagrada Escritura. También puede ponerse muy nervioso al no encontrar un documento importante en casa o al no saber en absoluto responderse a la pregunta sobre la propia vocación.
 
 *¡Hay que distinguir claramente la alegría de buscar de la de encontrar! Son cosas completamente diferentes.*
 

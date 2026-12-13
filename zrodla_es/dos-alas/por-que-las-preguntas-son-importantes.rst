@@ -149,7 +149,7 @@ Leamos otro texto, de un observador de hace 1800 años:
 
 La fe es siempre un misterio del corazón de los creyentes. Sabemos con certeza que los primeros cristianos se tomaban la fe muy en serio (confesarla podía costarles la vida). Sabemos también que se hacían muchas preguntas e indagaban. Estamos seguros de que una fe así es posible también hoy. Pero no tenemos ninguna duda de que "no se hará sola".
 
-.. note:: entre los años 325 y 787 se celebraron 7 concilios ecuménicos, es decir, por término medio, uno cada 66 años.
+.. note:: entre los años 325 y 787 se celebraron 7 concilios ecuménicos, es decir, por término medio, uno cada 77 años.
 
 La pregunta sigue impresionando: **¿por qué vivían así, qué los motivaba?** Los cristianos son personas que han descubierto algo muy importante. Este descubrimiento tiene tal fuerza que transforma su vida y todo su entorno. Los cristianos son personas que han descubierto la verdad sobre Dios y sobre sí mismos. Somos buscadores, personas que se hacen preguntas y escuchan las respuestas. Esta misma búsqueda es una experiencia de fe.
 
@@ -344,7 +344,7 @@ Como ayuda para responder a las preguntas, por si los participantes quieren sabe
     Imagínate iglesias muy largas en las que la misa se celebra en latín. El pueblo fiel, sin entender gran cosa, reza mientras tanto a su manera, como sabe. En una iglesia larga y con poca luz, no todos sabían siempre en qué momento de la acción litúrgica se estaba. Las campanillas o el gong lo facilitaban. Nos gustó y lo hemos conservado, aunque hoy en día, en realidad, se podría prescindir de ello. Sin rodeos: a veces a nosotros mismos nos gusta ese gong, porque cuando los pensamientos se nos van (¡sí! los cristianos comprometidos no siempre están en misa totalmente concentrados), un gong así nos pone en orden al instante :).
 
 ¿Por qué no puedo ir al cielo con mi perro?
-    Porque el perro no tiene alma y no es persona.
+    Porque el perro no tiene alma inmortal y no es persona.
 
 ¿Para qué quiere Dios nuestros templos tan adornados, si en el cielo seguramente lo tiene todo infinitamente más bonito?
     No los necesita. Jesús expuso con claridad su punto de vista sobre el lujo, tal como lo entienden los hombres, en el capítulo 6 del Evangelio de san Mateo: "Fijaos cómo crecen los lirios del campo: no trabajan ni hilan. Y os digo que ni Salomón, en todo su esplendor, estaba vestido como uno de ellos." Construimos así los templos porque hay fieles a los que eso les ayuda. Queremos dar a Dios, tal como lo entendemos, lo mejor y lo más noble (cf. Jn 12,1-8). Pero no tenemos ninguna duda de que, en realidad, Dios no quiere nada de nosotros: nos quiere a nosotros.

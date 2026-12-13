@@ -38,7 +38,7 @@ El efecto de esto debería ser la afirmación:
 
     Se puede reconocer sin ninguna reserva la existencia de Dios, y al mismo tiempo ser una persona no creyente.
 
-    -- santo Tomás de Aquino
+    -- p. Jacek Salij (siguiendo a santo Tomás de Aquino)
 
 Como ayuda traigo a colación la reflexión del p. Jacek Salij.
 
@@ -50,8 +50,8 @@ Por supuesto se pueden dar otros ejemplos, lo importante es que sean los partici
 
     -- p. Jacek Salij
 
-Fe viva. Paradojas del ateísmo.
-================================
+Características del Encuentro Verdadero
+=======================================
 
 Primero leamos esta frase. Tal vez estemos de acuerdo con ella o no – será una introducción para nuestra conversación posterior.
 
@@ -77,7 +77,7 @@ El encuentro es un regalo. Algo absolutamente increíble. Si tenemos pocas entra
 
 Propósito: ¡Una excelente oportunidad para "agradecer" por este "milagro del encuentro" a las personas que aparecieron en nuestra vida es la Eucaristía de mañana! Que sea el primer fruto de este encuentro (si alguien quiere) – ofrecer la Eucaristía de mañana por ellas.
 
-Características del Encuentro Verdadero
+Fe viva. Paradojas del ateísmo.
 =======================================
 
 *(Este punto, igual que el siguiente, se puede solo señalar, no hay que comentarlo en su totalidad. Sin embargo, vale la pena que los participantes conozcan las "paradojas" del ateísmo. Incluso si el animador hace una mini-conferencia.)*

@@ -142,7 +142,7 @@ Al comienzo del encuentro hablábamos de que Dios es la fuente. Veamos, sin emba
 
     -- Jn 4,14
 
-¡Estamos llamados a convertirnos nosotros mismos en fuente! Estar cerca de Dios hace que dejemos de limitarnos a buscar y empecemos a darnos a nosotros mismos: en eso se expresa nuestra participación, gracias a la apertura y a través del coraje. La oración de san Francisco lo expresa bellamente; recémosla juntos al final.
+¡Estamos llamados a convertirnos nosotros mismos en fuente! Estar cerca de Dios hace que dejemos de limitarnos a buscar y empecemos a darnos a nosotros mismos: en eso se expresa nuestra participación, gracias a la apertura y a través del coraje. La oración atribuida a san Francisco lo expresa bellamente; recémosla juntos al final.
 
 Oración
 ========

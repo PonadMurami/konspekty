@@ -19,4 +19,3 @@ Descripción del retiro:
 .. toctree::
    salida-al-desierto.rst
    el-desierto-nos-forma.rst
-   consecuencias-de-las-elecciones.rst

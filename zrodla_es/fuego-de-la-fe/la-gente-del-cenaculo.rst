@@ -93,7 +93,7 @@ Son deseos que están profundamente en nosotros, por eso es difícil nombrarlos,
 
 * ¿Cómo nos sentimos ante esta promesa de Jesús? ¿Qué significa para mí?
 
-¿Qué significa obras mayores? ¿Anima el Señor Jesús a los casi 7 mil millones de personas vivas a que cada una de ellas empiece simultáneamente a mover montañas? Se armaría un pequeño caos.
+¿Qué significa obras mayores? ¿Anima el Señor Jesús a los más de 7 mil millones de personas vivas a que cada una de ellas empiece simultáneamente a mover montañas? Se armaría un pequeño caos.
 
 * ¿Qué pueden ser por tanto estas "obras mayores" de las que habla Jesús?
 

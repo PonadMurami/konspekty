@@ -105,7 +105,7 @@ Preguntemos:
 
 * ¿Qué paso adelante dan así los apóstoles en su fe?
 
-¡Esto no es un paso adelante - esto es un punto de inflexión! **Los apóstoles no dan un "paso adelante", se dejan llevar por el poder del Espíritu Santo**. No tienen dudas de que esto no ocurre por su propia fuerza (ellos en el Cenáculo se escondían sin saber qué hacer consigo mismos) - ahora gracias a la promesa cumplida de Jesús todo cambia en una sola tarde.
+¡Esto no es un paso adelante - esto es un punto de inflexión! **Los apóstoles no dan un "paso adelante", se dejan llevar por el poder del Espíritu Santo**. No tienen dudas de que esto no ocurre por su propia fuerza (ellos en el Cenáculo se escondían sin saber qué hacer consigo mismos) - ahora gracias a la promesa cumplida de Jesús todo cambia en un solo día.
 
 * ¿Cuándo el Espíritu Santo está más cerca de ti? ¿Qué es tu Cenáculo?
 

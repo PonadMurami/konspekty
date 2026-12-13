@@ -138,7 +138,7 @@ Ponemos sobre la mesa la hoja con las palabras "LA RESURRECCIÓN ES MUCHO RUIDO 
 Conclusiones
 ============
 
-Nos es difícil lidiar con la resurrección. Somos conscientes de la trascendencia de este evento, alguien cita constantemente a san Pablo, que "si Cristo no resucitó, vana es nuestra fe"; alguien repite constantemente que la Pascua son las fiestas más importantes para los cristianos... pero, ¿yo cargo con eso? ¿Yo lo acepto? ¿Es esto realmente importante para mí? ¿Yo quiero esto? Y no se trata de responder ahora afirmativamente a todas estas preguntas, sino de querer estar en la verdad y darse cuenta de que PUEDO no entender, no aceptar, no cargar, pero no debería rendirme, ser indiferente. Cada uno de nosotros siente que su fe personal es algo importante para él. Y por las cosas importantes vale la pena, e incluso hay que luchar.
+Nos es difícil lidiar con la resurrección. Somos conscientes de la trascendencia de este evento, alguien cita constantemente a san Pablo, que "si Cristo no ha resucitado, vana es vuestra fe" (1 Co 15,17); alguien repite constantemente que la Pascua son las fiestas más importantes para los cristianos... pero, ¿yo cargo con eso? ¿Yo lo acepto? ¿Es esto realmente importante para mí? ¿Yo quiero esto? Y no se trata de responder ahora afirmativamente a todas estas preguntas, sino de querer estar en la verdad y darse cuenta de que PUEDO no entender, no aceptar, no cargar, pero no debería rendirme, ser indiferente. Cada uno de nosotros siente que su fe personal es algo importante para él. Y por las cosas importantes vale la pena, e incluso hay que luchar.
 
 * ¿Os gustaría que esto fuera distinto? ¿Querríais más?
 

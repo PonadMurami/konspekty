@@ -62,7 +62,7 @@ Por ejemplo:
 
 #. **[escala de la familia]** Abram debe salir de Ur de los caldeos y ensanchar su mundo.
 #. **[escala de la tribu]** Egipto, aunque al principio dio muchos bienes a los judíos, con el tiempo se vuelve demasiado limitante, y por eso con Moisés van hacia la Tierra Prometida.
-#. **[escala de la nación]** Muchas ciudades y asentamientos alegran y dan paz, pero Dios suscita el deseo de identificarse con un pueblo. Por eso David y Salomón construyen el templo.
+#. **[escala de la nación]** Muchas ciudades y asentamientos alegran y dan paz, pero Dios suscita el deseo de identificarse con un pueblo. Por eso David prepara la construcción del templo y Salomón lo construye.
 #. **[escala de la humanidad]** El Pueblo Elegido es bendición para el mundo, pero Dios quiere que personas de toda lengua estén unidas. Por eso Jesús funda la Iglesia.
 
 El ensanchamiento del corazón ocurre en dos escalas: macro y micro. La escala macro es la historia de la salvación. Dios nos enseña gradualmente una "capacidad del corazón" cada vez mayor. La escala micro es lo que sucede en el corazón de cada creyente.
@@ -71,7 +71,7 @@ El ensanchamiento del corazón ocurre en dos escalas: macro y micro. La escala m
 
 .. note:: Hay muchos más: el Concilio Vaticano II amplió el acceso a la liturgia en las lenguas vernáculas; desde hace décadas se ordenan diáconos permanentes, lo que amplía el abanico de quienes predican; el movimiento ecuménico ensancha nuestra mirada sobre la Iglesia, etc. Conviene que el animador elija ejemplos cercanos a su propia experiencia.
 
-- ¿Qué aprendes de esa persona que ensanchó su corazón?
+- ¿Quién en tu entorno ensanchó su corazón? ¿Qué aprendes de esa persona?
 
 Leamos:
 
@@ -106,9 +106,9 @@ Volvamos al ejemplo de Abram.
 
 Leamos:
 
-    El Señor dijo a Abram: «Sal de tu tierra, de tu patria y de la casa de tu padre, hacia la tierra que yo te mostraré. Haré de ti una gran nación, te bendeciré y haré famoso tu nombre; y serás una bendición. Bendeciré a los que te bendigan y maldeciré a los que te maldigan. Por ti serán bendecidas todas las familias de la tierra». Y Abram era ya muy rico en ganados, plata y oro.
+    El Señor dijo a Abram: «Sal de tu tierra, de tu patria y de la casa de tu padre, hacia la tierra que yo te mostraré. Haré de ti una gran nación, te bendeciré y haré famoso tu nombre; y serás una bendición. Bendeciré a los que te bendigan y maldeciré a los que te maldigan. Por ti serán bendecidas todas las familias de la tierra». (...) Abram tomó consigo a Saray, su mujer, a Lot, hijo de su hermano, todos los bienes que poseían y la servidumbre que habían adquirido en Jarán, y partieron hacia la tierra de Canaán.
 
-    -- Gn 12,1-3; 13,2
+    -- Gn 12,1-3.5
 
 *El animador abre la "caja 4" y dentro hay turba. Sobre ella hay un rótulo cubierto: "Esperanza".*
 

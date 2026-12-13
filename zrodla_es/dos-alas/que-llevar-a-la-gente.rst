@@ -72,7 +72,7 @@ Si ves necesario subrayar esta cuestión (porque, por ejemplo, no ha quedado cla
 Como introducción, para estimular la imaginación, también se puede evocar la figura de V. Frankl y su idea de la Estatua de la Responsabilidad:
 
     Viktor Frankl - psicoterapeuta que, durante la Segunda Guerra Mundial, siendo prisionero en un campo de concentración, observó atentamente cómo se comporta la libertad humana en situaciones límite - subrayaba que la esencia de la existencia humana es asumir la responsabilidad y tomar decisiones, porque dejarse llevar por el azar pone en peligro el valor clave de la existencia del hombre: la libertad.
-    Frankl llegó incluso a pedir a las autoridades de Estados Unidos, donde gozaba de gran prestigio ante la opinión pública, que se levantara en la costa oeste del país una Estatua de la Responsabilidad, como complemento de la Estatua de la Libertad de la costa este. "La libertad es solo la mitad de la verdad", escribía.
+    Frankl llegó incluso a proponer en su libro "El hombre en busca de sentido" que se levantara en la costa oeste del país una Estatua de la Responsabilidad, como complemento de la Estatua de la Libertad de la costa este. "La libertad es solo la mitad de la verdad", escribía.
 
 
 La elección de la fe, si es una decisión responsable y consciente, nos lleva todavía más a participar activamente en el mundo, siendo las manos y los pies de la Iglesia en su misión de llevar al mundo la Buena Noticia.

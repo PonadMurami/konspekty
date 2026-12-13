@@ -23,7 +23,7 @@ Esta transición debe producirse en el encuentro casi de paso, de forma discreta
 
 **Trae a este encuentro** las "fichas de trabajo Awinu". Necesitas 5 fichas por cada participante de tu encuentro.
 
-.. note:: Lo más probable es que las recojas de la diaconía de impresión ya durante el retiro. En ellas estará lo que aparece en el esquema en el punto 4.
+.. note:: Lo más probable es que las recojas de la diaconía de impresión ya durante el retiro. En ellas estará lo que aparece en el esquema en la parte "Awinu".
 
 Detenerse y nombrar el bien
 ===========================

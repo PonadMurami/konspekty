@@ -204,7 +204,7 @@ San Juan en su Evangelio describe una situación similar, donde una decisión de
 
 Miremos el lugar mismo donde se desarrolla la acción. La piscina junto a la Puerta de las Ovejas es completamente real, los detalles sobre los cinco pórticos fueron confirmados por descubrimientos arqueológicos. La Puerta de las Ovejas tomó su nombre de la tradición - por esta puerta pasaban los animales antes de ofrecerlos en el altar. Prestemos atención a la leyenda sobre el Ángel que agitaba el agua, que debía sanar al primero que entrara en ella. Este fragmento lo consideramos más desde el punto de vista del análisis bíblico (podemos permitirnos más palabras propias). Queremos identificarnos con el protagonista, "meternos en su piel".
 
-* Caractericemos a nuestro protagonista (Está allí desde hace 38 años, un montón de tiempo, está en un solo lugar, espera un milagro y nada.)
+* Caractericemos a nuestro protagonista (Lleva enfermo 38 años, un montón de tiempo, está en un solo lugar, espera un milagro y nada.)
 
 * ¿Por qué no pasa nada? (Especulación libre sobre este tema "Tal vez el Ángel no vino", "Llegó tarde", "Era demasiado lento para correr" etc. para llegar en los siguientes puntos a que no tenía a nadie que lo llevara.)
 
@@ -220,7 +220,7 @@ En realidad Jesús pregunta: ¿De verdad quieres esto? ¿Realmente lo anhelas? �
 
 Llegamos a que el deseo nos obliga a tomar una decisión- Quiero realizar este deseo, quiero seguirlo o no. **La pregunta más importante: ¿Qué es lo que realmente quieres? ¿Es esto lo que anhelas? Volveremos a estas preguntas en la aplicación.**
 
-* ¿Con qué dos palabras actúa Jesús en esta situación? (Levántate y anda. ¿Qué pensamos escuchando tales palabras? Inmediatamente nos viene '¿pero dónde? ¿para qué?')
+* ¿Con qué palabras actúa Jesús en esta situación? (Levántate, toma tu camilla y anda. ¿Qué pensamos escuchando tales palabras? Inmediatamente nos viene '¿pero dónde? ¿para qué?')
 
 * ¿Una decisión puede cambiar la vida de una persona; de qué manera, da ejemplos? (Por ej. decir 'sí' ante el altar, decisiones médicas que salvan vidas etc.)
 

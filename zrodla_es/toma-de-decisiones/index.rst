@@ -19,3 +19,4 @@ Descripción del retiro:
 .. toctree::
    que-decisiones-tomamos.rst
    etapas-de-la-toma-de-decisiones-que-me-guia.rst
+   consecuencias-de-las-elecciones.rst

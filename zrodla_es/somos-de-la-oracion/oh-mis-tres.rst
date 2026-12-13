@@ -19,7 +19,7 @@ Es posible que todos en el grupo ya se conozcan. Sin embargo, nos conozcamos o n
 
 Durante nuestro retiro queremos escuchar la voz de otras comunidades/personas de la Iglesia. Trataremos de acoger las palabras del Otro con cordialidad y benevolencia. Dios nos habla no solo directamente en la oración, en la Liturgia, a través de la Sagrada Escritura o el Magisterio de la Iglesia - Su voz suena también en el Cuerpo Místico.
 
-El encuentro de hoy está inspirado en la Lectio Divina de un predicador de retiros salvatoriano, en textos de San Agustín y en la oración de la Beata Isabel de la Trinidad.
+El encuentro de hoy está inspirado en la Lectio Divina de un predicador de retiros salvatoriano, en textos de San Agustín y en la oración de santa Isabel de la Trinidad.
 
 .. note:: En principio, el esquema se basa en el de la Lectio Divina, aunque lo interpreta con bastante libertad. Sus partes son: Lectio (Evangelio), Meditatio (profundización con San Agustín), Contemplatio (Oración, poesía, mística), Actio (Aplicación), Oratio (Oración de la tarde)
 
@@ -60,12 +60,19 @@ El amor y el conocimiento para San Agustín están entrelazados, inseparables.
 Oración
 =======
 
-Queriendo partir del amor nos encontramos con un obstáculo claro. Es difícil describir el amor. Sin embargo, no queremos esquivarlo e intentaremos enfrentarnos a ello. Entremos en la experiencia de amar y expresar el amor, inspirándonos en cómo lo hizo la Beata Isabel.
+Queriendo partir del amor nos encontramos con un obstáculo claro. Es difícil describir el amor. Sin embargo, no queremos esquivarlo e intentaremos enfrentarnos a ello. Entremos en la experiencia de amar y expresar el amor, inspirándonos en cómo lo hizo santa Isabel.
 
 Leamos:
 
-    | Oh mi Inmutable,
-    | que cada minuto me sumerja
+    | ¡Oh Dios mío, Trinidad que adoro!,
+    | ayúdame a olvidarme enteramente de mí misma
+    | para establecerme en ti,
+    | inmóvil y apacible,
+    | como si mi alma estuviera ya en la eternidad.
+    | Que nada pueda turbar mi paz
+    | ni hacerme salir de ti,
+    | oh mi Inmutable,
+    | sino que cada minuto me sumerja
     | más adentro en la profundidad de tu Misterio.
     | Pacifica mi alma,
     | haz de ella tu cielo,
@@ -85,7 +92,7 @@ Leamos:
     | en espera de ir a contemplar en vuestra luz
     | el abismo de vuestras grandezas.
 
-    -- Beata Isabel de la Trinidad
+    -- Santa Isabel de la Trinidad
 
 - ¿Qué fragmento de esta oración me resulta más cercano en este momento de mi vida? ¿Por qué?
 

@@ -16,7 +16,7 @@ Evitar **a toda costa** incluso la más mínima apariencia de lavado de cerebro.
 Oración
 =======
 
-Venimos de la conferencia (Binia, ¡un saludo enorme! :P) sobre el valor para las decisiones y la responsabilidad, sobre no desperdiciar el tiempo. Vale la pena aprovechar el impulso y orar para que sepamos sacar cosas buenas de estos tres días, tanto si hemos querido comprometernos más con alguna comunidad como si no.
+Venimos de la conferencia sobre el valor para las decisiones y la responsabilidad, sobre no desperdiciar el tiempo. Vale la pena aprovechar el impulso y orar para que sepamos sacar cosas buenas de estos tres días, tanto si hemos querido comprometernos más con alguna comunidad como si no.
 
 Introducción al encuentro
 ===========================
@@ -114,7 +114,7 @@ La comunidad no cae del cielo. La comunidad se construye, y para eso se necesita
 Decisión de actuar
 ==================
 
-Leamos la oración de san Francisco:
+Leamos la oración atribuida a san Francisco:
 
    | Oh Señor, haz de nosotros instrumentos de tu paz,
    |
@@ -138,11 +138,11 @@ Leamos la oración de san Francisco:
 
 * ¿El tercer deseo de la tercera parte de esta oración nos es cercano? ¿Por qué?
 
-* ¿Qué nos dice el hecho de que san Francisco rezara por esto?
+* ¿Qué nos dice el hecho de que alguien rezara por esto?
 
 * Nosotros mismos, ¿más bien buscamos o sabemos actuar?
 
-San Francisco nació en 1181/1182. Seguimos sabiendo más de lo que somos capaces de llevar a la vida. Esto se puede mirar al menos de dos maneras. La primera es la frustración: ¡en más de 800 años no ha cambiado nada! La segunda es la esperanza - todavía hay tanto por hacer, todavía tantas cosas esperan a las personas que las emprendan.
+Seguimos sabiendo más de lo que somos capaces de llevar a la vida. Esto se puede mirar al menos de dos maneras. La primera es la frustración: ¡no ha cambiado nada! La segunda es la esperanza - todavía hay tanto por hacer, todavía tantas cosas esperan a las personas que las emprendan.
 
 * ¿Qué enfoque me resulta más cercano? ¿Lo que veo a mi alrededor me motiva a actuar o me desanima?
 

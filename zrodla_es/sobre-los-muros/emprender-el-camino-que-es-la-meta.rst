@@ -111,7 +111,7 @@ Si aceptamos a Jesús nuestra vida debe cambiar. ¡No podemos vivir como si Dios
 
 * ¿De qué cambio tengo más miedo? ¿Tengo valentía para aceptar el desafío?
 
-Jesús también da promesas relacionadas con vivir según Su enseñanza, según los estándares determinados por Él. Miremos:
+Dios también da promesas relacionadas con vivir según Su enseñanza, según los estándares determinados por Él. Miremos:
 
    | Resplandece en las tinieblas como luz para los rectos,
    | es compasivo, misericordioso y justo.
@@ -145,7 +145,7 @@ Cada uno de ustedes recibirá de mí un lápiz de color/un lápiz. Por favor, in
 
 * ¿Se puede? ¿Por qué?
 
-Ahora pediré a un voluntario fuerte que rompa un manojo de lápices. (asumo que no lo romperá, y si lo rompe entonces nos concentramos en que fue mucho más difícil, y qué decir de 1,2 mil millones de lápices [número de católicos en el mundo])
+Ahora pediré a un voluntario fuerte que rompa un manojo de lápices. (asumo que no lo romperá, y si lo rompe entonces nos concentramos en que fue mucho más difícil, y qué decir de 1,4 mil millones de lápices [número de católicos en el mundo])
 
 * ¿Por qué no se logró?
 
@@ -229,8 +229,11 @@ Pistas para el animador:
 **Nueva Jerusalén:**
    ciudad que reunirá a todos los justos del mundo. La ciudad es lugar de vida, algo "permanente". La ciudad está construida alrededor de algo - plaza/catedral que la une. Simultáneamente su "material de construcción" no son monumentos sino casas familiares - los monumentos en la ciudad son afirmación de lo que sucede en las casas de los habitantes. La ciudad está abierta a los viajeros y los recibe dejando que la admiren y "leer" su historia y patrimonio.
 
+**Vid:**
+   Cristo es la vid verdadera y nosotros los sarmientos (Jn 15,1-5). El sarmiento no puede dar fruto por sí mismo si no permanece en la vid - así también nosotros sin Él no podemos hacer nada. Por todas las ramas corre la misma savia: en la comunidad todos bebemos de una sola fuente, y el Padre, como Viñador, poda cada sarmiento para que dé más fruto.
+
 **Cuerpo de Cristo:**
-   cuando me duele la pierna, toda estoy triste y me siento mal, cuando uno de nosotros sufre otros deberían sentirlo. Un miembro no subirá al Monte Everest - solo la cooperación de todos los miembros del cuerpo llevará a esto.
+   cuando me duele la pierna, todo yo estoy triste y me siento mal, cuando uno de nosotros sufre otros deberían sentirlo. Un miembro no subirá al Monte Everest - solo la cooperación de todos los miembros del cuerpo llevará a esto.
 
 * ¿Qué podemos deducir basándonos en estas imágenes?
 
@@ -249,7 +252,7 @@ Analizando estas imágenes nos asalta una pregunta: ¿estoy mirando a través de
 
 .. note:: El grupo no es lo mismo que la comunidad, sin embargo, yo tendría cuidado de no abusar de la palabra "comunidad", porque no necesariamente tiene buenas connotaciones para las personas "de fuera" (comunidad de vecinos). Por eso recomendamos salir al encuentro del participante y usar conscientemente una palabra menos correcta semánticamente pero más cercana a su vida. Diferenciar grupo y comunidad no es el objetivo de este fragmento del encuentro aunque puede convertirse en él según el discernimiento del animador.
 
-* ¿En qué comunidades/grupos participas? (de clase, equipo deportivo, clan en juego MORPG etc.)
+* ¿En qué comunidades/grupos participas? (de clase, equipo deportivo, clan en juego MMORPG etc.)
 
 * ¿Qué te aporta ser parte de una comunidad?
 
@@ -311,7 +314,7 @@ El animador con brillo en los ojos recoge y resume: Estas son palabras del Papa 
 Aplicación
 ==========
 
-Escribir en el cuaderno 3 cosas que me gustaría llevarme de estos retiros (ahora, si hay tiempo) y no olvidar dentro de medio año. Poner en el teléfono una alarma/recordatorio para el 1 de septiembre de 2014 con el texto "¡mira el cuaderno de los retiros <Sobre los muros> y verifica qué escribiste allí!"
+Escribir en el cuaderno 3 cosas que me gustaría llevarme de estos retiros (ahora, si hay tiempo) y no olvidar dentro de medio año. Poner en el teléfono una alarma/recordatorio para dentro de aproximadamente medio año con el texto "¡mira el cuaderno de los retiros <Sobre los muros> y verifica qué escribiste allí!"
 
 Adicionalmente cada participante puede por supuesto agregar a la aplicación algo suyo individual y compartirlo con otros.
 

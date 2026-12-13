@@ -39,7 +39,7 @@ Leamos:
 
     “Este simple hecho de existir debería ante todo llenar a todos de asombro y de inmensa gratitud hacia Aquel que de manera totalmente gratuita nos llamó de la nada, pronunciando nuestro nombre. **Comprender, por tanto, que la vida es un don, no debería solo despertar una actitud de reconocimiento, sino que lentamente debería sugerir la primera gran respuesta a la pregunta fundamental sobre su sentido**: la vida del hombre es una obra maestra del amor creador de Dios y es en sí misma una llamada al amor. **El don recibido tiende por su naturaleza a convertirse en bien dado.** El amor es el sentido pleno de la vida. Dios amó tanto al hombre que dio su vida por él y lo hizo capaz de vivir y amar a la manera divina”.
 
-    -- Congreso de Nuevas Vocaciones en Europa
+    -- *Nuevas vocaciones para una nueva Europa* (documento final del Congreso sobre las vocaciones en Europa, Roma 1997)
 
 * ¿Al servicio de quién/qué te gustaría dedicar actualmente tu vida? ¿Por qué?
 
@@ -49,7 +49,7 @@ Leamos:
 
     “Así como la santidad es para todos los bautizados en Cristo, así también **existe una vocación específica de cada viviente;** así como la primera está injertada en el Bautismo, así la segunda está ligada al hecho mismo de existir. La vocación es el pensamiento providencial del Creador respecto a cada criatura, es su idea-proyecto, como un cierto sueño que está en el corazón de Dios, porque el destino de la criatura le importa. **Dios-Padre desea que sea diferente y específica para cada viviente. El ser humano es en realidad «llamado» a la vida y, cuando comienza a vivir, lleva y encuentra en sí la imagen de Aquel que lo llamó.**”
 
-    -- Congreso de Nuevas Vocaciones en Europa
+    -- *Nuevas vocaciones para una nueva Europa* (documento final del Congreso sobre las vocaciones en Europa, Roma 1997)
 
 .. note:: No pasemos por alto este momento: aquí llegamos a lo concreto. De esto puede depender todo el valor de este retiro. Es un momento de verificación peculiar y la "última llamada" para que intentemos ayudar una vez más a los participantes a vivir el retiro.
 
@@ -112,7 +112,7 @@ Leamos el último fragmento:
 
     “**Parte de la cultura vocacional es: la capacidad de soñar y de tener grandes deseos;** el asombro que permite apreciar la belleza y elegirla por su propio valor intrínseco, porque hace la vida hermosa y verdadera; el altruismo que no es solo solidaridad en la necesidad, sino que nace del descubrimiento de la dignidad de cualquiera de las hermanas y hermanos. A la cultura del placer, que corre el riesgo de perder de vista y aniquilar las preguntas serias, se opone una cultura capaz de encontrar el coraje y el gusto en las grandes preguntas del hombre, referentes a su futuro.”
 
-    -- Congreso de Nuevas Vocaciones en Europa
+    -- *Nuevas vocaciones para una nueva Europa* (documento final del Congreso sobre las vocaciones en Europa, Roma 1997)
 
 * ¿Qué temores tienes relacionados con el "ser para"?
 

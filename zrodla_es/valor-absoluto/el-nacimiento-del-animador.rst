@@ -17,7 +17,7 @@ Materiales necesarios para realizar el encuentro:
 
 1. pequeñas tarjetas vacías (5 para cada participante)
 2. tarjetas cortadas con 20 valores escritos (1 "juego" por grupo)
-3. texto de la oración de San Francisco para cada participante
+3. texto de la oración atribuida a San Francisco para cada participante
 
 Oración
 =======
@@ -213,7 +213,7 @@ La aplicación de este encuentro será un compromiso concreto en la preparación
 Oración
 =======
 
-Para terminar recemos la oración de San Francisco de Asís pidiendo que siempre - sin importar lo que hagamos - seamos aquellos que "se poseen a sí mismos en el darse a sí mismos".
+Para terminar recemos la oración atribuida a San Francisco de Asís pidiendo que siempre - sin importar lo que hagamos - seamos aquellos que "se poseen a sí mismos en el darse a sí mismos".
 
    | Señor, haz de mí un instrumento de tu paz:
    | donde haya odio, ponga yo amor,

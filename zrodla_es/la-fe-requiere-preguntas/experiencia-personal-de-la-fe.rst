@@ -102,6 +102,8 @@ Preguntemos:
 
     Debemos poner constantemente nuestra fe en duda, preguntar si la confiamos al Dios verdadero, o a los ídolos que nos fabricamos.
 
+    -- Tomáš Halík
+
 ¡**"Constantemente"**! Es un elemento normal, cotidiano de la fe. Huir de él significa huir de la fe madura (a menudo con el pretexto de buscar la fe "verdadera"...).
 
 .. centered:: NO EXISTE la fe sin dudas.

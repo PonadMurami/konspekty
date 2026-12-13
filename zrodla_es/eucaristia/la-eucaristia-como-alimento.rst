@@ -105,7 +105,7 @@ La Eucaristía no puede ser fuente y cumbre de la vida del cristiano, su momento
 
     En la Eucaristía, a diferencia de cualquier otro sacramento, el misterio [de la comunión] es tan perfecto que lleva a la cumbre de todos los bienes: aquí encuentra su término todo deseo, porque aquí recibimos a Dios y Dios entra en perfecta unión con nosotros.
 
-    -- Juan Pablo II
+    -- Nicolás Cabasilas (citado por Juan Pablo II, Ecclesia de Eucharistia, 34)
 
 **Esto es precisamente lo que significa que la Eucaristía es la cumbre de la vida del cristiano, porque en ella se realiza el mayor deseo del cristiano: se une con Dios.**
 

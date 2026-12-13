@@ -104,7 +104,13 @@ Leamos:
 
     -- 1 Tes 5, 11-13
 
-* ¿Qué hay en mí "fuerte a pesar del poder escaso"?
+Y también:
+
+    Conozco tus obras: mira, he dejado ante ti una puerta abierta que nadie puede cerrar, porque, aunque tienes poca fuerza, has guardado mi palabra y no has renegado de mi nombre.
+
+    -- Ap 3,8
+
+* ¿Qué hay en mí "fuerte a pesar de tener poca fuerza"?
 * ¿Quién "sube por mí" hacia arriba?
 
 ¡No tengamos miedo de apuntar alto!

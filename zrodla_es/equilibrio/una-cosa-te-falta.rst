@@ -6,7 +6,7 @@ Encuentro 2. - "Una cosa te falta..."
 Objetivo del encuentro + introducción para el animador
 ======================================================
 
-El encuentro es largo. Para evitar el cansancio con preguntas y respuestas, en la mitad hay un taller que debería activar a las personas. **No intentes hacer todas las preguntas del esquema (¡son 35!)**, ya que el tiempo no te lo permitirá - trátalas como guías para conducir el encuentro. Recuerda que lo más importante es encontrarse con Dios en la Sagrada Escritura y entre nosotros, y no cumplir cada frase del esquema.
+El encuentro es largo. Para evitar el cansancio con preguntas y respuestas, en la mitad hay un taller que debería activar a las personas. **No intentes hacer todas las preguntas del esquema (¡son 38!)**, ya que el tiempo no te lo permitirá - trátalas como guías para conducir el encuentro. Recuerda que lo más importante es encontrarse con Dios en la Sagrada Escritura y entre nosotros, y no cumplir cada frase del esquema.
 
 Objetivos:
     - Conocer la enseñanza del CEC sobre la libertad.
