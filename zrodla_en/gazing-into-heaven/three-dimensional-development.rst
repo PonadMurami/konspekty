@@ -6,25 +6,25 @@ Meeting 1. - "Three-dimensional" development
 Goal of the meeting + introduction for the animator
 ===================================================
 
-This is our first meeting in a small group during this retreat, so inevitably we must first of all get to know each other. However, this does not mean that we cannot use this time to discuss certain concrete contents already at this stage. The goals of this meeting are:
+This is our first meeting in a small group during this retreat, so inevitably we must first of all get to know each other. However, this does not mean that we cannot use this time to discuss some specific content already at this stage. The goals of this meeting are:
 
 * Getting to know each other, forming the community of the small group
-* Introduction of the figure of St. Peter into the retreat; analysis of the scene of his calling by Jesus
+* Introducing the figure of St. Peter into the retreat; looking at the scene of his calling by Jesus
 * Showing that we should not divide our life into secular and spiritual, that God wants to be with us in our everyday life
 * Partial preparation for the evening prayer
 
-.. note:: cards for participants (plain or post-it) will be needed!
+.. note:: notes for participants (plain paper or Post-it) will be needed!
 
-As always at the beginning of the first meeting, it is worth building mutual trust in the group, emphasizing: that all our personal sharing remains in the space of our group, that there are no "wrong answers", and that we always answer honestly, not "according to the key"
+As always at the beginning of the first meeting, it is worth building mutual trust in the group, emphasizing: that all our personal sharing stays within our group, that there are no "wrong answers", and that we always answer honestly, not "the way we think we are expected to"
 
-Always keep in mind that your participants may have very different experiences and what comes easily to some, may come with great difficulty to others. Constantly maintain vigilance and sensitivity to everything with which everyone comes to this retreat!
+Always keep in mind that your participants may have very different experiences and what comes easily to some may come with great difficulty to others. Stay alert and sensitive to everything each person brings with them to this retreat!
 
-.. Important:: Watch the time! It flows quickly, and there are many questions. Depending on how the meeting goes, choose from them so as to extract key conclusions. E.g., we do not have to dwell too much on the text about Peter's calling. It is not about an extensive theological interpretation, but entering into the situation described in this fragment. The most important thing is to relate all this to one's life at the end and go with it to the evening prayer.
+.. Important:: Watch the time! It flies, and there are quite a few questions. Depending on how the meeting goes, choose among them so as to draw out the key conclusions. E.g. we do not have to dwell too long on the text about Peter's calling. It is not about an elaborate theological interpretation, but about entering into the situation described in this passage. The most important thing is to relate it all to one's own life at the end and take it into the evening prayer.
 
 Prayer + introduction and getting to know each other
 ====================================================
 
-First let us pray, and then let us try to know each other, simultaneously looking initially at what everyone is like, what everyone does, what is close to whom. You can use e.g. such questions:
+First let us pray, and then let us try to get to know each other, already taking a first look at what each person is like, what they do and what is close to their heart. You can use questions such as:
 
 * Who are you?
 
@@ -32,11 +32,11 @@ First let us pray, and then let us try to know each other, simultaneously lookin
 
 * What do you do?
 
-* What animates you? (fascinates? stimulates to action?)
+* What makes you come alive? (What fascinates you? What spurs you to action?)
 
 * If you hadn't come to the retreat, what would you most likely be doing now/this weekend?
 
-* If you could do one thing, having unlimited means (not only monetary); what would it be and why?
+* If you could do one thing, having unlimited means (not only financial), what would it be and why?
 
 Concrete examples of development
 ================================
@@ -45,32 +45,32 @@ Referring to the introductory conference (man is "three-dimensional"), let us lo
 
 We propose the following exercise for this purpose:
 
-Together we mark out a triangle on the table/wall/floor. We don't have to draw it, rather "let's agree that it is there". The point is to have three separate points where we can stick notes, which connected together would give a triangle.
+Together we mark out a triangle on the table/wall/floor. We don't have to draw it, rather "let's agree that it is there". The point is to have three separate spots where we can stick notes, which joined together would form a triangle.
 
-.. note:: it is worth that the points are relatively far from each other (i.e. it is about a large triangle, e.g. on the whole table at which we sit).
+.. note:: the points should be fairly far apart (i.e. a large triangle, e.g. covering the whole table we are sitting at).
 
-Each of these points is responsible for one of the 3 dimensions of man: bodily/physical, intellectual/mental and spiritual ("soma", "psyche" and "pneuma").
+Each of these points stands for one of the 3 dimensions of the human person: bodily/physical, intellectual/mental and spiritual ("soma", "psyche" and "pneuma").
 
-**How do we take care of individual spaces, how do we use them?**
+**How do we take care of each of these areas, how do we use them?**
 
-Everyone gives at least 1 thing in each dimension that they did for their development in the last week/month - let's write down these examples on cards right away and stick/arrange them in the appropriate "dimension".
+Everyone names at least 1 thing in each dimension that they have done for their growth in the past week/month - let's write these examples on notes straight away and stick/place them in the right "dimension".
 
-Then let's try to reflect and tell about it:
+Then let's try to reflect and talk about it:
 
-**In what way do these spaces intertwine?**
+**How do these areas intertwine?**
 
-In what way, the given examples of development in one of the spheres of my life, had an impact on one (or both) of the others?
-As we clarify these dependencies, we move/stick the notes with examples to places between our three extreme points (from the vertices of the triangle, to its sides, or even to its very center, if we decide that something concerns all 3 spheres of our life simultaneously).
+How have the examples of growth in one area of my life affected one (or both) of the others?
+As we pin down these connections, we move/re-stick the notes with the examples to places between our three outer points (from the corners of the triangle to its sides, or even to its very center, if we decide that something concerns all 3 areas of our life at once).
 
-.. note:: There is a probability that in some groups dividing the exercise into these two parts will not be necessary, because from the beginning during writing and sticking people will start to notice that "after all, this is connected!" Then of course it will all connect very smoothly for us.
+.. note:: It may well be that in some groups splitting the exercise into these two parts will not be necessary, because right from the start, while writing and sticking, people will begin to notice that "but this is all connected!" Then of course everything will flow together very smoothly.
 
-.. note:: (Optional) The opposite situation may also happen - the examples given by us, for various reasons, will not clearly show how our "dimensions" permeate and stimulate each other's development. In such a case, one can change the strategy and using the "emergency list" below, ask participants, on the principle of brainstorming or just loose exchange of comments, which "dimensions" of man a given example concerns. One can additionally ask that first everyone chooses from this list those examples with which they identify in some way.
+.. note:: (Optional) The opposite may also happen - for various reasons, the examples we give may not clearly show how our "dimensions" interpenetrate and stimulate each other's growth. In that case you can change strategy and, using the "backup list" below, ask participants, brainstorming-style or just in a loose exchange of comments, which "dimensions" of the person a given example concerns. You can also first ask everyone to pick from this list the examples they identify with in some way.
 
-Emergency list:
+Backup list:
 
-* When I am overtired and sleep-deprived, I usually doze off at mass and get little out of it, no matter how captivating the sermon was.
+* When I am overtired and sleep-deprived, I usually doze off at Mass and get little out of it, no matter how gripping the homily is.
 
-* Getting to know Creation opens to the experience of the Creator.
+* Getting to know creation opens us to experiencing the Creator.
 
 * "The Lord God has given me the tongue of those who are taught, that I may know how to sustain with a word him that is weary" (Is 50:4)
 
@@ -78,13 +78,13 @@ Emergency list:
 
 * One thinks better after physical effort.
 
-* "Idleness is the enemy of the soul" (St. Benedict)
+* "A life without enough work and activity is exposed to all kinds of spiritual dangers" (St. Benedict)
 
-* "How extremely precious is our health which we enjoy. I think we should give it in the service of those who do not have it." (Bl. Pier-Giorgio Frassati)
+* "How immensely precious is the health we enjoy. I think we ought to put it at the service of those who do not have it." (Bl. Pier-Giorgio Frassati)
 
-* It happens that a prudent confessor will advise the penitent to seek psychological advice.
+* Sometimes a prudent confessor will advise a penitent to seek psychological help.
 
-The goal of the above exercises is to notice on concrete examples that this "three-dimensionality" of ours is very subtle and essentially we are one person! Development in these three dimensions must also take place relatively in parallel. One cannot deal only with one dimension, neglecting the others.
+The aim of the above exercises is to see, through concrete examples, that this "three-dimensionality" of ours is very subtle and that ultimately we are one person! Growth in these three dimensions must also take place more or less in parallel. One cannot attend to only one dimension while neglecting the others.
 
 However, let's go a step further now:
 
@@ -92,110 +92,110 @@ However, let's go a step further now:
 
 * How do I treat my life and spiritual development? In isolation from the rest or in symbiosis with the other elements of my life?
 
-* How in ordinary, "secular" (and thus referring rather to psyche and soma) situations does it manifest that I am a Christian (and thus in a certain characteristic way I try to take care of pneuma)?
+* In ordinary, "secular" situations (i.e. ones that relate more to psyche and soma), how does it show that I am a Christian (i.e. that I try in a particular way to take care of my pneuma)?
 
-Also the division between what is secular in me and what is spiritual in me is only apparent. There is no "secular" me and "spiritual" me. We all succumb to the temptation of such a division, however God absolutely does not act in this way and does not look at man in this way. Let us look at the scene of Peter's calling described in the Gospel according to St. Luke.
+Likewise, the division between what is secular in me and what is spiritual in me is only apparent. There is no "secular" me and "spiritual" me. We all give in to the temptation of such a division, but God absolutely does not act this way or look at the human person this way. Let us look at the scene of Peter's calling described in the Gospel according to St. Luke.
 
-Fisherman becoming Pope
-=======================
+From Fisherman to Pope
+======================
 
 Let's read:
 
-    On one occasion, while the crowd was pressing in on him to hear the word of God, he was standing by the lake of Gennesaret, and he saw two boats by the lake, but the fishermen had gone out of them and were washing their nets. Getting into one of the boats, which was Simon's, he asked him to put out a little from the land. And he sat down and taught the people from the boat. And when he had finished speaking, he said to Simon, "Put out into the deep and let down your nets for a catch." And Simon answered, "Master, we toiled all night and took nothing! But at your word I will let down the nets." And when they had done this, they enclosed a large number of fish, and their nets were breaking. They signaled to their partners in the other boat to come and help them. And they came and filled both the boats, so that they began to sink. But when Simon Peter saw it, he fell down at Jesus' knees, saying, "Depart from me, for I am a sinful man, O Lord." For he and all who were with him were astonished at the catch of fish that they had taken, and so also were James and John, sons of Zebedee, who were partners with Simon. And Jesus said to Simon, "Do not be afraid; from now on you will be catching men." And when they had brought their boats to land, they left everything and followed him.
+    While the people pressed upon him to hear the word of God, he was standing by the lake of Gennesaret. And he saw two boats by the lake; but the fishermen had gone out of them and were washing their nets. Getting into one of the boats, which was Simon's, he asked him to put out a little from the land. And he sat down and taught the people from the boat. And when he had ceased speaking, he said to Simon, "Put out into the deep and let down your nets for a catch." And Simon answered, "Master, we toiled all night and took nothing! But at your word I will let down the nets." And when they had done this, they enclosed a great shoal of fish; and as their nets were breaking, they beckoned to their partners in the other boat to come and help them. And they came and filled both the boats, so that they began to sink. But when Simon Peter saw it, he fell down at Jesus' knees, saying, "Depart from me, for I am a sinful man, O Lord." For he was astonished, and all that were with him, at the catch of fish which they had taken; and so also were James and John, sons of Zebedee, who were partners with Simon. And Jesus said to Simon, "Do not be afraid; henceforth you will be catching men." And when they had brought their boats to land, they left everything and followed him.
 
    -- Lk 5:1-11
 
 
-Let's try to outline together in imagination the described scene.
+Let's try together to picture the scene in our imagination.
 
 * In what circumstances does Simon meet Jesus?
 
-Notice: not in the temple! but in his place of work, in the very middle of his everyday life - that's exactly where Jesus comes to him!
+Notice: not in the Temple! but at his workplace, right in the middle of his everyday life - that's exactly where Jesus comes to him!
 
 * What is unusual/strange in Jesus' behavior?
 
-* In what way does Jesus "hit on Simon"?
+* How does Jesus "make his approach" to Simon?
 
-The guy together with partners is washing nets, is busy with work. Out of nowhere, a rabbi comes to him, gets into his boat and asks him to put out from the land.
+The guy is washing his nets with his partners, busy with his work. Out of the blue a rabbi comes up, climbs into his boat and on top of that asks him to put out from the shore.
 
-* How could Peter react?
+* How might Peter have reacted?
 
-Peter could have refused after all. Said that he is busy/tired/whatever. Or at least demand payment for "renting the boat".
+After all, Peter could have refused. He could have said he was busy/tired/whatever. Or at least asked to be paid for "renting the boat".
 
-* How could simple fishermen feel when this debuting teacher from the synagogue suddenly appears among them, when they are busy at their best with their craft?
+* How might simple fishermen have felt when this new teacher from the synagogue suddenly turned up among them while they were in the middle of their work?
 
-.. note:: For the animator: It may be helpful to realize that fishermen then fished at night. So at the moment when Jesus asks Simon to put out from the land, they are probably after a hard night, in addition they caught nothing. Now they are washing and repairing nets which is tedious work and very important for their "business". It is also worth bearing in mind that Jesus most likely was not completely foreign to Simon and his companions at this stage. He had already taught a bit in the area, so at least they heard about him.
+.. note:: For the animator: It may help to realize that fishermen fished at night in those days. So when Jesus asks Simon to put out from the shore, they have probably had a hard night, and caught nothing at that. Now they are washing and mending their nets, which is tedious work and very important for their "business". It is also worth bearing in mind that at this stage Jesus was most likely not a complete stranger to Simon and his companions. He had already done some teaching in the area, so they had at least heard of him.
 
-Jesus repays for the help shown to him, as well as trust, with a catch abundant beyond measure, despite all logical premises of the fishing art. We don't even know what exactly he taught from the boat, but apparently he "spoke wisely", since he intrigued Peter enough that he decided to take a risk and cast the nets against all logic.
+Jesus repays the help and trust shown to him with a catch abundant beyond measure, contrary to all the logic of the fishing trade. We don't even know exactly what he taught from the boat, but he evidently "spoke wisely", since he intrigued Peter enough for him to take a risk and cast the nets against all logic.
 
-.. note:: They caught nothing all night, in addition they already have partially washed nets, probably now everyone wants to go take a nap, to try again in the evening to catch something, after all their earthly existence depends on it...
+.. note:: They have caught nothing all night, and on top of that their nets are already partly washed; they probably all want to go and get some sleep so they can try again to catch something in the evening - after all, their livelihood depends on it...
 
-Exactly, Simon takes a considerable risk and casts the nets as Jesus advises him:
+Indeed, Simon takes a considerable risk and casts the nets as Jesus tells him:
 
 * How do we understand this situation?
 
 * What surprises us in Peter's behavior?
 
-By the way, it is even possible that at the beginning Peter treated it on the principle: "okay, this guy talks interestingly. Since he is so smart then let's cast these nets - even though we just washed them!. We'll see if anything comes of this talk...". Another matter to which we can pay attention is that Peter on the pages of the Gospel often acts on impulse. And here it could have been similar.
+Incidentally, it is even possible that at first Peter's attitude was something like: "okay, this guy talks interestingly. Since he's so smart, let's cast these nets - even though we've just washed them! We'll see if anything comes of all this talk...". Another thing we can point out is that on the pages of the Gospel Peter often acts on impulse. It may have been the same here.
 
-* What do Simon's words testify to, surprised by the abundant catch?
+* What do the words of Simon, astonished by the abundant catch, reveal?
 
-Did he doubt himself? Did he get scared of this "amazing master"? Uncertainty, fear in the face of a challenge; before own weakness before making a mistake ("... for I am a sinful man")! Inner transformation in relation to Jesus! - earlier he addressed him "master/teacher", as to every rabbi, now he says "Lord"!
+Did he doubt himself? Did he get scared of this "amazing master"? Uncertainty, fear in the face of a challenge; fear of his own weakness, of making a mistake ("... for I am a sinful man")! An inner change in his attitude to Jesus! - before, he addressed him as "master/teacher", as one would any rabbi; now he says "Lord"!
 
-* What does Jesus answer to this? What does it testify to?
+* What does Jesus say in reply? What does this show?
 
 * What impact could this have on Simon Peter? What does this meeting change in the life of Simon Peter and his companions?
 
-"They left everything and followed Him.", so they undertake a certain path, set off into the unknown after this strange master
+"They left everything and followed him." - so they set out on a path, heading into the unknown after this extraordinary master
 
 * Who is Simon after this meeting?
 
-"Do not be afraid; from now on you will be catching men." He will continue to catch, only more ambitiously! He does not suddenly stop being an impulsive fisherman from Galilee, he will continue to be himself, but over time Jesus will shape him, "mold" his character, so that he understands the Master's teaching to the depths and so that he serves brothers in the best possible way! Simon does not lose himself, still remains himself. However, he gains a lot, because he can already look at himself not only with his own eyes ("depart, for I am a sinner"), but also the possibility opens before him to know himself as God sees him ("you will be catching men").
+"Do not be afraid; henceforth you will be catching men." He will go on catching, only more ambitiously! He does not suddenly stop being a hot-headed fisherman from Galilee; he will still be himself, but over time Jesus will shape him, "mold" his character, so that he understands the Master's teaching in depth and serves his brothers in the best possible way! Simon does not lose himself; he remains himself. But he gains a great deal, because he can now see himself not only through his own eyes ("depart, for I am a sinner"), but the possibility also opens up before him of knowing himself as God sees him ("you will be catching men").
 
 * What similar moments could I point out in my life?
 
-* Simon in a sense gets a challenge that changes him, but ultimately does not make him lost. What favors this? Thanks to what does this happen?
+* In a sense Simon is given a challenge that changes him, but ultimately does not leave him lost. What helps here? What makes this possible?
 
-It seems that of considerable importance in this scene is the fact that Jesus comes to Peter during fishing. He does not suddenly jump out of a cloud and say to the fisherman: "Hey, you! Leave these fish and stand at the head of the Church community. You will get a ring and a robe, you will walk around the world and teach" - such a call would rather not captivate him...
+It seems significant in this scene that Jesus comes to Peter while he is fishing. He does not suddenly leap out of a cloud and say to the fisherman: "Hey, you! Leave these fish and take charge of the Church community. You will get a ring and a robe, you will travel the world and teach" - a call like that would hardly have won him over...
 
-Jesus uses language understandable to Simon. He does not speak about "speaking to people", about "converting", teaching - nothing of these things. Jesus says: "you will be catching". All the time Peter's relationship with Jesus is built in a way that is consistent and compatible with who and what Peter is.
+Jesus uses language Simon understands. He does not talk about "addressing people", about "converting", teaching - nothing of the sort. Jesus says: "you will be catching". All along, Peter's relationship with Jesus is built in a way that is consistent and compatible with who Peter is and what he is like.
 
-God comes to man in the very heart of our everyday life - where we are, to such as we are. Therefore we should not divide our life into secular and spiritual. On the one hand, everywhere we are ourselves: in everything we do every day but also in the Church! On the other hand, the temptation to divide one's life into: "Church me" and "worldly me" constitutes an obstacle in the development of faith. We all probably experience such a temptation, meanwhile God is interested not only in what is "spiritual"! He wants our development - i.e. integrated and holistic.
+God comes to us in the very heart of our everyday life - where we are, as we are. That is why we should not divide our life into secular and spiritual. On the one hand, we are ourselves everywhere: in everything we do every day, but also in the Church! On the other hand, the temptation to divide one's life into a "churchy me" and a "worldly me" is an obstacle to growth in faith. We probably all experience this temptation, yet God is interested not only in what is "spiritual"! He wants us to grow - in an integrated, holistic way.
 
 One can even recall here the words of a medieval mystic of the Church:
 
     If you have less of God in you at work than in church, then you do not truly have Him.
     -- Meister Eckhart
 
-What is more, God entering our everyday life, transforms it, gives it a deeper dimension. Jesus not only comes to us where we are, to such as we are, but also transforms us and expands our everyday life with the perspective of eternity, includes my "five minutes" in his universal plan of salvation!
+What is more, when God enters our everyday life, he transforms it and gives it a deeper dimension. Jesus not only comes to us where we are, as we are, but also transforms us and widens our everyday life with the perspective of eternity, including my "five minutes" in his universal plan of salvation!
 
-Important: Let's try now to relate to our life what we took from the story of Peter's meeting with Jesus:
+Important: Let's now try to apply to our own lives what we have taken from the story of Peter's encounter with Jesus:
 
 **Secular → spiritual**
 
-To Simon Jesus said "You will be catching".
+Jesus said to Simon, "You will be catching".
 
-* What could He, analogously, say to me if He came to me in the middle of the day, just like then to Simon?
+* What might he, by analogy, say to me if he came to me in the middle of my day, as he once came to Simon?
 
 "You will be translating"?, "You will be playing"?, "You will be coding"?, "You will be sewing"?, "You will be cooking"?, etc. etc.
 
-* In what way in what I do can I find and deepen my bond with God?
+* How can I find and deepen my bond with God in what I do?
 
-* How do I perceive my school/profession/studies? In what way are they for me an opportunity for service to the Kingdom of God? (Both now and in the further perspective)
+* How do I perceive my school/profession/studies? How are they an opportunity for me to serve the Kingdom of God? (Both now and in the longer term)
 
 **Spiritual → secular**
 
-* What does my prayer look like? To what extent do I include in it also my "mundane matters"?
+* What does my prayer look like? To what extent do I also include my "everyday matters" in it?
 
-* Do I entrust to Christ the fact that: "this boss annoys me so much", "I have no idea for this project at all", "I like that girl so much", "we have such a challenge for this month", "I don't understand my parents at all", "I don't understand math", "the client cheated me", "I did a great translation", "I got an A in biology", "I am in deep... with my master's thesis!", "we toiled all night and took nothing..." ?
+* Do I entrust to Christ things like: "this boss makes me so mad", "I have no idea at all what to do with this project", "I really like that girl", "this is the challenge we have this month", "I don't understand my parents at all", "I don't understand math", "the client cheated me", "I did a great translation", "I got an A in biology", "I'm in deep s... with my master's thesis!", "we toiled all night and took nothing..." ?
 
 Summary and application
 =======================
 
-We want to take the application from this meeting with us to the evening prayer. Let's write down a short prayer in the notebook:
+We want to take the application from this meeting with us into the evening prayer. Let's write a short prayer in our notebooks:
 
-    "Lord God let me hear Your voice directed to me especially in the space of ..........., in which I know that You also want to be with me"
+    "Lord God, let me hear your voice speaking to me, especially in the area of ..........., where I know that you too want to be with me"
 
-Let's fill in the dotted gap at the evening prayer, writing in it that space which we find as ours, and in which, just like in Simon's fishing boat, God wants to be present.
+During the evening prayer, let's fill in the blank with the area we recognize as our own, and in which, just as in Simon's fishing boat, God wants to be present.
 
-At the end, let us pray for each other, entrusting one another to God for the whole time of this retreat. A beautiful and meaningful gesture is e.g. placing a hand on the shoulder of the person on my right during such prayer.
+To finish, let us pray for one another, entrusting each other to God for the whole of this retreat. A beautiful and meaningful gesture during such a prayer is, e.g., placing a hand on the shoulder of the person on my right.
