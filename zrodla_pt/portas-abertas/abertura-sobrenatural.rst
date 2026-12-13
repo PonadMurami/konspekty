@@ -6,41 +6,41 @@ Encontro 2. - Abertura sobrenatural
 Introdução para o animador
 ===========================
 
-Neste encontro queremos aprofundar o tema da abertura. Mostrar dois tipos: a abertura humanística e a abertura sobrenatural, que é o conteúdo da devoção Effatha, que viveremos hoje. O encontro tem como objetivo principal preparar os participantes para compreender e viver este momento do retiro. Neste encontro também queremos encorajar os participantes a prestar atenção ao fato de que a abertura humanística complementada com a sobrenatural formam uma totalidade, graças à qual temos a capacidade de nos alimentarmos do que já conhecemos, de contemplar mais profundamente e de perceber as coisas com uma qualidade diferente de olhar.
+Neste encontro queremos aprofundar o tema da abertura e mostrar dois tipos de abertura: a abertura humanística e a abertura sobrenatural, que é o conteúdo da celebração do Effatha, que viveremos hoje. O encontro tem como objetivo principal preparar os participantes para compreender e viver este momento do retiro. Queremos também, neste encontro, ajudar os participantes a perceber que a abertura humanística, completada pela sobrenatural, forma um todo, graças ao qual somos capazes de nos alimentar daquilo que já conhecemos, de contemplar mais profundamente e de ver as coisas com um olhar de outra qualidade.
 
 Introdução
 ==========
 
-Atrás de nós há muitos conteúdos interessantes. Falamos sobre expandir o coração, sobre Deus que inspira, sobre a abertura de Jesus, estivemos na oração vespertina, onde pudemos em certo sentido nos encarnar em Nicodemos, ouvimos a conferência de Ariel. Compartilhemos o que até agora:
+Já vivemos muitos conteúdos interessantes. Falámos de dilatar o coração, de Deus que inspira, da abertura de Jesus; estivemos na oração da noite, onde de certo modo pudemos pôr-nos na pele de Nicodemos; ouvimos a conferência do Ariel. Partilhemos o que vivemos até agora:
 
-* Como a oração de ontem influenciou minha espiritualidade?
-* O que me comoveu na conferência de Ariel?
+* Como influenciou a oração de ontem a minha espiritualidade?
+* O que me tocou na conferência do Ariel?
 * O que é para mim a abertura sobrenatural?
 
-Ontem falamos muito sobre a abertura ao mundo, a abertura mútua, a Deus; sobre a curiosidade que vale a pena despertar uma e outra vez de novo. Hoje queremos examinar a abertura um pouco mais profundamente.
+Ontem falámos muito da abertura ao mundo, da abertura uns aos outros e a Deus; da curiosidade que vale a pena despertar sempre de novo. Hoje queremos olhar para a abertura um pouco mais a fundo.
 
-.. note:: Aqui nos referimos à abertura humana, tal como a entendemos intuitivamente, a abertura racional. Na parte seguinte do esquema discute-se a abertura sobrenatural, aquela que não flui do homem e sua vontade de ter uma atitude de abertura em relação a algo, mas de Deus, que nos abre de maneira mais profunda e completa.
+.. note:: Referimo-nos aqui à abertura humana, tal como a entendemos intuitivamente, a abertura racional. Na parte seguinte do esquema fala-se da abertura sobrenatural, aquela que não nasce do homem e da sua vontade de ter uma atitude de abertura em relação a algo, mas vem de Deus, que nos abre de modo mais profundo e mais pleno.
 
 Duas aberturas
 ==============
 
-Inclinemo-nos sobre a abertura mais uma vez e vejamos que ela pode ser dividida (ou melhor, estendida) em dois fenômenos. O primeiro deles é a abertura humanística - ela apareceu ontem muitas vezes. Sabemos que é uma atitude que deve ser cultivada e cuidada.
+Debrucemo-nos mais uma vez sobre a abertura e vejamos que pode ser dividida (ou melhor, alargada) em dois fenómenos. O primeiro é a abertura humanística - falámos dela ontem muitas vezes. Sabemos que é uma atitude que é preciso cultivar e de que é preciso cuidar.
 
-.. note:: Neste momento o animador distribui aos participantes um questionário (anexado ao esquema). As perguntas do questionário provêm do Relatório sobre a Igreja (que foi publicado em 2023). As perguntas se referem a diferentes aspectos da vida da Igreja, que frequentemente são objeto de distorções, meias-verdades ou até mentiras. A realidade às vezes parece muito mais positiva do que esperaríamos. O animador deve se familiarizar com as perguntas e respostas antes de começar o encontro, para que os resultados do questionário não sejam uma surpresa para ele mesmo. Após realizar o questionário, o animador mostra as respostas verdadeiras (gráficos anexados ao esquema), que muito provavelmente no grupo de partilha também serão uma grande surpresa. Nos gráficos são mostrados os resultados de uma das comunidades em Knurow, onde o mesmo workshop foi realizado há alguns meses, e as marcas que indicam quais respostas são corretas. O objetivo deste exercício é mostrar que embora sejamos membros da Igreja, frequentemente sabemos muito pouco sobre ela, e nosso conhecimento em muitos elementos não está completo.
+.. note:: Neste momento o animador distribui aos participantes um questionário (anexo ao esquema). As perguntas do questionário provêm do Relatório sobre a Igreja (publicado em 2023). Dizem respeito a diferentes aspetos da vida da Igreja que são muitas vezes objeto de deturpações, meias-verdades ou mesmo mentiras. A realidade é por vezes muito mais positiva do que esperaríamos. O animador deve conhecer as perguntas e as respostas antes do encontro, para que os resultados não sejam uma surpresa para ele próprio. Depois do questionário, o animador mostra as respostas verdadeiras (gráficos anexos ao esquema), que muito provavelmente também serão uma grande surpresa para o grupo de partilha. Os gráficos mostram os resultados de uma comunidade de Knurów, onde a mesma oficina foi feita há alguns meses, e indicam quais são as respostas corretas. O objetivo deste exercício é mostrar que, embora sejamos membros da Igreja, muitas vezes sabemos muito pouco sobre ela, e o nosso conhecimento é incompleto em muitos aspetos.
 
-Como você acha que mudou nos últimos 20 anos o número de pessoas que se declaram como praticantes regulares?
-    1. Aumentou em 10%
-    2. Diminuiu em 20%
-    3. Diminuiu em 33%
-    4. Diminuiu em 50%
+Na tua opinião, como mudou nos últimos 20 anos o número de pessoas que se declaram praticantes regulares?
+    1. Aumentou 10%
+    2. Diminuiu 20%
+    3. Diminuiu 33%
+    4. Diminuiu 50%
 
-Como você acha que mudou nos últimos 25 anos o número de comunidades católicas na Polônia?
-    1. É similar
-    2. Diminuiu em 25%
-    3. Diminuiu pela metade
-    4. Aumentou em 50%
+Na tua opinião, como mudou nos últimos 25 anos o número de comunidades católicas na Polónia?
+    1. É semelhante
+    2. Diminuiu 25%
+    3. Diminuiu para metade
+    4. Aumentou 50%
 
-Quantos voluntários no país você acha que estão envolvidos em organizações eclesiais?
+Na tua opinião, que percentagem dos voluntários do país está envolvida em organizações da Igreja?
     1. 25%
     2. 50%
     3. 75%
@@ -56,93 +56,93 @@ Quantos voluntários no país você acha que estão envolvidos em organizações
    :align: center
 
 * O que me surpreendeu neste exercício?
-* Como vejo a Igreja, que na realidade parece talvez melhor do que em minhas convicções?
-* Qual espaço da minha vida precisa deste workshop atualmente?
+* Como me sinto ao olhar para uma Igreja que, na realidade, talvez esteja melhor do que eu pensava?
+* Que área da minha vida precisa neste momento desta oficina?
 
-**A abertura humanística** está estreitamente relacionada com a disposição para coisas novas, inexploradas. A pessoa aberta está preparada para "testar" continuamente suas convicções. Como pudemos observar no questionário, os aspectos de nossa vida que eram naturais para nós, bem conhecidos, nem sempre são óbvios, e nosso conhecimento com o tempo pode se tornar obsoleto e precisar de um olhar fresco.
+**A abertura humanística** está estreitamente ligada à disponibilidade para coisas novas, desconhecidas. A pessoa aberta está preparada para "pôr à prova" continuamente as suas convicções. Como pudemos ver no questionário, aspetos da nossa vida que nos eram naturais e bem conhecidos nem sempre são evidentes, e o nosso conhecimento pode ficar desatualizado com o tempo e precisar de um olhar novo.
 
-No questionário pudemos observar apenas um dos tipos de verificação de nosso conhecimento e convicções, a saber, a transformação de nosso pessimismo e falta de paixão em um novo e fresco olhar à realidade. Quando invertemos a situação dada no questionário, notaremos que o otimismo excessivo e as expectativas excessivas (quando esperamos fogos de artifício) também podem ser verificados pela realidade de maneira bastante clara.
+No questionário pudemos ver apenas um dos tipos de verificação do nosso conhecimento e das nossas convicções, a saber, a transformação do nosso pessimismo e da nossa falta de entusiasmo num olhar novo e fresco sobre a realidade. Se invertermos a situação do questionário, veremos que também o otimismo exagerado e as expectativas excessivas (quando esperamos fogo de artifício) podem ser postos à prova pela realidade de forma bastante clara.
 
-A vida espiritual consiste em ambos os aspectos, vale a pena que este workshop nos ajude a assimilá-lo. Para mostrar o segundo aspecto da verificação de nossas convicções, prestemos atenção à história do chefe Naamã:
+A vida espiritual é feita destes dois aspetos; vale a pena que esta oficina nos ajude a interiorizá-lo. Para mostrar o segundo aspeto da verificação das nossas convicções, olhemos para a história do general Naamã:
 
 Leiamos:
-    Naamã, chefe do exército do rei de Aram, tinha grande importância diante de seu senhor e gozava de favor, porque por ele o Senhor causou a salvação dos arameus. Mas este homem - <valente guerreiro> - era leproso. Uma vez, durante uma incursão, as bandas de arameus tomaram da terra de Israel uma jovem, que foi destinada ao serviço da esposa de Naamã. Ela disse à sua senhora: «Oh, se meu senhor fosse ao profeta que está em Samaria! Então ele o libertaria da lepra». Naamã veio então com seus cavalos e sua carruagem, e parou diante das portas da casa de Eliseu. Eliseu fez-lhe dizer por um mensageiro: «Vá, lave-se sete vezes no Jordão, e seu corpo será como antes e ficará limpo!» Naamã se irritou e foi embora dizendo: «Pensei: Certamente ele sairá, ficará de pé, depois invocará o nome do Senhor, seu Deus, movendo a mão sobre o lugar [doente] e removerá a lepra. Será que Abana e Parpar, os rios de Damasco, não são melhores do que todas as águas de Israel? Não poderia me banhar neles e ficar limpo?» Cheio de ira, deu meia-volta para ir embora. Mas seus servos se aproximaram e lhe falaram com estas palavras: «Se o profeta te ordenasse fazer algo difícil, não o farias? Quanto mais, então, se ele te diz: Lave-se e ficará limpo?» Naamã foi então e se imergiu sete vezes no Jordão, segundo a palavra do homem de Deus, e seu corpo voltou a ser como o corpo de uma criança pequena e ficou limpo.
+    Naamã, chefe do exército do rei de Aram, era um homem muito considerado pelo seu senhor e gozava do seu favor, porque por meio dele o Senhor tinha dado a vitória aos arameus. Mas este homem - <valente guerreiro> - era leproso. Certa vez, numa incursão, bandos de arameus tinham levado da terra de Israel uma rapariga, que ficou ao serviço da mulher de Naamã. Ela disse à sua senhora: «Ah, se o meu senhor fosse ter com o profeta que está na Samaria! Ele havia de o livrar da lepra». Naamã chegou com os seus cavalos e o seu carro e parou à porta da casa de Eliseu. Eliseu mandou-lhe dizer por um mensageiro: «Vai lavar-te sete vezes no Jordão, e a tua carne ficará como antes e ficarás purificado». Naamã irritou-se e foi-se embora, dizendo: «Eu pensava que ele sairia, se poria de pé, invocaria o nome do Senhor, seu Deus, passaria a mão sobre o lugar [doente] e me livraria da lepra. Não são o Abana e o Farfar, os rios de Damasco, melhores do que todas as águas de Israel? Não poderia eu lavar-me neles e ficar purificado?» E, cheio de cólera, deu meia-volta para se ir embora. Mas os seus servos aproximaram-se e disseram-lhe: «Se o profeta te tivesse mandado fazer uma coisa difícil, não a farias? Quanto mais agora que ele te disse apenas: Lava-te e ficarás purificado!» Naamã desceu então e mergulhou sete vezes no Jordão, conforme a palavra do homem de Deus, e a sua carne tornou-se como a de uma criança, e ficou purificado.
 
-    -- 2 Re 5,1-4.9-14
+    -- 2 Rs 5,1-4.9-14
 
-* Quais manifestações da graça de Deus são para mim "muito comuns"? Onde me acontece esperar fogos de artifício?
-* Como é minha abertura para as coisas que já conheço espiritualmente?
-* Como é minha abertura em relação à Eucaristia / ao sacramento da penitência e da reconciliação?
+* Que manifestações da graça de Deus são para mim "demasiado comuns"? Em que situações me acontece esperar fogo de artifício?
+* Como é a minha abertura às coisas que espiritualmente já conheço?
+* Como é a minha abertura à Eucaristia / ao sacramento da penitência e da reconciliação?
 
-.. note:: Este é um bom momento para um testemunho sobre ambos os aspectos da abertura ao novo conhecimento. Na vida espiritual de cada um de nós ocorreram situações em que nossas convicções se encontraram com novo conhecimento ou circunstâncias que nos enriqueceram de uma maneira que não esperávamos, ou que nos pareceu muito normal. O testemunho será um bom final deste módulo e uma transição para o seguinte.
+.. note:: Este é um bom momento para um testemunho sobre os dois aspetos da abertura a um conhecimento novo. Na vida espiritual de cada um de nós houve situações em que as nossas convicções se cruzaram com um conhecimento novo ou com circunstâncias que nos enriqueceram de uma forma que não esperávamos, ou que nos pareceu demasiado normal. O testemunho será um bom final para esta parte e uma boa transição para a seguinte.
 
-A abertura começa com colocar-se na Verdade consigo mesmo e ver onde me encontro espiritualmente neste momento. Isso requer olhar para dentro de si mesmo, qual é minha bagagem que espiritualmente carrego comigo. Frequentemente acontece que nosso anseio se baseia em um aspecto escolhido do passado, que com o tempo adquiriu uma forma idealizada. É fácil então perder de vista onde estamos neste momento e nos fecharmos ao que está aqui e agora, ao que é verdadeiro. Este anseio também se refere à nossa cotidianidade espiritual, porque os sacramentos também podem cair vítimas da "rotina". No entanto, quando abrimos os olhos e permitimos que a cotidianidade nos enriqueça, perceberemos que a missa celebrada por um padre carismático do outro extremo do mundo é o sacramento no qual a graça e a bênção de Deus se derramam exatamente da mesma maneira que a missa celebrada por um padre em uma pequena igreja rural.
+A abertura começa por me colocar na Verdade diante de mim mesmo e ver onde me encontro espiritualmente neste momento. Isso exige olhar para dentro de mim: qual é a bagagem que espiritualmente carrego comigo? Acontece muitas vezes que a nossa nostalgia assenta num aspeto escolhido do passado, que com o tempo ganhou uma forma idealizada. É fácil, então, perdermos de vista onde estamos neste momento e fecharmo-nos ao que existe aqui e agora, ao que é verdadeiro. Esta nostalgia diz respeito também ao nosso quotidiano espiritual, porque também os sacramentos podem ser vítimas da "rotina". Mas, quando abrimos os olhos e deixamos que o quotidiano nos enriqueça, percebemos que a Missa celebrada por um padre carismático do outro lado do mundo é o mesmo sacramento, em que a graça e a bênção de Deus se derramam exatamente da mesma maneira que na Missa celebrada por um padre numa pequena igreja de aldeia.
 
 Abertura sobrenatural
 =====================
 
-Hoje participaremos da devoção Effatha, que se concentra em um tipo completamente diferente de abertura do que a que mencionamos há um momento. A devoção Effatha é um elemento de preparação para o batismo pelos catecúmenos. Durante este rito são abençoados os ouvidos (como sinal de escutar mais atentamente a Palavra de Deus) e a boca (como sinal do envio para proclamar o Evangelho) dos catecúmenos. Durante este rito lemos o fragmento do Evangelho segundo são Marcos sobre a cura do surdo-mudo.
+Hoje vamos participar na celebração do Effatha, centrada num tipo de abertura completamente diferente daquela de que falámos há pouco. O rito do Effatha é um elemento da preparação dos catecúmenos para o batismo. Durante este rito são abençoados os ouvidos (como sinal de uma escuta mais atenta da Palavra de Deus) e a boca (como sinal do envio para anunciar o Evangelho) dos catecúmenos. Durante este rito lemos o fragmento do Evangelho segundo São Marcos sobre a cura do surdo-mudo.
 
 Leiamos:
 
-    Novamente saiu da região de Tiro e veio por Sidom ao mar da Galileia, atravessando o território da Decápole. Trouxeram-lhe um surdo-mudo e rogaram-lhe que pusesse a mão sobre ele. Ele o tomou à parte, separadamente da multidão, meteu os dedos em seus ouvidos e com saliva tocou sua língua; e olhando para o céu, suspirou e lhe disse: «Effatha», isto é: Abre-te! Imediatamente seus ouvidos se abriram, as amarras de sua língua se desataram e ele pôde falar corretamente. [Jesus] ordenou-lhes que não dissessem a ninguém. Mas quanto mais lhes ordenava, tanto mais o proclamavam. E cheios de admiração diziam: «Tudo fez bem. Até aos surdos devolve a audição e aos mudos dá a palavra».
-    
+    Jesus deixou de novo a região de Tiro e, passando por Sidónia, veio para o mar da Galileia, atravessando o território da Decápole. Trouxeram-Lhe um surdo-mudo e suplicaram-Lhe que impusesse as mãos sobre ele. Jesus levou-o à parte, longe da multidão, meteu-lhe os dedos nos ouvidos e com saliva tocou-lhe a língua. Depois, erguendo os olhos ao Céu, suspirou e disse-lhe: «Effathá», que quer dizer «Abre-te». Imediatamente se abriram os ouvidos do homem, soltou-se-lhe a prisão da língua e começou a falar corretamente. [Jesus] recomendou que não contassem nada a ninguém. Mas, quanto mais lho recomendava, tanto mais intensamente eles o apregoavam. Cheios de assombro, diziam: «Fez tudo bem: até aos surdos restitui o ouvido e aos mudos a fala».
+
     -- Mc 7,31-37
 
-Jesus cura o surdo-mudo. Embora no fragmento apareça a expressão "aos surdos **devolve** a audição e aos mudos dá a palavra", lembremo-nos de que na realidade Jesus **introduz** o curado em um mundo completamente diferente.
+Jesus cura o surdo-mudo. Embora no fragmento apareça a expressão "aos surdos **restitui** o ouvido e aos mudos a fala", lembremo-nos de que, na realidade, Jesus **introduz** o homem curado num mundo completamente diferente.
 
-Além disso, ele o faz com a delicadeza e sensibilidade que lhe são próprias, usando sensações que são a cotidianidade do surdo-mudo - o toque, o calor, o olhar, o suspiro. Além disso, ele o levou "separadamente da multidão", para um lugar que não o sobrecarregará com sons (!). Até então não existia na vida do curado a realidade dos sons, além disso, se ele não podia ouvir, o mundo da linguagem falada lhe era completamente estranho. Certamente se comunicava com seu entorno por gestos, mas estava excluído de uma parte significativa da vida que ocorria como se fosse ao seu lado. Jesus não "devolve" a audição a este homem, ele introduz em sua vida uma nova realidade - lhe concede a audição, a entrega, ensina a todo o corpo como é ouvir, introduz algo fora do mundo até então. Até então as coisas tinham cores, cheiros, sabores, agora adquiriram som. O sentido da audição nos dá orientação no espaço, ouvimos ruídos de longe, nos orientamos à distância, que algo está acontecendo, precisamente através da audição. Jesus expande a percepção do curado para coisas inimagináveis, que transcendem sua experiência. Jesus entra onde o homem não pode se abrir mais - afinal, o surdo-mudo usava todos os outros sentidos para se virar no mundo, fazia o que podia, nada mais podia fazer por si mesmo - uma nova dimensão lhe foi dada.
+Além disso, fá-lo com a delicadeza e a sensibilidade que Lhe são próprias, servindo-Se de sensações que fazem parte do dia a dia do surdo-mudo - o toque, o calor, o olhar, o suspiro. Mais ainda: levou-o "à parte, longe da multidão", para um lugar onde os sons não o esmagassem(!). Até então não existia na vida deste homem a realidade dos sons; e, se não podia ouvir, o mundo da língua falada era-lhe totalmente estranho. Provavelmente comunicava por gestos com quem o rodeava, mas estava excluído de uma parte considerável da vida, que de certo modo acontecia ao seu lado. Jesus não "restitui" a audição a este homem: introduz na sua vida uma realidade nova - dá-lhe a audição, oferece-lha, ensina todo o seu corpo a ouvir, traz algo de fora do mundo que ele conhecia. Até então as coisas tinham cores, cheiros, sabores; agora ganharam som. O sentido da audição orienta-nos no espaço: ouvimos ruídos ao longe, percebemos à distância que algo está a acontecer - precisamente graças ao ouvido. Jesus alarga a perceção do homem curado a coisas inimagináveis, que ultrapassam a sua experiência. Jesus entra onde o homem não se consegue abrir mais - afinal, o surdo-mudo usava todos os outros sentidos para se orientar no mundo, fazia o que podia, sozinho não podia fazer mais nada - uma nova dimensão foi-lhe dada.
 
-No entanto, este fragmento não fala apenas disso. Leiamos o comentário:
+No entanto, este fragmento não fala só disto. Leiamos um comentário:
 
-    Mas todos sabemos que o fechamento do homem, seu isolamento, não depende apenas dos órgãos dos sentidos. Existe um fechamento interior que se refere ao centro profundo da pessoa, ao que a Bíblia chama "coração". Isto é o que Jesus veio "abrir", libertar, para nos capacitar a viver plenamente a relação com Deus e com os outros. Por isso mesmo disse que esta pequena palavra "effatha - abre-te", contém em si toda a missão de Cristo. Ele se fez homem para que o homem, que se tornou interiormente surdo e mudo por causa do pecado, pudesse ouvir a voz de Deus, a voz do Amor que fala ao seu coração, e para que aprendesse assim a falar por sua parte a linguagem do amor, comunicando-se com Deus e com os outros. Por esta razão a palavra e o gesto "effatha" foram incorporados ao rito do Batismo, como um dos sinais que explicam seu significado: o sacerdote, tocando a boca e os ouvidos da pessoa recém-batizada, diz "Effatha", orando para que ela possa imediatamente ouvir a Palavra de Deus e confessar a fé. Pelo batismo a pessoa humana começa, se podemos dizer assim, a "respirar" o Espírito Santo, o mesmo que Jesus invocou do Pai com aquele profundo suspiro para curar o surdo-mudo.
+    Mas todos sabemos que o fechamento do homem, o seu isolamento, não depende só dos órgãos dos sentidos. Há um fechamento interior, que diz respeito ao núcleo profundo da pessoa, àquilo a que a Bíblia chama "coração". Foi isto que Jesus veio "abrir", libertar, para nos tornar capazes de viver plenamente a relação com Deus e com os outros. Foi por isso que eu disse que esta pequena palavra, "effathá - abre-te", resume em si toda a missão de Cristo. Ele fez-Se homem para que o homem, que se tornou interiormente surdo e mudo por causa do pecado, se tornasse capaz de ouvir a voz de Deus, a voz do Amor que fala ao seu coração, e aprendesse assim, por sua vez, a falar a linguagem do amor, a comunicar com Deus e com os outros. Por este motivo, a palavra e o gesto do "effathá" foram inseridos no rito do Batismo, como um dos sinais que explicam o seu significado: o sacerdote, tocando a boca e os ouvidos do recém-batizado, diz "Effathá", rezando para que ele possa em breve ouvir a Palavra de Deus e professar a fé. Pelo Batismo, a pessoa humana começa, por assim dizer, a "respirar" o Espírito Santo, aquele que Jesus tinha invocado do Pai com aquele profundo suspiro, para curar o surdo-mudo.
 
-    -- Bento XVI, Reflexão no Angelus (do dia 09.09.2012)
+    -- Bento XVI, Angelus de 09.09.2012
 
-O encontro entre Jesus e o surdo-mudo ocorre continuamente. Podemos nos ver nesta situação - espiritualmente surdos e mudos por causa do pecado, podemos encontrar Jesus, que nos toma à parte, longe da multidão, se dirige a nós com a mensagem mais próxima para nós e introduz um novo espaço, uma nova qualidade, que está disponível de maneira sobrenatural, concedida por Deus, que realiza esta abertura.
+O encontro entre Jesus e o surdo-mudo acontece continuamente. Podemos ver-nos nesta situação - espiritualmente surdos e mudos por causa do pecado; podemos encontrar Jesus, que nos leva à parte, longe da multidão, nos fala na linguagem que nos é mais próxima e nos introduz num espaço novo, numa qualidade nova, acessível de modo sobrenatural, dada por Deus, que realiza esta abertura.
 
-* Qual espaço da minha vida foi aberto por Deus? Como foram os primeiros momentos da nova realidade?
+* Que área da minha vida foi aberta por Deus? Como foram os primeiros momentos dessa nova realidade?
 
-A abertura sobrenatural complementa a abertura humanística. É também algo que nos transcende, e que como humanos não somos capazes de extrair de nós mesmos.
+A abertura sobrenatural completa a abertura humanística. É também algo que nos ultrapassa e que, como seres humanos, não somos capazes de fazer brotar de nós mesmos.
 
 Effatha como pré-sacramento
 ============================
 
-A intuição da Igreja é que a abertura completada desta maneira deve preceder o sacramento - o primeiro, mas também cada um seguinte. Examinemos como se apresenta a preparação direta para o sacramento do batismo de adultos e em que contexto aparece o rito Effatha.
+A intuição da Igreja é que a abertura assim completada deve preceder o sacramento - o primeiro, mas também cada um dos seguintes. Vejamos como é a preparação imediata dos adultos para o sacramento do batismo e em que contexto aparece o rito do Effatha.
 
-.. note:: O animador tira cartões com os nomes de três ritos - Entrega e devolução do símbolo da fé, Effatha, Escolha do nome cristão, além da palavra "catequese" e "batismo", como início e fim do processo. Devem estar em cartões separados cortados. O animador explica brevemente em que consiste o rito dado (as descrições estão anexadas ao esquema). A tarefa dos participantes é ordená-los na sequência em que consideram que estes ritos ocorrem um após o outro. Por exemplo: catequese -> effatha -> entrega do nome -> devolução do símbolo da fé -> batismo. A ordem correta é: catequese -> devolução do símbolo da fé -> effatha -> entrega do nome -> batismo. O objetivo deste exercício é mostrar que neste processo primeiro ocorre o conhecimento racional, que requer abertura humana - Os catecúmenos primeiro conhecem o Credo, o aprendem, processam conscientemente em sua cabeça seu conteúdo, o professam durante o rito de devolução do símbolo da fé. Depois segue Effatha e a complementação com abertura sobrenatural, isso por sua vez leva à entrega do nome, e portanto a marcar uma certa mudança na identidade do homem, e finalmente ao batismo.
+.. note:: O animador tira cartões com os nomes de três ritos - Entrega e restituição do Símbolo da fé, Effatha, Imposição do nome cristão - e ainda as palavras "catequese" e "batismo", como início e fim do processo. Devem estar em cartões separados, recortados. O animador explica brevemente em que consiste cada rito (as descrições estão anexas ao esquema). A tarefa dos participantes é ordená-los pela sequência em que pensam que os ritos acontecem, por exemplo: catequese -> effatha -> imposição do nome -> restituição do Símbolo -> batismo. A ordem correta é: catequese -> restituição do Símbolo -> effatha -> imposição do nome -> batismo. O objetivo deste exercício é mostrar que neste processo vem primeiro o conhecimento racional, que exige abertura humana - os catecúmenos começam por conhecer o Credo, aprendem-no, refletem conscientemente sobre o seu conteúdo e professam-no no rito da restituição do Símbolo. Segue-se o Effatha e a abertura sobrenatural que completa a humana; isto, por sua vez, conduz à imposição do nome, ou seja, à marcação de uma certa mudança na identidade da pessoa, e finalmente ao batismo.
 
 +----------------------+
-| RITO DE DEVOLUÇÃO DO |
-| SÍMBOLO DA FÉ        |
+| RITO DA RESTITUIÇÃO  |
+| DO SÍMBOLO DA FÉ     |
 +----------------------+
-| ENTREGA DO NOME      |
+| IMPOSIÇÃO DO NOME    |
 +----------------------+
 | EFFATHA              |
 +----------------------+
 | CATEQUESE            |
 +----------------------+
-| BATISMO SANTO        |
+| SANTO BATISMO        |
 +----------------------+
 
-* Que pensamentos desperta em mim tal ordem destes ritos?
+* Que pensamentos desperta em mim esta ordem dos ritos?
 
-Quanto mais você olha, mais vê - resumo
+Quanto mais olhas, mais vês - resumo
 ========================================
 
-A abertura plena (humanística complementada com a sobrenatural) é necessária para nos colocarmos na verdade com o mundo e recebê-lo plenamente. Também é necessária para podermos olhar repetidamente para o que é conhecido, ouvido e ver cada vez mais. Precisamos sair do esquema de que apenas coisas novas podem nos inspirar. Em nosso coração deveria se realizar Effatha cada vez que recebemos sacramentos tão conhecidos para nós. Mesmo o sermão mais revelador não nos dará nada se não tivermos em nós a abertura à cotidianidade de Deus. Não é o novo que deve inspirar, não a nova série, o novo produto, às vezes é melhor contemplar, mas com abertura, que nos é dada, porque quanto mais olhamos, mais vemos.
+A abertura plena (a humanística completada pela sobrenatural) é-nos necessária para nos colocarmos na verdade diante do mundo e o acolhermos plenamente. É-nos necessária também para sabermos olhar repetidamente para aquilo que é conhecido e muito ouvido, e ver nele cada vez mais. Precisamos de sair do esquema segundo o qual só as coisas novas nos podem inspirar. O Effatha deveria acontecer no nosso coração sempre que recebemos os sacramentos que tão bem conhecemos. Nem o sermão mais original nos servirá de nada se não tivermos em nós abertura ao quotidiano de Deus. Não é a novidade que tem de inspirar - não é a nova série, nem o novo produto; às vezes é melhor contemplar, mas com a abertura que nos é dada, porque quanto mais tempo olhamos, mais vemos.
 
 Conclusão - oração
 ==================
 
-Propomos no final orar com a oração de santa Teresa:
+Propomos que, no final, se reze a oração de Santa Teresa:
 
-    | Que nada te entristeça,
-    | que nada te amedronte.
+    | Nada te perturbe,
+    | nada te amedronte.
     | Tudo passa,
-    | mas Deus é imutável.
-    | Com paciência alcançarás tudo,
-    | e a quem possui Deus, nada falta.
+    | Deus não muda.
+    | A paciência tudo alcança.
+    | Quem a Deus tem nada lhe falta.
     | Só Deus basta.
 
-Esta oração tem como objetivo enfatizar a expressão de que queremos buscar em profundidade, no conhecido - Só Deus basta, Deus é imutável.
+Esta oração quer exprimir que desejamos procurar em profundidade, naquilo que já conhecemos - Só Deus basta, Deus não muda.

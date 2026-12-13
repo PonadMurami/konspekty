@@ -10,11 +10,11 @@ Local de criação dos esquemas:
 Grupo-alvo:
     Retiro aberto para adultos e crianças
 Descrição do retiro:
-    O Papa Francisco diz: 'A unidade não é como um milagre que cai do céu, mas é fruto de uma jornada paciente e perseverante'. Diante de um mundo dividido, a Unidade torna-se nosso maior desafio e tarefa. É um desafio que enfrentamos tanto como comunidade quanto como Igreja universal.
+    O Papa Francisco diz: 'A unidade não é como um milagre que cai do céu, mas é fruto de um caminho paciente e perseverante'. Diante de um mundo dividido, a Unidade torna-se o nosso maior desafio e tarefa. É um desafio que enfrentamos tanto enquanto comunidade como enquanto Igreja universal.
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de reuniões em grupos
+    .. rubric:: Lista de esquemas de encontros em grupos
 
 .. toctree::
    tal-como-fui-conhecido.rst
