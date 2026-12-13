@@ -117,7 +117,7 @@ As escolhas na nossa vida são algo muito importante, mas não nos paralisam? N�
 
 * Sempre tomas uma decisão só quando não tens nenhuma dúvida?
 
-Desçamos por um momento fortemente à terra e observemos algo muito "ordinário":
+Desçamos por um momento bem à terra e observemos algo muito "ordinário":
 Uma das (importantes) decisões a tomar relacionada com a nossa estadia aqui é a escolha do menu de amanhã para o pequeno-almoço de domingo! A lista de escolhas possíveis parece enorme (embora significativamente limitada pelo orçamento ;)). Isto faz com que possamos ter dúvidas: está certo que a nossa escolha é boa? Alguém poderia fixar-se tanto nisto que passaria 2 dias sobre a pergunta: "melhor ovos mexidos ou salsicha cozida?".
 
 * Consideras que tal pessoa se comporta responsavelmente?
@@ -155,15 +155,15 @@ Leiamos:
 
 Tentemos criar uma lista de coisas que esperamos - todas - seculares, espirituais, pessoais, do coração, etc. Escrevamos cada coisa num cartão e coloquemo-lo/afixemo-lo num lugar visível para todos.
 
-* Que "espera" gostam menos?
+* De que "esperas" gostais menos?
 
-* Que "espera" consideram valiosa e qual não? Porquê?
+* Que "espera" considerais valiosa e qual não? Porquê?
 
 * O que pensas da afirmação: "o homem que deve esperar é um homem fraco"? (Esperam na fila do médico os pobres - os ricos vão privadamente. Esperam no aeroporto no controlo os pequenos - outros têm controlo prioritário. Esperam a chegada do comboio os que não têm o seu Lamborghini na garagem, etc.)
 
 Está presente no mundo uma tendência para eliminar a espera - para que tudo seja "instantâneo". Conhecemos bem isto: Livros - só com o método de leitura rápida. Sopa - pó + água a ferver. Pode-se estudar 4h, mas também se pode ter uma cábula. E assim sucessivamente.
 
-Olhem o que faz a Igreja (o animador tira os cartões preparados):
+Olhai para o que faz a Igreja (o animador tira os cartões preparados):
 
 #. A Quaresma é a **espera** do Tríduo
 
@@ -175,7 +175,7 @@ Olhem o que faz a Igreja (o animador tira os cartões preparados):
 
 #. Vivendo aqui na Terra **esperamos** a segunda vinda de Jesus
 
-* Por que pensas que a **espera** é tão importante?
+* Porque pensas que a **espera** é tão importante?
 
 Uma viagem de férias à montanha com amigos, que esperamos desde janeiro, muito frequentemente é a aventura da vida mesmo que tenha chovido 90% do tempo.
 
@@ -191,7 +191,7 @@ Tudo isto soa bastante bonito como teoria, mas não tenhamos medo de o confronta
 
 * Por que coisas esperas atualmente por tua própria escolha, e não por obrigação?
 
-Saltar etapas na tua vida que tu mesmo não viveste é um engano. Não tenhamos medo de o dizer. Não se pode aprender a tocar guitarra em duas semanas. Similarmente é com a vida espiritual - há em nós uma grande tentação de "omitir" o caminho e ver imediatamente o mundo desde o cume. Queremos tocar a profundidade, simultaneamente sem nos exercitarmos na sensibilidade ao sopro do vento, a beleza, ou a palavra. Isso é impossível.
+Saltar etapas na tua vida que tu mesmo não viveste é um engano. Não tenhamos medo de o dizer. Não se pode aprender a tocar guitarra em duas semanas. O mesmo se passa com a vida espiritual - há em nós uma grande tentação de "omitir" o caminho e ver imediatamente o mundo desde o cume. Queremos tocar a profundidade, simultaneamente sem nos exercitarmos na sensibilidade ao sopro do vento, a beleza, ou a palavra. Isso é impossível.
 
 .. warning:: Animador - este lugar do encontro espera o teu testemunho. Testemunho corajoso, aberto, sincero do teu caminho. Não te direi de que deves falar - posso dizer de que tentarei falar: do facto de que queria começar a leitura da Escritura desde o Apocalipse, porque me parecia o mais "pro". Contarei que tentei amar os outros evitando o tema incómodo de me amar a mim mesmo. Contarei que pedi dons epifânicos simultaneamente sem ter orado nunca antes regularmente cada noite durante três semanas. Estou convencido de que para cada um de nós o Advento é algum desafio.
 
@@ -207,7 +207,7 @@ O animador mostra a imagem de Rafael "A Transfiguração"
    :align: center
 
 
-* Adivinham que cena é esta?
+* Adivinhais que cena é esta?
 
 * O que acontece na parte superior da imagem?
 
@@ -223,17 +223,17 @@ Esta é a descrição da parte superior da imagem - a descrição da Transfigura
 
 * Como pensas que se sentiram os outros 9 apóstolos que não foram com Jesus?
 
-* Quanto tempo pensam que durou todo o evento? (sabemos que a montanha era alta ;))
+* Quanto tempo pensais que durou todo o evento? (sabemos que a montanha era alta ;))
 
 * O que lhes restava fazer aos 9 apóstolos nesse tempo? (Esperar!)
 
-Jesus "não se preocupa" de que os discípulos esperarão. No entanto, o que acontecia nesse tempo? Podemos inferi-lo lendo o fragmento:
+Jesus "não se preocupa" com o facto de os discípulos terem de esperar. No entanto, o que acontecia nesse tempo? Podemos inferi-lo lendo o fragmento:
 
     Quando chegaram junto da multidão, aproximou-se dele um homem e, ajoelhando-se diante dele, disse-lhe: "Senhor, tem compaixão do meu filho, pois é epiléptico e sofre muito; cai frequentemente no fogo e frequentemente na água. Trouxe-o aos teus discípulos, mas não conseguiram curá-lo". Jesus respondeu: "Geração incrédula e perversa! Até quando estarei convosco? Até quando vos suportarei? Trazei-mo aqui". Jesus repreendeu-o severamente, e o demónio saiu dele. E desde aquele momento o rapaz ficou curado. Então os discípulos aproximaram-se de Jesus em privado e perguntaram-lhe: "Por que não conseguimos expulsá-lo?" Ele respondeu-lhes: "Por causa da vossa pouca fé. Em verdade vos digo: se tiverdes fé como um grão de mostarda, direis a este monte: 'Desloca-te daqui para ali', e ele deslocar-se-á. Nada vos será impossível. <Este género de demónios só se expulsa com a oração e o jejum>".
 
     -- Mt 17,14-21
 
-* Baseado na descrição e na imagem, dize, os apóstolos adiaram a ação ou decidiram corajosamente?
+* Com base na descrição e na imagem, diz: os apóstolos adiaram a ação ou decidiram corajosamente?
 
 * Cometeram um erro? Jesus critica-os pela decisão?
 
@@ -250,6 +250,6 @@ Aplicação + oração
 
 .. note:: ~5 minutos
 
-Tentemos nomear pelo seu nome três assuntos na nossa vida nos quais tentamos tomar atalhos, nos quais estamos de má maneira impacientes.
+Tentemos chamar pelo nome três assuntos na nossa vida nos quais tentamos tomar atalhos, em que somos impacientes de forma errada.
 
 Se o grupo é suficientemente maduro que cada um dê intenções relacionadas com a "espera", e depois todos rezemos nessa intenção por exemplo o Pai Nosso.
