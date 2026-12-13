@@ -6,18 +6,18 @@ Spotkanie 3. - “Rozwój w~mocy Ducha Świętego”
 Cel spotkania + wprowadzenie dla animatora
 ==========================================
 
-Nasze rekolekcje wprowadzały bardzo dużo treści. Chcielibyśmy, aby niedzielne spotkanie miało charakter raczej wspólnej rozmowy przy kawie niż wspólnego rozumowego dociekania ukrytych przed nami treści. Rozmawiamy dzisiaj o~Duchu Świętym. Nie jest to jednak spotkanie analizujące (a priori) kim On jest. Spotykamy się po modlitwie wieczornej skoncentrowanej wokół osoby Ducha Świętego by dzielić się tym czego doświadczyliśmy, porządkować to i~nazywać (a posteriori). Takie podejście do tematu nie jest przypadkowe - Duch Święty jako Ożywiciel często tak właśnie działa - zaskakuje nas swoim działaniem, a~następnie w~Kościele poszukujemy zrozumienia dla tego co nam przekazał. Nie musisz zatem animatorze bardzo koncentrować się by “zrealizować cały konspekt”. Zrealizujesz go wtedy, gdy na spotkaniu zbierzesz to co się wydarzyło na rekolekcjach i~zamkniesz to w~modlitwie dziękczynnej na samym końcu.
+Nasze rekolekcje wprowadzały bardzo dużo treści. Chcielibyśmy, aby niedzielne spotkanie miało charakter raczej wspólnej rozmowy przy kawie niż wspólnego rozumowego dociekania ukrytych przed nami treści. Rozmawiamy dzisiaj o~Duchu Świętym. Nie jest to jednak spotkanie analizujące (a priori), kim On jest. Spotykamy się po modlitwie wieczornej skoncentrowanej wokół osoby Ducha Świętego, by dzielić się tym, czego doświadczyliśmy, porządkować to i~nazywać (a posteriori). Takie podejście do tematu nie jest przypadkowe - Duch Święty jako Ożywiciel często tak właśnie działa - zaskakuje nas swoim działaniem, a~następnie w~Kościele poszukujemy zrozumienia dla tego, co nam przekazał. Nie musisz zatem, animatorze, bardzo koncentrować się, by “zrealizować cały konspekt”. Zrealizujesz go wtedy, gdy na spotkaniu zbierzesz to, co się wydarzyło na rekolekcjach i~zamkniesz to w~modlitwie dziękczynnej na samym końcu.
 
-Nie pomiń analizy wieczernika i~wyjaśnienia nazwy rekolekcji. To jedyne miejsce w~całych rekolekcjach gdzie przewidzieliśmy na to miejsce. W~czasie spotkania będziemy wiele razy używali określenia “formacja”. Zwróć uwagę czy wszyscy uczestnicy na tym etapie rekolekcji rozumieją go szeroko (formacją może być czytanie książek, słuchanie wykładów, a~nawet chodzenie po górach) - **bardzo nie chcemy polaryzować wspólnoty na takich, którzy się formują we wspólnotach i~na takich bez formacji.**
+Nie pomiń analizy wieczernika i~wyjaśnienia nazwy rekolekcji. To jedyne miejsce w~całych rekolekcjach, gdzie przewidzieliśmy na to miejsce. W~czasie spotkania będziemy wiele razy używali określenia “formacja”. Zwróć uwagę, czy wszyscy uczestnicy na tym etapie rekolekcji rozumieją go szeroko (formacją może być czytanie książek, słuchanie wykładów, a~nawet chodzenie po górach) - **bardzo nie chcemy polaryzować wspólnoty na takich, którzy się formują we wspólnotach i~na takich bez formacji.**
 
 Wprowadzenie
 ============
 
-Wczoraj dużo się działo. Jako mała grupa nie chcemy tylko odkrywać wspólnie nowych treści, ale też dzielić się tym co przeżywamy.
+Wczoraj dużo się działo. Jako mała grupa nie chcemy tylko odkrywać wspólnie nowych treści, ale też dzielić się tym, co przeżywamy.
 
 * Jaka chwila rekolekcji do tej pory była dla Ciebie najważniejsza? Dlaczego?
 
-* Gdybyś miał/miała opisać modlitwę wieczorną za pomocą 5 słów kluczowych jakie określenia wybierzesz?
+* Gdybyś miał/miała opisać modlitwę wieczorną za pomocą 5 słów kluczowych, jakie określenia wybierzesz?
 
 * Co zaskoczyło Cię w~czasie rekolekcji?
 
@@ -26,13 +26,13 @@ Każdy plan czy wysiłek chrześcijanina dzieje się przy nadzwyczajnej asyście
 Dlaczego wpatrujecie się w~niebo?
 =================================
 
-Jednym z~kluczowych miejsc dla rodzącego się Kościoła jest Wieczernik (także dla obecnego okresu liturgicznego). Spróbujmy przypomnieć sobie o~wszystkich sytuacjach z~nim związanych i~fragment po fragmencie postawmy sobie pytania w~kontekście rozwoju, o~którym mówiliśmy wczoraj. Zobaczymy wtedy, że Wieczernik jest swoistą Szkołą Uczniów, w~której apostołowie odbierają lekcję na drodze do swojej dojrzałości. Analizując te fragmenty spróbujmy spojrzeć na nie z~perspektywy Apostołów - “wczuwając się” w~ich sytuację oraz w~to co na ten moment wiedzieli o~wierze.
+Jednym z~kluczowych miejsc dla rodzącego się Kościoła jest Wieczernik (także dla obecnego okresu liturgicznego). Spróbujmy przypomnieć sobie o~wszystkich sytuacjach z~nim związanych i~fragment po fragmencie postawmy sobie pytania w~kontekście rozwoju, o~którym mówiliśmy wczoraj. Zobaczymy wtedy, że Wieczernik jest swoistą Szkołą Uczniów, w~której apostołowie odbierają lekcję na drodze do swojej dojrzałości. Analizując te fragmenty, spróbujmy spojrzeć na nie z~perspektywy Apostołów - “wczuwając się” w~ich sytuację oraz w~to, co na ten moment wiedzieli o~wierze.
 
 .. Note:: Uwaga dla animatorów: w~Piśmie Świętym są obecne dwie narracje odnośnie wydarzeń popaschalnych. Jedna mówi, że uczniowie zostali w~Jerozolimie, a~druga, że wrócili do Galilei. To nie jest kluczowe dla narracji tego konspektu. Warto jednak być tego świadomym.
 
 Przeczytajmy:
 
-    W~pierwszy dzień Przaśników, kiedy ofiarowywano Paschę, zapytali Jezusa Jego uczniowie: «Gdzie chcesz, abyśmy poszli poczynić przygotowania, żebyś mógł spożyć Paschę?» I~posłał dwóch spośród swoich uczniów z~tym poleceniem: «Idźcie do miasta, a~spotka was człowiek, niosący dzban wody. Idźcie za nim  i~tam, gdzie wejdzie, powiecie gospodarzowi: Nauczyciel pyta: gdzie jest dla Mnie izba, w~której mógłbym spożyć Paschę z~moimi uczniami?  On wskaże wam na górze salę dużą, usłaną i~gotową. Tam przygotujecie dla nas».  Uczniowie wybrali się i~przyszli do miasta, gdzie znaleźli, tak jak im powiedział, i~przygotowali Paschę.
+    W~pierwszy dzień Przaśników, kiedy ofiarowywano Paschę, zapytali Jezusa Jego uczniowie: «Gdzie chcesz, abyśmy poszli poczynić przygotowania, żebyś mógł spożyć Paschę?» I~posłał dwóch spośród swoich uczniów z~tym poleceniem: «Idźcie do miasta, a~spotka was człowiek, niosący dzban wody. Idźcie za nim i~tam, gdzie wejdzie, powiecie gospodarzowi: Nauczyciel pyta: gdzie jest dla Mnie izba, w~której mógłbym spożyć Paschę z~moimi uczniami? On wskaże wam na górze salę dużą, usłaną i~gotową. Tam przygotujecie dla nas». Uczniowie wybrali się i~przyszli do miasta, gdzie znaleźli, tak jak im powiedział, i~przygotowali Paschę.
 
     -- Mk 14,12-16
 
@@ -42,11 +42,11 @@ Zapytajmy:
 
 * Jaki krok do przodu wykonują dzięki temu apostołowie w~swojej wierze?
 
-Ostatnia Wieczerza niewątpliwie kojarzy się nam wszystkim z~ustanowieniem Sakramentu Eucharystii. To dobre skojarzenie. Kościół eksponuje nam jednak coś jeszcze - *Mandatum Novum* czyli Nowe Przykazanie (“Przykazanie nowe daję wam, abyście się wzajemnie miłowali tak, jak Ja was umiłowałem; żebyście i~wy tak się miłowali wzajemnie.”). **Uczniowie dowiadują się, że ich życie ma być służbą w~miłości.**
+Ostatnia Wieczerza niewątpliwie kojarzy się nam wszystkim z~ustanowieniem Sakramentu Eucharystii. To dobre skojarzenie. Kościół eksponuje nam jednak coś jeszcze - *Mandatum Novum*, czyli Nowe Przykazanie (“Przykazanie nowe daję wam, abyście się wzajemnie miłowali tak, jak Ja was umiłowałem; żebyście i~wy tak się miłowali wzajemnie.”). **Uczniowie dowiadują się, że ich życie ma być służbą w~miłości.**
 
 Przeczytajmy:
 
-    Wieczorem owego pierwszego dnia tygodnia, tam gdzie przebywali uczniowie, gdy drzwi były zamknięte z~obawy przed Żydami, przyszedł Jezus, stanął pośrodku i~rzekł do nich: «Pokój wam!» A~to powiedziawszy, pokazał im ręce i~bok. Uradowali się zatem uczniowie ujrzawszy Pana. A~Jezus znowu rzekł do nich: «Pokój wam! Jak Ojciec Mnie posłał, tak i~Ja was posyłam». Po tych słowach tchnął na nich i~powiedział im: «Weźmijcie Ducha Świętego! Którym odpuścicie grzechy, są im odpuszczone, a~którym zatrzymacie, są im zatrzymane»
+    Wieczorem owego pierwszego dnia tygodnia, tam gdzie przebywali uczniowie, gdy drzwi były zamknięte z~obawy przed Żydami, przyszedł Jezus, stanął pośrodku i~rzekł do nich: «Pokój wam!» A~to powiedziawszy, pokazał im ręce i~bok. Uradowali się zatem uczniowie ujrzawszy Pana. A~Jezus znowu rzekł do nich: «Pokój wam! Jak Ojciec Mnie posłał, tak i~Ja was posyłam». Po tych słowach tchnął na nich i~powiedział im: «Weźmijcie Ducha Świętego! Którym odpuścicie grzechy, są im odpuszczone, a~którym zatrzymacie, są im zatrzymane».
 
     -- J 20,19-23
 
@@ -58,7 +58,7 @@ Zapytajmy:
 
 Apostołowie są świadkami cudu. Widzieli już wcześniej wskrzeszenia z~martwych (Jezus wskrzeszał na ich oczach). Nie jest to więc dla nich “coś nowego”! Apostołowie otrzymują nadprzyrodzony pokój. **Dowiadują się, że są posłani na wzór posłania samego Jezusa.**
 
-Samo to zdarzenie prowokuje ich zapewne też do ponownego przeanalizowania tego tego co Jezus mówił przez ostatnie trzy lata na przykład na temat swojej śmierci. Chrystus przychodzi do nich z~pokojem mimo, że oni od niego pouciekali. To zdarzenie zmusza ich do przeanalizowania raz jeszcze, ze świeżym spojrzeniem, tego co wydawało się “poukładane” - Chrystus im ufa nawet gdy oni go zawiedli, walczy o~nich nawet po swojej śmierci i~zmartwychwstaniu.
+Samo to zdarzenie prowokuje ich zapewne też do ponownego przeanalizowania tego, co Jezus mówił przez ostatnie trzy lata na przykład na temat swojej śmierci. Chrystus przychodzi do nich z~pokojem, mimo że oni od niego pouciekali. To zdarzenie zmusza ich do przeanalizowania raz jeszcze, ze świeżym spojrzeniem, tego, co wydawało się “poukładane” - Chrystus im ufa, nawet gdy oni go zawiedli, walczy o~nich nawet po swojej śmierci i~zmartwychwstaniu.
 
 Przeczytajmy:
 
@@ -68,19 +68,19 @@ Przeczytajmy:
 
 Zapytajmy:
 
-* Jak został nazwany Wieczernik w~fragmencie z~Ewangelii według św. Marka? (też “salą na górze”)
+* Jak został nazwany Wieczernik we fragmencie z~Ewangelii według św. Marka? (też “salą na górze”)
 
 * Co przeżywają uczniowie?
 
-Wieczernik jest dla uczniów naturalną przystanią, do której wracają nawet po wstrząsającym przeżyciu. Chrystus którego kochają, który umarł na ich oczach rozrywając im serca, a~który powrócił potem czyniąc im radość - ten sam Chrystus teraz ich znowu opuszcza!
+Wieczernik jest dla uczniów naturalną przystanią, do której wracają nawet po wstrząsającym przeżyciu. Chrystus, którego kochają, który umarł na ich oczach, rozrywając im serca, a~który powrócił potem, czyniąc im radość - ten sam Chrystus teraz ich znowu opuszcza!
 
 * Jaki krok do przodu wykonują dzięki temu apostołowie w~swojej wierze?
 
 .. Important:: wyjaśniamy nazwę rekolekcji
 
-To nie jest łatwe pytanie. **To moment kiedy Apostołowie odkrywają, że nie mają stać i~wpatrywać się w~niebo czekając aż pojawi się tam powracający Jezus, ale mają się ruszyć. Uświadamiają sobie, że większa odpowiedzialność spoczywać będzie od tej pory na nich**. Dostają zapowiedź pomocy, ale jednak pomocy im, a~nie “kogoś kto za nich coś zrobi”.
+To nie jest łatwe pytanie. **To moment, kiedy Apostołowie odkrywają, że nie mają stać i~wpatrywać się w~niebo, czekając, aż pojawi się tam powracający Jezus, ale mają się ruszyć. Uświadamiają sobie, że większa odpowiedzialność spoczywać będzie od tej pory na nich**. Dostają zapowiedź pomocy, ale jednak pomocy im, a~nie “kogoś, kto za nich coś zrobi”.
 
-Wcześniej apostołowie w~chwilach gdy nie wiedzieli co robić mówili “Panie, Panie!” i~Chrystus był na wyciągnięcie ręki. Chrystus mówi im o~Duchu Świętym, ale apostołowie jeszcze tego nie są w~stanie zrozumieć. On będzie zawsze ze swoimi uczniami (wliczając w~to nas!), ale jednak nie w~taki sposób jak przez 3 lata swojej działalności na ziemi. **Apostołowie wpatrują się w~niebo - z~jednej strony to oczywiście pozytywne, ale z~drugiej… robią to z~pewnej bezsilności i~niezrozumienia co się stało**.
+Wcześniej apostołowie w~chwilach, gdy nie wiedzieli, co robić, mówili “Panie, Panie!” i~Chrystus był na wyciągnięcie ręki. Chrystus mówi im o~Duchu Świętym, ale apostołowie jeszcze tego nie są w~stanie zrozumieć. On będzie zawsze ze swoimi uczniami (wliczając w~to nas!), ale jednak nie w~taki sposób, jak przez 3 lata swojej działalności na ziemi. **Apostołowie wpatrują się w~niebo - z~jednej strony to oczywiście pozytywne, ale z~drugiej… robią to z~pewnej bezsilności i~niezrozumienia, co się stało**.
 
 * Czy zdarza mi się “wpatrywać w~niebo” na wzór apostołów? Kiedy? Jakie jest to wpatrywanie?
 
@@ -88,7 +88,7 @@ Wcześniej apostołowie w~chwilach gdy nie wiedzieli co robić mówili “Panie,
 
 * Czy są przestrzenie w~mojej wierze, w~których tak jak św. Piotr “znam naukę”, ale nie bardzo ją rozumiem? Jakie?
 
-Chrystus uznał, że lepiej będzie jeżeli odejdzie. Jest Bogiem więc się nie myli. Jest jeszcze jedno wydarzenie związane z~wieczernikiem, o~którym do tej pory nie mówiliśmy.
+Chrystus uznał, że lepiej będzie, jeżeli odejdzie. Jest Bogiem, więc się nie myli. Jest jeszcze jedno wydarzenie związane z~wieczernikiem, o~którym do tej pory nie mówiliśmy.
 
 Przełom wieczernika
 ===================
@@ -105,7 +105,7 @@ Zapytajmy:
 
 * Jaki krok do przodu wykonują dzięki temu apostołowie w~swojej wierze?
 
-To nie krok do przodu - to przełom! **Apostołowie nie wykonują “kroku do przodu”, oni dają się porwać mocy Ducha Świętego**. Nie mają wątpliwości, że to nie dzieje się ich mocą (oni w~Wieczerniku chowali się nie wiedząc co ze sobą począć) - teraz dzięki zrealizowanej obietnicy Jezusa wszystko się zmienia w~jeden wieczór.
+To nie krok do przodu - to przełom! **Apostołowie nie wykonują “kroku do przodu”, oni dają się porwać mocy Ducha Świętego**. Nie mają wątpliwości, że to nie dzieje się ich mocą (oni w~Wieczerniku chowali się, nie wiedząc, co ze sobą począć) - teraz dzięki zrealizowanej obietnicy Jezusa wszystko się zmienia w~jeden wieczór.
 
 * Kiedy Duch Święty jest Ci najbliższy? Co jest Twoim wieczernikiem?
 
@@ -113,13 +113,13 @@ To nie krok do przodu - to przełom! **Apostołowie nie wykonują “kroku do pr
 
 .. Note:: To pytanie o~tendencji “zamulającej”, ale nie musi tak być! Przełomowe momenty po prostu są, tylko my boimy się używać słowa “przełom”, bo rezerwujemy je często na jakieś hipotetyczne “wielkie rzeczy”, których nawet nie umielibyśmy nazwać. Przełomem natomiast jest pierwsze Ojcze Nasz powiedziane z~refleksją nad tym co się mówi, bierzmowanie, Sakrament Pokuty, w~którym nazwało się grzech po imieniu, błysk w~czasie Eucharystii “tam naprawdę jest mój Bóg”, powiedzenie “kocham cię” nie jako odruch bezwarunkowy, zrobienie znaku krzyża z~myślą o~Golgocie, podaniu ręki na znak pokoju tak jakby się witało z~serdecznym przyjacielem. Powalcz o~to jeżeli możesz. Twój autor konspektu
 
-Rodzi się jednak moim zdaniem uzasadnione pytanie: skoro Duch Święty przychodzi z~takim przełomem to czy konieczne było to co wydarzyło się wcześniej? Pomyślmy o~historii św. Piotra - wszystkich jego wzlotach i~upadkach w~czasie 3 lat. Co by szkodziło gdyby od razu otrzymał Ducha Świętego?
+Rodzi się jednak moim zdaniem uzasadnione pytanie: skoro Duch Święty przychodzi z~takim przełomem, to czy konieczne było to, co wydarzyło się wcześniej? Pomyślmy o~historii św. Piotra - wszystkich jego wzlotach i~upadkach w~czasie 3 lat. Co by szkodziło, gdyby od razu otrzymał Ducha Świętego?
 
 * Co Piotrowi dały te 3 lata? Co Tobie daje doświadczenie “starania się swoimi siłami”?
 
-* Czy byłoby coś złego w~pominięciu w~naszej formacji etapu “rozkminiania” i~oczekiwanie na “zesłanie Ducha Św.”?
+* Czy byłoby coś złego w~pominięciu w~naszej formacji etapu “rozkminiania” i~oczekiwaniu na “zesłanie Ducha Św.”?
 
-Św. Piotr dojrzewał/formował się w~wierze przechodząc wiele momentów trudnych. Jezus wiedział, że one będą, ale nie wpływało to na Jego motywację do formowania św. Piotra. Można by powiedzieć. że Chrystus widział w~nim zawsze ogromny potencjał. Te trudne momenty przygotowały go do doświadczenia “Mocy z~wysoka” - Ducha Świętego. Po Jego zesłaniu w~Wieczerniku św. Piotr jest ciągle tym samym człowiekiem, ale jego praca i~jej owoce są dojrzalsze. **Zesłanie Ducha Świętego jest w~pewnym sensie owocem formacji**. Bez niej wola św. Piotra mogłaby ograniczać otwartość na łaskę, którą chce dać Bóg. Duch Święty to nie jest “inna bajka” w~wierze - cały czas jesteśmy potomkami Adama i~Ewy, którym Bóg dał wolną wolę. Formacja przygotowuje nas do naszego aktu woli by poddać się Duchowi Świętemu!
+Św. Piotr dojrzewał/formował się w~wierze, przechodząc wiele momentów trudnych. Jezus wiedział, że one będą, ale nie wpływało to na Jego motywację do formowania św. Piotra. Można by powiedzieć, że Chrystus widział w~nim zawsze ogromny potencjał. Te trudne momenty przygotowały go do doświadczenia “Mocy z~wysoka” - Ducha Świętego. Po Jego zesłaniu w~Wieczerniku św. Piotr jest ciągle tym samym człowiekiem, ale jego praca i~jej owoce są dojrzalsze. **Zesłanie Ducha Świętego jest w~pewnym sensie owocem formacji**. Bez niej wola św. Piotra mogłaby ograniczać otwartość na łaskę, którą chce dać Bóg. Duch Święty to nie jest “inna bajka” w~wierze - cały czas jesteśmy potomkami Adama i~Ewy, którym Bóg dał wolną wolę. Formacja przygotowuje nas do naszego aktu woli, by poddać się Duchowi Świętemu!
 
 Można zauważyć taki schemat: bez formacji nie będziemy świadomi, bez świadomości nie będziemy gotowi do decyzji, bez decyzji nie będziemy w~stanie się otworzyć na Ducha.
 
@@ -128,7 +128,7 @@ Można zauważyć taki schemat: bez formacji nie będziemy świadomi, bez świad
 Zepchnij na Niego odpowiedzialność?
 ===================================
 
-Chrystus niejeden raz przygotowuje uczniów na swoje odejście. Nie chciał ich zaskoczyć. Apostołowie w~momencie gdy otrzymywali Ducha Świętego, czy wpatrywali się w~Jezusa wstępującego do nieba, musieli przypominać sobie te jego nauki.
+Chrystus niejeden raz przygotowuje uczniów na swoje odejście. Nie chciał ich zaskoczyć. Apostołowie w~momencie, gdy otrzymywali Ducha Świętego, czy wpatrywali się w~Jezusa wstępującego do nieba, musieli przypominać sobie te jego nauki.
 
 Przeczytajmy:
 
@@ -150,17 +150,17 @@ Zapytajmy:
 
 * Co warunkuje naszą możliwość dokonywania “większych rzeczy”?
 
-Warto nadmienić, że takich fragmentów jest dużo więcej np. Mt 10,19-20 (“Kiedy was wydadzą, nie martwcie się o~to, jak ani co macie mówić. W~owej bowiem godzinie będzie wam poddane, co macie mówić, gdyż nie wy będziecie mówili, lecz Duch Ojca waszego będzie mówił przez was.”). **Jezus odchodzi, aby uczniowie mogli iść dalej w~swoim rozwoju**. Wyobraźcie sobie Apostołów, którzy są świadkami, że “wszystko co zostało powiedziane staje się prawdą”. Chrystus umarł i~zmartwychwstał. Idzie do Nieba. Daje im Ducha Świętego (już za pierwszym pokazaniem się w~wieczerniku!). Wiedzą, że “mają dokonywać większych rzeczy” i~chyba nie mają powodów by to podważać. Pewno mają poczucie “wielkiej mocy”, którą mają w~sobie i~poczucie obowiązku za nią.
+Warto nadmienić, że takich fragmentów jest dużo więcej, np. Mt 10,19-20 (“Kiedy was wydadzą, nie martwcie się o~to, jak ani co macie mówić. W~owej bowiem godzinie będzie wam poddane, co macie mówić, gdyż nie wy będziecie mówili, lecz Duch Ojca waszego będzie mówił przez was.”). **Jezus odchodzi, aby uczniowie mogli iść dalej w~swoim rozwoju**. Wyobraźcie sobie Apostołów, którzy są świadkami, że “wszystko, co zostało powiedziane staje się prawdą”. Chrystus umarł i~zmartwychwstał. Idzie do Nieba. Daje im Ducha Świętego (już za pierwszym pokazaniem się w~wieczerniku!). Wiedzą, że “mają dokonywać większych rzeczy” i~chyba nie mają powodów, by to podważać. Pewno mają poczucie “wielkiej mocy”, którą mają w~sobie i~poczucie obowiązku za nią.
 
 * Za jakie rzeczy jesteś już odpowiedzialna/odpowiedzialny?
 
-* Jak się zachowujesz gdy otrzymujesz za coś odpowiedzialność?
+* Jak się zachowujesz, gdy otrzymujesz za coś odpowiedzialność?
 
-Analizowaliśmy przed chwilą Wniebowstąpienie i~Zesłanie Ducha Świętego. Świadomie pominęliśmy jedno wydarzenie, które miało miejsce pomiędzy nimi. To pierwsze wielkie wyzwanie dla apostołów, ich pierwsza decyzja, którą muszą podjąć bez obecności Jezusa. Już nie mogą fizycznie podejść i~go zapytać co On uważa. Jest ich 11 i~chcą uzupełnić swoje grono. Muszą wybrać biskupa.
+Analizowaliśmy przed chwilą Wniebowstąpienie i~Zesłanie Ducha Świętego. Świadomie pominęliśmy jedno wydarzenie, które miało miejsce pomiędzy nimi. To pierwsze wielkie wyzwanie dla apostołów, ich pierwsza decyzja, którą muszą podjąć bez obecności Jezusa. Już nie mogą fizycznie podejść i~go zapytać, co On uważa. Jest ich 11 i~chcą uzupełnić swoje grono. Muszą wybrać biskupa.
 
 Przeczytajmy:
 
-    Wtedy Piotr w~obecności braci, a~zebrało się razem około stu dwudziestu osób, tak przemówił: «Bracia, musiało wypełnić się słowo Pisma, które Duch Święty zapowiedział przez usta Dawida o~Judaszu. On to wskazał drogę tym, którzy pojmali Jezusa (...) Postawiono dwóch: Józefa, zwanego Barsabą, z~przydomkiem Justus, i~Macieja. I~tak się pomodlili: «Ty, Panie, znasz serca wszystkich, wskaż z~tych dwóch jednego, którego wybrałeś, by zajął miejsce w~tym posługiwaniu i~w apostolstwie, któremu sprzeniewierzył się Judasz, aby pójść swoją drogą». I~dali im losy, a~los padł na Macieja. I~został dołączony do jedenastu apostołów.
+    Wtedy Piotr w~obecności braci, a~zebrało się razem około stu dwudziestu osób, tak przemówił: «Bracia, musiało wypełnić się słowo Pisma, które Duch Święty zapowiedział przez usta Dawida o~Judaszu. On to wskazał drogę tym, którzy pojmali Jezusa (...)». Postawiono dwóch: Józefa, zwanego Barsabą, z~przydomkiem Justus, i~Macieja. I~tak się pomodlili: «Ty, Panie, znasz serca wszystkich, wskaż z~tych dwóch jednego, którego wybrałeś, by zajął miejsce w~tym posługiwaniu i~w apostolstwie, któremu sprzeniewierzył się Judasz, aby pójść swoją drogą». I~dali im losy, a~los padł na Macieja. I~został dołączony do jedenastu apostołów.
 
     -- Dz 1,15-16.23-26
 
@@ -170,19 +170,19 @@ Zapytajmy:
 
 * Co w~tym sposobie wyboru wydaje Ci się bardzo dobre?
 
-* Czy jest coś w~tym sposobie wyboru co wydaje Ci się słabe? Co?
+* Czy jest coś w~tym sposobie wyboru, co wydaje Ci się słabe? Co?
 
-Najważniejsze w~tym wyborze było to, że on był! Apostołowie wrócili i~wyciągnęli lekcję ze słów “dlaczego wpatrujecie się w~niebo?”. Przeszli do działania, do ogarniania swojej rzeczywistości. Tak jak umieli najlepiej. Nie usiedli czekając aż ktoś inny za nich to zrobi, nie narzekali, że są niegodni tych wyborów, bo dali w~ostatnie dni plamę na całej linii i~rozczarowali swojego Mistrza. **Apostołowie nie zrzucają odpowiedzialności za swoje życie na Boga. I~to jest ich wielkość**.
+Najważniejsze w~tym wyborze było to, że on był! Apostołowie wrócili i~wyciągnęli lekcję ze słów “dlaczego wpatrujecie się w~niebo?”. Przeszli do działania, do ogarniania swojej rzeczywistości. Tak jak umieli najlepiej. Nie usiedli, czekając, aż ktoś inny za nich to zrobi, nie narzekali, że są niegodni tych wyborów, bo dali w~ostatnie dni plamę na całej linii i~rozczarowali swojego Mistrza. **Apostołowie nie zrzucają odpowiedzialności za swoje życie na Boga. I~to jest ich wielkość**.
 
 * Co było działaniem ludzkim apostołów?
 
 * Co było działaniem Ducha Świętego?
 
-Apostołowie nie wykluczają Boga ze swoich decyzji, nie są pyszni. Współpracują z~Bogiem równocześnie samemu odważnie biorąc odpowiedzialność. Są na tyle uformowani by wiedzieć, że to wcale nie jest pycha z~ich strony tylko odpowiedź na oczekiwanie swojego Mistrza. Dzieje się to jeszcze **przed** Zesłaniem Ducha Świętego! Wszystko co mówiliśmy przed chwilą o~przełomie jaki daje otwartość na Ducha Świętego jest prawdą, ale równocześnie poprzedza go nasza wola i~gotowość do działania. Nie chcemy rozstrzygać co jest pierwsze, a~co drugie (czy gotowość do działania czy gotowość na otwarcie się) - pewno jest różnie. Kluczem jest to, że obie te gotowości spotykają się niemal równocześnie w~sercach i~umysłach apostołów - to jest klucz!
+Apostołowie nie wykluczają Boga ze swoich decyzji, nie są pyszni. Współpracują z~Bogiem, równocześnie sami odważnie biorąc odpowiedzialność. Są na tyle uformowani, by wiedzieć, że to wcale nie jest pycha z~ich strony, tylko odpowiedź na oczekiwanie swojego Mistrza. Dzieje się to jeszcze **przed** Zesłaniem Ducha Świętego! Wszystko, co mówiliśmy przed chwilą o~przełomie, jaki daje otwartość na Ducha Świętego, jest prawdą, ale równocześnie poprzedza go nasza wola i~gotowość do działania. Nie chcemy rozstrzygać, co jest pierwsze, a~co drugie (czy gotowość do działania czy gotowość na otwarcie się) - pewno jest różnie. Kluczem jest to, że obie te gotowości spotykają się niemal równocześnie w~sercach i~umysłach apostołów - to jest klucz!
 
-* Co odkrywasz w~tym co mógłbyś/mogłabyś zabrać dla siebie z~tego spotkania?
+* Co odkrywasz w~tym, co mógłbyś/mogłabyś zabrać dla siebie z~tego spotkania?
 
-* Czy widzisz w~sobie pokusę by prosić Boga by to on za mnie podjął decyzję? Kiedy to ma miejsce?
+* Czy widzisz w~sobie pokusę, by prosić Boga, by to on za mnie podjął decyzję? Kiedy to ma miejsce?
 
 .. Note:: Czym innym jest proszenie by Bóg się czymś zajął czym innym jest proszenie by Bóg podjął za mnie decyzje.Proszę Boga by zajął się problemem wojen na ziemi i~nie widzę w~tym nic złego. Miałbym jednak opory przed proszeniem Go, aby zdecydował czy mam się oświadczyć Zosi czy Krystynie
 
@@ -190,7 +190,7 @@ Apostołowie nie wykluczają Boga ze swoich decyzji, nie są pyszni. Współprac
 
 .. Note:: To miejsce na świadectwo animatora dotyczące Twojej drogi do dojrzałości chrześcijańskiej. Twojego przechodzenia od wiary dziecięcej do wiary, która jest współpracą z~Duchem Świętym. Świadectwo może być o~tym napięciu, które każdy z~nas animatorów w~sobie niesie, że z~jednej strony zawsze staramy się być otwarci na natchnienie Ducha Świętego, które przewyższa każdą naszą próbę działania, ale z~drugiej strony nie zwalnia nas to od bycia solidnie przygotowanym do spotkania i~“odrobienia zadania domowego”. Warto powiedzieć o~tym, że to nie jest “pokręcone” tylko piękne, że to definiuje naszą sytuację duchową.
 
-Bóg chce, abyśmy podejmowali swoje próby, abyśmy weryfikowali, korygowali, zmieniali. Na tym polega rozwój - na próbach, błędach, wyciąganiu wniosków, radowaniu się z~tego co wyjdzie. To jest tak proste. Gdy robimy to z~pokorą i~bojaźnią wobec Boga to Duch Święty nam pomaga. Robi to w~taki sposób jakby od dawna czekał na ten moment w~naszym życiu.
+Bóg chce, abyśmy podejmowali swoje próby, abyśmy weryfikowali, korygowali, zmieniali. Na tym polega rozwój - na próbach, błędach, wyciąganiu wniosków, radowaniu się z~tego, co wyjdzie. To jest tak proste. Gdy robimy to z~pokorą i~bojaźnią wobec Boga, to Duch Święty nam pomaga. Robi to w~taki sposób, jakby od dawna czekał na ten moment w~naszym życiu.
 
 Duch Czasów nieustannie obecny
 ==============================
@@ -209,7 +209,7 @@ Zapytajmy:
 
 * Jakie są moje dary?
 
-Mamy dary Ducha Świętego. To jest fakt. Nikt z~nas nie jest pozbawiony możliwości bycia darem i~służby wobec drugich. Duch Święty, który niejako potwierdził sposób postępowania apostołów swoim zesłaniem czeka na naszą współpracę z~Nim dla Kościoła naszych czasów. Pytanie o~nasze dary jest więc bardzo zasadne. To kolejne wskazówki dla odkrywania naszego charyzmatu życia. Na początku darami operuje się lekko nieporadnie, popełniając “wpadki”. Jak każda umiejętność w~naszym życiu wymaga szlifowania i~rozwijania. Tak zaczęliśmy rekolekcje w~piątek - że rozwój jest naturą człowieka na każdej z~płaszczyzn.
+Mamy dary Ducha Świętego. To jest fakt. Nikt z~nas nie jest pozbawiony możliwości bycia darem i~służby wobec drugich. Duch Święty, który niejako potwierdził sposób postępowania apostołów swoim zesłaniem, czeka na naszą współpracę z~Nim dla Kościoła naszych czasów. Pytanie o~nasze dary jest więc bardzo zasadne. To kolejne wskazówki dla odkrywania naszego charyzmatu życia. Na początku darami operuje się lekko nieporadnie, popełniając “wpadki”. Jak każda umiejętność w~naszym życiu wymaga szlifowania i~rozwijania. Tak zaczęliśmy rekolekcje w~piątek - że rozwój jest naturą człowieka na każdej z~płaszczyzn.
 
 * Jakie nowe przestrzenie odkryłem ostatnio w~sprawach wiary?
 
@@ -220,15 +220,15 @@ Mamy dary Ducha Świętego. To jest fakt. Nikt z~nas nie jest pozbawiony możliw
 Podsumowanie - moje oczekiwanie na Zesłanie Ducha Świętego
 ==========================================================
 
-Znajdujemy się w~czasie liturgicznym pomiędzy Zmartwychwstaniem Jezusa, a~Zesłaniem Ducha Świętego. To Liturgia jest naszą inspiracją do prowadzenia tych rekolekcji. Chcemy dzięki tym wspólnym spotkaniom w~małej grupie lepiej odnaleźć się w~życiu Kościoła.
+Znajdujemy się w~czasie liturgicznym pomiędzy Zmartwychwstaniem Jezusa a~Zesłaniem Ducha Świętego. To Liturgia jest naszą inspiracją do prowadzenia tych rekolekcji. Chcemy dzięki tym wspólnym spotkaniom w~małej grupie lepiej odnaleźć się w~życiu Kościoła.
 
 * Z~jaką intencją chcesz wzywać Ducha Świętego niebawem w~dniu Pięćdziesiątnicy?
 
-**Jako zastosowanie z~tego spotkania niech każdy wybierze sobie jedną rzecz w~swoim życiu, w~której spróbuje zastosować metodę apostołów - znajdzie wybór pomiędzy dobrem a~dobrem, a~następnie modląc się i~ufając Bogu sam podejmie decyzje.**
+**Jako zastosowanie z~tego spotkania niech każdy wybierze sobie jedną rzecz w~swoim życiu, w~której spróbuje zastosować metodę apostołów - znajdzie wybór pomiędzy dobrem a~dobrem, a~następnie, modląc się i~ufając Bogu, sam podejmie decyzję.**
 
-Akatyst ku czci Duch Świętego to wspaniały hymny Kościoła na temat tego kim jest i~jakie ma znacznie Duch Czasów. Nie jest to tekst powstały z~dedukcji teologicznej, ale właśnie z~wsłuchiwania się, ze Spotkania ludzi z~Duchem.
+Akatyst ku czci Ducha Świętego to wspaniały hymn Kościoła na temat tego, kim jest i~jakie ma znaczenie Duch Czasów. Nie jest to tekst powstały z~dedukcji teologicznej, ale właśnie z~wsłuchiwania się, ze Spotkania ludzi z~Duchem.
 
-W ramach modlitwy końcowej pomódlmy się początkiem Akatystu (czyta animator lub wybrana osoba z~grupy) a~następnie zainspirowani tym rozwiniemy modlitwę spontaniczną:
+W ramach modlitwy końcowej pomódlmy się początkiem Akatystu (czyta animator lub wybrana osoba z~grupy), a~następnie zainspirowani tym rozwiniemy modlitwę spontaniczną:
 
 | KONDAK 1
 | Królu Niebieski, Pocieszycielu, Duchu Prawdy,
