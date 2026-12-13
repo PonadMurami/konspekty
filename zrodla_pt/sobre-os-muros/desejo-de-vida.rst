@@ -7,305 +7,305 @@ Objetivo
 ========
 
 Educativo:
-   Este encontro tem como objetivo aproximar ao máximo os participantes de tomar a decisão mais importante "Quero mudar algo. Quero Deus".
+   Este encontro tem como objetivo aproximar ao máximo os participantes da decisão mais importante: "Quero mudar algo. Quero Deus".
 
 Didático:
-   Capacidade de olhar o conceito de desejo de diferentes perspectivas. Os participantes respondem às perguntas: Em que momento da vida me encontro atualmente?; Como são minhas "quatro paredes"?; Qual é meu maior desejo? Somente aceitando o Amor de Deus somos capazes de sair de nossas "quatro paredes". Descoberta do Amor de Deus como "Desejo de Vida".
+   Capacidade de olhar para o conceito de desejo a partir de diferentes perspetivas. Os participantes respondem às perguntas: Em que momento da vida me encontro atualmente?; Como são as minhas "quatro paredes"?; Qual é o meu maior desejo? Só aceitando o Amor de Deus somos capazes de sair das nossas "quatro paredes". Descoberta do Amor de Deus como "Desejo de Vida".
 
 Introdução para o animador
 ===========================
 
-Antes dos retiros, vale a pena ouvir a conferência do Pe. Adam Szustak OP, na qual ele fala sobre desejos e vazio.
+Antes do retiro, vale a pena ouvir a conferência do Pe. Adam Szustak OP, na qual ele fala sobre os desejos e o vazio.
 
 .. note:: http://188.165.20.162/langustanapalmie/MC2.o.pustce.i.o.pragnieniach.mp3
 
-Estamos no início destes retiros. Diante de você está uma tarefa realmente muito importante. Lembre-se de que as pessoas que você tem diante de si provavelmente não conhecem você e o estão vendo pela primeira vez. Você deve ser para elas principalmente um modelo e um companheiro que as conduzirá através destes retiros. Este é o momento em que você deve construir um vínculo com elas, colocar seu grupo em primeiro lugar, cuidar dele e dedicar todo seu coração e forças na luta por cada um de seus membros. Nossa tarefa é mostrar o horizonte, as belas vistas que estão além dos muros e testemunhar que tudo isso é real e verdadeiro. Queremos encorajá-las a tomar uma decisão radical - aceitar o Amor de Deus, a sair com este Amor de Deus além de suas "quatro paredes", a se abrir para o Senhor Deus, até mesmo despertar a saudade d'Ele. Devemos fazer isso de tal forma que nunca mais queiram voltar a essas suas "quatro paredes". O encontro de hoje é uma introdução à oração da noite, cujo objetivo principal será a decisão de aceitar o Amor de Deus. Somos pessoas que já pronunciaram seu "Quero mudar algo. Quero, ó Deus, confiar-Te tudo o que tenho". Portanto, agora nós queremos ajudá-las a tomar essa decisão.
+Estamos no início deste retiro. Diante de ti está uma tarefa realmente muito importante. Lembra-te de que as pessoas que tens diante de ti provavelmente não te conhecem e estão a ver-te pela primeira vez. Deves ser para elas sobretudo um modelo e um companheiro que as conduzirá ao longo deste retiro. Este é o momento em que deves construir um laço com elas, pôr o teu grupo em primeiro lugar, cuidar dele e dedicar todo o teu coração e todas as tuas forças à luta por cada um dos seus membros. A nossa tarefa é mostrar o horizonte, as belas paisagens que estão para lá dos muros, e testemunhar que tudo isso é real e verdadeiro. Queremos encorajá-las a tomar uma decisão radical - aceitar o Amor de Deus, sair com este Amor de Deus para lá das suas "quatro paredes", abrir-se ao Senhor Deus, e até despertar a saudade d'Ele. Devemos fazê-lo de tal forma que nunca mais queiram voltar a essas suas "quatro paredes". O encontro de hoje é uma introdução à oração da noite, cujo objetivo principal será a decisão de aceitar o Amor de Deus. Somos pessoas que já pronunciaram o seu "Quero mudar algo. Quero, ó Deus, confiar-Te tudo o que tenho". Por isso, agora queremos ajudá-las a tomar essa decisão.
 
 Oração
 ======
 
-Oração espontânea ao Espírito Santo (é preciso lembrar de fazer uma introdução a ela, para que todos tenham uma ideia do que se trata - especialmente se há pessoas no grupo que participam de retiros pela primeira vez) pela abertura a Ele, uns aos outros e pelo bom aproveitamento dos retiros.
+Oração espontânea ao Espírito Santo (é preciso lembrar-se de fazer uma introdução, para que todos tenham uma ideia do que se trata - especialmente se há no grupo pessoas que participam num retiro pela primeira vez) pela abertura a Ele e uns aos outros e pelo bom aproveitamento do retiro.
 
 Se o grupo não estiver muito inclinado à oração, o animador pode dizer a invocação e o grupo responde "vem, Espírito Santo".
 
 Introdução ao encontro
 =======================
 
-Para nos sentirmos mais à vontade no grupo, primeiro precisamos nos conhecer. Cada um se apresenta brevemente e conta algo sobre si. Por algum motivo estamos sentados aqui juntos, mas cada um de nós é diferente, diferentes fatores influenciaram o fato de estarmos exatamente neste lugar. Há algo que nos encorajou a participar destes retiros, que fez com que quiséssemos vir aqui.
+Para nos sentirmos mais à vontade no grupo, primeiro precisamos de nos conhecer. Cada um apresenta-se brevemente e conta algo sobre si. Por algum motivo estamos aqui sentados juntos, mas cada um de nós é diferente, diferentes fatores influenciaram o facto de estarmos precisamente neste lugar. Há algo que nos encorajou a participar neste retiro, que fez com que quiséssemos vir aqui.
 
-* São estes seus primeiros retiros; o que fez você decidir participar destes retiros?
+* Este é o teu primeiro retiro? O que te fez decidir participar neste retiro?
 
-* Que influência o tema dos retiros teve na tomada desta decisão?/ Que significado o tema dos retiros tem para você?
+* Que influência teve o tema do retiro na tomada desta decisão?/ Que significado tem para ti o tema do retiro?
 
-* Quais elementos anteriores aos retiros despertaram sua curiosidade ou intrigaram você?
+* Que elementos anteriores ao retiro despertaram a tua curiosidade ou te intrigaram?
 
-* Com que objetivo você veio aqui?
+* Com que objetivo vieste aqui?
 
-* O que você espera destes retiros?
+* O que esperas deste retiro?
 
-Aqui segue uma transição suave para o tema principal do encontro de hoje. O animador apresenta a temática do encontro, usando uma pergunta auxiliar:
+Segue-se aqui uma transição suave para o tema principal do encontro de hoje. O animador apresenta a temática do encontro, usando uma pergunta auxiliar:
 
-* O que vocês associam à expressão "Desejo de Vida"? (Algo grande, realmente impressionante.)
+* O que associais à expressão "Desejo de Vida"? (Algo grande, realmente impressionante.)
 
-O nome do encontro de hoje "Desejo de Vida", indica que, entre tantos desejos em nossa vida há um que é o mais importante. Um que merece o nome de "Desejo de Vida". Este é o desejo de Deus. No encontro queremos passar pelos desejos; começando pelos mais triviais, terminando nos maiores desejos de nossa vida. Queremos confrontar nossos - desejos e conceitos sobre eles com o que realmente são e o que realmente significam.
+O nome do encontro de hoje, "Desejo de Vida", indica que, entre tantos desejos na nossa vida, há um que é o mais importante. Um que merece o nome de "Desejo de Vida". Este é o desejo de Deus. No encontro queremos percorrer os desejos, começando pelos mais triviais e terminando nos maiores desejos da nossa vida. Queremos confrontar os nossos desejos e as nossas ideias sobre eles com o que realmente são e o que realmente significam.
 
 Sobre o próprio desejo
 ======================
 
-.. note:: Declaração útil de um seminarista (5º ano, Seminário Maior Interdiocesano de Opole): "Os desejos para mim são sinais que meu organismo ou alma me dão informando-me o que é necessário para meu organismo ou alma, e que não sou capaz de ver de outra forma. Se falarmos sobre desejos do organismo - não satisfazê-los leva à morte após um determinado tempo, no entanto não satisfazer as necessidades da alma às vezes é menos perceptível, e, quando reprimidas, as necessidades chegam a desaparecer. Curioso é aquilo a que cheguei pensando nisso - necessidades não satisfeitas da alma só podem ser percebidas quando são satisfeitas mesmo que de forma mínima - o que dá grande liberdade e abre o caminho para a conversão". /Łukasz Michalik/
+.. note:: Declaração útil de um seminarista (5.º ano, Seminário Maior Interdiocesano de Opole): "Os desejos são para mim sinais que o meu organismo ou a minha alma me dão, informando-me do que é necessário para o meu organismo ou para a minha alma, e que não sou capaz de ver de outra forma. Se falarmos dos desejos do organismo - não os satisfazer leva à morte após um determinado tempo; no entanto, não satisfazer as necessidades da alma às vezes é menos percetível, e, quando reprimidas, as necessidades chegam a desaparecer. Curioso é aquilo a que cheguei ao pensar nisto - as necessidades não satisfeitas da alma só podem ser percebidas quando são satisfeitas, mesmo que de forma mínima - o que dá uma grande liberdade e abre o caminho para a conversão". /Łukasz Michalik/
 
-Nesta parte queremos observar o próprio conceito de desejo. O que ele realmente é?
+Nesta parte queremos observar o próprio conceito de desejo. O que é ele realmente?
 
-.. note:: Você pode tirar um papel com a palavra "desejos" e pedir aos participantes que escrevam associações com esta palavra. Se você vê que o grupo não está muito inclinado a falar, peça para que cada um escreva em seu papel associações com a palavra "desejos" e depois compartilhe. Vamos tentar definir o conceito de desejo com base nas associações do papel.
+.. note:: Podes tirar um papel com a palavra "desejos" e pedir aos participantes que escrevam associações com esta palavra. Se vires que o grupo não está muito inclinado a falar, pede que cada um escreva no seu papel associações com a palavra "desejos" e depois as partilhe. Vamos tentar definir o conceito de desejo com base nas associações do papel.
 
-* O que são desejos para você e de onde vêm? Mais um chamado do coração ou satisfação de necessidades?
+* O que são para ti os desejos e de onde vêm? São mais um apelo do coração ou a satisfação de necessidades?
 
-Nos tempos de hoje, muitas vezes encontramos um entendimento errado do próprio conceito de desejo. Frequentemente a mídia e o ambiente tentam nos convencer de que é mais satisfazer caprichos do que realizar necessidades verdadeiras que vêm do nosso coração.
+Nos tempos de hoje, encontramos muitas vezes uma compreensão errada do próprio conceito de desejo. Frequentemente os meios de comunicação e o ambiente tentam convencer-nos de que se trata mais de satisfazer caprichos do que de realizar necessidades verdadeiras que vêm do nosso coração.
 
-* Como podemos dividir os desejos; dê exemplos? (Por exemplo, superiores: ter família, vida feliz; inferiores: comida, sono, carro novo.)
+* Como podemos dividir os desejos? Dá exemplos. (Por exemplo, superiores: ter família, uma vida feliz; inferiores: comida, sono, um carro novo.)
 
-* De que forma realizamos nossos desejos? Sempre fazemos isso bem? De que forma eu realizo meus desejos? (Encorajar - não forçar a desenvolver a resposta em todas as perguntas que se referem diretamente ao participante.)
+* De que forma realizamos os nossos desejos? Fazemo-lo sempre bem? De que forma realizo eu os meus desejos? (Encorajar - não forçar a desenvolver a resposta em todas as perguntas que se referem diretamente ao participante.)
 
-* Quais são meus desejos; Sou consciente deles?
+* Quais são os meus desejos? Tenho consciência deles?
 
-* Por que alguns desejos podem ser desconfortáveis para nós; o que isso significa para mim?
+* Porque é que alguns desejos podem ser incómodos para nós? O que significa isso para mim?
 
-* Tive experiência de um desejo que não queria, era desconfortável para mim, me corroía por dentro?
+* Tive a experiência de um desejo que não queria, que me era incómodo, que me corroía por dentro?
 
-* Os desejos podem ser reprimidos; de que forma? (Por exemplo, Desejo de confissão - bem, está em algum lugar e de fato até grita, mas finjo que não ouço. Percebo o quanto era necessário para mim só depois de sair do confessionário.)
+* Os desejos podem ser reprimidos? De que forma? (Por exemplo, o desejo da confissão - bem, está em algum lado e, de facto, até grita, mas finjo que não ouço. Só depois de sair do confessionário percebo o quanto precisava dela.)
 
-* Em que situações reprimo meus próprios desejos? Consigo lembrar de uma situação concreta?
+* Em que situações reprimo os meus próprios desejos? Consigo lembrar-me de uma situação concreta?
 
-Às vezes, para reprimir algum desejo, o substituímos por algo completamente diferente, algo que realmente não precisamos no momento.
+Às vezes, para reprimir algum desejo, substituímo-lo por algo completamente diferente, algo de que realmente não precisamos no momento.
 
-* De que forma me livro de desejos que são desconfortáveis para mim? Aconteceu de eu substituir meu desejo por algo que realmente não precisava?
+* De que forma me livro de desejos que me são incómodos? Já me aconteceu substituir o meu desejo por algo de que realmente não precisava?
 
-É claro, também existem desejos simples, por exemplo - sonho de beber uma garrafa de água fria após correr 15km. Mas hoje queremos olhar os desejos de um ângulo um pouco diferente. Queremos nos aprofundar naqueles que estão dentro de nós, que talvez estejamos escondendo em algum lugar do nosso coração.
+É claro que também existem desejos simples, por exemplo - sonho beber uma garrafa de água fresca depois de correr 15 km. Mas hoje queremos olhar para os desejos de um ângulo um pouco diferente. Queremos aprofundar aqueles que estão dentro de nós, que talvez estejamos a esconder em algum lugar do nosso coração.
 
-Como resumo deste ponto, você pode tocar a música de Bartek Król e Michał Jelonek - "Znalem kiedyś człowieka". Ela conta sobre um homem para quem "Nada dava certo, embora soubesse como fazer tudo", sua vida se esvai em preparar grandes planos. Apesar de tudo, ele desejava algo mais. Vamos dar-lhes tempo e oportunidade para refletir sobre as respostas difíceis que acabaram de dar.
+Como resumo deste ponto, podes pôr a tocar a canção de Bartek Król e Michał Jelonek - "Znałem kiedyś człowieka". Fala de um homem a quem "Nada corria bem, embora soubesse fazer tudo"; a sua vida esvai-se a preparar grandes planos. Apesar de tudo, ele desejava algo mais. Vamos dar-lhes tempo e oportunidade para refletirem sobre as respostas difíceis que acabaram de dar.
 
    | Conheci uma vez um homem,
-   | que era um modelo inatingível para si mesmo.
-   | Nada dava certo, embora soubesse como fazer tudo.
-   | A vida escapava no planejamento
-   | de grandes mudanças, nos bolsos furados carregava
+   | que era para si mesmo um modelo inatingível.
+   | Nada corria bem, embora soubesse fazer tudo.
+   | A vida escapava-lhe a planear
+   | grandes mudanças, nos bolsos furados levava
    | sempre o próximo, o próximo plano vencedor.
    |
    | Anos inteiros no mesmo apartamento entregava-se
    | ao voo em pensamentos, mais de um percorreu o caminho azul,
-   | sempre procurava alguém e sempre estava sozinho.
-   | Sobre outros dizia que são como pássaros assustados, que lá
+   | procurava sempre alguém e estava sempre sozinho.
+   | Dos outros dizia que são como pássaros assustados, que lá
    | voam nas alturas, que é preciso ter muito cuidado para não
-   | quebrar suas asas e não desperdiçar a vida.
+   | lhes partir as asas e não desperdiçar a vida.
    |
-   | Refrão: Diga honestamente, não lembra
-   | Você e eu?
-   | Fique diante do espelho e diga que
-   | com certeza não é você...
-   | Diga honestamente... que isso, que isso
-   | com certeza não é você...
+   | Refrão: Diz honestamente, não te lembra
+   | tu e eu?
+   | Põe-te diante do espelho e diz que
+   | de certeza não és tu...
+   | Diz honestamente... que isto, que isto
+   | de certeza não és tu...
    |
-   | Também teve uma vez uma namorada, embora prometesse a ela amor
-   | e vida feliz, ao partir sussurrou-lhe carinhosamente:
-   | "Deixo em seu coração meu nome".
+   | Também teve uma vez uma namorada, embora lhe prometesse amor
+   | e uma vida feliz, ao partir sussurrou-lhe com carinho:
+   | "Deixo no teu coração o meu nome".
    | Quieto, calmo, com confiança proclamava palavras de sabedoria
-   | de vida, e em seus olhos dava para perceber uma chama
-   | ingênua, chama da juventude eterna.
+   | de vida, e nos seus olhos via-se uma chama
+   | ingénua, chama da eterna juventude.
    |
-   | Às vezes de manhã, quando preparava café acontecia que
+   | Às vezes de manhã, quando preparava o café, acontecia que
    | se deixava sonhar. Sentia então que ama o mundo
-   | embora as coisas não vão bem e sempre falta algo.
+   | embora as coisas não corram bem e falte sempre algo.
    |
-   | Refrão: Diga honestamente...
-   | Não, não não, com certeza não é você... x2
+   | Refrão: Diz honestamente...
+   | Não, não, não, de certeza não és tu... x2
    | Não, não, não...
-   | Refrão: Diga honestamente, não lembra
-   | Você e eu?
-   | Fique diante do espelho e diga que
-   | com certeza não é você... x2
+   | Refrão: Diz honestamente, não te lembra
+   | tu e eu?
+   | Põe-te diante do espelho e diz que
+   | de certeza não és tu... x2
    |
-   | Diga honestamente... que isso, que isso
-   | com certeza não é você...
+   | Diz honestamente... que isto, que isto
+   | de certeza não és tu...
 
    -- Bartek Król e Michał Jelonek -- Conheci uma vez um homem
 
 Curiosidade de Zaqueu
 =====================
 
-A curiosidade é frequentemente o motor que nos impulsiona à ação. Pode até nos armar de coragem, apenas para ver o que é imperceptível. Exatamente o mesmo aconteceu na vida de Zaqueu - ele saiu de casa, entrou na multidão, uma simples curiosidade o guiava, queria ver o homem sobre quem se falava na cidade. Vamos olhar a situação em que Zaqueu se encontrou. Lemos o texto, pedimos a uma pessoa para descrever esta situação com suas próprias palavras.
+A curiosidade é frequentemente o motor que nos impele à ação. Pode até armar-nos de coragem, só para ver o que é impercetível. Exatamente o mesmo aconteceu na vida de Zaqueu - saiu de casa, meteu-se na multidão, guiava-o uma simples curiosidade, queria ver o homem de quem se falava na cidade. Vamos olhar para a situação em que Zaqueu se encontrou. Lemos o texto e pedimos a uma pessoa que descreva esta situação por palavras suas.
 
-   Depois entrou em Jericó e atravessava a cidade. Havia ali um homem chamado Zaqueu, chefe dos publicanos e muito rico. Ele procurava ver quem era Jesus, mas não conseguia por causa da multidão, pois era de baixa estatura. Então correu à frente e subiu num sicômoro para ver Jesus, que devia passar por ali. Quando Jesus chegou àquele lugar, olhou para cima e disse: "Zaqueu, desce depressa, porque hoje devo ficar na tua casa". Ele desceu depressa e recebeu Jesus com alegria. Todos, vendo isso, murmuravam: "Foi hospedar-se na casa de um pecador". Mas Zaqueu ficou de pé e disse ao Senhor: "Senhor, dou a metade dos meus bens aos pobres e, se defraudei alguém, vou restituir quatro vezes mais". Jesus disse: "Hoje a salvação entrou nesta casa, porque também este é filho de Abraão. Pois o Filho do Homem veio procurar e salvar o que estava perdido".
+   Jesus entrou em Jericó e começou a atravessar a cidade. Vivia ali um homem rico, chamado Zaqueu, que era chefe de cobradores de impostos. Procurava ver Jesus e não podia, por causa da multidão, pois era de pequena estatura. Correndo à frente, subiu a um sicómoro para O ver, porque Ele devia passar por ali. Quando chegou àquele local, Jesus levantou os olhos e disse-lhe: "Zaqueu, desce depressa, pois hoje tenho de ficar em tua casa". Ele desceu imediatamente e acolheu Jesus, cheio de alegria. Ao verem aquilo, murmuravam todos entre si, dizendo: "Foi hospedar-se em casa de um pecador". Zaqueu, de pé, disse ao Senhor: "Senhor, vou dar metade dos meus bens aos pobres e, se defraudei alguém em qualquer coisa, vou restituir-lhe quatro vezes mais". Jesus disse-lhe: "Hoje veio a salvação a esta casa, por este ser também filho de Abraão; pois o Filho do Homem veio procurar e salvar o que estava perdido".
 
    -- Lc 19,1-10
 
 * Quem era Zaqueu?
 
-* O que ele fez; seu comportamento foi completamente normal?
+* O que fez ele? O seu comportamento foi completamente normal?
 
-* Por que ele subiu na árvore, o que o guiava?
+* Porque subiu ele à árvore, o que o guiava?
 
-* Se Zaqueu era guiado pela curiosidade, o que ela realmente é?
+* Se Zaqueu era guiado pela curiosidade, o que é ela realmente?
 
-* O que faz com que algo valha a pena chamar nossa atenção?
+* O que faz com que algo mereça a nossa atenção?
 
-* Tenho experiência de ter desejado muito algo na vida? Realizei esse desejo? De que forma?
+* Tenho a experiência de ter desejado muito algo na vida? Realizei esse desejo? De que forma?
 
-* Quais foram as primeiras palavras ditas por Jesus? ("Zaqueu, desce depressa, porque hoje devo ficar na tua casa")
+* Quais foram as primeiras palavras ditas por Jesus? ("Zaqueu, desce depressa, pois hoje tenho de ficar em tua casa")
 
-* Por que exatamente em sua casa? Não nos surpreende o fato de que Jesus quer ficar na casa de um homem que vê pela primeira vez? O que isso indica?
+* Porquê precisamente em casa dele? Não nos surpreende o facto de Jesus querer ficar em casa de um homem que vê pela primeira vez? O que indica isso?
 
-Não foi sem razão que Jesus quis ficar na casa de Zaqueu. A casa é o lugar onde passamos todos os dias. Guardamos nela nossos bens. Aquilo com que nos cercamos é de certa forma um reflexo de nossa pessoa (Aqui vale a pena chamar atenção para o fato de que implicitamente também se trata do quarto, pois nesta idade raramente temos influência sobre a forma de toda a casa. Você pode fazer a pergunta: *O que a casa/meu quarto significa para mim; de que forma reflete minha pessoa?*).
+Não foi sem razão que Jesus quis ficar em casa de Zaqueu. A casa é o lugar onde passamos todos os dias. Guardamos nela os nossos bens. Aquilo de que nos rodeamos é de certa forma um reflexo da nossa pessoa (Aqui vale a pena chamar a atenção para o facto de que implicitamente também se trata do quarto, pois nesta idade raramente temos influência sobre o aspeto de toda a casa. Podes fazer a pergunta: *O que significa para mim a casa/o meu quarto? De que forma reflete a minha pessoa?*).
 
 A casa pode simbolizar a situação em que nos encontramos atualmente.
 
 Explicar:
-   A casa como lugar onde você se encontra atualmente. Exatamente este momento de sua vida.
+   A casa como lugar onde te encontras atualmente. Precisamente este momento da tua vida.
 
 * Em que momento da vida me encontro atualmente?
 
-* Por que às vezes se diz que certos "muros" nos limitam; o que são esses muros?
+* Porque se diz às vezes que certos "muros" nos limitam? O que são esses muros?
 
-* Você tem a impressão de que existem certas coisas que limitam você? De que forma? Como você experimenta isso?
+* Tens a impressão de que existem certas coisas que te limitam? De que forma? Como vives isso?
 
-Às vezes sentimos como se alguém nos tivesse amarrado e fechado em quatro paredes.
+Às vezes sentimo-nos como se alguém nos tivesse amarrado e fechado entre quatro paredes.
 
-* O que você faz em tal situação?
+* O que fazes numa situação dessas?
 
-* O que você sente assistindo em seu quarto filmes sobre coisas belas e maravilhosas, o que você sente sentado no sofá quando há um tempo maravilhoso lá fora? Ou talvez você gostaria de sair desses muros?
+* O que sentes ao ver no teu quarto filmes sobre coisas belas e maravilhosas, o que sentes sentado no sofá quando está um tempo maravilhoso lá fora? Ou talvez gostasses de sair desses muros?
 
 * A curiosidade pode ser motivação para sair dos muros? De que forma?
 
-* Por que Jesus queria necessariamente ficar na casa de Zaqueu (que tinha fama de pecador "Foi hospedar-se na casa de um pecador"), e não preferiu ficar, por exemplo, na casa de algum sacerdote?
+* Porque é que Jesus queria precisamente ficar em casa de Zaqueu (que tinha fama de pecador: "Foi hospedar-se em casa de um pecador"), e não preferiu ficar, por exemplo, em casa de algum sacerdote?
 
-.. note:: "Hoje devo ficar na tua casa". δει ("dei" em grego): é necessário/deve. A mesma palavra também é usada, entre outros, em Mc 8,31 "E começou a ensinar-lhes que o Filho do Homem deve sofrer muito(...)". μειναι (meinai): permanecer. A mesma palavra usada em "Mas eles insistiram com ele, dizendo: Fica conosco, porque já é tarde e o dia está declinando. E entrou para ficar com eles"
+.. note:: "Hoje tenho de ficar em tua casa". δει ("dei" em grego): é necessário/tem de. A mesma palavra é usada, entre outros, em Mc 8,31 "Começou, então, a ensinar-lhes que o Filho do Homem tinha de sofrer muito(...)". μειναι (meinai): permanecer. A mesma palavra é usada em "Mas eles insistiram com Ele, dizendo: Fica connosco, pois a noite vai caindo e o dia já está no ocaso. Entrou para ficar com eles"
 
-Como dissemos; a casa pode simbolizar a situação atual em que nos encontramos. Jesus, em primeiro lugar, não a quer bonita, arrumada, cheia de orações, "para exibir". Ele a quer verdadeira. Só então tudo pode dar certo. Porque só então Ele pode entrar em uma relação verdadeira com ela. Só então Ele pode se dar a conhecer.
+Como dissemos, a casa pode simbolizar a situação atual em que nos encontramos. Jesus, em primeiro lugar, não a quer bonita, arrumada, cheia de orações, "para mostrar". Quere-a verdadeira. Só então tudo pode correr bem. Porque só então Ele pode entrar numa relação verdadeira com ela. Só então Ele Se pode dar a conhecer.
 
-**Jesus vem àqueles que precisam d'Ele. Ele quer vir até você exatamente aqui e agora. Exatamente no momento em que você se encontra. Não espera que você O convide só quando seu quarto for um belo palácio. Ele quer vir à sua casa e arrumá-la junto com você.**
+**Jesus vem ao encontro daqueles que precisam d'Ele. Quer vir até ti precisamente aqui e agora. Precisamente no momento em que te encontras. Não espera que O convides só quando o teu quarto for um belo palácio. Quer vir a tua casa e arrumá-la contigo.**
 
-* E por quê?
+* E porquê?
 
-Tantas vezes se fala sobre os Planos de Deus. Mas vamos prestar atenção no fato de que Deus não nos dá apenas uma receita para uma vida bonita. Ele planejou especificamente para você a SALVAÇÃO. "Hoje a salvação entrou nesta casa".
+Fala-se tantas vezes dos Planos de Deus. Mas reparemos que Deus não nos dá apenas uma receita para uma vida bonita. Planeou especificamente para ti a SALVAÇÃO. "Hoje veio a salvação a esta casa".
 
-* O que você entende por essas palavras?
+* Como entendes estas palavras?
 
-.. warning:: É preciso enfatizar que estas não são palavras pomposas, vazias
+.. warning:: É preciso sublinhar que estas não são palavras pomposas, vazias
 
-Hoje a Salvação para nós se tornou um pouco "banal". Não sentimos aquele arrepio nas costas pensando no fato de que O PRÓPRIO DEUS preparou TUDO o que tem (e quanto pode ter Deus?) e quer dar isso a você! E isso acontece já hoje! A fonte de todos os desejos é Deus. Ao mesmo tempo, Ele mesmo é nosso maior desejo de vida. Ele não quer que passemos por esta vida distraídos, sem cor, levados pela correnteza. Preparou para cada um um plano maravilhoso cheio de vida, descoberta de desejos, realização de sonhos, no qual podemos nos realizar plenamente e ser nós mesmos.
+Hoje a Salvação tornou-se para nós um pouco "banal". Não sentimos aquele arrepio nas costas ao pensar que O PRÓPRIO DEUS preparou TUDO o que tem (e quanto pode ter Deus?) e to quer dar! E isso acontece já hoje! A fonte de todos os desejos é Deus. Ao mesmo tempo, Ele mesmo é o nosso maior desejo de vida. Não quer que passemos por esta vida distraídos, sem cor, levados pela corrente. Preparou para cada um um plano maravilhoso, cheio de vida, de descoberta de desejos, de realização de sonhos, no qual nos podemos realizar plenamente e ser nós mesmos.
 
 Decisão radical
 ===============
 
-São João em seu Evangelho descreve uma situação semelhante, onde uma decisão do homem muda completamente sua vida.
+São João, no seu Evangelho, descreve uma situação semelhante, em que uma decisão do homem muda completamente a sua vida.
 
-   Depois disso, havia uma festa dos judeus, e Jesus foi para Jerusalém. Em Jerusalém, perto da Porta das Ovelhas, há uma piscina, chamada em hebraico Betesda, com cinco pórticos. Nestes pórticos ficavam deitados muitos doentes: cegos, coxos, paralíticos, [esperando o movimento da água. De fato, um anjo do Senhor descia de vez em quando na piscina e agitava a água. O primeiro que entrava na piscina depois do movimento da água ficava curado de qualquer doença que tivesse]. Havia ali um homem que estava doente havia trinta e oito anos. Jesus viu-o deitado e, sabendo que estava doente há muito tempo, perguntou-lhe: "Queres ficar curado?" O doente respondeu: "Senhor, não tenho ninguém que me coloque na piscina quando a água é agitada. Quando estou chegando, outro entra antes de mim". Jesus disse: "Levanta-te, pega tua cama e anda!" No mesmo instante, o homem ficou curado, pegou sua cama e começou a andar.
+   Depois disto, houve uma festa dos judeus e Jesus subiu a Jerusalém. Ora, em Jerusalém, junto à Porta das Ovelhas, há uma piscina, chamada em hebraico Betesda, que tem cinco pórticos. Neles jazia um grande número de enfermos, cegos, coxos e paralíticos, [à espera do movimento da água. Porque um anjo do Senhor descia de tempos a tempos à piscina e agitava a água; e o primeiro que nela entrasse, depois de agitada a água, ficava curado de qualquer doença que tivesse]. Estava ali um homem que padecia da sua enfermidade havia trinta e oito anos. Jesus, ao vê-lo deitado e sabendo que já estava assim há muito tempo, disse-lhe: "Queres ficar são?" Respondeu-lhe o enfermo: "Senhor, não tenho ninguém que me meta na piscina, quando a água se agita; e enquanto eu vou, outro desce antes de mim". Disse-lhe Jesus: "Levanta-te, toma a tua enxerga e anda!" No mesmo instante o homem ficou são, tomou a sua enxerga e começou a andar.
 
    -- Jo 5,1-9
 
-Vamos observar o próprio lugar onde se desenrola a ação. A piscina perto da Porta das Ovelhas é completamente real, os detalhes sobre os cinco pórticos foram confirmados por descobertas arqueológicas. O nome da Porta das Ovelhas vem da tradição - por esta porta passavam os animais antes de serem oferecidos no altar. Vamos prestar atenção à lenda sobre o Anjo que agitava a água, que deveria curar o primeiro que entrasse nela. Este trecho analisamos mais do ponto de vista bíblico (podemos nos permitir mais palavras próprias). Queremos nos identificar com o herói, "entrar em sua pele".
+Vamos observar o próprio lugar onde decorre a ação. A piscina junto à Porta das Ovelhas é completamente real; os pormenores sobre os cinco pórticos foram confirmados por descobertas arqueológicas. O nome da Porta das Ovelhas vem da tradição - por esta porta passavam os animais antes de serem oferecidos no altar. Reparemos na lenda sobre o Anjo que agitava a água, que devia curar o primeiro que nela entrasse. Este trecho analisamo-lo mais do ponto de vista bíblico (podemos permitir-nos mais palavras próprias). Queremos identificar-nos com o protagonista, "pôr-nos na sua pele".
 
-* Vamos caracterizar nosso herói (Está deitado há 38 anos, muito tempo, está deitado em um lugar, espera um milagre e nada.)
+* Vamos caracterizar o nosso protagonista (Está deitado há 38 anos, muito tempo, está deitado num só lugar, espera um milagre e nada.)
 
-* Por que nada acontece? (Discussão livre sobre isso "Talvez o Anjo não tenha vindo", "Atrasou-se", "Era muito lento para correr" etc. para nos próximos pontos chegar ao fato de que não havia ninguém para levá-lo.)
+* Porque é que nada acontece? (Discussão livre sobre isto: "Talvez o Anjo não tenha vindo", "Atrasou-se", "Era demasiado lento a correr", etc., para nos pontos seguintes chegar ao facto de que não havia ninguém que o levasse.)
 
-* O que Jesus faz nesta situação? Que pergunta Ele faz ao homem doente? ("Queres ficar curado?")
+* O que faz Jesus nesta situação? Que pergunta faz Ele ao doente? ("Queres ficar são?")
 
 * As palavras do homem são resposta à pergunta de Jesus?
 
-Não. Jesus pergunta se ele quer ficar curado, e ele responde que não tem ninguém que o leve à piscina.
+Não. Jesus pergunta-lhe se quer ficar são, e ele responde que não tem ninguém que o leve à piscina.
 
-* Então para que Jesus dirige essas palavras a ele?
+* Então para que lhe dirige Jesus estas palavras?
 
-Jesus na verdade pergunta: Você quer isso? Você realmente deseja isso? Você quer mesmo ficar curado - é isso que você quer? Recebe uma resposta que testemunha a solidão deste homem.
+Jesus na verdade pergunta: Queres isto? Desejas mesmo isto? Queres mesmo ficar são - é isso que queres? Recebe uma resposta que testemunha a solidão deste homem.
 
-Chegamos ao fato de que o desejo nos obriga a tomar uma decisão - Quero realizar este desejo, quero segui-lo ou não. **Pergunta mais importante: O que você realmente quer? É isso que você deseja? Voltaremos a essas perguntas na aplicação.**
+Chegamos ao facto de que o desejo nos obriga a tomar uma decisão - quero realizar este desejo, quero segui-lo ou não. **Pergunta mais importante: O que queres realmente? É isso que desejas? Voltaremos a estas perguntas na aplicação.**
 
-* Com quais duas palavras Jesus age nesta situação? (Levanta-te e vai. O que pensamos ouvindo tais palavras? Logo nos vem à mente 'mas para onde? para quê?')
+* Com que duas palavras age Jesus nesta situação? (Levanta-te e anda. O que pensamos ao ouvir tais palavras? Logo nos vem à cabeça 'mas para onde? para quê?')
 
-* Uma decisão pode mudar a vida de uma pessoa; de que forma, dê exemplos? (Por exemplo, dizer 'sim' no altar, decisões médicas que salvam vidas etc.)
+* Uma decisão pode mudar a vida de uma pessoa? De que forma? Dá exemplos. (Por exemplo, dizer 'sim' no altar, decisões médicas que salvam vidas, etc.)
 
-* Vocês já experimentaram tal situação? De que forma? O que aconteceu depois?
+* Já vivestes uma situação assim? De que forma? O que aconteceu depois?
 
-* O que aconteceria se o homem não tivesse ouvido Jesus? (Provavelmente estaria sentado junto a essa piscina por mais 38 anos. Contando com um milagre.)
+* O que teria acontecido se o homem não tivesse escutado Jesus? (Provavelmente estaria sentado junto a essa piscina por mais 38 anos. À espera de um milagre.)
 
-* O que Jesus quer dizer com isso? Como isso se relaciona com nossa vida? (Levante-se, mexa-se. Este lugar onde você se encontra atualmente não é para você.)
+* O que nos quer Jesus dizer com isto? Como se relaciona isto com a nossa vida? (Levanta-te, mexe-te. Este lugar onde te encontras atualmente não é para ti.)
 
-* Para o que Jesus nos encoraja? (A tomar uma decisão radical: sim ou não. Sim, quero mudar minha vida ou não quero, quero continuar esperando junto à minha piscina.)
+* A que nos encoraja Jesus? (A tomar uma decisão radical: sim ou não. Sim, quero mudar a minha vida, ou não quero, quero continuar à espera junto à minha piscina.)
 
-* Que consequências essa decisão traz? (O doente fica curado, levanta-se, pega sua cama - quem ele é, tudo o que tem agora - e vai.)
+* Que consequências traz essa decisão? (O doente fica são, levanta-se, toma a sua enxerga - quem ele é, tudo o que tem agora - e anda.)
 
-* Tenho coragem para confiar em Deus e sair de minhas quatro paredes?
+* Tenho coragem para confiar em Deus e sair das minhas quatro paredes?
 
-Alôôô! Ele tem um plano maravilhoso para você! Uma ideia para sua vida. Vamos descobrir toda a riqueza que a palavra maravilhoso carrega, e que há muito foi desgastada. Beleza, encanto, fascinação, vida - tudo isso está contido nela. Mas você deve tomar uma decisão! **"Quero agora levantar-me e seguir em frente!"**
+Olá! Ele tem um plano maravilhoso para ti! Uma ideia para a tua vida. Vamos descobrir toda a riqueza que a palavra maravilhoso encerra, e que há muito se desgastou. Beleza, encanto, fascínio, vida - tudo isso está contido nela. Mas tens de tomar uma decisão! **"Quero agora levantar-me e seguir em frente!"**
 
 Parti, e agora?
 =================
 
-.. warning:: Este é o lugar para um breve testemunho do animador. De uma pessoa que tomou muitas decisões difíceis, mas também de uma pessoa que mais de uma vez foi "cercada pelo medo". No entanto, graças a ter enfrentado esse esforço, você está agora onde está. Graças a este esforço você pode mostrar aos outros que vale a pena arriscar e agir, e não apenas observar de lado o que está acontecendo.
+.. warning:: Este é o lugar para um breve testemunho do animador. De uma pessoa que tomou muitas decisões difíceis, mas também de uma pessoa que mais de uma vez foi "cercada pelo medo". No entanto, graças a teres enfrentado esse esforço, estás agora onde estás. Graças a este esforço podes mostrar aos outros que vale a pena arriscar e agir, e não apenas observar de fora o que está a acontecer.
 
- Se houver tempo suficiente, você pode fazer perguntas auxiliares:
+ Se houver tempo suficiente, podes fazer perguntas auxiliares:
 
-.. note:: Também vale a pena dizer algo mais sobre essas perguntas, conduzir os participantes às respostas, pois na tabela há apenas as perguntas. Que essas perguntas sejam uma ajuda nas mudanças que - esperamos - ocorrerão após os retiros. Que cada um escreva suas respostas na tabela. Se você considerar que há tempo suficiente para compartilhar isso - vá em frente!
+.. note:: Também vale a pena dizer algo mais sobre estas perguntas, conduzir os participantes às respostas, pois na tabela há apenas as perguntas. Que estas perguntas sejam uma ajuda nas mudanças que - esperamos - ocorrerão depois do retiro. Que cada um escreva as suas respostas na tabela. Se considerares que há tempo suficiente para partilhar isto - avança!
 
-* Como imagino minha vida daqui a 5 anos? Como quero alcançar isso? Vou conseguir sozinho?
+* Como imagino a minha vida daqui a 5 anos? Como quero alcançar isso? Vou conseguir sozinho?
 
-* Como é seu dia?
+* Como é o teu dia?
 
-* A que você dedica mais tempo?
+* A que dedicas mais tempo?
 
-* Você às vezes tem a impressão de que faz algo mecanicamente, sem vontade? Se sim, com que frequência?
+* Tens às vezes a impressão de que fazes algo mecanicamente, sem vontade? Se sim, com que frequência?
 
-* Há coisas às quais você dedica tempo demais/de menos?
+* Há coisas às quais dedicas tempo demais/de menos?
 
-* Você consegue no final do dia parar e dizer: 'Estou satisfeito, foi um dia bem-sucedido, fiz muito hoje, aprendi algo, fiz muito bem.'?
+* Consegues, no final do dia, parar e dizer: 'Estou satisfeito, foi um dia bem passado, fiz muito hoje, aprendi algo, fiz muito bem.'?
 
-* Como é sua oração? Talvez seja muito frequentemente automática, forçada?
+* Como é a tua oração? Talvez seja muitas vezes automática, forçada?
 
-* Com que frequência (mas sério mesmo) você confia seus assuntos a Deus? Os mais triviais também?
+* Com que frequência (mas a sério) confias os teus assuntos a Deus? Também os mais triviais?
 
-* Como mudar isso? Como mudar seu dia para melhor? Que influência a oração e o confiar diário a Deus de todos os seus assuntos têm sobre isso?
+* Como mudar isso? Como mudar o teu dia para melhor? Que influência têm sobre isso a oração e o confiar diariamente a Deus todos os teus assuntos?
 
-.. note:: Você pode sugerir ao grupo que reflitam sinceramente sobre isso, e não deem uma resposta como a que o animador espera. Vale a pena enfatizar que é Deus que vivifica o cotidiano. Foco no melhor plano de Deus para cada um de nós.
+.. note:: Podes sugerir ao grupo que reflitam sinceramente sobre isto, e não deem a resposta que o animador espera. Vale a pena sublinhar que é Deus quem dá vida ao quotidiano. O foco está no melhor plano de Deus para cada um de nós.
 
 Introdução à oração da noite
 =============================
 
-A introdução dos participantes à oração da noite consiste em explicar algumas questões técnicas que surgirão durante este momento do programa. Em primeiro lugar, trata-se de apresentar em que consiste a oração espontânea simultânea, a oração espontânea alternada e o eco da palavra - oração com salmo.
+A introdução dos participantes à oração da noite consiste em explicar algumas questões técnicas que surgirão durante este momento do programa. Em primeiro lugar, trata-se de apresentar em que consiste a oração espontânea simultânea, a oração espontânea alternada e o eco da palavra - oração com um salmo.
 
-Vale a pena dizer também que não há oração ruim - toda oração é boa e faz sentido. Então, se o participante tiver receios de que vai se ridicularizar com o que vai dizer - eles são infundados e vale a pena superar-se e expressar o que tem na cabeça. Ninguém vai avaliar o que foi dito.
+Vale a pena dizer também que não há oração má - toda a oração é boa e faz sentido. Por isso, se o participante tiver receio de fazer figura de ridículo com o que vai dizer - esse receio é infundado e vale a pena vencer-se e exprimir o que tem na cabeça. Ninguém vai avaliar o que foi dito.
 
 **Oração espontânea**
-   Este é um tipo de oração em que oramos com nossas próprias palavras. Podemos dividi-la em oração simultânea e alternada.
+   É um tipo de oração em que rezamos com as nossas próprias palavras. Podemos dividi-la em oração simultânea e alternada.
 
 **Oração espontânea simultânea**
-   Dizemos ao Senhor Deus tudo o que se esconde em nosso coração, todos ao mesmo tempo. A oração é conduzida por uma ou várias pessoas que dão a direção à oração.
+   Dizemos ao Senhor Deus tudo o que se esconde no nosso coração, todos ao mesmo tempo. A oração é conduzida por uma ou várias pessoas que dão a direção à oração.
 
 **Oração espontânea alternada**
-   Consiste em diferentes pessoas pronunciarem palavras, criando certas invocações, que terminamos com uma expressão estabelecida, por exemplo "Vem, Espírito Santo". Após pronunciar a invocação e a expressão, todos os que oram repetem a expressão final, enfatizando que se unem à oração desta pessoa específica que pronuncia a invocação.
+   Consiste em diferentes pessoas pronunciarem palavras, formando certas invocações, que terminamos com uma expressão fixa, por exemplo "Vem, Espírito Santo". Depois de pronunciada a invocação e a expressão, todos os que rezam repetem a expressão final, sublinhando que se unem à oração da pessoa concreta que pronunciou a invocação.
 
 **Eco da palavra**
-   É uma oração que consiste em ler o texto da Palavra de Deus e depois compartilhar o que nos tocou nele - na forma de oração. Na oração da noite de hoje, esta oração consistirá em uma pessoa ler o texto de um salmo, e depois vamos repetir em voz alta aqueles fragmentos, frases ou palavras que especialmente tocam cada um de nós.
+   É uma oração que consiste em ler o texto da Palavra de Deus e depois partilhar o que nos tocou nele - em forma de oração. Na oração da noite de hoje, esta oração consistirá em uma pessoa ler o texto de um salmo, e depois vamos repetir em voz alta os fragmentos, frases ou palavras que tocam especialmente cada um de nós.
 
-.. warning:: Não se esqueça de dizer isto: não se preocupe também quando acontecer de você começar a dizer simultaneamente com outra pessoa a invocação ou palavras do salmo que tocaram você - o Senhor Deus ouve a todos nós.
+.. warning:: Não te esqueças de dizer isto: não se preocupem também se acontecer começarem a dizer a invocação ou as palavras do salmo que vos tocaram ao mesmo tempo que outra pessoa - o Senhor Deus ouve-nos a todos.
 
 Aplicação
 =========
 
-Como aplicação, que permaneçam na cabeça três perguntas, às quais vale a pena responder durante a oração da noite:
+Como aplicação, que fiquem na cabeça três perguntas, às quais vale a pena responder durante a oração da noite:
 
-* O que realmente quero?
+* O que quero realmente?
 
-* Quais são meus desejos mais profundos? O que meu coração me diz agora?
+* Quais são os meus desejos mais profundos? O que me diz agora o meu coração?
 
 * Estou pronto para aceitar o amor de Deus?
 
-Que sejam uma ajuda as palavras de São Inácio de Loyola, que estão no caderno. É uma oração de entrega a Deus, que pode ser útil durante a oração da noite. Seu objetivo é levar à aceitação consciente do amor de Deus.
+Que sejam uma ajuda as palavras de Santo Inácio de Loyola, que estão no caderno. É uma oração de entrega a Deus, que pode ser útil durante a oração da noite. O seu objetivo é levar à aceitação consciente do amor de Deus.
 
 Oração
 ======
 
-Para encerrar, vamos orar juntos esta breve oração, que também pode ser um resumo do encontro de hoje:
+Para terminar, vamos rezar juntos esta breve oração, que também pode ser um resumo do encontro de hoje:
 
    | Deus, eu sou pecador, e Tu és perfeito. Tem misericórdia de mim.
-   | Sê o cumprimento dos meus desejos. Expulsa de mim os desejos maus, pois poluem o lugar destinado a Ti e aos outros em minha alma.
+   | Sê o cumprimento dos meus desejos. Expulsa de mim os desejos maus, pois poluem o lugar destinado a Ti e aos outros na minha alma.
    | Sê o meu amor.
