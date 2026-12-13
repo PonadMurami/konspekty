@@ -1,4 +1,4 @@
-We Are From Prayer!
+We Are from Prayer!
 ###################
 
 Time of writing:
