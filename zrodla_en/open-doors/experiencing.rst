@@ -3,33 +3,33 @@ Meeting 3 — Experiencing
 
 .. tags:: content|openness|Openness, content|responsibility|Responsibility, content|church|Church, content|eucharist|Eucharist, content|jewish-traditions|Jewish traditions, method|image-work|Image work, method|group-work|Group work, type|workshop|Workshop
 
-Introduction for the facilitator
-================================
+Introduction for the animator
+=============================
 
-This is the last group meeting immediately before the seder. Its goal is to prepare us as best as possible to experience it in connection with the Eucharist. We do not want to convey intellectual reflection on the meaning of gestures and words - we concentrate on participation and experience. Seder and consequently Eucharist are engaging - our time, our body, our senses, our heart. There are people who, while eating breakfast, read a newspaper, reply to messages and jump to the room next door to hang laundry - one can consume meals like this. However, this is not how one consumes seder and Eucharist. Sitting at the table can be engaging, makes the whole world come down to this space here and now, time flows differently - that's the point! The meeting contains as many as three dynamics. It is to practice, experience more than learn. Let's practice, touch, taste. Not pretend, not in the form of synthetic workshops, but really. These dynamics are content, and not a break to maintain concentration.
+This is the last group meeting immediately before the seder. Its aim is to prepare us as well as possible to experience the seder in connection with the Eucharist. We do not want to pass on an intellectual reflection on the meaning of gestures and words - we focus on participation and experience. The seder, and therefore the Eucharist, engages us - our time, our body, our senses, our heart. Some people read the newspaper over breakfast, answer messages and pop into the next room to hang out the washing - you can eat meals that way. But that is not how one eats the seder or the Eucharist. Sitting at a table can draw us in completely: the whole world shrinks to this space, here and now, and time flows differently - that is the point! The meeting contains as many as three activities. They are there so that we practice and experience rather than learn. Let us practice, touch, taste. Not make-believe, not as artificial workshops, but for real. These activities are the content, not a break to help people stay focused.
 
 Responsibility
 ==============
 
-We are after experiencing Effatha. Let's start by sharing reflections on this topic:
+We have just experienced the Effatha service. Let us begin by sharing our reflections on it:
 
-* How did I experience the Effatha service? What is supernatural openness for me?
+* How did I experience the Effatha service? What does supernatural openness mean to me?
 
-We are witnessing important changes in our Church. Pope Francis convened a synod under the slogan "For a Synodal Church: communion, participation and mission”. The Pope tries to convey something important to us about our understanding of our role in the community. What he says seems sometimes to encounter resistance and closedness on the part of believers. Let's try then with openness coming from above to read in what way the pope invited us on this path:
+We are witnessing important changes in our Church. Pope Francis convoked a synod under the theme "For a Synodal Church: Communion, Participation and Mission". The Pope is trying to tell us something important about how we understand our own role in the community. What he says sometimes seems to meet with resistance and closed hearts among believers. So let us try, with an openness that comes from above, to read how the Pope invited us onto this path:
 
-    We, the shepherds, walk with the people, sometimes in front, sometimes in the middle, sometimes behind. A good shepherd must move in this way: in front to lead the flock, in the middle to encourage on the way and not forget the smell of the flock, behind because the people also have their own "good sense of smell”.
+    We shepherds walk with our people, at times in front, at times in the middle, at times behind. A good shepherd should move that way: in front to lead, in the middle to encourage and preserve the smell of the flock, and behind, since the people too have their own "sense of smell".
 
-    -- Pope Francis September 18, 2021
+    -- Pope Francis, 18 September 2021
 
 * What does such a vision of community mean for me in practice?
-* How do I feel with such a vision of the Church?
+* How do I feel about such a vision of the Church?
 
 Courage for important things
 ============================
 
-It is good to be led when one trusts the one who leads. However, we discover that this is not our exclusive vocation. Effatha "is not for" being more open to listening to commands. It is us who take responsibility for choosing the direction (synodality)!
+It is good to be led when you trust the one who is leading. Yet we are discovering that this is not our only calling. Effatha "is not about" becoming more open to taking orders. It is we who take responsibility for choosing the direction (synodality)!
 
-Inviting to the retreat we published materials prepared on the principle of juxtaposing two texts - a version changed by us and the original text. We wanted in this way to capture focusing on the change that can take place with appropriate openness of heart. Let's go back to a few of these examples.
+When inviting people to the retreat, we published materials built on setting two texts side by side - a version we had changed and the original text. In this way we wanted to draw attention to the change that can happen when the heart is properly open. Let us go back to a few of these examples.
 
 .. note:: The animator takes out cards and spreads them on the table.
 
@@ -62,16 +62,16 @@ Inviting to the retreat we published materials prepared on the principle of juxt
 | |d7| | |d8| |
 +------+------+
 
-* If you had to choose one card showing a change that is important to You, which one would you choose?
+* If you had to choose one card showing a change that is important to you, which one would you choose?
 
-* Why is this important to You?
+* Why is this important to you?
 
-We could have pulled out 100 cards a moment ago instead of a few or chosen 10 cards instead of one. We didn't do that. Is there any justification in this?
+A moment ago we could have laid out 100 cards instead of a few, or chosen 10 cards instead of one. We did not. Is there a reason for that?
 
-What sometimes happens when we increase the choices to 100?
+What sometimes happens when we widen the choice to 100?
 What can happen when we choose 10 cards?
 
-It's not that we don't want to deal with 10 things. It's about wanting to deal with one for sure before we deal with the tenth. It takes courage to decide what is important and agree that it will be a short list. Otherwise **inflation of importance** will occur - when everything is important nothing is. There is also a risk in the other direction of **apathy** - I don't know if I read all cards out of a million so until I read them all, I won't decide on any. Let's try at this meeting to help ourselves in searching for a wise path.
+It is not that we do not want to take care of 10 things. It is that we want to be sure to take care of one before we get to the tenth. It takes courage to decide what is important and to accept that it will be a short list. Otherwise there will be an **inflation of importance** - when everything is important, nothing is. There is also a risk in the opposite direction, **apathy** - I do not know whether I have read every card out of a million, so until I have read them all, I will not commit to any. At this meeting, let us try to help one another find a wise path.
 
 Let us read:
 
@@ -85,30 +85,30 @@ Let us read:
 Below the surface
 =================
 
-Choosing by each of us what they take responsibility for and what is important for them is key to being ready to immerse and touch something that is deeper. We are preparing for this all day today.
+Each of us choosing what we take responsibility for and what matters to us is key to being ready to go deeper and touch something that lies beneath. All of today is preparing us for this.
 
-Let's do one more exercise, and let Archbishop Fulton Sheen introduce us to it:
+Let us do one more exercise, and let Archbishop Fulton Sheen introduce it:
 
-    Our Lord had a divine sense of humor, because he revealed that the whole universe is sacramental. A sacrament, in the broad sense of the word, combines two elements: one visible, the other invisible; one that can be seen or heard, tasted or touched; and the other - invisible to the eyes. There is however between these elements a certain connection or common meaningful space that connects them. Spoken word is a kind of sacrament, because there is in it both something material that can be caught by the ear, and something spiritual, i.e. the meaning of the word. A horse hears a told joke just like a human. One can even assume that it hears the spoken words better. The difference is that when a human hears a joke, they will most often laugh, and when a horse hears it - it will not burst out with horse laughter. This is because the horse hears only the material part of the "sacrament", that is the sound, while the human receives also the invisible or spiritual part, i.e. the meaning of the words.
+    Our Lord had a divine sense of humor, because He revealed that the universe was sacramental. A sacrament, in a very broad sense of the term, combines two elements: one visible, the other invisible--one that can be seen, or tasted, or touched, or heard; the other unseen to the eyes of the flesh. There is, however, some kind of relation or significance between the two. A spoken word is a kind of sacrament, because there is something material or audible about it; there is also something spiritual about it, namely, its meaning. A horse can hear a funny story just as well as a man. It is conceivable that the horse may hear the words better than the man and at the end of the story the man may laugh, but the horse will never give a horse laugh. The reason is that the horse gets only the material side of the "sacrament," namely, the sound; but the man gets the invisible or the spiritual side, namely, the meaning.
 
-    -- Abp Fulton J. Sheen “Sacraments”
+    -- Abp Fulton J. Sheen, "These Are the Sacraments"
 
-.. note:: The animator takes out dixit cards and spreads them on the table. There are a few more of them than participants of the meeting. Then tells the rules of dixit: one has to choose in thought their card and come up with such an association for it that will not be too obvious so that everyone guesses, but will also not be so unusual that no one guesses.
+.. note:: The animator takes out Dixit cards and spreads them on the table, a few more than there are participants, and then explains the rules of Dixit: each person silently picks a card and comes up with an association for it that is not so obvious that everyone guesses it, but not so unusual that nobody does.
 
-Participants share the association, and the rest tries to guess what card it is.
+Participants share their associations, and the others try to guess which card it is.
 
-* In what way does giving this association connect with Archbishop Sheen's introduction and our topic?
-* What in the life of the community would be giving too simple an association?
-* What in the life of the community would be giving an association that no one will guess?
+* How does giving such an association connect with Archbishop Sheen's introduction and with our topic?
+* What would giving too simple an association look like in the life of a community?
+* What would giving an association that nobody can guess look like in the life of a community?
 
-Giving too obvious an association is most likely missing the depth, saying something superficial. Giving an association that no one will guess does not build the community as it could. As a community of believers we are constantly "stretched" between these two points trying to seek our common growth.
+Too obvious an association most likely misses the depth; it says something superficial. An association that nobody can guess does not build up the community as it could. As a community of believers we are constantly "stretched" between these two points, trying to find a way to grow together.
 
-* In what places do I feel that I touch something that is important and deep? When did I discover this place?
+* Where do I feel that I am touching something important and deep? When did I discover this place?
 
 Breaking through
 ================
 
-A beautiful plan is drawn for us at the meeting - we are to be open to a new look, listening to the Pope who encourages us to participate, choosing what is important and deep for us! Why, looking through the window, does it seem that few of us live this way?
+A beautiful plan is taking shape at this meeting - we are to be open to a new way of seeing, listening closely to the Pope who encourages us to take part, choosing what is important and deep for us! So why, when we look out of the window, does it seem that few of us live like this?
 
 Let us read:
 
@@ -116,10 +116,10 @@ Let us read:
 
     -- 1 Pet 4:10-11
 
-* To whom does St. Peter speak?
-* To what does this fragment encourage You?
+* Whom is St. Peter addressing?
+* What does this passage encourage you to do?
 
-We are called to go out into the deep and to courageously become a ladder for growth for ourselves. Faith demands maximalism, decision to make it something important (really important). It's a matter of breaking through (or if you prefer conversion).
+We are called to put out into the deep and boldly to become a ladder to growth for ourselves. Faith calls for maximalism, for a decision to make it something important (truly important). It is a matter of breaking through (or, if you prefer, of conversion).
 
 Let us read:
 
@@ -127,77 +127,77 @@ Let us read:
 
     -- Fr. Franciszek Blachnicki
 
-This is a good summary of the change for which the Church (and Jesus) is waiting.
+This sums up well the change that the Church (and Jesus) is waiting for.
 
-This can happen through a miracle. Most often however it does not happen this way, but there's nothing wrong with that - one can do it differently. Going out into the deep and concentration on what is important can be practiced. Daily, consistently.
+It can happen through a miracle. Most often, though, it does not happen that way, and there is nothing wrong with that - there are other ways. Putting out into the deep and focusing on what is important can be practiced. Every day, consistently.
 
-* What would help me, what could others do, so that I do not fall into shallowness?
-* What can we do to give each other lifting force in the Church?
+* What would help me - what could others do - so that I do not slip into shallowness?
+* What can we do to help carry one another in the Church?
 
 Experiencing
 ============
 
-The goal of our retreat is to experience the Eucharist. Such "ordinary" one. This is the peak point of our meeting. However, we want to do it with the greatest possible openness, awareness, so that it is a real experience for us, to go under the surface a centimeter further than before.
+The goal of our retreat is to experience the Eucharist. An "ordinary" one. It is the high point of our time together. Yet we want to experience it with as much openness and awareness as possible, so that it is a real experience for us, and so that we go one centimeter deeper below the surface than before.
 
-    Who celebrates the Holy Mass, who celebrates the Eucharist? The answer seems simple: the priest! In our churches we see after all the priest standing at the altar. Many times someone asks us: which priest celebrated today? – and we answer, giving his name or surname. However seeking an answer to the posed question, one must refer to theological reflection on liturgy. The Catechism of the Catholic Church says that liturgy is celebrated by the whole community, the Body of Christ united with its Head, that is Christ. This applies also to the Eucharist. Celebration of the Eucharist is also an action of Christ and the Church, the whole community celebrates it.
+    Who celebrates Holy Mass, who celebrates the Eucharist? The answer seems simple: the priest! After all, in our churches we see the priest standing at the altar. People often ask us: which priest said Mass today? - and we answer by giving his name. However, in looking for an answer to this question, we have to turn to theological reflection on the liturgy. The Catechism of the Catholic Church says that the liturgy is celebrated by the whole community, the Body of Christ united with its Head, that is, Christ. This also applies to the Eucharist. The celebration of the Eucharist is also an action of Christ and the Church; the whole community celebrates it.
 
     -- Fr. Jan Miazek
 
-* To what extent has such thinking about the Eucharist also entered my heart and mind?
+* To what extent has this way of thinking about the Eucharist also entered my heart and mind?
 
-Let's recall four ways of God's presence in the Eucharist:
+Let us recall the four ways in which God is present in the Eucharist:
 
     | To accomplish so great a work, Christ is always present in His Church, especially in her liturgical celebrations. He is present in the sacrifice of the Mass, not only in the person of His minister, "the same now offering, through the ministry of priests, who formerly offered himself on the cross", but especially under the Eucharistic species. By His power He is present in the sacraments, so that when a man baptizes it is really Christ Himself who baptizes. He is present in His word, since it is He Himself who speaks when the holy scriptures are read in the Church. He is present, lastly, when the Church prays and sings, for He promised: "Where two or three are gathered together in my name, there am I in the midst of them" (Matt. 18:20).
     | Christ indeed always associates the Church with Himself in this great work wherein God is perfectly glorified and men are sanctified. The Church is His beloved Bride who calls to her Lord, and through Him offers worship to the Eternal Father.
     | Rightly, then, the liturgy is considered as an exercise of the priestly office of Jesus Christ. In the liturgy the sanctification of the man is signified by signs perceptible to the senses, and is effected in a way which corresponds with each of these signs; in the liturgy the whole public worship is performed by the Mystical Body of Jesus Christ, that is, by the Head and His members.
     | From this it follows that every liturgical celebration, because it is an action of Christ the priest and of His Body which is the Church, is a sacred action surpassing all others; no other action of the Church can equal its efficacy by the same title and to the same degree.
 
-    -- Constitution on the Sacred Liturgy, pt. 7
+    -- Constitution on the Sacred Liturgy, no. 7
 
-* In which four spaces is Christ Present during the Eucharist?
-* In which of these spaces do I most rarely naturally touch something spiritual?
-* In which of these spaces do I most often naturally touch something spiritual?
+* In which four spaces is Christ present during the Eucharist?
+* In which of these spaces do I least often touch something spiritual in a natural way?
+* In which of these spaces do I most often touch something spiritual in a natural way?
 
 Sensuality
 ==========
 
-Four spaces in which we find the really present Christ are something more than systematizing knowledge. It is a tip for us not to "fixate" on one space. In each of them Jesus is Present - whole in Fullness, however the ability to experience Him in each of the spaces simultaneously opens before us new possible connections that enrich each other.
+The four spaces in which we find Christ truly present are more than a way of organizing knowledge. They are a hint for us not to "fixate" on one space. In each of them Jesus is present - wholly, in fullness; yet learning to experience him in every one of these spaces at once opens up new possible connections for us, which enrich one another.
 
-Let's do an exercise related to this now.
+Let us now do an exercise connected with this.
 
-.. note:: The animator takes out bags with an object and hands one to everyone. Participants without looking reach into them and using touch try to recognize what it is.
+.. note:: The animator takes out small bags, each with an object inside, and hands one to everyone. Without looking, participants reach in and try to recognize the object by touch.
 
 * What is in the bag?
 
-.. note:: The animator asks participants to close their eyes. Takes out oil and releases its scent in the air.
+.. note:: The animator asks participants to close their eyes, takes out an essential oil and releases its scent into the air.
 
 * What is this scent?
 
-.. note:: The animator plays a sound from the phone
+.. note:: The animator plays a sound on a phone
 
-* What sound is this?
+* What is making this sound?
 
-.. note:: The animator asks to close eyes and distributes a small candy to everyone
+.. note:: The animator asks everyone to close their eyes and gives each person a small sweet
 
-* What taste is this?
+* What is this taste?
 
-Let's imagine that we have never drunk tea. Someone pours it for us into a cup, we see the color of the liquid pouring into the vessel. Sight tells us something about tea. We take it in our hands and bring it closer to ourselves feeling its scent - perhaps we already know how to recognize what it was made of. When we put it to our lips the experience deepens.
+Let us imagine that we have never drunk tea. Someone pours it into a cup for us; we see the color of the liquid as it flows into the cup. Sight tells us something about the tea. We take the cup in our hands and bring it close, smelling its aroma - perhaps we can already tell what it is made from. When we raise it to our lips, the experience deepens.
 
-Spirituality is sensual. Faith is sensual. And literally - affects all senses and figuratively - is multidimensional and answers are at the junction of each of the dimensions.
+Spirituality is sensual. Faith is sensual. Both literally - it engages all the senses - and figuratively - it has many dimensions, and the answers lie where these dimensions meet.
 
-* What significance for spirituality has the sense of touch?
-* What significance for spirituality has the sense of smell?
-* What significance for spirituality has the sense of hearing?
-* What significance for spirituality has the sense of taste?
+* What does the sense of touch mean for spirituality?
+* What does the sense of smell mean for spirituality?
+* What does the sense of hearing mean for spirituality?
+* What does the sense of taste mean for spirituality?
 
-Let's help ourselves today experience the Eucharist so that "someone else" does not do it "for us". Eucharist invites all of us. This will be visible at the seder, which is its prototype. Eucharist has the taste of wine, sound of broken matzah, look of flickering candle light on the celebrant's vestments, scent of incense, touch of warm hand of the sign of peace of brother and sister and heat of the read Word. How sensual all this is in the best sense of the word, how close! God did everything he could so that we could "enter whole without remainder" into His Mystery.
+Let us help one another today to experience the Eucharist in such a way that it is not something "someone else does for us". The Eucharist invites the whole of us. We will see this at the seder, which is its prefiguration. The Eucharist has the taste of wine, the sound of matzah being broken, the sight of flickering candlelight on the celebrant's vestments, the scent of incense, the touch of a brother's or sister's warm hand at the sign of peace, and the fire of the Word being proclaimed. How sensual all of this is, in the best sense of the word, and how close! God has done everything he could so that we might "enter wholly, holding nothing back" into his Mystery.
 
-    The man who wishes to understand himself thoroughly — and not just in accordance with immediate, partial, often superficial, and even illusory standards and measures of his being — must with his unrest, uncertainty and even his weakness and sinfulness, with his life and death, draw near to Christ. He must, so to speak, enter into him with all his own self, he must “appropriate” and assimilate the whole of the reality of the Incarnation and Redemption in order to find himself.
+    The man who wishes to understand himself thoroughly — and not just in accordance with immediate, partial, often superficial, and even illusory standards and measures of his being — he must with his unrest, uncertainty and even his weakness and sinfulness, with his life and death, draw near to Christ. He must, so to speak, enter into him with all his own self, he must “appropriate” and assimilate the whole of the reality of the Incarnation and Redemption in order to find himself.
 
     -- Encyclical Redemptor Hominis, John Paul II
 
-* In what gestures/signs of the Eucharist is it most "natural" for me that I participate?
-* What is immersion in the death and resurrection of Christ for me?
+* In which gestures/signs of the Eucharist does taking part come most "naturally" to me?
+* What does being immersed in the death and resurrection of Christ mean to me?
 
 Connected worlds
 ================
@@ -208,23 +208,23 @@ Let us read:
 
     -- Mt 5:17
 
-* Why could Jesus' contemporaries think that I want to abolish something?
-* Is the desire close to us to want to see things without connection with what was?
+* Why might Jesus' contemporaries have thought that he wanted to abolish something?
+* Do we, too, feel the urge to see things cut off from what came before?
 
-Our faith did not fall from the sky. Eucharist was not revealed on a stone tablet. Jesus did not invent matzah and wine. God enters the world and creates new connections in it. God only creates, destroys nothing, this is for many of us his basic "identity" - He is the Creator. We want to experience seder together today to create a new connection - in hearts, soul and mind.
+Our faith did not fall from the sky. The Eucharist was not revealed on a stone tablet. Jesus did not invent matzah and wine. God enters the world and creates new connections in it. God only creates; he destroys nothing - for many of us this is his most basic "identity": he is the Creator/Maker. Today we want to experience the seder together in order to create a new connection - in our hearts, souls and minds.
 
-* Who of us has already participated in a seder?
-* With what hope do we go to it?
-* What would we like to be connected?
+* Which of us has already taken part in a seder?
+* What do we hope for as we go to it?
+* What would we like to see connected?
 
-We will eat supper. We will pour wine and break bread. We will talk and joke. It will be simple, but not crude. It will be ordinary, but beautifully ordinary. It is all the time one and the same story of God towards us: a light breeze, not thunder; a stable, not palaces; an ordinary fisherman, not a scholar; commandment of love more than 500 rules.
+We will eat supper. We will pour wine and break bread. We will talk and joke. It will be simple, but not crude. It will be ordinary, but beautifully ordinary. It is always one and the same story of God's dealings with us: a gentle breeze, not thunder; a stable, not palaces; a simple fisherman, not a scholar; the commandment of love rather than 500 rules.
 
-Jesus showed us that eating supper with someone changes the world. Let's eat supper together so as to mutually pull ourselves up and inscribe ourselves into this story of the Highest.
+Jesus showed us that eating supper with someone changes the world. Let us eat supper together in such a way that we lift one another up and become part of this story of the Most High.
 
 Prayer
 ======
 
-Let's start prayer from:
+Let us begin our prayer with:
 
     | Behold, how good and pleasant it is
     | when brothers dwell in unity!
@@ -236,7 +236,7 @@ Let's start prayer from:
     | which falls on the mountains of Zion!
     | For there the Lord has commanded the blessing,
     | life for evermore.
-    |
-    | -- Ps 133
+
+    -- Ps 133
 
 Let the words of the Psalm inspire our intercessory prayer.

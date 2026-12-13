@@ -18,7 +18,7 @@ Faith as a Seed
 
 What do I take from Archbishop Ryś's homily for myself?
 
-    We do not receive God's gifts ready-made. We receive them as a certain incredible potential, as an extraordinary opportunity that can develop, that can be multiplied. But it is very important that when we accept God's gifts, we decide to enter into a very dynamic process. It is not that everything is given immediately in its entirety, but it is given for a certain path, for a longer, actually lifelong, process of cooperation.
+    We do not receive God's gifts ready-made. We receive them as a certain incredible potential, as an extraordinary opportunity that can develop, that can be multiplied. But it is very important that when we accept God's gifts, we decide to enter into a very dynamic process. Not everything is given at once, complete; rather, it is given as a task for a journey, for a longer - really a lifelong - process of cooperation.
 
     -- Archbishop Ryś
 
@@ -34,12 +34,12 @@ Let us read:
 
     -- Jn 21:15-19
 
-Jesus's intention in a very clear way is for St. Peter to take care of the faith of his friends. It seems, however, that the condition for receiving this "mission" is making sure that St. Peter has within himself love for Jesus. This "making sure" by Jesus that the persons who will "feed the flock" themselves have a bond of love with the Creator reveals to us the heart of Christ and his desires.
+Jesus clearly intends St. Peter to look after the faith of his friends. It seems, however, that the condition for receiving this "mission" is Jesus making sure that St. Peter loves Him. Jesus' "making sure" that those who will "feed the flock" themselves have a bond of love with the Creator reveals to us the heart of Christ and His desires.
 
-The text has been repeatedly applied in the history of the Church to hierarchs, those responsible for organizing pastoral care of souls. But is there not a universal message in it?
+Throughout the history of the Church this text has often been applied to the hierarchy, those responsible for organizing pastoral care. But is there not a universal message in it?
 
 - What does hearing the command "feed my sheep" mean to me?
-- What is difficult for me in taking responsibility for others in the space of spirituality?
+- What is difficult for me in taking responsibility for others in the spiritual sphere?
 
 "Follow Me!"
 ============
@@ -50,7 +50,7 @@ Let us read:
 
     -- Mt 4:18-20
 
-The symmetry of events must have struck St. Peter himself. The same words, the same place (!). Three years difference. On Jesus's side nothing changes—his message is still the same.
+The symmetry of events must have struck St. Peter himself. The same words, the same place (!). Three years apart. On Jesus' side nothing changes—His message is still the same.
 
 - What in my experience of God is unchanging?
 - Where do I want to go in my faith/spirituality? Which direction "is mine"?
@@ -60,38 +60,38 @@ What Do I Have? Where Am I Going?
 
 The normal method in group meetings is to ask "how does this relate to our life?". Let us now try not so much to ask about this as to directly relate our retreat to life.
 
-Jesus with St. Peter assure each other of love before the further journey. This assurance of love is needed for them to meet the challenges. In principle, what more do we need than that we love and are loved? And that by God!
+Jesus and St. Peter assure each other of their love before the journey ahead. They need this assurance of love to face the challenges. Really, what more do we need than to love and be loved? And by God, no less!
 
-.. note:: We lay out moderation cards on the table so that most of them are visible.
+.. note:: We lay out facilitation picture cards on the table so that most of them are visible.
 
 Let us choose several cards that in some way represent the good that I experienced from people in my community
 
 - What is this good?
 
-Telling each other about what we experience in our circle is the equivalent of assuring each other of love. This environment of life, however, is "for something"—Jesus clearly says that we should go.
+Telling each other about what we experience in our circle is the equivalent of assuring each other of love. Yet this circle we live in exists "for something"—Jesus clearly tells us to go.
 
-Let us choose several cards that in some way represent the dreams we have. (They can be both very distant in time and such that we hope will be fulfilled in the nearest future)
+Let us choose several cards that in some way represent the dreams we have. (They can be far off in time or ones we hope will come true very soon)
 
 - What are our dreams?
 
-Let us recall the words from the conference:
+Let us recall the words from the talk:
 
     So what you receive today is a seed, which means it is a great reality that will only grow.
 
     -- Archbishop Ryś
 
-Let this not be only romantic and impressive comparisons. Let us help ourselves so that light and life go hand in hand. Let the seed grow!
+Let these not be just romantic, striking images. Let us help one another so that light and life go hand in hand. Let the seed grow!
 
 - What can we as participants of this meeting do to help you achieve these dreams?
 
 Prayer
 ======
 
-If there is enough time, let us pray at the end echoing the word from the history of St. Peter written in our notebooks.
+If there is enough time, let us end by praying with an echo of the words from St. Peter's story written in our notebooks.
 
-Let us also pray for the intention of all members of our community.
+Let us also pray for all the members of our community.
 
-Retreat Application
-====================
+Application of the Retreat
+==========================
 
 We do not want to impose an application from this meeting on participants. However, if possible, it would be good for everyone to find their own application and share it with the rest of the group.

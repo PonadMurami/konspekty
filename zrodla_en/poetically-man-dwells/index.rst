@@ -1,20 +1,20 @@
-"Poetically man dwells" - Your everyday life - Your fascinations
+"Poetically Man Dwells" - Your Everyday Life - Your Fascinations
 ##################################################################
 
 Time of creation of outlines:
     Autumn 2009
 Place of first retreats:
-    Babice, Gliwice diocese
+    Babice, Diocese of Gliwice
 Place of creation of outlines:
-    Gliwice diocese
+    Diocese of Gliwice
 Target group:
-    Open retreats for people aged 13 to 23
+    Open retreat for young people aged 13 to 23
 Retreat description:
-    Retreats about passion and everyday life. Based entirely on the analogy of a city - in which there are everyday spaces, related to the so-called "gray life" but also those that awaken wonder in us. We led participants to the thought that these two spaces do not fight with each other but coexist and are mutually dependent. The liturgical analogy is the procession with gifts - where what is everyday becomes extraordinary. However, this is a double analogy, because the gifts themselves are combined everyday life and celebration - water and wine. The key is peace between these two along with offering both to God. He sanctifies what is everyday and what is fascinating in the same way.
+    A retreat about passion and everyday life. Based entirely on the analogy of a city - which has everyday spaces, connected with so-called "humdrum life", but also spaces that fill us with wonder. We led the participants to the idea that these two spaces are not at war with each other, but coexist and depend on each other. The liturgical analogy is the procession with the gifts - in which what is everyday becomes extraordinary. It is, however, a double analogy, because the gifts themselves combine everyday life and celebration - they are water and wine. The key is peace between the two, together with offering both to God. He sanctifies what is everyday and what is our fascination in the same way.
 
 .. only:: html
 
-    .. rubric:: Table of contents of group meeting outlines
+    .. rubric:: List of small-group meeting outlines
 
 .. toctree::
    city-of-my-heart.rst

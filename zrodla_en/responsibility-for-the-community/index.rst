@@ -10,7 +10,7 @@ Place of writing:
 Target group:
     Parish oasis, from pre-oasis to formation before 3rd degree
 Retreat description:
-    Parish retreat organized by the local diakonia aimed at integration and increasing awareness of responsibility for one's community. The retreat was created as part of traditional community integration trips. An idea arose to deepen integration by adding a formation thread. These were therefore (practically) the first weekend retreats we organized - hence only one group meeting. The feedback we received then from our participants became a motivation for us to develop this form.
+    A parish retreat organized by the local diakonia, aimed at bringing the community together and raising awareness of responsibility for one's community. The retreat grew out of the community's traditional get-together trips. The idea arose to deepen the bonds by adding a formational element. These were therefore (practically) the first weekend retreats we organized - hence only one group meeting. The feedback we received then from our participants became a motivation for us to develop this form.
 
 .. only:: html
 

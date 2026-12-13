@@ -6,7 +6,7 @@ Meeting 1. - The Inhabited World
 Introduction for the animator and goals
 =======================================
 
-The Friday meeting is meant to form the community of the small group. It centers on God, who creates space for us and at the same time calls us to discover it. It is largely a sharing-based meeting, in two main blocks: known space and unknown space. **To help the group warm up and get to know one another, you will need photographs of different landscapes; these will be supplied to animators before the meeting.** The questions in the outline are suggestions only; trust your judgment about which will bear the most fruit in your group (there will not be time to cover every question ;)). The meeting comes right before evening prayer, so in both content and tone it should lead into that prayer.
+The Friday meeting is meant to form the community of the small group. It centers on God, who creates space for us and at the same time calls us to discover it. It is largely a sharing-based meeting, in two main blocks: known space and unknown space. **To help the group warm up and get to know one another, you will need photographs of different landscapes; these will be supplied to animators before the meeting.** The questions in the outline are suggestions only; trust your judgment about which will bear the most fruit in your group (there will not be time to cover every question ;)). The meeting comes right before evening prayer, so it should lead into that prayer through both its content and its application.
 
 Introduction
 ============
@@ -22,55 +22,18 @@ Once you have the room for your group, invite people to share reflections from t
 Known space
 ===========
 
-We begin the first meeting with a longer passage about the creation of the world. This will be the opening part of the whole retreat and of this meeting. We want to look once again at the divine Creator and once again at the world -- which has become ours and has been entrusted to us with care. The essence of this part of the meeting is realizing the truth that I, the human person, am a child in a world created by God. The whole world was created and carefully tended so that I could grow and act. Parents have a very similar experience during pregnancy and after the birth of a child. They give over the space of their home, often an office or a bedroom, so that their child can grow. It is a beautiful intuition of a parent who creates space out of love.
+We begin the first meeting with a longer passage about the creation of the world. This will be the opening part of the whole retreat and of this meeting. We want to look once again at the divine Creator and once again at the world -- which came to be for us and has been entrusted to us with care. The essence of this part of the meeting is realizing the truth that I, the human person, am a child in a world created by God. The whole world was created and carefully tended so that I could grow and act. Parents have a very similar experience during pregnancy and after the birth of a child. They give over the space of their home, often an office or a bedroom, so that their child can grow. It is a beautiful intuition of a parent who creates space out of love.
 
 Let us read: Gen 1:1-31
 
-    In the beginning, God created the heavens and the earth.
-    The earth was without form and void, and darkness was over the face of the deep, and the Spirit of God was hovering over the face of the waters. And God said, "Let there be light," and there was light. And God saw that the light was good. And God separated the light from the darkness. God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day.
-
-    And God said, "Let there be an expanse in the midst of the waters, and let it separate the waters from the waters." And God made the expanse and separated the waters that were under the expanse from the waters that were above the expanse. And it was so. And God called the expanse Heaven. And there was evening and there was morning, the second day.
-
-    And God said, "Let the waters under the heavens be gathered together into one place, and let the dry land appear."
-    And it was so.
-    God called the dry land Earth, and the waters that were gathered together he called Seas.
-    And God saw that it was good.
-    Then God commanded the earth to sprout vegetation,
-    seed-bearing plants, and fruit trees of every kind.
-    The earth brought forth vegetation, plants yielding seed according to
-    their own kinds, and trees bearing fruit in which was their seed.
-    And God saw that it was good. And there was evening and there was
-    morning, the third day.
-
-    God then made the lights in the expanse of the heavens to separate
-    day from night and to mark seasons, days, and years.
-    He made the greater light to rule the day, the lesser light to rule
-    the night, and also the stars. And God saw that it was good.
-    There was evening and there was morning, the fourth day.
-
-    After that the waters swarmed with living creatures and birds flew
-    above the earth across the expanse of the heavens.
-    God blessed them to be fruitful and multiply.
-    And there was evening and there was morning, the fifth day.
-
-    Then the earth brought forth livestock, creeping things, and beasts
-    of the earth according to their kinds, and God saw that it was good.
-    At last God created the human person in his own image,
-    male and female he created them, and blessed them, saying that they
-    should be fruitful, multiply, fill the earth, and subdue it.
-    He entrusted them with dominion over the fish of the sea,
-    the birds of the air, and every living thing that moves on the earth.
-    God also gave every seed-bearing plant and every tree with fruit
-    as food, both for human beings and for the living creatures.
-    And God saw everything that he had made, and behold, it was very good.
-    And there was evening and there was morning, the sixth day.
+    In the beginning, God created the heavens and the earth. The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters. And God said, "Let there be light," and there was light. And God saw that the light was good. And God separated the light from the darkness. God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day. And God said, "Let there be an expanse in the midst of the waters, and let it separate the waters from the waters." And God made the expanse and separated the waters that were under the expanse from the waters that were above the expanse. And it was so. And God called the expanse Heaven. And there was evening and there was morning, the second day. And God said, "Let the waters under the heavens be gathered together into one place, and let the dry land appear." And it was so. God called the dry land Earth, and the waters that were gathered together he called Seas. And God saw that it was good. And God said, "Let the earth sprout vegetation, plants yielding seed, and fruit trees bearing fruit in which is their seed, each according to its kind, on the earth." And it was so. The earth brought forth vegetation, plants yielding seed according to their own kinds, and trees bearing fruit in which is their seed, each according to its kind. And God saw that it was good. And there was evening and there was morning, the third day. And God said, "Let there be lights in the expanse of the heavens to separate the day from the night. And let them be for signs and for seasons, and for days and years, and let them be lights in the expanse of the heavens to give light upon the earth." And it was so. And God made the two great lights - the greater light to rule the day and the lesser light to rule the night - and the stars. And God set them in the expanse of the heavens to give light on the earth, to rule over the day and over the night, and to separate the light from the darkness. And God saw that it was good. And there was evening and there was morning, the fourth day. And God said, "Let the waters swarm with swarms of living creatures, and let birds fly above the earth across the expanse of the heavens." So God created the great sea creatures and every living creature that moves, with which the waters swarm, according to their kinds, and every winged bird according to its kind. And God saw that it was good. And God blessed them, saying, "Be fruitful and multiply and fill the waters in the seas, and let birds multiply on the earth." And there was evening and there was morning, the fifth day. And God said, "Let the earth bring forth living creatures according to their kinds - livestock and creeping things and beasts of the earth according to their kinds." And it was so. And God made the beasts of the earth according to their kinds and the livestock according to their kinds, and everything that creeps on the ground according to its kind. And God saw that it was good. Then God said, "Let us make man in our image, after our likeness. And let them have dominion over the fish of the sea and over the birds of the heavens and over the livestock and over all the earth and over every creeping thing that creeps on the earth." So God created man in his own image, in the image of God he created him; male and female he created them. And God blessed them. And God said to them, "Be fruitful and multiply and fill the earth and subdue it, and have dominion over the fish of the sea and over the birds of the heavens and over every living thing that moves on the earth." And God said, "Behold, I have given you every plant yielding seed that is on the face of all the earth, and every tree with seed in its fruit. You shall have them for food. And to every beast of the earth and to every bird of the heavens and to everything that creeps on the earth, everything that has the breath of life, I have given every green plant for food." And it was so. And God saw everything that he had made, and behold, it was very good. And there was evening and there was morning, the sixth day.
 
    -- Gen 1:1-31
 
 .. note:: While reading this longer passage, we want to dwell on the characteristics of the divine Creator. These features say a great deal about the Builder and allow us to know him more deeply.
 
 #. God created the world out of nothing.
-#. The building began from the firmament-heaven rather than from the
+#. Building began with the vault of heaven rather than with the
    foundation -- unlike what we would normally expect.
 #. The first days are about ordering space (light, heaven, earth),
    and the next ones about filling that space (heavenly bodies,
@@ -116,7 +79,7 @@ St. Augustine said: 'You have made us for yourself, and our hearts are
 restless until they rest in you.' There is in us a certain unnamed
 longing. Let us read:
 
-    Men of Athens, I perceive that in every way you are very religious.
+    So Paul, standing in the midst of the Areopagus, said: "Men of Athens, I perceive that in every way you are very religious.
     For as I passed along and observed the objects of your worship,
     I found also an altar with this inscription: 'To an unknown god.'
     What therefore you worship as unknown, this I proclaim to you.
@@ -128,9 +91,11 @@ longing. Let us read:
     face of the earth, having determined allotted periods and the
     boundaries of their dwelling place, that they should seek God,
     and perhaps feel their way toward him and find him.
-    Yet he is actually not far from each one of us.
+    Yet he is actually not far from each one of us, for 'In him we live
+    and move and have our being'; as even some of your own poets have said,
+    'For we are indeed his offspring.'"
 
-   -- Acts 17:22-27
+   -- Acts 17:22-28
 
 - When do I experience most strongly the sense that there is something
   more than what I have known so far?
@@ -184,7 +149,7 @@ a call:
 
    -- 1 Kgs 19:7-8
 
-**The Apostles (Mt 4:18-22)**
+**The Apostles (Mt 4:18-20)**
 
     While walking by the Sea of Galilee, Jesus saw two brothers,
     Simon, who is called Peter, and Andrew his brother, casting a net
@@ -192,7 +157,7 @@ a call:
     'Follow me, and I will make you fishers of men.'
     Immediately they left their nets and followed him.
 
-   -- Mt 4:18-22
+   -- Mt 4:18-20
 
 Let us reflect together:
 
@@ -223,12 +188,12 @@ more than we ask or imagine:
     glory in the Church and in Christ Jesus throughout all generations,
     forever and ever. Amen.
 
-   -- Eph 3:14-20
+   -- Eph 3:14-21
 
 - How do I travel most often? By planning everything from beginning to
   end, or by leaving space for spontaneity?
 - What do I follow more often -- intuition or precise instructions?
-  What does that come from?
+  Why is that?
 - When was the last time something surprised me in faith?
 - What is my experience of God, who did infinitely more than I asked
   or understood?
@@ -249,7 +214,7 @@ our whole life is a journey that can be described as a kind of return
 home. Yet God remains for us not only the one who created a place for us
 to live. Let us read:
 
-    He was in the world.
+    He was in the world, and the world was made through him, yet the world knew him not. He came to his own home, and his own people received him not. But to all who received him, who believed in his name, he gave power to become children of God; who were born, not of blood nor of the will of the flesh nor of the will of man, but of God. And the Word became flesh and dwelt among us, full of grace and truth; we have beheld his glory, glory as of the only Son from the Father.
 
    -- Jn 1:10-14
 

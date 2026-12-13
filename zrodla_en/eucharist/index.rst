@@ -8,9 +8,9 @@ Place of the first retreat:
 Place of writing:
     Archdiocese of Katowice
 Target group:
-    Parish oasis, from pre-oasis to formation before 3rd degree
+    Parish oasis, from pre-oasis up to formation before the 3rd degree
 Retreat description:
-    The theme of the retreat was born from the observation of trends in the local community regarding the attendance of participants at the Eucharist preceding group meetings on Friday evening. Therefore, we undertook an attempt to deepen the topic not from the liturgical-technical side but in the community dimension. This dictated three themes: Eucharist as a meeting, as food and union. An important experiential element of these retreats was the preparation of bread by individual groups with their own hands. As part of the "cheerful evening" we kneaded the dough, and at night each group had a designated time to bake bread during which one of the group meetings took place. Thanks to this, participants understood the simplicity of this food, as well as the issue of "leaven". During Sunday breakfast, each group broke their bread with others.
+    The theme of the retreat arose from observing a trend in the local community concerning participants' attendance at the Eucharist that preceded the group meetings on Friday evenings. So we tried to explore the topic not from the liturgical and technical side but in its community dimension. This determined three areas: the Eucharist as a meeting, as food and as union. An important experiential element of this retreat was that each group made bread with its own hands. During the "fun evening" we kneaded the dough, and at night each group had an assigned time to bake its bread, after which one of the group meetings took place. Thanks to this, participants came to understand the simplicity of this food, as well as the matter of "leaven". At Sunday breakfast each group shared its bread with the others.
 
 .. only:: html
 

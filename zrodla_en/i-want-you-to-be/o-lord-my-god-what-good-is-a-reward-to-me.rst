@@ -1,20 +1,20 @@
-Meeting 2 — "O Lord God, what good is a reward to me?"
+Meeting 2 - "O Lord God, what good is a reward to me?"
 ******************************************************
 
 .. tags:: content|desires|Desires, content|discernment|Discernment, content|gods-will|God's will, content|hope|Hope, method|text-work|Text work, method|sharing-questions|Sharing questions, type|formative|Formative
 
-Goal of the meeting + introduction for the facilitator
+Goal of the meeting + introduction for the animator
 ======================================================
 
-The goal of the meeting is to become convinced that my desires are important and I do not have to hide them from anyone. We want to see in Abram's attitude, who says to God with resentment “O Lord God, what good is a reward to me?”, something good and beautiful, because true. Our desires tell us a lot about ourselves. They are important for others, important for God. The meeting requires you to find your own experiences in this topic and the conviction that faith is alive when we do not try to pretend in prayer to be different than we are outside of it - in this way you lead your group to the content of the Sunday meeting. A strong line is constituted by the story of Abram - do not skip fragments from the Book of Genesis. The outline has many sharing questions and this character also gives the tone to the whole meeting.
+The goal of the meeting is to become convinced that my desires are important and I do not have to hide them from anyone. In the attitude of Abram, who says reproachfully to God “O Lord God, what good is a reward to me?”, we want to see something good and beautiful, because it is true. Our desires tell us a lot about ourselves. They are important for others, important for God. The meeting requires you to find your own experiences of this topic and to be convinced that faith is alive when we do not try to pretend in prayer to be different from who we are outside it - in this way you lead your group toward the content of the Sunday meeting. The story of Abram is the backbone - do not skip the passages from the Book of Genesis. The outline has many sharing questions, and this gives the whole meeting its character.
 
-.. note:: If 7 people participate in the meeting with the facilitator, it means that trying to implement the outline cover to cover will contain 210 statements of people. Assuming that each lasts a minute, it will be twice the time for the meeting. Approach this reasonably!
+.. note:: If 7 people, including the animator, take part in the meeting, going through the outline from cover to cover would mean 210 individual answers. Assuming each takes a minute, that is twice the time available for the meeting. Be sensible about it!
 
 
 Introduction
 ============
 
-Abram decided to leave his land and wander. Sometimes we reduce choice to one, short act - as if life were mathematics or a computer program in which things do not change. St. Augustine will say, however, that "Having chosen once, I must constantly choose". Life is a series of choices, and each choice will give birth to subsequent ones. It is no different with Abram. He stands with Lot before the choice whether to go together or separate. When they choose to go separately, they have to choose who goes where…
+Abram decided to leave his land and set out. Sometimes we reduce choice to one short act - as if life were mathematics or a computer program in which things do not change. St. Augustine, however, says: "Having chosen once, I must keep on choosing." Life is a series of choices, and each choice gives rise to the next. It is no different with Abram. He and Lot face the choice of whether to go on together or part ways. When they choose to go separately, they have to choose who goes where…
 
 Let's read:
 
@@ -32,7 +32,7 @@ We discussed this passage during the conference. Such certainty and trust in God
 Consolations and desolations
 ============================
 
-The question is whether it comes out like this "by accident", or because "we are clumsy" or because it should be so. We can have different private opinions on this subject and discuss until dawn. Let's try to look into the Holy Scripture:
+The question is whether this happens "by accident", because "we are clumsy", or because this is how it should be. We can have different private opinions on this subject and discuss until dawn. Let's try to look into the Holy Scripture:
 
 Let's read:
 
@@ -57,7 +57,7 @@ Let's read:
 
 * God leads in "paths of righteousness", but despite this, immediately in the next line there is talk of the "valley of the shadow of death". What does such a juxtaposition in the psalm suggest?
 
-The valley of the shadow of death can be part of the Lord's way. Moreover, it can be the right path. Reflexively, often when we experience it, we attribute it to someone's fault (ours - because we pray too little, Satan's - because he wants to attack us). Of course, it can be so. However, the valley of the shadow of death can simply be a dark valley - a less cheerful place through which we want to pass. The important thing is that with our Shepherd.
+The valley of the shadow of death can be part of the Lord's way. Moreover, it can be the right path. When we go through it, we often reflexively blame someone for it (ours - because we pray too little, Satan's - because he wants to attack us). Of course, it can be so. However, the valley of the shadow of death can simply be a dark valley - a less cheerful place through which we want to pass. What matters is that we go through it with our Shepherd.
 
 Let's read:
 
@@ -65,37 +65,37 @@ Let's read:
 
     -- Isa 55:6
 
-* If He allows, does it mean that sometimes He does not allow?
+* If He lets Himself be found, does that mean that sometimes He doesn't?
 
 * God wants to be "near and far", wants to "speak and be silent" - how do you understand this?
 
-The time of consolation and the time of desolation (as St. Ignatius of Loyola calls them) is something natural in faith. Faith is not and cannot be a streak of joyful elations and dancing in honor of God. The time of desolations and consolations come and go like waves (sine wave). St. Ignatius of Loyola in point 322 of the Spiritual Exercises writes about desolations like this:
+The time of consolation and the time of desolation (as St. Ignatius of Loyola calls them) is something natural in faith. Faith is not and cannot be an unbroken string of joyful raptures and dancing in God's honor. Times of desolation and consolation come and go like waves (a sine wave). In no. 322 of the Spiritual Exercises, St. Ignatius of Loyola writes about desolation as follows:
 
-   | It is for three principal reasons that we find ourselves desolate.
+   | The principal reasons why we find ourselves desolate are three:
    |
-   | The first is because we are tepid, slothful, or negligent in our spiritual exercises; and so through our faults spiritual consolation withdraws from us.
+   | The first is, because of our being tepid, lazy or negligent in our spiritual exercises; and so through our faults, spiritual consolation withdraws from us.
    |
-   | The second, to try us and see how much we are and how much we extend ourselves in His service and praise without such payment of consolations and great graces.
+   | The second, to try how much we are worth and how far we will extend ourselves in His service and praise without such pay of consolations and great graces.
    |
-   | The third, to give us true acquaintance and knowledge, that we may interiorly feel that it is not ours to get or keep great devotion, intense love, tears, or any other spiritual consolation, but that all is the gift and grace of God our Lord, and that we may not build a nest in a thing not ours, raising our intellect into some pride or vainglory, attributing to ourselves devotion or the other things of the spiritual consolation.
+   | The third, to give us true acquaintance and knowledge, that we may interiorly feel that it is not ours to get or keep great devotion, intense love, tears, or any other spiritual consolation, but that all is the gift and grace of God our Lord, and that we may not build a nest in a thing not ours, raising our intellect into some pride or vainglory, attributing to us devotion or the other things of the spiritual consolation.
 
-One could simplify the second and third reason: God with His silence also wants to tell us something.
+The second and third reasons could be put simply: through His silence, too, God wants to tell us something.
 
 * Are there matters in which God seems to be silent? How do you react to this?
 
-* Which of the three reasons of St. Ignatius seems to take place in your life most often, and which rarest? Why?
+* Which of the three reasons of St. Ignatius seems to apply in your life most often, and which least often? Why?
 
 * Can you determine what state you are in now?
 
-* On what basis do you assess at what stage you are?
+* How do you judge what stage you are at?
 
 
 The cry of desire
 =================
 
-.. warning:: key place of the meeting
+.. warning:: key point of the meeting
 
-Abram standing at the crossroads convinced of God's blessing going after him definitely experiences consolation. Is there also desolation in him?
+Abram, standing at the crossroads and convinced that God's blessing goes with him, is clearly experiencing consolation. Is there also desolation in him?
 
 Let's read:
 
@@ -103,21 +103,21 @@ Let's read:
 
     -- Gen 15:1-3
 
-Abram receives assurance of a "very great reward". Normally when we hear such news there is joy in us, a spontaneous cry of joy. Abram's tone is different - he answers dryly, maybe with slight reproach. The vision of a great reward is secondary to him - he uses the opportunity to demand the promise given to him. Such texts are read "simply". Let's think about it a while longer:
+Abram receives assurance of a "very great reward". Normally when we hear such news there is joy in us, a spontaneous cry of joy. Abram's tone is different - he answers dryly, maybe with slight reproach. The vision of a great reward is secondary to him - he uses the opportunity to remind God of the promise made to him. It is easy to read such texts at face value. Let's think about it a while longer:
 
-* If such a situation took place between people, that someone hands someone an expensive gift, and the recipient instead of thanking reproaches the lack of another gift - how would we assess this?
+* If something like this happened between people - someone hands over an expensive gift and the recipient, instead of saying thank you, complains about not getting a different one - what would we think of it?
 
-* Abram does not "mince words" in his grievance - what does this testify to?
+* Abram does not "mince words" in his grievance - what does this show?
 
-Abram feels so close with God that he "allows himself" to express his feelings without filtering them through what is "appropriate" and what is not. He allows what lies at the bottom of his heart to speak through him.
+Abram feels so close to God that he "allows himself" to express his feelings without filtering them through what is "appropriate" and what is not. He allows what lies at the bottom of his heart to speak through him.
 
-.. note:: For information: We will consider a similar thought tomorrow, but in a different version - positive. Being on familiar terms with God is not only the ability to be angry with him, but it is also Sarah's laughter at His words.
+.. note:: FYI: we will reflect on a similar idea tomorrow, but in a different, positive light. Being on familiar terms with God means not only being able to be angry with Him, but also Sarah's laughter at His words.
 
-* What is the desire to have a descendant for Abram?
+* What does the desire for an heir mean to Abram?
 
-* What is the transfer of inheritance to the servant proposed by Abram?
+* What does Abram's proposal to leave his inheritance to a servant mean?
 
-Transferring the inheritance to the servant is an expression of lack of faith that he will have a son. Abram wants to make a decision, wants to know where he stands, organize the reality around him. Abram tells God: I am starting to arrange my life assuming that I will not satisfy this desire of the heart.
+Leaving the inheritance to a servant expresses a lack of faith that he will have a son. Abram wants to make a decision, to know where he stands, to put the reality around him in order. Abram tells God: I am starting to arrange my life on the assumption that this desire of my heart will not be fulfilled.
 
 Let's read:
 
@@ -125,15 +125,15 @@ Let's read:
 
     -- Gen 12:1-2
 
-* When does this fragment take place relative to Abram's reproach about the lack of a descendant? (earlier)
+* When does this passage take place relative to Abram's reproach about the lack of a descendant? (earlier)
 
-Abram knew the promise given by God. However, this did not prevent him from "screaming out" to God that he is waiting for it, and even fears that it will not be fulfilled.
+Abram knew the promise God had given him. Yet this did not stop him from "shouting out" to God that he was waiting for it, and even feared it would not be fulfilled.
 
 * Is there a temptation in me to pretend before God in desolation that everything is ok? Where does it come from?
 
 * Have you ever told God what lies at the bottom of your heart? What is difficult about this?
 
-Abram broke through, spontaneously turned to God with who he is and what he carried in himself. He did not think about whether God would reproach him "after all I do so much for you Abram!". This is the best possible way to use the time of desolation. Desires can be whispered to God, can be screamed out - it is not worth keeping them in oneself.
+Abram overcame his reserve and spontaneously came to God as he was, with everything he carried inside. He did not worry whether God would throw it back at him: "But Abram, I do so much for you!" This is the best possible way to use a time of desolation. Desires can be whispered to God or shouted out - there is no point keeping them bottled up.
 
 
 My desires
@@ -149,11 +149,11 @@ Let's read:
 
 * Do you have this restlessness of heart in you? How do you recognize it?
 
-Our ultimate desire is to know God face to face. This will be the place where we will find peace. What our path to this place will be is already a wildly more individual matter. Abram's wandering is a time in which he could learn what is really important to him. He experienced a lot - he saw a distant land about which he had only heard before, he gathered immense wealth, surrounded himself with a loving family. Something, however, remained in him still unsatisfied - the desire to have a son.
+Our ultimate desire is to know God face to face. This will be the place where we will find peace. What our path there looks like is a far more individual matter. Abram's wandering is a time in which he could learn what is really important to him. He experienced a lot - he saw a distant land about which he had only heard before, he gathered immense wealth, surrounded himself with a loving family. Yet something in him still remained unfulfilled - the desire to have a son.
 
-Desolation moves us to set off - it is an experience of some lack that we want to satisfy. It gives us courage, makes us want change, and change is chances. St. Augustine sees our dynamic of faith precisely in this restlessness.
+Desolation moves us to set off - it is an experience of some lack that we want to fill. It gives us courage and makes us want change, and change means opportunity. It is precisely in this restlessness that St. Augustine sees the dynamism of our faith.
 
-Wandering creates a space to find an answer to the question of what is important to me. A believing man is a searching man.
+Wandering creates a space to find an answer to the question of what is important to me. A believer is a seeker.
 
 * Do I think about my desires at all? Am I aware of them?
 
@@ -169,15 +169,15 @@ Let's read:
 
 * What did the mother of the sons of Zebedee ask for?
 
-* Why do you think the Evangelist puts it in such a way?
+* Why do you think the Evangelist puts it this way?
 
-The mother asked about trivial things. Jesus sees that this is not really what she means and asks the question straight out.
+The mother made a request, but did not say plainly what it was. Jesus sees that this is not really what she means and asks the question straight out - only then does the mother voice her request.
 
 * What is the difference between a "whim" and a desire?
 
-* How do you deal with distinguishing your desires from whims?
+* How do you go about telling your desires apart from whims?
 
-Jesus sees that often we do not know what to ask for, so He Himself pulls out of us what lies in the depths of the heart.
+Jesus sees that often we do not know what to ask for, so He Himself draws out of us what lies deep in our hearts.
 
 Let's read:
 
@@ -185,19 +185,19 @@ Let's read:
 
     -- Jn 5:6-7
 
-* What is the fundamental problem of this man?
+* What is this man's basic problem?
 
 * Why does Jesus ask him about something "obvious"?
 
-* Has anyone ever reached into your deep desires? Who?
+* Has anyone ever reached your deepest desires? Who?
 
-Your desires are important. They are important for God, they are important for the Church, they should be important for You and Your loved ones. But for them to be important in all these spaces, you must give a chance to know them. This means that you yourself should be able to name them.
+Your desires are important. They are important for God, they are important for the Church, they should be important for you and your loved ones. But for them to matter in all these areas, you have to give others a chance to get to know them. This means that you yourself should be able to name them.
 
-.. note:: Facilitator, this is a place where we are waiting for your testimony, e.g. that the Church does not impose on you how you serve in it, but listens to your desires and allows you to discern according to them and your talents.
+.. note:: Animator, this is where we expect your testimony, e.g. that the Church does not impose on you how you serve in it, but listens to your desires and allows you to discern according to them and your talents.
 
-Let's do a simple exercise individually together. Let's take a piece of paper and divide it into 4 areas: God, Church, loved ones, myself. Let's write down our own desires that are related to each of these areas. Let's try to have at least one everywhere. I promise that we will not share what we wrote.
+Let's do a simple exercise together, each on our own. Let's take a piece of paper and divide it into 4 areas: God, Church, loved ones, myself. Let's write down our own desires that are related to each of these areas. Let's try to have at least one in each area. I promise that we will not share what we wrote.
 
-* Did you manage to enter a desire into each of the fields?
+* Did you manage to write a desire in each field?
 
 * Where was it easiest for you?
 
@@ -208,7 +208,7 @@ Let's do a simple exercise individually together. Let's take a piece of paper an
 * If you want - you can share your desire with the group
 
 
-The promise — our reaction
+The promise - our reaction
 ==========================
 
 Let's read:
@@ -221,17 +221,17 @@ Let's read:
 
 * How did Abram react to God's words? What does this mean for you?
 
-We read that "Abram believed", but a moment later we see his question "How am I to know that I shall possess it?". Abram is still himself! He believes that he will have a son, but he firmly wants to know what about the next agreement. He does not have an attitude of "it will be somehow" or "I don't know what it's about, but I'm going". He treats God's promise seriously so he wants to know what's what.
+We read that "Abram believed", but a moment later we see his question "How am I to know that I shall possess it?". Abram is still himself! He believes that he will have a son, but he firmly wants to know what about the next part of the deal. He does not take the attitude of "it'll work out somehow" or "I don't know what it's about, but I'm going". He takes God's promise seriously, so he wants to know what's what.
 
-* How do you recognize that you are on the road realizing your desires?
+* How do you know that you are on a path that leads to fulfilling your desires?
 
-* Do you have experience of such concrete posing of questions to God?
+* Have you ever put such concrete questions to God?
 
 
 Application
 ===========
 
-For many of us, such an attitude of posing concrete, life, pragmatic questions to God is constantly in the sphere of some "breaking through to them". Maybe only Abram, who is a "flesh and blood guy", had such an approach, but other biblical figures no longer had such courage?
+For many of us, putting concrete, down-to-earth, practical questions to God is still something we have to "push ourselves" to do. Maybe only Abram, a "flesh-and-blood guy", had that approach, and other biblical figures lacked such courage?
 
 Let's read:
 
@@ -247,7 +247,7 @@ Two applications:
 
 * Name one moment in your life where this question was missing
 
-.. note:: Facilitator prepare yourself to give a testimony about this here. Maybe you have experience in your life of moments in which you went in faith "by the force of inertia". The author of this outline asked God for several weeks whether he should accept being a godfather and did not hear an answer. Everything changed when he asked God: "assuming I agree - how will you help me so that it is for Your glory?".
+.. note:: Animator, be ready to give your testimony on this here. Perhaps you have experienced moments in your life when you walked in faith "by inertia". The author of this outline asked God for several weeks whether he should accept being a godfather and did not hear an answer. Everything changed when he asked God: "assuming I agree - how will you help me so that it is for Your glory?".
 
 
 Summary and application
@@ -255,15 +255,15 @@ Summary and application
 
 Let's read:
 
-    “The man who wishes to understand himself thoroughly — and not just in accordance with immediate, partial, often superficial, and even illusory standards and measures of his being — he must with his unrest, uncertainty and even his weakness and sinfulness, with his life and death, draw near to Christ. He must, so to speak, enter into him with all his own self, he must ‘appropriate’ and assimilate the whole of the reality of the Incarnation and Redemption in order to find himself. If this profound process takes place within him, he then bears fruit not only of adoration of God but also of deep wonder at himself. How precious must man be in the eyes of the Creator, if he ‘gained so great a Redeemer’,”
+    “The man who wishes to understand himself thoroughly — and not just in accordance with immediate, partial, often superficial, and even illusory standards and measures of his being — must with his unrest, uncertainty and even his weakness and sinfulness, with his life and death, draw near to Christ. He must, so to speak, enter into him with all his own self, he must ‘appropriate’ and assimilate the whole of the reality of the Incarnation and Redemption in order to find himself. If this profound process takes place within him, he then bears fruit not only of adoration of God but also of deep wonder at himself. How precious must man be in the eyes of the Creator, if he ‘gained so great a Redeemer’.”
 
-    -- Redemptor Hominis
+    -- Redemptor Hominis 10
 
-At the evening prayer today there will be an opportunity for such turning to God. Let us pray for each other, so that we do not hide our unrest, uncertainty, weakness and sinfulness but tell Jesus directly about our desires.
+Tonight's evening prayer will give us a chance to turn to God like this. Let us pray for each other, so that we do not hide our unrest, uncertainty, weakness and sinfulness but tell Jesus directly about our desires.
 
-Let the application from this meeting be writing down specific desires in a notebook.
+As the application of this meeting, write down your specific desires in a notebook.
 
-At the end of the prayer the facilitator reads a fragment:
+At the end of the prayer the animator reads this passage:
 
     "For I know the plans I have for you, says the Lord, plans for welfare and not for evil, to give you a future and a hope. Then you will call upon me and come and pray to me, and I will hear you. You will seek me and find me; when you seek me with all your heart."
 

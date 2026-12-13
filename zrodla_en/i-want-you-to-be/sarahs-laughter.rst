@@ -1,20 +1,20 @@
-Meeting 3 — Sarah's Laughter
+Meeting 3 - Sarah's Laughter
 ****************************
 
 .. tags:: content|truth|Truth, content|hope|Hope, content|gods-will|God's will, content|desires|Desires, method|text-work|Text work, method|sharing-questions|Sharing questions, type|formative|Formative
 
-Goal of the meeting - introduction for the facilitator
-======================================================
+Goal of the meeting - introduction for the animator
+===================================================
 
-We are after a significant part of the retreat, so we can summarize certain things, while emphasizing that they have not finished yet and we encourage to squeeze out as much as possible at the end. We look from the side at Abraham, who no longer really believes that his wife can gift him with a son. The story we are about to present is really a beautiful story about God's fidelity. Here are the most important contents we want to convey to the participants:
+We are well into the retreat, so we can sum up certain things, while stressing that it isn't over yet and encouraging everyone to make the most of the time that is left. We look on at Abraham, who no longer really believes that his wife can give him a son. The story we are about to present is in fact a beautiful story of God's faithfulness. Here are the main points we want to convey to the participants:
 
 * If you want to have a true relationship with God - you must be yourself, there is no other option. With all your ideas, with your temperament and character, with sadness and disappointments.
 
 * Pretending to be pious before God makes no sense. You are worthy enough to be yourself before Him.
 
-* A relationship based on truth gives benefits. It is not worth building it on fear.
+* A relationship based on truth pays off. It is not worth building it on fear.
 
-* God is faithful to the promises made.
+* God is faithful to His promises.
 
 
 Prayer
@@ -34,7 +34,7 @@ Introduction
 
 * What did we talk about at yesterday's meeting?
 
-* In what moment of Abraham's life are we currently?
+* At what point in Abraham's life are we now?
 
 
 The art of laughing before God
@@ -50,13 +50,13 @@ Let's read:
 
 * What could this behavior mean for God? How did He react?
 
-*"Is anything too hard for the Lord?"* This question from God makes us realize how hugely His perspective exceeds ours and how the category of "impossible" is completely absent in God's plan of salvation. The path of faith, to which God invites the patriarchs, relies not on man, but on the almighty God. It is He who "laughs" last.
+*"Is anything too hard for the Lord?"* This question from God makes us realize how far His view surpasses ours and how the category of "impossible" is completely absent in God's plan of salvation. The path of faith, to which God invites the patriarchs, relies not on man, but on the almighty God. It is He who "laughs" last.
 
 * Do I sometimes feel amused/confused by God's ideas? Why?
 
-* When do I have such moments when I am not able to believe Him 100%?
+* When do I have moments when I can't believe Him 100%?
 
-No matter how old we are, how much we have gone through with God and how much we have known Him. It may seem to us that our relationship after crossing a certain "degree of familiarity" will remain at the same stable level and nothing will surprise us. And yet, God likes to astonish and does it in quite a good style. There is nothing to defend against, it is worth being so surprised.
+No matter how old we are, how much we have been through with God and how well we have come to know Him. It may seem to us that our relationship after crossing a certain "degree of familiarity" will remain at the same stable level and nothing will surprise us. And yet God likes to astonish us, and does it in style. There is no need to resist; such surprises are worth it.
 
 **Temperament in faith**
 
@@ -68,25 +68,25 @@ We talked about identity, desires, searching for oneself. All this is greatly in
 
 * What is the difference between character and temperament?
 
-Character can be tempered, developed etc. Temperament is a thing independent of us, it is a genetic matter (innate emotional type), which is not subject to moral assessment (character yes).
+Character can be tempered, developed etc. Temperament does not depend on us; it is a matter of genetics (an innate emotional type) and is not subject to moral judgment (character is).
 
-One can do a small activating form here (if you care about time you can briefly present these four types yourself), in which the main role will be played by 4 main types of temperament: choleric, melancholic, sanguine, phlegmatic. One can divide into 4 groups, each has one temperament to characterize on a piece of paper. The facilitator confronts our knowledge based on their knowledge taken from information assigned to each temperament in the materials at the end of the outline.
+You can do a short activity here (if you are short of time, you can briefly present the four types yourself) built around the 4 main temperament types: choleric, melancholic, sanguine, phlegmatic. The group can split into 4 teams, each describing one temperament on a sheet of paper. The animator then checks what they came up with against the descriptions of each temperament in the materials at the end of the outline.
 
 * How can temperament influence my spiritual life?
 
 * How is it reflected in a direct relationship with God?
 
-* Is there such a temptation in me to pretend before God (e.g. in prayer) to be more "pious". I stand on my toes, force myself to be exalted, despite the fact that I fall, to feel more "whitened"?
+* Am I tempted to pretend before God (e.g. in prayer) to be more "pious"? Do I stand on tiptoe, force myself up even though I keep falling, so as to feel more "whitewashed"?
 
 If I do not admit my sinfulness/weakness before God, I will never be able to truly experience His love.
 
-* Do I sometimes have such an impression that I cannot be fully myself before God? Why?
+* Do I sometimes feel that I cannot be fully myself before God? Why?
 
-* Do I feel worthy enough before God to speak totally honestly with him, to be myself with all my faults and virtues? Why yes/no?
+* Do I feel worthy enough before God to speak totally honestly with Him, to be myself with all my faults and virtues? Why yes/no?
 
-* Could we even risk the statement that God cares more about truth than piety? What does this mean to me?
+* Could we even venture to say that God cares more about truth than about piety? What does this mean to me?
 
-I am like this and not different not without reason. He did not create me like this for me to pretend to be someone else before Him. What temperament, character - such a relationship with God. If I am very sensitive, what is the sense of pretending before God (which of course does not exempt us from working on ourselves, it should result from this admission), that nothing moves me? The relationship with God is a reflection of the truth about us.
+I am the way I am for a reason. He did not create me this way so that I would pretend to be someone else before Him. As my temperament and character are, so is my relationship with God. If I am very sensitive, what is the point of pretending before God that nothing moves me (which of course does not exempt us from working on ourselves - that work should flow from this honest admission)? The relationship with God is a reflection of the truth about us.
 
 
 Sodom and Gomorrah
@@ -98,23 +98,23 @@ Let's read:
 
     -- Gen 18:16-33
 
-We see what results from such truth. God and Abraham are at such a degree of familiarity that it is He who comes to Abraham to explain His plans. At the same time, it is a conversation that teaches Abraham fatherly responsibility. God reckons with the child's opinion. And he is not thoughtless, has his own opinion, is brave and can discuss with class.
+We see what comes of such truthfulness. God and Abraham are so close that God Himself comes to Abraham to explain His plans. At the same time, it is a conversation that teaches Abraham fatherly responsibility. God takes His child's opinion into account. And Abraham is no fool: he has his own opinion, he is brave and he can argue with class.
 
-* What first sentence did God say to himself? Why?
+* What was the first thing God said to Himself? Why?
 
-* What did the bargaining look like on Abraham's part? Why did he do it? Does something shock us in this exchange of sentences? What?
+* What did the bargaining look like on Abraham's part? Why did he do it? Does anything in this exchange shock us? What?
 
 * How does God behave towards him?
 
-* Can I imagine myself in a similar conversation with God? How often do I argue/exchange my different opinion with God?
+* Can I imagine myself in a similar conversation with God? How often do I argue with God / tell Him I disagree?
 
 * What do these conversations look like?
 
-* Do I know how to maintain class in such situations? (Class is class, but sometimes we seriously need to throw something out of ourselves. And that is not bad.)
+* Can I keep my class in such situations? (Class is all very well, but sometimes we really need to get something off our chest. And that is not bad.)
 
 * What do quarrels with other people look like for me? How do I behave then?
 
-God kept his word, because ultimately, God destroys the city, but Lot, the only righteous one who lived there, leaves Sodom and survives.
+God kept His word: in the end He destroys the city, but Lot, the only righteous one who lived there, leaves Sodom and survives.
 
 
 God is faithful. Let God surprise you.
@@ -130,7 +130,7 @@ Let's read:
 
 25 years - the first promise when he was 75, but in fact the desire to have a son was already rooted in him earlier. At this moment he is 100 years old.
 
-* What meaning did the birth of a son have for Abraham?
+* What did the birth of a son mean for Abraham?
 
 * Why did they name the child Isaac?
 
@@ -138,15 +138,15 @@ Let's read:
 
 Again the motif of laughter appears. Sarah refers to it, but this time it is the laughter of happiness and joy, which she experienced giving birth to a son. Sarah said: *God has made laughter for me; every one who hears will laugh over me* (Gen 21:6). Isaac is "God's smile" to Sarah.
 
-* In what way can we describe God fulfilling promises?
+* How can we describe God as one who fulfills His promises?
 
 * What promises in my life have been fulfilled?
 
 * What does keeping promises towards God and another person look like for me?
 
-* What am I waiting for at the given moment? For the fulfillment of what promise?
+* What am I waiting for right now? For the fulfillment of what promise?
 
-God is not indifferent to the given word. Sometimes for some reason He makes us wait a little longer (well e.g. 25 years), but when He promises, He always fulfills. We trust and believe that He will do it in the most appropriate time for us (regardless of how ridiculous everything seems). And thanks to such waiting, we have a chance to learn many things.
+God does not take His word lightly. Sometimes, for some reason, He makes us wait a little longer (say, 25 years), but when He promises, He always delivers. We trust and believe that He will do it at the best time for us (however absurd everything may seem). And thanks to such waiting, we have a chance to learn many things.
 
 
 About tastes, novelties and stepping out of the comfort zone.
@@ -158,19 +158,19 @@ About tastes, novelties and stepping out of the comfort zone.
 
 * How do I understand the sentence "Sometimes you have to let yourself be surprised by God"?
 
-* Were there such moments in my life when I felt surprised by God? What kind?
+* Have there been moments in my life when God surprised me? What were they?
 
-* What spaces in my life are exceptionally blocked? What am I afraid of? (You can use the table to print at the end of the outline at this moment and talk about your limitations.)
+* Which areas of my life are especially blocked? What am I afraid of? (At this point you can use the printable table at the end of the outline and talk about your limitations.)
 
-* Were there such situations when I missed something great, only because I could not leave the space/situation in which I feel comfortable? How did I feel then?
+* Have there been situations when I missed out on something great just because I could not leave a place/situation in which I feel comfortable? How did I feel then?
 
-* What limitations would I like to overcome? What would it give me at all?
+* What limitations would I like to overcome? What would it actually give me?
 
 * What new thing in matters of faith have I tasted recently? How did it taste, what did it give me?
 
-* What do I like to do? What are the spaces in my life that exceptionally attract/fascinate me? In what way would I like to develop them?
+* What do I like to do? Which areas of my life especially attract/fascinate me? In what way would I like to develop them?
 
-* Does what I do make me and people around better?
+* Does what I do make me and the people around me better?
 
 * What would I like to change after the retreat?
 
@@ -178,22 +178,22 @@ About tastes, novelties and stepping out of the comfort zone.
 Summary
 =======
 
-We leave the summary in the hands of the participants. Everyone can choose one thing that exceptionally struck them/stuck in their memory/liked and explain it.
+We hand the summary over to the participants. Each can choose one thing that especially struck them / stuck in their memory / they liked, and explain it.
 
 
 Testimonies
 ===========
 
-This part of the meeting is intended for personal testimonies from the retreat of the facilitator and participants. If you want, you can lengthen it at the expense of shortening other parts of the outline.
+This part of the meeting is for personal testimonies about the retreat from the animator and the participants. If you want, you can lengthen it at the expense of shortening other parts of the outline.
 
 
 Application
 ===========
 
-Invent and write down one thing that I want to change/that I would like to experience in the coming week after the retreat.
+Think of and write down one thing that I want to change / would like to experience in the first week after the retreat.
 
 
 Prayer
 ======
 
-Prayer of praise with a request for abundant fruits of the retreat. Psalm 103 can be used.
+Prayer of praise, asking for abundant fruit from the retreat. Psalm 103 can be used.

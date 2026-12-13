@@ -1,20 +1,20 @@
 United
 ######
 
-Creation time:
+Time of creation of outlines:
     Spring 2020
 Place of the first retreat:
     The whole world
-Place of creation:
-    Gliwice Diocese
+Place of creation of outlines:
+    Gliwice diocese
 Target group:
     Open retreat for people aged 14 and over
-Description:
+Description of the retreat:
     Online retreat organized during the restrictions on public gatherings due to the COVID-19 pandemic.
 
 .. only:: html
 
-    .. rubric:: Table of Contents
+    .. rubric:: List of group meeting outlines
 
 .. toctree::
    with-one-heart-and-one-voice.rst

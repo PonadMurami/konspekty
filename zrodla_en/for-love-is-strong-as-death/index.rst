@@ -10,7 +10,7 @@ Place of writing:
 Target group:
     Light-Life Movement communities in the region + invited guests
 Retreat description:
-    Retreat organized in response to feedback from surveys of previous trips to organize a retreat about love. The Diakonia decided to take up this topic despite its very general nature. One of our basic assumptions was not to allow "drifting on the topic" — hence relying entirely on the "Song of Songs" as a guarantee that the retreat would have a clear axis. The possibility of multi-layered interpretation of this book allowed us to naturally adapt the content to the age of participants in a given small group (e.g. in younger groups there was no developed naturalistic interpretation). This retreat is basically working on a process because we were not able to predict how the book would lead us in the life context of our participants.
+    The retreat was organized in response to survey feedback from previous retreats, which asked for a retreat about love. The Diakonia decided to take up this topic despite its very general nature. One of our basic assumptions was not to let ourselves "drift around the topic" — hence we based the whole retreat on the "Song of Songs" as a guarantee that it would have a clear axis. Because this book can be interpreted on many levels, we could naturally adapt the content to the age of the participants in each small group (e.g. in younger groups the naturalistic interpretation was not developed). This retreat is essentially process work, because we could not predict where the book would lead us in the life context of our participants.
 
 .. only:: html
 

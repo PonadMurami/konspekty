@@ -3,31 +3,31 @@ Meeting 3 — Passover
 
 .. tags:: content|eucharist|Eucharist, content|time|Time, content|gods-will|God's will, content|jewish-traditions|Jewish traditions, method|text-work|Text work, method|image-work|Image work, method|group-work|Group work, type|mystagogical|Mystagogical
 
-Introduction for the facilitator
-================================
+Introduction for the animator
+=============================
 
-The meeting concerns **presence**. The main topic is divided into three parts: pilgrimage, rite of passage and presence. We want to start with temporariness and pilgrimage, which we experienced building tents. Further, every end of a stage and beginning of a new one is connected with a rite of passage. Colloquially we say "something ends, and something begins". We want to talk about this. At the end we want to set participants in the seder and indicate where they are currently.
+The meeting is about **presence**. The main theme is divided into three parts: pilgrimage, rite of passage and presence. We want to start with the temporariness and pilgrimage we experienced while building the tents. Next, the end of every stage and the beginning of a new one is connected with a rite of passage. As we commonly say, "something ends and something begins". We want to talk about this. Finally, we want to place the participants within the seder and show them where they are now.
 
 Introduction
 ============
 
-We are approaching the peak point of the retreat, which will be the Seder experienced in connection with the Eucharist. We started the retreat by exploring the Sukkot holiday, and then before lunch we listened to a conference about Passover. Our meeting will be a joint exploration of this topic.
+We are approaching the high point of the retreat: the Seder celebrated together with the Eucharist. We began the retreat by exploring the feast of Sukkot, and then, before lunch, we listened to a talk about Passover. In our meeting we will explore this theme together.
 
-- What did I take for myself from the conference?
+- What did I take away for myself from the talk?
 - What have I discovered at the retreat so far?
 
 Pilgrimage
 ==========
 
-Currently it is difficult for us to think about temporariness in the context of dwelling. Our culture and customs, as well as climate condition that our buildings are built on strong foundations from durable materials. We create cities and agglomerations from concrete, steel and glass.
+Nowadays it is difficult for us to think of a home as something temporary. Our culture and customs, as well as our climate, mean that our buildings stand on solid foundations and are made of durable materials. We build cities and conurbations of concrete, steel and glass.
 
-The experience of Sukkot - Feast of Tabernacles - shows us that it does not always have to be so. A tent/hut, in its construction, is not built from durable materials. We experienced this ourselves building our tent from wood and fabrics. Its constitution reminds Jews and now us of temporariness.
+The experience of Sukkot - the Feast of Booths - shows us that it does not always have to be this way. A tent or booth is not built of durable materials. We experienced this ourselves when we built our tent of wood and fabric. Its very structure reminds the Jews, and now us too, of temporariness.
 
-.. note:: Some of us live in Silesia - a place where awareness of the fleetingness of life was present every day. Most of the society knew perfectly well that today's descent of someone from the family may be their last. All rescuers have similar experience. This experience once common currently becomes more distant.
+.. note:: Some of us live in Silesia - a place where people were aware every day of how fragile life is. Most people knew perfectly well that a family member's shift down the mine today might be their last. Rescue workers of all kinds have a similar experience. What was once a common experience is now becoming more distant.
 
-- What are my first associations with temporariness?
+- What do I first associate with temporariness?
 
-Temporariness does not have to refer to mediocrity or a product of "worse" parameters, but can speak of the way, stages, possibility of quick change of place. From the perspective of faith such temporariness is close to us - it is **pilgrimage**.
+Temporariness does not have to mean shoddiness or a product of "inferior" quality; it can speak of a journey, of stages, of being able to change place quickly. From the perspective of faith, this kind of temporariness is familiar to us - it is **pilgrimage**.
 
 Let us read:
 
@@ -35,13 +35,13 @@ Let us read:
 
     -- Mt 8:18-22
 
-- How do I interpret the fragment “Jesus said to him, ‘Foxes have holes, and birds of the air have nests; but the Son of man has nowhere to lay his head.’”
+- How do I understand the words “Jesus said to him, ‘Foxes have holes, and birds of the air have nests; but the Son of man has nowhere to lay his head.’”
 
-Pilgrimage is a feature of a believing person and concerns both the physical, social and spiritual sphere. We accept the sentence about being pilgrims usually without resistance. Often however it is so that we want to pilgrimage, meaning be in motion, but at the same time we would like nothing to change.
+Being a pilgrim is a mark of a believer, and it concerns the physical, social and spiritual spheres alike. We usually accept the statement that we are pilgrims without any objection. Often, however, we want to be pilgrims, that is, to be on the move, while at the same time wanting nothing to change.
 
-.. note:: Animator, it is worth considering whether you do not have a short example from your life to tell here.
+.. note:: Animator, consider whether you have a short example from your own life to share here.
 
-*The animator takes out character cards. We get to know each character, after which for each of them we ask a question, applying changes directly to the card using a marker.*
+*The animator takes out the character cards. We get to know each character, and then for each of them we ask a question, marking changes directly on the card with a marker.*
 
 .. list-table::
    :widths: 40 60
@@ -51,12 +51,12 @@ Pilgrimage is a feature of a believing person and concerns both the physical, so
 
        Jan Nowak
 
-       **Age**: 15 years
+       **Age**: 15
        **Motto**: “a lot of things interest me…”
        **Interests**: a bit of football and volleyball
-       **Parish**: since last year lector
+       **Parish**: reader since last year
 
-     - ☑  Channel deep prayer
+     - ☑  Deep prayer channel
 
        ☐  “After the Word” channel for married couples
 
@@ -70,7 +70,7 @@ Pilgrimage is a feature of a believing person and concerns both the physical, so
 
        ☑  Confirmed – Dominican channel for youth
 
-       ☐  Prayer ANGELUS live
+       ☐  ANGELUS prayer live
 
        ☐  Word of God for today
 
@@ -84,12 +84,12 @@ Pilgrimage is a feature of a believing person and concerns both the physical, so
 
        Elżbieta Wiśniewska
 
-       **Age**: 64 years
-       **Motto**: “I am retired, full-time grandma”
-       **Interests**: garden
-       **Parish**: Margaretka Apostolate, Rosary Rose,
+       **Age**: 64
+       **Motto**: “I'm retired, a full-time grandma”
+       **Interests**: gardening
+       **Parish**: Margaretka Apostolate, Living Rosary circle,
 
-     - ☑  Channel deep prayer
+     - ☑  Deep prayer channel
 
        ☑  “After the Word” channel for married couples
 
@@ -103,7 +103,7 @@ Pilgrimage is a feature of a believing person and concerns both the physical, so
 
        ☑  Confirmed – Dominican channel for youth
 
-       ☑  Prayer ANGELUS live
+       ☑  ANGELUS prayer live
 
        ☑  Word of God for today
 
@@ -117,12 +117,12 @@ Pilgrimage is a feature of a believing person and concerns both the physical, so
 
        Mateusz Nowakowski
 
-       **Age**: 31 years
-       **Motto**: “Corporate is my fairy tale”
-       **Interests**: anime and manga, board RPGs, philosophical eastern currents
-       **Parish**: A week ago for the first time on my own for years I was in confession
+       **Age**: 31
+       **Motto**: “Corporate life is my thing”
+       **Interests**: anime and manga, tabletop RPGs, Eastern philosophies
+       **Parish**: A week ago I went to confession of my own accord for the first time in years
 
-     - ☐  Channel deep prayer
+     - ☐  Deep prayer channel
 
        ☐  “After the Word” channel for married couples
 
@@ -136,7 +136,7 @@ Pilgrimage is a feature of a believing person and concerns both the physical, so
 
        ☐  Confirmed – Dominican channel for youth
 
-       ☐  Prayer ANGELUS live
+       ☐  ANGELUS prayer live
 
        ☐  Word of God for today
 
@@ -150,12 +150,12 @@ Pilgrimage is a feature of a believing person and concerns both the physical, so
 
        Leon Jeziorański
 
-       **Age**: 45 years
-       **Motto**: “I work for the family, have a wife and two children”
+       **Age**: 45
+       **Motto**: “I work for my family, I have a wife and two kids”
        **Interests**: sports cars
        **Parish**: extraordinary minister of Holy Communion for 10 years
 
-     - ☑  Channel deep prayer
+     - ☑  Deep prayer channel
 
        ☑  “After the Word” channel for married couples
 
@@ -169,31 +169,31 @@ Pilgrimage is a feature of a believing person and concerns both the physical, so
 
        ☐  Confirmed – Dominican channel for youth
 
-       ☐  Prayer ANGELUS live
+       ☐  ANGELUS prayer live
 
        ☑  Word of God for today
 
        ☐  St Charbel_offical
 
-.. note:: This exercise assumes simplification of the complexity of human paths. Perhaps it is worth mentioning this to the group if the animator considers that not everyone might understand this and there will be fear of "labeling" people. Persons in the exercise are invented.
+.. note:: This exercise simplifies the complexity of people's paths. It may be worth mentioning this to the group if the animator thinks that not everyone will understand it and that there may be a fear of "pigeonholing" people. The people in the exercise are fictional.
 
-- If this person asked You as a mentor, what subscription changes would you advise this person? (Important: we want to advise directly the given person. We do not take into account other family members)
+- If this person asked you, as a mentor, for advice, what changes to their subscriptions would you suggest? (Important: we want to advise this particular person directly. We do not take other family members into account.)
 
-Subscriptions are a nice modern image of the way (although often anti-way, because we subscribe to a lot, but it is harder to unsubscribe). Maybe it is time to abandon one of Your subscriptions/tents to go further?... In which tent have you sat too long?...
+Subscriptions are a nice modern image of a journey (though often of an anti-journey, because we subscribe to a lot, but find it harder to unsubscribe). Perhaps it is time to leave one of your subscriptions/tents behind in order to move on?... In which tent have you stayed too long?...
 
-- What comes easier to You in spiritual life: entering something or exiting?
-- When was the last time you reviewed your subscriptions (literally and figuratively)?
-- What have you recently given up in spiritual life?
+- What comes more easily to you in the spiritual life: going into something or coming out of it?
+- When did you last review your subscriptions (literally and figuratively)?
+- What have you recently given up in your spiritual life?
 - How did you feel about it?
 
-Passover of Jesus Christ is the central moment of our faith. Imitating Him cannot ignore this aspect - we must be "passing through". It must be so close to us as to define us. As Christians we become in life Homo Paschalis.
+The Passover of Jesus Christ is the central moment of our faith. Following him cannot leave this aspect out - we must be people "passing over". It must be so close to us that it defines us. As Christians, already in this life we become Homo Paschalis.
 
 Rite of passage
 ===============
 
-Looking at the people to whom we proposed ending a subscription or adding a new one, through this action, they finished a certain stage in their life. Now at our suggestion they will have access to other content. From now on began another stage in their activity on YouTube, and we were participants of the rite of passage, in which they independently modified the list of channels they subscribe to. It is a kind of passage - a new stage.
+The people for whom we suggested cancelling a subscription or adding a new one have, through this action, closed a certain stage of their lives. Now, following our suggestion, they will have access to different content. A new stage of their activity on YouTube has begun, and we took part in a rite of passage in which they themselves changed the list of channels they subscribe to. It is a kind of passage - a new stage.
 
-In indigenous tribes the concept of "rite of passage" is very strongly connected with staging, i.e. with ceremonial ending of a certain stage and beginning of a new one. In our culture we more often use the term "ceremony". It was no different with Jesus.
+In indigenous tribes the idea of a "rite of passage" is very closely tied to stages of life, that is, to the solemn ending of one stage and beginning of a new one. In our culture we more often use the word "ceremony". It was no different with Jesus.
 
 Let us read:
 
@@ -201,23 +201,23 @@ Let us read:
 
     -- Jn 2:1-11
 
-Jesus directly refers to the "hour" which has not yet come - the moment of entering the path of being recognized as performing miracles, and thus, also gathering crowds around himself and teaching.
+Jesus refers directly to the "hour" that has not yet come - the moment when he would set out on the path of being recognized as a miracle worker, and so also of gathering crowds around him and teaching.
 
-- Looking at the group: What stages of life path do we probably have in common in our group?
+- Looking at the group: what stages of life's journey do we probably have in common?
 
-Ceremonies are not pure theory for us. We experience them. What our ceremonies come to mind first when we think about it? Let's share this.
+Ceremonies are not just theory for us. We experience them. Which of our own ceremonies come to mind first when we think about this? Let's share them.
 
-- What thoughts accompanied this period and this decision?
+- What thoughts accompanied that period and that decision?
 
-However, that is not all. Hence the question to which let's answer ourselves.
+But that is not all. So here is a question for each of us to answer privately.
 
-- Is there such a rite/ceremony that I perform when I am alone?
+- Is there a rite/ceremony that I perform when I am alone?
 
-The idea of a ceremony without an "audience" at first glance seems unintuitive - most canonical ceremonies are a public act. Therefore let's try to deepen it:
+At first glance the idea of a ceremony without an "audience" seems counterintuitive - most canonical ceremonies are public acts. So let's go deeper:
 
-- What ceremony is it? What is its purpose? Does it have a religious character? Does it bring me closer to God, or maybe it has only a human character and makes me feel better?
+- What ceremony is it? What is its purpose? Is it religious? Does it bring me closer to God, or is it purely human and simply makes me feel better?
 
-To summarize this part and indicate that both customs are needed let's read fragments:
+To sum up this part and show that both kinds of custom are needed, let's read these passages:
 
     And passing along by the Sea of Galilee, he saw Simon and Andrew the brother of Simon casting a net in the sea; for they were fishermen. And Jesus said to them, “Follow me and I will make you become fishers of men.” And immediately they left their nets and followed him. And going on a little farther, he saw James the son of Zebedee and John his brother, who were in their boat mending the nets. And immediately he called them; and they left their father Zebedee in the boat with the hired servants, and followed him.
 
@@ -225,21 +225,21 @@ To summarize this part and indicate that both customs are needed let's read frag
 
 and:
 
-    And he went up on the mountain, and called to him those whom he desired; and they came to him. And he appointed twelve, to be with him, and to be sent out to preach
+    And he went up into the hills, and called to him those whom he desired; and they came to him. And he appointed twelve, to be with him, and to be sent out to preach
 
     -- Mk 3:13-14
 
-The presented examples and description of the biblical scene show ceremonies as an external sign, accented for the community. However, a mature Christian does not use only this way. By performing individual rites/signs and gestures they themselves stimulate their heart. The rite of ceremony turns our mind/heart towards God, and this is the essence.
+The examples given and the biblical scenes show ceremonies as an outward sign, emphasized for the sake of the community. A mature Christian, however, does not rely on this way alone. By performing personal rites, signs and gestures, they stir up their own heart. The rite of a ceremony turns our mind and heart towards God, and that is what matters most.
 
-.. note:: If it was necessary to skip a selected part the fragment below can be omitted. This element has an informative character (facilitates understanding part of the seder) and not sharing.
+.. note:: If part of the meeting has to be skipped, the section below can be left out. It is meant to inform (it helps to understand part of the seder) rather than for sharing.
 
-The rite of passage will accompany us during the solemn seder supper.
-Of many rites and rituals we would like to point to 4 cups that we will raise.
+A rite of passage will accompany us during the solemn seder supper.
+Of the many rites and rituals, we would like to point to the 4 cups we will raise.
 
 
 First cup – Kiddush
-    | solemn blessing over the holiday
-    | “I will bring you out” – refers to the exit of Israelites
+    | solemn blessing of the feast
+    | “I will bring you out” – refers to the Exodus of the Israelites
 
 Second cup – Maggid
     | drunk after telling the story of the exodus from Egypt.
@@ -251,25 +251,25 @@ Third cup – Birkat Hamazon
 
 Fourth cup – Hallel
     | ending the seder, accompanied by hymns and thanksgiving prayers.
-    | “I will take you” – emphasizes making a covenant between God and Israel.
+    | “I will take you” – stresses the making of the covenant between God and Israel.
 
-Rites of passage will allow us to give the proper accent and **persist in presence - here and now.**
+Rites of passage will help us put the emphasis in the right place and **remain present - here and now.**
 
 Presence
 ========
 
-Today we will experience the memorial of Passover. The literal translation is "to pass over". We have already talked a lot about "passing". Jews however have a wonderful intuition - the feast of "passing over" they celebrate... sitting at the table - one could say "very statically" as for "passing". This is not lack of consistency or comfort!
+Today we will celebrate the memorial of the Passover. The word literally means "to pass over". We have already talked a lot about "passing". But the Jews have a wonderful intuition - they celebrate the feast of "passing over"... sitting at the table - "very static", one might say, for a "passing". This is not inconsistency or a matter of comfort!
 
-Staging is not an "unpleasant necessity". Conscious choice of where one is now enables us to dedicate our heart, time, mind to it. We can be present in our passing. This is what the seder table is.
+Moving through stages is not an "unfortunate necessity". Consciously choosing where we are now allows us to devote our heart, time and mind to it. We can be present in our passing. That is what the seder table is.
 
-- What moves in me the awareness that faith is very concrete, and not symbolic: brothers and sisters are next to me, we really eat a meal, sometimes wine spills on the tablecloth, particles from matzah fly onto the plate, and horseradish squeezes out tears?
-- In what way can we be better present at our tables?
+- What does it stir in me to realize that faith is very concrete, not merely symbolic: brothers and sisters are beside me, we really eat a meal, sometimes wine spills on the tablecloth, crumbs of matzah fall onto the plate, and horseradish brings tears to our eyes?
+- How can we be more present at our tables?
 
-With our heart we are too often somewhere else than we are with our body. The concreteness of the table, as a place of experiencing faith makes it a "school of not-running-away". A place from which no part of us wants to run away to another is called a "spiritual home".
+Too often our heart is somewhere other than where our body is. The concreteness of the table, as a place where faith is lived, makes it a "school of not running away". A place from which no part of us wants to run off somewhere else is called a "spiritual home".
 
-.. note:: The animator distributes pawns of small houses/tents, and then pulls out a map on the table. And gives a moment to get acquainted with the map.
+.. note:: The animator hands out small house/tent pawns and then lays a map out on the table, giving everyone a moment to look at it.
 
-We have prepared for You a map of the land of spirituality. We do not aspire to capture here all possible subtleties of human spirituality. We think however that some of us will be able to find themselves in it already.
+We have prepared a map of the land of spirituality for you. We do not aim to capture all the possible subtleties of human spirituality here. But we think that some of us will already be able to find ourselves on it.
 
 .. image:: mapa_duchowosci.jpg
    :align: center
@@ -277,39 +277,39 @@ We have prepared for You a map of the land of spirituality. We do not aspire to 
 
 Let's ask:
 
-- Where is currently the "place of Your dwelling"? Put your tent there
+- Where is "the place where you live" right now? Put your tent there
 
-.. note:: Every place on the map is good - not only "strong places", which are signed.
+.. note:: Every place on the map is good - not only the labelled "strong places".
 
-*When everyone has done the exercises.*
+*When everyone has done the exercise.*
 
 - How do you feel here? How long have you been here?
 
-If we are pilgrim people then let's check if we have always lived in this place, or if it was different once.
+If we are a pilgrim people, let's check whether we have always lived in this place or whether it used to be different.
 
 - In what places did you once find a spiritual home? Put your tent there.
 
-*When everyone has done the exercises.*
+*When everyone has done the exercise.*
 
-- What did doing this exercise give You?
-- What do you see looking at the map?
+- What did this exercise give you?
+- What do you see when you look at the map?
 
-Let's look now at where we once had our spiritual shelters and where we live now. Let's look where the others placed their houses/tents. This path and diversity is a **gift of community**. Having gratitude in oneself for this and taking this fact as a challenge let's try to face the question:
+Now let's look at where we once had our spiritual shelters and where we live now. Let's look at where the others have placed their houses/tents. This journey and this diversity are a **gift of the community**. Grateful for this, and taking it as a challenge, let's try to face the question:
 
-- In what way can we help each other experience Seder and Eucharist well being close to each other, present for each other?
+- How can we help one another to celebrate the Seder and the Eucharist well, being close to one another and present for one another?
 
-.. centered:: **Pilgrimage in spiritual life does not mean lack of home or place of stopping. In the approach we talked about, it is deep presence and rootedness in places that are not our ultimate goal.**
+.. centered:: **Pilgrimage in the spiritual life does not mean having no home or no place to stop. In the sense we have been talking about, it is a deep presence and rootedness in places that are not our final destination.**
 
 Haggadah
 ========
 
-Today we will experience Seder. During Seder Ariel - our guest from Israel - will tell the Haggadah - a story about how God leads us through history. This is the fulfillment of one of the most important tasks of a pious believer according to:
+Today we will celebrate the Seder. During the Seder, Ariel - our guest from Israel - will tell the Haggadah - the story of how God leads us through history. This fulfils one of the most important duties of a devout believer, in keeping with:
 
     And you shall **tell** your son on that day, ‘It is because of what the Lord did for me when I came out of Egypt.’
 
     -- Ex 13:8
 
-Every believer is to tell. We want to learn this and become part of it. Therefore we will meet after the Meditation of the Word of God to tell the Haggadah as a group. Let each of us choose either their favorite fragment of the History of Salvation, or one of the proposals below. Let's try to make it so that everyone has a different one.
+Every believer is meant to tell the story. We want to learn to do this and become part of it. That is why we will meet after the Meditation of the Word of God to tell the Haggadah as a group. Let each of us choose either a favourite passage from the History of Salvation or one of the suggestions below. Let's try to make sure everyone has a different one.
 
 #. Creation of the world [Gen 1]
 #. God's promise to Abram [Gen 15]
@@ -323,17 +323,17 @@ Every believer is to tell. We want to learn this and become part of it. Therefor
 
 - What did you choose?
 
-Let's establish now the order of people who will tell (according to the order of appearance in the Holy Scripture).
+Now let's agree on the order in which people will speak (following the order in which the stories appear in Holy Scripture).
 
-We go to the Meditation of the Word of God with this selected fragment (everyone with a different one). We want to first meet with the Word with our heart. Our later Haggadah thanks to this will not be technical storytelling, but proclamation. Proclamation not of what God did once, but of what He does for us.
+We go to the Meditation of the Word of God with the passage we have chosen (each of us with a different one). First we want to encounter the Word with our heart. Thanks to this, our Haggadah later on will not be a mechanical retelling but a proclamation. A proclamation not of what God once did, but of what he does for us.
 
 Summary
 =======
 
-We went through 3 topics in our meeting today: Pilgrimage, Ritual and Presence. Haggadah is the best possible application of these contents. It is:
+Today in our meeting we went through 3 themes: Pilgrimage, Ritual and Presence. The Haggadah is the best possible way to put all this into practice. It is:
 
-#. Showing others stages of the History of Salvation (Pilgrimage)
-#. Telling is not "casual", but has an official way (Ritual)
-#. It is a living meeting and finding time for oneself (Presence)
+#. Showing others the stages of the History of Salvation (Pilgrimage)
+#. The telling is not done "in passing", but in a set, formal way (Ritual)
+#. It is a living encounter and making time for one another (Presence)
 
 .. centered:: **Let us be storytellers!**

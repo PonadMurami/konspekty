@@ -20,7 +20,7 @@ inner freedom can become for someone an invitation to 'join' this road.
 
 During the meeting we work in two dynamics.
 
-The first consists in bringing closed boxes. During the meeting you will
+The first involves bringing in closed boxes. During the meeting you will
 open them one by one and take objects out of them -- **without comment**.
 Each object will have a slip of paper attached to it, but its content is
 not read until the very end. In this way we want to awaken in the
@@ -42,17 +42,17 @@ Retreats have their high points. At our retreat the first one is already
 behind us -- the evening adoration.
 
 - What are you taking with you from that experience?
-- How did you find yourself in such an obvious 'stagedness' of the vigil,
-  where you nevertheless decided on your own when to move forward?
+- How did you get on with the vigil being so openly divided into 'stages',
+  where it was you yourself who decided when to move on?
   (Alef)
 
 Must a climax be 'built up,' 'prepared,' and unfolded gradually over
 many hours of entering the topic? Not necessarily. We did not need long
-preparation. Sometimes it is actually easier to enter depth ad hoc than
+preparation. Sometimes it is actually easier to go deep ad hoc than
 by building expectations.
 
 *The animator opens 'box 1' and takes out a set of cups and some tea.
-On them there is a covered note: 'Alef meeting'.*
+On them is a covered label: 'Alef meeting'.*
 
 - How do you prefer to experience important things -- with preparation
   or simply 'just like that'?
@@ -62,12 +62,12 @@ Bet
 
 Besides prayer, we also had a conference.
 
-- What in what Kasia said is closest to me? Why?
+- What of what Kasia said is closest to me? Why?
 
 *The animator takes a sheet of paper and draws the letter Bet.*
 
-The letter Bet is a tent. This tent is open. It is good to have in
-ourselves readiness to meet what comes to us. Yet we also see in it
+The letter Bet is a tent. This tent is open. It is good to be
+ready to meet whatever comes to us. Yet we also see in it
 an 'active' openness: action so that there is more 'with us,' 'within.'
 One could picture this not so much as opening the
 door on the left side of the letter wider so that someone may come to us,
@@ -88,7 +88,7 @@ Let us read:
    -- Is 54:1-3
 
 *The animator opens 'box 2' and takes out a tent-building set.
-On it there is a covered note: 'Traveling'.*
+On it is a covered label: 'Traveling'.*
 
 - What is your space?
 - What widening of your space has taken place recently?
@@ -99,7 +99,7 @@ history of faith. God gradually leads us from a small scale to a large
 scale, but he constantly returns to this readiness to 'widen the heart':
 
     I run in the path of your commandments,
-    for you have set my heart free.
+    for you will broaden my heart.
 
    -- Ps 119:32
 
@@ -112,7 +112,7 @@ For example:
    Promised Land.
 #. **[national scale]** Many cities and settlements bring joy and peace,
    but God awakens the desire for identification with a nation.
-   Therefore David and Solomon build the temple.
+   Therefore David prepares and Solomon builds the temple.
 #. **[scale of humanity]** The Chosen People are a blessing for the
    world, but God wants people of every language to be united.
    Therefore Jesus founds the Church.
@@ -132,7 +132,7 @@ of each believer.
           the ecumenical movement widens our thinking about the Church,
           and so on. The animator should choose examples closest to them.
 
-- What do you learn from the person who widened their heart?
+- What do you learn from this example of the widening of the heart?
 
 Let us read:
 
@@ -151,12 +151,12 @@ give space and those who receive it. That means that those 'others'
 are us.
 
 *The animator opens 'box 3' and takes out a set of various seeds,
-from small to large. On them there is a covered note: 'Scale'.*
+from small to large. On them is a covered label: 'Scale'.*
 
 Our widening
 ============
 
-Let us read such a thesis:
+Let us read the following thesis:
 
 *If Alef answers the question 'why?', then Bet tells us 'how?'*
 
@@ -168,8 +168,8 @@ Bet says that we can be intermediaries only when we have in ourselves
 curiosity about what lies beyond the horizon, when we are not too
 attached to anything. We must know how to be in between.
 
-- What is difficult in widening thinking?
-- What is difficult in widening the heart?
+- What is difficult about widening our thinking?
+- What is difficult about widening the heart?
 - How are those two different for you?
 
 Let us return to Abram.
@@ -181,13 +181,15 @@ Let us read:
     of you a great nation, and I will bless you and make your name great,
     so that you will be a blessing. I will bless those who bless you,
     and him who dishonors you I will curse, and in you all the families
-    of the earth shall be blessed.' And Abram was very rich in livestock,
-    in silver, and in gold.
+    of the earth shall be blessed.' (...) And Abram took Sarai his wife,
+    and Lot his brother's son, and all their possessions that they had
+    gathered, and the people that they had acquired in Haran, and they
+    set out to go to the land of Canaan.
 
-   -- Gen 12:1-3; 13:2
+   -- Gen 12:1-3, 5
 
 *The animator opens 'box 4' and inside there is peat.
-On it there is a covered note: 'Hope'.*
+On it is a covered label: 'Hope'.*
 
 There is not a single word there about conflict, compulsion, or escape.
 He was not being persecuted. He was wealthy. Ur was one of the most
@@ -211,9 +213,9 @@ someone who trusts that what is ahead will be even better than what
 exists now.
 
 *The animator opens 'box 5' and takes out a sheet with a text.
-On it there is a covered note: 'reconstruction'.*
+On it is a covered label: 'Reconstruction'.*
 
-Let us try to face this. In the conference, Kasia spoke to us about
+Let us try to face this. At the conference, Kasia spoke to us about
 certain names of God that could be called communal. Let us now look
 at three additional names referring more to an individual relationship.
 
@@ -225,25 +227,27 @@ Let us read:
     and looked, and behold, behind him was a ram, caught in a thicket
     by his horns. And Abraham went and took the ram and offered it up as
     a burnt offering instead of his son. So Abraham called the name of
-    that place 'The Lord will provide.'
+    that place 'The Lord will provide'; as it is said
+    to this day, 'On the mount of the Lord it shall be provided.'
 
    -- Gen 22:12-14
 
 **Jireh -- The Lord provides.**
-The meaning 'The Lord sees' or 'The Lord provides' has deep sense in the
-context of this story.
+'The Lord sees' or 'The Lord provides'. The second translation has a deep
+meaning in the context of this story.
 
 Let us read:
 
     Moses made Israel set out from the Red Sea, and they went into the
     wilderness of Shur. They went three days in the wilderness and found
     no water. When they came to Marah, they could not drink the water of
-    Marah because it was bitter. And the people grumbled against Moses,
+    Marah because it was bitter; therefore it was named Marah. And the people grumbled against Moses,
     saying, 'What shall we drink?' And he cried to the Lord, and the Lord
     showed him a log, and he threw it into the water, and the water
-    became sweet. There the Lord made for them a statute and a rule.
-    And he said, 'If you will diligently listen to the voice of the Lord
-    your God, and do that which is right in his eyes, I will put none of
+    became sweet. There the Lord made for them a statute and a rule, and there he tested them,
+    saying, 'If you will diligently listen to the voice of the Lord
+    your God, and do that which is right in his eyes, and give ear to his commandments and keep
+    all his statutes, I will put none of
     the diseases on you that I put on the Egyptians, for I am the Lord,
     your healer.' Then they came to Elim, where there were twelve springs
     of water and seventy palm trees, and they encamped there by the water.
@@ -271,7 +275,7 @@ A worried nation needs a sign in order to be sure of God's presence,
 and receives the announcement that God will be among them.
 
 *The animator opens 'box 6' and takes out a bandage.
-On it there is a covered note: 'The One who provides'.*
+On it is a covered label: 'The One who provides'.*
 
 In this way we have spoken today about seven names of God:
 Elohim (God), YHWH (I Am), Adonai (Lord), El Shaddai (Almighty),
@@ -281,7 +285,7 @@ Jireh (Provider), Rapha (Healer), Emmanuel (God with us).
 - What does using many of them give you?
 
 Let us now do an exercise. Open your notebook to page 42.
-Draw a scale on a line, marking 0 years on the left and your present age
+Let us add a scale to the line, marking 0 years on the left and your present age
 on the right. Now let us think about when we came to know a given
 'aspect of God.' 'Came to know' in the biblical sense!
 
@@ -293,7 +297,7 @@ Let us read:
    -- Hos 6:6
 
 *The animator opens 'box 7' and takes out a slice of good bread.
-On it there is a covered note: 'Experience'.*
+On it is a covered label: 'Experience'.*
 
 In the Hebrew original, the word *da'at*, translated as 'knowledge,'
 means an integration of knowledge, relationship, experience, and action.
@@ -311,18 +315,18 @@ God, is becoming more spacious.
 - What do you take for yourself from what you see before you
   when you look at the line?
 - How did you react in the past to changes in your image of God?
-- What can we do so as not to concretize our spirituality as though it
-  were already finished?
+- What can we do so as not to set our spirituality in concrete,
+  treating it as 'finished'?
 
 Care for space
 ==============
 
 *The animator tears off the slips from the objects lying on the table.
 All of them except three. The group is given a little time to react
-spontaneously. If someone on their own removes the missing three slips,
+spontaneously. If someone on their own removes the remaining three slips,
 let it happen.*
 
-Let us not abdicate concern for the space around us -- both the space
+Let us not abdicate responsibility for the space around us -- both the space
 already entrusted to us and the space that will still be entrusted to us.
 Let us not sit in our own Ur of the Chaldeans. Let us allow ourselves to
 be led into new areas that are waiting for us. Space is not only square

@@ -1,67 +1,67 @@
-Meeting 1. - City of my heart
-******************************
+Meeting 1 - The City of My Heart
+********************************
 
 .. tags:: content|identity|Identity, content|desires|Desires, content|maturity|Maturity, method|spatial-activity|Spatial activity, method|text-work|Text work, type|integrative|Integrative
 
 Goal
 ====
 
-Explaining the concept of the city and the purpose of its construction, becoming aware of the hierarchy of values in our life, what amazes and fascinates us.
+To explain the idea of the city and why we are building it; to become aware of the hierarchy of values in our lives, of what fills us with wonder and passion.
 
 Prayer
 ======
 
-Led by the animator, a request for openness of heart and mind.
+Led by the animator: asking for open hearts and minds.
 
 Introduction
 ============
 
-Today, at the beginning of this retreat time, we want to reflect on our passions, on what amazes us, what distinguishes us from the crowd. Building a city will help us with this, which will be one of the important places of the retreat.
+Today, at the beginning of this retreat, we want to reflect on our passions, on what fills us with wonder, on what makes us stand out from the crowd. This will be helped by building a city, which will be one of the key places of the retreat.
 
-The city is...
-==============
+A City Is...
+============
 
-* What does the city remind you of?
+* What do you associate a city with?
 
 * Do you all live in a city?
 
-* Do you have experiences of a different life?
+* Have you experienced a different way of life?
 
-A city is primarily created by people. They decide about its life, about the rhythm in which life flows in it. A city is events that take place in it, which are public or quite private. A city is also places - places we strive for, where we are, work, rest. Usually it is associated - especially compared to the countryside - with haste, noise, fast pace of life, many unknown people passing by, traffic jams... At the same time, the city opens up greater perspectives for its inhabitants - better access to schools, universities, work, better communication (buses), greater development opportunities (from the countryside to university only those who really care will commute; the desire to learn can develop in those from the city who, due to "herd instinct", will go to university only in the 2nd or 3rd year, people from the countryside would then be "at a loss" (because e.g. parents said that if they don't want to study now, they won't go at all, but will work), which does not mean they cannot have their own passions or don't need them - they need them even more!), a kind of "easier start". This also imposes a certain obligation - so as not to go completely crazy, passions are needed, things that allow us to forget about all this running around.
+A city is made above all by people. It is they who shape its life and the rhythm at which life goes on in it. A city is the events that take place in it, whether public or entirely private. A city is also places - places we head for, where we spend time, work and rest. It is usually associated - especially compared with the countryside - with hurry, noise, a fast pace of life, crowds of strangers passing by, traffic jams... At the same time, a city opens up greater prospects for its inhabitants - better access to schools, universities and jobs, better transport (buses), more opportunities for growth (from the countryside, only those who really care will commute to university; in city people who went to university just because everyone else did, the desire to learn may only develop in their 2nd or 3rd year, while people from the countryside would then "lose out" (because, for example, their parents said that if they don't want to study now, they won't study at all, but will go to work) - which does not mean that they cannot have passions of their own or do not need them - they need them even more!), a kind of "easier start". This also brings a certain obligation - so as not to go completely crazy, we need passions, things that let us forget all the rushing around.
 
-My city is...
+My City Is...
 =============
 
-   The city - as a space of dwelling - is an area of struggle with the quality of one's own life. To think city... is among other things: to think about distinguished places, nooks, quiet corners of first and next loves (that is, also to ask about the presence and maturity of love in our life); to think about the repeatedly traveled road to school (that is, to ask about the timeliness and depth of one's own knowledge, the ability to understand what is happening around); to think about paths traveled to friends (that is, to ask about one's own openness and ability to maintain relationships with others); to see the daily route to work (thus to ask about one's vocation, about the meaning of toil, about the attitude of service); to also think one's home (so to reflect on the baggage with which one goes through life, to consider the meaning hidden in everyday details and meetings that build the home); to think one's own or city library (that is, to ask about windows to the world, about the quantity and quality of one's spiritual journeys); to think the temple (thus to ask about the source of the meaning of life, about one's own sensitivity to the sacred); to think shops (that is, to ask about one's own hungers, about resistance to manipulation, about participation in the chochol dance of the consumer lifestyle); to also think cafes, parks, cinemas (that is, to ask about the level of one's free time). To think city is to think labyrinths and the transience of one's existence embedded in a collective context.
+   The city – as a space for dwelling – is an arena of struggle for the quality of one's own life. To think the city... means, among other things: to think of special places, nooks, quiet corners of first and later loves (that is, also to ask about the presence and maturity of love in our life); to think of the way to school, walked so many times (that is, to ask how up to date and how deep one's knowledge is, how well one understands what is going on around); to think of the paths taken to visit friends (that is, to ask about one's own openness and ability to sustain relationships with others); to see the daily route to work (and so to ask about one's vocation, about the meaning of toil, about an attitude of service); also to think one's home (and so to reflect on the baggage one carries through life, to ponder the meaning hidden in everyday little things and in the encounters that build a home); to think one's own library or the city library (that is, to ask about windows onto the world, about the number and quality of one's spiritual journeys); to think the church (and so to ask about the source of life's meaning, about one's own sensitivity to the sacred); to think the shops (that is, to ask about one's own hungers, about resistance to manipulation, about joining in the mindless, trance-like dance of the consumer lifestyle); also to think the cafés, parks and cinemas (that is, to ask about the quality of one's free time). To think the city is to think the labyrinths and the passing away of one's existence, set in a collective context.
 
-   -- Krzysztof Maliszewski -- Pedagogically man dwells
+   -- Krzysztof Maliszewski -- Pedagogically Man Dwells
 
-.. note:: Prepare copies of the above fragment for each participant in advance
+.. note:: Prepare copies of the above passage for each participant in advance
 
-Each of us has our own city. It is created by people, places, events particularly important to us, our passions, interests, desires...
+Each of us has a city of our own. It is made up of people, places and events that are especially important to us, our passions, interests, desires...
 
-Visualizing this truth will be building the city - we will place houses there representing everything that is important to us.
+We will illustrate this truth by building the city - we will place little houses in it representing everything that is important to us.
 
-* What is important to me in the context of what I read?
+* What is important to me in the light of what I have read?
 
-* What is important to me and at the same time characteristic, distinguishing from others, such "only mine"? Arrange these things from the article according to your hierarchy, write 1 next to what is most important to you, etc.
+* What is important to me and at the same time characteristic of me, setting me apart from others, something "just mine"? Rank the things from the article according to your own hierarchy: write 1 next to what is most important to you, etc.
 
-* Why exactly is this important to me? Share your order.
+* Why is this particular thing important to me? Share your ranking.
 
-It is worth reflecting on these questions. The answers to them determine our identity, make us who we are, distinguish us from others. They give flavor to our life. This sentence probably applies most to our fascinations, what makes us feel that we are living fully, that we are happy. Let's separate them from our everyday life. Today let's focus only on them.
+It is worth reflecting on these questions. Our answers to them shape our identity, make us who we are and set us apart from others. They give our life its flavor. This is probably most true of our fascinations, of what makes us feel fully alive and happy. Let's set them apart from our everyday life. Today let's focus only on them.
 
 * Do you have any passions, fascinations? Special places?
 
-Let's write them on cards-houses, so we can use them later when building the city - places, people, events, etc., that determine who we really are.
+Let's write them on house-shaped cards so that we can use them later when building the city - places, people, events, etc. that determine who we really are.
 
-I in my city
-============
+Me in My City
+=============
 
-* What do you think, what place, what position do you occupy in your city? How does it affect you?
+* What place, what stance do you think you have in your city? How does it affect you?
 
-* Can you give specific examples where you had a conflict of values and a more important value influenced the decision?
+* Can you give concrete examples of a time when your values were in conflict and the more important value decided the matter?
 
-People usually know what is most important in their life. Let's see how students answered the question "What is most important to you in life":
+People usually know what is most important in their lives. Let's see how students answered the question "What is most important to you in life?":
 
 * love - 47%,
 * health - 19%,
@@ -73,33 +73,33 @@ People usually know what is most important in their life. Let's see how students
 
 .. note:: [source: http://student.interia.pl/tylko-u-nas/ankiety/co-jest-dla-ciebie-najwazniejsze-w-zyciu/wyniki,2588,8 ]
 
-The answers "don't know" and "hard to choose" constitute 11%. Knowing this most important thing can have a decisive influence on the awareness of our identity, our behaviors, what place we occupy in our city.
+The answers "don't know" and "hard to choose" make up 11%. Knowing what is most important can have a decisive influence on our awareness of our identity, of our behavior, of the place we hold in our city.
 
-   Where your heart is, there will be your treasure.
+   Where your heart is, there you will find your treasure.
 
    -- Paulo Coelho -- The Alchemist
 
-   where your treasure is, there your heart will be also
+   where your treasure is, there will your heart be also
 
-   -- Mt 6,21
+   -- Mt 6:21
 
-Our most important values, as well as passions and things characteristic only of us, make us live life to the fullest, enable us to self-realize and feel good about ourselves. Look again at those cards you chose earlier. Draw a heart on them. This will be a real sign that you are aware of what is currently most important to you, the others are also important, but they are like roads leading to the market square. If you want to change, you can. It is important that there is only one heart.
+Our most important values, as well as our passions and the things that are characteristic of us alone, make us live life to the full, enable us to fulfill ourselves and feel good about ourselves. Look once more at the cards you chose earlier. Draw a little heart on one of them. It will be a real sign that you are aware of what is most important to you at the moment; the others are important too, but they are, as it were, roads leading to the market square. If you want to change your choice, you can. What matters is that there is only one heart.
 
-* Did anyone change? Why? Did such visualization help you, make you aware of something?
+* Did anyone change? Why? Did this way of picturing it help you, make you aware of something?
 
 Let's read
 
-   Above all else, guard your heart, for everything you do flows from it.
+   Keep your heart with all vigilance; for from it flow the springs of life.
 
-   -- Prov 4,23
+   -- Prov 4:23
 
-The footnote says: Due to ignorance of reward and punishment after death, prosperity was assessed as the main reward for a good life.
+The footnote says: Since nothing was known of reward and punishment after death, prosperity was regarded as the main reward for a good life.
 
-We already know (more or less) the punishment and reward we can receive after death, which does not exclude that God, giving us desires, allowing us to develop our passions, makes life grow in us, that thanks to these things we are joyful, full of energy and zeal. He encourages us to develop these passions in ourselves and guard them (e.g. in the parable of the talents). God knows what is most important for us and in us: But the Lord said to Samuel, "Do not look on his appearance or on the height of his stature, because I have rejected him. For the Lord sees not as man sees: man looks on the outward appearance, but the Lord looks on the heart." (1 Sam 16,7). So if our heart were the "market square" - what we can be proud of, and above all rejoice in.
+We already know (more or less) the punishment and reward we may receive after death, but this does not rule out that God, by giving us desires and letting us develop our passions, makes life grow in us, so that thanks to these things we are joyful, full of energy and enthusiasm. He encourages us to develop these passions in ourselves and to guard them (e.g. in the parable of the talents). God knows what is most important for us and in us: But the Lord said to Samuel, "Do not look on his appearance or on the height of his stature, because I have rejected him; for the Lord sees not as man sees; man looks on the outward appearance, but the Lord looks on the heart." (1 Sam 16:7). So if our heart is the "market square" - something we can take pride in and, above all, rejoice in - it is exactly what God looks at.
 
 Summary
 =======
 
-In a moment we will translate theory into practice - we will build together a city of the most important matters for the participants of these retreats. Some may repeat, as in the survey, others will remain only ours. However, we will not lose our identity even when we repeat, because of the "house" in which our heart dwells.
+In a moment we will put theory into practice - together we will build a city of the things that matter most to the participants of this retreat. Some may come up more than once, as in the survey; others will remain ours alone. But we will not lose our identity even if we repeat one another, because of the "house" in which our heart dwells.
 
-In a short prayer, let's thank God for this time and for allowing us to know our priorities, our hearts, and let's ask that we may see ourselves as He sees us.
+In a short prayer, let's thank God for this time and for letting us discover our priorities, our hearts, and let's ask that we may see ourselves as he sees us.

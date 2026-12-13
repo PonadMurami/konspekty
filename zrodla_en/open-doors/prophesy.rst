@@ -3,127 +3,133 @@ Meeting 4 — Prophesy!
 
 .. tags:: content|mission|Mission, content|church|Church, content|resurrection|Resurrection, content|jewish-traditions|Jewish traditions, method|text-work|Text work, method|sharing-questions|Sharing questions, type|formative|Formative
 
-Introduction for the facilitator
-================================
+Introduction for the animator
+=============================
 
-This is the last group meeting at the retreat. Let's not be afraid to give more space to participants if a need for summary and synthesis is visible.
+This is the last group meeting of the retreat. Let us not be afraid to give participants more room if there is a clear need to sum up and pull things together.
 
-The meeting concentrates around the concept of Christian immersion. Some participants may already be past this stage, some may seemingly be past it. For others it may be a turning point. We do not have to settle this (we shouldn't!). The meeting is designed so that it has value for everyone regardless of the moment where they are.
+The meeting centers on the idea of Christian immersion. Some participants may already be past this stage; some may only seem to be past it. For others it may be a turning point. We do not have to settle this (and we should not!). The meeting is designed to be of value to everyone, wherever they are.
 
-As an animator please dedicate time to think about where you yourself experience immersion "naturally", and where it is a challenge for You. Key will be Your testimony to show that faith is not watched, nor participated in, only incorporated. My Christianity is not a label, nor even a tattoo - it is in every cell of my body and soul because all this was immersed in the death and resurrection of the Word.
+As an animator, please take time to consider where you yourself experience immersion "naturally" and where it is a challenge for you. Your testimony will be key in showing that faith is not something we watch, or even take part in, but something we take into ourselves. My Christianity is not a label, nor even a tattoo - it is in every cell of my body and soul, because all of it has been immersed in the death and resurrection of the Word.
 
-Please let's not skip the last task with writing down one's dream about the Church. One who has agency dreams, one who cares. And this is the goal of the meeting - not reform of the Church, nor big resolutions but reaching one's dreams, our dreams. And let God bless them.
+Please let us not skip the last task, writing down our dream about the Church. Those who dream are those who take ownership, who care. And this is the goal of the meeting - not to reform the Church, nor to make big resolutions, but to reach our own dreams, our shared dreams. And may God bless them.
 
 Inclusion? Connection?
 ======================
 
-We are after experiencing the Eucharist connected with the seder. Let's start by sharing reflections on this topic:
+We have just experienced the Eucharist joined with the seder. Let us begin by sharing our reflections on it:
 
-* What was developmental for You in the experience of the seder?
-* What did you discover in the very concept of connecting Eucharist and Seder?
+* What helped you grow in the experience of the seder?
+* What did you discover in the very idea of joining the Eucharist and the seder?
 
-We wanted very much to experience this time together with you and together connect Christian experience with Jewish. Connect more than include! Inclusion is a one-way action, connection two-way. We wanted to meet these experiences so that they mutually affect each other.
+We very much wanted to live this time together with you, and together to connect Christian experience with Jewish experience. To connect rather than include! Inclusion goes one way; connection goes both ways. We wanted these experiences to meet so that they could influence each other.
 
-One could paraphrase Benoît Vermander SJ:
+To paraphrase Benoît Vermander SJ:
 
-    What fruits does the tree of Christianity planted on Jewish soil bear? Should one expect sweet or bitter fruits? A parallel question quickly appears: the entry of Christianity into Jewish land is ultimately accompanied also by the entry of Jewish thought and sensitivity into Christian land... Step by step, even if it happens still in a quiet and shy way - the heritage of both traditions transforms and enriches itself.
+    What fruit does the tree of Christianity, planted in Jewish soil, bear? Should we expect sweet fruit or bitter? A parallel question soon arises: in the end, Christianity's entering Jewish soil is accompanied by Jewish thought and sensibility entering Christian soil... Step by step, even if still quietly and timidly, the heritage of both traditions is being transformed and enriched.
 
-Let's ask ourselves then if we perceive such reciprocity!
+So let us ask ourselves whether we notice such reciprocity!
 
-* What from Your current experience of faith did you see in experiencing the Seder?
-* In what way did the seder allow You to look at the Eucharist and your faith?
+* What of your present experience of faith did you see as you lived the seder?
+* How did the seder let you look at the Eucharist and at your own faith?
 
 Presence
 ========
 
-Seder and Eucharist are a science of presence. Often in religious life we concentrate on the presence of God (that's understandable!). However, this is not the only presence of which this is a school. It is also a place of practicing our presence, our being "in now".
+The seder and the Eucharist teach presence. In religious life we often focus on the presence of God (understandably!). But that is not the only presence they are a school of. They are also a place to practice our own presence, our being "in the now".
 
 Let us read:
 
-    One can for example justify ritual washing of hands before a meal, saying that it is a reminder of a similar rite performed by priests in the Jerusalem Temple. However, characteristic for Jewish piety is not remembering the reason, but forgetting all reasons and making space in the mind to be aware of God
+    One can, for example, justify the ritual washing of hands before a meal by saying that it recalls a similar rite performed by the priests in the Temple in Jerusalem. Yet what is characteristic of Jewish piety is not remembering the reason, but forgetting all reasons and making room in the mind to be aware of God
 
-    -- A.J. Heschel, Man seeking God
+    -- A. J. Heschel, Man's Quest for God
 
-* In what situations does "remembering reasons" make it difficult for me to make space in the heart?
-* Do I have an experience of "liberation" from thinking about reasons?
+* In what situations does "remembering the reasons" make it hard for me to make room in my heart?
+* Have I experienced being "set free" from thinking about reasons?
 
-How far Heschel goes speaking about "forgetting all reasons". He talks about the topic of piety, but it is a universal thing. Perhaps someone of us has experience of learning a foreign language when at the beginning they very carefully follow the reason for using every word, analyze its grammatical correctness etc. One can already communicate with others in this way. However, at a certain stage we "forget about reasons" and immerse ourselves in the language so much that "words flow by themselves".
+How far Heschel goes in speaking of "forgetting all reasons"! He is talking about piety, but this is something universal. Perhaps some of us have learned a foreign language: at the beginning you follow very carefully why each word is used, check whether it is grammatically correct, and so on. You can already communicate with others this way. But at a certain stage we "forget the reasons" and become so immersed in the language that "the words just flow".
 
-.. note:: For some animators the example of 4 steps of competence may be close here: unconscious incompetence, conscious incompetence, conscious competence, unconscious competence.
+.. note:: For some animators, the four stages of competence may be a helpful example here: unconscious incompetence, conscious incompetence, conscious competence, unconscious competence.
 
-Let's want such spirituality that goes through the stage of caring for every reason, to immersion in which one simply is! Where I pray the rosary and do not have a lecture in thoughts on how to do it correctly. Where I see a table in the altar, broken bread in the host, and brotherhood in passing the sign of peace.
+Let us desire a spirituality that passes through the stage of attending to every reason and arrives at an immersion in which one simply is! Where I pray the rosary without a lecture running through my head about how to do it correctly. Where I see a table in the altar, broken bread in the host, and brotherhood in the sign of peace.
 
-* How can we help each other in passing in faith to such presence?
+* How can we help one another to move into this kind of presence in our faith?
 
 Immersion
 =========
 
-Immersion in spirituality opens to a completely different taste of it. Duty gives way to desire. Prayer becomes conversation. Perception of the Gospel ceases to be closed in the pages of the Holy Scripture. The Church does not have towers and stained glass windows, but faces of brothers.
+Being immersed in the spiritual life opens us to a completely different taste of it. Duty gives way to desire. Prayer becomes conversation. The Gospel is no longer confined to the pages of Scripture. The Church has no towers and stained-glass windows, but the faces of our brothers and sisters.
 
-And nothing here is blurred. On the contrary - everything sharpens even more then and is transparent.
+And nothing here is blurred. On the contrary - everything becomes even sharper and clearer.
 
 Let us read:
 
-    They can however practice seeking the presence of our Lord in all things, like e.g. in conversation, walking, looking, tasting, listening, thinking and in all activities; for it is true that His Divine majesty is in every thing through his omnipresence, power and essence.
+    They can, however, practice seeking the presence of our Lord in all things, for example in conversation, in walking, looking, tasting, hearing, thinking, and in all their actions; for it is true that His Divine Majesty is in all things by His presence, power and essence.
 
     -- St. Ignatius
 
-* Where in everyday life does "seeking the presence of our Lord" come easiest to You?
+* Where in everyday life do you find it easiest to "seek the presence of our Lord"?
 * Where would you like to find him in everyday life?
-* Where is the Gospel even though you do not hear jingles and the name of Jesus?
+* Where is the Gospel present, even though you do not hear church bells or the name of Jesus?
 
-It does not come by itself. Immersion is a difficult stage that requires effort on our part. However, the Church does it all the time. Do we send children for a 5-year theological course about the Eucharist before they are at Mass, or rather immediately allow them to participate? Do we start learning prayer from theory or rather invite someone to sit next to us?
+It does not come by itself. Immersion is a demanding stage that requires effort on our part. Yet the Church does this all the time. Do we send children on a five-year theology course on the Eucharist before they go to Mass, or do we let them take part straight away? Do we begin teaching prayer with theory, or do we rather invite someone to sit beside us?
 
-* How can you learn immersion?
+* How can you learn to immerse yourself?
 
 Without incense
 ===============
 
-We meditated today on a fragment of the Holy Scripture about leading a quiet and peaceful life. Let's look at these words through the prism of the encyclical Evangelii nuntiandi:
+Today we meditated on a passage of Scripture about leading a quiet and peaceable life. Let us look at these words in the light of the apostolic exhortation Evangelii nuntiandi:
 
 Let us read:
 
-    Above all the Gospel must be proclaimed by witness. Take a Christian or a handful of Christians who, in the midst of their own community, show their capacity for understanding and acceptance, their sharing of life and destiny with other people, their solidarity with the efforts of all for whatever is noble and good. Let us suppose that, in addition, they radiate in an altogether simple and unaffected way their faith in values that go beyond current values, and their hope in something that is not seen and that one would not dare to imagine. Through this wordless witness these Christians stir up irresistible questions in the hearts of those who see how they live: Why are they like this? Why do they live in this way? What or who is it that inspires them? Why are they in our midst? Such a witness is already a silent proclamation of the Good News and a very powerful and effective one. Here we have an initial act of evangelization.
+    For the Church, the first means of evangelization is the witness of an authentically Christian life, given over to God in a communion that nothing should destroy and at the same time given to one's neighbor with limitless zeal. As we said recently to a group of lay people, "Modern man listens more willingly to witnesses than to teachers, and if he does listen to teachers, it is because they are witnesses." St. Peter expressed this well when he held up the example of a reverent and chaste life that wins over even without a word those who refuse to obey the word.
 
     -- Paul VI
 
-The world needs prophets. It also (primarily?) needs such prophets about whom Pope Paul VI writes. Let's allow ourselves however to "verify" the pope's sentence by our own experience.
+The world needs prophets. It also (above all?) needs the kind of prophets Pope Paul VI writes about. But let us allow our own experience to "test" the Pope's words.
 
-* What testimonies of life pull me up?
-* If I feel spiritual distress, do I look rather for testimony of word or testimony of life that will "refresh" me?
+* Which witnesses of life draw me upwards?
+* When I am in spiritual desolation, do I look for the witness of words or the witness of a life to "strengthen" me?
 
-The culture of immersion in experience and Christian testimony ceases to be "obvious". Perhaps for many of us it is no longer the "first means of evangelizing". One does not need to be sad because of this. One can see in this a task and grace in which we can participate.
+A culture of immersion in Christian experience and witness is no longer "obvious". Perhaps for many of us it is no longer the "first means of evangelization". There is no need to be sad about this. We can see in it a task and a grace in which we can share.
 
-God sees in us a royal, priestly and prophetic nation. Each of us has His grace to lift other people up. Without incense, without service - by drinking tea, eating supper, attentive listening.
+God sees in us a royal, priestly and prophetic people. Each of us has his grace to lift other people up. Without incense, without a service - by drinking tea, eating supper, listening attentively.
 
-Or maybe we are not called to "measure" so that we know how to deal with searching for meaning in 80%. When we think so then we permanently need 20% drip supplied from outside. Maybe we are called to deal in 150%. So as to be able to "bear one another's burdens" when someone next to us temporarily loses meaning from sight, and life is too difficult?
+Or perhaps we are not called to "set our sights" on managing to find meaning at 80%. If we think that way, we will permanently need a 20% drip supplied from outside. Perhaps we are called to manage at 150%. So that we are able to "bear one another's burdens" when someone beside us loses sight of meaning for a while and life is too hard?
 
 Let us read:
 
     Therefore encourage one another and build one another up, just as you are doing. But we beseech you, brethren, to respect those who labor among you and are over you in the Lord and admonish you, and to esteem them very highly in love because of their work. Be at peace among yourselves.
 
-    -- 1 Thes 5:11-13
+    -- 1 Thess 5:11-13
 
-* What is "strong despite negligible power" in me?
-* Who "climbs up" on me?
+Let us also recall the words addressed to the Church in Philadelphia:
 
-Let's not be afraid to aim up!
+    I know your works. Behold, I have set before you an open door, which no one is able to shut; I know that you have but little power, and yet you have kept my word and have not denied my name.
 
-Confession
+    -- Rev 3:8
+
+* What in me is "strong despite little strength"?
+* Who "climbs up" by leaning on me?
+
+Let us not be afraid to aim high!
+
+Profession
 ==========
 
-Let's open our notebooks on one of the last pages. You will find there a place to fill in the text "I dream that the community of believers….".
+Let us open our notebooks at one of the last pages. There you will find space to complete the sentence "I dream that the community of believers…".
 
-Let's complete this text now. Let it stay with You and return to it after some time. Share it with someone.
+Let us complete it now. Keep it with you and come back to it after a while. Share it with someone.
 
 Prayer
 ======
 
-Turn the page now. There is a prayer of our retreat diaconia written there, which I want to pray with You now.
+Now turn the page. There you will find the prayer of our retreat diakonia, which I would like to pray with you now.
 
-.. note:: Alternative variant to be discerned by the animator: If you think that it will give life to the group then you can propose that within the prayer willing persons read their dreams. Let what we desire become the content of prayer. Then at the end reading the prayer by the animator will be a collect.
+.. note:: An alternative for the animator to discern: if you think it will bring life to the group, you can suggest that, as part of the prayer, those who wish read out their dreams. Let what we long for become the content of our prayer. The animator's reading of the prayer at the end will then serve as a collect.
 
-Content of the prayer:
-    | God, who created heaven and earth, who loved man and led him in the history of salvation. Whom you created in the Garden of Eden and for whom you asked in the Garden of Olives. You made a promise to Abraham and led the Israelites out of Egyptian slavery, who accepted a human body in the person of Jesus Christ and founded the Church. Be glorified in the work of your Church, in people who gather in Your name, in communities in which they live, in families, in hardships and joys of everyday life.
+Text of the prayer:
+    | God, who created heaven and earth, who loved man and led him through the history of salvation; whom you created in the Garden of Eden and for whom you prayed in the Garden of Olives. You made a promise to Abraham and led the Israelites out of slavery in Egypt; you took on a human body in the person of Jesus Christ and founded the Church. Be glorified in the work of your Church, in the people who gather in your name, in the communities in which they live, in families, in the hardships and joys of everyday life.
     |
-    | We ask, bless people and their dreams about the community of believers. Let them be realized in the Church they create. Make them open to spiritual reality in everyday life and able to function in it in such a way as to point to You, not only during conversations, but with simple gestures like drinking tea with a friend.
+    | We ask you, bless these people and their dreams of the community of believers. May they come true in the Church that they form. Make them open to the spiritual reality in everyday life, and able to live in it in such a way that they point to you, not only in conversations, but in simple gestures, like drinking tea with a friend.

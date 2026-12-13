@@ -6,35 +6,35 @@ Meeting 2 — "On the Shore of Signs"
 Goal of the meeting
 ===================
 
-Meetings in groups "On the Shore" are to create primarily a space for dialogue and mutual listening to the voice of other members of the Church. The conferences preceding the meetings were subordinated to this goal - to inspire, to create a common experience, to which we can now refer together.
+The "On the Shore" small-group meetings are meant above all to create a space for dialogue and for listening attentively to the voices of other members of the Church. The talks preceding the meetings serve this purpose: to inspire and to create a shared experience that we can now reflect on together.
 
-Today's prayer is the Akathist to the Holy Spirit. The goal of today's meeting is to return to our sacrament of confirmation and remind ourselves of the role of the Holy Spirit in knowing the Mystery.
+Today's prayer is the Akathist to the Holy Spirit. The aim of today's meeting is to go back to our sacrament of Confirmation and to remind ourselves of the role of the Holy Spirit in coming to know the Mystery.
 
-Faith requires questions - about the role of curiosity
-======================================================
+Faith needs questions -- on the role of curiosity
+=================================================
 
 Let's read:
 
-    Let not your hearts be troubled; believe in God, believe also in me. In my Father’s house are many rooms; if it were not so, would I have told you that I go to prepare a place for you? And when I go and prepare a place for you, I will come again and will take you to myself, that where I am you may be also. And you know the way where I am going.” Thomas said to him, **“Lord, we do not know where you are going; how can we know the way?”**
+    Let not your hearts be troubled; believe in God, believe also in me. In my Father’s house are many rooms; if it were not so, would I have told you that I go to prepare a place for you? And when I go and prepare a place for you, I will come again and will take you to myself, that where I am you may be also. And you know the way where I am going. Thomas said to him, **“Lord, we do not know where you are going; how can we know the way?”**
 
-    -- Jn 14:1-5
+    -- John 14:1-5
 
-We listened today to conferences that touched on the topic of asking questions regarding faith, mystery, but also simply signs and religious activities. St. Thomas in the above fragment dares to correct (!) the master.
+Today we listened to talks about asking questions -- about faith and mystery, but also simply about signs and religious practices. In the passage above, St. Thomas dares to correct (!) his master.
 
 .. note::
-    | The scheme of the statement is such:
-    | [sublime story about the future]
+    | The exchange goes like this:
+    | [a lofty account of the future]
     | - you know where I am going
-    | - no Lord, we do not know at all
+    | - no, Lord, we don't know at all
 
-* Have we ever witnessed a similar situation (not necessarily religious)? How did we feel then?
+* Have we ever witnessed a similar situation (not necessarily a religious one)? How did we feel then?
 
-* What would I like to take from St. Thomas's attitude to my religious life? How would it look in 2022?
+* What would I like to take from St. Thomas's attitude into my religious life? What would that look like in 2022?
 
-Faith as development and path
+Faith as growth and a journey
 =============================
 
-Questions, curiosity, kindly confronting lead to our development. It is the courage of the student who to the teacher's question "is everything clear?" answers "no, I don't know why we are learning this" that begins the most important stage of education - descends to a deeper level of motivation. Like every other sphere of our life, faith goes through different stages, matures together with us. Paul writes:
+Questions, curiosity and kindly meant challenges help us grow. When a student answers the teacher's question "Is everything clear?" with "No, I don't know why we're learning this", it takes courage -- and it begins the most important stage of education: going down to a deeper level of motivation. Like every other area of our lives, faith goes through different stages and matures along with us. Paul writes:
 
     | When I was a child, I spoke like a child,
     | I thought like a child, I reasoned like a child;
@@ -43,53 +43,53 @@ Questions, curiosity, kindly confronting lead to our development. It is the cour
     |
     | -- 1 Cor 13:11
 
-When we are children, our way of perceiving reality is childlike. When we mature, we see the world differently again and experience faith differently, and so at every stage of life. **Faith is not a static phenomenon, but dynamic**, it changes and evolves, therefore attempts to drag out some of its stages usually do not lead to good results.
+When we are children, we perceive reality in a childlike way. As we grow up, we see the world differently again and live our faith differently, and so it is at every stage of life. **Faith is not static but dynamic**: it changes and evolves, which is why trying to drag out any one of its stages does not usually lead to good results.
 
-* How did my faith and its experiencing look once? (e.g. when I was a child)
+* What did my faith, and the way I lived it, look like in the past? (e.g. when I was a child)
 
-And how does my faith look in a narrower time horizon? What is working in me now? What is changing/has changed recently? On what planes is it "changing"?
+And what does my faith look like over a shorter span of time? What is at work in me now? What is changing now, or has changed recently? In what areas is it "changing"?
 
-.. note:: Animator's testimony: about seeing in their life the role of "light" and its development just like "life". The development of faith rises on both these wings. When there is too much light and life is lame I am closer to Pharisees. When I neglect the development of conversation my faith will be threatened with stagnation.
+.. note:: Animator's testimony: about seeing in one's own life the role of "light" and its growth, as well as of "life". Faith grows on both these wings. When there is too much light and life is limping, I am closer to the Pharisees. When I neglect the growth of light, my faith is in danger of stagnating.
 
 Decision-making in faith
 ========================
 
-The possibility of making decisions is one of the most direct effects of the freedom with which we are endowed. We make thousands of barely visible decisions a day. We also make those that stick in our memory for a lifetime and literally change reality. We often say that "one cannot run away from them", because they can be difficult, but decisions are the space of pushing our life forward, and without them we would not have a chance for development. Increasing decision-making/agency is the best indicator of our maturation.
+The ability to make decisions is one of the most direct consequences of the freedom we have been given. We make thousands of barely noticeable decisions every day. We also make some that stay in our memory for a lifetime and literally change reality. We often say that "there's no escaping them", because they can be difficult, but decisions are what move our lives forward, and without them we would have no chance to grow. A growing ability to make decisions and to act is the best sign that we are maturing.
 
-Let's try to look at the decisions of characters known to us:
+Let's look at the decisions made by figures we know:
 
 1. St. Francis
 2. St. Peter
 3. Mary
 
-* What decisions of this person do we like?
+* Which of this person's decisions do we like?
 
-* What allowed these persons to make such decisions? What traits and resources of theirs can we list?
+* What enabled these people to make such decisions? What qualities and resources of theirs can we name?
 
-My decision-making (faith)
-==========================
+My decision-making (in faith)
+=============================
 
-Let's focus on our decision-making:
+Let's focus on how we make decisions:
 
 Decision 1:
-    You have a certain sum of money that you decided to donate to charity, for what purpose will you allocate the money?
+    You have a sum of money that you have decided to give to charity. What cause will you give it to?
 
 Decision 2:
-    You are buying a Christmas gift for grandma. You can buy her vitamins good for her health or a scarf in her favorite color. What would you choose?
+    You are buying a Christmas present for your grandma. You can buy her vitamins that are good for her health or a scarf in her favorite color. What would you choose?
 
 Decision 3:
-    Prayer is also a dynamic path, think, what could you change in it?
+    Prayer is also a dynamic journey. Think: what could you change in it?
 
-* On what resources are my decisions based?
+* What resources are my decisions based on?
 
-* What are my "resources" (charism) in spirituality? (question asked without answer)
+* What are my spiritual "resources" (charisms)? (a question left without an answer)
 
-* What was easier for us to indicate - our resources or the resources of St. Peter, Mary and St. Francis? What does this tell me about myself?
+* What was easier for us to name -- our own resources or those of St. Peter, Mary and St. Francis? What does that tell me about myself?
 
-Role of the Holy Spirit in my decision-making
-=============================================
+The role of the Holy Spirit in my decision-making
+=================================================
 
-God wants us to be mature, to achieve wisdom on which our decisions will be based.
+God wants us to be mature, to attain the wisdom on which our decisions will rest.
 
 Let's read:
 
@@ -97,48 +97,48 @@ Let's read:
 
     -- Wis 4:8-9
 
-* What is the determinant of our maturity in faith?
+* What is the measure of our maturity in faith?
 
-* What role does the Holy Spirit have in my life?
+* What role does the Holy Spirit play in my life?
 
-The sacrament of maturity is confirmation. It is a sacrament often "undervalued" in pastoral practice. We return to it relatively rarely. During the Holy Mass when administering this sacrament, the prayer after communion sounds like this:
+Confirmation is the sacrament of maturity. It is a sacrament that is often "undervalued" in pastoral practice. We come back to it relatively rarely. At the Mass during which this sacrament is conferred, the prayer after Communion reads:
 
-    Almighty God, grant full Christian maturity to those whom you have showered with the gifts of Your Spirit and fed with the Body of Your Son, † that they may constantly show to the world the freedom of Your adopted children * and by their holiness fulfill the prophetic office of Your people. Through Christ our Lord.
+    Almighty God, bring to the fullness of Christian maturity those whom you have showered with the gifts of your Spirit and fed with the Body of your Son, † that they may constantly show before the world the freedom of your adopted children * and by their holiness fulfill the prophetic office of your people. Through Christ our Lord.
 
-* Which fragment of this prayer seems to me most relevant to my current life situation? Why?
+* Which part of this prayer seems most relevant to my present life situation? Why?
 
-* In what way does the Holy Spirit help us in making life decisions?
+* How does the Holy Spirit help us make decisions in life?
 
-Introduction to evening prayer (Akathist)
-=========================================
+Introduction to the evening prayer (Akathist)
+=============================================
 
-The Akathist is a prayer being **on the shore** of the Eastern and Western Church. Its name comes from the Greek words a - "without", kathiden - "to sit", this hymn is sung standing.
+The Akathist is a prayer that stands **on the shore** between the Eastern and the Western Church. Its name comes from the Greek a- "not" and kathiden "to sit": this hymn is sung standing.
 
-We will pray using the Akathist. It is rich in content and a certain (perhaps new?) sensitivity to the Holy Spirit. We think that a quite common experience of believers is that we have a certain difficulty in focusing on the content of sung prayers.
+We will pray with the Akathist. It is rich in content and in a certain (perhaps new?) sensitivity to the Holy Spirit. We think it is a fairly common experience among believers that we find it somewhat hard to focus on the content of sung prayers.
 
-.. note:: As examples: theological depth of the carol God is born, Exsultet, I approach in humility, Te Deum.
+.. note:: For example: the theological depth of the carol "God Is Born", the Exsultet, "I Draw Near in Humility", the Te Deum.
 
-Let's read now together selected fragments of this prayer and share them.
+Let's now read together selected passages of this prayer and share our thoughts on them.
 
     | IKOS 10
-    | Source of reason and genius of creators – dwell in us,
-    | Who sing in songs, whom music proclaims – dwell in us,
-    | Source of delight of poets and soul of beautiful things – dwell in us,
-    | Who speak through orators and guide the painter's brush – dwell in us.
+    | Source of reason and of the genius of creators – dwell in us,
+    | You who sing in songs, you whom music proclaims – dwell in us,
+    | Source of the poets' wonder and soul of all beautiful things – dwell in us,
+    | You who speak through orators and guide the painter's brush – dwell in us.
     |
     | -- Akathist to the Holy Spirit
 
-* What in this fragment is closest to You?
+* What in this passage is closest to you?
 
-* What in this fragment surprises You?
+* What in this passage surprises you?
 
-* What from this fragment can you take for your spiritual life currently?
+* What from this passage can you take into your spiritual life now?
 
-* The Akathist is an airing of our way of thinking about the Third Person of the Holy Trinity. Have you ever before thought about him like above?
+* The Akathist is a breath of fresh air for our way of thinking about the Third Person of the Holy Trinity. Have you ever thought of him in this way before?
 
-Depending on the time of the meeting we propose at this point to read other fragments of the Akathist - they can be randomly selected by someone from the group. To each of them we ask exactly the same questions as those above.
+Depending on how much time the meeting has, we suggest reading other passages of the Akathist at this point -- they can be picked at random by someone in the group. For each of them we ask exactly the same questions as above.
 
 Application
 ===========
 
-For those willing: during today's prayer with the Akathist let's have in hand not only a notebook to follow the text but also a pen. Let's mark on the margin moments to which we would like to return in the near future, or simply which seem to us particularly directed to us.
+For those who wish: during today's prayer with the Akathist, let's have not only the notebook to follow the text but also a pen in hand. Let's mark in the margin the moments we would like to come back to soon, or simply those that seem especially addressed to us.

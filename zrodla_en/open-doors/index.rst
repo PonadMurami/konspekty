@@ -1,16 +1,16 @@
 Open Doors
 ##########
 
-Time of creation of outlines:
+Time of writing:
     Spring 2024
 Place of the first retreat:
-    Brenna, Katowice archdiocese
-Place of creation of outlines:
-    Gliwice diocese
+    Brenna, Archdiocese of Katowice
+Place of writing:
+    Diocese of Gliwice
 Target group:
-    Retreat open for adults and children
-Description of the retreat:
-    Pope Francis says: 'Unity is not like a miracle falling from the sky, but is the fruit of a patient and persistent journey'. In the face of a divided world, Unity becomes our greatest challenge and task. This is a challenge we face both as a community and as the Universal Church.
+    An open retreat for adults and children
+Retreat description:
+    Pope Francis says: 'Unity is not a miracle that falls from the sky, but the fruit of a patient and persevering journey'. In the face of a divided world, Unity becomes our greatest challenge and task. It is a challenge we face both as a community and as the universal Church.
 
 .. only:: html
 

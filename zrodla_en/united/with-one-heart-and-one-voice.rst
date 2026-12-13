@@ -1,61 +1,61 @@
-Meeting 1 - “With one heart and one voice”
-******************************************
+Meeting 1. - “With one heart and one voice”
+*******************************************
 
 .. tags:: content|community|Community, content|unity|Unity, content|prayer|Prayer, method|text-work|Text work, method|art-activity|Art activity, method|sharing-questions|Sharing questions, type|integrative|Integrative
 
 Goal of the meeting
 ===================
 
-This is not only the first group meeting of this retreat, but for most, it will likely be the first online meeting of this type (both for animators and participants), and for some, it will be the first small group experience ever. For this reason, it is especially important to ensure a sense of safety by establishing appropriate rules. Through this, to a large extent, the meeting aims to bond the small group community. The outline does not contain complicated content to convey; it consists mainly of sharing questions and tips, includes an activation in the form of creating a signature for the unity letter and sending it by email, and at the end, there is time dedicated to very important common prayer.
+This is not only the first group meeting of this retreat; for most people it will probably also be their first online meeting of this kind (both for animators and for participants), and for some it will be their first experience of a small group at all. For this reason it is especially worth ensuring a sense of safety by setting appropriate rules. In this way, too, the meeting largely serves to form the small-group community. The outline has no complicated content to pass on; it consists mainly of sharing questions and tips, includes an activity in which participants create their signature for the unity letter and send it by email, and at the end there is time set aside for very important prayer together.
 
 Meeting goals:
     - presenting the rules of group meetings
-    - getting to know the participants and bonding the small group community
-    - creating signatures needed for the unity letter
-    - common prayer - **let's ensure there is time for it!**
+    - getting to know the participants and forming the small-group community
+    - creating the signatures needed for the unity letter
+    - prayer together - **let us make sure there is time for it!**
 
-Introduction of rules
+Introducing the rules
 =====================
 
-After making sure that all participants have "arrived" at the meeting and technical conditions allow for conducting it, let's proceed to present the necessary rules that will help us create a safe atmosphere and space for sharing and prayer:
+After making sure that all the participants have "arrived" at the meeting and that the technical conditions allow it to go ahead, let us present the essential rules that will help us create a safe atmosphere and space for sharing and prayer:
 
-- We ensure confidentiality and anonymity of what other group members share about themselves
-- We do not take screenshots, we do not record meetings
-- We encourage turning on the camera, but we do not insist on it
-- Depending on the meeting conditions (noise) and type of equipment (feedback), we mute the microphone when we are not speaking (Ctrl + D)
-- We try not to interrupt each other - in online conditions this can be difficult, but it is important not to do it intentionally
-- We listen to each other, especially since the meetings are mainly of a sharing nature!
-- We do not comment unnecessarily, we do not judge others' statements
-- We share our own feelings, experiences, we do not generalize or moralize
-- We respect each other and our time
+- We keep confidential and anonymous what the other group members share about themselves
+- We do not take screenshots or record the meetings
+- We encourage people to turn on their cameras, but we do not insist
+- Depending on the conditions (noise) and the kind of equipment (feedback), we mute our microphones when we are not speaking (Ctrl + D)
+- We try not to interrupt one another - online this can be difficult, but it is important not to do it on purpose
+- We listen to one another, especially since the meetings are mainly about sharing!
+- We do not comment unnecessarily or judge what others say
+- We share our own feelings and experiences; we do not generalize or moralize
+- We respect one another and one another's time
 
-We can ask if these rules are clear to everyone and if the participants agree to them, and if they have anything else to add. After the final agreement, we proceed to getting to know each other.
+We can ask whether these rules are clear to everyone, whether the participants agree to them, and whether they have anything to add. Once everything is agreed, we move on to getting to know one another.
 
 Integration + sharing
 =====================
 
-We propose introducing ourselves according to the following key:
+We suggest introducing ourselves according to the following pattern:
 
 - My name is...
 - I am from...
-- I deal with...
+- I do...
 - I want you to know about me that I like...
-- From today's conference, I remembered most that...
-- 3 situations in which I feel the greatest unity with others are...
+- What I remember most from today's conference is that...
+- 3 situations in which I feel most united with others are...
 
-The next person refers to something they have in common with the predecessor - the animator starts first, while the participant who caught that they have something in common with them shares next, and so on - thanks to this, a dynamic of sharing will be created, because you will have to "seize the opportunity" that I can refer to something. It may also happen that someone will be somewhat forced to search for some similarity, but this will also show that something in common can be found with everyone.
+Each next person picks up on something they have in common with the previous one: the animator goes first, and the participant who spots that they have something in common with him or her shares next, and so on. This creates a dynamic in the sharing, because you have to "seize the chance" to connect with something. It may also happen that someone is somewhat forced to look for a similarity, but this too will show that you can find something in common with anyone.
 
 Unity Letters
 =============
 
-When everyone has introduced themselves, we proceed to read the unity letter mentioned in the conference. Then we ask participants to sign their name on prepared white sheets of paper (**important: only the first name**), take a photo (preferably with flash) and send it to the email spotkajmysie@ponadmurami.pl (this is not mandatory, let's encourage it, but let's not put pressure that it must be done).
+When everyone has introduced themselves, we move on to reading the unity letter mentioned in the conference. Then we ask the participants to sign their name on prepared sheets of white paper (**important: the first name alone is fine**), take a photo of it (preferably with flash), and send it by email to spotkajmysie@ponadmurami.pl (this is not compulsory; let us encourage it, but not put pressure on anyone to do it).
 
 What do letters mean to us?
 ===========================
 
-When everyone who wanted to has already sent their signatures, we want to reflect on the issue of writing letters in general:
+When everyone who wished to has sent their signature, we want to reflect on writing letters in general:
 
-* Why are letters written? What is unique about this form of messaging?
+* Why do people write letters? What is special about this way of sending a message?
 
 * What was the most important letter in my life?
 
@@ -64,41 +64,41 @@ When everyone who wanted to has already sent their signatures, we want to reflec
 Prayer with the Word of God
 ===========================
 
-Sometimes it is said that the Bible is one great letter written by God to man. Therefore, we want to lean over selected fragments of St. Paul's letters to various communities and pray with the *echo of the Word*, which consists of reading aloud those verses that touch me the most and which I want to make my own prayer.
+It is sometimes said that the Bible is one great letter written by God to humanity. So we want to reflect on selected passages from St. Paul's letters to various communities and pray with an *echo of the Word*, which consists in reading aloud the verses that touch me most and that I want to make my own prayer.
 
-It is very possible that for many such prayer may be a novelty (and probably for almost everyone it will be a novelty to pray this way online). For this reason, at this first meeting, we want to get a little familiar with this prayer, giving it a slightly simplified form:
+It is quite possible that for many this kind of prayer will be new (and for almost everyone, praying this way online certainly will be). For this reason, at this first meeting we want to get used to this prayer a little by giving it a somewhat simplified form:
 
-- at the beginning, the animator reads all fragments aloud;
-- then we give ourselves a moment to look at them in silence; everyone chooses one fragment that speaks to them the most, and with which they would like to pray
-- at the end, everyone reads their chosen fragment aloud in turn, after which the animator ends with a short prayer (it can simply be "Glory be to the Father") and we all end together with a common "Amen".
+- first, the animator reads all the passages aloud;
+- then we give ourselves a moment to look at them in silence; each person chooses the one passage that speaks to them most and with which they would like to pray
+- finally, each person in turn reads their chosen passage aloud, after which the animator closes with a short prayer (it can simply be the "Glory Be") and we all finish together with "Amen".
 
-Practical notes: It is worth inviting participants to adopt a comfortable but appropriate posture for prayer (they can still sit in front of the computer/phone, but let them e.g. straighten up). It can also be mentioned that if someone feels silly praying "to the screen", they can place a cross or a holy picture next to it, or focus their eyes on the words of the Holy Scripture. The animator can initiate a few words of prayer from themselves at the beginning, e.g. to the Holy Spirit. Let's not be discouraged if there is a prolonged silence, which in online form can be even more awkward. Let's adjust the prayer time to the level of engagement of the participants.
+Practical notes: It is worth inviting the participants to adopt a comfortable posture that is still suitable for prayer (they can stay seated in front of the computer/phone, but they might, for example, sit up straight). You can also mention that if someone feels awkward praying "to a screen," they can put a cross or a holy picture next to it, or focus their eyes on the words of Scripture. At the start, the animator can say a few words of prayer in their own words, e.g. to the Holy Spirit. Let us not be discouraged if there is a long silence, which can feel even more awkward online. Let us adjust the length of the prayer to how engaged the participants are.
 
-    If then there is any encouragement in Christ, any consolation from love, any sharing in the Spirit, any compassion and sympathy, make my joy complete: be of the same mind, having the same love, being in full accord and of one mind.
+    So if there is any encouragement in Christ, any incentive of love, any participation in the Spirit, any affection and sympathy, complete my joy by being of the same mind, having the same love, being in full accord and of one mind.
 
     -- Phil 2:1-2
 
-    And this is my prayer, that your love may overflow more and more with knowledge and full insight.
+    And it is my prayer that your love may abound more and more, with knowledge and all discernment.
 
     -- Phil 1:9
 
-    I pray that the God of our Lord Jesus Christ, the Father of glory, may give you a spirit of wisdom and revelation as you come to know him.
+    That the God of our Lord Jesus Christ, the Father of glory, may give you a spirit of wisdom and of revelation in the knowledge of him.
 
-    -- Eph 1:17-18
+    -- Eph 1:17
 
-    Now the Lord is the Spirit, and where the Spirit of the Lord is, there is freedom. And all of us, with unveiled faces, seeing the glory of the Lord as though reflected in a mirror, are being transformed into the same image from one degree of glory to another; for this comes from the Lord, the Spirit.
+    Now the Lord is the Spirit, and where the Spirit of the Lord is, there is freedom. And we all, with unveiled face, beholding the glory of the Lord, are being changed into his likeness from one degree of glory to another; for this comes from the Lord who is the Spirit.
 
     -- 2 Cor 3:17-18
 
-    He is the source of your life in Christ Jesus, who became for us wisdom from God, and righteousness and sanctification and redemption.
+    He is the source of your life in Christ Jesus, whom God made our wisdom, our righteousness and sanctification and redemption.
 
     -- 1 Cor 1:30
 
-    May the God of steadfastness and encouragement grant you to live in harmony with one another, in accordance with Christ Jesus, so that together you may with one voice glorify the God and Father of our Lord Jesus Christ.
+    May the God of steadfastness and encouragement grant you to live in such harmony with one another, in accord with Christ Jesus, that together you may with one voice glorify the God and Father of our Lord Jesus Christ.
 
     -- Rom 15:5-6
 
-    Who will separate us from the love of Christ? Will hardship, or distress, or persecution, or famine, or nakedness, or peril, or sword?
+    Who shall separate us from the love of Christ? Shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?
 
     -- Rom 8:35
 
@@ -106,17 +106,17 @@ Practical notes: It is worth inviting participants to adopt a comfortable but ap
 
     -- Rom 8:31
 
-    And hope does not disappoint us, because God's love has been poured into our hearts through the Holy Spirit that has been given to us.
+    And hope does not disappoint us, because God's love has been poured into our hearts through the Holy Spirit which has been given to us.
 
     -- Rom 5:5
 
 Summary
 =======
 
-Let's ask:
+Let us ask:
 
-* How was it for me to pray with these words?
+* What was it like for me to pray with these words?
 
-* Which fragment touched me the most?
+* Which passage touched me most deeply?
 
 * What value do I see in unity letters?

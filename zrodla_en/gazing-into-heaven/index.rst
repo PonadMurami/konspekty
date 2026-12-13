@@ -10,7 +10,7 @@ Place of writing:
 Target group:
     Open retreat for people aged 13–23
 Retreat description:
-    Starting from the question, "Why do you stand looking into heaven?", the retreat leads from integral growth in daily life to discovering one's spirituality and personal charism. It ends with the Upper Room, the mission, Pentecost, and our cooperation with the Spirit's work in the Church.
+    Starting from the question, "Why do you stand looking into heaven?", the retreat leads from integral growth in daily life to discovering one's own spirituality and charism of life. It ends with a reflection on the Upper Room, the sending out, Pentecost, and the cooperation of our will with the Spirit's work in the Church.
 
 .. only:: html
 

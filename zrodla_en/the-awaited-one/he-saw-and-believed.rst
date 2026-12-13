@@ -1,103 +1,103 @@
-Meeting 2 — He saw and believed
-*******************************
+Meeting 2. - He came to know and believed
+******************************************
 
 .. tags:: content|time|Time, content|hope|Hope, content|old-testament|Old Testament, content|word-of-god|Word of God, content|truth|Truth, method|text-work|Text work, type|biblical|Biblical
 
-Goals of the meeting + introduction for the facilitator
+Goals of the meeting + introduction for the animator
 =======================================================
 
-Part of the content of this meeting will probably overlap with the Homily delivered by the Bishop. This is intentional. Let's listen to the Homily and refer to it during this meeting strengthening in this way the assimilation of content. Even if part of the questions is directly addressed by the Bishop, let's not be afraid to raise them again at the meeting, creating a space for creative sharing of a personal view.
+Part of the content of this meeting will probably overlap with the Bishop's homily. This is intentional. Let us listen carefully to the homily and refer back to it during this meeting, which will help the content sink in. Even if some of the questions are addressed directly by the Bishop, let us not be afraid to raise them again at the meeting, creating space for a creative sharing of personal perspectives.
 
 Goals of the meeting:
-    - Showing maturing in faith as not so much searching for new content as listening with one's life to truths already known.
-    - Attempt to create a habit to find short moments in religious life to remind oneself why we do something.
+    - Showing growth in faith not so much as a search for new content, but as listening with one's life to truths already known.
+    - Trying to build the habit of finding short moments in our religious life to remind ourselves why we do what we do.
 
 God is among people...
 ======================
 
-At the morning conference we talked about knowing and discovering. Sometimes it is so that we have an intuition that something exists, that "something is there", although we cannot name, define, define it. Some of us have such feelings in relationships with others: "There is something between us. Something sparked. I don't know exactly what it will be yet, but I feel that something important".
+At the morning conference we talked about coming to know and discovering. Sometimes we have an intuition that something exists, that "there is something there," even though we cannot name it, describe it, or define it. Some of us have such feelings in our relationships with others: "There is something between us. Something has sparked. I don't know yet exactly what it will become, but I feel it is something important."
 
-This is how one of the most beautiful stories in the history of mankind begins.
+This is how one of the most beautiful stories in the history of humanity begins.
 
-Let's read:
+Let us read:
 
     Then Moses said to God, “If I come to the people of Israel and say to them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is his name?’ what shall I say to them?” God said to Moses, “I AM WHO I AM.” And he said, “Say this to the people of Israel, ‘I AM has sent me to you.’”
 
     -- Ex 3:13-14
 
-* What is the first thing that believing Israelites learned about God? Why so little?
+* What is the first thing the believing Israelites learned about God? Why so little?
 
-* How would You introduce yourself to God if He asked You who you are?
+* How would you introduce yourself to God if he asked you who you are?
 
-In man this thought is somehow written in the heart - an intuition that there exists a God who is not detached and distant, but is someone who watches and cares. Someone who is.
+This thought is, as it were, written in the human heart: an intuition that there is a God who is not detached and distant, but someone who watches over us and cares. Someone who is.
 
-Let's read
+Let us read
 
-    And they took him and brought him to the Areopagus, saying, “May we know what this new teaching is which you present? For you bring some strange things to our ears; we wish to know therefore what these things mean.” Now all the Athenians and the foreigners who lived there spent their time in nothing except telling or hearing something new. So Paul, standing in the middle of the Areopagus, said: “Men of Athens, I perceive that in every way you are very religious. For as I passed along, and observed the objects of your worship, I found also an altar with this inscription, **‘To an unknown god.’ What therefore you worship as unknown, this I proclaim to you**.
+    And they took hold of him and brought him to the Areopagus, saying, “May we know what this new teaching is which you present? For you bring some strange things to our ears; we wish to know therefore what these things mean.” Now all the Athenians and the foreigners who lived there spent their time in nothing except telling or hearing something new. So Paul, standing in the middle of the Areopagus, said: “Men of Athens, I perceive that in every way you are very religious. For as I passed along, and observed the objects of your worship, I found also an altar with this inscription, **‘To an unknown god.’ What therefore you worship as unknown, this I proclaim to you**.
 
     -- Acts 17:19-23
 
-* In what are Athenians similar to Israelites?
+* In what way are the Athenians similar to the Israelites?
 
-* What in my life caused me to recognize that there is a God?
+* What in my life led me to acknowledge that there is a God?
 
-* What in my life caused me to recognize that there is a God among us?
+* What in my life led me to acknowledge that there is a God among us?
 
-In every age, place and time God searches for man and the way to his heart. God is present in our history, enters our space, culture, desires. God arouses in hearts the desire to meet with him. Regardless of whether we speak of the times of Moses 13th c. BC, or the times of St. Paul 1st c. AD or modern times 2000 years after the Resurrection of Jesus - all the time the same search for man takes place, so that he may be saved. God was, is and will be.
+In every age, place, and time, God seeks out the human person and a way to their heart. God is present in our history; he enters our space, our culture, our desires. God awakens in hearts the desire to meet him. Whether we are talking about the time of Moses in the 13th century BC, the time of St. Paul in the 1st century AD, or our own time, 2000 years after the Resurrection of Jesus, the same search is always going on: God seeking the human person so that they may be saved. God was, is, and will be.
 
 ...unnoticed
 ============
 
-Let's read:
+Let us read:
 
-    And they asked him, “What then? Are you Elijah?” He said, “I am not.” “Are you the prophet?” And he answered, “No.” They said to him then, “Who are you? Let us have an answer for those who sent us. What do you say about yourself?” He said, “I am the voice of one crying in the wilderness, ‘Make straight the way of the Lord,’ as the prophet Isaiah said.” **Now they had been sent from the Pharisees.** They asked him, “Then why are you baptizing, if you are neither the Christ, nor Elijah, nor the prophet?” John answered them, “I baptize with water; **but among you stands one whom you do not know**, even he who comes after me, the thong of whose sandal I am not worthy to untie.”
+    And they asked him, “What then? Are you Elijah?” He said, “I am not.” “Are you the prophet?” And he answered, “No.” They said to him then, “Who are you? Let us have an answer for those who sent us. What do you say about yourself?” He said, “I am the voice of one crying in the wilderness, ‘Make straight the way of the Lord,’ as the prophet Isaiah said.” **Now they had been sent from the Pharisees.** They asked him, “Then why are you baptizing, if you are neither the Christ, nor Elijah, nor the prophet?” John answered them, “I baptize with water; **but among you stands one whom you do not know, even he who comes after me**, the thong of whose sandal I am not worthy to untie.”
 
     -- Jn 1:21-27
 
 * What does "whom you do not know" mean?
 
-* Why was Jesus not recognized by the people of his times?
+* Why was Jesus not recognized by the people of his time?
 
 * Who were the messengers?
 
-Currently Pharisees associate for us mainly with something negative. As in every community, also among Pharisees there was no shortage of hypocritical, untrue people. It is worth, however, for us to reflect for a moment who the Pharisees were.
+Today we associate the Pharisees mainly with something negative. As in any community, there was no shortage of hypocritical, insincere people among the Pharisees too. It is worth, however, reflecting for a moment on who the Pharisees really were.
 
-.. note:: This is such a moment of the meeting that can "hit" strongly established ways of thinking. I recommend that we as animators face this ourselves and read before we approach the meeting.
+.. note:: This moment of the meeting may "hit" firmly established ways of thinking. I recommend that we as animators wrestle with it ourselves and do some reading before we lead the meeting.
 
-Let's read:
+Let us read:
 
-    The Pharisees were **experts in understanding and interpreting the Holy Scripture**. They were basically a faction of lay people, unlike the priestly aristocracy of Sadducees, however they tried in their conduct to observe temple rules of purity. The Pharisees came from the poorer strata of Jewish society and represented Jewish folk religiosity. **They established schools and synagogues everywhere**. They also instructed fathers of families to make efforts so that their **sons received education in the Law**. Also daily recitation of "Hear, O Israel" and other parts of synagogue divine service are the merit of Pharisees. They believed in the coming of the Messiah. **Messianic hopes – unlike the views of Sadducees, to whom they were foreign – were the most important part of their teaching**, visible in all parts of synagogue liturgy. This meant expecting the kingdom of God. The Pharisaic movement developed from the end of the 3rd century BC.
+    The Pharisees were **experts in understanding and interpreting Sacred Scripture**. They were essentially a party of lay people, in contrast to the priestly aristocracy of the Sadducees, yet in their conduct they tried to observe the purity rules of the Temple. The Pharisees came from the poorer strata of Jewish society and represented Jewish popular piety. **They set up schools and synagogues everywhere**. They also urged fathers of families to make sure that their **sons received an education in the Law**. The daily recitation of the "Hear, O Israel" and other parts of synagogue worship are also owed to the Pharisees. They believed in the coming of the Messiah. **Messianic hopes -- unlike the views of the Sadducees, to whom they were foreign -- were the most important part of their teaching**, visible in every part of the synagogue liturgy. This meant awaiting the kingdom of God. The Pharisaic movement developed from the 2nd century BC.
 
-    (based on "Josephus Flavius: Antiquities of the Jews". Zygmunt Kubiak, Jan Radożycki)
+    (partly based on "Flavius Josephus: Antiquities of the Jews". Zygmunt Kubiak, Jan Radożycki, and on general studies of the period)
 
-Who was then better prepared intellectually and spiritually on earth to recognize the Messiah than the Pharisees? For over 200 years several generations read the Scripture to prepare for His coming. They did it zealously - spreading teaching among ordinary people with conviction and devotion. They were experts.
+Who on earth, then, was better prepared intellectually and spiritually to recognize the Messiah than the Pharisees? For about 150 years, several generations had read the Scriptures to prepare for his coming. They did it zealously, spreading the teaching among ordinary people with conviction and devotion. They were experts.
 
-* How could the Pharisees feel hearing from St. John the announcement that they did not know the Messiah who not so much is coming as is already among them?
+* How might the Pharisees have felt when they heard St. John announce that they had not recognized the Messiah, who was not so much coming as already among them?
 
-* Why is Jesus not recognized by people contemporary to us?
+* Why do people today not recognize Jesus?
 
 * What does the example described in the Gospel mean for us today?
 
-One can found a Movement that will last 200 years and build hundreds of schools. One can daily express hope for the coming of the Messiah in prayers. One can observe many rules. One can do all this and miss Jesus...
+You can found a Movement that lasts 150 years and build hundreds of schools. You can express hope for the coming of the Messiah in your prayers every day. You can keep many rules. You can do all this and miss Jesus...
 
 Spiritual tuning
 ================
 
 Some, however, recognized Jesus.
 
-* Why do you think St. John recognized Jesus? What did he have in him?
+* Why do you think St. John recognized Jesus? What was it about him?
 
-* To what spiritual things are you sensitive?
+* What spiritual things are you sensitive to?
 
 * What spiritual matters "pass you by"?
 
-There are people who have in them a readiness of heart to accept His person and teaching. Crucial is a certain kind of sensitivity and openness. Sometimes we say that with someone we "broadcast on the same waves", right? Meeting with God requires such "spiritual tuning". St. John had this in him - he was sensitive to God's voice.
+There are people who have a readiness of heart to receive his person and teaching. What is crucial is a certain kind of sensitivity and openness. Sometimes we say that we are "on the same wavelength" as someone, right? Meeting God requires that kind of "spiritual tuning." St. John had it -- he was sensitive to God's voice.
 
-Before the retreat we placed on our profile various announcements of the Messiah from the Old Testament.
+Before the retreat we posted on our profile various Old Testament prophecies about the Messiah.
 
-.. important:: Due to time saving I propose that the animator read them from the outline or give someone to read - navigation in OT can take us a lot of time.
+.. important:: To save time, I suggest that the animator read them from the outline or give them to someone to read -- finding them in the Old Testament can take a lot of time.
 
-Among others such:
+Among them were these:
 
     Judah, your brothers shall praise you; your hand shall be on the neck of your enemies; your father’s sons shall bow down before you. Judah is a lion’s whelp; from the prey, my son, you have gone up. He stooped down, he couched as a lion, and as a lioness; who dares rouse him up? The scepter shall not depart from Judah, nor the ruler’s staff from between his feet, until **he comes to whom it belongs; and to him shall be the obedience of the peoples.**
 
@@ -105,88 +105,88 @@ Among others such:
 
     But you, O Bethlehem Ephrathah, who are little to be among the clans of Judah, from you shall come forth for me one who **is to be ruler in Israel**, whose origin is from of old, from ancient days.
 
-    -- Mic 5:2
+    -- Mic 5:1
 
     Rejoice greatly, O daughter of Zion! Shout aloud, O daughter of Jerusalem! Lo, **your king comes to you; triumphant and victorious is he**, humble and riding on an ass, on a colt the foal of an ass.
 
     -- Zech 9:9
 
-    Behold, the days are coming, says the Lord, when I will fulfill the promise I made to the house of Israel and the house of Judah. In those days and at that time I will cause a righteous Branch to spring forth for David; and **he shall execute justice and righteousness in the land**.
+    Behold, the days are coming, says the LORD, when I will fulfil the promise I made to the house of Israel and the house of Judah. In those days and at that time I will cause a righteous Branch to spring forth for David; and **he shall execute justice and righteousness in the land**.
 
     -- Jer 33:14-15
 
-    Behold, I send my messenger to prepare the way before me, and **the Lord whom you seek will suddenly come to his temple**; the messenger of the covenant in whom you delight, behold, he is coming, says the Lord of hosts.
+    Behold, I send my messenger to prepare the way before me, and **the Lord whom you seek will suddenly come to his temple**; the messenger of the covenant in whom you delight, behold, he is coming, says the LORD of hosts.
 
     -- Mal 3:1
 
-* What Messiah could the Israelites expect based on these fragments? Who is he?
+* What kind of Messiah could the Israelites expect on the basis of these passages? Who is he?
 
-* Which of these announcements turned out to be untrue?
+* Which of these prophecies turned out to be untrue?
 
-All are true! But how much Jesus surprised everyone. He came like a King and truly reigned - from the Cross and washing the apostles' feet. The first Christians had in them a readiness to change their way of thinking - to **tune in** to what the Messiah spoke about. Listening to Jesus' teachings they tried to understand them with a fresh look. They were ready to change the understanding of what it means to be a king.
+They are all true! But how greatly Jesus surprised everyone. He came as a King and truly reigned -- from the Cross, and by washing the apostles' feet. The first Christians had a readiness to change their way of thinking -- to **tune in** to what the Messiah was talking about. Listening to Jesus' teaching, they tried to understand it with fresh eyes. They were ready to change their understanding of what it means to be a king.
 
-* What Messiah are you waiting for? With which one do you want to meet today at evening prayer?
+* What Messiah are you waiting for? Which one do you want to meet today at the evening prayer?
 
-Mindfulness
-===========
+Attentiveness
+=============
 
-At our retreat we want to try together to enter such readiness and openness to God. We want to **await** Jesus such as he wants to come to us. We see on the example of the Pharisees how crucial a matter this is. For this to succeed, we must not lose this awareness. We must be **mindful**.
+At our retreat we want to try together to enter into this kind of readiness and openness to God. We want to **await** Jesus as he wants to come to us. The example of the Pharisees shows how crucial this is. For it to succeed, we must not lose this awareness. We must be **attentive**.
 
-* What is mindfulness for You? When is it easy for You to be mindful?
+* What is attentiveness for you? When do you find it easy to be attentive?
 
-* What vision is closer to You: of spiritual development as systematic passing from room to room or looking around a great cathedral standing in its center?
+* Which picture is closer to you: spiritual growth as moving steadily from room to room, or as looking around a great cathedral while standing in the middle of it?
 
 .. note:: Both answers are good!
 
-We are entering a difficult space of faith where naming things is strongly dependent on our sensitivity and previous experiences. Spiritual development is described depending on the perspective by both these images.
+We are entering a difficult area of faith, where how we name things depends greatly on our sensitivity and previous experiences. Depending on the perspective, both of these images describe spiritual growth.
 
-From the perspective of a person, in the process of development we often feel as if we were passing from room to room discovering new Mysteries, aspects, connections. We read the books of the Old Testament and suddenly the typicality of Moses relative to Jesus, Eve relative to Mary is revealed to us. It is like descending to subsequent circles of initiation, and every passage expands our heart and causes greater gratitude towards the Plan of Salvation through which the Good God leads us.
+From the perspective of the individual, in the process of growth we often feel as if we were passing from room to room, discovering new Mysteries, aspects, and connections. We read the books of the Old Testament and suddenly Moses is revealed to us as a type of Jesus, and Eve as a type of Mary. It is like descending into successive circles of initiation, and each passage enlarges our heart and leads to greater gratitude for the Plan of Salvation through which the good God leads us.
 
-On the other hand, all this takes place with our full access to the Mystery. We stand immediately in the center of the cathedral and can see and know everything. No, we do not form Christians such that before they come to Holy Mass, we require them to pass through 50 rooms and understand fully what is happening in them. We have access "immediately" to the "Summit and source". There is no "Advent for beginners" and "Advent for mystics" - there is Advent.
+On the other hand, all of this takes place with full access to the Mystery. We stand right in the middle of the cathedral from the start and can see and come to know everything. No, we do not form Christians by requiring them to pass through 50 rooms and fully understand what happens in each before they may come to Holy Mass. We have access to the "summit and source" "right away." There is no "Advent for beginners" and "Advent for mystics" -- there is Advent.
 
-Mass, Advent, Holy Scripture does not change. However, we have a feeling that we "move on" - why? Something in us changes. It is our mindfulness to the Mystery that changes. We enter it, we sail out into the deep.
+Mass, Advent, Sacred Scripture do not change. Yet we have the sense that we are "moving on" -- why? Something in us is changing. What changes is precisely our attentiveness to the Mystery. We enter into it; we put out into the deep.
 
-* To what elements in prayer are you now particularly sensitive?
+* What elements of prayer are you particularly sensitive to right now?
 
-Pieter Bruegel captured this topic wonderfully in his paintings. We would like to see one of them now:
+Pieter Bruegel captured this theme wonderfully in his paintings. Let us look at one of them now:
 
 .. image:: droga_krzyzowa.jpg
    :align: center
 
 * What does this painting depict?
 
-.. note:: Only after looking closely can one notice New Testament scenes. In the central part, right above the rider on a white horse, one can notice the fall of Christ under the weight of the cross. His tormentors are arguing whether to lift him up or leave him on the ground. Their indecision is related to the second scene taking place simultaneously slightly lower on the left side. From a group of peasants returning home, a man is pulled out. His wife holds her husband not wanting to let him go. A soldier on a horse clears a place among the onlookers and looking back urges him to approach the cross and the fallen Jesus. The man resisting the tormentors is Simon of Cyrene. (Wikipedia)
+.. note:: Only after looking closely can one make out the New Testament scenes. In the central part, just above the rider on the white horse, one can see Christ fallen under the weight of the cross. His tormentors are arguing whether to lift him up or leave him on the ground. Their indecision is connected with a second scene, taking place at the same time a little lower on the left. A man is being dragged out of a group of peasants returning home. His wife holds on to him, not wanting to let him go. A soldier on horseback clears a way through the onlookers and, looking back, urges him toward the cross and the fallen Jesus. The man resisting the tormentors is Simon of Cyrene. (Wikipedia)
 
-Let's ask:
+Let us ask:
 
 * What do you think the artist wants to convey to us in this way?
 
-We could be one of the many characters in the painting who do not notice how important a moment in history is just taking place. We can, however, look at the functioning of the painting itself - Breugel created a work that itself became what it describes - we could also be one of the many people passing by the canvas not devoting too much attention to it and not wondering about what it depicts. The story of the Pharisees repeats like an echo over the centuries.
+We could be one of the many figures in the painting who do not notice what an important moment in history is taking place. We can also look at how the painting itself works -- Bruegel created a work that itself became what it depicts: we too could be one of the many people walking past the canvas without paying it much attention or wondering what it shows. The story of the Pharisees repeats itself like an echo through the centuries.
 
-* **What can we do to be more mindful?**
+* **What can we do to be more attentive?**
 
 * What actions of God do I see in my everyday life?
 
-* What does my searching for God look like? Do I see God in my "today" or do I wait for the great coming at the end of time?
+* What does my search for God look like? Do I see God in my "today," or am I waiting for the great coming at the end of time?
 
-.. note:: The first question depends very strongly on the age group. It is worth thinking about it oneself. It needs to be concretes. For some a cross on the wall in the room helps (it feels silly to sin near a cross... maybe it is not a mastery of motivation, but it works for some [for older ones: such a barrier of mindfulness for fiancés is often constituted by a cross worn under clothes - restores vigilance in critical moments]), and for others a notification set on the phone that it is time to pray.
+.. note:: The answer to the first question depends greatly on the age group. It is worth thinking about it yourself first. The answers need to be concrete. For some, a cross on the wall of their room helps (it feels awkward to sin in front of a cross... maybe not the height of motivation, but it works for some [for older participants: for engaged couples, a cross worn under their clothes often serves as such a barrier of attentiveness -- it restores vigilance at critical moments]); for others, a phone reminder that it is time to pray.
 
-God sometimes comes spectacularly. Part of us likes it very much - angels, trumpets, a star in the sky. It seems that the whole universe then calls to us "look! Something important is happening". But this is not the only way… It is probably a rare way.
+God sometimes comes spectacularly. Some of us really like that -- angels, trumpets, a star in the sky. It seems as if the whole universe is calling out to us: "Look! Something important is happening." But that is not the only way... It is probably a rare way.
 
-He saw and believed
-===================
+He came to know and believed
+============================
 
-We base the entire retreat on a fragment from the 1st letter of St. John:
+We base the entire retreat on a passage from the First Letter of St. John:
 
-    So we know and believe the love God has for us.
+    We have come to know and to believe in the love God has for us.
 
     -- 1 Jn 4:16a
 
-St. John directs his letters and Gospel to Christians who already have established faith. In place of descriptions of Jesus' birth in St. Luke we will find therefore the Johannine prologue. How very differently evangelists begin their works! St. John not so much wants to fascinate us with the figure of Jesus as direct us towards a deeper understanding of Him. Knowing the Johannine writings the above fragment awakens certain associations.
+St. John addresses his letters and Gospel to Christians whose faith is already well grounded. So instead of St. Luke's account of Jesus' birth, we find the Johannine prologue. How differently the evangelists begin their works! St. John wants not so much to fascinate us with the figure of Jesus as to lead us toward a deeper understanding of him. For someone who knows the Johannine writings, the passage above calls certain associations to mind.
 
-Let's read several fragments:
+Let us read a few passages:
 
-    So we **know and believe** the love God has for us.
+    We have **come to know and to believe** in the love God has for us.
 
     -- 1 Jn 4:16a
 
@@ -198,7 +198,7 @@ Let's read several fragments:
 
     -- Jn 4:53
 
-    Jesus said to the twelve, “Do you also wish to go away?” Simon Peter answered him, “Lord, to whom shall we go? You have the words of eternal life; and we have **believed, and have come to know**, that you are the Holy One of God.”
+    Jesus said to the twelve, “Will you also go away?” Simon Peter answered him, “Lord, to whom shall we go? You have the words of eternal life; and we have **believed, and have come to know**, that you are the Holy One of God.”
 
     -- Jn 6:67-69
 
@@ -210,54 +210,54 @@ Let's read several fragments:
 
     -- Jn 10:38
 
-Let's look now at these 6 fragments and see what they have in common.
+Let us now look at these 6 passages and see what they have in common.
 
-* Why are knowing and faith so closely related?
+* Why are knowing and believing so closely connected?
 
 * What would faith be without knowing?
 
-* What is the God whom I have known like?
+* What is the God I have come to know like?
 
 .. centered:: Christ wants us to be believers, but not gullible and naive! God wants to be known.
 
-Holy Spirit
-===========
+The Holy Spirit
+===============
 
-A lot of content for an hour-long meeting, right? All this seems to be too big and too difficult for man. And so it is. God knows about this so he comes with help. There is a fragment that many of us may have already heard, but how differently it is read at this moment in which we are now!
+That is a lot of content for an hour-long meeting, isn't it? It all seems too big and too difficult for a human being. And it is. God knows this, so he comes to help us. There is a passage that many of us may have heard before, but how differently it reads at the point where we are now!
 
-Let's read:
+Let us read:
 
-    no one can say “Jesus is Lord” except by the Holy Spirit.
+    And no one can say “Jesus is Lord” except by the Holy Spirit.
 
     -- 1 Cor 12:3
 
-Before we said "Jesus is my Lord" for the first time in life, the Holy Spirit was already working in us. It is He who enables us to pray and believe.
+Before we said "Jesus is my Lord" for the first time in our lives, the Holy Spirit was already at work in us. It is he who enables us to pray and to believe.
 
 * How often do you start Holy Mass with a prayer to the Holy Spirit?
 
 * How often do you start any prayer with a prayer to the Holy Spirit?
 
-Cooperation with grace is crucial for spiritual growth. It is a skill like any other - one must train it so that it grows. At the beginning we will maintain mindfulness, concentration for 10 seconds during Mass when we think to ourselves "what are You thinking about? It is the consecration!". Then it will be a minute, then two… And then?
+Cooperation with grace is crucial for spiritual growth. It is a skill like any other -- you have to practice it for it to grow. At first we will keep our attention and focus for 10 seconds during Mass when we think to ourselves: "What are you thinking about? It's the consecration!" Then it will be a minute, then two... And then?
 
-Let's read:
+Let us read:
 
     It is no longer I who live, but Christ who lives in me; and the life I now live in the flesh I live by faith in the Son of God
 
     -- Gal 2:20
 
-This is a real perspective. Not only saints testify to this, but many believing Christians. Then you feel at home. You feel that you **knew** faith as your home and **believed**.
+This is a real prospect. Not only the saints bear witness to it, but many believing Christians as well. Then you feel at home. You feel that you have **come to know** the faith as your home and have **believed**.
 
 Application
 ===========
 
-We will try to leave this meeting with a resolution to make a step forward. It doesn't have to be a big thing. The most valuable are things that we decide in our heart ourselves. For inspiration we give several possibilities:
+Let us try to leave this meeting with a resolution to take a step forward. It does not have to be anything big. The most valuable things are the ones we resolve in our own hearts. Here are a few possibilities for inspiration:
 
-- Before every reading at today's evening prayer sigh in the heart for a blessing for the reader, so that they perform the ministry well (mindfulness training)
-- A moment before the evening prayer be in the hall and ask yourself questions:
+- Before each reading at tonight's evening prayer, silently ask in your heart for a blessing on the reader, that they may carry out their ministry well (attentiveness training)
+- Be in the hall a little before the evening prayer and ask yourself:
     - Why are we praying together?
     - What will happen here?
-- During prayer:
+- During the prayer:
     - In what way is this prayer continuous? Does this prayer end?
-    - For the ambitious: Asking yourself these questions before every Eucharist, until Christmas.
+    - For the ambitious: ask yourself these questions before every Eucharist until Christmas.
 
-However, we want to ask directly for two things: please write down your resolution in a notebook, talk about it with one person (from the retreat or outside) by the end of Sunday.
+There are two things, however, that we want to ask of you directly: please write down your resolution in your notebook, and talk about it with one person (from the retreat or outside it) by the end of Sunday.

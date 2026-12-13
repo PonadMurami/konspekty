@@ -1,20 +1,20 @@
 Human Spirituality
 ##################
 
-Time of creation of outlines:
+Time of writing:
     Spring 2006
 Place of the first retreat:
-    Babice, Gliwice diocese
-Place of creation of outlines:
-    Katowice archdiocese
+    Babice, Diocese of Gliwice
+Place of writing:
+    Archdiocese of Katowice
 Target group:
-    Parish oasis, from pre-oasis to formation before 3rd degree
-Description of the retreat:
-    Parish retreat organized by local diaconia aiming at integration and increasing awareness of responsibility for one's community. Taking place during Lent which justifies the topic. The goal of the diaconia was to lead participants to the Sacrament of Penance and Reconciliation.
+    Parish oasis, from pre-oasis up to formation before the 3rd degree
+Retreat description:
+    A parish retreat organized by the local diakonia, aimed at integration and at raising awareness of responsibility for one's community. It took place during Lent, which explains the topic. The diakonia's goal was to lead participants to the Sacrament of Penance and Reconciliation.
 
 .. only:: html
 
-    .. rubric:: List of group meeting outlines
+    .. rubric:: List of small-group meeting outlines
 
 .. toctree::
    spiritual-condition-of-man.rst
