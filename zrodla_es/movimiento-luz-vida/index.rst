@@ -7,10 +7,10 @@ Lugar de los primeros retiros:
     Babice, diócesis de Gliwice
 Lugar de creación de los esquemas:
     Diócesis de Gliwice
-Grupo objetivo:
+Grupo destinatario:
     Oasis parroquiales de toda la diócesis, énfasis principal en personas nuevas en el Movimiento (pre-oasis)
 Descripción de los retiros:
-    Los retiros fueron organizados desde el principio para personas que se forman en el Oasis pero no viajan a retiros de vacaciones. Actuamos en dos niveles. En primer lugar, los retiros mismos tenían un horario del día idéntico al de los retiros de 15 días, lo que permitía a los participantes probar este método y convencerse de él. En segundo lugar, el tema de los retiros se refería a la identidad de los Oasistas, mostrando que de la pertenencia a la comunidad surgen consecuencias concretas. Los retiros adicionales mostraban ampliamente la visión de la comunidad del Movimiento como un grupo que se esfuerza por luchar por un mundo mejor, mostrando herramientas concretas.
+    Los retiros fueron organizados desde el principio para personas que se forman en el Oasis pero no participan en los retiros de verano. Actuamos en dos niveles. En primer lugar, los retiros mismos tenían un horario del día idéntico al de los retiros de 15 días, lo que permitía a los participantes saborear este método y convencerse de él. En segundo lugar, el tema de los retiros se refería a la identidad de los Oasistas, mostrando que de la pertenencia a la comunidad surgen consecuencias concretas. Los retiros adicionales mostraban ampliamente la visión de la comunidad del Movimiento como un grupo que se esfuerza por luchar por un mundo mejor, mostrando herramientas concretas.
 
 .. only:: html
 
