@@ -1,5 +1,5 @@
-Encuentro 3 - La fe en el hogar
-*******************************
+Encuentro 3. - La fe en el hogar
+********************************
 
 .. tags:: contenido|iglesia|Iglesia, contenido|comunidad|Comunidad, contenido|palabra-de-dios|Palabra de Dios, contenido|busqueda|Búsqueda, contenido|tradiciones-judias|Tradiciones judías, metodo|trabajo-con-simbolos|Trabajo con símbolos, metodo|trabajo-con-texto|Trabajo con texto, metodo|discusion|Discusión, tipo|mistagogico|Mistagógico
 
@@ -21,36 +21,36 @@ Estamos a la mitad de nuestro retiro. ¿Qué está pasando con nosotros? ¿Qué 
 El papel del asombro
 ====================
 
-Desde ayer hablamos sobre el papel de la historia y sobre lo importante que es. Permitámonos comenzar nuestro encuentro leyendo un fragmento que es, en cierto modo, un resumen de lo que ha pasado:
+Desde ayer hablamos del papel de las historias y de lo importantes que son. Permitámonos comenzar nuestro encuentro leyendo un fragmento que es, en cierto modo, un resumen de lo que ha pasado:
 
     Frente a la alergia posmoderna a las "grandes narrativas", la teología –que es esencialmente una historia de este tipo– puede constituir un signo profético de que la humanidad no se las arregla muy bien sin grandes historias. Y si faltan historias verdaderamente grandes, su lugar en el imaginario humano será ocupado gustosamente por narrativas enanas, populistas e ideologizantes.
 
     -- P. Grzegorz Strzelczyk
 
-Se puede sentir cierta impotencia ante la distancia actual hacia las grandes historias. ¿Cómo resucitar las grandes historias a la vida en el espacio entre nosotros? ¿Dónde tiene cada una de ellas su comienzo?
+Se puede sentir cierta impotencia ante la distancia actual hacia las grandes historias. ¿Cómo devolver la vida a las grandes historias en el espacio que hay entre nosotros? ¿Dónde tiene cada una de ellas su comienzo?
 
 Leamos:
 
-    Vino a mí palabra de Jehová, diciendo: Hijo de hombre, propón una figura, y compón una parábola a la casa de Israel. Y dirás: Así ha dicho Jehová el Señor: Una gran águila, de grandes alas y de largos miembros, llena de plumas de diversos colores, vino al Líbano, y tomó el cogollo del cedro. Arrancó el principal de sus renuevos y lo llevó a tierra de mercaderes, y lo puso en una ciudad de comerciantes. Tomó también de la simiente de la tierra, y la puso en un campo bueno para sembrar, la plantó junto a aguas abundantes, la puso como un sauce. Y brotó, y se hizo una vid de mucho ramaje, de baja estatura, que sus ramas miraban al águila, y sus raíces estaban debajo de ella; así que se hizo una vid, y arrojó sarmientos y echó vástagos. Había también otra gran águila, de grandes alas y de muchas plumas; y he aquí que esta vid juntó sus raíces hacia ella, y extendió hacia ella sus ramas, para que la regase, desde los surcos de su plantío. En un buen campo, junto a muchas aguas, fue plantada, para que hiciese ramas y llevase fruto, y para que fuese vid robusta. Di: Así ha dicho Jehová el Señor: ¿Prosperará? ¿No arrancará sus raíces, y destruirá su fruto, y se secará? Todas sus hojas lozanas se secarán; y no será necesaria gran fuerza ni mucho pueblo para arrancarla de sus raíces. Y he aquí, plantada está; ¿prosperará? ¿No se secará del todo cuando el viento solano la toque? En los surcos de su plantío se secará.
+    Me fue dirigida esta palabra del Señor: «Hijo de hombre, propón un enigma y cuenta una parábola a la casa de Israel. Les dirás: Esto dice el Señor Dios: “El águila grande, de amplias alas, de gran tamaño, de plumaje abundante y colorido, vino al Líbano y se apoderó de la punta de un cedro, arrancó la extremidad de una rama y la llevó a una tierra de mercaderes; la plantó en una ciudad de comerciantes. Después tomó simiente del país y la sembró en un campo preparado, la puso junto a aguas abundantes, como un brote de sauce. Germinó y se hizo una vid extendida, de poca altura, que tenía sus sarmientos dirigidos hacia el águila, y sus raíces debajo de ella. Se hizo una vid, echó pámpanos y extendió sus ramas. Había otra águila grande, de amplias alas, de plumaje abundante: y he aquí que la vid dirigió hacia ella sus raíces, y extendió sus ramas para recibir más riego que en el terreno donde estaba plantada. Estaba plantada en buena tierra, junto a aguas abundantes, donde podía echar sarmientos, dar fruto y convertirse en una vid espléndida”». Pues bien, diles: «Esto dice el Señor Dios: “¿Prosperará? ¿No arrancará sus raíces, la despojará de sus frutos, y se secarán todos sus brotes? Sí, se secará, no habrá necesidad de un brazo fuerte ni de un pueblo poderoso para arrancarla de raíz. Estaba plantada, pero ¿prosperará? ¿No se secará apenas la toque el viento del este, en el lecho donde estaba plantada?”».
 
     -- Ez 17,1-10
 
-¿Por qué Dios quiere dar acertijos? El acertijo intriga, sorprende, conmueve. Dios no quiere solo transmitirnos información, decirnos cómo es el mundo; Él trata de involucrarnos en el descubrimiento activo del mundo. El acertijo construye relaciones entre nosotros: conduce al diálogo.
+¿Por qué Dios quiere proponer enigmas? El enigma intriga, sorprende, conmueve. Dios no quiere solo transmitirnos información, decirnos cómo es el mundo; Él trata de involucrarnos en el descubrimiento activo del mundo. El enigma construye relaciones entre nosotros: conduce al diálogo.
 
 - ¿Qué pregunta me han hecho que recuerdo hasta ahora y no quiero olvidar?
-- ¿Sobre qué me gustaría ser preguntado por mis personas cercanas? ¿Qué preguntas me faltan?
+- ¿Qué me gustaría que me preguntaran las personas cercanas a mí? ¿Qué preguntas me faltan?
 - ¿Qué papel tienen las preguntas para nuestras relaciones?
 
-Leamos un fragmento de la historia sobre la cena del Séder del rabino Dawid Szychowski:
+Leamos un fragmento del relato del rabino Dawid Szychowski sobre la cena del Séder:
 
-    "Entramos deliberadamente [durante el Séder] en la situación de mojar el karpas en agua y la necesidad de lavarse las manos, para provocar asombro. Porque el asombro es la actitud del Séder de Pésaj. La pregunta permite la respuesta, y por tanto la transmisión de la tradición. Sin pregunta, sin curiosidad, es tremendamente difícil transmitir cualquier conocimiento."
+    "Introducimos deliberadamente [durante el Séder] el momento de mojar el karpas en agua y la necesidad de lavarse las manos, para provocar asombro. Porque el asombro es la actitud del Séder de Pésaj. La pregunta permite la respuesta, y por tanto la transmisión de la tradición. Sin pregunta, sin curiosidad, es tremendamente difícil transmitir cualquier conocimiento."
 
-- ¿De qué estoy asombrado en la espiritualidad, en la fe?
+- ¿Qué me asombra en la espiritualidad, en la fe?
 - ¿De qué manera intento que otros a mi alrededor sean "estimulados" a hacerse preguntas y a buscar?
 
-La habilidad de estar "asombrado" con el paso del tiempo deja de ser algo obvio. Con el tiempo podemos perderla gradualmente. Nuestra vida se vuelve ordenada: se sabe dónde está algo, se sabe cómo se ve, sabemos para qué sirve. No intentamos cambiar el mundo a diario bajo la influencia de un nuevo descubrimiento sorprendente. ¿Es eso algo malo? En sí mismo no: es ir hacia la madurez. Sin embargo, se puede caer en la creencia errónea de que el "asombro" está en el otro lado del eje respecto al "orden".
+La capacidad de "asombrarse" deja, con el paso del tiempo, de ser algo obvio. Con el tiempo podemos perderla gradualmente. Nuestra vida se vuelve ordenada: se sabe dónde está cada cosa, qué aspecto tiene, para qué sirve. No intentamos cambiar el mundo a diario bajo la influencia de un nuevo descubrimiento sorprendente. ¿Es eso algo malo? En sí mismo no: es ir hacia la madurez. Sin embargo, se puede caer en la creencia errónea de que el "asombro" está en el extremo opuesto al "orden".
 
-La palabra "séder" significa literalmente precisamente "orden". Nos enseña que el orden no se excluye con el asombro. Tenemos un rito claramente definido de comer la cena, donde cada detalle está planeado, pero al mismo tiempo hay en él (¡y debe haber en él!) espacio para el asombro, las preguntas, el deleite y la indagación. Es una esperanza para nosotros: se puede ser maduro y al mismo tiempo ser como un niño en la apertura al mundo.
+La palabra "séder" significa literalmente "orden". Nos enseña que el orden no está reñido con el asombro. Tenemos un rito claramente definido para la cena, donde cada detalle está planeado, pero al mismo tiempo hay en él (¡y debe haber en él!) espacio para el asombro, las preguntas, el deleite y la indagación. Es una esperanza para nosotros: se puede ser maduro y al mismo tiempo ser como un niño en la apertura al mundo.
 
 Espacios dedicados
 ==================
@@ -62,7 +62,7 @@ Los judíos unieron, pues, el ritual ordenado de comer la comida del séder con 
 .. image:: bazylika_dom-01.jpg
    :align: center
 
-Tenemos ante nosotros el esquema de la Basílica, pero no es tan importante para nosotros si es esta Basílica concreta en Roma; que sea para nosotros un signo de cada una de nuestras iglesias parroquiales. Manteniéndonos en una cierta alegoría y tratando de no tratar las preguntas solo literalmente, intentemos responder juntos a las preguntas:
+Tenemos ante nosotros el esquema de la Basílica, pero no es tan importante para nosotros si es esta Basílica concreta en Roma; que sea para nosotros un signo de cada una de nuestras iglesias parroquiales. Manteniéndonos en el plano de la alegoría y procurando no tomar las preguntas de forma solo literal, intentemos responder juntos a las preguntas:
 
 .. note:: El animador, mientras el grupo responde, marca las áreas en el plano de la basílica con un resaltador: cada pregunta con un color distinto. Hay que recordar qué color usamos para cada una de las preguntas, por ejemplo, haciendo un punto de color junto a la pregunta en el esquema. Hay que abordar este ejercicio de manera creativa, por ejemplo, marcamos el área junto a la pared asumiendo que en las iglesias a menudo hay confesionarios allí (aunque no estén en el plano). El objetivo es notar que, por ejemplo, en la iglesia tenemos el espacio del ambón que apoya la narración. Tenemos el espacio de las capillas laterales que apoyan la meditación. Tenemos el espacio de los confesionarios donde me abro. Tenemos el banco trasero en la nave izquierda donde voy cuando estoy cansado y no quiero que nadie me vea. Tenemos el coro donde voy para que mi voz sea audible, etc. La iglesia no es una sala de conferencias uniforme donde cada m2 puede ser todo dependiendo de las necesidades. Es un espacio ordenado, dividido en zonas.
 
@@ -74,7 +74,7 @@ Tenemos ante nosotros el esquema de la Basílica, pero no es tan importante para
 - ¿Dónde lloro?
 - ¿Dónde busco consuelo?
 
-El **orden** no tiene por qué excluirse con el **asombro**. Se ve en nuestro plano de la Iglesia, que aunque tiene "zonas" claras, en cada una de ellas es posible un encuentro vivificante que puede (¡debe!) sorprendernos.
+El **orden** no tiene por qué estar reñido con el **asombro**. Se ve en nuestro plano de la Iglesia, que aunque tiene "zonas" claras, en cada una de ellas es posible un encuentro vivificante que puede (¡debe!) sorprendernos.
 
 - ¿Qué espacio en nuestra basílica es actualmente el más cercano a mí?
 - ¿Qué espacio cuido más actualmente?
@@ -89,16 +89,16 @@ Está bien que veamos la analogía, pero no estaría bien que asumiéramos de an
 Escuchemos tres historias:
 
 Historia I (Marcos Evangelista)
-    He aquí, el sembrador salió a sembrar. Y al sembrar, una parte cayó junto al camino, y vinieron las aves y la comieron. Otra parte cayó en pedregales, donde no tenía mucha tierra; y brotó pronto, porque no tenía profundidad de tierra. Pero salido el sol, se quemó; y porque no tenía raíz, se secó. Otra parte cayó entre espinos; y los espinos crecieron y la ahogaron, y no dio fruto. Pero otra parte cayó en buena tierra, y dio fruto, pues brotó y creció, y produjo a treinta, a sesenta, y a ciento por uno.
+    Salió el sembrador a sembrar; al sembrar, algo cayó al borde del camino, vinieron los pájaros y se lo comieron. Otra parte cayó en terreno pedregoso, donde apenas tenía tierra; como la tierra no era profunda, brotó enseguida; pero en cuanto salió el sol, se abrasó y, por falta de raíz, se secó. Otra parte cayó entre abrojos; los abrojos crecieron, la ahogaron y no dio grano. El resto cayó en tierra buena; nació, creció y dio grano; y la cosecha fue del treinta o del sesenta o del ciento por uno».
 
 Historia II (Alina, 11 años)
     El agricultor fue a sembrar semillas. Una cayó en el camino y los pájaros se la comieron, otra cayó en las rocas y el sol la quemó, otra cayó en los arbustos que la ahogaron y no creció. Otras finalmente cayeron en la tierra y crecieron.
 
 Historia III (Ewa, yogui, profesa el humanismo, desde hace un año intenta tocar el ukelele.)
-    | Había 3 niños en la clase. De familias similares, viviendo en condiciones similares. Los tres igual de vivos, amables y alegres. Iban juntos a la escuela y volvían juntos de ella. Y aunque cada uno de ellos se sentaba igual en las clases, solo uno tenía buenas notas. ¿Por qué preguntarás querido lector? Quizás el maestro favorecía a uno de ellos. Quizás fue así, pero no en esta historia. El maestro los trataba con igual justicia. ¿Uno no tenía condiciones para estudiar y muchas obligaciones después de clase? Eso también es probable, pero no sucedió en esta historia. ¿Por qué entonces? - preguntarás.
+    | Había 3 niños en la clase. De familias similares, viviendo en condiciones similares. Los tres igual de vivos, amables y alegres. Iban juntos a la escuela y volvían juntos de ella. Y aunque cada uno de ellos se sentaba igual en las clases, solo uno tenía buenas notas. ¿Por qué?, preguntarás, querido lector. Quizás el maestro favorecía a uno de ellos. Quizás fue así, pero no en esta historia. El maestro los trataba con igual justicia. ¿Uno no tenía condiciones para estudiar y muchas obligaciones después de clase? Eso también es probable, pero no sucedió en esta historia. ¿Por qué entonces? - preguntarás.
     | El primer niño se sentaba en las clases - y cómo no - dibujando en la última página del cuaderno personajes de cuentos y películas. Soñaba despierto imaginando historias en las que sus personajes dibujados cobraban vida. Los héroes del cuaderno cuadriculado luchaban, derrotaban a enemigos cuadriculados, salvaban el mundo. No tenía buenas notas, porque no prestaba atención en las clases, por eso le era difícil responder a las preguntas cuando salía a la pizarra. Muchos años después, este niño se convirtió en creador de cómics populares, sin embargo, no lo logró gracias al aprendizaje en la escuela. Y, por cierto, esa es una historia completamente diferente.
-    | El segundo niño era el más popular de la clase. A todos les caía bien. Cada niño del barrio sabía que era genial estar en su pandilla. Era precisamente este niño quien decidía que alguien era genial y alguien no, que con alguien valía la pena juntarse y con alguien no se debía mostrarse. Lo que el niño sabía con certeza era que no había que juntarse con los empollones y cualquiera junto al cual se sentara siquiera un empollón estaba quemado. Y aunque este niño era muy inteligente, se concentraba principalmente en cómo impresionar a los compañeros para ser aún más popular. Y así pasaron los años. La escuela primaria se convirtió en secundaria. El día en que el niño escuchó por última vez el timbre escolar fue el último día de su popularidad. A las compañeras dejaron de impresionarles las payasadas. Los compañeros se dispersaron a diferentes ciudades y el niño se quedó solo. Los contactos se cortaron. A veces alguien lo mencionaba a sus nuevos conocidos adultos. Normalmente estas historias comenzaban con las palabras "Un tipo de mi clase montó una escena...". El niño ya no era un niño y empezaba a entender que, a pesar de que era bastante inteligente y listo, desperdició su oportunidad y ya no habrá más historias en las que aparezca.
-    | Al tercer niño le gustó mucho la escuela. Escuchaba en las clases, hacía los deberes. Rápidamente se interesó por las matemáticas y la física. Después de clase hacía tareas extra, pertenecía al círculo científico y seguía con entusiasmo todos los descubrimientos en los campos que le interesaban. Interiormente sabía que la escuela es una excelente oportunidad para aprender más sobre los temas que le interesan, para construir un buen fundamento. Es obvio que sobre un fundamento débil no se construye una casa fuerte, y el niño al fin y al cabo era inteligente y sabía tales cosas. También sabía que el conocimiento básico que adquiere en la escuela le serviría para cumplir su sueño de vida y convertirse en científico en el CERN. ¿Y adivinen qué? El niño terminó la escuela primaria, secundaria, bachillerato y la universidad. Todavía tenía hambre de conocimiento, todavía sentía que aún no sabía tanto, así que seguía aprendiendo. Y así es que el universo favorece a aquellos que quieren algo mucho y además le ayudan con su duro trabajo. El niño hoy ya no es un niño. Vive con sus hijos cerca de Ginebra y seguramente has leído sobre él en los periódicos. Se dice que será el primer nobel de física antes de los treinta.
+    | El segundo niño era el más popular de la clase. A todos les caía bien. Cada niño del barrio sabía que era genial estar en su pandilla. Era precisamente este niño quien decidía que alguien era genial y alguien no, que con alguien valía la pena juntarse y con alguien no convenía dejarse ver. Lo que el niño sabía con certeza era que no había que juntarse con los empollones y cualquiera junto al cual se sentara siquiera un empollón estaba quemado. Y aunque este niño era muy inteligente, se concentraba principalmente en cómo impresionar a los compañeros para ser aún más popular. Y así pasaron los años. La primaria dio paso a la secundaria y la secundaria, al bachillerato. El día en que el niño escuchó por última vez el timbre escolar fue el último día de su popularidad. A las compañeras dejaron de impresionarles las payasadas. Los compañeros se dispersaron a diferentes ciudades y el niño se quedó solo. Los contactos se cortaron. A veces alguien lo mencionaba a sus nuevos conocidos adultos. Normalmente estas historias comenzaban con las palabras "Un tipo de mi clase montó una escena...". El niño ya no era un niño y empezaba a entender que, a pesar de que era bastante inteligente y listo, desperdició su oportunidad y ya no habrá más historias en las que aparezca.
+    | Al tercer niño le gustó mucho la escuela. Escuchaba en las clases, hacía los deberes. Rápidamente se interesó por las matemáticas y la física. Después de clase hacía tareas extra, pertenecía al círculo científico y seguía con entusiasmo todos los descubrimientos en los campos que le interesaban. Interiormente sabía que la escuela es una excelente oportunidad para aprender más sobre los temas que le interesan, para construir un buen fundamento. Es obvio que sobre un fundamento débil no se construye una casa fuerte, y el niño al fin y al cabo era inteligente y sabía tales cosas. También sabía que el conocimiento básico que adquiere en la escuela le serviría para cumplir su sueño de vida y convertirse en científico en el CERN. ¿Y sabéis qué? El niño terminó la primaria, la secundaria, el bachillerato y la universidad. Todavía tenía hambre de conocimiento, todavía sentía que aún no sabía tanto, así que seguía aprendiendo. Y así es que el universo favorece a aquellos que quieren algo mucho y además le ayudan con su duro trabajo. El niño hoy ya no es un niño. Vive con sus hijos cerca de Ginebra y seguramente has leído sobre él en los periódicos. Se dice que será el primer Nobel de Física antes de los treinta.
     | Y aunque cada uno de estos niños era casi igual, decidieron aprovechar su tiempo de estudio de manera diferente. La respuesta a la pregunta de por qué un niño tenía buenas notas es simple: porque quería. La semilla que cae en tierra fértil dará fruto.
 
 - ¿Qué une cada una de estas historias?
@@ -107,13 +107,13 @@ Historia III (Ewa, yogui, profesa el humanismo, desde hace un año intenta tocar
 
 Buscando el orden, y por tanto la profesionalización, entregamos sucesivamente los diferentes espacios de la vida (y de la fe) a los especialistas. Los evangelistas son especialistas en contar sobre Jesús. Los sacerdotes se convirtieron (?) en especialistas en explicar la fe. Los religiosos se convirtieron en profesionales de la oración. Esto se ha vuelto tan obvio para nosotros que probablemente la mayoría de nosotros, cuando oye que alguien en alguna parroquia dirige un círculo bíblico, asumirá por defecto que el encuentro lo dirige un sacerdote, ¿verdad?
 
-.. note:: Buen lugar para considerar por el animador un testimonio personal de vivir una fe integrada.
+.. note:: Buen momento para que el animador considere dar un testimonio personal de una fe vivida de forma integrada.
 
-Solo parece que no era ese el "designio" de Dios para la Iglesia. El Catecismo nos enseña que el Bautismo incorpora a cada discípulo de Jesús en Su triple misión: sacerdotal, real y profética. Como profetas alabamos a Dios con la palabra y sobre todo con nuestra vida (cf. Mt 5,16). Como sacerdotes lo adoramos haciendo de nuestra vida una liturgia (cf. 1 Co 10, 31). La misión real (y aquí está la gran paradoja del Evangelio) significa servicio (Mt 20, 26-28).
+Pero parece que no era ese el "designio" de Dios para la Iglesia. El Catecismo nos enseña que el Bautismo incorpora a cada discípulo de Jesús a su triple misión: sacerdotal, real y profética. Como profetas alabamos a Dios con la palabra y sobre todo con nuestra vida (cf. Mt 5,16). Como sacerdotes lo adoramos haciendo de nuestra vida una liturgia (cf. 1 Cor 10,31). La misión real (y aquí está la gran paradoja del Evangelio) significa servicio (Mt 20,26-28).
 
-    Los bautizados, en efecto, son consagrados como casa espiritual y sacerdocio santo por la regeneración y la unción del Espíritu Santo (1 P 2, 5). **Por el bautismo participan del sacerdocio de Cristo, de su misión profética y real**; "vosotros sois linaje elegido, sacerdocio real, nación santa, pueblo adquirido", para anunciar "las alabanzas de Aquel que os ha llamado de las tinieblas a su admirable luz" (1 P 2, 9). El Bautismo da participación en el sacerdocio común de los fieles.
+    Los bautizados vienen a ser "piedras vivas" para "edificación de un edificio espiritual, para un sacerdocio santo" (1 P 2,5). **Por el Bautismo participan del sacerdocio de Cristo, de su misión profética y real**, son "linaje elegido, sacerdocio real, nación santa, pueblo adquirido, para anunciar las alabanzas de aquel que os ha llamado de las tinieblas a su admirable luz" (1 P 2,9). El Bautismo hace participar en el sacerdocio común de los fieles.
 
-    -- CIC 1268
+    -- CEC 1268
 
 ¡Y esto significa que cada una de estas historias leídas tiene razón de ser! A cada una vale la pena crearle espacio para que resuene. Vale la pena escuchar cada una. Esto significa que nosotros mismos podríamos (**y deberíamos**) añadir a ellas una cuarta, quinta, sexta versión, tal como estamos sentados, aquí y ahora. Porque todos participamos en la misión profética.
 
@@ -127,22 +127,22 @@ El centro de la vida religiosa de los judíos no era el templo, sino el hogar: l
 
 Leamos:
 
-    Y los oficiales hablarán al pueblo, diciendo: ¿Quién ha edificado casa nueva, y no la ha estrenado? Vaya, y vuélvase a su casa, no sea que muera en la batalla, y algún otro la estrene. ¿Y quién ha plantado viña, y no ha disfrutado de ella? Vaya, y vuélvase a su casa, no sea que muera en la batalla, y algún otro la disfrute. ¿Y quién se ha desposado con mujer, y no la ha tomado? Vaya, y vuélvase a su casa, no sea que muera en la batalla, y algún otro la tome.
+    Luego los magistrados hablarán así al pueblo: “¿Quién ha edificado una casa nueva y no la ha estrenado? Que se retire y vuelva a su casa, no sea que muera en el combate y la estrene otro. Y ¿quién ha plantado una viña y no la ha vendimiado? Que se retire y vuelva a su casa, no sea que muera en el combate y la vendimie otro. Y ¿quién está prometido con una mujer y aún no se ha casado con ella? Que se retire y vuelva a su casa, no sea que muera en el combate, y otro se case con ella”.
 
     -- Dt 20,5-7
 
 Y también:
 
-    Después Judas ordenó capitanes de tropas sobre el pueblo: jefes de mil, de cien, de cincuenta y de diez. Y dijo a los que edificaban casas, a los que se desposaban, a los que plantaban viñas y a los miedosos, que se volviesen cada uno a su casa, conforme a la Ley. Entonces el ejército partió y acampó al sur de Emaús.
+    A continuación, Judas nombró jefes del pueblo: jefes de mil hombres, de cien, de cincuenta y de diez. A los que estaban construyendo casas, a los que acababan de casarse o a los que acababan de plantar una viña y a los miedosos, les mandó, conforme a la ley, que se volvieran a sus casas. Luego, el ejército se puso en marcha y acamparon al sur de Emaús.
 
     -- 1 Mac 3,55-57
 
 - ¿Qué nos dice el hecho de que el hogar fuera más importante que la defensa del estado?
-- ¿Qué es tu hogar, que debes cuidar y puedes poner tan alto?
+- ¿Qué es tu hogar, ese que debes cuidar y que puedes poner tan alto?
 
-.. note:: Vale la pena añadir que esto se dice después de unirse al ejército, ya después de la información de que hoy será la batalla, después del discurso de que no deben temer porque Dios estará con ellos, y a alguien de repente como que se le recuerda que más importante que eso es la dedicación de la casa.
+.. note:: Vale la pena añadir que esto se dice después de unirse al ejército, cuando ya se sabe que ese día habrá batalla, después del discurso de que no deben temer porque Dios estará con ellos, y de repente es como si alguien recordara que más importante que eso es la dedicación de la casa.
 
-En las Mezuzás los judíos colocaban una oración que dice:
+En las mezuzás los judíos colocaban una oración que dice:
 
     "¡Que tu casa sea santa! ¡Que tu casa no sea solo un techo, ni tampoco tu señal: que sea tu templo!"
 
@@ -170,31 +170,31 @@ Marquemos en nuestras respuestas cuáles son esos lugares.
 - ¿Qué rituales reinan en mi casa? ¿En qué medida los elegí conscientemente?
 - ¿Qué historias nos contamos?
 
-.. note:: Animador, un puñado de inspiración: Corona de Adviento, Ir juntos a las misas de la aurora (Rorate), Calendario de Adviento, Lectura del Evangelio antes de la Nochebuena, Desayuno de Pascua, Preparación de la cesta de Pascua, Recolección de hierbas el 15 de agosto, Hacer la señal de la cruz en la frente de los niños, Paseo dominical juntos, comida juntos, café a las 17, libro en el sillón favorito, domingo en casa de la abuela.
+.. note:: Para el animador, unas cuantas ideas: Corona de Adviento, Ir juntos a las misas de la aurora (Rorate), Calendario de Adviento, Lectura del Evangelio antes de la cena de Nochebuena, Desayuno de Pascua, Preparación de la cesta de Pascua, Recolección de hierbas el 15 de agosto, Hacer la señal de la cruz en la frente de los niños, Paseo dominical juntos, comida juntos, café a las 17, libro en el sillón favorito, domingo en casa de la abuela.
 
 Autonomía
 =========
 
-.. note:: Comenzamos este punto con el esquema de la basílica y el plano de la casa uno al lado del otro con las mismas marcas de color. Es un mensaje claro. Los ponemos igual uno al lado del otro para hacer visible la analogía.
+.. note:: Comenzamos este punto con el esquema de la basílica y el plano de la casa uno al lado del otro con las mismas marcas de color. Es un mensaje claro. Los colocamos alineados, uno junto al otro, para hacer visible la analogía.
 
 Leamos:
 
-    Y cuando tus días sean cumplidos para irte con tus padres, levantaré descendencia después de ti, a uno de entre tus hijos, y afirmaré su reino. **Él me edificará casa**, y yo confirmaré su trono eternamente.
+    Y cuando llegue el momento de irte con tus antepasados, suscitaré a un descendiente, a uno de tus hijos, y afianzaré su reino. **Él me edificará un templo** y yo consolidaré su trono para siempre.
 
     -- 1 Cr 17,11-12
 
 Y también:
 
-    Y entró el rey David y estuvo delante de Jehová, y dijo: Jehová Dios, ¿quién soy yo, y qué es mi casa, para que me hayas traído hasta este lugar? Porque tú, Dios mío, **revelaste al oído de tu siervo que le edificarías casa; por eso tu siervo ha hallado corazón para orar delante de ti**. Ahora pues, Jehová, tú eres el Dios que has hablado de tu siervo este bien. Y ahora has querido bendecir la casa de tu siervo, para que permanezca perpetuamente delante de ti; porque lo que tú, Jehová, bendices, bendito es para siempre.
+    Entonces el rey David fue a presentarse ante el Señor y dijo: «¿Quién soy yo, Señor Dios, y qué es mi familia para que me hayas hecho llegar hasta aquí? Ya que tú, Dios mío, **has revelado a tu siervo que le construirás una casa, tu siervo se ha atrevido a orar en tu presencia**. Ahora, Señor, tú eres el Dios verdadero y has prometido a tu siervo esta dicha. Dígnate, pues, bendecir la casa de tu siervo, para que permanezca para siempre ante ti; porque lo que tú bendices, Señor, queda bendito para siempre».
 
     -- 1 Cr 17,16.25-27
 
-- ¿Quién edificó casa para el Señor?
-- ¿Quién edificó casa para David?
+- ¿Quién edificó una casa para el Señor?
+- ¿Quién edificó una casa para David?
 
 .. note:: La palabra "casa" se puede entender aquí como "linaje". Sin embargo, esta no es una información que desacredite el procedimiento en el esquema, sino más bien lo profundiza: precisamente se trata de esa comprensión amplia de la casa, y el trabajo con el plano de las habitaciones es solo el lienzo que conduce a ello.
 
-¡Nuestras casas están hechas mutuamente la una para la otra! Conocemos la Casa del Señor, porque nosotros mismos levantamos sus paredes ("Él me edificará casa"). Conocemos también nuestra casa, porque viviendo en ella reconocemos cada fragmento suyo y sabemos qué características tiene.
+¡Nuestras casas están hechas la una para la otra! Conocemos la Casa del Señor, porque nosotros mismos levantamos sus paredes ("Él me edificará un templo"). Conocemos también nuestra casa, porque viviendo en ella reconocemos cada fragmento suyo y sabemos qué características tiene.
 
 La casa es el lugar de nuestra santificación. Nuestra: de todos los habitantes. Nosotros somos responsables de que cada una de sus funciones marcadas sea vivificante. No debo esperar a un profesional que me sustituya. ¡Dios bendice mi casa y a sus habitantes!
 
@@ -207,7 +207,7 @@ Cotidianidad
 
 Leamos:
 
-    Oye, Israel: Jehová nuestro Dios, Jehová uno es. Y amarás a Jehová tu Dios de todo tu corazón, y de toda tu alma, y con todas tus fuerzas. Y estas palabras que yo te mando hoy, estarán sobre tu corazón; y las repetirás a tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes. Y las atarás como una señal en tu mano, y estarán como frontales entre tus ojos; y las escribirás en los postes de tu casa, y en tus puertas.
+    Escucha, Israel: El Señor es nuestro Dios, el Señor es uno solo. Amarás, pues, al Señor, tu Dios, con todo tu corazón, con toda tu alma y con todas tus fuerzas. Estas palabras que yo te mando hoy estarán en tu corazón, se las repetirás a tus hijos y hablarás de ellas estando en casa y yendo de camino, acostado y levantado; las atarás a tu muñeca como un signo, serán en tu frente una señal; las escribirás en las jambas de tu casa y en tus portales.
 
     -- Dt 6,4-9
 
@@ -215,13 +215,13 @@ Leamos:
 - ¿Dónde está el espacio en el que debe realizarse esta transmisión?
 - ¿Qué me dice esto a mí?
 
-Verse a uno mismo en el lugar del Sacerdote durante la Santa Misa es difícil: enfatizamos fuertemente el significado del Sacramento del Orden en nuestra religión. El Sacerdote parece alguien excepcional, dedicado. Vive de manera diferente a nosotros. Está después de una formación profesional de muchos años. Está vestido de manera diferente. No tiene esposa a su lado.
+Verse a uno mismo en el lugar del Sacerdote durante la Santa Misa es difícil: enfatizamos fuertemente el significado del Sacramento del Orden en nuestra religión. El Sacerdote parece alguien excepcional, dedicado. Vive de manera diferente a nosotros. Ha pasado por muchos años de formación profesional. Está vestido de manera diferente. No tiene esposa a su lado.
 
-La noche del séder es presidida por los padres de la casa dada. Aquellos que volvieron del trabajo, rodeados de niños, que hace un momento leían el periódico o cocinaban verduras. Los judíos no elegían de entre ellos a los mejores, listos para ser testigos de las obras de Dios. Cada uno contaba la Hagadá, cada uno dirigía el séder. Nadie les preguntaba si estaban listos: era natural.
+La cena del Séder la presiden los padres de cada casa. Aquellos que volvieron del trabajo, rodeados de niños, que hace un momento leían el periódico o cocinaban verduras. Los judíos no elegían de entre ellos a los mejores, listos para ser testigos de las obras de Dios. Cada uno contaba la Hagadá, cada uno dirigía el séder. Nadie les preguntaba si estaban listos: era natural.
 
-Todo esto de lo que hemos hablado hoy es una mirada a la Iglesia de manera amplia. Es una Iglesia en la que cada uno de nosotros está listo para contar la Hagadá, porque es Dios quien bendice nuestro esfuerzo haciéndolo eficaz. Hay ciertos asuntos de los que hay que hablar susurrando; terminemos pues el encuentro con esa palabra que hay que decir en voz alta, pero no demasiado alto:
+Todo esto de lo que hemos hablado hoy es una mirada a la Iglesia de manera amplia. Es una Iglesia en la que cada uno de nosotros está listo para contar la Hagadá, porque es Dios quien bendice nuestro esfuerzo haciéndolo eficaz. Hay ciertos asuntos de los que hay que hablar susurrando; terminemos, pues, el encuentro con una palabra así, que hay que decir en voz alta, pero no demasiado alto:
 
-    El cristiano del futuro o será místico o no será nada.
+    El cristiano del futuro o será un místico o no será.
 
     -- Karl Rahner SJ
 
@@ -229,6 +229,6 @@ Intentemos aplicar los contenidos de este encuentro en la vida ya desde ahora: d
 
 Oración final basada en el fragmento:
 
-    Así que ya no sois extranjeros ni advenedizos, sino conciudadanos de los santos, y miembros de la familia de Dios, edificados sobre el fundamento de los apóstoles y profetas, siendo la principal piedra del ángulo Jesucristo mismo, en quien todo el edificio, bien coordinado, va creciendo para ser un templo santo en el Señor; en quien vosotros también sois juntamente edificados para morada de Dios en el Espíritu.
+    Así pues, ya no sois extranjeros ni forasteros, sino conciudadanos de los santos, y miembros de la familia de Dios. Estáis edificados sobre el cimiento de los apóstoles y profetas, y el mismo Cristo Jesús es la piedra angular. Por él todo el edificio queda ensamblado, y se va levantando hasta formar un templo consagrado al Señor. Por él también vosotros entráis con ellos en la construcción, para ser morada de Dios, por el Espíritu.
 
     -- Ef 2,19-22
