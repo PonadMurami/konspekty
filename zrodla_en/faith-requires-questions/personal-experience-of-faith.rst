@@ -6,43 +6,43 @@ Meeting 2 - Personal Experience of Faith
 Meeting Goal
 ============
 
-This is to be a **sharing** meeting. We want to enrich each other with our lives. You should as much as possible **direct to share what is now**... not "a few years ago" or "how we would like someday"! In this way we want to emphasize the nature of faith – it has different stages, these stages should not be judged. Faith is life here and now, not melancholic returns or pious dreams.
+This is to be a **sharing** meeting. We want to enrich each other with our lives. As far as possible, **steer the sharing towards what is now**... not "a few years ago" or "how we would like it to be someday"! In this way we want to emphasize the nature of faith – it has different stages, these stages should not be judged. Faith is life here and now, not nostalgic looking back or pious daydreams.
 
-Speaking more directly: one cannot lead to common complaining or a concert of wishes that will not transform us here and now.
+To put it more bluntly: we must not let it turn into a group moan or a wish list that will not transform us here and now.
 
 Introduction for the Animator
 =============================
 
-The meeting is not simple because the people in our group probably do not know each other very well, and we are touching on the most intimate topic possible. You should approach these people with great humility and respect! Get rid of any thinking like "do the job", and instead strive to be delighted by the testimony of another human being. We "impose the character" of this meeting through attitude, personal testimony. Let's not count on the fact that people, whom perhaps someone asked certain questions for the first time at this retreat, will want to talk about things that have been moved in them (and us) on their own. Great sensitivity and intuition are needed...
+The meeting is not easy, because the people in our group probably do not know each other very well, and we are touching on the most intimate topic possible. You should approach these people with great humility and respect! Drop any "just get the job done" mindset and instead try to be filled with wonder at another person's testimony. It is we who "set the tone" of this meeting through our attitude and personal testimony. Let's not count on people - some of whom may have been asked certain questions for the first time at this retreat - wanting to talk of their own accord about things that have been stirred up in them (and in us). Great sensitivity and tact are needed...
 
-The worst thing you can do is ask a person a fundamental question, arouse joy in them that someone really asked them about such an important thing, and then pay no attention to them being absorbed by the thought of how to ask the next question so that the meeting is "cool"!
+The worst thing you can do is ask a person a fundamental question, arouse joy in them that someone really asked them about such an important thing, and then pay no attention to them because you are absorbed in thinking how to ask the next question so that the meeting is "cool"!
 
-*(if any of the animators felt offended by reminding about such basic matters, I declare that I wrote this not for the sake of moralizing, but for the sake of myself.)*
+*(if any animator feels offended at being reminded of such basic things, let me say that I wrote this not to moralize but as a reminder to myself.)*
 
-Initial Prayer
+Opening Prayer
 ==============
 
-Adapted to the possibilities of the group.
+Adapted to what the group is able to do.
 
 Introduction
 ============
 
-All yesterday we wondered what faith actually is. Perhaps questions have already appeared in us "are we believers ourselves?", or "believers in what/whom?", or "how much are we believers?" If this happened, it is a very good sign – from "theoretical" considerations we naturally pass to questions about concrete life. This is the goal of the whole day today, in a special way of this group meeting – the faith of a concrete person... my faith!
+All day yesterday we reflected on what faith actually is. Perhaps questions have already arisen in us: "are we ourselves believers?", "believers in what/whom?", or "how strong is our faith?" If so, it is a very good sign – we are passing, almost naturally, from "theoretical" considerations to questions about real life. That is the goal of the whole of today, and in a special way of this group meeting – the faith of a particular person... my faith!
 
-From this assumption results the character of this meeting – not discussion, inquisitive, but sharing. This is a significant raising of the bar – it is easy to talk "about some faith", definitely harder about yours.
+This determines the character of this meeting – not a probing discussion, but sharing. This raises the bar considerably – it is easy to talk "about faith in general", much harder about your own.
 
-Before such a task, let's establish quite clear rules at the very beginning:
+Before such a task, let's agree on some clear rules at the very start:
 
 * silence during a question is also a valuable answer,
 
 * whether this meeting will be fruitful for all of us depends on what I say,
 
-* we are not looking for "correct answers" but we share what we experience, wise books are to serve our life, not our life books
+* we are not looking for "correct answers" but share what we are living through; wise books are meant to serve our lives, not our lives to serve books
 
 What Does Our Faith Look Like?
 ==============================
 
-*(basic sharing method of this meeting)*
+*(the main sharing method of this meeting)*
 
 Each participant receives the following sheet:
 
@@ -64,42 +64,42 @@ Each participant receives the following sheet:
 | **"matters" that constantly raise doubts**                                  |
 +-----------------------------------------------------------------------------+
 
-We ask to fill it in, trying to remind that we are asking about the **present moment**. Let's inform immediately that although this is very personal work, by assumption we will share what we wrote! This does not mean that we are now to "lie to ourselves" not writing something... let's write it down, and then just say that "there is something here, but I don't want to read it out loud".
+We ask them to fill it in, reminding them that we are asking about the **present moment**. Let's say right away that although this is very personal work, we do intend to share what we have written! This does not mean we should now "lie to ourselves" by leaving something out... let's write it down, and then just say that "there is something here, but I don't want to read it out loud".
 
-We share the experience (for now without reading the whole!):
+We share how it went (for now without reading everything out!):
 
-* Which matters were easier for you to list, those from the top or from the bottom? Why?
+* Which matters were easier for you to list, the ones at the top or at the bottom? Why?
 
 * Did you focus on things directly concerning God?
 
-* Which of these things do you think someone else from the group could write (with which you expect others also struggle/rejoice)? Which of these matters do you expect are "eminently Yours"? *(do not skip this question because we refer to it later!)*
+* Which of these things do you think someone else in the group might also have written (things you expect others also struggle with/rejoice in)? Which do you expect are "uniquely yours"? *(do not skip this question because we refer to it later!)*
 
-We read the effect of our work in terms of searching for similarities and differences. We try to sensitize to searching for God's action and Plan for us.
+We read out the results of our work, looking for similarities and differences. We try to stay attentive to God's action and His Plan for us.
 
 * Did what you heard surprise you? Why?
 
-* Did you happen to feel "worse" because you had "such things" as raising doubts?
+* Have you ever felt "worse" because "such things" raised doubts for you?
 
 About Doubts
 ============
 
-Yesterday we saw how broad the concept of Faith is. In particular, it contains these matters "coming easily" and "causing constant questions". Naturally, the question arises: how to relate to one and the other. Let's deal with the latter for now.
+Yesterday we saw how broad the concept of Faith is. In particular, it includes both the things that "come easily" and those that "keep raising questions". The question naturally arises: how should we relate to each of them? Let's deal with the latter for now.
 
-Let's think about the nature of doubts. Very often we try to run away from them... It seems to us that they are a symptom of something bad, for example, a lack of faith. Let's throw the following statement against such thinking:
+Let's think about the nature of doubts. Very often we try to run away from them... It seems to us that they are a symptom of something bad, for example, a lack of faith. Let's set the following statement against such thinking:
 
-   For doubts to arise in me, the problem must be important to me at least in some aspect. To doubt whether someone is telling the truth, I must care at least a little about what they are saying. The more a matter concerns me, the more accurately I would like to investigate how it presents itself in reality. Thus, the Latin proverb rightly says that dubitando ad veritatem pervenimus -- «doubt is the way to truth». The ability to accurately formulate doubts about our experiences and convictions, opinions, descriptions and hypotheses reaching us, helps us separate truth from falsehood, and also leads to asking questions thanks to which we can know the truth deeper and wider."
+   For doubts to arise in me, the problem must be important to me at least in some aspect. To doubt whether someone is telling the truth, I must care at least a little about what they are saying. And the more a matter concerns me, the more carefully I want to examine how things really stand. Thus, the Latin proverb rightly says that dubitando ad veritatem pervenimus -- «doubt is the way to truth». The ability to accurately formulate doubts about our experiences and convictions, opinions, descriptions and hypotheses reaching us, helps us separate truth from falsehood, and also leads to asking questions through which we can come to know the truth more deeply and more broadly."
 
    -- Fr. Jacek Salij
 
 Let's ask:
 
-* What to do to experience doubts as an authentic gift? *(drill and do not allow generalities!)*
+* What can we do to experience doubts as a genuine gift? *(dig deeper and don't settle for generalities!)*
 
-* Do we **experience** doubts **that concern us** in such a way?
+* Is this how we **experience** the doubts **that concern us**?
 
-* Was there such a moment in your life when stronger faith was born from doubts? Which one? **(here your personal testimony may be of great importance...)**
+* Has there been a moment in your life when your faith grew stronger precisely out of doubt? What was it? **(here your personal testimony may be of great importance...)**
 
-Doubts are a "present"! God giving doubts probably has his purpose in this and it is a "harbinger" of some of His transformation of our heart!
+Doubts are a "gift"! When God gives us doubts, He surely has a purpose in it, and they "herald" some transformation He is working in our hearts!
 
    We must constantly question our faith, ask whether we entrust it to the true God or to idols we create for ourselves.
 
@@ -107,15 +107,15 @@ Doubts are a "present"! God giving doubts probably has his purpose in this and i
 
 .. centered:: THERE IS NO faith without doubts.
 
-* Has anyone ever testified before us with their faith not of a "hero" but such a human one, full of unanswered questions, waiting for them?
+* Has anyone ever borne witness to us with a faith that was not "heroic" but simply human, full of unanswered questions and of waiting for answers?
 
 Profession of Faith
 ===================
 
-.. note:: (apogee of this meeting)
+.. note:: (the climax of this meeting)
 
-Before us is the **most important moment of this meeting**. In a moment we will stand up and pray together confessing our faith. Keeping the form of spontaneous prayer starting with
-"I believe", and ending with the word "amen", which we will all repeat. For example "I believe that Jesus..... Amen". Of course, you can say more than one invocation. In this way we want to share our faith with ourselves and God, here and now, as it is.
+Ahead of us is the **most important moment of this meeting**. In a moment we will stand up and pray together, professing our faith. We keep the form of spontaneous prayer, starting with
+"I believe", and ending with the word "amen", which we will all repeat. For example "I believe that Jesus..... Amen". Of course, you can say more than one invocation. In this way we want to share our faith with one another and with God, here and now, as it is.
 
 What to Do with This Situation?
 ===============================
@@ -128,17 +128,17 @@ A sentence from the Holy Scripture that seems to be a model for us:
 
 Let's ask:
 
-* What do these words mean? How could they be said differently depending on the context? *(let everyone answer! Example: "I believe, Lord, but only You yourself can un-cramp my soul, which is afraid to trust You completely!")*
+* What do these words mean? How could they be said differently depending on the context? *(let everyone answer! Example: "I believe, Lord, but only You Yourself can unclench my soul, which is afraid to trust You completely!")*
 
 * Can I relate these words to my life of faith? In what way?
 
 Conclusion
 ==========
 
-We asked earlier about "typically our" matters in faith! The faith of each of us is something unique. **There are "features" of our spirituality that seem particularly given to us**. Let's try to think about what in our faith is "ours"! We try to describe/present to each other our **personal faith**.
+Earlier we asked about the things in faith that are "typically ours"! The faith of each of us is something unique. **There are "traits" of our spirituality that seem to have been given especially to us**. Let's try to think about what in our faith is "ours"! We try to describe/present to each other our **personal faith**.
 
-Faith is a great mystery... difficult to describe and put into words. We have already shared it with each other in word (beginning of the meeting) and prayer (a moment ago). Christianity, however, from the very beginning used symbols in passing on faith. They are best suited to reflect the character of faith. Let's recall beautiful churches and paintings – it is nothing but an expression of the faith of our ancestors. We ourselves will also try to present our faith in such a way – using a symbol. It can be a picture, a graphic sign, an appropriate arrangement of letters.... anything.
+Faith is a great mystery... difficult to describe and put into words. We have already shared it with each other in word (beginning of the meeting) and prayer (a moment ago). Christianity, however, from the very beginning used symbols in passing on faith. They are best suited to reflect the character of faith. Let's recall beautiful churches and paintings – they are nothing other than an expression of our ancestors' faith. We ourselves will also try to present our faith in such a way – using a symbol. It can be a picture, a graphic sign, an appropriate arrangement of letters.... anything.
 
-Each participant takes notes on their cards, the animator puts a large card in the middle with the inscription "Faith". After waiting a few minutes for the concept, we all draw our symbol on the card together.
+Each participant makes notes on their own sheet; the animator places a large sheet with the word "Faith" in the middle. After a few minutes for everyone to come up with an idea, we all draw our symbols on the large sheet together.
 
-We look at them for a moment, with curiosity. Then we try to "guess" what mystery each picture tries to convey... each time at the end the author explains his intentions.
+We look at them for a moment, with curiosity. Then we try to "guess" what mystery each picture tries to convey... each time, at the end, the author explains their intentions.
