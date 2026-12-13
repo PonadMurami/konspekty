@@ -1,76 +1,76 @@
-Meeting 3 — Tasting the Word
-****************************
+Meeting 3. - Tasting the Word
+*****************************
 
 .. tags:: content|word-of-god|Word of God, content|prayer|Prayer, content|spirituality|Spirituality, method|text-work|Text work, method|image-work|Image work, type|prayer-meeting|Prayer meeting
 
-Introduction for the facilitator + goals of the meeting
+Introduction for the animator + goals of the meeting
 =======================================================
 
-.. important:: Before the meeting it is worth equipping yourself with pens for group members!
+.. important:: Before the meeting, it is worth bringing pens for the group members!
 
-This is a group meeting that will take place during the evening part of the prayer - the Celebration of the Word. Its main goal is to share how we experience God in His Word. We want to stop and reflect deeper on what we heard a moment earlier. Interpretation, however, is not the most important thing. It is more about capturing how a specific Word of God acts on me, "what it does to me". In the outline itself there is practically no content. To avoid resistance and discouragement among participants on the principle "I don't know how to meditate", it is crucial to show specific methods of Bible meditation, which should facilitate sharing one's own discoveries.
+This group meeting takes place during the evening prayer, the Celebration of the Word. Its main goal is to share how we experience God in his Word. We want to stop and reflect more deeply on what we heard a moment earlier. Interpretation, however, is not the most important thing. It is more about grasping how a particular Word of God works in me, "what it does to me." The outline itself contains practically no content. To avoid resistance and discouragement among participants along the lines of "I don't know how to meditate," it is crucial to show concrete methods of meditating on the Bible, which should make it easier to share one's own discoveries.
 
 Goals of the meeting:
-    - Delving into one chosen reading that appeared at the Celebration of the Word
-    - Showing a proposal of how specifically one can meditate on the Word of God
-    - Sharing one's reflections and feelings regarding the chosen fragment
+    - Going deeper into one chosen reading from the Celebration of the Word
+    - Suggesting concrete ways of meditating on the Word of God
+    - Sharing one's reflections and feelings about the chosen passage
 
 Different paths
 ===============
 
-We start by asking participants if any of the readings heard at the Celebration of the Word a moment earlier touched them in any special way. If they have a problem recalling, they can open notebooks where these fragments are located.
+We begin by asking the participants whether any of the readings they heard a moment earlier at the Celebration of the Word touched them in a special way. If they have trouble remembering, they can open their notebooks, where these passages are printed.
 
-* Which of the readings stuck in my memory the most? Am I able to determine why?
+* Which of the readings stayed with me the most? Can I say why?
 
-Then we ask that each of them choose exactly that reading which attracts them the most in some way. We will want to look at it closer. Stay a moment with this Word. Consider and even "touch" it. Experience. This can be done in several ways. We want to discuss a few of them now.
+Then we ask each of them to choose the reading that draws them the most. We will want to look at it more closely. To spend a moment with this Word. To ponder it and even "touch" it. To experience it. This can be done in several ways. We now want to go over a few of them.
 
 **Vasteras Method**
 
-This method consists in reading a given fragment and marking in it thoughts that:
+In this method we read a given passage and mark the thoughts in it that:
 
-1. puzzle us, are incomprehensible – next to them we put a **question mark**
-2. move us in a special way, are some discovery – next to them we put an **exclamation mark**
-3. we read as a personal call for us for this moment – next to them we put an **arrow**.
+1. make us wonder or are unclear to us -- next to these we put a **question mark**
+2. move us in a special way or are a discovery -- next to these we put an **exclamation mark**
+3. we read as a personal call to us at this moment -- next to these we put an **arrow**.
 
 **Visualization Method**
 
 .. note:: This is an element drawn from Ignatian meditation
 
-This is a method that consists in a very vivid imagination of a given scene from the Holy Scripture. We try to literally "direct" it in our head. We think about the scenery, clothing, appearance, smell, sounds, tone of voice. We try to engage all senses. One can even write down a short script.
+This method consists in imagining a given scene from Scripture very vividly. We try, as it were, to "direct" it in our head. We think about the setting, the clothing, the appearance, the smells, the sounds, the tone of voice. We try to engage all our senses. You can even write out a short script.
 
 * What place is described, what space? What colors?
 * What time of day?
 * What sounds can be heard?
-* What is the texture of objects?
+* What is the texture of the objects?
 * What characters appear, what do they say, what do they do, what relationships/interactions do they have, what is their appearance, behavior, clothing, manner of speaking, tone of voice? Who is the main character? With whom do I identify the most?
 * How does the action proceed, what happens?
 * What is the climax?
-* What catches the eye the most?
-* What is most key?
+* What stands out the most?
+* What is most essential?
 
-**Method of selecting keywords**
+**Key words method**
 
-The method, as the name implies, consists in thinking about which words in a given fragment are key. Then in writing them down and thinking about:
+As the name suggests, this method consists in considering which words in a given passage are key ones, then writing them down and thinking about:
 
 * How do these words relate to each other?
 * What do they concern?
-* What is the dependence between them? Or what does its lack testify to?
+* What connection is there between them? Or what does the lack of one say?
 * What associations do these words awaken in me?
 * Which of them is most important to me? Why?
-* Do I associate other fragments of Holy Scripture in which these words appear? If so, which ones?
-* What is the sound of these words? What overtone do they have?
+* Can I think of other passages of Scripture in which these words appear? If so, which ones?
+* How do these words sound? What tone do they carry?
 
-If you have some favorite form of meditating on Holy Scripture, you can also share it with participants (and at the same time give testimony how thanks to it you build your relationship with God!). If some person from the group has their favorite, proven way, of course they can also stick to it. Although trying something new might prove fruitful ;) It is worth encouraging that everyone, regardless of the method, leave some trace in the form of written remarks, thoughts, notes. This will facilitate sharing in the later part of the meeting.
+If you have a favorite way of meditating on Scripture, you can also share it with the participants (and at the same time give testimony of how it helps you build your relationship with God!). If someone in the group has their own favorite, proven way, they can of course stick to it. Although trying something new may turn out to be fruitful ;) It is worth encouraging everyone, whatever the method, to leave some trace in the form of written comments, thoughts, or notes. This will make sharing easier later in the meeting.
 
-Moment with the Word
-====================
+A moment with the Word
+======================
 
-After choosing the reading and method comes the moment of delving into the Word. Do not shorten this time, nor extend it. Inform participants exactly how much time they have. Watch it and inform on an ongoing basis how much is left (the first time e.g. after 5 minutes (half), and then when only a minute is left). Take care of the appropriate atmosphere.
+After choosing the reading and the method comes the time of delving into the Word. Do not shorten this time or extend it. Tell the participants exactly how much time they have. Keep track of it and let them know how much time is left (the first time, e.g., after 5 minutes, at the halfway point, and then when only a minute is left). Take care of the right atmosphere.
 
 Sharing one's discoveries
 =========================
 
-After the designated time has passed, we move to sharing what we wrote down, discovered. If the group has difficulties with sharing, one can propose a constant scheme according to which everyone will speak:
+When the time is up, we move on to sharing what we have written down and discovered. If the group finds it hard to share, you can suggest a fixed pattern that everyone follows:
 
 * I chose the reading...
 
@@ -80,25 +80,25 @@ After the designated time has passed, we move to sharing what we wrote down, dis
 
 * The specific word that touched me the most is...
 
-* I experienced the Word which...
+* I experienced the Word, which...
 
 Optional questions to ask:
 
-* What did I discover in this fragment?
+* What did I discover in this passage?
 
 * What was difficult in these ten minutes?
 
-* How did the method chosen by me work?
+* How did the method I chose work for me?
 
 * What surprised me?
 
 * What inspired me?
 
-* How does this fragment relate to what I am currently experiencing?
+* How does this passage relate to what I am going through now?
 
 Application
 ===========
 
-There are such words that stay in us for a long time. In childhood we could hear something that hurt a lot and even though much time has passed, it still comes back to us and in the most difficult moments. Some persistent voice that constantly reminds about it. On the other hand, when we hear something positive about ourselves, we also like to return to it, comfort ourselves with it, repeat it to ourselves like a mantra in the head. And these are most often human words. His Word has much greater power. If we keep it in our heart, it will come back to us and exactly then, when we need it most, it will be by us – to add courage, encouragement, or stop from doing something stupid.
+There are words that stay with us for a long time. In childhood we may have heard something that hurt us deeply, and even though a lot of time has passed, it still comes back to us, and in the most difficult moments at that. A persistent voice that keeps reminding us of it. On the other hand, when we hear something positive about ourselves, we also like to go back to it, take comfort in it, and repeat it to ourselves in our head like a mantra. And these are usually human words. His Word has far greater power. If we keep it in our heart, it will come back to us precisely when we need it most; it will be with us -- to give us courage and comfort, or to stop us from doing something foolish.
 
-Let the application from this meeting be choosing a quote from Holy Scripture which we want to keep in the heart. Let everyone write it down in a notebook and return to it as often as possible. One can propose to learn it by heart. Let this word last in us, act, work and bear fruit.
+Let the application of this meeting be choosing a quote from Scripture that we want to keep in our heart. Let everyone write it down in their notebook and return to it as often as possible. You can suggest learning it by heart. Let this word remain in us, act, work, and bear fruit.
