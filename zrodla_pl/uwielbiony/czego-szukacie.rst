@@ -25,11 +25,11 @@ Aby ułatwić uczestnikom przełamanie się, możemy zaproponować jeden konkret
 
 - Mam na imię/Mówcie mi/Lubię, gdy ludzie zwracają się do mnie...
 - Jestem z…
-- Dzieło kultury, które ostatnio szczególnie mnie zainspirowało to…
-- Ostatni film, który oglądałem to…
-- Ostatnia książka, którą czytałam to…
-- Ostatnia piosenka, której słuchałem to...
-- Gdybym miał opisać to kim jestem za pomocą jakiegoś dzieła kultury, to byłoby to…
+- Dzieło kultury, które ostatnio szczególnie mnie zainspirowało, to…
+- Ostatni film, który oglądałem, to…
+- Ostatnia książka, którą czytałam, to…
+- Ostatnia piosenka, której słuchałem, to...
+- Gdybym miał opisać to, kim jestem, za pomocą jakiegoś dzieła kultury, to byłoby to…
 
 .. note:: Można wybrać według uznania.
 
@@ -51,7 +51,7 @@ Czasami zamiast czegoś doświadczyć i~zaangażować się w~coś, wolimy przygl
 
 Przeczytajmy:
 
-    Następnego dnia Jan stał tam ponownie, a~wraz z~nim dwóch jego uczniów. A~gdy przyjrzał się przechodzącemu Jezusowi, rzekł: „Oto Baranek Boży!". Obaj uczniowie usłyszeli, jak mówił, i~poszli za Nim. Gdy Jezus odwrócił się i~spostrzegł, że idą za Nim, zapytał ich: „Czego szukacie?". Oni rzekli: „Rabbi – to znaczy nauczycielu – gdzie mieszkasz?". Odpowiedział im: „Chodźcie, zobaczcie". Poszli więc i~zobaczyli gdzie mieszkał. I~w~tym dniu pozostali u~Niego.
+    Następnego dnia Jan stał tam ponownie, a~wraz z~nim dwóch jego uczniów. A~gdy przyjrzał się przechodzącemu Jezusowi, rzekł: „Oto Baranek Boży!”. Obaj uczniowie usłyszeli, jak mówił, i~poszli za Nim. Gdy Jezus odwrócił się i~spostrzegł, że idą za Nim, zapytał ich: „Czego szukacie?”. Oni rzekli: „Rabbi – to znaczy nauczycielu – gdzie mieszkasz?”. Odpowiedział im: „Chodźcie, zobaczcie”. Poszli więc i~zobaczyli, gdzie mieszkał. I~w~tym dniu pozostali u~Niego.
 
     -- J 1,35-39
 
@@ -60,7 +60,7 @@ Uczniowie po usłyszeniu świadectwa Jana o~Jezusie mogli nabrać pewnego dystan
 - Jak często ja wychodzę z~inicjatywą w~codziennych sytuacjach?
 - W~jaki sposób ja przeżywam swoje uczestnictwo w~relacjach z~innymi?
 - Gdyby Jezus zapytał mnie, czego szukam, to co bym odpowiedział?
-- Kiedy ja doświadczyłem momentu, że sam chcę się przekonać jaki naprawdę jest Bóg? Kiedy zdecydowałem, że chcę Go bliżej poznać?
+- Kiedy ja doświadczyłem momentu, że sam chcę się przekonać, jaki naprawdę jest Bóg? Kiedy zdecydowałem, że chcę Go bliżej poznać?
 
 Uczniowie rozpoczęli swoją drogę od uczestnictwa w~relacji z~Jezusem. Dzięki temu stali się uczestnikami historii zbawienia, częścią czegoś znacznie większego niż oni sami. Nie wiemy, czy właśnie tego spodziewali się odnaleźć, ale na pewno by do tego nie doszło, gdyby nie mieli w~sobie otwartości na zrobienie czegoś nieco dziwnego (w~końcu, jakby nie było, zaczęli śledzić obcego człowieka) i~na to, kim może okazać się ten człowiek.
 
@@ -77,7 +77,7 @@ Przeczytajmy:
 
     Przystąpili do Niego uczniowie i~zapytali: «Dlaczego w~przypowieściach mówisz do nich?» On im odpowiedział: «Wam dano poznać tajemnice królestwa niebieskiego, im zaś nie dano. Bo kto ma, temu będzie dodane, i~nadmiar mieć będzie; kto zaś nie ma, temu zabiorą również to, co ma. Dlatego mówię do nich w~przypowieściach, że otwartymi oczami nie widzą i~otwartymi uszami nie słyszą ani nie rozumieją. Tak spełnia się na nich przepowiednia Izajasza: Słuchać będziecie, a~nie zrozumiecie, patrzeć będziecie, a~nie zobaczycie. Bo stwardniało serce tego ludu, ich uszy stępiały i~oczy swe zamknęli, żeby oczami nie widzieli ani uszami nie słyszeli, ani swym sercem nie rozumieli: i~nie nawrócili się, abym ich uzdrowił. Lecz szczęśliwe oczy wasze, że widzą, i~uszy wasze, że słyszą. Bo zaprawdę, powiadam wam: Wielu proroków i~sprawiedliwych pragnęło ujrzeć to, na co wy patrzycie, a~nie ujrzeli; i~usłyszeć to, co wy słyszycie, a~nie usłyszeli.
 
-    -- Mt 13,13-17
+    -- Mt 13,10-17
 
 - Co w~świetle tego fragmentu znaczy prawdziwa otwartość? Z~czego się składa?
 - Dlaczego niektórych rzeczy nie dostrzegam?

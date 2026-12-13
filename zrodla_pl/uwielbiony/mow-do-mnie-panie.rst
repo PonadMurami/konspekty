@@ -35,7 +35,7 @@ Zasady spotkania dzieleniowego
 ------------------------------
 
 - Na początku wypowiedzi **odnosimy się do wersu** z~rozważanego Słowa.
-- Wypowiedź **może być w~formie modlitwy** skierowanej do Boga, można ją zakończyć słowami „Dziękuję Ci, Panie", „Przepraszam Cię, Panie", „Proszę Cię, Panie" albo „Uwielbiam Cię, Panie".
+- Wypowiedź **może być w~formie modlitwy** skierowanej do Boga, można ją zakończyć słowami „Dziękuję Ci, Panie”, „Przepraszam Cię, Panie”, „Proszę Cię, Panie” albo „Uwielbiam Cię, Panie".
 - Dzielenie może też mieć **charakter osobistych przemyśleń lub świadectwa**. Można wspomnieć, z~jakim innym fragmentem Biblii skojarzył się rozważany tekst. Można nawiązać do swojej historii życia.
 - Wypowiedzi formułowane są w~**pierwszej osobie liczby pojedynczej**. Nie należy moralizować, pouczać, uogólniać, narzekać na ten zły świat.
 - Robienie wykładów o~Biblii jest dobre i~piękne, ale dzielenie się Słowem jest o~wiele bardziej fascynujące.
@@ -52,9 +52,9 @@ Przykładowe pytania (DO WYBORU)
 -------------------------------
 
 - Które słowa z~tego tekstu są dla Was najważniejsze? [każdy zakreśla w~kółko] Dlaczego? [każdy prowadzi strzałkę od swojego kółka i~na marginesie tekstu pisze uzasadnienie]
-- Co Cię zastanawia w~tym fragmencie? Co nie jest do końca jasne? Oznacz to w~odpowiedni sposób (przypisanym kolorem? odpowiednim symbolem?) i~dopisz dlaczego.
-- Co stanowi dla Ciebie szczególne odkrycie? Oznacz to w~odpowiedni sposób (przypisanym kolorem? odpowiednim symbolem?) i~dopisz co odkryłeś/aś.
-- Co odczytujesz jako wezwanie do działania skierowane bezpośrednio do Ciebie? Oznacz to w~odpowiedni sposób (przypisanym kolorem? odpowiednim symbolem?) i~dopisz do czego poczułeś się wezwany/a.
+- Co Cię zastanawia w~tym fragmencie? Co nie jest do końca jasne? Oznacz to w~odpowiedni sposób (przypisanym kolorem? odpowiednim symbolem?) i~dopisz, dlaczego.
+- Co stanowi dla Ciebie szczególne odkrycie? Oznacz to w~odpowiedni sposób (przypisanym kolorem? odpowiednim symbolem?) i~dopisz, co odkryłeś/aś.
+- Co odczytujesz jako wezwanie do działania skierowane bezpośrednio do Ciebie? Oznacz to w~odpowiedni sposób (przypisanym kolorem? odpowiednim symbolem?) i~dopisz, do czego poczułeś się wezwany/a.
 - Co w~tym fragmencie szczególnie traktujesz jako modlitwę wypowiadaną przez Ciebie do Boga?
 - Tematem rekolekcji są cztery postawy modlitewne (i~nie tylko modlitewne): dziękczynienie, prośba, przebłaganie/przeproszenie i~uwielbienie. Jakie postawy z~tych czterech zauważasz w~tym fragmencie?
 - W~jakich momentach życia utożsamiasz się z~osobą mówiącą/przedstawioną w~tekście? Czy przeżywasz coś podobnego obecnie/przeżywałeś w~przeszłości?
@@ -66,11 +66,11 @@ Zapisywanie refleksji na plakatach
 -----------------------------------
 
 - Proponujemy, żeby zapisywanie zaczął animator, pokazał, na czym polega zadanie, i~„nadał mu ton”.
-- Nie rekomendujemy wyznaczania „skryby", lepiej żeby każdy sam zapisywał swoje przemyślenia.
+- Nie rekomendujemy wyznaczania „skryby”, lepiej, żeby każdy sam zapisywał swoje przemyślenia.
 - Prosimy, żeby nie zapisywać swoich uwag w~interlinii, ponieważ zmniejszy to czytelność tekstu, szczególnie że plakaty będą powieszone na ścianach. Komentarze lepiej dopisywać na marginesach.
 - Nawet fragmenty, które na pozór dotyczą jednej z~powyższych postaw modlitewnych, mogą zostać odniesione do życia i~zaznaczone w~kontekście innej. Przykładowo werset *„Ojcze Święty, zachowaj ich w~Twoim imieniu, które Mi dałeś, aby tak jak My stanowili jedno”* (J 17,11) - można przez ten fragment prosić Boga o~opiekę, dziękować za to, że ofiarowuje nam swe Imię i~nas w~Nim jednoczy, przepraszać za brak jedności w~rodzinie czy wspólnocie oraz uwielbiać Go w~tym, co nam daje. Każdy może odnieść to do siebie inaczej; ważne, żeby było to osobiste, a~nie „pod klucz odpowiedzi”.
-- Jeśli więcej osób chce dopisać swoje komentarze do tego samego wersetu, najlepiej „podzielić się" miejscem, poprowadzić kilka strzałek lub oznaczyć notatki odpowiednim symbolem na marginesie. Każdy z~nas ma prawo do swojego odkrycia i~spojrzenia na Słowo Boga skierowane do nas i~każdy powinien otrzymać szansę, by się tym podzielić.
-- **symbole, piktogramy, Vasteras - to pomaga w~kreatywności; warto podać przykłady**
+- Jeśli więcej osób chce dopisać swoje komentarze do tego samego wersetu, najlepiej „podzielić się” miejscem, poprowadzić kilka strzałek lub oznaczyć notatki odpowiednim symbolem na marginesie. Każdy z~nas ma prawo do swojego odkrycia i~spojrzenia na Słowo Boga skierowane do nas i~każdy powinien otrzymać szansę, by się tym podzielić.
+- **symbole, piktogramy, Västerås - to pomaga w~kreatywności; warto podać przykłady**
 - **kody kolorystyczne (prośba, przeproszenie, dziękczynienie, uwielbienie)**
 
 Podsumowanie i~zastosowanie
@@ -111,9 +111,9 @@ Wybrane fragmenty
 - Syracha 11, 14-27
 - Syracha 33, 7-16
 - Izajasza 50, 4-11
-- Mateusz 6, 5-18
-- Marek 4, 22-32
-- Jan 17, 9-19
+- Mateusza 6, 5-18
+- Marka 4, 22-32
+- Jana 17, 9-19
 - 1 List do Koryntian 13, 1-10
 - 2 List do Koryntian 12, 5-10
 - Apokalipsa 4, 3-11
