@@ -98,7 +98,7 @@ Skoro uwielbienie jest nieodłącznym elementem życia, możemy uczyć się prze
 
 „Celem człowieka jest chwała Boga.”
 
-„Człowiek po to jest stworzony, aby Pana Boga chwalił, czcił i~służył, aby przez to zbawił swoją duszę.”
+„Człowiek po to jest stworzony, aby Pana Boga chwalił, czcił i~służył, aby przez to zbawił swoją duszę.” (św. Ignacy Loyola, Ćwiczenia duchowne, Fundament)
 
 Pytania do dzielenia
 --------------------

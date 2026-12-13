@@ -122,7 +122,7 @@ Stworzyciel, który stał się mieszkańcem
 
 Pierwotnym miejscem zamieszkania człowieka był raj, a~od momentu jego opuszczenia odczuwamy pewien dotkliwy brak. W~pewnym sensie całe nasze życie jest podróżą, którą można określić jako swoisty powrót do domu. Jednak Bóg pozostaje dla nas kimś więcej niż tylko Tym, który stworzył nam miejsce do życia. Przeczytajmy:
 
-    Na świecie było [Słowo],
+    Na świecie było [Słowo], a~świat stał się przez Nie, lecz świat Go nie poznał. Przyszło do swojej własności, a~swoi Go nie przyjęli. Wszystkim tym jednak, którzy Je przyjęli, dało moc, aby się stali dziećmi Bożymi, tym, którzy wierzą w~imię Jego - którzy ani z~krwi, ani z~żądzy ciała, ani z~woli męża, ale z~Boga się narodzili. A~Słowo stało się ciałem i~zamieszkało wśród nas. I~oglądaliśmy Jego chwałę, chwałę, jaką Jednorodzony otrzymuje od Ojca, pełen łaski i~prawdy.
 
     -- J 1,10-14
 

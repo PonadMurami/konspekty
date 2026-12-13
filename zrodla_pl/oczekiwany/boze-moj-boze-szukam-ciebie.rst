@@ -102,7 +102,7 @@ oraz opcjonalnie:
 
 Jan Chrzciciel też był głęboko zaniepokojony i~rozczarowany zachowaniem Jezusa. Sposób, w~jaki Jezus wypełniał misję Mesjasza, daleki był od tego, czego Jan nauczał, gdy chrzcił u~wód Jordanu. W~więzieniu przeżywa swoistą próbę wiary, która całkowicie go oczyszcza i~jeszcze bardziej przybliża do serca Boga. Pamiętajmy też, że Jan Chrzciciel jest rozczarowany jednocześnie Mesjaszem oraz kuzynem.
 
-Jonasz z~kolei obraża się na Boga, ponieważ ten spełnił to, co zapowiedział. Czasami bywa tak, że w~głębi duszy mamy nadzieję, że Bóg zrobi coś po naszemu, a~nie po swojemu.
+Jonasz z~kolei obraża się na Boga, ponieważ ten nie spełnił zapowiedzianej kary, ale ulitował się nad Niniwą. Czasami bywa tak, że w~głębi duszy mamy nadzieję, że Bóg zrobi coś po naszemu, a~nie po swojemu.
 
 * Jak często rozczarowanie z~powodu jednej rzeczy przesłania mi wszystkie inne dary od Boga?
 
@@ -154,7 +154,7 @@ Pokora to trudna sprawa - niektórzy mówią, że pokora to taka cnota, która u
 
 W sprawach Bożych człowiek pokorny musi uznać, że wszelkie dobro pochodzi tylko od Boga, a~patrząc na swoje dary i~talenty wrodzone, wie, że otrzymał je od Boga, dlatego choćby był bardzo uzdolniony, nie będzie czuł się lepszy i~poniżał mniej zdolnych, zaś nie mając jakichś szczególnych darów naturalnych, nie będzie rozpaczał i~zazdrościł innym, gdyż wie, że jeśli Bóg ich mu nie udzielił, to widocznie nie są mu one potrzebne.
 
-Zastosowanie ze spotkania jest dosyć proste, a~jednocześnie znamienne, jeżeli chodzi o~naszą drogę do świętości. Pierwszą rzeczą, na którą powinniśmy zwrócić uwagę, jest fakt, czy jesteśmy gotowi na prawdę. Jonasz jest dla nas dobrym przykładem tego, że nawet kiedy Bóg spełni to, co powiedział i~tak będziemy niezadowoleni, ponieważ nasze oczekiwania nie zostaną spełnione.
+Zastosowanie ze spotkania jest dosyć proste, a~jednocześnie znamienne, jeżeli chodzi o~naszą drogę do świętości. Pierwszą rzeczą, na którą powinniśmy zwrócić uwagę, jest fakt, czy jesteśmy gotowi na prawdę. Jonasz jest dla nas dobrym przykładem tego, że nawet kiedy Bóg okaże miłosierdzie, możemy być niezadowoleni, ponieważ nasze oczekiwania nie zostaną spełnione.
 
 Zastanówmy się nad tymi aspektami naszego życia, które wymagają poznania i~poszukiwania. Poszukajmy tych sfer naszego życia, których boimy się poznawać, ponieważ przeraża nas to, co możemy odkryć i~że się rozczarujemy. Pomyślmy nad tym wieczorem i~zanotujmy nasze rozważania. Powierzmy je Bogu podczas sobotniej modlitwy porannej.
 

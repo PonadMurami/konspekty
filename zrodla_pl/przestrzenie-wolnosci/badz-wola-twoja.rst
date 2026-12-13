@@ -45,7 +45,7 @@ Za KKK:
 
 * wolą Ojca jest "by wszyscy ludzie zostali zbawieni i~doszli do poznania prawdy" (1 Tm 2,4)
 * "chce bowiem wszystkich doprowadzić do nawrócenia" (2 P 3,9)
-* Cała wola Boża "abyście się wzajemnie miłowali, jak Ja was umiłowałem"
+* Cała wola Boża "abyście się wzajemnie miłowali, jak Ja was umiłowałem" (J 13,34)
 
 Bóg zostawia nam wolną przestrzeń do działania => mamy w~końcu wolność. Dostaliśmy drogowskazy, którymi mamy się kierować. Jeżeli ich przestrzegamy, stosujemy, postępujemy według woli Ojca.
 
@@ -90,7 +90,7 @@ Podsumujmy:
 
 Ok... proszę, ale nie otrzymuję...
 
-   Modlicie się a~nie otrzymujecie, bo źle się modlicie
+   Modlicie się, a~nie otrzymujecie, bo się źle modlicie
 
    -- Jk 4,3
 

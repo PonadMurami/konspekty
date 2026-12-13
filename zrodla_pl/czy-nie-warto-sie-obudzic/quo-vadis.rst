@@ -99,7 +99,7 @@ Zobaczmy, do czego kolejno może prowadzić zgubienie sensu:
 * Zamiatam kurz pod dywan, więc i~tak go potem wdycham do płuc
 * To dlaczego ściągam?
 * W~takim razie gdy przejechałem trasę, zapomniawszy skasować bilet, targam nieskasowany i~wrzucam do kosza?
-* W~takim razie w~Niemczech, gdzie nie ma spowiedzi nausznej, byłbyś już z~nią w~łóżku?
+* W~takim razie gdyby nie było spowiedzi nausznej, byłbyś już z~nią w~łóżku?
 
 Za każdym razem o~zgubienie sensu jest bardzo prosto i~prowadzi zazwyczaj do całkowitego wypaczenia sensowności naszego działania. Gubimy czasami cel sprzed oczu, zmieniamy decyzje, popełniamy zwykłe ludzkie pomyłki.
 

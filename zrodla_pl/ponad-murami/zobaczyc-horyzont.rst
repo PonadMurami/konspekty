@@ -145,11 +145,11 @@ Warto zrobić tu jakąś burzę mózgów, mapę myśli i~spisać to wszystko, co
 2. "Nigdy nie nauczę się grać na gitarze." => "Jeśli będę systematycznie ćwiczyć, wkrótce nauczę się grać na gitarze."
 3. "Nie jestem interesującą osobą, więc lepiej nie będę się odzywał." => "Jestem jedyną i~niepowtarzalną osobą, jeśli odważę się częściej odzywać przy innych ludziach, będę mógł ukazać swoje interesujące wnętrze."
 
-Niemożliwe jest wznoszenie się ponad mury bez Jezusa - tylko On jest w~stanie każdą naszą słabość nie tylko pokonać, ale przemienić w~coś dobrego. To On dziś staje przy mnie i~mówi, że chce zjeść ze mną kolację w~moim domu. Jezus nie chce porywać nas z~tego świata - chce wejść w~nasz świat, w~nim się zatrzymać i~w nim z~nami pozostać. W~doskonały sposób ujęła to bł. Matka Teresa z~Kalkuty (tekst ten zamieszczony jest w~notatniku):
+Niemożliwe jest wznoszenie się ponad mury bez Jezusa - tylko On jest w~stanie każdą naszą słabość nie tylko pokonać, ale przemienić w~coś dobrego. To On dziś staje przy mnie i~mówi, że chce zjeść ze mną kolację w~moim domu. Jezus nie chce porywać nas z~tego świata - chce wejść w~nasz świat, w~nim się zatrzymać i~w nim z~nami pozostać. W~doskonały sposób ujęła to św. Matka Teresa z~Kalkuty (tekst ten zamieszczony jest w~notatniku):
 
    Ten sam nieskończenie dobry i~miłosierny Bóg, który opiekuje się tobą dzisiaj, będzie się tobą opiekował także jutro i~każdego następnego dnia. Albo odwróci od ciebie cierpienie, albo da ci siłę do jego przetrwania. Dlatego zachowaj spokój i~odrzuć od siebie cały strach, bojaźń i~niepokój, który podpowiada ci twoja wyobraźnia.
 
-   -- bł. Matka Teresa z~Kalkuty
+   -- św. Matka Teresa z~Kalkuty
 
 Dostrzec horyzont
 =================

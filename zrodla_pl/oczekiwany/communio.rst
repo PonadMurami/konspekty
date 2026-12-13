@@ -33,7 +33,7 @@ Centrum tej części spotkania skupia się na obecności Chrystusa w~Eucharystii
 
 Możemy w~tym momencie przeczytać, co o~Eucharystii mówili święci Kościoła:
 
-    Rzeczywista obecność Ciała i~Krwi Chrystusa w~Eucharystii nie da się rozpoznać zmysłami ani rozumem, a~tylko wiarą.
+    Rzeczywistej obecności Ciała i~Krwi Chrystusa w~Eucharystii nie da się rozpoznać zmysłami ani rozumem, a~tylko wiarą.
 
     -- Św. Tomasz z~Akwinu
 

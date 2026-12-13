@@ -64,7 +64,7 @@ Powrót do domu to nie koniec naszej drogi, ale jej początek. Jesteśmy na pocz
 
 Spójrzmy, co Kościół mówi na temat wychodzenia w~drogę, wędrówki:
 
-   Wy, ludzie młodzi często stoicie na skrzyżowaniu dróg i~nie wiecie, którą z~nich wybrać, gdzie iść. Istnieje wiele błędnych dróg, wiele łatwych rozwiązań, a~także wiele niejasności. W~takich chwilach nie zapominajcie, że tylko Chrystus, tylko Jego Ewangelia, Jego przykład, Jego przykazania są drogą pewną, wiodącą do pełnego i~trwałego szczęścia. Czeka was droga
+   Wy, ludzie młodzi często stoicie na skrzyżowaniu dróg i~nie wiecie, którą z~nich wybrać, gdzie iść. Istnieje wiele błędnych dróg, wiele łatwych rozwiązań, a~także wiele niejasności. W~takich chwilach nie zapominajcie, że tylko Chrystus, tylko Jego Ewangelia, Jego przykład, Jego przykazania są drogą pewną, wiodącą do pełnego i~trwałego szczęścia.
 
    -- św. Jan Paweł II -- Orędzie na Światowy Dzień Młodzieży 1989
 

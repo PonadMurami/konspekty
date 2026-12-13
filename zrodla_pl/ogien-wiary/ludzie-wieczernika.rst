@@ -103,7 +103,7 @@ Z przenoszenia gór nie ma za dużego pożytku duchowego. Ciężko stwierdzić, 
 
 * Co jest pomiędzy zamknięciem w~wieczerniku a~tą radością z~życia? (Duch! Jego zesłanie!)
 
-Apostołowie, którzy poszli na cały znany im świat i~głosili Jezusa w~językach, których wcześniej nawet nie rozumieli. Nie byli oni doskonali. Skryli się w~wieczerniku! Oni nie zrozumieli jego nauki! Rozczarowali mistrza (nie było ich pod krzyżem)! Tak po naszemu mówiąc, dali plamę wszędzie tam, gdzie się dało. Ale... byli otwarci na Ducha i~byli **prawdziwi** (np. Tomasz: jak ma wątpliwość, to nie szczerzy zębów i~nie potakuje, tylko wali prosto z~mostu - nie uwierzę, dopóki nie zobaczę!)
+Apostołowie, którzy poszli na cały znany im świat i~głosili Jezusa w~językach, których wcześniej nawet nie rozumieli. Nie byli oni doskonali. Skryli się w~wieczerniku! Oni nie zrozumieli jego nauki! Rozczarowali mistrza (pod krzyżem został tylko Jan)! Tak po naszemu mówiąc, dali plamę wszędzie tam, gdzie się dało. Ale... byli otwarci na Ducha i~byli **prawdziwi** (np. Tomasz: jak ma wątpliwość, to nie szczerzy zębów i~nie potakuje, tylko wali prosto z~mostu - nie uwierzę, dopóki nie zobaczę!)
 
 Skoro oni mogli tacy być, to my też możemy. To nie jest nic nienormalnego, jak mamy problemy z~wiarą, problemem jest to, że zamykamy się na Sprawcę Wszelkiego Ruchu.
 

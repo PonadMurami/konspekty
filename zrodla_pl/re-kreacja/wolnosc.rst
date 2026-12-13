@@ -104,7 +104,7 @@ Definicje wolności:
 
    5. Wolność jest zakorzenioną w~rozumie i~woli możliwością działania lub niedziałania, czynienia tego lub czegoś innego, a~więc podejmowania przez siebie dobrowolnych działań.
 
-   6. Wolność to prawo dozwolone przez prawo.
+   6. Wolność to prawo czynienia wszystkiego, na co pozwalają ustawy.
 
    7. Wolność jest rdzeniem niezbywalnej godności każdego człowieka, gdyż stanowi jego najgłębsze "ja".
 

@@ -171,7 +171,7 @@ Przeczytajmy:
 
 * Jak myślisz, czemu Ewangelista ujmuje to w~taki sposób?
 
-Matka pytała o~rzeczy mało istotne. Jezus widzi, że tak naprawdę to nie o~to jej chodzi i~zadaje pytanie prosto z~mostu.
+Matka o~coś prosiła, ale nie powiedziała wprost, o~co. Jezus widzi, że tak naprawdę to nie o~to jej chodzi i~zadaje pytanie prosto z~mostu - dopiero wtedy matka wypowiada swoją prośbę.
 
 * Czym się różni “zachcianka” od pragnienia?
 

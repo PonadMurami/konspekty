@@ -62,7 +62,7 @@ W~naszych notatnikach mamy listę 75 wartości. Wykonamy teraz pracę indywidual
 +------------------+--------------+---------------+------------------+----------------+
 | Komfort          | Szacunek     | Intuicja      | Wolny czas       | Wytrwałość     |
 +------------------+--------------+---------------+------------------+----------------+
-| Szczerość        | Wdzięczność  | Docenienie    | Wiedza           | Spontaniczność |
+| Życzliwość       | Wdzięczność  | Docenienie    | Wiedza           | Spontaniczność |
 +------------------+--------------+---------------+------------------+----------------+
 | Osiągnięcia      | Inteligencja | Nauka         | Podróże          | Równość        |
 +------------------+--------------+---------------+------------------+----------------+

@@ -177,7 +177,7 @@ Czasami odczuwamy wrażenie jakby ktoś nas skrępował i~zamknął w~czterech �
 
 * Dlaczego Jezus chciał koniecznie pozostać w~domu Zacheusza (który miał opinię grzesznika "Do grzesznika poszedł w~gościnę"), a~nie wolał zatrzymać się np. u~jakiegoś kapłana?
 
-.. note:: "Dziś muszę się zatrzymać w~twoim domu". δει ("dei" z~grec.):  jest konieczne/musi. To samo słowo jest również użyte m. in. Mk 8,31 "I~zaczął ich uczyć, że Syn Człowieczy musi wiele wycierpieć (...)". μειναι (meinai): pozostać. To samo słowo użyte w~"I~przymusili Go, mówiąc: Zostań z~nami, gdyż ma się ku wieczorowi dzień się nachylił. I~wstąpił, by z~nimi zostać"
+.. note:: "Dziś muszę się zatrzymać w~twoim domu". δει ("dei" z~grec.):  jest konieczne/musi. To samo słowo jest również użyte m. in. Mk 8,31 "I~zaczął ich uczyć, że Syn Człowieczy musi wiele wycierpieć (...)". μειναι (meinai): pozostać. To samo słowo użyte w~"Lecz przymusili Go, mówiąc: Zostań z~nami, gdyż ma się ku wieczorowi i~dzień się już nachylił. Wszedł więc, aby zostać z~nimi" (Łk 24,29)
 
 Jak mówiliśmy; dom może symbolizować aktualną sytuację, w~której się znajdujemy. Jezus, w~pierwszej kolejności, nie chce go pięknego, schludnego, wymodlonego, "na pokaz". On chce go prawdziwego.  Tylko wtedy wszystko może się udać. Bo tylko wtedy może wejść z~nim w~prawdziwą relację. Tylko wtedy może dać mu się poznać.
 

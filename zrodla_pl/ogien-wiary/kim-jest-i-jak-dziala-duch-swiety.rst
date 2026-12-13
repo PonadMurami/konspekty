@@ -145,4 +145,4 @@ Zastanów się i~nazwij po imieniu sprawę/obszar/rzecz w~Twoim życiu, w~który
 Modlitwa
 ========
 
-Jest taka osoba, która była radykalnie otwarta na wszystko to, co przynosił jej Duch. To Maryja. Dlatego zakończymy to spotkanie 10 różańca z~dopowiedzeniami.
+Jest taka osoba, która była radykalnie otwarta na wszystko to, co przynosił jej Duch. To Maryja. Dlatego zakończymy to spotkanie dziesiątką różańca z~dopowiedzeniami.

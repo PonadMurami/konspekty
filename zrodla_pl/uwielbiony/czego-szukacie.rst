@@ -92,7 +92,7 @@ Otwartość nie jest cechą stałą, daną raz na zawsze. Nie przychodzi do nas 
 - Jakie doświadczenia (Twoje lub cudze) wpłynęły na Twoją rzeczywistość albo zmieniły coś w~sposobie postrzegania świata?
 - Czy otwartość jest równoznaczna z~nieustannym poszukiwaniem "niezbadanych lądów"?
 
-Trochę tak i~trochę nie. Nowe doświadczenia otwierają drogę do nowych możliwości i~poszerzają horyzonty (np. historia lotów w~kosmos; historia odkrywania przez naukowców pierwiastków, które następnie wykorzystywano w~chemioterapii i~radioterapii - polonu i~radu; moje własne doświadczenia życiowe, które zaprowadziły mnie do miejsca, w~którym jestem dzisiaj). Jednak otwartość to nie tylko sztuka odkrywania nowych rzeczy, ale także umiejętność dostrzegania oraz eksplorowania szczegółów w~przestrzeniach i~zjawiskach, które już poznaliśmy. To odnajdywanie „smaczków” i~czerpanie z~nich radości. Żeby zdecydować się na uczestnictwo w~czymś, potrzebna jest otwartość, a~żeby się na nią zdobyć, musimy mieć w~sobie odwagę.
+Trochę tak i~trochę nie. Nowe doświadczenia otwierają drogę do nowych możliwości i~poszerzają horyzonty (np. historia lotów w~kosmos; historia odkrycia przez naukowców polonu i~radu - rad wykorzystywano następnie w~radioterapii; moje własne doświadczenia życiowe, które zaprowadziły mnie do miejsca, w~którym jestem dzisiaj). Jednak otwartość to nie tylko sztuka odkrywania nowych rzeczy, ale także umiejętność dostrzegania oraz eksplorowania szczegółów w~przestrzeniach i~zjawiskach, które już poznaliśmy. To odnajdywanie „smaczków” i~czerpanie z~nich radości. Żeby zdecydować się na uczestnictwo w~czymś, potrzebna jest otwartość, a~żeby się na nią zdobyć, musimy mieć w~sobie odwagę.
 
 Odwaga
 ======
@@ -110,7 +110,7 @@ Odwaga
 
 .. note:: W~tym kontekście brawura jest postawą lekceważącą niebezpieczeństwo, odwagą na pokaz.
 
-Odwaga ma różne oblicza (przezwyciężanie strachu, przyznawanie się do błędu, wyrażanie własnego zdania), motywuje, popycha nas do działania i~pozwala doświadczać. Jezus na kartach Pisma Świętego bardzo często wzywa i~zachęca do przełamywania strachu (różne formy Bożych wezwań do odwagi występują w~Piśmie Świętym 366 razy). Czy to znaczy, że już nigdy nie mogę czuć strachu? Nie - strach to naturalny element życia, ale należy tutaj rozróżnić pojęcie strachu od pojęcia lęku.
+Odwaga ma różne oblicza (przezwyciężanie strachu, przyznawanie się do błędu, wyrażanie własnego zdania), motywuje, popycha nas do działania i~pozwala doświadczać. Jezus na kartach Pisma Świętego bardzo często wzywa i~zachęca do przełamywania strachu (różne formy Bożych wezwań do odwagi występują w~Piśmie Świętym wiele razy). Czy to znaczy, że już nigdy nie mogę czuć strachu? Nie - strach to naturalny element życia, ale należy tutaj rozróżnić pojęcie strachu od pojęcia lęku.
 
 W~terminologii psychologicznej uczucia lęku i~strachu to odmienne stany emocjonalne. Strach pojawia się w~obliczu realnego zagrożenia, natomiast lęk wynika z~wyobrażonego niebezpieczeństwa albo przewidywanego zagrożenia.
 

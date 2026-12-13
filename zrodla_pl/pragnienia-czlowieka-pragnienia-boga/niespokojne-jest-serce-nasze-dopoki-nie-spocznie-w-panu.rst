@@ -40,7 +40,7 @@ Wprowadzenie - czy św. Augustyn nie przereklamował Boga?
 
 Przypomnijmy:
 
-   Stworzyłeś nas bowiem jako skierowanych ku Tobie. I~niespokojne jest serce nasze, dopóki nie spocznie w~Panu
+   Stworzyłeś nas bowiem jako skierowanych ku Tobie. I~niespokojne jest serce nasze, dopóki nie spocznie w~Tobie
 
    -- św. Augustyn
 
