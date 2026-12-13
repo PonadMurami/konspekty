@@ -59,6 +59,15 @@ This file is the **canonical list of tags** used in outlines (`.rst`) via:
 - `time` — Time
 - `openness` — Openness
 - `jewish-traditions` — Jewish traditions
+- `creation` — Creation
+- `deconstruction` — Deconstruction
+- `facilitating` — Facilitating
+- `faith` — Faith
+- `incarnation` — Incarnation
+- `names-of-god` — Names of God
+- `parenting` — Parenting
+- `reinterpretation` — Reinterpretation
+- `space` — Space
 
 ## Methods (how we work)
 
@@ -73,6 +82,15 @@ This file is the **canonical list of tags** used in outlines (`.rst`) via:
 - `definition-work` — Definition work
 - `symbols-work` — Symbols work
 - `music-work` — Music work
+- `multimedia` — Multimedia
+- `praca-w-grupach` — Working in groups
+- `praca-z-definicja` — Working with definition
+- `praca-z-muzyka` — Working with music
+- `praca-z-obrazem` — Working with images
+- `praca-z-tekstem` — Working with text
+- `props` — Props
+- `pytania-do-dzielenia` — Questions for Sharing
+- `worksheets` — Worksheets
 
 ## Type / meeting character
 
@@ -83,3 +101,8 @@ This file is the **canonical list of tags** used in outlines (`.rst`) via:
 - `biblical` — Biblical
 - `prayer-meeting` — Prayer meeting
 - `mystagogical` — Mystagogical
+- `ewangelizacyjne` — Evangelical
+- `formacyjne` — Formational
+- `reflective` — Reflective
+- `sharing` — Sharing
+
