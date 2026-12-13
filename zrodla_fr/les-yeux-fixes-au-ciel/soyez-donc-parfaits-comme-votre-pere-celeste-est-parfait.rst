@@ -6,39 +6,39 @@ Rencontre 2. - « Soyez donc parfaits, comme votre Père céleste est parfait »
 Objectif de la rencontre et introduction pour l'animateur
 ===========================================================
 
-L'objectif de cette rencontre est de trouver ou de commencer à trouver les « éléments de soi-même » qui composent la spiritualité personnelle - le charisme de vie. Il est important qu'à la fin de la rencontre chacun sorte avec la conscience que Dieu a déposé en lui sa vocation unique et irremplaçable et que seul lui-même peut la découvrir et la réaliser en lui.
+L'objectif de cette rencontre est de trouver, ou de commencer à trouver, les « éléments de soi-même » qui composent la spiritualité personnelle - le charisme de vie. Il est important qu'à la fin de la rencontre chacun reparte avec la conscience que Dieu a déposé en lui sa vocation unique et irremplaçable et que lui seul peut la découvrir et la réaliser.
 
-Un grand rôle dans cette rencontre devrait être joué par le témoignage de l'animateur sur son chemin personnel vers la foi. Il ne s'agit pas de miracles spectaculaires, mais plutôt de vivre le quotidien dans la foi et des éléments individuels de la spiritualité.
+Le témoignage de l'animateur sur son chemin personnel vers la foi devrait jouer un grand rôle dans cette rencontre. Il ne s'agit pas de miracles spectaculaires, mais plutôt de la manière de vivre le quotidien dans la foi et des éléments personnels de la spiritualité.
 
-Dans le schéma il y a beaucoup de questions et d'exercices. La tâche de l'animateur n'est pas de « réaliser le schéma », pour tout faire coûte que coûte, mais de choisir ces questions qui selon lui sont les plus importantes pour le groupe.
+Le schéma contient beaucoup de questions et d'exercices. La tâche de l'animateur n'est pas de « réaliser le schéma » en faisant tout tenir coûte que coûte, mais de choisir les questions qui lui semblent les plus importantes pour le groupe.
 
 Prière et partage
 ==================
 
-Commençons la rencontre par une prière et un partage de ce qui s'est passé jusqu'à présent dans les retraites. Portons une attention particulière à la prière d'hier soir et à la conférence d'aujourd'hui.
+Commençons la rencontre par une prière et un partage de ce qui s'est passé jusqu'à présent pendant la retraite. Portons une attention particulière à la prière d'hier soir et à la conférence d'aujourd'hui.
 
 * Qu'est-ce que j'ai particulièrement vécu ?
 
 * Qu'est-ce qui était difficile ? Qu'est-ce que je n'ai pas compris ?
 
-* Qu'est-ce que j'ai retiré de ces contenus pour moi (inspiration, résolution) ?
+* Qu'est-ce que j'en ai retiré pour moi (inspiration, résolution) ?
 
 Quand j'étais enfant, je pensais comme un enfant
 ==================================================
 
 **Ma formation**
 
-À la conférence du matin nous avons abordé le thème de la croissance dans la foi et de la formation chrétienne. Réfléchissons un instant comment nous pouvons rapporter ces contenus à notre histoire de vie.
+À la conférence du matin, nous avons abordé le thème de la croissance dans la foi et de la formation chrétienne. Réfléchissons un instant à la manière dont nous pouvons rapporter ces contenus à l'histoire de notre vie.
 
 * Qu'est-ce qui m'a formé jusqu'à présent ?
 
-* Comment est ma formation maintenant ?
+* À quoi ressemble ma formation maintenant ?
 
-* Comment voudrais-je que soit ma formation ?
+* À quoi voudrais-je que ressemble ma formation ?
 
-(On peut mentionner ici l'influence des parents, grands-parents, amis, enseignants, animateurs, prêtres, cours de religion, rencontres des servants d'autel, marianistes, oasis, pastorales, livres, films, catéchèses sur YouTube, retraites de week-end, retraites d'été, ateliers liturgiques, etc.)
+(On peut mentionner ici l'influence des parents, des grands-parents, des amis, des enseignants, des animateurs, des prêtres, les cours de religion, les rencontres de servants d'autel, les groupes mariaux de jeunes filles, les Oasis, les aumôneries, les livres, les films, les catéchèses sur YouTube, les retraites de week-end, les retraites d'été, les ateliers liturgiques, etc.)
 
-* Suis-je satisfait de la façon dont est ma formation ?
+* Suis-je satisfait(e) de ma formation telle qu'elle est ?
 
 * Qu'est-ce qui est particulièrement important pour moi ?
 
@@ -48,198 +48,198 @@ Quand j'étais enfant, je pensais comme un enfant
 
 Lisons de courtes biographies de personnes connues qui se sont formées avant nous
 
-.. Note:: on peut distribuer à chaque participant une feuille et chacun parlera de « son » saint, ou choisir 2-3, lire à voix haute et discuter ensemble
+.. Note:: on peut distribuer une feuille à chaque participant et chacun parlera de « son » saint, ou bien en choisir 2-3, les lire à voix haute et en discuter ensemble
 
-sœur Thérèse Bénédicte de la Croix (Edith Stein)
-    née en 1891 à Wrocław comme onzième enfant de Juifs profondément croyants. Bien que dans la maison on observe avec zèle les prescriptions de la religion, Edith à l'âge de 20 ans se considérait comme athée. En 1911 elle a passé son baccalauréat avec d'excellents résultats et a entrepris des études de philosophie à Wrocław. Deux ans plus tard elle est partie à Göttingen, et a commencé à écrire sa thèse. Le travail sur celle-ci a été interrompu par l'éclatement de la Première Guerre mondiale. Edith s'est portée volontaire pour la Croix-Rouge, est devenue infirmière et a commencé à aider les malades contagieux. Après six mois de travail, complètement épuisée, elle a été libérée du service sanitaire. En 1917 elle a obtenu le titre de docteur en philosophie. En 1921 s'est produite sa conversion grâce à la rencontre avec l'autobiographie de la mystique et docteur de l'Église, sainte Thérèse d'Avila. Elle a alors demandé le baptême et le 1er janvier 1922 elle a reçu le baptême et la Première Communion. En 1934 elle a reçu l'habit carmélitain. Après le noviciat elle a prononcé ses vœux religieux et a pris le nom de Bénédicte de la Croix. À cette époque le national-socialisme avait étendu son emprise sur toute l'Allemagne. Thérèse, se rendant compte que son origine juive pouvait constituer un danger pour le monastère, s'est transférée à Echt en Hollande. Pendant l'arrestation massive des Juifs elle a été arrêtée par la Gestapo et internée. Ensuite elle a été déportée au camp d'Auschwitz, où elle est morte en 1942.
+sœur Thérèse-Bénédicte de la Croix (Edith Stein)
+    née en 1891 à Wrocław (alors Breslau), onzième enfant d'une famille juive profondément croyante. Bien qu'à la maison on observât avec zèle les prescriptions de la religion, Edith, à 20 ans, se considérait comme athée. En 1911, elle a obtenu son baccalauréat avec d'excellents résultats et a entrepris des études de philosophie à Wrocław. Deux ans plus tard, elle est partie à Göttingen et a commencé à préparer un doctorat. Ce travail a été interrompu par le déclenchement de la Première Guerre mondiale. Edith s'est engagée à la Croix-Rouge, est devenue infirmière et a soigné des malades contagieux. Au bout de six mois, complètement épuisée, elle a été libérée du service sanitaire. En 1917, elle a obtenu son doctorat en philosophie. En 1921, elle s'est convertie après avoir lu l'autobiographie de la mystique et docteur de l'Église sainte Thérèse d'Avila. Elle a alors demandé le baptême et, le 1er janvier 1922, elle a reçu le baptême et la première communion. En 1934, elle a reçu l'habit du Carmel. Après le noviciat, elle a prononcé ses vœux et pris le nom de Thérèse-Bénédicte de la Croix. À cette époque, le national-socialisme s'était emparé de toute l'Allemagne. Thérèse, consciente que son origine juive pouvait mettre le monastère en danger, est partie pour Echt, aux Pays-Bas. Lors d'une rafle massive de Juifs, elle a été arrêtée par la Gestapo et internée. Elle a ensuite été déportée au camp d'Auschwitz, où elle est morte en 1942.
 
 Jean-Paul II (de son vrai nom Karol Wojtyła)
-    né à Wadowice. Déjà dans l'enfance il s'engageait dans la vie paroissiale, remplissant avec dévouement les fonctions de servant d'autel. Il a commencé ses études au lycée de Wadowice, en 1938 il a entrepris des études de polonistique à l'Université Jagellonne, où il faisait preuve d'une grande activité - il participait aux rencontres littéraires, participait aux préparations de spectacles, écrivait ses premiers ouvrages poétiques. En 1942 Wojtyła a décidé d'étudier la théologie au Séminaire métropolitain secret de Cracovie. En 1946 il a reçu l'ordination sacerdotale. Les années suivantes dans la biographie de Karol Wojtyła sont déjà la période d'un travail théologique intense, de collaboration avec les journaux catholiques (entre autres « Tygodnik Powszechny ») et d'ascension dans la hiérarchie ecclésiale. En 1958 il a été nommé évêque, en 1963 archevêque, et en 1967 il a reçu la nomination cardinalice. Après la mort de Jean-Paul Ier en 1978, le deuxième conclave a choisi Karol Wojtyła comme nouveau pape. Le Polonais a pris le nom de Jean-Paul II, et son pontificat a duré plus de 26 ans et a été l'un des plus longs de l'histoire. Le pape polonais a également eu une grande influence sur les changements qui se sont produits à cette époque en Europe, entre autres la chute du communisme. Le pape polonais était connu comme un grand partisan de l'œcuménisme et pèlerin - il a effectué 104 pèlerinages (visitant 134 pays dans le monde entier), dont jusqu'à 8 en Pologne. Il est mort le 2 avril 2005.
+    né à Wadowice. Dès son enfance, il s'est engagé dans la vie de la paroisse, remplissant avec dévouement son service de servant d'autel. Il a fait ses études secondaires au lycée de Wadowice et, en 1938, il a entrepris des études de philologie polonaise à l'Université Jagellonne, où il s'est montré très actif : il participait à des rencontres littéraires, à la préparation de spectacles, il écrivait ses premiers poèmes. En 1942, Wojtyła a décidé d'étudier la théologie au grand séminaire clandestin de l'archidiocèse de Cracovie. En 1946, il a été ordonné prêtre. Les années suivantes de la vie de Karol Wojtyła sont marquées par un intense travail théologique, la collaboration avec des journaux catholiques (entre autres le « Tygodnik Powszechny ») et l'accession à des fonctions toujours plus élevées dans la hiérarchie de l'Église. En 1958, il a été nommé évêque, en 1963 archevêque, et en 1967 il a été créé cardinal. Après la mort de Jean-Paul Ier en 1978, le second conclave de l'année a élu Karol Wojtyła pape. Le Polonais a pris le nom de Jean-Paul II ; son pontificat a duré plus de 26 ans et a été l'un des plus longs de l'histoire. Le pape polonais a également eu une grande influence sur les changements survenus à cette époque en Europe, notamment la chute du communisme. Il était connu comme un grand promoteur de l'œcuménisme et comme un pape pèlerin : il a effectué 104 voyages apostoliques (visitant 134 pays du monde entier), dont 8 en Pologne. Il est mort le 2 avril 2005.
 
 Faustine Kowalska (de son vrai nom Helena Kowalska)
-    née en 1905 à Głogowiec. Sainte de l'Église catholique, propagatrice du culte de la Miséricorde divine. Elle est née dans une famille nombreuse, son père Stanisław Kowalski et sa mère Marianna née Babel étaient agriculteurs. Elle a commencé l'école à Świnice Warckie, mais n'a même pas terminé trois classes. Est apparu en elle le désir de donner sa vie à Dieu en entrant au couvent, ce qui a rencontré l'opposition catégorique de ses parents. En 1924 sans leur consentement elle s'est rendue à Varsovie et est entrée dans la Congrégation des Sœurs de Notre-Dame de la Miséricorde, prenant le nom religieux Faustine. Sur l'insistance de son confesseur le père Michał Sopoćko, Faustine a commencé à tenir un registre détaillé de ses expériences, qui avaient le caractère de révélations, grâce auxquelles est né l'image de Jésus J'ai confiance en Toi ainsi qu'a été établie la fête de la Miséricorde divine. Elle est morte en 1938.
+    née en 1905 à Głogowiec. Sainte de l'Église catholique, apôtre du culte de la Miséricorde divine. Elle est née dans une famille nombreuse ; son père, Stanisław Kowalski, et sa mère, Marianna, née Babel, étaient agriculteurs. Elle a commencé l'école à Świnice Warckie, mais n'a même pas terminé trois années. Le désir est né en elle de donner sa vie à Dieu en entrant au couvent, ce qui s'est heurté à l'opposition catégorique de ses parents. En 1924, sans leur accord, elle est partie pour Varsovie et est entrée dans la Congrégation des Sœurs de Notre-Dame de la Miséricorde, où elle a reçu le nom religieux de Faustine. À la demande de son confesseur, l'abbé Michał Sopoćko, Faustine a commencé à noter en détail ce qu'elle vivait, des expériences qui avaient le caractère de révélations ; c'est grâce à elles qu'a été peinte l'image de Jésus « Jésus, j'ai confiance en toi » et qu'a été instituée la fête de la Miséricorde divine. Elle est morte en 1938.
 
 François
-    né dans la famille d'un riche marchand Pietro Bernardone. Sa mère au baptême lui a donné le nom de Jean, qu'il a changé plus tard en Francesco. Il fréquentait l'école paroissiale près de l'église de saint Georges - où il a obtenu une éducation de base. Il a participé à la guerre entre Assise et Pérouse, à la suite de quoi il a été emprisonné à Pérouse pour trahison d'un compagnon. Il a été libéré en 1204 en raison d'une maladie grave. Dans l'église San Damiano il a entendu la voix de Jésus-Christ lui parlant depuis la croix. Il a décidé de vivre dans la pénitence ; il a restauré les chapelles : San Domiano, San Pietro et la chapelle de Notre-Dame des Anges à Porciuncula près d'Assise. Il menait une vie dans la solitude. Il aidait aussi les lépreux. Il rassemblait des compagnons, avec lesquels il proclamait les idées d'amour, de pureté et de pauvreté. Il est mort le 3 octobre 1226.
+    né dans la famille d'un riche marchand, Pietro Bernardone. À son baptême, sa mère lui a donné le nom de Jean, qui a ensuite été changé en Francesco. Il a fréquenté l'école paroissiale de l'église Saint-Georges, où il a reçu une instruction de base. Il a pris part à la guerre entre Assise et Pérouse, à la suite de quoi il a été emprisonné à Pérouse pour avoir trahi un compagnon. Il a été libéré en 1204 en raison d'une grave maladie. Dans l'église Saint-Damien, il a entendu la voix de Jésus-Christ lui parler depuis la croix. Il a décidé de vivre dans la pénitence ; il a restauré les chapelles Saint-Damien, Saint-Pierre et la chapelle Notre-Dame-des-Anges à la Portioncule, près d'Assise. Il menait une vie solitaire. Il aidait aussi les lépreux. Il a rassemblé des compagnons, avec lesquels il annonçait l'idéal de l'amour, de la chasteté et de la pauvreté. Il est mort le 3 octobre 1226.
 
 Stanislas Kostka
-    né probablement en décembre 1550 à Rostkowo près de Przasnysz. Quand il a eu 14 ans, avec son frère il a été envoyé à l'école jésuite de Vienne. Un an plus tard il est tombé gravement malade. Lui est alors apparue sainte Barbe avec deux anges. La sainte lui a apporté la Communion. Dans la deuxième vision il a vu la Mère de Dieu, qui dépose l'Enfant Jésus dans ses mains. Le lendemain matin Stanislas Kostka s'est levé complètement guéri. Les parents n'ont pas permis au garçon d'entrer dans l'ordre des jésuites. Alors Stanislas Kostka a quitté Vienne en secret. Son frère aîné s'est lancé à sa poursuite. Stanislas est arrivé en Bavière, distante de Vienne de plus de 600 km. Là-bas Pierre Canisius l'a envoyé à Rome. Il a été accepté au noviciat. À l'âge de 18 ans Stanislas Kostka a prononcé ses vœux religieux. La même année il est mort du paludisme.
+    né probablement en décembre 1550 à Rostkowo, près de Przasnysz. À 14 ans, il a été envoyé avec son frère au collège des jésuites de Vienne. Un an plus tard, il est tombé gravement malade. Sainte Barbe lui est alors apparue avec deux anges et lui a apporté la communion. Dans une seconde vision, il a vu la Mère de Dieu déposer l'Enfant Jésus dans ses bras. Le lendemain matin, Stanislas Kostka s'est levé complètement guéri. Ses parents n'ont pas permis au garçon d'entrer chez les jésuites. Stanislas Kostka a donc quitté Vienne en secret. Son frère aîné s'est lancé à sa poursuite. Stanislas a rejoint la Bavière, à plus de 600 km de Vienne. Là, Pierre Canisius l'a envoyé à Rome, où il a été admis au noviciat. À 18 ans, Stanislas Kostka a prononcé ses vœux. La même année, il est mort du paludisme.
 
 Mère Teresa de Calcutta
-    de son vrai nom Ganxhe Agnes Bojaxhin, née en 1910 à Skopje, alors en Yougoslavie, aujourd'hui en Macédoine. Sa mère l'a élevée dans la foi catholique. Agnes dès son jeune âge était fascinée par les vies des missionnaires et leur service. À l'âge de douze ans elle a décidé de consacrer sa vie à Dieu. À l'âge de 18 ans elle a décidé de devenir missionnaire et est entrée dans l'Institut de la Bienheureuse Vierge Marie. Elle a prononcé ses vœux religieux le 24 mai 1931, prenant le nom de Teresa. Dans la seconde moitié des années 40 elle a fondé la Congrégation des Missionnaires de la Charité, qui en 1956 a obtenu le statut d'ordre. On s'occupait d'aider les aveugles, les lépreux, les handicapés, les malades incurables. En Inde et dans de nombreux autres pays grâce à l'initiative de Mère Teresa sont nés environ 50 foyers pour enfants abandonnés, et en 1985 aux États-Unis est né le premier centre au monde pour les malades du sida. Elle est morte en septembre 1997.
+    de son vrai nom Gonxhe Agnes Bojaxhiu, née en 1910 à Skopje, qui appartint ensuite à la Yougoslavie et se trouve aujourd'hui en Macédoine du Nord. Sa mère l'a élevée dans la foi catholique. Dès son plus jeune âge, Agnes était fascinée par la vie des missionnaires et leur service. À douze ans, elle a décidé de consacrer sa vie à Dieu. À 18 ans, elle a décidé de devenir missionnaire et est entrée à l'Institut de la Bienheureuse Vierge Marie. Elle a prononcé ses vœux le 24 mai 1931, en prenant le nom de Teresa. Dans la seconde moitié des années 40, elle a fondé la congrégation des Missionnaires de la Charité, qui a obtenu en 1956 le statut de congrégation religieuse. Les sœurs s'y occupaient des aveugles, des lépreux, des personnes handicapées, des malades incurables. En Inde et dans de nombreux autres pays, grâce à l'initiative de Mère Teresa, environ 50 foyers pour enfants abandonnés ont vu le jour, et en 1985 a été ouvert aux États-Unis le premier centre au monde pour les malades du sida. Elle est morte en septembre 1997.
 
 Jerzy Popiełuszko
-    né le 14 septembre 1947 dans le village d'Okopy près de Suchowola dans une famille d'agriculteurs. Il était servant d'autel et se distinguait par une religiosité profonde. Il a reçu la Première Communion et la confirmation la même année - 1956. Dans les années 1961-1965 il fréquentait le lycée de Suchowola. Il était consciencieux, mais apprenait de manière moyenne. À cause de sa religiosité les parents étaient convoqués à l'école. Après avoir terminé l'école secondaire il a découvert en lui la vocation, et est entré au Grand Séminaire de Varsovie. Dans les années 70 il remplissait le service pastoral dans les paroisses : Sainte-Trinité à Ząbki et Notre-Dame Reine de Pologne à Anin ainsi que l'Enfant Jésus à Żoliborz. À partir de 1980 il était lié au mouvement social « Solidarité », dans lequel il remplissait la fonction d'aumônier. L'activité du père Popiełuszko ne plaisait pas aux autorités d'alors, il a été plusieurs fois interrogé, a reçu de nombreuses lettres avec des menaces. Le 19 octobre 1984 des fonctionnaires en uniforme de la milice ont arrêté la voiture dans laquelle voyageait le père Jerzy, et l'ont enlevé avec son chauffeur personnel, qui a finalement réussi à s'échapper. Le 30 octobre du barrage de la Vistule près de Włocławek a été repêché le corps du prêtre. En décembre 2009 le pape Benoît XVI a signé le document attestant le martyre du père Jerzy, et en juin 2010 a eu lieu la messe de béatification.
+    né le 14 septembre 1947 dans le village d'Okopy, près de Suchowola, dans une famille d'agriculteurs. Il était servant d'autel et se distinguait par une piété profonde. Il a reçu la première communion et la confirmation la même année, en 1956. De 1961 à 1965, il a fréquenté le lycée de Suchowola. Il était consciencieux, mais ses résultats étaient moyens. À cause de sa religiosité, ses parents étaient convoqués à l'école. Après le lycée, il a découvert en lui la vocation et est entré au grand séminaire de Varsovie. Dans les années 70, il a exercé son ministère pastoral dans les paroisses de la Sainte-Trinité à Ząbki, de Notre-Dame-Reine-de-Pologne à Anin et de l'Enfant-Jésus à Żoliborz. À partir de 1980, il a été lié au mouvement social « Solidarność », dont il était l'aumônier. L'activité du père Popiełuszko déplaisait aux autorités de l'époque ; il a été interrogé à de nombreuses reprises et a reçu beaucoup de lettres de menaces. Le 19 octobre 1984, des fonctionnaires de la milice en uniforme ont arrêté la voiture dans laquelle voyageait le père Jerzy et l'ont enlevé avec son chauffeur, qui a finalement réussi à s'échapper. Le 30 octobre, le corps du prêtre est repêché dans le lac de retenue de la Vistule, près de Włocławek. En décembre 2009, le pape Benoît XVI a signé le décret reconnaissant le martyre du père Jerzy, et en juin 2010 a été célébrée la messe de béatification.
 
 Karolina Kózka
-    née dans le village de Wał-Ruda près de Tarnów en 1898. Ses parents possédaient une petite ferme. Elle travaillait avec eux dans les champs. Elle grandissait dans une atmosphère de foi vive et authentique, qui s'exprimait dans la prière familiale commune le soir et aux repas, dans le chant quotidien des Heures, dans la fréquentation fréquente des sacrements et la participation à la messe aussi en semaine. Leur pauvre cabane était appelée « petite église ». Les parents et voisins s'y rassemblaient souvent pour la lecture commune de l'Écriture sainte et des revues religieuses. Une grande influence sur le développement spirituel de Karolina avait son oncle, très religieux et engagé dans l'activité apostolique et sociale. Dans sa paroisse elle était membre de la Société de Tempérance ainsi que de l'Apostolat de la Prière et de l'Archiconfrérie de l'Adoration perpétuelle du Très Saint Sacrement. Elle est morte à 17 ans le 18 novembre 1914, au début de la Première Guerre mondiale. Un soldat tsariste l'a enlevée par la force et l'a assassinée de manière bestiale, alors qu'elle se défendait voulant préserver sa virginité. Après une dizaine de jours, le 4 décembre 1914, son corps a été trouvé dans la forêt voisine.
+    née en 1898 dans le village de Wał-Ruda, près de Tarnów. Ses parents possédaient une petite ferme. Elle travaillait avec eux aux champs. Elle a grandi dans une atmosphère de foi vivante et authentique, qui s'exprimait dans la prière en famille le soir et aux repas, dans le chant quotidien du Petit Office de l'Immaculée Conception, dans la réception fréquente des sacrements et la participation à la messe, même en semaine. Leur pauvre chaumière était appelée « la petite église ». La famille et les voisins s'y réunissaient souvent pour lire ensemble l'Écriture sainte et des revues religieuses. Son oncle, très croyant et engagé dans l'apostolat et l'action sociale, a eu une grande influence sur le développement spirituel de Karolina. Dans sa paroisse, elle était membre de la Société de tempérance, de l'Apostolat de la prière et de l'Archiconfrérie de l'adoration perpétuelle du Très Saint-Sacrement. Elle est morte à 16 ans, le 18 novembre 1914, au début de la Première Guerre mondiale. Un soldat de l'armée du tsar l'a emmenée de force et l'a sauvagement assassinée alors qu'elle se défendait pour préserver sa virginité. Quelques semaines plus tard, le 4 décembre 1914, son corps a été retrouvé dans la forêt voisine.
 
 * Qu'est-ce qui unit ces personnes ? En quoi diffèrent-elles ?
 
-* Pourquoi les rappelons-nous ? Pourquoi valent-elles la peine d'être retenues ?
+* Pourquoi faisons-nous mémoire d'elles ? Pourquoi méritent-elles qu'on se souvienne d'elles ?
 
-* Qu'est-ce que cela nous donne ? Devons-nous être pareils ?
+* Qu'est-ce que cela nous apporte ? Devons-nous être comme elles ?
 
 * Qu'est-ce qui nous unit à elles ?
 
-Chacune de ces personnes est un saint/bienheureux connu. Ils sont arrivés à la sainteté chacun à sa manière. Leurs chemins étaient complètement différents, mais l'Église a reconnu chacun également comme modèle à suivre. Chacun d'eux a dû commencer par quelque chose, même eux ont commencé leur chemin par la connaissance des vérités fondamentales de la foi, et seulement plus tard sous l'influence de leurs expériences, de leurs propres réflexions et de l'influence d'autres personnes, ils ont commencé à façonner consciemment leur spiritualité.
+Chacune de ces personnes est un saint ou un bienheureux connu. Chacun est parvenu à la sainteté à sa manière. Leurs chemins étaient complètement différents, mais l'Église les a tous reconnus, au même titre, comme des modèles à suivre. Chacun d'eux a dû commencer quelque part : eux aussi ont commencé leur chemin par la connaissance des vérités fondamentales de la foi, et ce n'est que plus tard, sous l'influence de leurs expériences, de leurs propres réflexions et d'autres personnes, qu'ils ont commencé à façonner consciemment leur spiritualité.
 
-Le début de chaque chemin est commun à tous, chacun de nous commence l'apprentissage par les mêmes choses. On ne peut pas se spécialiser dans aucun domaine sans connaître les bases du polonais ou des mathématiques. Chaque enfant à la maternelle et dans les premières classes de l'école primaire apprend les mêmes choses dans la même mesure, les compétences de base telles que lire, écrire, compter, sont communes à tous. Dans la foi c'est pareil. Nous commençons par apprendre les commandements et les prières les plus connues par cœur, et non par la prière contemplative. **On ne peut cependant pas s'arrêter à ce stade !**
+Le début du chemin est commun à tous : chacun de nous commence par apprendre les mêmes choses. On ne peut se spécialiser dans aucun domaine sans connaître les bases de sa langue ou des mathématiques. Chaque enfant, à la maternelle et dans les premières classes de l'école primaire, apprend les mêmes choses au même niveau ; les compétences de base, comme lire, écrire, compter, sont communes à tous. Dans la foi, c'est pareil. Nous commençons par apprendre par cœur les commandements et les prières les plus connues, et non par la prière contemplative. **On ne peut cependant pas s'arrêter à ce stade !**
 
-* Quels éléments « fondamentaux » de la foi que j'ai connus considère-je actuellement comme les plus clés pour ma vie ? Qui et quand me les a transmis ?
+* Parmi les éléments « de base » de la foi que j'ai appris, lesquels est-ce que je considère aujourd'hui comme les plus essentiels pour ma vie ? Qui me les a transmis, et quand ?
 
-Les gens diffèrent les uns des autres, donc il est impossible que la spiritualité de chacun de nous soit la même. En développant notre foi, à un certain moment de notre foi chacun de nous découvre de nouveaux éléments et aspects.
+Les gens sont différents les uns des autres, il est donc impossible que la spiritualité de chacun de nous soit la même. En développant sa foi, chacun de nous en découvre, à un moment donné, des éléments et des aspects toujours nouveaux.
 
-Imaginons comment serait notre vie spirituelle si nous utilisions TOUTES les propositions que l'Église nous offre. Nous n'aurions pas un seul jour libre, car chaque jour se déroulerait une autre rencontre ou dévotion. Nous aurions toujours avec nous le bréviaire, le chapelet, le scapulaire, et plusieurs différents types de livres de prières. Une telle vie religieuse serait non seulement épuisante, mais surtout nuisible, c'est pourquoi il est important de découvrir et de choisir quelque chose qui nous est propre, notre **charisme de vie**.
+Imaginons à quoi ressemblerait notre vie spirituelle si nous profitions de TOUTES les propositions que nous offre l'Église. Nous n'aurions pas un seul jour libre, car chaque jour il y aurait une autre rencontre ou une autre célébration. Nous aurions toujours sur nous le bréviaire, le chapelet, le scapulaire et plusieurs sortes de livres de prières. Une telle vie religieuse serait non seulement épuisante, mais surtout nuisible ; c'est pourquoi il est important de découvrir et de choisir ce qui nous est propre, notre **charisme de vie**.
 
-.. Note:: Pour l'animateur ! Bien sûr il faut mettre les choses au clair : je ne peux pas renoncer à l'Eucharistie, mais je peux choisir si je préfère le chemin de croix, le chapelet, l'adoration, ou le bréviaire. Je ne peux pas renoncer à l'enseignement de l'Église, mais je peux choisir si sur YouTube j'écoute Szustak ou les Jésuites. Ou je n'écoute pas du tout, je lis seulement les encycliques.
+.. Note:: Pour l'animateur ! Bien sûr, il faut être clair : je ne peux pas renoncer à l'Eucharistie, mais je peux choisir si je préfère le chemin de croix, le chapelet, l'adoration ou le bréviaire. Je ne peux pas renoncer à l'enseignement de l'Église, mais je peux choisir si, sur YouTube, j'écoute Szustak ou les jésuites. Ou si je n'écoute rien du tout et lis plutôt les encycliques.
 
 Charisme de vie
 ===============
 
-**Don magnanime**
+**Un don généreux**
 
-Réfléchissons à ce qu'est le charisme ? Lisons le passage :
+Réfléchissons : qu'est-ce qu'un charisme ? Lisons le passage :
 
-    Il y a diversité de dons de la grâce, mais c'est le même Esprit ; diversité de ministères, mais c'est le même Seigneur ; diversité d'opérations, mais c'est le même Dieu qui opère tout en tous. À chacun est donnée la manifestation de l'Esprit en vue du bien commun. Mais tout cela, c'est le seul et même Esprit qui l'opère, distribuant ses dons à chacun en particulier comme il veut.
+    Les dons de la grâce sont variés, mais c'est le même Esprit. Les services sont variés, mais c'est le même Seigneur. Les activités sont variées, mais c'est le même Dieu qui agit en tout et en tous. À chacun est donnée la manifestation de l'Esprit en vue du bien [commun]. Mais celui qui agit en tout cela, c'est l'unique et même Esprit : il distribue ses dons, comme il le veut, à chacun en particulier.
 
     -- 1 Co 12,4-7.11
 
-Demandons :
+Demandons-nous :
 
 * Qu'est-ce que ce « bien commun » ?
 
-* Puisque l'Esprit Saint agit comme il veut et donne à chacun d'autres dons, quelle influence avons-nous sur ce que nous ferons et comment dans la vie ?
+* Puisque l'Esprit Saint agit comme il le veut et donne à chacun des dons différents, quelle influence avons-nous sur ce que nous ferons dans la vie et sur la manière de le faire ?
 
-Le nom « charisme » vient du verbe charidzomai, qui signifie : faire quelque chose d'agréable à quelqu'un ; rendre un bienfait ; donner, offrir volontiers, avec bienveillance, avec joie. La terminaison -ma exprime le produit, l'effet de cette action. D'où charisme signifie « don magnanime », « cadeau », « présent ».
+Le nom « charisme » vient du verbe grec charizomai, qui signifie : faire quelque chose d'agréable à quelqu'un ; accorder un bienfait ; donner, offrir volontiers, avec bienveillance, avec joie. La terminaison -ma exprime le produit, le résultat de cette action. Le charisme signifie donc « don généreux », « cadeau », « présent ».
 
-Énumérons les types de charismes que nous connaissons (n'entrons pas ici dans la discussion, traitons cela comme une introduction de l'animateur au concept de « charisme de vie »).
+Énumérons les types de charismes que nous connaissons (n'entrons pas ici dans la discussion, traitons cela comme une introduction, par l'animateur, à la notion de « charisme de vie »).
 
-* charismes généraux - par ex. le don du salut, la vocation universelle à la sainteté
-* charismes spéciaux - le don de prophétie, le don des langues, le don de guérison, etc.
-* charisme religieux - « Le charisme religieux, nous appelons ce qui fait qu'un ordre religieux est lui-même, et non un autre ordre religieux ».
-* charisme de vie - de manière analogue : ce qui fait que moi dans la foi je suis moi-même, et non quelqu'un d'autre. :)
+* charismes généraux - par ex. le don du salut, l'appel universel à la sainteté
+* charismes particuliers - le don de prophétie, le don des langues, le don de guérison, etc.
+* charisme d'un ordre religieux - « On appelle charisme d'un ordre ce qui fait que cet ordre est lui-même, et non un autre ordre ».
+* charisme de vie - de la même manière : ce qui fait que moi, dans la foi, je suis moi-même, et non quelqu'un d'autre. :)
 
 **Communion des saints**
 
 À quoi peut-on reconnaître le charisme de vie ? - exercice.
 
-**Citations de différentes personnes sages** - nous les étalons devant tous et chacun choisit celles qui correspondent le plus à sa foi. (IMPORTANT ! Toutes ces citations sont sages et vraies. Il ne s'agit pas de choisir celles avec lesquelles nous sommes D'ACCORD, mais celles qui sont « nôtres », qui correspondent le plus à notre cœur. S'il te plaît ne pas entrer ici dans la psychanalyse. ;)).
+**Citations de diverses personnes sages** - nous les étalons devant tout le monde et chacun choisit celles qui correspondent le mieux à sa foi. (IMPORTANT ! Toutes ces citations sont sages et vraies. Il ne s'agit pas de choisir celles avec lesquelles nous sommes D'ACCORD, mais celles qui sont « nôtres », qui correspondent le mieux à notre cœur. Merci de ne pas se lancer ici dans la psychanalyse. ;)).
 
-* Les ouvriers dans la Vigne du Seigneur ne devraient avoir qu'un seul pied sur terre, l'autre ils doivent le tenir levé [et prêt] à partir en chemin. (saint Ignace de Loyola)
-* La science et la foi, la raison et la religion sont appelées à se purifier et à se guérir mutuellement, elles ont besoin l'une de l'autre et doivent se le reconnaître mutuellement. (Benoît XVI)
-* Prévoir [et planifier] ce qu'il faut faire, et après avoir fait, examiner cela [et évaluer] - voilà les principes les plus sûrs d'une bonne action. (saint Ignace de Loyola)
-* La foi est un pas courageux, risqué de notre liberté au-delà du cercle étroit de ce qui est garanti par des preuves. (père Tomáš Halík)
-* Le monde, dans lequel il y a tant de bruit, tant de perdition, a besoin de l'adoration silencieuse de Jésus caché dans l'hostie. (Benoît XVI)
-* Avec Toi, pour Toi et en Toi nous voulons sanctifier ce jour, afin que notre modeste effort glorifie Dieu avec joie. (Liturgie des Heures)
-* Dieu est joie, c'est pourquoi devant sa maison il a exposé le Soleil. (saint François d'Assise)
-* Si tu veux trouver la source, tu dois aller en haut, à contre-courant. (saint Jean-Paul II)
-* Je ne veux pas de repos dans le combat, mais je combattrai jusqu'au dernier souffle de vie pour la gloire du Roi et Seigneur. Je ne déposerai pas l'épée, jusqu'à ce qu'il m'appelle devant son trône ; je ne crains pas les coups, car mon bouclier est Dieu. L'ennemi devrait nous craindre, et non nous l'ennemi. (sainte Faustine Kowalska)
-* Chacun de vous, jeunes amis, trouve aussi dans la vie son Westerplatte, une dimension de tâches qu'il faut entreprendre et accomplir, une juste cause pour laquelle on ne peut pas ne pas combattre, un devoir, une obligation dont on ne peut pas se dérober, on ne peut pas déserter. (saint Jean-Paul II)
-* Que personne qui vient à toi ne parte sans le sentiment qu'il est devenu meilleur et plus heureux, chacun devrait voir la bonté sur ton visage, dans tes yeux et dans ton sourire. (sainte Mère Teresa de Calcutta)
-* Aujourd'hui vous êtes une petite flamme, mais grâce à la grâce de Dieu vous pouvez devenir une torche ardente, portant la lumière de l'Évangile et la chaleur de votre amour mutuel et amitié à tous vos compatriotes. (saint Jean-Paul II)
-* En regardant le monde, nous ne voyons pas le ciel, mais partout nous pouvons discerner les traces de Dieu : dans la structure de la matière, dans toute la rationalité de la réalité. (Benoît XVI)
-* Le catholique ne devrait donc pas imposer aux autres ses convictions religieuses, mais devrait soutenir le discours rationnel. (Benoît XVI)
-* Dieu ne peut qu'aimer. Dieu nous a aimés avant que nous l'aimions. Aimés d'un tel amour éternel nous pressentons que notre réponse consiste avant tout à nous en remettre à Lui. (frère Roger de Taizé)
-* Apprenons à nous débarrasser de l'illusion que nous pouvons donner à Dieu un nom qui Le louerait et L'exalterait suffisamment. Il est au-dessus des noms et indicible. (Maître Eckhart)
-* L'oisiveté est l'ennemie de l'âme. (saint Benoît)
-* Celui qui n'a pas combattu pour les relations, c'est un salaud. (père Jan Kaczkowski)
-* Si tu Le comprends, ce n'est pas Dieu (Benoît XVI)
-* Ne sois pas chrétien parce qu'il le faut. Parce qu'on t'a élevé ainsi. Parce que d'autres le sont. Parce que c'est la tradition. Sois chrétien parce que tu le choisis. (Adam Szustak OP)
-* Dieu a très bien divisé notre vie, entremêlant les périodes de joie avec les temps de gravité. (bienheureux Pierre-Giorgio Frassati)
-* Et nous, saisis d'amour et pleins d'une grande crainte, supplions le Seigneur de l'aide, quand le coup ennemi nous menace. (Liturgie des Heures)
-* Ô deviens, Jésus, pour l'âme la joie de la Pâque éternelle et nous, ressuscités par Ta puissance, joins-nous à Ta suite. (Liturgie des Heures)
-* Maître puissant, Dieu fidèle, dans Ta main Tu tiens les destins du monde, Tu ornes le matin de l'éclat du soleil et Tu donnes la chaleur au milieu du jour. (Liturgie des Heures)
-* La joie de l'Évangile remplit le cœur et toute la vie de ceux qui rencontrent Jésus. Ceux qui permettent qu'Il les sauve sont libérés du péché, de la tristesse, du vide intérieur, de l'isolement. (François)
-* Dieu Lui-même a implanté dans le cœur humain le désir de connaître la vérité, dont le but ultime est de Le connaître Lui-même, afin que l'homme - en Le connaissant et en L'aimant - puisse aussi atteindre la vérité complète sur lui-même. (saint Jean-Paul II)
-* Âme tiède, pourquoi ne brûles-tu pas ? Mon cœur, pourquoi ne trembles-tu pas tout entier ? Ton Jésus verse du feu de l'amour le sang en abondance. (Lamentations amères)
-* Ô le plus doux des Hôtes, douce joie du cœur, doux rafraîchissement. Dans le travail Tu es la fraîcheur, dans la chaleur l'eau vive, dans les pleurs la consolation. (Séquence Veni Sancte Spiritus)
-* L'amour réduit vraiment au rez-de-chaussée. Et s'il est vraiment amour, il ne se nourrit jamais d'idées. Car aimer quelqu'un se réduit toujours à ceci, que tu laveras, nettoieras, pardonneras - à des choses très tangibles. (Adam Szustak OP)
-* Dieu, qui apportes la consolation, même si nous ne sentons pas du tout Ta présence, Tu es là. Par l'Esprit Saint, bien qu'invisible, Tu es toujours avec nous. (frère Roger de Taizé)
-* Nous pouvons passer toute la vie dans la crainte et accroupis ou être droits et fiers. (père Jan Kaczkowski)
-* On peut se disputer avec l'autre, se quereller, même être énervé contre lui, mais on ne peut pas le mépriser. (père Jan Kaczkowski)
+* Les ouvriers de la Vigne du Seigneur ne devraient avoir qu'un pied sur terre, et garder l'autre levé [et prêt] à se mettre en route. (saint Ignace de Loyola)
+* La science et la foi, la raison et la religion sont appelées à se purifier et à se guérir mutuellement ; elles ont besoin l'une de l'autre et doivent le reconnaître. (Benoît XVI)
+* Prévoir [et planifier] ce que l'on doit faire et, une fois que c'est fait, l'examiner [et l'évaluer] : voilà les règles les plus sûres pour bien agir. (saint Ignace de Loyola)
+* La foi est un pas courageux et risqué de notre liberté hors du cercle étroit de ce que garantissent les preuves. (père Tomáš Halík)
+* Le monde, où il y a tant de bruit, tant de désarroi, a besoin de l'adoration silencieuse de Jésus caché dans l'hostie. (Benoît XVI)
+* Avec toi, pour toi et en toi, nous voulons sanctifier ce jour, afin que notre humble effort glorifie Dieu dans la joie. (Liturgie des Heures)
+* Dieu est joie, c'est pourquoi il a placé le soleil devant sa maison. (saint François d'Assise)
+* Si tu veux trouver la source, tu dois remonter, à contre-courant. (saint Jean-Paul II)
+* Je ne veux pas de repos dans le combat, mais je lutterai jusqu'à mon dernier souffle pour la gloire de mon Roi et Seigneur. Je ne déposerai pas l'épée tant qu'il ne m'appellera pas devant son trône ; je ne crains pas les coups, car mon bouclier, c'est Dieu. C'est l'ennemi qui doit avoir peur de nous, et non nous de l'ennemi. (sainte Faustine Kowalska)
+* Chacun de vous, jeunes amis, trouve aussi dans sa vie son propre Westerplatte : des tâches qu'il faut entreprendre et accomplir, une juste cause pour laquelle on ne peut pas ne pas se battre, un devoir, une obligation auxquels on ne peut pas se soustraire, qu'on ne peut pas déserter. (saint Jean-Paul II)
+* Que personne ne vienne à toi sans repartir meilleur et plus heureux ; que chacun voie la bonté sur ton visage, dans tes yeux et dans ton sourire. (sainte Mère Teresa de Calcutta)
+* Aujourd'hui, vous êtes une petite flamme, mais par la grâce de Dieu vous pouvez devenir une torche ardente, qui porte à tous vos compatriotes la lumière de l'Évangile et la chaleur de votre amour et de votre amitié mutuels. (saint Jean-Paul II)
+* En regardant le monde, nous ne voyons pas le ciel, mais nous pouvons partout discerner les traces de Dieu : dans la structure de la matière, dans toute la rationalité du réel. (Benoît XVI)
+* Le catholique ne doit donc pas imposer aux autres ses convictions religieuses, mais il doit soutenir le débat rationnel. (Benoît XVI)
+* Dieu ne peut qu'aimer. Dieu nous a aimés avant que nous l'aimions. Aimés de cet amour éternel, nous pressentons que notre réponse consiste avant tout à nous en remettre à lui. (frère Roger de Taizé)
+* Apprenons à nous défaire de l'illusion que nous pourrions donner à Dieu un nom qui suffirait à le louer et à l'exalter. Il est au-dessus de tout nom et ineffable. (Maître Eckhart)
+* L'oisiveté est ennemie de l'âme. (saint Benoît)
+* Celui qui ne s'est pas battu pour ses relations est un salaud. (abbé Jan Kaczkowski)
+* Si tu le comprends, ce n'est pas Dieu. (Benoît XVI)
+* Ne sois pas chrétien parce qu'il le faut. Parce qu'on t'a élevé ainsi. Parce que les autres le sont. Parce que c'est la tradition. Sois chrétien parce que tu l'as choisi. (Adam Szustak OP)
+* Dieu a très bien réparti notre vie, en faisant alterner les périodes de joie et les temps de gravité. (bienheureux Pier Giorgio Frassati)
+* Et nous, saisis d'amour et remplis d'une grande crainte, supplions le Seigneur de nous aider quand le coup de l'ennemi nous menace. (Liturgie des Heures)
+* Ô Jésus, sois pour l'âme la joie de la Pâque éternelle, et nous, que ta puissance a ressuscités, associe-nous à ton cortège. (Liturgie des Heures)
+* Souverain puissant, Dieu fidèle, tu tiens dans ta main le destin du monde, tu pares le matin de l'éclat du soleil et tu donnes la chaleur au milieu du jour. (Liturgie des Heures)
+* La joie de l'Évangile remplit le cœur et toute la vie de ceux qui rencontrent Jésus. Ceux qui se laissent sauver par lui sont libérés du péché, de la tristesse, du vide intérieur, de l'isolement. (François)
+* C'est Dieu qui a mis au cœur de l'homme le désir de connaître la vérité et, au terme, de le connaître lui-même afin que, le connaissant et l'aimant, il puisse atteindre la pleine vérité sur lui-même. (saint Jean-Paul II)
+* Âme tiède, pourquoi ne brûles-tu pas ? Mon cœur, pourquoi ne frémis-tu pas tout entier ? Ton Jésus, dans son amour brûlant, verse son sang en abondance. (Gorzkie Żale)
+* Consolateur souverain, hôte très doux de nos âmes, adoucissante fraîcheur. Dans le labeur, le repos ; dans la fièvre, la fraîcheur ; dans les pleurs, le réconfort. (Séquence Veni Sancte Spiritus)
+* Aimer, ça ramène vraiment les pieds sur terre. Et si c'est vraiment de l'amour, cela ne se nourrit jamais d'idées. Car aimer quelqu'un, cela revient toujours à laver, ranger, pardonner - à des choses très concrètes. (Adam Szustak OP)
+* Dieu qui consoles, même si nous ne sentons pas du tout ta présence, tu es là. Par l'Esprit Saint, bien qu'invisible, tu es toujours avec nous. (frère Roger de Taizé)
+* Nous pouvons passer toute notre vie dans la peur, recroquevillés, ou bien vivre debout et fiers. (abbé Jan Kaczkowski)
+* On peut se disputer avec l'autre, se quereller, même s'énerver contre lui, mais on n'a pas le droit de le mépriser. (abbé Jan Kaczkowski)
 
-Demandons :
+Demandons-nous :
 
 * Qu'ai-je choisi ? Pourquoi ?
 
-* Avec quelles mes caractéristiques/compétences/quelle approche peuvent-elles être liées ?
+* À quels traits de mon caractère, à quelles compétences, à quelle manière d'être peuvent-elles être liées ?
 
-**La foi est très individuelle**. Pas dans le sens où nous devons la garder pour nous et ne la montrer à personne et ne parler à personne d'elle, mais qu'elle est une relation personnelle avec une autre Personne, et il n'y a pas dans le monde deux relations qui se ressembleraient. Ma foi « à moi » je ne la lirai pas dans un livre, je ne la copierai pas d'autres personnes, peu importe à quel point ils seraient saints. Je dois moi-même découvrir ce qui m'est le plus proche, qui JE SUIS devant Dieu.
+**La foi est quelque chose de très personnel**. Non pas dans le sens où nous devrions la garder pour nous, ne la montrer à personne et n'en parler à personne, mais dans le sens où elle est une relation personnelle avec une autre Personne, et il n'existe pas au monde deux relations identiques. Ma foi « à moi », je ne la trouverai pas dans un livre, je ne la copierai pas sur d'autres personnes, si saintes soient-elles. Je dois découvrir moi-même ce qui m'est le plus proche, qui JE SUIS devant Dieu.
 
-La foi n'est pas faite pour limiter, imposer des commandements et des interdictions, elle n'est pas faite non plus pour rendre l'homme malheureux, le forcer à agir contre lui-même. La spiritualité et la vocation sont faites pour que l'homme se sente complètement heureux et accompli, se réalise en vivant en accord avec Dieu et Ses commandements. Qu'il accomplisse le plan de Dieu à son égard, en utilisant créativement tout ce que Dieu a déposé dans son cœur. Pas parce que « il le faut », mais parce qu'il le veut, parce qu'il a connu un Amour si grand que tous les bons actes en découlent.
+La foi n'est pas là pour limiter, imposer des commandements et des interdits ; elle n'est pas non plus là pour rendre l'homme malheureux, le forcer à agir contre lui-même. La spiritualité et la vocation sont là pour que l'homme se sente pleinement heureux et accompli, qu'il se réalise en vivant en accord avec Dieu et ses commandements. Qu'il accomplisse le dessein de Dieu sur lui, en mettant à profit de manière créative tout ce que Dieu a déposé dans son cœur. Non pas parce qu'« il le faut », mais parce qu'il le veut, parce qu'il a connu un Amour si grand que toutes les bonnes actions en découlent.
 
 **Soyons parfaits !**
 
 Lisons le passage :
 
-    Moi donc, le prisonnier dans le Seigneur, je vous exhorte à vous conduire d'une manière digne de la vocation à laquelle vous avez été appelés, à chacun de nous la grâce a été donnée selon la mesure du don du Christ. C'est pourquoi il est dit : Montant en haut, il a emmené des captifs, il a fait des dons aux hommes. Or que signifie : Il est monté, sinon qu'il est aussi descendu dans les régions inférieures de la terre ? Celui qui est descendu, c'est le même qui est monté au-dessus de tous les cieux, afin de remplir toutes choses. Et c'est lui qui a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps du Christ, jusqu'à ce que nous parvenions tous à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature du Christ. [Il s'agit] que nous ne soyons plus des enfants, ballottés et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction de l'erreur. Mais que, professant la vérité dans la charité, nous croissions à tous égards en celui qui est le Chef, le Christ. De lui, le corps tout entier, coordonné et uni grâce à toutes les jointures qui le desservent, selon l'activité propre à chaque partie, opère sa propre croissance pour se construire lui-même dans la charité.
+    Moi qui suis en prison à cause du Seigneur, je vous exhorte donc à vous conduire d'une manière digne de votre vocation. À chacun d'entre nous, la grâce a été donnée selon la mesure du don fait par le Christ. C'est pourquoi l'Écriture dit : Il est monté sur la hauteur, il a capturé des captifs, il a fait des dons aux hommes. Que veut dire : Il est monté ? – Cela veut dire qu'il était d'abord descendu dans les régions inférieures de la terre. Et celui qui était descendu est le même qui est monté au-dessus de tous les cieux pour remplir l'univers. Et les dons qu'il a faits, ce sont les apôtres, et aussi les prophètes, les évangélisateurs, les pasteurs et ceux qui enseignent. De cette manière, les fidèles sont organisés pour que les tâches du ministère soient accomplies et que se construise le corps du Christ, jusqu'à ce que nous parvenions tous ensemble à l'unité dans la foi et la pleine connaissance du Fils de Dieu, à l'état de l'Homme parfait, à la stature du Christ dans sa plénitude. Alors, nous ne serons plus comme des petits enfants, nous laissant secouer et mener à la dérive par tous les courants d'idées, au gré des hommes qui emploient la ruse pour nous entraîner dans l'erreur. Au contraire, en vivant dans la vérité de l'amour, nous grandirons pour nous élever en tout jusqu'à celui qui est la Tête, le Christ. Et par lui, dans l'harmonie et la cohésion, tout le corps poursuit sa croissance, grâce aux articulations qui le maintiennent, selon l'énergie qui est à la mesure de chaque membre. Ainsi le corps se construit dans l'amour.
 
     -- Ep 4,1.7-16
 
-Demandons :
+Demandons-nous :
 
-* Qu'est-ce que cela signifie « se conduire d'une manière digne de la vocation » ?
+* Que signifie « se conduire d'une manière digne de sa vocation » ?
 
-[Il s'agit] que nous ne soyons plus des enfants, ballottés et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction de l'erreur.
-Que comprends-tu par ces paroles ?
+« Alors, nous ne serons plus comme des petits enfants, nous laissant secouer et mener à la dérive par tous les courants d'idées, au gré des hommes qui emploient la ruse pour nous entraîner dans l'erreur. »
+Comment comprends-tu ces paroles ?
 
-* Quels appels pour moi j'y lis ?
+* Quels appels est-ce que j'y lis pour moi ?
 
 Lisons un passage de l'exhortation apostolique de saint Jean-Paul II Christifideles laici.
 
-    Nous pouvons à la fin citer un beau texte de saint François de Sales, grand promoteur de la spiritualité des laïcs. En parlant de la piété, c'est-à-dire de la recherche de la perfection chrétienne ou du « vivre selon l'Esprit », il montre en termes simples la vocation de tous les chrétiens à la sainteté, et en même temps les formes spécifiques de réalisation de cette vocation : « Dieu, en créant le monde, a ordonné aux plantes de porter des fruits, chacune « selon son espèce » (Gn 1, 11). De même il ordonne aux chrétiens, qui sont des plantes vivantes de son Église, de porter des fruits de piété appropriés à l'état et à la vocation de chacun. Autrement doit s'exercer dans la piété le noble, autrement l'artisan ou le serviteur, autrement le prince, autrement la veuve, la jeune fille ou la mariée. Et ce n'est pas assez. Il faut encore que chaque individu adapte la manière de pratiquer la piété à ses forces, occupations et obligations (...). C'est une erreur contraire à la foi, directement hérésie, de vouloir exclure la vie pieuse du camp militaire, de l'atelier artisanal, de la cour des princes, de la vie conjugale. J'avoue, Philothée, que pour la piété purement contemplative, monastique et religieuse il n'y a pas de place dans de telles vocations, cependant en dehors de ces types de piété il y en a d'autres, capables de perfectionner les gens vivant dans les professions séculières (...). Où que nous soyons donc, nous pouvons et devons tendre à la vie parfaite ».
+    Nous pouvons conclure en relisant une belle page de Saint François de Sales, qui a tant promu la spiritualité des laïcs. Parlant de la « dévotion », c'est-à-dire de la perfection chrétienne ou de « la vie selon l'Esprit », il présente d'une manière simple et splendide la vocation de tous les chrétiens à la sainteté et, en même temps, la forme spécifique dans laquelle la réalise chaque chrétien : « Dieu commanda à la création, aux plantes de porter leurs fruits, chacune selon son genre (Gn 1, 11) : ainsi commande-t-il aux chrétiens, qui sont les plantes vivantes de son Eglise, qu'ils produisent des fruits de dévotion, un chacun selon sa qualité et vocation. La dévotion doit être différemment exercée par le gentilhomme, par l'artisan, par le valet, par le prince, par la veuve, par la fille, par la mariée ; et non seulement cela, mais il faut accommoder la pratique de la dévotion aux forces, aux affaires et aux devoirs de chaque particulier (...). C'est une erreur, même une hérésie, de vouloir bannir la vie dévote de la compagnie des soldats, de la boutique des artisans, de la cour des princes, du ménage des gens mariés. Il est vrai, Philothée, que la dévotion purement contemplative, monastique et religieuse, ne peut être exercée en ces vocations-là ; mais aussi, outre ces trois sortes de dévotion, il y en a plusieurs autres, propres à perfectionner ceux qui vivent en états séculiers (...). Où que nous soyons, nous pouvons et devons aspirer à vie parfaite ».
 
     -- Jean-Paul II, Exhortation apostolique Christifideles laici
 
-Demandons :
+Demandons-nous :
 
-* Qu'est-ce que selon l'auteur du texte est la piété ?
+* Qu'est-ce que la dévotion, selon l'auteur du texte ?
 
-* Qu'est-ce que selon l'auteur du texte est la vocation ?
+* Qu'est-ce que la vocation, selon l'auteur du texte ?
 
-* « Il faut encore que chaque individu adapte la manière de pratiquer la piété à ses forces, occupations et obligations ».
-    * Sur quoi cela doit-il consister à notre époque ?
+* « Il faut accommoder la pratique de la dévotion aux forces, aux affaires et aux devoirs de chaque particulier ».
+    * En quoi cela doit-il consister à notre époque ?
 
     * Qu'est-ce que cela signifie pour moi ?
 
-Selon saint Paul, auteur de la Lettre aux Éphésiens, le but de la croissance dans la foi est : « jusqu'à ce que nous parvenions tous à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature du Christ ». De manière similaire dit François de Sales, identifiant la piété avec la recherche de la perfection : « nous pouvons et devons tendre à la vie parfaite ». L'évangéliste Matthieu dit à son tour : « Soyez donc parfaits, comme votre Père céleste est parfait » (Mt 5,48).
+Selon saint Paul, auteur de la Lettre aux Éphésiens, le but de la croissance dans la foi est : « jusqu'à ce que nous parvenions tous ensemble à l'unité dans la foi et la pleine connaissance du Fils de Dieu, à l'état de l'Homme parfait, à la stature du Christ dans sa plénitude ». François de Sales dit la même chose, en identifiant la dévotion à la recherche de la perfection : « nous pouvons et devons aspirer à vie parfaite ». L'évangéliste Matthieu dit à son tour : « Vous donc, vous serez parfaits comme votre Père céleste est parfait » (Mt 5,48).
 
-On ne peut pas se contenter de demi-mesures, on ne peut pas prendre la facilité. Pour atteindre quelque chose, arriver au bonheur, il faut notre effort et notre engagement. Dans le texte ci-dessus l'auteur encourage au développement constant dans la foi, à la recherche continue et à descendre en profondeur à la mesure de ses possibilités et « appropriément à l'état et à la vocation de chacun ».
+On ne peut pas se contenter de demi-mesures, on ne peut pas choisir la facilité. Pour atteindre quelque chose, pour parvenir au bonheur, il faut notre effort et notre engagement. Dans le texte ci-dessus, l'auteur encourage à grandir sans cesse dans la foi, à chercher continuellement et à aller en profondeur à la mesure de ses possibilités et « chacun selon sa qualité et vocation ».
 
-.. Note:: À ce moment nous encourageons les animateurs à donner un témoignage sur l'effort et l'être soi-même dans la foi.
+.. Note:: À ce moment, nous encourageons les animateurs à donner un témoignage sur l'effort et sur le fait d'être soi-même dans la foi.
 
 **Ma place dans la foi**
 
-Le charisme de vie est un présent déposé par Dieu en moi pour les autres. Il n'est pas fait pour être gaspillé ou laissé seulement pour soi. Il se compose de nombreux petits éléments, dons de Dieu, traits de caractère, compétences, désirs, qui seulement réunis ensemble donnent l'image complète.
+Le charisme de vie est un présent que Dieu a déposé en moi pour les autres. Il n'est pas fait pour être gaspillé ou gardé pour soi. Il se compose de nombreux petits éléments - dons de Dieu, traits de caractère, compétences, désirs - qui ne donnent une image complète qu'une fois réunis.
 
-Ci-dessous sont préparées plusieurs questions, qui peuvent nous l'approcher. Il n'y aura pas le temps de partager toutes, donc nous proposons que chaque personne dans le groupe en choisisse 2-3 et les partage. Le reste peut être lu et laissé à la réflexion pour la prière du soir.
+Voici quelques questions qui peuvent nous aider à mieux le cerner. Il n'y aura pas le temps de partager sur toutes, nous proposons donc que chaque personne du groupe en choisisse 2-3 et partage sur celles-ci. Les autres peuvent être lues et gardées pour la réflexion pendant la prière du soir.
 
 * Quelle est mon approche de la foi ? (intellectuelle, émotionnelle, contemplative)
 * Quelles expériences spirituelles me sont proches ? (adoration silencieuse, prière communautaire avec chants, dévotion paroissiale)
-* Quel pourrait être ma devise de vie ? Cela peut être une citation de l'Écriture sainte, une citation ou devise composée par soi-même.
-* De quelle manière je prends des décisions ? Combien de temps cela me prend-il ?
-* Quel être humain je veux être dans 5 ans ? Quel j'étais il y a 5 ans ? Qu'est-ce qui change en moi ?
-* Quels dons, compétences, talents j'ai ?
-* Qui m'inspire ? Vers quelles personnes je suis attiré ?
+* Quelle pourrait être ma devise de vie ? Cela peut être une citation de l'Écriture sainte, une autre citation ou une devise que j'ai composée moi-même.
+* De quelle manière est-ce que je prends des décisions ? Combien de temps cela me prend-il ?
+* Quelle personne est-ce que je veux être dans 5 ans ? Quelle personne étais-je il y a 5 ans ? Qu'est-ce qui change en moi ?
+* Quels dons, compétences, talents ai-je ?
+* Qui m'inspire ? Vers quelles personnes suis-je attiré(e) ?
 * Qu'est-ce qui me donne le plus de joie dans la vie ?
-* Qu'est-ce qui est selon moi le plus important dans la vie ?
-* Quels sont mes désirs concernant mon avenir ?
+* Qu'est-ce qui est, selon moi, le plus important dans la vie ?
+* Quels sont mes désirs pour mon avenir ?
 
 Résumé
 ======
 
-Il vaut la peine d'avoir le courage et de dire : « Je suis qui je suis. J'ai des dons et des manques déterminés, des défauts et des qualités, des désirs et des répugnances, qui font que je suis unique et irremplaçable. Le pape/le prêtre/maman/grand-mère/l'animateur m'inspirent, je les admire, mais je ne veux pas être pareil qu'eux. Je veux être moi-même devant Dieu ! »
+Il vaut la peine d'avoir le courage de dire : « Je suis qui je suis. J'ai des dons et des manques bien précis, des défauts et des qualités, des désirs et des réticences, qui font que je suis unique et irremplaçable. Le pape/le prêtre/maman/grand-mère/l'animateur m'inspirent, je les admire, mais je ne veux pas être une copie d'eux. Je veux être moi-même devant Dieu ! »
 
 Application et prière
 =====================
 
-Devant nous la prière du soir, pendant laquelle nous invoquerons l'Esprit Saint avec action de grâce pour ces dons que nous avons déjà reçus et avec la demande de ce dont nous avons besoin, et que nous n'avons pas encore découvert en nous.
+Nous avons devant nous la prière du soir, pendant laquelle nous invoquerons l'Esprit Saint en lui rendant grâce pour les dons que nous avons déjà reçus et en lui demandant ce dont nous avons besoin et que nous n'avons pas encore découvert en nous.
 
-Réfléchissons aux questions du point précédent. Réfléchissons à qui nous sommes vraiment et comment nous voulons être dans la relation avec Dieu. Il nous attend et veut que nous soyons authentiques et heureux devant Lui.
+Réfléchissons aux questions du point précédent. Réfléchissons à qui nous sommes vraiment et à ce que nous voulons être dans notre relation avec Dieu. Il nous attend et veut que nous soyons authentiques et heureux devant lui.
 
-Prions avec le texte :
+Prions avec ce texte :
 
-    C'est pourquoi moi aussi, ayant entendu parler de la foi que vous avez au Seigneur Jésus et de votre charité envers tous les saints, je ne cesse de rendre grâces pour vous, faisant mention de vous dans mes prières. [Je demande] que le Dieu de notre Seigneur Jésus-Christ, le Père de gloire, vous donne un esprit de sagesse et de révélation, dans sa connaissance, [qu'il donne] à vos cœurs des yeux éclairés, pour que vous sachiez quelle est l'espérance qui s'attache à son appel, quelle est la richesse de la gloire de son héritage qu'il réserve aux saints, et quelle est envers nous qui croyons l'infinie grandeur de sa puissance, se manifestant avec efficacité par la vertu de sa force. Il l'a déployée en Christ, en le ressuscitant d'entre les morts et en le faisant asseoir à sa droite dans les lieux célestes, au-dessus de toute domination, de toute autorité, de toute puissance, de toute dignité, et de tout nom qui se peut nommer, non seulement dans le siècle présent, mais encore dans le siècle à venir. Il a tout mis sous ses pieds, et il l'a donné pour chef suprême à l'Église, qui est son corps, la plénitude de celui qui remplit tout en tous.
+    C'est pourquoi, depuis que j'ai entendu parler de la foi que vous avez dans le Seigneur Jésus, et de votre amour pour tous les fidèles, je ne cesse pas de rendre grâce, quand je fais mention de vous dans mes prières : que le Dieu de notre Seigneur Jésus Christ, le Père dans sa gloire, vous donne un esprit de sagesse qui vous le révèle et vous le fasse vraiment connaître. Qu'il ouvre à sa lumière les yeux de votre cœur, pour que vous sachiez quelle espérance vous ouvre son appel, la gloire sans prix de l'héritage que vous partagez avec les fidèles, et quelle puissance incomparable il déploie pour nous, les croyants : c'est l'énergie, la force, la vigueur qu'il a mise en œuvre dans le Christ quand il l'a ressuscité d'entre les morts et qu'il l'a fait asseoir à sa droite dans les cieux. Il l'a établi au-dessus de tout être céleste : Principauté, Souveraineté, Puissance et Domination, au-dessus de tout nom que l'on puisse nommer, non seulement dans le monde présent mais aussi dans le monde à venir. Il a tout mis sous ses pieds et, le plaçant plus haut que tout, il a fait de lui la tête de l'Église qui est son corps, et l'Église, c'est l'accomplissement total du Christ, lui qui remplit tout en tous.
 
-    -- Ep 1,15-23
+    --  Ep 1,15-23
