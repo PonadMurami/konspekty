@@ -54,7 +54,7 @@ Exemples de questions (AU CHOIX)
 - Quels mots de ce texte sont pour vous les plus importants ? [chacun les entoure] Pourquoi ? [chacun trace une flèche depuis ce qu'il a entouré et écrit sa justification dans la marge]
 - Qu'est-ce qui vous interroge dans ce passage ? Qu'est-ce qui n'est pas tout à fait clair ? Marquez-le d'une manière appropriée (par une couleur attribuée ? un symbole ?) et ajoutez pourquoi.
 - Qu'est-ce qui constitue pour toi une découverte particulière ? Marque-le d'une manière appropriée (par une couleur attribuée ? un symbole ?) et ajoute ce que tu as découvert.
-- Qu'est-ce que tu reçois ici comme un appel concret à l'action, adressé directement à toi ? Marque-le d'une manière appropriée (par une couleur attribuée ? un symbole ?) et ajoute à quoi tu t'es senti appelé.
+- Qu'est-ce que tu reçois ici comme un appel à l'action, adressé directement à toi ? Marque-le d'une manière appropriée (par une couleur attribuée ? un symbole ?) et ajoute à quoi tu t'es senti appelé.
 - Qu'est-ce que, dans ce passage, tu reçois particulièrement comme une prière que tu adresses toi-même à Dieu ?
 - Le thème de la retraite est celui de quatre attitudes de prière (et pas seulement de prière !) : l'action de grâce, la demande, la demande de pardon et la louange. Quelles attitudes parmi ces quatre discernes-tu dans ce passage ?
 - À quels moments de la vie t'identifies-tu à la personne qui parle / est présentée dans le texte ? Est-ce que tu vis quelque chose de semblable aujourd'hui / l'as-tu vécu dans le passé ?
@@ -68,9 +68,9 @@ Noter les réflexions sur les affiches
 - Nous proposons que l'animateur commence à écrire, pour montrer en quoi consiste la tâche et lui donner le ton.
 - Nous ne recommandons pas de désigner un « scribe » ; il vaut mieux que chacun écrive lui-même ses pensées.
 - Nous demandons de ne pas inscrire ses remarques entre les lignes, car cela réduirait la lisibilité du texte, surtout si les affiches sont suspendues aux murs. Il vaut mieux ajouter les commentaires dans les marges.
-- Même un passage qui semble concerner d'abord une seule des attitudes de prière mentionnées plus haut peut être relié à la vie dans le contexte d'une autre. Par exemple le verset *« Père saint, garde-les en ton nom, le nom que tu m'as donné, pour qu'ils soient un comme nous-mêmes »* (Jn 17,11) - on peut à travers ce passage demander à Dieu sa protection, le remercier de nous donner son Nom et de nous unir en lui, lui demander pardon pour le manque d'unité dans la famille / la communauté, et le louer pour ce qu'il nous donne. Chacun peut l'appliquer à soi différemment ; l'important est que ce soit personnel et non une « réponse attendue ».
+- Même un passage qui semble concerner d'abord une seule des attitudes de prière mentionnées plus haut peut être relié à la vie dans le contexte d'une autre. Par exemple le verset *« Père saint, garde-les unis dans ton nom, le nom que tu m'as donné, pour qu'ils soient un, comme nous-mêmes »* (Jn 17,11) - on peut à travers ce passage demander à Dieu sa protection, le remercier de nous donner son Nom et de nous unir en lui, lui demander pardon pour le manque d'unité dans la famille / la communauté, et le louer pour ce qu'il nous donne. Chacun peut l'appliquer à soi différemment ; l'important est que ce soit personnel et non une « réponse attendue ».
 - Si plusieurs personnes veulent ajouter leurs commentaires au même verset, le mieux est de « partager » l'espace, de tracer plusieurs flèches ou de marquer les notes par un symbole approprié dans la marge. Chacun a droit à sa découverte et à son regard sur la Parole de Dieu qui lui est adressée, et chacun devrait recevoir la possibilité de la partager.
-- **symboles, pictogrammes, petits dessins : cela favorise la créativité — l'animateur peut proposer quelques exemples**
+- **symboles, pictogrammes, méthode de Västerås - cela favorise la créativité ; il vaut la peine de donner des exemples**
 - **codes couleurs (demande, demande de pardon, action de grâce, louange)**
 
 Résumé et application
@@ -101,9 +101,9 @@ Passages choisis
 - Exode 15, 1-11
 - Judith 9, 5-11
 - Judith 16, 1-5, 13-16
-- Psaume 25, 1-10
-- Psaume 71, 1-9
-- Psaume 139, 1-12
+- Psaume 24 (25), 1-10
+- Psaume 70 (71), 1-9
+- Psaume 138 (139), 1-12
 - Sagesse 6, 12-22
 - Siracide 2, 1-11
 - Siracide 5, 1-10

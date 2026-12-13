@@ -36,9 +36,9 @@ Pour aider les participants à briser la glace, nous pouvons proposer un schéma
 Participation
 =============
 
-Lors de la conférence, nous avons pu entendre que la culture est une recherche, une découverte de l'étincelle de Dieu en tout ce qui existe. Écoutons un passage du Psaume 36, qui a inspiré cette retraite :
+Lors de la conférence, nous avons pu entendre que la culture est une recherche, une découverte de l'étincelle de Dieu en tout ce qui existe. Écoutons un passage du Psaume 35 (36), qui a inspiré cette retraite :
 
-.. centered:: **Car auprès de toi est la source de la vie, et dans ta lumière nous voyons la lumière.**
+.. centered:: **En toi est la source de vie ; par ta lumière nous voyons la lumière.**
 
 Dieu est la source - on ne peut pas connaître la saveur d'une source sans y goûter. *Goûter* signifie activité, action, décision de faire l'expérience de quelque chose et d'y participer, de voir quelque chose sous une lumière différente de celle d'auparavant.
 
@@ -51,7 +51,7 @@ Parfois, au lieu de faire une expérience et de nous engager dans quelque chose,
 
 Lisons :
 
-    Le lendemain, Jean se tenait encore là avec deux de ses disciples. Posant son regard sur Jésus qui passait, il dit : « Voici l'Agneau de Dieu. » Les deux disciples entendirent ce qu'il disait et suivirent Jésus. Jésus se retourna, vit qu'ils le suivaient et leur dit : « Que cherchez-vous ? » Ils lui répondirent : « Rabbi - ce qui veut dire : Maître -, où demeures-tu ? » Il leur dit : « Venez, et vous verrez. » Ils allèrent donc, ils virent où il demeurait, et ils restèrent auprès de lui ce jour-là.
+    Le lendemain encore, Jean se trouvait là avec deux de ses disciples. Posant son regard sur Jésus qui allait et venait, il dit : « Voici l'Agneau de Dieu. » Les deux disciples entendirent ce qu'il disait, et ils suivirent Jésus. Se retournant, Jésus vit qu'ils le suivaient, et leur dit : « Que cherchez-vous ? » Ils lui répondirent : « Rabbi - ce qui veut dire : Maître -, où demeures-tu ? » Il leur dit : « Venez, et vous verrez. » Ils allèrent donc, ils virent où il demeurait, et ils restèrent auprès de lui ce jour-là.
 
     -- Jn 1,35-39
 
@@ -75,7 +75,7 @@ Ouverture
 
 Lisons :
 
-    Les disciples s'approchèrent et lui dirent : « Pourquoi leur parles-tu en paraboles ? » Il leur répondit : « À vous il est donné de connaître les mystères du royaume des cieux, mais à eux cela n'est pas donné. Car à celui qui a, on donnera encore, et il sera dans l'abondance ; mais à celui qui n'a pas, on enlèvera même ce qu'il a. Si je leur parle en paraboles, c'est parce qu'ils regardent sans voir et qu'ils écoutent sans entendre ni comprendre. Ainsi s'accomplit pour eux la prophétie d'Isaïe : Vous aurez beau entendre, vous ne comprendrez pas ; vous aurez beau regarder, vous ne verrez pas. Car le cœur de ce peuple s'est alourdi, ils sont devenus durs d'oreille et ils ont fermé leurs yeux, de peur que leurs yeux ne voient, que leurs oreilles n'entendent, que leur cœur ne comprenne, qu'ils ne se convertissent - et moi, je les guérirais. Mais heureux vos yeux, parce qu'ils voient, et vos oreilles, parce qu'elles entendent. Amen, je vous le dis : beaucoup de prophètes et de justes ont désiré voir ce que vous voyez, et ne l'ont pas vu ; entendre ce que vous entendez, et ne l'ont pas entendu. »
+    Les disciples s'approchèrent de Jésus et lui dirent : « Pourquoi leur parles-tu en paraboles ? » Il leur répondit : « À vous il est donné de connaître les mystères du royaume des Cieux, mais ce n'est pas donné à ceux-là. À celui qui a, on donnera, et il sera dans l'abondance ; à celui qui n'a pas, on enlèvera même ce qu'il a. Si je leur parle en paraboles, c'est parce qu'ils regardent sans regarder, et qu'ils écoutent sans écouter ni comprendre. Ainsi s'accomplit pour eux la prophétie d'Isaïe : Vous aurez beau écouter, vous ne comprendrez pas. Vous aurez beau regarder, vous ne verrez pas. Le cœur de ce peuple s'est alourdi : ils sont devenus durs d'oreille, ils se sont bouché les yeux, de peur que leurs yeux ne voient, que leurs oreilles n'entendent, que leur cœur ne comprenne, qu'ils ne se convertissent, - et moi, je les guérirai. Mais vous, heureux vos yeux puisqu'ils voient, et vos oreilles puisqu'elles entendent ! Amen, je vous le dis : beaucoup de prophètes et de justes ont désiré voir ce que vous voyez, et ne l'ont pas vu, entendre ce que vous entendez, et ne l'ont pas entendu. »
 
     -- Mt 13,13-17
 
@@ -87,12 +87,12 @@ L'ouverture n'est pas seulement une manière de voir, mais aussi une tentative d
 - Que signifie l'ouverture du cœur ? Comment se réalise-t-elle dans ma vie ?
 - D'où tirer l'ouverture ? Quel est ici le rôle de l'Esprit Saint ?
 
-L'ouverture n'est pas une disposition fixe, donnée une fois pour toutes. Elle ne vient pas automatiquement. Il faut prendre soin de l'ouverture et la demander. Dieu est la source de notre ouverture. Nous pouvons voir les choses, évaluer des attitudes, une culture étrangère, et pourtant ne toujours pas les comprendre. Nous pouvons aller à l'Eucharistie, au rosaire, aux rencontres de communauté, et continuer à nous demander de quoi il s'agit. L'ouverture, c'est un changement de disposition intérieure, une tentative de compréhension. « L'ouverture du cœur nous rapproche de Dieu, nous rend semblables à lui. L'ouverture est un trait de Dieu. Il est ouvert, que cela intéresse l'homme ou non » (Mieczysław Łusiak SJ).
+L'ouverture n'est pas une disposition fixe, donnée une fois pour toutes. Elle ne vient pas automatiquement. Il faut prendre soin de l'ouverture et la demander. Dieu est la source de notre ouverture. Nous pouvons voir les choses, évaluer des attitudes, une culture étrangère, et pourtant ne toujours pas les comprendre. Nous pouvons aller à l'Eucharistie, au chapelet, aux rencontres de communauté, et continuer à nous demander de quoi il s'agit. L'ouverture, c'est un changement de disposition intérieure, une tentative de compréhension. « L'ouverture du cœur nous rapproche de Dieu, nous rend semblables à lui. L'ouverture est un trait de Dieu. Il est ouvert, que cela intéresse l'homme ou non » (Mieczysław Łusiak SJ).
 
 - Quelles expériences (les tiennes ou celles des autres) ont influencé ta réalité ou changé quelque chose dans ta manière de voir le monde ?
 - L'ouverture est-elle synonyme d'une recherche permanente de « terres inconnues » ?
 
-Oui et non. Les expériences nouvelles construisent un chemin de nouvelles possibilités et élargissent les horizons (par exemple l'histoire des vols dans l'espace ; l'histoire des éléments découverts par les scientifiques et ensuite utilisés en chimiothérapie et radiothérapie - le polonium et le radium ; mes propres expériences de vie qui m'ont conduit là où je suis aujourd'hui). Mais l'ouverture n'est pas seulement l'art de découvrir des choses nouvelles, c'est aussi la capacité de voir et d'explorer les détails dans des espaces et des phénomènes que nous connaissons déjà. Découvrir les « petits trésors » cachés et y puiser de la joie. Pour décider de participer à quelque chose, il faut de l'ouverture, et pour y parvenir, il nous faut aussi du courage.
+Oui et non. Les expériences nouvelles ouvrent la voie à de nouvelles possibilités et élargissent les horizons (par exemple l'histoire des vols dans l'espace ; l'histoire des éléments découverts par les scientifiques et ensuite utilisés en chimiothérapie et radiothérapie - le polonium et le radium ; mes propres expériences de vie qui m'ont conduit là où je suis aujourd'hui). Mais l'ouverture n'est pas seulement l'art de découvrir des choses nouvelles, c'est aussi la capacité de voir et d'explorer les détails dans des espaces et des phénomènes que nous connaissons déjà. Découvrir les « petits trésors » cachés et y puiser de la joie. Pour décider de participer à quelque chose, il faut de l'ouverture, et pour y parvenir, il nous faut aussi du courage.
 
 Courage
 =======
@@ -138,7 +138,7 @@ Résumé et application
 
 Au début de la rencontre, nous avons parlé du fait que Dieu est la source. Regardons cependant ce que Jésus a dit à une Samaritaine :
 
-    Mais celui qui boira de l'eau que je lui donnerai n'aura plus jamais soif ; l'eau que je lui donnerai deviendra en lui une source jaillissant pour la vie éternelle.
+    Mais celui qui boira de l'eau que moi je lui donnerai n'aura plus jamais soif ; et l'eau que je lui donnerai deviendra en lui une source d'eau jaillissant pour la vie éternelle.
 
     -- Jn 4,14
 
