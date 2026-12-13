@@ -6,7 +6,7 @@ Réunion 4. - Masques
 Remarques pour l'animateur
 ==========================
 
-Pour cette réunion, nous n'avons qu'environ 40 minutes. Nous ne voulons plus bombarder les participants de nouveaux contenus, mais plutôt partager ce que nous avons vécu. Cela doit être une réunion où vous parlez simplement en groupe de cette retraite. Le schéma contient des questions qui peuvent y aider. Un bref partage de la Parole de Dieu servira également à résumer la retraite. Un élément très important de la réunion est que les participants écrivent sur les masques qu'ils viennent de fabriquer pendant le LM des mots qui montrent ce qui est pour eux un masque qui les empêche d'être eux-mêmes. C'est très important : les participants n'auront pas le temps de le faire plus tard, et les masques avec les inscriptions sont nécessaires à chacun d'eux pour le bilan du Lightmotiv.
+Pour cette réunion, nous n'avons qu'environ 40 minutes. Nous ne voulons plus bombarder les participants de nouveaux contenus, mais plutôt partager ce que nous avons vécu. Cela doit être une réunion où vous parlez simplement en groupe de cette retraite. Le schéma contient des questions qui peuvent y aider. Un bref partage de la Parole de Dieu servira également à résumer la retraite. Un élément très important de la réunion est que les participants écrivent sur les masques qu'ils viennent de fabriquer pendant le leitmotiv des mots qui montrent ce qui est pour eux un masque qui les empêche d'être eux-mêmes. C'est très important : les participants n'auront pas le temps de le faire plus tard, et les masques avec les inscriptions sont nécessaires à chacun d'eux pour le bilan du Lightmotiv.
 
 Inscriptions sur les masques
 ============================

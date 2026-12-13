@@ -24,7 +24,7 @@ Le Notre Père est pour nous, chrétiens, une prière particulière. C'est la pr
 
 On donne à Dieu de nombreux titres : Tout-Puissant, Roi, Très-Haut, etc. Certains sont plus simples et parlent plus à notre esprit humain, d'autres moins. Jésus commence le plus simplement possible : "Notre Père". Simplement et humainement. Après tout, "papa" est l'un des premiers mots que nous prononçons dans la vie.
 
-Plus encore - Jésus L'appelle 'Abba' - ce qui signifie "Père aimant". C'est là que disparaissent toutes les barrières, toute raideur, toute distance. Le Père est quelqu'un de bon, de proche, PAS un étranger. Quelqu'un à qui nous voulons parler. Nous voulons, et non nous devons. Parler, et non réciter.
+Plus encore - Jésus L'appelle 'Abba' - ce qui signifie "Père", "papa". C'est là que disparaissent toutes les barrières, toute raideur, toute distance. Le Père est quelqu'un de bon, de proche, PAS un étranger. Quelqu'un à qui nous voulons parler. Nous voulons, et non nous devons. Parler, et non réciter.
 
 Quand on se penche sur la prière du Seigneur, c'est la première chose à laquelle il nous faut prêter attention. Quand je parle avec papa [père, comme on préfère], quand je lui parle de quelque chose, je lui demande quelque chose - je parle avec tout mon être, je parle à quelqu'un de proche, et surtout je pense à ce dont je parle. Je pense, c'est-à-dire que je suis pleinement conscient et convaincu de ce que je dis. Il nous faut transposer cela à notre relation au Père. Il faut s'en souvenir.
 
@@ -90,17 +90,17 @@ Résumons :
 
 Ok... je demande mais je ne reçois pas...
 
-   Vous demandez, mais vous ne recevez rien ; en effet, vos demandes sont mauvaises
+   Vous demandez, mais vous ne recevez rien ; en effet, vos demandes sont mauvaises, puisque c’est pour satisfaire vos passions.
 
    -- Jc 4,3
 
-Que signifie "mauvaises" ? Jésus donne la réponse :
+Que signifie "mauvaises" ? Saint Jacques le dit lui-même : nous demandons pour satisfaire nos passions, et non selon la volonté de Dieu. Jésus ajoute encore une pensée :
 
    Que tout se passe pour toi selon ta foi
 
    -- Mt 8,13
 
-C'est la foi qui est nécessaire pour que la demande soit exaucée.
+C'est aussi la foi qui est nécessaire pour que la demande soit exaucée.
 
    Et voici l'assurance que nous avons auprès de Dieu : si nous faisons une demande selon sa volonté, il nous écoute
 

@@ -55,7 +55,7 @@ Notre tâche est de les classer selon l'ordre approprié, de celles qui m'influe
 
 * Qu'est-ce qui a été le plus facile ?
 
-Ensuite, il vaut la peine de montrer que nous associons parfois la valeur d'une chose à quelque chose d'acquis, à quelque chose que cette chose possède depuis le début ; or il vaut la peine de changer de perspective :
+Ensuite, il vaut la peine de montrer que nous associons parfois la valeur d'une chose à quelque chose d'inné, à quelque chose que cette chose possède depuis le début ; or il vaut la peine de changer de perspective :
 
 La valeur que quelque chose a dépend de la valeur que nous lui donnons. Exemples :
 
@@ -114,7 +114,7 @@ Lisons :
 
 * Entends-tu souvent parler du Christ-Serviteur ? Pourquoi penses-tu qu'il en est ainsi ? (Tu peux obtenir la réponse à cette question en vérifiant si tu as noté un tel terme tout à l'heure pendant l'exercice).
 
-Pierre s'est laissé laver les pieds. Pendant les noces, on a apporté de l'eau à Jésus pour qu'il résolve leur crise. Comment permets-tu à Jésus de te servir toi aussi ?
+Pierre s'est laissé laver les pieds. Pendant les noces, sur l'ordre de Jésus, les serviteurs ont rempli d'eau les jarres pour qu'il résolve leur crise. Comment permets-tu à Jésus de te servir toi aussi ?
 
 Ici une digression : les mots « être serviteur » peuvent avoir aujourd'hui une connotation très négative. C'est ainsi que la culture a façonné notre langage. Un serviteur, après tout, n'est pas un homme libre. Parfois, le langage même que nous entendons dans l'Église peut nous rebuter, seulement parce qu'il nous est aujourd'hui incompréhensible. Cette retraite parle du courage de changer de perspective. Avec un effort personnel, on peut apprivoiser ce langage et atteindre le contenu qui se trouve derrière lui.
 

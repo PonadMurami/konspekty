@@ -17,7 +17,7 @@ Matériel nécessaire pour la rencontre :
 
 1. des petits papiers vierges (5 par participant)
 2. des cartes découpées portant 20 valeurs (1 « jeu » par groupe)
-3. le texte de la prière de saint François pour chaque participant
+3. le texte de la prière attribuée à saint François pour chaque participant
 
 Prière
 ======
@@ -213,7 +213,7 @@ L'application de cette rencontre sera un engagement concret dans la préparation
 Prière
 ======
 
-Pour terminer, disons la prière de saint François d'Assise, en demandant que toujours, quoi que nous fassions, nous soyons de ceux qui « se possèdent en se donnant ».
+Pour terminer, disons la prière attribuée à saint François d'Assise, en demandant que toujours, quoi que nous fassions, nous soyons de ceux qui « se possèdent en se donnant ».
 
    | Seigneur, fais de moi un instrument de ta paix,
    | Là où est la haine, que je mette l’amour.

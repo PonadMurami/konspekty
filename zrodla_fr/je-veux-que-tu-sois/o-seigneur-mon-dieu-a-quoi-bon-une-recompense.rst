@@ -250,7 +250,7 @@ Lisons :
 
     “L'homme qui veut se comprendre lui-même jusqu'au fond ne doit pas se contenter pour son être propre de critères et de mesures qui seraient immédiats, partiels, souvent superficiels et même seulement apparents ; mais il doit, avec ses inquiétudes, ses incertitudes et même avec sa faiblesse et son péché, avec sa vie et sa mort, s'approcher du Christ. Il doit, pour ainsi dire, entrer dans le Christ avec tout son être, il doit « s'approprier » et assimiler toute la réalité de l'Incarnation et de la Rédemption pour se retrouver lui-même. S'il laisse ce processus se réaliser profondément en lui, il produit alors des fruits non seulement d'adoration envers Dieu, mais aussi de profond émerveillement pour soi-même. Quelle valeur doit avoir l'homme aux yeux du Créateur s'il a « mérité d'avoir un tel et si grand Rédempteur »”
 
-    Redemptor Hominis
+    Redemptor hominis 10
 
 Pendant la prière du soir, nous aurons aujourd'hui la possibilité de nous adresser ainsi à Dieu. Prions les uns pour les autres, pour que nous ne cachions pas notre inquiétude, notre incertitude, notre faiblesse et notre péché, mais que nous parlions directement à Jésus de nos désirs.
 

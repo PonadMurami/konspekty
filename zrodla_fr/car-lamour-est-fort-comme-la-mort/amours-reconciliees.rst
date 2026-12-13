@@ -25,7 +25,7 @@ Prière à l'Esprit Saint pour le don de comprendre sa parole, pour le don d'int
 Analyse du texte
 ================
 
-La première partie de la rencontre se déroule comme hier. Nous lisons les chap. 6 à 8 et essayons d'imaginer les scènes l'une après l'autre. Il vaut la peine de s'arrêter sur la scène des retrouvailles après la recherche, à la fin du chap. 5, et d'analyser les paroles que les amoureux s'adressent. Surtout le bien-aimé, qui ne reproche pas à son élue de ne pas lui avoir ouvert la veille. Il la trouve battue, sale, dépouillée de ses vêtements (parce qu'elle a cherché son bien-aimé pendant la nuit – voir Ct 5,7). Le deuxième élément auquel il vaut la peine de consacrer plus d'attention est le mariage lui-même (sixième chant – Ct à partir de 8,5), où les époux font l'éloge de l'amour. Un amour qui les a entièrement saisis. (Il vaut la peine, par exemple, de souligner que les mots "Pose-moi comme un sceau sur ton cœur, comme un sceau sur ton bras" n'ont pas du tout été écrits par Rubik ; j'espère que ce ne sera une surprise pour personne).
+La première partie de la rencontre se déroule comme hier. Nous lisons les chap. 6 à 8 et essayons d'imaginer les scènes l'une après l'autre. Il vaut la peine de s'arrêter sur la scène des retrouvailles après la recherche, à la fin du chap. 5, et d'analyser les paroles que les amoureux s'adressent. Surtout le bien-aimé, qui ne reproche pas à son élue de ne pas lui avoir ouvert la veille. Il la trouve battue, dépouillée de son manteau (parce qu'elle a cherché son bien-aimé pendant la nuit – voir Ct 5,7). Le deuxième élément auquel il vaut la peine de consacrer plus d'attention est le mariage lui-même (sixième chant – Ct à partir de 8,5), où les époux font l'éloge de l'amour. Un amour qui les a entièrement saisis. (Il vaut la peine, par exemple, de souligner que les mots "Pose-moi comme un sceau sur ton cœur, comme un sceau sur ton bras" n'ont pas du tout été écrits par Rubik ; j'espère que ce ne sera une surprise pour personne).
 
 Caractéristiques de l'amour
 ===========================
@@ -38,7 +38,7 @@ Ensuite, essayons avec les participants d'écrire, à partir de tout le texte, l
 
 * Sinon, pourquoi ? Qu'englobe-t-il d'autre ?
 
-En partant de ces questions, essayons avec les participants de déterminer si l'amour du Cantique des Cantiques divise l'homme en parties capables d'aimer et dignes d'être aimées, ou bien s'il considère l'homme, la personne, dans sa totalité. Concluons par les paroles de Jean-Paul II tirées de son homélie sur le Cantique des Cantiques :
+En partant de ces questions, essayons avec les participants de déterminer si l'amour du Cantique des Cantiques divise l'homme en parties capables d'aimer et dignes d'être aimées, ou bien s'il considère l'homme, la personne, dans sa totalité. Concluons par les paroles de Jean-Paul II tirées de ses catéchèses du mercredi sur le Cantique des Cantiques (1984) :
 
    L'aspiration de l'amour est la recherche d'une perfection de la vie qui embrasserait dans une synthèse toute la beauté de l'homme, la beauté de l'âme et du corps.
 
@@ -76,7 +76,7 @@ On peut encore dire que le Cantique des Cantiques est aussi un livre extraordina
 
    -- Gn 2,22-24
 
-L'émerveillement d'Adam devant la femme est le même que celui qu'exprime le bien-aimé dans le Cantique des Cantiques. De plus, dans la Genèse, ce n'est pas la femme qui va habiter chez son mari, mais l'homme qui se rend dans la maison de la femme. Dans les premières cultures, c'étaient justement les femmes qui jouaient les rôles dominants dans la vie sociale, et elles intriguaient les hommes, les attiraient, étaient pour eux un mystère. Dans le Cantique des Cantiques, nous voyons déjà un changement de tradition quant au lieu de vie après le mariage, mais la femme continue d'être considérée comme le couronnement de la création.
+L'émerveillement d'Adam devant la femme est le même que celui qu'exprime le bien-aimé dans le Cantique des Cantiques. De plus, dans la Genèse, ce n'est pas la femme qui va habiter chez son mari, mais l'homme qui se rend dans la maison de la femme. Dans certaines cultures anciennes, les femmes jouaient des rôles importants dans la vie sociale, et elles intriguaient les hommes, les attiraient, étaient pour eux un mystère. Dans le Cantique des Cantiques, nous voyons déjà un changement de tradition quant au lieu de vie après le mariage, mais la femme continue d'être considérée comme le couronnement de la création.
 
 Prière finale
 =============

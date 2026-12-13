@@ -16,7 +16,7 @@ Pour l'animateur
 Prière
 ======
 
-Nous venons d'entendre la conférence (Binia - meilleures salutations :P) sur le courage de décider, sur la responsabilité et sur le fait de ne pas gaspiller son temps. Il vaut la peine de battre le fer tant qu'il est chaud et de prier pour que nous sachions tirer de bonnes choses de ces trois jours, que nous ayons voulu ou non nous engager davantage dans une communauté.
+Nous venons d'entendre la conférence sur le courage de décider, sur la responsabilité et sur le fait de ne pas gaspiller son temps. Il vaut la peine de battre le fer tant qu'il est chaud et de prier pour que nous sachions tirer de bonnes choses de ces trois jours, que nous ayons voulu ou non nous engager davantage dans une communauté.
 
 Introduction à la rencontre
 ===========================
@@ -114,7 +114,7 @@ La communauté ne tombe pas du ciel. La communauté se construit, et il y faut d
 Décision d'agir
 ===============
 
-Lisons la prière de saint François :
+Lisons la prière attribuée à saint François :
 
    | Seigneur, faites de nous des instruments de votre paix,
    |
@@ -138,11 +138,11 @@ Lisons la prière de saint François :
 
 * Le troisième désir de la troisième partie de cette prière nous est-il proche ? Pourquoi ?
 
-* De quoi témoigne le fait que saint François ait prié pour cela ?
+* De quoi témoigne le fait que quelqu'un ait prié pour cela ?
 
 * Et nous-mêmes, sommes-nous plutôt dans l'attente de recevoir, ou savons-nous agir ?
 
-Saint François est né en 1181/1182. Nous savons toujours plus de choses que nous ne savons en mettre en pratique. On peut regarder cela d'au moins deux manières. La première manière c'est la frustration - depuis plus de 800 ans rien n'a changé ! La deuxième manière c'est l'espoir - il y a toujours tant à faire, toujours tant de choses attendent quelqu'un qui s'en charge.
+Nous savons toujours plus de choses que nous ne savons en mettre en pratique. On peut regarder cela d'au moins deux manières. La première manière c'est la frustration - nous n'arrivons toujours pas à le vivre ! La deuxième manière c'est l'espoir - il y a toujours tant à faire, toujours tant de choses attendent quelqu'un qui s'en charge.
 
 * Quelle approche m'est proche ? Ce que je vois autour de moi me motive-t-il à agir ou me décourage-t-il ?
 

@@ -19,7 +19,7 @@ Il est possible que tout le monde dans le groupe se connaisse. Cependant, que no
 
 Au cours de notre retraite, nous voulons écouter la voix d'autres communautés/personnes de l'Église. Nous essaierons d'accueillir les paroles de l'Autre avec cordialité et bienveillance. Dieu nous parle non seulement directement dans la prière, dans la Liturgie, à travers l'Écriture Sainte ou le Magistère de l'Église - sa voix résonne aussi dans le Corps mystique.
 
-La rencontre d'aujourd'hui est inspirée par la Lectio Divina d'un prédicateur de retraite salvatorien, par des textes de saint Augustin et par la prière de la bienheureuse Élisabeth de la Trinité.
+La rencontre d'aujourd'hui est inspirée par la Lectio Divina d'un prédicateur de retraite salvatorien, par des textes de saint Augustin et par la prière de sainte Élisabeth de la Trinité.
 
 .. note:: En principe, le schéma suit la structure de la Lectio Divina, interprétée assez librement. Les différentes parties sont : Lectio (Évangile), Meditatio (approfondissement : saint Augustin), Contemplatio (Prière, poésie, mystique), Actio (Application), Oratio (Prière du soir)
 
@@ -60,11 +60,18 @@ Pour saint Augustin, l'amour et la connaissance sont entrelacés, inséparables.
 Prière
 ======
 
-En voulant partir de l'amour, nous nous heurtons à un obstacle évident. Il est difficile de décrire l'amour. Nous ne voulons cependant pas l'esquiver et nous essaierons de nous y confronter. Entrons dans l'expérience d'aimer et d'exprimer l'amour, en nous inspirant de la manière dont l'a fait la bienheureuse Élisabeth.
+En voulant partir de l'amour, nous nous heurtons à un obstacle évident. Il est difficile de décrire l'amour. Nous ne voulons cependant pas l'esquiver et nous essaierons de nous y confronter. Entrons dans l'expérience d'aimer et d'exprimer l'amour, en nous inspirant de la manière dont l'a fait sainte Élisabeth.
 
 Lisons :
 
-    | Ô mon Dieu éternel,
+    | Ô mon Dieu, Trinité que j’adore,
+    | aidez-moi à m’oublier entièrement
+    | pour m’établir en vous,
+    | immobile et paisible
+    | comme si déjà mon âme était dans l’éternité.
+    | Que rien ne puisse troubler ma paix,
+    | ni me faire sortir de vous,
+    | ô mon Immuable,
     | mais que chaque minute m’emporte
     | plus loin dans la profondeur de votre Mystère.
     | Pacifiez mon âme,
@@ -87,7 +94,7 @@ Lisons :
     | en attendant d’aller contempler en votre lumière
     | l’abîme de vos grandeurs.
 
-    -- Bienheureuse Élisabeth de la Trinité
+    -- Sainte Élisabeth de la Trinité
 
 - Quel fragment de cette prière m'est le plus proche en ce moment de ma vie ? Pourquoi ?
 

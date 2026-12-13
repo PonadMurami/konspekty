@@ -117,7 +117,7 @@ Soumettre à discussion l'affirmation : "être libéré de... (absence de règle
 
 * Qu'entendez-vous par là ?
 
-   * Liberté de choisir l'école, liberté de choisir la compagnie, liberté de choisir sa femme (on peut évoquer avec humour les fidèles de l'Église de l'Unification de Moon, chez qui le choix se fait sur place dans un stade. Le mari voit sa femme pour la première fois précisément à cet endroit.)
+   * Liberté de choisir l'école, liberté de choisir la compagnie, liberté de choisir sa femme (on peut évoquer avec humour les fidèles de l'Église de l'Unification de Moon, chez qui c'est Moon qui formait les couples, et au stade n'avait lieu que le mariage collectif. Il arrivait que les époux se soient à peine vus avant.)
 
    * Être libéré de l'école, des ordres de maman, de l'obligation d'aller à l'église (souvent, aller à l'église est un ordre des parents - il faut voir les choses sous cet angle !),
 

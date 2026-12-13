@@ -204,7 +204,7 @@ Saint Jean dans son Évangile décrit une situation similaire, où une seule dé
 
 Regardons le lieu même où se déroule l'action. La piscine près de la Porte des Brebis est tout à fait réelle, les détails sur les cinq portiques ont été confirmés par les découvertes archéologiques. Le nom de la Porte des Brebis vient de la tradition - par cette porte passaient les animaux avant d'être offerts sur l'autel. Faisons attention à la légende sur l'Ange qui agitait l'eau, qui devait guérir le premier qui y entrerait. Ce fragment, nous l'examinons plutôt sous l'angle de l'analyse biblique (nous pouvons nous permettre davantage de commentaires personnels). Nous voulons nous identifier au héros, "entrer dans sa peau".
 
-* Caractérisons notre héros (Il gît là depuis 38 ans, une éternité, il gît au même endroit, il attend un miracle et rien.)
+* Caractérisons notre héros (Il est malade depuis 38 ans, une éternité, il gît au même endroit, il attend un miracle et rien.)
 
 * Pourquoi ne se passe-t-il rien ? (Digression libre sur ce sujet "Et peut-être l'Ange n'est pas venu", "Il était en retard", "Il était trop lent pour courir" etc. pour arriver dans les points suivants au fait qu'il n'avait personne pour l'y conduire.)
 
@@ -220,13 +220,13 @@ Jésus demande en fait : Est-ce que tu le veux, Est-ce que tu le désires vraime
 
 Nous arrivons au fait que le désir nous oblige à prendre une décision - Je veux réaliser ce désir, je veux le suivre ou non. **Question la plus importante : Que veux-tu vraiment ? Est-ce que c'est ce que tu désires ? Nous reviendrons à ces questions dans l'application.**
 
-* Par quels deux mots Jésus agit-il dans cette situation ? (Lève-toi et marche. Que pensons-nous en entendant de telles paroles ? Immédiatement nous vient à l'esprit 'mais où ? pour quoi faire ?')
+* Par quels trois ordres Jésus agit-il dans cette situation ? (Lève-toi, prends ton grabat et marche. Que pensons-nous en entendant de telles paroles ? Immédiatement nous vient à l'esprit 'mais où ? pour quoi faire ?')
 
 * Une seule décision peut-elle transformer la vie d'un homme ; de quelle manière, donnez des exemples ? (Par ex. dire 'oui' à l'autel, décisions médicales sauvant la vie etc.)
 
 * Avez-vous déjà vécu une telle situation ? De quelle manière ? Qu'est-ce qui s'est passé ensuite ?
 
-* Que se passerait-il si l'homme n'avait pas écouté Jésus ? (Probablement il serait resté assis près de cette piscine pendant encore 38 ans. Comptant sur un miracle.)
+* Que se passerait-il si l'homme n'avait pas écouté Jésus ? (Probablement il serait resté assis près de cette piscine pendant encore des années, malade comme depuis 38 ans. Comptant sur un miracle.)
 
 * Que veut dire Jésus par là ? Comment cela se rapporte-t-il à notre vie ? (Lève-toi, bouge-toi. Ce lieu où tu te trouves actuellement n'est pas pour toi.)
 

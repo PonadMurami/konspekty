@@ -145,11 +145,11 @@ Il vaut la peine de faire ici un remue-méninges, une carte mentale, et de noter
 2. "Je n'apprendrai jamais à jouer de la guitare." => "Si je m'exerce régulièrement, j'apprendrai bientôt à jouer de la guitare."
 3. "Je ne suis pas une personne intéressante, donc mieux vaut ne pas parler." => "Je suis une personne unique ; si j'ose prendre la parole plus souvent devant les autres, je pourrai montrer la richesse de mon monde intérieur."
 
-Il est impossible de s'élever au-dessus des murs sans Jésus - Lui seul est capable non seulement de vaincre chacune de nos faiblesses, mais aussi de la transformer en quelque chose de bon. C'est Lui qui aujourd'hui se tient près de moi et me dit qu'il veut dîner avec moi dans ma maison. Jésus ne veut pas nous arracher à ce monde - il veut entrer dans notre monde, s'y arrêter et y demeurer avec nous. Sainte Mère Teresa de Calcutta l'a parfaitement exprimé (ce texte se trouve dans le carnet) :
+Il est impossible de s'élever au-dessus des murs sans Jésus - Lui seul est capable non seulement de vaincre chacune de nos faiblesses, mais aussi de la transformer en quelque chose de bon. C'est Lui qui aujourd'hui se tient près de moi et me dit qu'il veut dîner avec moi dans ma maison. Jésus ne veut pas nous arracher à ce monde - il veut entrer dans notre monde, s'y arrêter et y demeurer avec nous. Saint François de Sales l'a parfaitement exprimé (ce texte se trouve dans le carnet) :
 
    Le même Dieu infiniment bon et miséricordieux qui prend soin de toi aujourd'hui prendra soin de toi demain aussi, et chacun des jours suivants. Soit il détournera de toi la souffrance, soit il te donnera la force de la supporter. C'est pourquoi garde la paix et rejette loin de toi toute peur, toute crainte et toute inquiétude que ton imagination te suggère.
 
-   -- sainte Mère Teresa de Calcutta
+   -- saint François de Sales
 
 Apercevoir l'horizon
 ====================
@@ -166,7 +166,7 @@ Faisons un moment travailler notre imagination. Fermons les yeux et essayons de 
    | En un temps librement choisi.
    |
    | La distance de l'horizon,
-   | Inerte par raison de suppositions,
+   | Désordonnée par raison de suppositions,
    | Permet aux observateurs,
    | D'acquérir d'autres illusions,
    | Et de les transformer en croyances,
@@ -266,7 +266,7 @@ Texte sur les croyances autolimitantes - à lire par l'animateur avant la réuni
 
    Le deuxième élément de l'estime de soi est la conscience que je mérite. Les gens qui savent qu'ils méritent le bonheur dans la vie, et croient qu'ils méritent des récompenses pour leur action, obtiennent généralement ces récompenses. Les gens qui sont intérieurement convaincus de leur faible valeur n'ont pas confiance en eux et se placent automatiquement, d'avance, en position de perdants. Cet aspect de l'estime de soi a été souvent utilisé dans l'histoire pour manipuler les gens. En faisant croire à l'homme à quel point il est une créature misérable et imparfaite, on développe la conviction qu'il ne mérite pas les récompenses découlant de son travail. C'est pourquoi on attend de lui qu'il donne les fruits de son travail à ceux qui le manipulent (et qui n'attendent que cela).
 
-   Les gens extérieurement dirigés, dont il était question au chapitre 5, donnent volontairement à d'autres le droit d'évaluer dans quelle mesure ils méritent les récompenses offertes par la vie. On peut récupérer ce droit en renforçant l'estime de soi. Cependant, on ne peut pas se reprogrammer efficacement sur "je mérite" au moyen d'une simple propagande, comme on l'observe souvent en Amérique. Apprendre à dire "je suis génial" ne résout pas en soi le problème, si de vraies compétences ne se cachent pas derrière, c'est-à-dire "je peux". Il doit y avoir un équilibre entre "je peux" et "je mérite".
+   Les gens extérieurement dirigés donnent volontairement à d'autres le droit d'évaluer dans quelle mesure ils méritent les récompenses offertes par la vie. On peut récupérer ce droit en renforçant l'estime de soi. Cependant, on ne peut pas se reprogrammer efficacement sur "je mérite" au moyen d'une simple propagande, comme on l'observe souvent en Amérique. Apprendre à dire "je suis génial" ne résout pas en soi le problème, si de vraies compétences ne se cachent pas derrière, c'est-à-dire "je peux". Il doit y avoir un équilibre entre "je peux" et "je mérite".
 
    Il faut souligner ici qu'une haute estime de soi ne signifie pas la suffisance ; au contraire, la suffisance ainsi que les complexes de supériorité sont des symptômes d'une faible estime de soi et une tentative de compenser son manque. Le docteur Nathaniel Branden a découvert que l'estime de soi n'est pas une caractéristique innée et immuable de l'homme. On peut la perfectionner et l'exercer, de même qu'en faisant des exercices physiques, on développe les muscles. De même qu'il n'y a pratiquement pas de limite au développement de ses capacités physiques, le renforcement de l'estime de soi n'a pas de limites. Chacun de nous peut constamment développer son estime de soi, en découvrant des aspects de plus en plus intéressants et beaux de son MOI. Il n'y a personne qui ne puisse tirer profit du développement des "muscles intellectuels" ; il suffit de comprendre en quoi consiste ce phénomène et de connaître les exercices qui servent au développement de ces "muscles".
 

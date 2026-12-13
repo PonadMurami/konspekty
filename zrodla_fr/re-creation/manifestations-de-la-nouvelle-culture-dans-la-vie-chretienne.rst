@@ -179,5 +179,5 @@ Application
 ===========
 
 1. Encouragement à confier sa vie à Dieu (peut-être une fois de plus, peut-être pour la première fois)
-2. Réflexion sur ses propres "masques" (toujours sans introduire au LM !)
+2. Réflexion sur ses propres "masques" (toujours sans introduire au leitmotiv !)
 3. Introduction à la prière du soir

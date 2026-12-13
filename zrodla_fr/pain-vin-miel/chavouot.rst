@@ -31,7 +31,7 @@ Au cours de notre retraite, nous cherchons les racines chrétiennes. Nous l'avon
 
 Dans un instant, chacun de nous recevra son texte, avec des espaces à compléter et un fragment caché. Avant de travailler dessus, nous écouterons ensemble un fragment musical. Quand chaque groupe aura terminé sa tâche, il pose ses feuilles au centre en expliquant brièvement quel fragment il a reçu et quelles informations il a complétées.
 
-.. note:: Nous avons 4 fragments musicaux. Les trois premiers sont des voix individuelles successives de la même œuvre "Ubi Caritas" d'Ola Gjeilo. Le fragment 4 montre comment elles sonnent toutes simultanément. Cela illustre le changement qualitatif dans la manière de voir les choses une fois reliées. Coupe les tableaux horizontalement en 8 paires de fragments, et recouvre les fragments de droite avec des post-it, afin qu'ils ne soient pas visibles pour les participants pendant la première partie de la tâche. Détache les post-it au moment indiqué dans le schéma.
+.. note:: Nous avons 4 fragments musicaux. Les trois premiers sont des voix individuelles successives de la même œuvre "Ubi Caritas" d'Ola Gjeilo. Le fragment 4 montre comment elles sonnent toutes simultanément. Cela illustre le changement qualitatif dans la manière de voir les choses une fois reliées. Coupe les tableaux horizontalement en 7 paires de fragments, et recouvre les fragments de droite avec des post-it, afin qu'ils ne soient pas visibles pour les participants pendant la première partie de la tâche. Détache les post-it au moment indiqué dans le schéma.
 
 .. important:: nous nous basons sur Dan Stevers "True and better"
 
@@ -257,7 +257,7 @@ Après avoir lu spontanément ce que nous avons découvert sur les cartes, passo
 - Quand et où a eu lieu mon Emmaüs, ce moment où « mes yeux se sont ouverts », où certaines choses se sont reliées entre elles ?
 - Qu'est-ce qui est difficile quand on veut voir les choses dans leurs liens ?
 
-Dans Hamlet, William Shakespeare présente une scène dans laquelle le personnage principal confie à Horatio qu'il voit le fantôme de son père décédé. À la question "Où ?" il répond : **"Devant les yeux de mon âme"**. Pour percevoir la réalité cachée en profondeur, il faut une vision spirituelle. C'est une intuition clé dans la spiritualité. Cette intuition du poète, bien qu'exprimée dans un contexte complètement différent, se rapporte à notre foi :
+Dans Hamlet, William Shakespeare présente une scène dans laquelle le personnage principal confie à Horatio qu'il voit son père décédé (il ne sait encore rien de son fantôme). À la question "Où ?" il répond : **"Devant les yeux de mon âme"**. Pour percevoir la réalité cachée en profondeur, il faut une vision spirituelle. C'est une intuition clé dans la spiritualité. Cette intuition du poète, bien qu'exprimée dans un contexte complètement différent, se rapporte à notre foi :
 
     Et tandis que nous le faisons dans la célébration de l'Eucharistie, les yeux de l'âme se reportent au Triduum pascal.
 
@@ -348,7 +348,7 @@ Après avoir assemblé la carte, ayant déjà l'image de l'ensemble, lisons le f
 
     En Israël, il y a deux mers : la mer de Galilée (Kinneret) et la mer Morte. Elles sont aussi différentes qu'on peut l'imaginer. La mer de Galilée est pleine de vie, et la mer Morte, comme son nom l'indique, n'a pas de vie du tout. Il est étrange que les deux mers soient alimentées par le même fleuve – le Jourdain. Quelle est la différence entre ces deux mers ? La réponse est que la mer de Galilée reçoit l'eau, mais la donne aussi à l'autre bout, tandis que la mer Morte reçoit l'eau, mais ne la donne pas.
 
-    -- fragment - Rabbi Lord Jonathan Sacks : To heal a fractured world, Conférence Sinai Indaba 2015.
+    -- fragment - Rabbi Lord Jonathan Sacks : To heal a fractured world, Conférence Sinai Indaba 2013 (Johannesburg).
 
 Nous avons déjà attiré l'attention sur le fait que nous sommes tous appelés à une foi féconde, à ce que de notre vie spirituelle découlent des fruits qu'il vaut la peine de partager avec les autres. Les deux mers montrent que c'est précisément la foi qui reçoit et qui transmet qui est vivante et édifiante ; si, en revanche, nous ne faisons que recevoir sans que rien ne s'écoule de nous, nous risquons de stagner.
 

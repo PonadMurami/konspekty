@@ -54,6 +54,8 @@ C'est un sérieux avertissement : ne jamais relâcher sa vigilance. Saint Pierre
 Partage du texte
 ================
 
+*Avant le partage, l'animateur demande aux participants de relire personnellement le texte de saint Cyprien selon la méthode de Västerås : souligner ce qui les touche, marquer d'une flèche ce qui les concerne personnellement, et d'un point d'interrogation ce qui n'est pas clair pour eux.*
+
 Probablement en raison de contraintes de temps, nous ne pourrons choisir qu'une seule des questions suivantes :
 
 - Qu'est-ce que j'ai marqué en soulignant ? Pourquoi ?

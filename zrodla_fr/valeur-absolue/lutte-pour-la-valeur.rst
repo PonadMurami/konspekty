@@ -47,7 +47,7 @@ Mes valeurs
 
 Pendant la retraite, nous ne voulons pas seulement parler des valeurs, ni seulement les analyser, les décortiquer et les examiner. Nous voulons tout rapporter à nous-mêmes. L'Église comprend bien cette nature qui est la nôtre ; laissons-nous donc guider par les paroles du pape.
 
-   Chacun de vous, jeunes amis, trouve aussi dans sa vie son propre Westerplatte : un ensemble de tâches qu'il faut entreprendre et accomplir, une juste cause pour laquelle on ne peut pas ne pas lutter, un devoir, une obligation auxquels on ne peut se dérober, que l'on ne peut déserter. Enfin, un ordre de vérités et de valeurs qu'il faut maintenir et défendre, comme ce Westerplatte. Maintenir et défendre, en soi et autour de soi, défendre pour soi et pour les autres.
+   Chacun de vous, jeunes amis, trouve aussi dans sa vie son propre Westerplatte : un ensemble de tâches qu'il doit entreprendre et accomplir, une juste cause pour laquelle on ne peut pas ne pas lutter, un devoir, une obligation auxquels on ne peut se dérober, que l'on ne peut déserter. Enfin, un ordre de vérités et de valeurs qu'il faut maintenir et défendre, comme ce Westerplatte. Maintenir et défendre, en soi et autour de soi, défendre pour soi et pour les autres.
 
    -- Jean-Paul II, Gdańsk, 12 juin 1987.
 

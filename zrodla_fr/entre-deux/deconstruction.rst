@@ -62,7 +62,7 @@ Par exemple :
 
 #. **[à l'échelle de la famille]** Abram doit partir d'Ur en Chaldée et élargir son monde.
 #. **[à l'échelle de la tribu]** L'Égypte, même si elle apportait d'abord beaucoup de bien aux Juifs, devient avec le temps trop étroite ; c'est pourquoi, avec Moïse, ils partent vers la Terre promise.
-#. **[à l'échelle de la nation]** Beaucoup de villes et de villages donnent de la joie et de la paix, mais Dieu suscite le désir de s'identifier à un peuple. C'est pourquoi David et Salomon bâtissent le Temple.
+#. **[à l'échelle de la nation]** Beaucoup de villes et de villages donnent de la joie et de la paix, mais Dieu suscite le désir de s'identifier à un peuple. C'est pourquoi David prépare la construction du Temple et Salomon le bâtit.
 #. **[à l'échelle de l'humanité]** Le peuple élu est une bénédiction pour le monde, mais Dieu veut que des hommes de toute langue soient unis. C'est pourquoi Jésus fonde l'Église.
 
 L'élargissement du cœur se fait à deux échelles - macro et micro. L'échelle macro, c'est l'histoire du salut. Dieu nous apprend peu à peu une « capacité du cœur » toujours plus grande. L'échelle micro, c'est ce qui se passe dans le cœur de chaque croyant.
@@ -71,7 +71,7 @@ L'élargissement du cœur se fait à deux échelles - macro et micro. L'échelle
 
 .. note:: Il y en a beaucoup d'autres : le concile Vatican II élargit l'accès à la liturgie grâce aux langues nationales ; depuis quelque temps nous ordonnons des diacres permanents, ce qui élargit le vécu de ceux qui prêchent ; le mouvement œcuménique élargit notre manière de penser l'Église, etc. L'animateur devrait choisir les exemples qui lui sont les plus proches.
 
-- Qu'apprends-tu de la personne qui a élargi son cœur ?
+- Qu'apprends-tu de cet exemple d'élargissement du cœur ?
 
 Lisons :
 
@@ -106,9 +106,9 @@ Revenons à l'exemple d'Abram.
 
 Lisons :
 
-    Le Seigneur dit à Abram : « Quitte ton pays, ta parenté et la maison de ton père, pour le pays que je t’indiquerai. Je ferai de toi une grande nation, je te bénirai, je rendrai grand ton nom, et tu deviendras une bénédiction. Je bénirai ceux qui te béniront ; celui qui te maudira, je le réprouverai. En toi seront bénies toutes les familles de la terre. » Abram était déjà très riche en troupeaux, en argent et en or.
+    Le Seigneur dit à Abram : « Quitte ton pays, ta parenté et la maison de ton père, pour le pays que je t’indiquerai. Je ferai de toi une grande nation, je te bénirai, je rendrai grand ton nom, et tu deviendras une bénédiction. Je bénirai ceux qui te béniront ; celui qui te maudira, je le réprouverai. En toi seront bénies toutes les familles de la terre. » (...) Abram prit sa femme Saraï, son neveu Loth, tous les biens qu’ils avaient acquis, et les personnes dont ils s’étaient entourés à Harane ; ils se mirent en route pour Canaan.
 
-    -- Gn 12,1-3; 13,2
+    -- Gn 12,1-3.5
 
 *L'animateur ouvre la « boîte 4 » et il y a de la tourbe à l'intérieur. Dessus, une inscription cachée : « Espérance ».*
 

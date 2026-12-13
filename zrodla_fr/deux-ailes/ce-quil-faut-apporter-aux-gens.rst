@@ -72,7 +72,7 @@ Si tu vois le besoin de souligner cette question (car par ex. cela n'est pas bie
 En guise d'introduction, pour stimuler l'imagination, on peut aussi évoquer la figure de V. Frankl et son idée de la Statue de la Responsabilité :
 
     Viktor Frankl - psychothérapeute qui pendant la deuxième guerre mondiale, étant prisonnier dans un camp de concentration, observait attentivement comment se comporte la liberté humaine dans des situations extrêmes - soulignait que l'essence de l'existence humaine est de prendre ses responsabilités, de prendre des décisions, car s'en remettre au hasard menace la valeur clé de l'existence humaine – la liberté.
-    Frankl a même fait appel aux dirigeants des États-Unis, où il jouissait d'un grand respect de l'opinion publique, pour ériger sur la côte ouest du pays une Statue de la Responsabilité complétant la Statue de la Liberté sur la côte est du continent. "La liberté n'est que la moitié de la vérité" - écrivait-il.
+    Frankl a même proposé, dans son livre "Découvrir un sens à sa vie" ("Man's Search for Meaning"), d'ériger sur la côte ouest du pays une Statue de la Responsabilité complétant la Statue de la Liberté sur la côte est du continent. "La liberté n'est que la moitié de la vérité" - écrivait-il.
 
 
 Le choix de la foi, s'il est une décision responsable et consciente, nous pousse d'autant plus à prendre une part active à la vie du monde, en étant les mains et les pieds de l'Église dans sa mission d'apporter au monde la Bonne Nouvelle.

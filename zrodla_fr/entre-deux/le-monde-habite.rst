@@ -91,11 +91,11 @@ Très souvent, nous ressentons le besoin de nommer ce qui n'a pas encore de nom,
 
     -- 1 R 19,7-8
 
-**Les apôtres (Mt 4,18-22)**
+**Les apôtres (Mt 4,18-20)**
 
     « Comme il marchait le long de la mer de Galilée, il vit deux frères, Simon, appelé Pierre, et son frère André, qui jetaient leurs filets dans la mer ; car c'étaient des pêcheurs. Il leur dit : “Venez à ma suite, et je vous ferai pêcheurs d'hommes.” Aussitôt, laissant leurs filets, ils le suivirent. »
 
-    -- Mt 4,18-22
+    -- Mt 4,18-20
 
 Réfléchissons ensemble :
 

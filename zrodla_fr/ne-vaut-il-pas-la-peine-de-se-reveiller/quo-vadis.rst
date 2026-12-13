@@ -195,7 +195,7 @@ Lisons :
    |
    | Patiemment tentant de loin ceux qui voudraient traverser
    | La distance éternelle dans sa propre échelle et extension
-   | L'horizon tendre émotion dans la pupille sans défense de l'œil
+   | L'horizon reste imperturbablement dans la pupille sans défense de l'œil
    | Laissant des espérances trop grandes pour une seule vie
    |
    | Plus loin que n'atteint la pensée conduisent en avant les traces des pieds

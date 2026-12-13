@@ -142,7 +142,7 @@ Au début de la rencontre, nous avons parlé du fait que Dieu est la source. Reg
 
     -- Jn 4,14
 
-Nous sommes appelés à devenir nous-mêmes une source ! La proximité de Dieu porte ce fruit : nous cherchons moins pour nous-mêmes que nous ne nous donnons. C'est ainsi que s'exprime notre participation, grâce à l'ouverture, par le courage. La prière de saint François l'exprime magnifiquement - prions-la ensemble pour conclure.
+Nous sommes appelés à devenir nous-mêmes une source ! La proximité de Dieu porte ce fruit : nous cherchons moins pour nous-mêmes que nous ne nous donnons. C'est ainsi que s'exprime notre participation, grâce à l'ouverture, par le courage. La prière attribuée à saint François l'exprime magnifiquement - prions-la ensemble pour conclure.
 
 Prière
 ======

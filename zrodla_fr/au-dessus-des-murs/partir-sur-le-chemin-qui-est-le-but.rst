@@ -111,7 +111,7 @@ Si nous acceptons Jésus, notre vie doit changer. Nous ne pouvons pas vivre comm
 
 * De quel changement ai-je le plus peur ? Ai-je le courage de relever le défi ?
 
-Jésus fait aussi des promesses à ceux qui vivent selon Son enseignement, selon les critères qu'Il a fixés. Regardons :
+Dieu fait aussi des promesses à ceux qui vivent selon Son enseignement, selon les critères qu'Il a fixés. Regardons :
 
    | Lumière des cœurs droits, il s'est levé dans les ténèbres,
    | homme de justice, de tendresse et de pitié.
@@ -145,7 +145,7 @@ Chacun de vous va recevoir de moi un crayon de couleur/un crayon. Essayez de le 
 
 * Est-ce que c'est possible ? Pourquoi ?
 
-Maintenant, je vais demander à un volontaire costaud de casser un paquet de crayons. (On suppose qu'il n'y arrivera pas ; s'il y arrive, insistons sur le fait que c'était beaucoup plus difficile - et que dire alors de 1,2 milliard de crayons [le nombre de catholiques dans le monde])
+Maintenant, je vais demander à un volontaire costaud de casser un paquet de crayons. (On suppose qu'il n'y arrivera pas ; s'il y arrive, insistons sur le fait que c'était beaucoup plus difficile - et que dire alors de 1,4 milliard de crayons [le nombre de catholiques dans le monde])
 
 * Pourquoi n'a-t-on pas réussi ?
 
@@ -226,11 +226,14 @@ Conseils pour l'animateur :
 **Bercail :**
    nous avons un seul Pasteur, qui prend soin de nous, et quand nous nous égarons, Il nous accueille avec joie à notre retour. Les brebis font confiance au Pasteur, car Il sait où se trouvent pour elles les gras pâturages. Les brebis connaissent leur Pasteur et sont fidèles. Le Pasteur connaît ses brebis et est prêt à risquer sa vie pour elles.
 
+**Cep de vigne :**
+   « Je suis la vigne, et vous, les sarments » (Jn 15,1-5). Le sarment ne peut pas porter de fruit par lui-même s'il ne demeure pas sur le cep ; la même sève circule dans tous les sarments. Le Père, le vigneron, émonde celui qui porte du fruit pour qu'il en porte davantage. En dehors du Christ nous ne pouvons rien faire ; unis à Lui, nous sommes aussi unis les uns aux autres.
+
 **Nouvelle Jérusalem :**
    la ville qui rassemblera tous les justes du monde. La ville est un lieu de vie, quelque chose de "permanent". La ville est construite autour de quelque chose - une place/une cathédrale qui en fait l'unité. En même temps, ses "matériaux de construction" ne sont pas les monuments, mais les maisons familiales - les monuments dans la ville sont l'affirmation de ce qui se passe dans les maisons des habitants. La ville est ouverte aux voyageurs et les accueille en leur permettant de l'admirer et de "lire" son histoire et son héritage.
 
 **Corps du Christ :**
-   quand ma jambe me fait mal, je suis toute triste et je me sens mal, quand l'un de nous souffre, les autres devraient le ressentir. Un membre seul n'atteindra pas le Mont Everest - seule la coopération de tous les membres du corps y mènera.
+   quand ma jambe me fait mal, je suis tout triste et je me sens mal, quand l'un de nous souffre, les autres devraient le ressentir. Un membre seul n'atteindra pas le Mont Everest - seule la coopération de tous les membres du corps y mènera.
 
 * Que pouvons-nous conclure de ces images ?
 
@@ -249,7 +252,7 @@ En analysant de telles images, une question nous vient : est-ce que je regarde, 
 
 .. note:: Le groupe n'est pas la même chose que la communauté, cependant j'éviterais d'abuser du mot "communauté", car pour les personnes "de l'extérieur" ce mot n'évoque pas forcément quelque chose de positif (communauté de logement). C'est pourquoi nous recommandons d'aller au-devant du participant et d'employer délibérément un mot moins exact, mais plus proche de sa vie. Distinguer le groupe et la communauté n'est pas le but de cette partie de la réunion, bien que cela puisse le devenir selon le discernement de l'animateur.
 
-* De quelles communautés/quels groupes fais-tu partie ? (classe, équipe sportive, clan dans un jeu MORPG, etc.)
+* De quelles communautés/quels groupes fais-tu partie ? (classe, équipe sportive, clan dans un jeu MMORPG, etc.)
 
 * Qu'est-ce que le fait de faire partie d'une communauté t'apporte ?
 
@@ -311,7 +314,7 @@ Faut-il lire 1000 livres ? Faut-il acheter une tenue spéciale pour prier ? Faut
 Application
 ===========
 
-Écrire dans le carnet 3 choses que je voudrais retenir de cette retraite (maintenant, s'il y a le temps) et ne pas avoir oubliées dans six mois. Programmer sur son téléphone une alarme/un rappel pour le 1er septembre 2014 avec le message "ouvre le carnet de la retraite <Au-dessus des murs> et vérifie ce que tu y as écrit !".
+Écrire dans le carnet 3 choses que je voudrais retenir de cette retraite (maintenant, s'il y a le temps) et ne pas avoir oubliées dans six mois. Programmer sur son téléphone une alarme/un rappel dans environ six mois avec le message "ouvre le carnet de la retraite <Au-dessus des murs> et vérifie ce que tu y as écrit !".
 
 De plus, chaque participant peut bien sûr ajouter à l'application quelque chose de personnel et le partager avec les autres.
 

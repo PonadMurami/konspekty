@@ -39,9 +39,9 @@ Le psaume, bien qu'il ait vu le jour de nombreux siècles avant la naissance du 
 
 Rapprochons-le de ce passage :
 
-    | Les autres disaient : « Attends ! Nous verrons bien si Élie vient le sauver. »
+    | Il a mis sa confiance en Dieu. Que Dieu le délivre maintenant, s’il l’aime ! Car il a dit : “Je suis Fils de Dieu.”
 
-    -- Mt 27,49
+    -- Mt 27,43
 
 Remarquons aussi :
 
@@ -73,7 +73,7 @@ Trois attitudes
 - Comment l'attitude du psalmiste change-t-elle tout au long du psaume ?
 - Quelles parties pouvons-nous distinguer dans ce psaume ? La limite entre elles est-elle visible ?
 
-Nous pouvons observer dans ce psaume 3 parties, et en même temps 3 types de prière - lamentation (versets 1-19), supplication (versets 20-23) et action de grâce/louange (24-32).
+Nous pouvons observer dans ce psaume 3 parties, et en même temps 3 types de prière - lamentation (versets 2-19), supplication (versets 20-22) et action de grâce/louange (23-32).
 
 - Dans quelles proportions sont-elles décrites ? Quelle signification cela peut-il avoir ?
 - Qu'est-ce qui distingue les différentes parties entre elles ? Qu'est-ce qui est caractéristique de chacune d'elles ?

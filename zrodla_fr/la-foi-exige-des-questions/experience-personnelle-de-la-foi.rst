@@ -102,6 +102,8 @@ Les doutes sont un "cadeau" ! En donnant des doutes, Dieu a sûrement un but, et
 
     Nous devons constamment mettre notre foi en doute, demander si nous la confions au vrai Dieu, ou aux idoles que nous nous fabriquons.
 
+    -- Tomáš Halík
+
 **"Constamment"** ! C'est un élément normal, quotidien de la foi. Y échapper signifie fuir la foi mature (souvent sous prétexte de chercher la foi "vraie"...).
 
 .. centered:: IL N'EXISTE PAS de foi sans doutes.

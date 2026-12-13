@@ -85,7 +85,7 @@ La communion nous unit non seulement à Jésus, mais aussi les uns aux autres. N
 
 Lisons un passage de la Constitution dogmatique sur l'Église Lumen gentium :
 
-    « Cependant, le bon vouloir de Dieu a été que les hommes ne reçoivent pas la sanctification et le salut séparément, hors de tout lien mutuel ; il a voulu en faire un peuple qui le connaîtrait selon la vérité et le servirait dans la sainteté. »
+    « Cependant, le bon vouloir de Dieu a été que les hommes ne reçoivent pas la sanctification et le salut séparément, hors de tout lien mutuel ; il a voulu en faire un peuple qui le connaîtrait selon la vérité et le servirait dans la sainteté. » (LG 9)
 
 * Pourquoi a-t-il plu à Dieu de nous sanctifier et de nous sauver en communauté ?
 

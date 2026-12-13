@@ -6,7 +6,7 @@ Réunion 2 - "Il te manque encore une chose..."
 Objectif de la réunion + introduction pour l'animateur
 ======================================================
 
-La réunion est longue. Pour éviter que l'enchaînement des questions et des réponses ne lasse le groupe, un atelier est prévu au milieu pour faire participer chacun activement. **N'essaie pas de poser toutes les questions du schéma (il y en a 35 !)**, car le temps ne te le permettra pas - considère-les comme des repères pour conduire la réunion. Rappelle-toi que le plus important est de rencontrer Dieu dans l'Écriture Sainte et de nous rencontrer les uns les autres, et non de suivre à la lettre chaque phrase du schéma.
+La réunion est longue. Pour éviter que l'enchaînement des questions et des réponses ne lasse le groupe, un atelier est prévu au milieu pour faire participer chacun activement. **N'essaie pas de poser toutes les questions du schéma (il y en a 38 !)**, car le temps ne te le permettra pas - considère-les comme des repères pour conduire la réunion. Rappelle-toi que le plus important est de rencontrer Dieu dans l'Écriture Sainte et de nous rencontrer les uns les autres, et non de suivre à la lettre chaque phrase du schéma.
 
 Objectifs :
     - Connaître l'enseignement du CEC sur la liberté.

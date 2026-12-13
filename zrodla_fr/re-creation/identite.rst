@@ -102,7 +102,7 @@ Le poids du nom :
 Dieu est aussi celui qui me connaît le mieux et qui (attention !) a un nom pour moi - unique, destiné seulement à moi.
 
 Il vaut la peine de rappeler ici :
-1. le poids des noms donnés par Dieu à différentes personnes, par exemple, Pierre=Roc, Abraham=père d'une multitude, changement de nom Saul-> Paul ; chacun signifie quelque chose et définit d'une manière ou d'une autre la personne donnée, sa mission ou sa tâche.
+1. le poids des noms donnés par Dieu à différentes personnes, par exemple, Pierre=Roc, Abraham=père d'une multitude, changement de nom Jacob -> Israël (Gn 32,29) ; chacun signifie quelque chose et définit d'une manière ou d'une autre la personne donnée, sa mission ou sa tâche.
 2. sur la façon dont Dieu s'adressait aux gens dans l'AT, c'est-à-dire directement, PAR LEUR NOM, par exemple, "Samuel, Samuel...", "Moïse...". Cela témoigne d'un lien réel et direct entre Dieu et ces personnes.
 
 Approfondissement - signification de nos noms - questions :

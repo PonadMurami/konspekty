@@ -73,7 +73,7 @@ Le temps permet le changement
 
 * Comment mesurait-on le temps autrefois ?
 
-    - Gnomon. Probablement inventé par les Chinois, vers 2500 av. J.-C. C'était un poteau ou une tige plantée verticalement, à la base de laquelle on marquait les heures. L'ombre qui se déplaçait au cours de la journée servait d'aiguille.
+    - Gnomon. Connu dans l'ancienne Babylonie, en Égypte et en Chine. C'était un poteau ou une tige plantée verticalement, à la base de laquelle on marquait les heures. L'ombre qui se déplaçait au cours de la journée servait d'aiguille.
 
     - Horloge à eau (clepsydre). Construite par les Égyptiens. C'était un instrument simple, mais imprécis : un récipient rempli d'eau, qui s'écoulait par un orifice au fond.
 
@@ -99,7 +99,7 @@ Lisons :
 
     -- Qo 3,1-11
 
-Nous demandons aux participants de relever dans le texte (par écrit ou à voix haute) tous les temps qui s'opposent (le premier étant celui que nous voulons changer). Ensuite, nous leur demandons d'expliquer quelles démarches il faut entreprendre, ce qui doit se passer pour qu'un tel changement ait lieu.
+Nous demandons aux participants de relever dans le texte (par écrit ou à voix haute) tous les temps qui s'opposent, en choisissant dans chaque paire le temps que nous voulons changer. Ensuite, nous leur demandons d'expliquer quelles démarches il faut entreprendre, ce qui doit se passer pour qu'un tel changement ait lieu.
 
 par exemple : un temps pour mourir → un temps pour donner la vie (par exemple, abandonner une vieille façon de penser au profit d'une idée nouvelle - prendre une décision)
 

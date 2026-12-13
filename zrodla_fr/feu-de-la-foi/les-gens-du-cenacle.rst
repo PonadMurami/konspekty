@@ -93,7 +93,7 @@ Non seulement nous pouvons la désirer ! Elle nous est même, en fait, promise, 
 
 * Comment accueillons-nous une telle promesse de Jésus ? Que signifie-t-elle pour moi ?
 
-Que signifie "des œuvres plus grandes" ? Le Seigneur Jésus encourage-t-il les presque 7 milliards d'habitants de la terre à se mettre tous en même temps à déplacer des montagnes ? Cela créerait un léger chaos.
+Que signifie "des œuvres plus grandes" ? Le Seigneur Jésus encourage-t-il les plus de 7 milliards d'habitants de la terre à se mettre tous en même temps à déplacer des montagnes ? Cela créerait un léger chaos.
 
 * Que peuvent donc être ces "œuvres plus grandes" dont parle Jésus ?
 

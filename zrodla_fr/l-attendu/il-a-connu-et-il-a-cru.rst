@@ -66,11 +66,11 @@ Aujourd'hui, nous associons surtout les pharisiens à quelque chose de négatif.
 
 Lisons :
 
-    Les pharisiens étaient des **experts dans la compréhension et l'interprétation de l'Écriture Sainte**. Ils étaient essentiellement un parti de laïcs, contrairement à l'aristocratie sacerdotale des sadducéens, cependant, ils s'efforçaient d'observer les règles de pureté du temple dans leur conduite. Les pharisiens venaient des couches les plus pauvres de la société juive et représentaient la religiosité populaire juive. **Ils établissaient des écoles et des synagogues partout**. Ils exhortaient aussi les pères de famille à veiller à ce que leurs **fils reçoivent une éducation dans la Loi**. C'est aussi aux pharisiens que l'on doit la récitation quotidienne du "Shema Israël" et d'autres parties de l'office synagogal. Ils croyaient en la venue du Messie. **Les espérances messianiques – contrairement aux opinions des sadducéens, à qui elles étaient étrangères – étaient la partie la plus importante de leur enseignement**, visible dans toutes les parties de la liturgie de la synagogue. Cela signifiait l'attente du royaume de Dieu. Le mouvement pharisien s'est développé à partir de la fin du IIIe siècle av. J.-C.
+    Les pharisiens étaient des **experts dans la compréhension et l'interprétation de l'Écriture Sainte**. Ils étaient essentiellement un parti de laïcs, contrairement à l'aristocratie sacerdotale des sadducéens, cependant, ils s'efforçaient d'observer les règles de pureté du temple dans leur conduite. Les pharisiens venaient des couches les plus pauvres de la société juive et représentaient la religiosité populaire juive. **Ils établissaient des écoles et des synagogues partout**. Ils exhortaient aussi les pères de famille à veiller à ce que leurs **fils reçoivent une éducation dans la Loi**. C'est aussi aux pharisiens que l'on doit la récitation quotidienne du "Shema Israël" et d'autres parties de l'office synagogal. Ils croyaient en la venue du Messie. **Les espérances messianiques – contrairement aux opinions des sadducéens, à qui elles étaient étrangères – étaient la partie la plus importante de leur enseignement**, visible dans toutes les parties de la liturgie de la synagogue. Cela signifiait l'attente du royaume de Dieu. Le mouvement pharisien s'est développé à partir du IIe siècle av. J.-C.
     
-    (basé sur "Flavius Josèphe : Antiquités judaïques")
+    (résumé fondé en partie sur "Flavius Josèphe : Antiquités judaïques")
 
-Qui donc sur terre était mieux préparé intellectuellement et spirituellement à reconnaître le Messie que les pharisiens ? Pendant plus de 200 ans, plusieurs générations ont lu les Écritures pour se préparer à Sa venue. Ils le faisaient avec zèle - répandant l'enseignement parmi les gens ordinaires avec conviction et dévouement. Ils étaient des experts.
+Qui donc sur terre était mieux préparé intellectuellement et spirituellement à reconnaître le Messie que les pharisiens ? Pendant environ 150 ans, plusieurs générations ont lu les Écritures pour se préparer à Sa venue. Ils le faisaient avec zèle - répandant l'enseignement parmi les gens ordinaires avec conviction et dévouement. Ils étaient des experts.
 
 * Comment ont pu se sentir les pharisiens en entendant saint Jean leur annoncer qu'ils n'avaient pas reconnu le Messie, qui n'est pas seulement sur le point de venir, mais déjà parmi eux ?
 
@@ -78,7 +78,7 @@ Qui donc sur terre était mieux préparé intellectuellement et spirituellement 
 
 * Que signifie pour nous aujourd'hui l'exemple décrit dans l'Évangile ?
 
-On peut fonder un Mouvement qui dure 200 ans et construire des centaines d'écoles. On peut exprimer quotidiennement dans les prières l'espoir de la venue du Messie. On peut observer de nombreuses règles. On peut faire tout cela et manquer Jésus...
+On peut fonder un Mouvement qui dure 150 ans et construire des centaines d'écoles. On peut exprimer quotidiennement dans les prières l'espoir de la venue du Messie. On peut observer de nombreuses règles. On peut faire tout cela et manquer Jésus...
 
 Accord spirituel
 ================

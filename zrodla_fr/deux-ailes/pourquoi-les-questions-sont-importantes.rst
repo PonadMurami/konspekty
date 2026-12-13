@@ -149,7 +149,7 @@ Lisons un autre texte d'un certain observateur d'il y a 1800 ans :
 
 La foi est toujours le mystère des cœurs des croyants. Nous savons avec certitude que les premiers chrétiens prenaient la foi très au sérieux (ils risquaient la mort pour la professer). Nous savons aussi qu'ils se posaient beaucoup de questions et cherchaient à comprendre. Nous sommes certains qu'une telle foi est possible aussi maintenant. Nous n'avons cependant aucun doute que "ça ne se fera pas tout seul".
 
-.. note:: De 325 à 787, il y a eu 7 conciles œcuméniques. Soit en moyenne tous les 66 ans.
+.. note:: De 325 à 787, il y a eu 7 conciles œcuméniques. Soit en moyenne tous les 77 ans.
 
 Une question revient sans cesse : **pourquoi vivaient-ils ainsi, quelle était leur motivation ?** Les chrétiens sont des gens qui ont découvert quelque chose de très important. Cette découverte a une telle puissance qu'elle transforme leur vie et tout leur environnement. Les chrétiens sont des gens qui ont découvert la vérité sur Dieu et sur eux-mêmes. Nous sommes des chercheurs, des gens qui posent des questions et écoutent les réponses. Cette recherche elle-même est une expérience de foi.
 
@@ -344,7 +344,7 @@ Pourquoi pendant la consécration le servant frappe-t-il le gong ?
     Imagine de longues églises où la Messe est célébrée en latin. Le peuple fidèle à ce moment-là ne comprenant pas grand-chose prie comme il peut à sa manière. Dans une longue église mal éclairée, tout le monde ne savait pas toujours quel était le moment de l'action liturgique. Les clochettes ou le gong facilitaient la chose. Cela nous a plu et nous l'avons gardé même si actuellement on pourrait en somme y renoncer. Sans détour : parfois nous-mêmes aimons ce gong, car quand les pensées s'envolent (oui ! Les chrétiens engagés ne sont pas toujours en pleine concentration à la Messe), un tel gong nous ramène aussitôt à l'ordre :).
 
 Pourquoi ne puis-je pas aller au ciel avec mon chien ?
-    Parce que le chien n'a pas d'âme et n'est pas une personne.
+    Parce que le chien n'a pas d'âme immortelle et n'est pas une personne.
 
 Pourquoi Dieu a-t-il besoin de nos églises ornées, puisqu'au ciel c'est sûrement infiniment plus beau ?
     Il n'en a pas besoin. Jésus a présenté sans équivoque son point de vue sur le faste au sens humain dans le chapitre 6 de l'Évangile selon saint Matthieu : "Observez comment poussent les lis des champs : ils ne travaillent pas, ils ne filent pas. Or je vous dis que Salomon lui-même, dans toute sa gloire, n'était pas habillé comme l'un d'entre eux." Nous construisons les églises ainsi, car il y a des fidèles que cela aide. Nous voulons ainsi, selon notre manière de voir, donner à Dieu ce qu'il y a de meilleur et de plus noble (Cf. Jn 12,1-8). Nous n'avons cependant aucun doute que Dieu ne veut au fond rien de nous : c'est nous qu'il veut.

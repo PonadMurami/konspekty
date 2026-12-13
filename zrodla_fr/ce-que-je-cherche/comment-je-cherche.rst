@@ -63,7 +63,7 @@ L'homme tiède, c'est l'homme qui essaie de cacher ses doutes et ses questions. 
 Sur la valeur de la recherche
 ==============================
 
-Nos recherches suscitent beaucoup d'émotions différentes – nous en avons parlé hier. C'est souvent l'impatience, l'inquiétude, peut-être même la colère, parfois la joie. Elles ne dépendent pas du fait que nous cherchions quelque chose de matériel ou de spirituel. On peut se réjouir en participant à une chasse au trésor lors d'un grand jeu, on peut se réjouir en déchiffrant l'Écriture Sainte. On peut aussi s'énerver au plus haut point quand on ne parvient pas à trouver un document important dans l'appartement, ou quand on est totalement incapable de répondre à la question de sa propre vocation.
+Nos recherches suscitent beaucoup d'émotions différentes. C'est souvent l'impatience, l'inquiétude, peut-être même la colère, parfois la joie. Elles ne dépendent pas du fait que nous cherchions quelque chose de matériel ou de spirituel. On peut se réjouir en participant à une chasse au trésor lors d'un grand jeu, on peut se réjouir en déchiffrant l'Écriture Sainte. On peut aussi s'énerver au plus haut point quand on ne parvient pas à trouver un document important dans l'appartement, ou quand on est totalement incapable de répondre à la question de sa propre vocation.
 
 *Il faut clairement distinguer la joie de chercher de celle de trouver ! Ce sont des choses complètement différentes.*
 

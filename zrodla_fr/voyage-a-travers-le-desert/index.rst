@@ -19,4 +19,3 @@ Description de la retraite :
 .. toctree::
    sortie-au-desert.rst
    le-desert-nous-faconne.rst
-   consequences-des-choix.rst

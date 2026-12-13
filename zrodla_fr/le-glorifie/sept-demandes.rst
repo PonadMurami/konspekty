@@ -393,7 +393,7 @@ La réalisation du dessein de salut de Dieu sur la terre ; sujet agissant : Dieu
 
 **4. "donne-nous aujourd'hui notre pain de ce jour"**
 
-*Artos epiousios* (grec) - le pain nécessaire pour exister ; quotidien = « appartenant au Jour du Seigneur », pain du banquet céleste ; littéralement *epiousios* - au-dessus de l'ordinaire. Le pain, dans la tradition biblique, évoque tout don salutaire de Dieu : le pain de la parole, le pain eucharistique, le pain quotidien.
+*Artos epiousios* (grec) - le pain nécessaire pour exister ; quotidien = « appartenant au Jour du Seigneur », pain du banquet céleste ; littéralement *epi-ousios* - « sur-essentiel » (CEC 2837). Le pain, dans la tradition biblique, évoque tout don salutaire de Dieu : le pain de la parole, le pain eucharistique, le pain quotidien.
 
 **2837** Le Père céleste nous invite, comme enfants du ciel, à demander le Pain du ciel.
 

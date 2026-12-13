@@ -38,7 +38,7 @@ On devrait aboutir à l'affirmation :
 
     On peut sans aucune réserve reconnaître l'existence de Dieu, et en même temps être une personne incroyante.
 
-    -- saint Thomas d'Aquin
+    -- père Jacek Salij (d'après saint Thomas d'Aquin)
 
 Comme aide, je cite la réflexion du père Jacek Salij.
 
@@ -50,8 +50,8 @@ On peut bien sûr donner d'autres exemples, l'important est que les participants
 
     -- père Jacek Salij
 
-La foi vivante. Les paradoxes de l'athéisme.
-=============================================
+Caractéristiques de la vraie rencontre
+=======================================
 
 D'abord, lisons cette phrase. Peut-être serons-nous d'accord ou non avec elle – ce sera une introduction à notre conversation ultérieure.
 
@@ -77,8 +77,8 @@ La rencontre est un don. Quelque chose d'absolument incroyable. Si nous avons pe
 
 Résolution : Une excellente occasion de "remercier" pour ce "miracle de la rencontre" les personnes qui sont apparues dans notre vie est l'Eucharistie de demain ! Que ce soit le premier fruit de cette rencontre (si quelqu'un le souhaite) – offrir l'Eucharistie de demain à leurs intentions.
 
-Caractéristiques de la vraie rencontre
-=======================================
+La foi vivante. Les paradoxes de l'athéisme.
+=============================================
 
 *(Ce point, comme le suivant, peut être seulement signalé, il n'est pas nécessaire de le discuter entièrement. Il vaut cependant la peine que les participants connaissent les "paradoxes" de l'athéisme. Quitte à ce que l'animateur fasse un mini-exposé.)*
 

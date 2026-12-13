@@ -104,6 +104,12 @@ Lisons :
 
     -- 1 Th 5,11-13
 
+Lisons encore :
+
+    Je connais tes actions. Voici que j’ai placé devant toi une porte ouverte que nul ne peut fermer, car, sans avoir beaucoup de puissance, tu as gardé ma parole et tu n’as pas renié mon nom.
+
+    -- Ap 3,8
+
 * Qu'est-ce qui, en moi, est "fort malgré une force infime" ?
 * Qui "grimpe sur moi" pour monter plus haut ?
 

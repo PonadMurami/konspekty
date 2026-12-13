@@ -100,7 +100,7 @@ Jésus dit que nous devons devenir comme des enfants.
 
    Il n'y a que deux façons de vivre sa vie : l'une en faisant comme si rien n'était un miracle, l'autre en faisant comme si tout était un miracle.
 
-   -- Albert Einstein
+   -- (attribué à Albert Einstein)
 
    Voir les montagnes comme des montagnes et l'eau comme de l'eau. Il n'y a rien d'extraordinaire là-dedans et c'est pourquoi c'est si extraordinaire. Dire que quelque chose est ordinaire est un blasphème envers l'Absolu
 

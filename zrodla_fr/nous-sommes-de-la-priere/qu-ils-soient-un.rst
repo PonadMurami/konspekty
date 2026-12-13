@@ -13,7 +13,7 @@ Le moment le plus important de la rencontre est son application - la tentative d
 Prière
 ======
 
-Le contenu de la prière avant la rencontre est laissé au discernement de l'animateur du groupe. Les rencontres précédentes commençaient par l'allumage d'une bougie. Lors de la rencontre d'aujourd'hui, nous n'introduisons pas cet élément. La bougie est un signe de la présence du Saint-Esprit parmi nous. Aujourd'hui, ce rôle sera rempli par l'Écriture Sainte.
+Le contenu de la prière avant la rencontre est laissé au discernement de l'animateur du groupe. D'habitude, nous commençons les rencontres par l'allumage d'une bougie. Lors de la rencontre d'aujourd'hui, nous n'introduisons pas cet élément. La bougie est un signe de la présence du Saint-Esprit parmi nous. Aujourd'hui, ce rôle sera rempli par l'Écriture Sainte.
 
 En commençant la prière, lisons le passage Jn 17, 20-26, puis posons l'Écriture Sainte au milieu de la table (comme nous le ferions avec une bougie).
 

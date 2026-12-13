@@ -27,7 +27,7 @@ Il y a un instant, nous avons fabriqué du papier à partir d'une pâte faite de
 
 *   Comment t'es-tu senti(e) pendant la fabrication du papier ? Te souviens-tu d'une autre situation de ta vie où tu as "reconstruit" quelque chose ?
 
-Pendant cette retraite, nous essayons de lutter pour la parole. Il y a énormément de mots dans notre vie - nous nous le sommes dit hier. Chercher les "mots que nous attendons" en ajoutant 200 nouvelles phrases à ce que nous entendons tous les jours ne servirait à rien. Une telle tactique ne ferait qu'épaissir la jungle de mots dans laquelle nous évoluons. Nous ne voulons pas en rajouter. Nous voulons changer ce qui est déjà là. C'est pour cela que nous allons lutter pendant cette rencontre.
+Pendant cette retraite, nous essayons de lutter pour la parole. Il y a énormément de mots dans notre vie - nous nous le sommes dit lors de la première rencontre. Chercher les "mots que nous attendons" en ajoutant 200 nouvelles phrases à ce que nous entendons tous les jours ne servirait à rien. Une telle tactique ne ferait qu'épaissir la jungle de mots dans laquelle nous évoluons. Nous ne voulons pas en rajouter. Nous voulons changer ce qui est déjà là. C'est pour cela que nous allons lutter pendant cette rencontre.
 
 Dieu est devenu Parole
 ======================
@@ -279,7 +279,7 @@ Nous lisons le prologue, c'est-à-dire une partie importante dans laquelle l'aut
 
 *   Comment ce récit se présente-t-il chez les autres évangélistes ?
 
-Lc 4, 1-13 - long récit. Scènes détaillées des tentations. Peu d'attention accordée à la scène du baptême elle-même.
+Lc 3, 21-22 ; 4, 1-13 - long récit. Scènes détaillées des tentations. Peu d'attention accordée à la scène du baptême elle-même.
 
 Mt 3, 13 - 4, 11 - long récit. Semblable à Lc. Récit du baptême développé.
 
@@ -295,7 +295,7 @@ Essayons de mettre en regard le premier et le dernier, le deuxième et l'avant-d
 
 *   Voyez-vous des éléments communs dans la première et la deuxième paire ? Soulignons-les
 
-*   Voyons-nous quelque chose de commun dans la troisième paire ? Regardons aussi dans la Bible les notes de ces deux passages. En plus, les deux passages citent pratiquement le même endroit du livre d'Isaïe !
+*   Voyons-nous quelque chose de commun dans la troisième paire ? Regardons aussi dans la Bible les notes de ces deux passages. En plus, les deux passages citent la même partie du livre d'Isaïe !
 
 *   Voyons-nous quelque chose de commun dans la quatrième paire ? Soulignons-le
 
@@ -304,7 +304,7 @@ Essayons de mettre en regard le premier et le dernier, le deuxième et l'avant-d
 Conclusion - la structure de ce prologue est :
    **A - B - C -D - E - D’ - C’ - B’ - A’**
 
-C et C’ sont en outre renforcés par le fait qu'ils citent le même endroit du livre d'Isaïe - ce qui montre une intention tout à fait délibérée de l'auteur.
+C et C’ sont en outre renforcés par le fait qu'ils citent la même partie du livre d'Isaïe - ce qui montre une intention tout à fait délibérée de l'auteur.
 
    Une voix proclame : « Dans le désert, préparez le chemin du Seigneur ; tracez droit, dans les terres arides, une route pour notre Dieu.
 

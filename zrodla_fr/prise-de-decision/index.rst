@@ -19,3 +19,4 @@ Description des retraites :
 .. toctree::
    quelles-decisions-prenons-nous.rst
    etapes-de-la-prise-de-decision-ce-qui-me-guide.rst
+   consequences-des-choix.rst

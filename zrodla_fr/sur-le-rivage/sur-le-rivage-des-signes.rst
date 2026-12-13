@@ -49,7 +49,7 @@ Quand nous sommes enfants, notre façon de percevoir la réalité est celle d'un
 
 Et à quoi ressemble ma foi sur une période plus courte ? Qu'est-ce qui travaille en moi en ce moment ? Qu'est-ce qui change en ce moment / a changé récemment ? Dans quels domaines cela “change-t-il” ?
 
-.. note:: Témoignage de l'animateur : comment il voit dans sa vie le rôle de la “lumière” et sa croissance, comme celle de la “vie”. La foi grandit portée par ces deux ailes. Quand il y a trop de lumière et que la vie boite, je suis plus proche des pharisiens. Quand je néglige de faire grandir le dialogue, ma foi risque la stagnation.
+.. note:: Témoignage de l'animateur : comment il voit dans sa vie le rôle de la “lumière” et sa croissance, comme celle de la “vie”. La foi grandit portée par ces deux ailes. Quand il y a trop de lumière et que la vie boite, je suis plus proche des pharisiens. Quand je néglige de faire grandir la lumière, ma foi risque la stagnation.
 
 Savoir décider dans la foi
 ==========================

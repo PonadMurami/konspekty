@@ -116,7 +116,7 @@ Faisons cet exercice (chacun pour soi). Écrivons sur une feuille une liste de c
 2. Le divorce n'existe pas dans l'Église
 3. Dieu est omniscient
 4. Il y a des fêtes, des mémoires et des solennités
-5. Les grandes solennités sont suivies d'une octave
+5. Noël et Pâques sont suivis d'une octave
 6. Pendant le Carême, on ne chante pas l'Alléluia
 7. ...
 

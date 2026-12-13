@@ -35,7 +35,7 @@ Toute la conversation commence par l'eau, c'est-à-dire par le besoin de satisfa
 
     Car ce même Dieu qui déclare n'avoir nul besoin de nous dire s'il a faim, n'a pas craint de mendier un peu d'eau à la Samaritaine. Il avait soif... Mais en disant "Donne-moi à boire", c'était l'amour de sa pauvre créature que le Créateur de l'univers réclamait. Il avait soif d'amour... Ah ! je le sens plus que jamais : Jésus est altéré.
 
-    -- Sainte Mère Teresa de Calcutta
+    -- Sainte Thérèse de l'Enfant-Jésus
 
 Le Christ montre à l'homme ses désirs. Comme il l'a fait avec la Samaritaine, il s'approche de chacun de nous et lui dit ce qu'il désire. Il suscite ainsi en nous des questions importantes sur ce que nous désirons nous-mêmes.
 

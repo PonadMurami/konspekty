@@ -46,11 +46,11 @@ Disposer sur la table des fiches avec des exemples de ce que l'on peut dire "sur
 +------------------+------------------------+------------+
 | WHATSAPP         | YOUTUBE                | INSTAGRAM  |
 +------------------+------------------------+------------+
-| FACEBOOK         | FACEBOOK               | CUISINE    |
+| FACEBOOK         | TIKTOK                 | CUISINE    |
 +------------------+------------------------+------------+
 | SNOWBOARD        | INFORMATIQUE           | FLEURS     |
 +------------------+------------------------+------------+
-| ÉCRITURE SAINTE  | LITURGIE               | LITURGIE   |
+| ÉCRITURE SAINTE  | LITURGIE               | MUSIQUE    |
 +------------------+------------------------+------------+
 | SILENTIUM SACRUM | RETRAITES              | BOWLING    |
 +------------------+------------------------+------------+
@@ -135,7 +135,7 @@ Rester en silence engendre le désir de la Parole. C'est l'attitude des auditeur
 Résumé
 ======
 
-Jésus sur la croix a souffert, a énormément souffert (parfois j'ai l'impression que ce mot est très galvaudé, que c'est si évident pour nous). Sa Passion a duré (sur la croix même) 3 heures. Découvrir l'humanité de Jésus aide à voir qu'être Dieu ne l'a pas du tout facilitée. Il ressentait chaque blessure exactement comme chacun de nous la ressentirait. Beaucoup se seraient sûrement évanouis déjà sur le chemin du Golgotha. Puisque Jésus ressentait comme nous tous les désirs et tous les besoins, il ressentait aussi la douleur comme nous. De la même manière... ou peut-être plus fort ? En tant que Dieu, il l'a fait consciemment, en acceptant pleinement la volonté du Père ; il savait que dans chaque blessure il y a le péché, notre péché. 180 minutes de passion, dont seulement environ 1 minute à prononcer des paroles. Combien ces paroles que Jésus nous a laissées doivent être importantes. (Nous faisons référence ici à la pensée de la conférence d'introduction). Elles sont importantes ; car tout comme il est allé consciemment à la croix, de même il savait ce qu'il voulait nous transmettre ; il savait ce qu'il voulait nous laisser, et c'est ce que nous voulons découvrir dans le temps qui est devant nous. Cependant, tout comme Jésus, sur la croix, s'est bien davantage tu qu'il n'a parlé, de même nous devons nous taire ; nous devons entrer dans le silence, qui est indispensable pour entendre ce que me dit la Croix, car, comme le dit Benoît XVI :
+Jésus sur la croix a souffert, a énormément souffert (parfois j'ai l'impression que ce mot est très galvaudé, que c'est si évident pour nous). Sa Passion a duré (sur la croix même), selon la tradition, environ 3 heures. Découvrir l'humanité de Jésus aide à voir qu'être Dieu ne l'a pas du tout facilitée. Il ressentait chaque blessure exactement comme chacun de nous la ressentirait. Beaucoup se seraient sûrement évanouis déjà sur le chemin du Golgotha. Puisque Jésus ressentait comme nous tous les désirs et tous les besoins, il ressentait aussi la douleur comme nous. De la même manière... ou peut-être plus fort ? En tant que Dieu, il l'a fait consciemment, en acceptant pleinement la volonté du Père ; il savait que dans chaque blessure il y a le péché, notre péché. Environ 180 minutes de passion, dont seulement environ 1 minute à prononcer des paroles. Combien ces paroles que Jésus nous a laissées doivent être importantes. (Nous faisons référence ici à la pensée de la conférence d'introduction). Elles sont importantes ; car tout comme il est allé consciemment à la croix, de même il savait ce qu'il voulait nous transmettre ; il savait ce qu'il voulait nous laisser, et c'est ce que nous voulons découvrir dans le temps qui est devant nous. Cependant, tout comme Jésus, sur la croix, s'est bien davantage tu qu'il n'a parlé, de même nous devons nous taire ; nous devons entrer dans le silence, qui est indispensable pour entendre ce que me dit la Croix, car, comme le dit Benoît XVI :
 
     Nous avons plutôt le sentiment que, dans l'excès de paroles, c'est l'essentiel qui a manqué : l'entrée dans le silence de Jésus, d'où naissent Ses paroles. Si nous ne parvenons pas à entrer dans Son silence, nous n'écouterons les paroles que superficiellement et nous ne les comprendrons pas vraiment.
 

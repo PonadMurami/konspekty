@@ -63,7 +63,7 @@ Nous pouvons vivre l'amour dans des choses aussi simples que la lecture de diff�
 .. image:: wyp2.*
    :align: center
 
-[TRADUCTION] Bien que nous n'ayons pas tous les outils nécessaires, ceux que nous avons nous permettront de réduire le réchauffement climatique de 2 degrés Celsius. Si nous voulons éviter une catastrophe à l'échelle mondiale, nous devons faire de cette tâche notre priorité.
+[TRADUCTION] Nous avons une partie, mais pas la totalité, des outils nécessaires pour limiter le réchauffement climatique à moins de 2 degrés Celsius. Nous devons faire de combler cette lacune notre priorité.
 
 **Message numéro 3**
 

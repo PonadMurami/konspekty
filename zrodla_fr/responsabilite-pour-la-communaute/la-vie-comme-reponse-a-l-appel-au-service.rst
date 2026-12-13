@@ -8,7 +8,7 @@ Introduction (pas) seulement pour l'animateur
 
     Chaque créature dit et est appelée à exprimer un aspect particulier de la pensée de Dieu. C'est là qu'elle trouve son nom et son identité, qu'elle affirme et qu'elle met en sécurité sa liberté et son originalité
 
-    --  Jean-Paul II -- *Document final du Congrès sur les vocations à Rome*
+    -- *Nouvelles vocations pour une nouvelle Europe* (document final du Congrès sur les vocations en Europe, Rome 1997)
 
 Pour commencer, il vaut la peine de citer quelques passages qui nous éclaireront un peu sur ce dont nous allons parler. Il vaut bien sûr la peine de les utiliser pendant la rencontre. L'animateur doit les avoir médités à l'avance : c'est la base qui nous donnera de l'assurance sur ce thème.
 

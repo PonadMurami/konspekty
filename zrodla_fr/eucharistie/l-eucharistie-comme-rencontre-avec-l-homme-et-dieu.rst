@@ -78,7 +78,7 @@ Les participants peuvent compléter cette liste !!!
 
     * Dans les relations entre les hommes domine aujourd'hui un regard analytique, réducteur et dérivatif. Il est analytique — ou plutôt pseudo-analytique — parce qu'il traite tout l'être corporel et spirituel comme composé, et donc décomposable ; (...) Ce regard est réducteur, parce qu'il veut ramener la diversité de la personne (...) à des structures schématiques qui se répètent partout.
 
-**L'animateur DOIT ABSOLUMENT modifier ces DEUX dernières citations s'il le juge utile pour le groupe !!!**
+**L'animateur peut simplifier ces DEUX dernières citations s'il le juge utile pour le groupe !!!**
 
 À la recherche de la Rencontre
 ===============================

@@ -118,7 +118,7 @@ L'Évangile ne parle pas de miracles, mais de relations. C'est pourquoi Jésus, 
 
 .. note:: C'est un moment clé de la rencontre. Si nous n'y croyons pas, pourquoi avoir des acteurs au Théâtre Rozrywki de Chorzów au lieu de regarder toutes les retransmissions de Broadway ? Si nous n'y croyons pas, pourquoi chanter nous-mêmes des cantiques à l'église au lieu de passer des mp3, etc. ?
 
-- Crois-tu que ton récit, ici et maintenant, servira mieux le salut des autres participants de la retraite que de leur passer des enregistrements de « meilleurs orateurs » (par exemple Langusta na Palmie, Zielone Pastwisko) ?
+- Crois-tu que ton récit, ici et maintenant, servira mieux le salut des autres participants de la retraite que de leur passer des enregistrements de « meilleurs orateurs » (par exemple Langusta na palmie, Zielone Pastwisko) ?
 
 .. centered:: Dans le christianisme, la réponse « moyenne » du frère ou de la sœur d'à côté vaut bien mieux que la réponse brillante d'un professeur inaccessible : le christianisme, c'est la relation !
 

@@ -23,7 +23,7 @@ Ce passage doit s'accomplir au cours de cette rencontre presque sans qu'on s'en 
 
 **Pour cette rencontre, apporte** les « fiches de travail Awinu ». Il t'en faut 5 par participant de ton groupe.
 
-.. note:: Les fiches seront probablement à retirer auprès de l'équipe d'impression directement pendant la retraite. On y trouvera ce qui apparaît au point 4 du schéma.
+.. note:: Les fiches seront probablement à retirer auprès de l'équipe d'impression directement pendant la retraite. On y trouvera ce qui apparaît dans la partie « Awinu » du schéma.
 
 S'arrêter et nommer le bien
 ===========================

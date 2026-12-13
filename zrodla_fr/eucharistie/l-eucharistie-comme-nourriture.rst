@@ -105,7 +105,7 @@ L'Eucharistie ne peut pas être la source et le sommet de la vie du chrétien, s
 
     Dans l'Eucharistie, contrairement à tout autre sacrement, le mystère [de la communion] est si parfait qu'il conduit au sommet de tous les biens : c'est ici que tout désir trouve son terme, car ici nous recevons Dieu et Dieu entre en union parfaite avec nous.
 
-    -- Jean-Paul II
+    -- Nicolas Cabasilas (cité par Jean-Paul II, Ecclesia de Eucharistia, 34)
 
 **Voilà précisément ce que signifie : l'Eucharistie est le sommet de la vie du chrétien, car en elle se réalise le plus grand désir du chrétien : il s'unit à Dieu.**
 

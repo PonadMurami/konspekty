@@ -113,9 +113,9 @@ La question des rencontres et des Rencontres
 
 Après tout ce que nous nous sommes dit, pouvons-nous établir une définition de ces deux mots, apparemment similaires, mais pourtant différents ? En quoi une rencontre diffère-t-elle d'une Rencontre ? Une aide pour cela sera...
 
-...la présentation de la définition de rencontre du dictionnaire internet (http://www.sjp.pl/spotkanie) présentée en 4 points :
+...la présentation de la définition du verbe « rencontrer » du dictionnaire internet (http://www.sjp.pl/spotkanie) présentée en 4 points (la rencontre, c'est le fait de rencontrer) :
 
-   | rencontre
+   | rencontrer
    | 1. tomber sur quelqu'un ou quelque chose, se voir avec quelqu'un ;
    | 2. faire connaissance avec quelqu'un ;
    | 3. trouver quelque chose quelque part ;
@@ -165,7 +165,7 @@ Toute cette situation vient de ce que chez les apôtres "est ressorti" le désir
 
    -- Ga 2,11-15
 
-Paul s'exprime durement dans la lettre. Il est très en colère contre Pierre - contre celui qui a été choisi, distingué du groupe des douze. Qu'a pu penser Pierre - que celui qui venait à peine de se convertir allait lui faire la leçon ? À lui qui avait connu Jésus personnellement et qui, comble du comble, avait été choisi par lui pour guider l'Église ? Oh non ! Mais...il a accepté ces reproches, il s'est avéré que Paul avait raison - d'ailleurs, déjà au concile de Jérusalem (Ac 15), on s'était rallié à sa position. Il a su accepter la critique.
+Paul s'exprime durement dans la lettre. Il est très en colère contre Pierre - contre celui qui a été choisi, distingué du groupe des douze. Qu'a pu penser Pierre - que celui qui autrefois persécutait l'Église allait lui faire la leçon ? À lui qui avait connu Jésus personnellement et qui, comble du comble, avait été choisi par lui pour guider l'Église ? Oh non ! Mais...il a accepté ces reproches, il s'est avéré que Paul avait raison - d'ailleurs, déjà au concile de Jérusalem (Ac 15), on s'était rallié à sa position. Il a su accepter la critique.
 
    Quelque temps après, Paul dit à Barnabé : « Retournons donc visiter les frères en chacune des villes où nous avons annoncé la parole du Seigneur, pour voir où ils en sont. » Barnabé voulait emmener aussi Jean appelé Marc. Mais Paul n'était pas d'avis d'emmener cet homme, qui les avait quittés à partir de la Pamphylie et ne les avait plus accompagnés dans leur tâche. L'exaspération devint telle qu'ils se séparèrent l'un de l'autre. Barnabé emmena Marc et s'embarqua pour Chypre. Paul, lui, choisit pour compagnon Silas et s'en alla, remis par les frères à la grâce du Seigneur.
 
@@ -174,7 +174,7 @@ Paul s'exprime durement dans la lettre. Il est très en colère contre Pierre - 
 Dispute prosaïque. Mais il vaut la peine de souligner ici comment Paul et Barnabé s'en sont sortis - parfois il vaut mieux se séparer, pour ne pas envenimer la situation. Il y avait un conflit, "l'exaspération devint telle", mais ils ne se sont pas tués de colère - ils ont trouvé une solution.
 
 NOUS ALLONS VERS LA CONCLUSION...
-   * Ces situations nous font prendre conscience que les Apôtres n'étaient pas parfaits. Mais aussi que nous aujourd'hui comme membres ou futurs membres de communautés ne le serons pas non plus. Et ce n'est pas du tout de cela qu'il s'agit. L'essentiel est DE S'EN RENDRE COMPTE ET DE L'ACCEPTER. Les conflits et les difficultés entraînent certes diverses choses douloureuses : on se vexe, on est persuadé de ne plus être en mesure de trouver un langage commun avec quelqu'un. Mais dans ces histoires Jésus nous laisse aussi des indications sur comment faire face à ce qui est après tout un élément inévitable de nos rencontres.
+   * Ces situations nous font prendre conscience que les Apôtres n'étaient pas parfaits. Mais aussi que nous aujourd'hui comme membres ou futurs membres de communautés ne le serons pas non plus. Et ce n'est pas du tout de cela qu'il s'agit. L'essentiel est DE S'EN RENDRE COMPTE ET DE L'ACCEPTER. Les conflits et les difficultés entraînent certes diverses choses douloureuses : on se vexe, on est persuadé de ne plus être en mesure de trouver un langage commun avec quelqu'un. Mais ces histoires nous laissent aussi des indications sur comment faire face à ce qui est après tout un élément inévitable de nos rencontres.
    * Et vraiment, **paradoxalement, il faut se réjouir du fait que quelque chose se passe, que c'est bien, mais aussi du fait que parfois c'est difficile et douloureux - Pourquoi ? - Parce que là il y a la vie, la vraie, pas à l'eau de rose**. Parfois il faut se disputer pour se rencontrer vraiment, pour apprendre quelque chose sur soi et sur les autres. Parfois il doit faire mal - car après tout la puissance donne toute sa mesure dans la faiblesse, même si humainement cela sonne étrange. Mais pour apprendre une telle joie il faut se convaincre soi-même que les rencontres difficiles, aussi dans la communauté, ce n'est pas une punition du Seigneur Dieu, mais une leçon pour chacun de nous et un pas vers la maturité - humaine et chrétienne.
 
 Nous rassemblons les contenus de toute la rencontre en un tout (on peut utiliser le résumé précédent ainsi que jeter un coup d'œil sur les objectifs de la rencontre et selon eux formuler quelques mots pour conclure). Je recommande de terminer par un tour, oral ou écrit, encourageant les participants à répondre à la question "Avec quoi je termine cette rencontre ?"

@@ -97,7 +97,7 @@ La simplicité n'est pas seulement une catégorie esthétique ou une préférenc
 - Dans quelle expérience de foi ai-je l'impression qu'il me sera le plus facile de trouver un "langage commun" avec la personne à côté de moi ?
 - Selon mon regard subjectif, qu'avons-nous en commun dans la foi à Ponad Murami ?
 
-Le Credo exprime cette recherche de ce que nous avons en commun dans la foi. C'est pourquoi aujourd'hui, dans le cadre de la Tente de la Rencontre, nous méditerons ce texte.
+Le Credo exprime cette recherche de ce que nous avons en commun dans la foi. C'est pourquoi demain, dans le cadre de la Tente de la Rencontre, nous méditerons ce texte.
 
 Application
 ===========

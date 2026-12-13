@@ -39,7 +39,7 @@ Lisons :
 
     « Le simple fait d'exister devrait avant tout nous émerveiller et nous remplir d'une immense gratitude envers Celui qui, d'une façon entièrement gratuite, nous a tirés du néant en prononçant notre nom. **Dès lors la perception que la vie est un don ne devrait pas seulement susciter une attitude de reconnaissance, mais elle devrait lentement suggérer la première grande réponse à la demande fondamentale de sens** : la vie est le chef-d'œuvre de l'amour créateur de Dieu et est en soi un appel à aimer : **don reçu qui tend par nature à devenir bien donné.** L'amour est le sens plénier de la vie. Dieu a tant aimé l'homme qu'il lui a donné sa propre vie et l'a rendu capable de vivre et d'aimer à la manière divine. »
 
-    -- Congrès européen sur les vocations, « Nouvelles vocations pour une nouvelle Europe »
+    -- « Nouvelles vocations pour une nouvelle Europe » (document final du Congrès sur les vocations en Europe, Rome 1997)
 
 * Au service de qui/de quoi voudrais-tu aujourd'hui consacrer ta vie ? Pourquoi ?
 
@@ -49,7 +49,7 @@ Lisons :
 
     « Tout comme la sainteté s'adresse à tous les baptisés en Jésus-Christ, de même **il existe une vocation spécifique pour tout vivant.** Et, de même que la première est enracinée dans le Baptême, la seconde est liée au simple fait d'exister. La vocation est la pensée providentielle du Créateur sur chaque créature, elle est son idée-projet, comme un rêve qui tient à cœur à Dieu parce que la créature lui tient à cœur. **Dieu le Père veut qu'elle soit différente et spécifique pour chaque vivant. L'être humain, en effet, est « appelé » à la vie et, quand il vient à la vie, il porte et retrouve en lui l'image de Celui qui l'a appelé.** »
 
-    -- Congrès européen sur les vocations, « Nouvelles vocations pour une nouvelle Europe »
+    -- « Nouvelles vocations pour une nouvelle Europe » (document final du Congrès sur les vocations en Europe, Rome 1997)
 
 .. note:: Ne manquons pas ce moment - ici nous arrivons au concret. De cela peut dépendre toute la valeur de cette retraite. C'est un moment de vérification en quelque sorte, et le « dernier appel » pour que nous essayions d'aider une fois de plus les participants à vivre la retraite.
 
@@ -112,7 +112,7 @@ Lisons le dernier fragment :
 
     « **Font encore partie de cette culture des vocations la capacité à rêver et à désirer en grand,** la stupeur qui permet d'apprécier la beauté et de la choisir pour sa valeur intrinsèque, parce qu'elle rend la vie belle et vraie, l'altruisme qui n'est pas seulement solidarité dans l'urgence, mais qui naît de la découverte de la dignité de chaque frère. À la culture de la distraction, qui risque de perdre de vue et d'annuler les interrogations sérieuses dans la surabondance des mots, il faut opposer une culture capable de retrouver le courage et le goût des grandes questions, celles qui ont trait à l'avenir. »
 
-    -- Congrès européen sur les vocations, « Nouvelles vocations pour une nouvelle Europe »
+    -- « Nouvelles vocations pour une nouvelle Europe » (document final du Congrès sur les vocations en Europe, Rome 1997)
 
 * Quelles craintes as-tu liées au fait d'« être pour » ?
 
