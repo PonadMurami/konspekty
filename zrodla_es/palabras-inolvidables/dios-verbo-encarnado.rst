@@ -127,7 +127,7 @@ Todos escuchamos las mismas palabras de Dios. Cada uno de nosotros vive en el mi
 
 **Ejercicio**
 
-.. note:: Este ejercicio no es más que un Vasteras avanzado con un toque artístico ;)
+.. note:: Este ejercicio no es más que un Västerås avanzado con un toque artístico ;)
 
 Intentaremos preparar ahora un "mapa de palabras". Cada uno de vosotros recibirá el mismo fragmento de texto. Intentaremos reescribirlo, pero "a nuestra manera" - cambiándolo gráficamente, pero sin cambiarle el contenido.
 

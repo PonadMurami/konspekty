@@ -24,7 +24,7 @@ Comenzamos preguntando a los participantes si alguna de las lecturas escuchadas 
 
 Luego pedimos que cada uno elija precisamente esa lectura que de alguna manera más le atrae. Queremos mirarla más de cerca. Estar un momento con esa Palabra. Considerarla e incluso "tocarla". Experimentarla. Se puede hacer de varias maneras. Ahora queremos presentar algunas de ellas.
 
-**Método Vasteras**
+**Método Västerås**
 
 Este método consiste en leer un fragmento dado y marcar en él los pensamientos que:
 
