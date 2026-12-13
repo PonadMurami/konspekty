@@ -6,14 +6,14 @@ Spotkanie 1. - Choć goni nas czas
 Cele
 ====
 
-Ukazanie wartości czasu, podkreślenie jego roli, zrozumienie jego wpływu i~działania. Zaczynając od jego roli w~‘codziennym’ życiu, przechodząc przez znaczenie czasu w~Kościele. Uczestnicy powinni być świadomi, że czas umożliwia Nam rozwój poprzez podejmowanie decyzji i~zmiany w~życiu.
+Ukazanie wartości czasu, podkreślenie jego roli, zrozumienie jego wpływu i~działania. Zaczynając od jego roli w~‘codziennym’ życiu, przechodząc przez znaczenie czasu w~Kościele. Uczestnicy powinni być świadomi, że czas umożliwia nam rozwój poprzez podejmowanie decyzji i~zmiany w~życiu.
 
 Wskazówki dla animatora
 =======================
 
-Ten konspekt jest dosyć krótki, a~zarazem treściwy. Ważne, żeby nie była to tylko pogadanka o~różnych definicjach czasu - chcemy poznać jego realny wpływ i~działanie. Obawy: traktowanie konspektu nie jako całości, lecz jak zbiór punktów, które po kolei trzeba odbębnić. Z~racji na ograniczony czas, postaraj się zachować dynamiczną płynność tego spotkania. Poniżej znajduje się sugestia/propozycja jego przeprowadzenia. Jeżeli się coś Ci nie leży, pogubisz się, itd. patrz na cel spotkania. Może się zdarzyć, że odpowiedzi uczestników nie będą się zgadzać z~“oczekiwanymi”, można ich lekko naprowadzić, ale nie wymuszać naszego toku myślenia.
+Ten konspekt jest dosyć krótki, a~zarazem treściwy. Ważne, żeby nie była to tylko pogadanka o~różnych definicjach czasu - chcemy poznać jego realny wpływ i~działanie. Obawy: traktowanie konspektu nie jako całości, lecz jak zbiór punktów, które po kolei trzeba odbębnić. Z~racji na ograniczony czas, postaraj się zachować dynamiczną płynność tego spotkania. Poniżej znajduje się sugestia/propozycja jego przeprowadzenia. Jeżeli coś Ci nie leży, pogubisz się itd., patrz na cel spotkania. Może się zdarzyć, że odpowiedzi uczestników nie będą się zgadzać z~“oczekiwanymi”, można ich lekko naprowadzić, ale nie wymuszać naszego toku myślenia.
 
-W konspektach niektóre rozdziały mają w~nawiasie zaznaczony orientacyjny czas trwania tego punktu spotkania. Jest to tylko i~wyłącznie sugestia autora konspektu - animator będąc na spotkaniu i~widząc jego rozwój najlepiej dostosuje akcenty czasowe.
+W konspektach niektóre rozdziały mają w~nawiasie zaznaczony orientacyjny czas trwania tego punktu spotkania. Jest to tylko i~wyłącznie sugestia autora konspektu - animator, będąc na spotkaniu i~widząc jego rozwój, najlepiej dostosuje akcenty czasowe.
 
 Modlitwa
 ========
@@ -35,7 +35,7 @@ Krótkie zapoznanie się z~grupą:
 
 W tym momencie można zadać pytanie:
 
-* Czy ktoś z~Was ma zegarek? Jeśli tak, dlaczego? (Bo ładnie wygląda, żeby się nie spóźnić, żeby wiedzieć jaka jest godzina- czyli generalnie być świadomym czasu.)
+* Czy ktoś z~Was ma zegarek? Jeśli tak, dlaczego? (Bo ładnie wygląda, żeby się nie spóźnić, żeby wiedzieć, jaka jest godzina - czyli generalnie być świadomym czasu.)
 
 * Co to znaczy być świadomym czasu? Czy dotyczy tylko znajomości aktualnej godziny?
 
@@ -52,13 +52,13 @@ Czym jest czas?
 
 * Co to znaczy “dużo czasu”?
 
-* Kiedy jest Ci się łatwiej do czegoś zorganizować? (Bierzesz się za robotę od razu, czy czekasz na moment, kiedy czas Cię trochę pogodni? Np. nauka do egzaminu)
+* Kiedy jest Ci łatwiej się do czegoś zorganizować? (Bierzesz się za robotę od razu, czy czekasz na moment, kiedy czas Cię trochę pogoni? Np. nauka do egzaminu)
 
-* Jak wygląda Twój szacunek do własnego i~cudzego czasu? Czy można go mniej lub bardziej szanować (np. Tydzień przed, a~dzień przed egzaminem)? Od czego to zależy?
+* Jak wygląda Twój szacunek do własnego i~cudzego czasu? Czy można go mniej lub bardziej szanować (np. tydzień przed, a~dzień przed egzaminem)? Od czego to zależy?
 
 * Dlaczego czas jest dla nas tak ważny?
 
-* Jaką rolę czas odgrywa w~Kościele? (np. w~kontekście roku liturgicznego - wyznacza poszczególne okresy; liturgia godzin- celebrowanie czasu; święta wyznaczają upływ czasu; Kościół czeka na koniec czasu.)
+* Jaką rolę czas odgrywa w~Kościele? (np. w~kontekście roku liturgicznego - wyznacza poszczególne okresy; liturgia godzin - celebrowanie czasu; święta wyznaczają upływ czasu; Kościół czeka na koniec czasu.)
 
 Kościół mierzy czas bardzo skrupulatnie - to znaczy, że jest to bardzo ważne. Dochodzimy do wniosku, że czas ma duże znaczenie. Co za tym idzie: czas drugiej osoby i~mój jest ważny. Ze względu na to, powinniśmy go szanować, doceniać i~dbać o~jego dobre wykorzystanie. Można dodatkowo zapytać/zapisać w~notatniku:
 
@@ -73,9 +73,9 @@ Czas umożliwia zmianę
 
 * Jak kiedyś mierzono czas?
 
-    - Gnomon. Wynaleziony prawdopodobnie przez chińczyków. Ok. 2500r. p.n.e. Stanowił pionowo ustawiony słup lub pręt, u~podstawy którego oznaczano godziny. Przesuwający się w~ciągu dnia cień pełnił rolę wskazówki.
-    - Zegar Wodny. Skonstruowany przez Egipcjan. Był urządzeniem prostym, a~zarazem niedokładnym. Składało się z~naczynia napełnionego wodą, z~którego poprzez otwór denny wyciekała woda.
-    - Klepsydra. Wynaleźli Grecy. Był oparty na tej samej zasadzie co zegar wodny w~którym miejsce wody zajął piasek. Odznaczał się on większą precyzją.
+    - Gnomon. Wynaleziony prawdopodobnie przez Chińczyków. Ok. 2500 r. p.n.e. Stanowił pionowo ustawiony słup lub pręt, u~podstawy którego oznaczano godziny. Przesuwający się w~ciągu dnia cień pełnił rolę wskazówki.
+    - Zegar wodny. Skonstruowany przez Egipcjan. Był urządzeniem prostym, a~zarazem niedokładnym. Składał się z~naczynia napełnionego wodą, z~którego poprzez otwór denny wyciekała woda.
+    - Klepsydra. Wynaleźli Grecy. Była oparta na tej samej zasadzie, co zegar wodny, w~którym miejsce wody zajął piasek. Odznaczała się ona większą precyzją.
 
 * Na podstawie czego był mierzony? Co umożliwia czas? (Zmianę)
 
@@ -86,7 +86,7 @@ Apokalipsa! Zmiana poprzez decyzję
 
 .. note:: ~15 minut
 
-Jedną z~ważnych cech świata jest to, że istnieje w~nim czas. Czas płynie tylko na naszym świecie, Niebo jest poza nim. Przed chwilą powiedzieliśmy, że Kościół czeka na koniec czasu tzn. czeka na Niebo, bo to miejsce poza czasem. A~jak czas się skończy, to innej opcji nie ma. Przedstawmy prostą charakterystykę porównawczą Nieba i~Ziemi.
+Jedną z~ważnych cech świata jest to, że istnieje w~nim czas. Czas płynie tylko na naszym świecie, Niebo jest poza nim. Przed chwilą powiedzieliśmy, że Kościół czeka na koniec czasu, tzn. czeka na Niebo, bo to miejsce poza czasem. A~jak czas się skończy, to innej opcji nie ma. Przedstawmy prostą charakterystykę porównawczą Nieba i~Ziemi.
 
 Niebo (poza czasem): bez grzechów, nieskończone szczęście, nie przemija - **miejsce idealne**.
 Ziemia (czas): grzech, kataklizmy, wojny, nienawiść, przemoc, oprócz tego istnieją też jakieś pozytywy, ale dochodzimy do tego, że... - **nie jest idealne**.
@@ -97,7 +97,7 @@ Przeczytajmy:
 
     -- Koh 3,1-11
 
-Prosimy uczestników aby wypisali/wymienili z~tekstu wszystkie przeciwne sobie czasy (pierwszy jest tym, który chcemy zmienić). Następnie prosimy aby wyjaśnili jakie kroki trzeba podjąć, co musi się stać, aby zaszła taka zmiana.
+Prosimy uczestników, aby wypisali/wymienili z~tekstu wszystkie przeciwne sobie czasy (pierwszy jest tym, który chcemy zmienić). Następnie prosimy, aby wyjaśnili, jakie kroki trzeba podjąć, co musi się stać, aby zaszła taka zmiana.
 
 np. czas umierania → czas rodzenia (np. porzucić stare myślenie na rzecz nowej idei - podjąć decyzję)
 
@@ -109,7 +109,7 @@ Zmiana wymaga decyzji. Jeżeli motyw z~decyzją się nie pojawi: Przytyło Ci si
 
 * Jakie rzeczy wymagają zmian?
 
-Jeżeli coś wymaga zmiany, to z~definicji nie jest idealne. Jeżeli na ziemi jest czas, a~czas umożliwia zmiany to znaczy, że coś tej zmiany wymaga.
+Jeżeli coś wymaga zmiany, to z~definicji nie jest idealne. Jeżeli na ziemi jest czas, a~czas umożliwia zmiany, to znaczy, że coś tej zmiany wymaga.
 
 Podsumowanie - dojrzewanie przez zmianę
 =======================================
@@ -153,21 +153,21 @@ Przeczytajmy:
     | I~wspieraj pracę rąk naszych,
     | wspieraj dzieło rąk naszych!
 
-    --  Ps 90,4-17
+    -- Ps 90,4-17
 
 * Co wg autora gwarantuje osiągnięcie mądrości serca? (Liczenie dni naszych - czas, świadomość czasu)
 
 * Czy zamiast “mądrość serca” możemy wstawić “dojrzałość”? Jak to rozumieć?
 
-* Czy mogę powiedzieć “Od dziś się nie starzeje.”? (Nie, każdy jest uzależniony od czasu. Pobyt na ziemi jest drogą, w~której każdy uczestniczy.)
+* Czy mogę powiedzieć “Od dziś się nie starzeję.”? (Nie, każdy jest uzależniony od czasu. Pobyt na ziemi jest drogą, w~której każdy uczestniczy.)
 
 .. centered:: czas: decyzja → zmiana → dojrzewanie
 
-Pobyt na ziemi, to niezłe pole do popisu. Dostajemy możliwość zmiany czegoś na lepsze, dojrzewania - nie zmienia się czegoś co jest idealne. Z~góry nie jesteśmy idealni, wylądowaliśmy w~świecie, który daje możliwość zmian. Ale nie mamy przez to buczeć, tylko brać się do roboty. Można poprosić każdego uczestnika o~podsumowanie jednym zdaniem/podzielenie się tym co najbardziej do niego przemówiło.
+Pobyt na ziemi to niezłe pole do popisu. Dostajemy możliwość zmiany czegoś na lepsze, dojrzewania - nie zmienia się czegoś, co jest idealne. Z~góry nie jesteśmy idealni, wylądowaliśmy w~świecie, który daje możliwość zmian. Ale nie mamy przez to buczeć, tylko brać się do roboty. Można poprosić każdego uczestnika o~podsumowanie jednym zdaniem/podzielenie się tym, co najbardziej do niego przemówiło.
 
 Modlitwa + zastosowanie
 =======================
 
 Miejsca, płaszczyzny, przestrzenie w~mojej relacji z~Bogiem, na które poświęcam za mało czasu - konkretnie je nazwać. Co konkretnie mogę zrobić na tych rekolekcjach, aby to naprawić - zapisać postanowienie do notatników.
 
-Modlitwa zawierzenia. Chcemy oddać Bogu cały czas rekolekcji, powierzamy nasze intencje, to wszystko co w~nas siedzi. Prosimy, aby to On nas przemieniał i~umożliwiał podejmowanie trudnych decyzji.
+Modlitwa zawierzenia. Chcemy oddać Bogu cały czas rekolekcji, powierzamy nasze intencje, to wszystko, co w~nas siedzi. Prosimy, aby to On nas przemieniał i~umożliwiał podejmowanie trudnych decyzji.
