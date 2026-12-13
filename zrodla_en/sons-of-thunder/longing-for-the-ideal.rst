@@ -7,13 +7,13 @@ Goals
 =====
 
 1. Getting to know the group participants, forming a community.
-2. Naming things that one wants to work on.
-3. Introduction of the concept of evangelical radicalism and dispelling potential bad associations related to it.
+2. Naming the things one wants to work on.
+3. Introducing the concept of Gospel radicalism and dispelling any negative associations it may have.
 
 Tips for the Animator
 =====================
 
-We are starting a retreat today, the strength of which does not rely on new content but on tenacity, sincerity, and clarity. Whether we succeed in achieving the goal on Sunday depends on whether you introduce an "atmosphere" of desire for change rather than knowledge from the first minutes of the meeting. The retreat takes place in a small group - you lead it and give the participants a testimony of being a Son of Thunder. All points around the so-called "common" are only an aid in your action. Be with the group always, talk to them during free time, do not avoid important topics, provoke individual conversations. You only have a few hours from now to get to know them! As an animator, allow yourself to focus almost entirely on your group and trust the animators from specialized diaconias to handle the rest. In the intention of this retreat, you are the key person after God at this retreat for your group - you are their animator.
+Today we begin a retreat whose strength lies not in new content but in persistence, sincerity, and clarity. Whether we reach our goal on Sunday depends on whether, from the very first minutes of the meeting, you create an "atmosphere" of desire for change rather than for learning. The retreat takes place in the small group - you lead it and give the participants a witness of what it means to be a Son of Thunder. All the so-called "common" points around it are only a help in this work of yours. Always be with the group, talk to them in free time, do not avoid important topics, seek out one-to-one conversations. From now on you only have a few hours to get to know them! As an animator, allow yourself to focus almost entirely on your group, and trust the animators from the specialised diakonias to take care of the rest. As this retreat is conceived, you are, after God, the key person at this retreat for your group - you are their animator.
 
    | To wash thoughts from defeats, disappointments, regrets.
    | Shake off victories and cleanse them from wrongs.
@@ -31,26 +31,26 @@ Prayer
 
 .. note:: ~5 minutes
 
-Prayer to the Holy Spirit for the gift of openness and standing in His light. Let us also ask for the courage to look at our lives and faith and see them as they are, and not at our ideas about them. It is also worth expanding the prayer with an element of request for a good experience of the retreat for the whole community (you can choose one of the groups in particular - in this case, before the meeting, animators must figure out who is praying for whom).
+A prayer to the Holy Spirit for the gift of openness and of standing in his light. Let us also ask for the courage to look at our lives and our faith and see them as they really are, not as we imagine them. It is also worth extending the prayer to ask that the whole community may live this retreat well (you can pray especially for one of the other groups - in that case the animators must agree before the meeting who prays for whom).
 
 Introduction to the Meeting
 ===========================
 
 .. note:: ~10 minutes
 
-At the beginning of the meeting, we must get to know each other. We will use the "unfinished sentences" method for this. The animator hands each participant a card with 10 sentences (see attachment). Then everyone signs their card and completes the sentences. We inform that what we write will be presented to others. Then everyone presents their answers, and the group asks everyone questions about one thing to expand on. For the animator, this is a chance to catch the first information about their participants.
+At the beginning of the meeting, we must get to know each other. We will use the "unfinished sentences" method for this. The animator hands each participant a sheet with 10 sentences (see the attachment). Everyone then writes their name on the sheet and completes the sentences. We let them know that what they write will be shared with the others. Then everyone presents their answers, and the group asks each person to expand on one thing. For the animator, this is a chance to pick up the first information about the participants.
 
-* I value in others...
+* What I value in others is...
 * I smile when...
-* In personal life I desire...
+* In my personal life I want...
 * My character...
-* In people I am irritated by...
+* What irritates me in people is...
 * My weak points are...
 * My strong points are...
-* In the first place for me is...
-* For nothing in the world will I give up...
+* What comes first for me is...
+* Not for anything in the world will I give up...
 
-After performing the exercise, the animator can ask:
+After the exercise, the animator can ask:
 
 * Which sentence was easiest for you to complete?
 
@@ -61,114 +61,114 @@ Beautiful World
 
 .. note:: ~10 minutes
 
-Do we live in an ideal world? Surely the first answer that comes to mind is "no!". However, what makes our world imperfect?
+Do we live in an ideal world? Probably the first answer that comes to mind is "no!". But what makes our world less than ideal?
 
-Let everyone create a list of 10 things that would need to be removed in people's lives to make the world better.
-
-* What did you write down?
-
-* Which two of these matters are most important and why?
-
-* What would you need to realize a given point?
-
-But let's not look only negatively! Maybe instead of removing, something needs to be added? Let everyone create a list of 10 things that would need to be introduced in people's lives to make the world better.
+Let everyone make a list of 10 things that would have to be removed from people's lives to make the world better.
 
 * What did you write down?
 
-* Which two of these matters are most important and why?
+* Which two of these are the most important and why?
 
-* What would you need to realize a given point?
+* What would you need to carry out a given point?
 
-Honestly looking, how many of these things we wrote down concern only "others" and not us?
+But let's not look only at the negative! Maybe instead of removing something, we need to add something? Let everyone make a list of 10 things that would have to be brought into people's lives to make the world better.
+
+* What did you write down?
+
+* Which two of these are the most important and why?
+
+* What would you need to carry out a given point?
+
+Looking at it honestly, how many of the things we wrote down concern only "others" and not us?
 
 Longing of the Heart
 ====================
 
 .. note:: ~15 minutes.
 
-There are a lot of unpleasant things in the world for arbitrary reasons like weather. They can cause discomfort. But we are separated from the vision of a beautiful world much more by human behavior. Not only the behavior of "that other person, my neighbor", but also myself. On the other hand, there is a desire for good in us! Why then do we fail?
+There are plenty of unpleasant things in the world caused by things beyond our control, like the weather. They can make us uncomfortable. But what separates us from the vision of a beautiful world far more is human behavior. Not only the behavior of "that other person, my neighbor", but also my own. And yet there is a desire for good in us! So why do we fail?
 
-Perhaps someone said a moment ago that they would need 200 billion dollars. Well yes - we don't have them, so we fail. Perhaps someone said a moment ago that they would need the day to have 40h. Well yes - the day has only 24h, so we fail. Perhaps someone said a moment ago that they would have to be the president of the USA. Probably none of us is, so we fail. Perhaps someone said a moment ago that...
+Perhaps someone said a moment ago that they would need 200 billion dollars. Well yes - we don't have it, so we fail. Perhaps someone said a moment ago that they would need the day to have 40h. Well yes - the day has only 24h, so we fail. Perhaps someone said a moment ago that they would have to be the president of the USA. Probably none of us is, so we fail. Perhaps someone said a moment ago that...
 
-* Is such a situation close to you, that you dream of something, but you can find 100 reasons why there is no point in taking any actions to achieve it?
+* Do you know the situation where you dream of something, but can find 100 reasons why there is no point in doing anything to achieve it?
 
-* What do you long for in matters of your faith? (This can be a very difficult question. If it is to be asked at the meeting, the animator answers first.)
+* What do you long for when it comes to your faith? (This can be a very difficult question. If it is asked at the meeting, the animator answers first.)
 
 .. warning:: A very "serious" part of the meeting. Without naming these spaces, the rest of our retreat, no matter how beautifully it went, is defenseless.
 
-We wrote about the world. Let's write about ourselves now, this time we will not read it, it is for You. Let everyone write at least one thing they would like to be in their life and one thing they would like to get rid of. If someone does not complete the task within 2 minutes, let it become a task for today's silentium sacrum.
+We wrote about the world. Now let's write about ourselves; this time we will not read it out, it is for you. Let everyone write at least one thing they would like to have in their life and one thing they would like to get rid of. If someone does not finish within 2 minutes, let it become their task for today's silentium sacrum.
 
 Let's read:
 
-   For I know that nothing good dwells in me, that is, in my flesh. For I have the desire to do what is right, but not the ability to carry it out. For I do not do the good I want, but the evil I do not want is what I keep on doing. Now if I do what I do not want, it is no longer I who do it, but sin that dwells within me. So I find it to be a law that when I want to do right, evil lies close at hand. For I delight in the law of God, in my inner being, but I see in my members another law waging war against the law of my mind and making me captive to the law of sin that dwells in my members. Wretched man that I am! Who will deliver me from this body of death? Thanks be to God through Jesus Christ our Lord! So then, I myself serve the law of God with my mind, but with my flesh I serve the law of sin.
+   For I know that nothing good dwells within me, that is, in my flesh. I can will what is right, but I cannot do it. For I do not do the good I want, but the evil I do not want is what I do. Now if I do what I do not want, it is no longer I that do it, but sin which dwells within me. So I find it to be a law that when I want to do right, evil lies close at hand. For I delight in the law of God, in my inmost self, but I see in my members another law at war with the law of my mind and making me captive to the law of sin which dwells in my members. Wretched man that I am! Who will deliver me from this body of death? Thanks be to God through Jesus Christ our Lord! So then, I of myself serve the law of God with my mind, but with my flesh I serve the law of sin.
 
    -- Rom 7:18–25
 
-* Which verse of this fragment is closest to you? Why?
+* Which verse of this passage is closest to you? Why?
 
-* How do you react to such a spiritual law? What does it suggest regarding your path?
+* How do you respond to this spiritual law? What does it suggest about your path?
 
-* Where does this desire to do good come from in us?
+* Where does this desire in us to do good come from?
 
 "I Will Never Be Like..."
 =========================
 
 .. note:: ~15 minutes
 
-If someday some good friend of yours wrote such an entry in their diary/blog:
+Suppose a good friend of yours wrote this entry in their diary/blog one day:
 
-   I feel that all this is too difficult for me, that it exceeds my strength and capabilities. I thought recently that evidently it is so, that in the Church there are strong individuals who can touch the stars and those for whom it is inaccessible. Great things are not for me, I should rather think realistically, after all, I will not be a second St. Paul. I admit that sometimes I simply feel like hiding under the quilt and cutting myself off from everything. **I am comfortable with what I have. At least I do not experience disappointments, and I know how painful they are**. When I call it humility, I feel better about it.
+   I feel that all this is too difficult for me, that it exceeds my strength and capabilities. Recently I thought that this must simply be how it is: in the Church there are strong individuals who can touch the stars, and others for whom that is out of reach. Great things are not for me; I should rather think realistically - after all, I will not be a second St. Paul. I admit that sometimes I simply feel like hiding under the covers and cutting myself off from everything. **I am comfortable with what I have. At least I do not experience disappointments, and I know how painful they are**. When I call it humility, I feel better about it.
 
-* How do you evaluate such an attitude?
+* What do you think of such an attitude?
 
 * What would you write to them in a comment?
 
-* Do you happen to suppress your dreams so as not to be disappointed? In matters of faith too?
+* Do you ever suppress your dreams so as not to be disappointed? In matters of faith too?
 
 .. note:: This is the place for the animator's testimony. Surely the title of this point is not alien to you. Tell the group about it. It is worth showing them that we experienced/experience the same dilemmas as they do.
 
-The Holy Scripture knows this style of thinking well. St. Paul distinguishes three types of people.
+Holy Scripture knows this way of thinking well. St. Paul distinguishes three types of people.
 
-1. Sensual man (relying solely on his senses - atheist)
-2. Carnal man (man on the way, fighting)
-3. Spiritual man (fully believing man)
+1. The natural man (relying solely on his senses - an atheist)
+2. The carnal man (a man on the way, struggling)
+3. The spiritual man (a man of full faith)
 
 Let's read:
 
-   For you are still of the flesh. For while there is jealousy and strife among you, are you not of the flesh and behaving only in a human way? For when one says, "I follow Paul," and another, "I follow Apollos," are you not being merely human?
+   For you are still of the flesh. For while there is jealousy and strife among you, are you not of the flesh, and behaving like ordinary men? For when one says, "I belong to Paul," and another, "I belong to Apollos," are you not merely men?
 
    -- 1 Cor 3:3-4
 
 * What does St. Paul rebuke the Corinthians for?
 
-The Corinthians focused more on who the person transmitting the Good News to them is, rather than on whom this teaching came from. They behaved therefore immaturely. They meant well! After all, they listened to the Good News! Despite this, imperfection crept into their lives. From our perspective, it is obvious and large, but for them at their stage of faith development it was not clear and St. Paul had to react.
+The Corinthians focused more on who was bringing them the Good News than on whom the teaching came from. So they were behaving immaturely. They meant well! After all, they were listening to the Good News! And yet imperfection crept into their lives. From our perspective it is obvious and serious, but for them, at their stage of growth in faith, it was not clear, and St. Paul had to respond.
 
-* How do you behave when despite good and sincere intentions something does not work out for you?
+* How do you behave when, despite good and sincere intentions, something does not work out for you?
 
-* Does an attitude of "I won't succeed, it's not for me" sometimes overwhelm you? How do you behave then?
+* Do you sometimes get caught up in an "I won't manage, it's not for me" attitude? How do you behave then?
 
 * Does St. Paul speak of the state of "carnality" as something normal and permanent? Why?
 
-Overgrowth
-==========
+Overwhelmed
+===========
 
 .. note:: ~10 minutes
 
-The challenges of our faith are enormous. When we look at them, we may have the impression that we are standing at the foot of a great peak of the Himalayas and have the task to climb there using a piece of rope and a worn and patched sack. What's more, not only we ourselves feel that we cannot meet the requirements. The entire community of the Church has been constantly searching for centuries for a way to best fulfill the task of our Master! We do not have simple answers. We do not have cheap solutions. There is no "good Church" button that needs to be pressed because during one of the breakdowns it just popped out nobody knows where it is located.
+The challenges of our faith are enormous. When we look at them, we may feel as if we were standing at the foot of a great Himalayan peak with the task of climbing it using a piece of rope and a worn-out, patched sack. What's more, we are not the only ones who feel we cannot meet the demands. The whole community of the Church has been searching for centuries for the best way to carry out the task our Master gave us! We have no simple answers. We have no cheap solutions. There is no "good Church" button to press - it popped off during one of the breakdowns, and nobody knows where it is now.
 
-One of the theologians of the Polish land wrote such words:
+One of the theologians of the Polish land wrote these words:
 
-   After many years of religious education, new generations of pagans, illiterates of religious life, at most infants in Christ, Christians living carnally, for whom the ideal of Christian life is only legends and biographies of saints from the Middle Ages or antiquity, are constantly growing up.
+   After many years of religious education, new generations keep growing up who are pagans, illiterates in religious life, at most infants in Christ, Christians living according to the flesh, for whom the ideal of Christian life is nothing but legends and lives of saints from the Middle Ages or antiquity.
 
    -- Fr. Franciszek Blachnicki
 
-* Do you think this is true? How could this be verified?
+* Do you think this is true? How could it be verified?
 
-* What can You do about it?
+* What can you do about it?
 
 * What can we do about it?
 
-In the Church, the biggest changes start with oneself. The mission overwhelms us, but this does not justify our decision to resign from it. We are fighting for people who will try with all their strength to become mature Christians. That is why we are on a retreat called "Sons of Thunder".
+In the Church, the greatest changes begin with oneself. The mission is beyond us, but that does not justify a decision to give it up. We are fighting for people who will try with all their strength to become mature Christians. That is why we are on a retreat called "Sons of Thunder".
 
 .. warning:: Animator's testimony why they came to this retreat, what they are fighting for here, what is their mission, what is the desire of the heart - let's not be afraid to name things directly.
 
@@ -177,38 +177,38 @@ Radicalism or Fanaticism?
 
 .. note:: ~15 minutes
 
-During the retreat, we will probably often use the words: zealous, radical. Everyone can understand these words differently.
+During the retreat we will probably often use the words "zealous" and "radical". Everyone may understand these words differently.
 
-* What do you associate the word "radical" and "radicalism" with?
+* What do the words "radical" and "radicalism" bring to mind for you?
 
-* What good can be in radicalism?
+* What can be good about radicalism?
 
 * When can radicalism be bad?
 
-It is worth discussing with the group in this place (if time permits) giving many examples. It is not about looking for a good or bad answer, but about getting to know the group, its sensitivity. In conflict cases, one must remember that the intentions of the act are key. A few hints from the author of the outline:
+At this point it is worth discussing this with the group (if time allows), giving many examples. It is not about looking for a right or wrong answer, but about getting to know the group and its sensitivity. In disputed cases, remember that the intention behind an act is key. A few suggestions from the author of the outline:
 
-1. Washing a girlfriend's feet on an anniversary of the relationship - fanaticism or positive radicalism?
-2. Refusing to eat meat at a birthday party on Friday - fanaticism or positive radicalism?
-3. Going down from a trail in the mountains 20 km in search of a Church on Sunday - fanaticism or positive radicalism?
-4. Resigning from the passion of Himalayan mountaineering because the attack on the summit takes more than 7 days and is associated with missing Sunday Eucharist - fanaticism or positive radicalism?
-5. Repeating the whole decade of the rosary if one was not sure if fingers were moved correctly on the rosary - fanaticism or positive radicalism?
-6. Due to being 2 minutes late for Sunday Mass at 8:00 returning home and coming appropriately earlier for the next Eucharist - fanaticism or positive radicalism?
-7. Temperature 38 deg. is not a sufficient reason not to go to church on Sunday - fanaticism or positive radicalism?
-8. Waiting for a green light, even though the road is empty. - fanaticism or positive radicalism?
+1. Washing your girlfriend's feet on the anniversary of your relationship - fanaticism or positive radicalism?
+2. Refusing to eat meat at a birthday party on a Friday - fanaticism or positive radicalism?
+3. Leaving a mountain trail and walking 20 km to find a church on Sunday - fanaticism or positive radicalism?
+4. Giving up a passion for Himalayan climbing because a summit push takes more than 7 days and means missing Sunday Eucharist - fanaticism or positive radicalism?
+5. Repeating a whole decade of the rosary if you were not sure you had moved your fingers along the beads correctly - fanaticism or positive radicalism?
+6. Being 2 minutes late for the 8:00 Sunday Mass, going back home and coming early enough for the next Eucharist - fanaticism or positive radicalism?
+7. A temperature of 38°C is not a good enough reason to skip church on Sunday - fanaticism or positive radicalism?
+8. Waiting for a green light even though the road is empty - fanaticism or positive radicalism?
 
-If the fruit of this part of the meeting is that in their free time participants will discuss these examples with themselves, then the goal has been achieved.
+If the fruit of this part of the meeting is that the participants go on discussing these examples among themselves in their free time, the goal has been achieved.
 
 Application
 ===========
 
 .. note:: ~5 minutes
 
-Let each participant choose an activity that they have never done in their life, and which they have a chance to perform until tomorrow's group meeting, and which will be radical and good in their eyes at the same time. A handful of ideas:
+Let each participant choose something they have never done before in their life, which they have a chance to do before tomorrow's group meeting, and which at the same time will be radical and good in their eyes. A handful of ideas:
 
-1. You can not use a mobile phone even once for 16 h.
-2. You can learn a few verses of the Holy Scripture by heart.
-3. You can approach three people and say that you would like to read them something very important and then read John 3:16 from the Holy Scripture.
-4. You can send an SMS to three people with the content: Jesus saved the world.
+1. You can go 16 hours without using your mobile phone even once.
+2. You can learn a few verses of Holy Scripture by heart.
+3. You can go up to three people, tell them you would like to read them something very important, and then read John 3:16 from Holy Scripture.
+4. You can send three people a text message saying: Jesus saved the world.
 5. You can, perhaps for the first time in your life, keep silentium sacrum from prayer until "Lord, open my lips".
 
-Participants declare their application on the group forum. At the next meeting, they report on it (for this purpose, the animator can write down the applications of their participants after the meeting).
+The participants state their application in front of the group. At the next meeting they report on it (for this purpose the animator can note down the participants' applications after the meeting).

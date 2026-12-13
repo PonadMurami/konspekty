@@ -1,16 +1,16 @@
 Sons of Thunder
 ###############
 
-Creation time:
+Time of writing:
     Spring 2015
-Place of first retreat:
-    Babice, Gliwice diocese
-Place of creation:
-    Gliwice diocese
+Place of the first retreat:
+    Babice, Diocese of Gliwice
+Place of writing:
+    Diocese of Gliwice
 Target group:
     Open retreat for people aged 13 to 23
 Retreat description:
-    Easter retreat about evangelical radicalism
+    Easter retreat on Gospel radicalism
 
 .. only:: html
 
