@@ -3,17 +3,17 @@ Meeting 4 — Old-New
 
 .. tags:: content|eucharist|Eucharist, content|word-of-god|Word of God, content|church|Church, content|resurrection|Resurrection, content|mission|Mission, content|jewish-traditions|Jewish traditions, method|image-work|Image work, method|group-work|Group work, type|mystagogical|Mystagogical
 
-Introduction for the facilitator
+Introduction for the animator
 ================================
 
-Meeting four is one of the last points of the retreat - it therefore constitutes a place of summary. The image that we want participants to take with them from the meeting is the combination of Old and New, which is made by conscious believers. A simple dynamic serves this purpose [printing materials and "clips" will be provided for animators - at the end of the outline there are images for establishing context].
+The fourth meeting is one of the last items of the retreat, so it serves as a time for summing up. The image we want the participants to take away from the meeting is the connection of the Old and the New, which is made by believers who do so consciously. A simple activity serves this purpose [printed materials and "clips" will be provided for the animators; at the end of the outline there are pictures to set the context].
 
 Introduction
 ============
 
-Behind us is the seder evening - the peak point of the retreat. We wanted through the seder supper to experience deep connection of Eucharist and Seder. However, this was not the only "connection" that we wanted to experience! Our entire retreat orbits around three spaces.
+The Seder evening, the high point of the retreat, is behind us. Through the Seder supper we wanted to experience the deep connection between the Eucharist and the Seder. But this was not the only "connection" we wanted to experience! Our whole retreat revolves around three spaces.
 
-.. note:: The animator pulls out cards with written labels on the table: Old Testament, New Testament, Seder, Eucharist, Prophets and Apostles.
+.. note:: The animator lays out on the table cards with the following words written on them: Old Testament, New Testament, Seder, Eucharist, Prophets and Apostles.
 
 .. |d1| image:: seder.jpg
    :scale: 33%
@@ -35,36 +35,36 @@ Behind us is the seder evening - the peak point of the retreat. We wanted throug
 +------+------+------+
 
 
-We entered this retreat awakening mindfulness and curiosity in ourselves. Let's try therefore at this meeting to "gather" what lies before us. The first space we want to consider is Seder-Eucharist.
+We began this retreat by awakening attentiveness and curiosity in ourselves. So let's try at this meeting to "gather up" what lies before us. The first space we want to consider is Seder-Eucharist.
 
-- What in the Seder itself was alive for me?
-- What value flows for me from the combination Seder-Eucharist?
+- What in the Seder itself felt alive to me?
+- What value do I draw from the Seder-Eucharist connection?
 
 Not worse than…
 ===============
 
-The second space we want to consider are Prophets-Apostles.
+The second space we want to consider is Prophets-Apostles.
 
-- [Question to everyone] Where was this space noticeable at the retreat?
+- [Question to everyone] Where could this space be seen during the retreat?
 
-It's Haggadah - we told each other about the great works of our God! This is exactly what being an Apostle is. We stood all together next to Isaiah, Jeremiah, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah and Malachi... next to Simon Peter, Andrew, James, John, Philip, Bartholomew, Thomas, Matthew, Simon the Zealot, James son of Alphaeus and Judas... to say that God is good!
+It was the Haggadah — we told one another about the great works of our God! After all, that is exactly what being an Apostle is. All together we stood beside Isaiah, Jeremiah, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah and Malachi... next to Simon Peter, Andrew, James, John, Philip, Bartholomew, Thomas, Matthew, Simon the Zealot, James son of Alphaeus and Jude... to say that God is good!
 
-- How did I feel in the role of telling the History of Salvation?
-- How is the situation that we told in our own words different for me from reading from the Holy Scripture?
+- How did I feel in the role of someone telling salvation history?
+- For me, how was telling it in our own words different from reading from Sacred Scripture?
 
-Open your notebook at the introduction. There is a declaration of the Ponad Murami diaconia there that we create this retreat with deep hope that the Good God will allow us here to connect listening to prophets and apostles, and that only through the act of connecting can we get closer to God-Community.
+Open your notebook at the introduction. There you will find the declaration of the Ponad Murami diaconia: that we create this retreat in the deep hope that the good God will allow us here to bring together listening to the prophets and to the apostles, and that only through the act of connecting can we draw closer to God who is Community.
 
-In the last line of the first paragraph a dot is missing, right? This is deliberate on our part. If you want, add your name there after the comma now and/or end with a dot.
+The last line of the first paragraph is missing a period, isn't it? We did that on purpose. If you like, add your name there now after the comma and/or finish it with a period.
 
-.. note:: One can refer to invitations to the retreat. We placed quotes, asking if someone from the diaconia said it or someone "wise and famous" (like Benedict XVI or St. Teresa Benedicta of the Cross). It was a difficult experience for many of us to "allow ourselves" even for the possibility of thinking that someone might confuse our words with "someone so great".
+.. note:: You can refer back to the invitations to the retreat. We put quotations on them, asking whether they were said by someone from the diaconia or by someone "wise and famous" (like Benedict XVI or St. Teresa of the Cross). For many of us it was a difficult experience to "allow ourselves" even to consider that someone might mistake our words for those of "someone so great".
 
-- [for those who wrote in] How do you feel inscribing yourself in such a group?
-- [for those who did not write in] What would have to happen for you to be able to inscribe yourself there?
+- [for those who wrote their names in] How do you feel about placing yourself in such company?
+- [for those who did not] What would have to happen for you to be able to write yourself in there?
 
 Glue
 ====
 
-The third space is the Old Testament and New Testament. We meditated today on the image of an old man and a young man. The Old-New relationship is very important for us. There is a temptation in it to reflexively recognize that "new is better! Why deal with what is old?"
+The third space is the Old Testament and the New Testament. Today we meditated on the image of an old man and a young man. The Old-New relationship is very important to us. It carries the temptation to assume automatically that "the new is better! Why bother with what is old?"
 
 Let us read:
 
@@ -72,10 +72,10 @@ Let us read:
 
     -- 1 Cor 13:9-13
 
-- [To everyone] Does St. Paul suggest that being in NT everything is already discovered?
+- [To everyone] Is St. Paul suggesting that, now that we are in the NT, everything has already been discovered?
 - What does this tell me?
 
-The Old Testament is not about something completely different than the New Testament. Similarly life on earth as a pilgrim people does not consist in something drastically different than being in heaven! There are important differences that are worth being aware of - however isn't it so that there are much more similarities that "escape" us? We see and watch the same thing - only the degree to which we can do it is different (we see dimly).
+The Old Testament is not about something completely different from the New Testament. Similarly, life on earth as a pilgrim people is not something drastically different from being in heaven! There are important differences worth being aware of — but isn't it true that there are far more similarities that "escape" us? We see and look at the same thing; only the degree to which we are able to do so is different (we see dimly).
 
 - What significance does continuity in faith have for me?
 
@@ -85,63 +85,63 @@ Let us read:
 
     -- Lk 4:16-21
 
-- How does Jesus connect and ensure continuity?
+- How does Jesus connect things and ensure continuity?
 
-.. note:: The animator pulls out a large clip and takes 6 cards from the table putting them in pairs together so that a "brochure" consisting of 6 cards is created. We put together two cards "inscriptions to each other" - "Old Testament" and "New Testament", then "Seder" and "Eucharist" and finally "Prophets" "Apostles". We arrange such three pairs one after another and with a large clip ["Jesus"] connect them together along the longer edge.
+.. note:: The animator takes out a large clip and takes the 6 cards from the table, putting them together in pairs so as to make a "booklet" of 6 cards. We put the cards together two at a time, "writing facing writing": "Old Testament" and "New Testament", then "Seder" and "Eucharist", and finally "Prophets" and "Apostles". We place the three pairs one behind another and fasten them together along the longer edge with the large clip ["Jesus"].
 
-- What in my faith "separates" and I would like it to be connected by Jesus?
+- What in my faith "comes apart" that I would like Jesus to connect?
 
 Let us read:
 
-    Christ is the Light of nations. Because this is so, this Sacred Synod gathered together in the Holy Spirit eagerly desires, by proclaiming the Gospel to every creature, to bring the light of Christ to all men, a light brightly visible on the countenance of the Church. Since the Church is in Christ like a sacrament or as a sign and instrument both of a very closely knit union with God and of the unity of the whole human race, it desires now to unfold more fully to the faithful of the Church and to the whole world its own inner nature and universal mission. This it intends to do following faithfully the teaching of previous Councils. The present-day conditions of the world add greater urgency to this work of the Church so that all men, joined more closely today by various social, technical and cultural ties, may also attain fuller unity in Christ.
+    Christ is the Light of nations. Because this is so, this Sacred Synod gathered together in the Holy Spirit eagerly desires, by proclaiming the Gospel to every creature, to bring the light of Christ to all men, a light brightly visible on the countenance of the Church. Since the Church is in Christ like a sacrament or as a sign and instrument both of a very closely knit union with God and of the unity of the whole human race, it desires now to unfold more fully to the faithful of the Church and to the whole world its own inner nature and universal mission. This it intends to do following faithfully the teaching of previous councils. The present-day conditions of the world add greater urgency to this work of the Church so that all men, joined more closely today by various social, technical and cultural ties, might also attain fuller unity in Christ.
 
     -- Lumen Gentium 1
 
-.. note:: The animator pulls out a second large clip ["Church"] and additionally strengthens the connection.
+.. note:: The animator takes out a second large clip ["Church"] and fastens the cards together even more firmly.
 
-- Where do I see that the Church connects these spaces?
+- Where do I see the Church connecting these spaces?
 
-The Church is "all woven" from connection! At Mass we read Old and New Testament. The system of the Church is simultaneously hierarchical and synodal. The Church strengthens the individual and speaks of the need for a personal relationship with God, but within a broad community etc.
+The Church is "woven entirely" out of connecting! At Mass we read both the Old and the New Testament. The Church's structure is at once hierarchical and synodal. The Church strengthens the individual and speaks of the need for a personal relationship with God, but within a broad community, etc.
 
-.. note:: The animator pulls out several small clips and distributes to each of the participants. We add them to the two existing ones.
+.. note:: The animator takes out several small clips and gives one to each participant. We add them to the two already there.
 
-- How do I connect things in spirituality?
+- How do I connect things in my spiritual life?
 - What things would I like to connect?
 
-Immerse in death
-================
+Immersed in death
+=================
 
-Connecting is difficult! It is difficult to get rid of judging, temptation of choosing and promoting. It is hard for me to see myself both in a young man and a wise man **at once**. Perhaps all the time somewhere we feel an imperative to "take a side". What does Jesus say to this?
+Connecting is difficult! It is hard to let go of judging and of the temptation to pick sides and promote. It is hard for me to see myself in both the young man and the wise man **at the same time**. Perhaps somewhere inside we constantly feel an urge to "take sides". What does Jesus say to this?
 
 Let's look at the icon:
 
 .. image:: ikona.jpg
 
-- What does this icon present?
-- Who are the people in the water of Jordan?
-- What does the shape of water refer to?
+- What does this icon depict?
+- Who are the figures in the waters of the Jordan?
+- What does the shape of the water allude to?
 
-Christ during baptism in Jordan connects the history of the flood [water washes away sin] with "source of living water". Jordan is both a grave and a womb. Connects the world of angels with the world of people. Connects the beginning of his mission, with death and resurrection that will come. Jesus connects life and death.
+At his baptism in the Jordan, Christ connects the story of the flood [water washes away sin] with the "spring of living water". The Jordan is both a tomb and a womb. He connects the world of the angels with the world of human beings. He connects the beginning of his mission with the death and resurrection to come. Jesus connects life and death.
 
-- What does it mean for me to immerse in Jesus' death?
+- What does it mean for me to be immersed in Jesus' death?
 
-We need this immersion. Only it can give us a chance to "see the world differently". It will push away the temptation of "arranging the world from the beginning" and can awaken the desire to understand why it is such, and not different. We must die and rise to life with Christ! "Awake, O sleeper, and arise from the dead, and Christ shall give you light" (Eph 5:14). In this spiritual poverty it seems that there is an ability to connect.
+We need this immersion. Only it can give us the chance to "see the world differently". It will keep at bay the temptation to "rebuild the world from scratch" and can awaken the desire to understand why it is the way it is. We must die and rise to life with Christ! "Awake, O sleeper, and arise from the dead, and Christ shall give you light" (Eph 5:14). It seems that this spiritual poverty holds the ability to connect.
 
 Triduum
 =======
 
-Recently a man died who wrote over 60 books, 3 encyclicals and 4 exhortations. There was a time when he probably had the greatest theological knowledge among those living on earth. His last words were:
+A man died recently who wrote more than 60 books, 3 encyclicals and 4 exhortations. There was a time when he probably had the greatest theological knowledge of anyone alive. His last words were:
 
     Jesus, I love you!
 
     -- Benedict XVI
 
-This ability to simplify, to extract the essence is indispensable for us. We do not care for you to leave this retreat with 20 pages of notes. We care for you to take one sentence, but one that you heard from God.
+This ability to simplify, to draw out the essence, is indispensable for us. We do not want you to leave this retreat with 20 pages of notes. We want you to take away one sentence, but one that you have heard from God.
 
-Before us Paschal Triduum. A time where there will be unimaginably more content than during our meeting.
+The Paschal Triduum lies ahead of us: a time in which there will be unimaginably more content than in our meeting.
 
-- Is Triduum still a source of questions for us?
-- To what question of mine is Triduum the answer?
-- How through my experiencing of Triduum can I love the person next to me more strongly?
+- Is the Triduum still a source of questions for us?
+- To which of my questions is the Triduum the answer?
+- How can the way I live the Triduum help me love the person next to me more deeply?
 
-Let the application from this meeting be one sentence noted today in the notebook. The author can be Isaiah, Jeremiah, Jesus - by all means.... it can also be You. Do not sign whose sentence it is. It doesn't matter that much!
+As the application of this meeting, let one sentence be written down in your notebook today. Its author may be Isaiah, Jeremiah, Jesus — by all means…. it may also be you. Do not note whose sentence it is. That does not matter so much!

@@ -3,36 +3,36 @@ Meeting 3 — Guides in Faith
 
 .. tags:: content|mission|Mission, content|responsibility|Responsibility, content|relationships|Relationships, content|word-of-god|Word of God, content|jewish-traditions|Jewish traditions, method|text-work|Text work, method|image-work|Image work, type|mystagogical|Mystagogical
 
-Introduction for the facilitator
+Introduction for the animator
 ================================
 
-Tonight we will experience a seder. From the technical and substantive side, the preceding conference will introduce it. One of the key moments of the seder is the Haggadah - a story about God's action. Each of the groups at the seder will tell a fragment of the History of Salvation. Our whole meeting is directed towards this - it starts from God's desire for us to tell about faith ourselves, goes through the syndrome "how is it me? Others will do it better" and leads to seeing ourselves as guides in faith.
+Tonight we will celebrate a Seder. The talk that precedes it will introduce it, both on the practical side and in terms of content. One of the key moments of the Seder is the Haggadah — the story of God's action. Each group at the Seder will tell a passage of salvation history. Our whole meeting is geared towards this: it starts from God's desire that we ourselves tell of our faith, goes through the "Who, me? Others will do it better" syndrome, and leads to seeing ourselves as guides in faith.
 
-Who tells the faith?
-====================
+Who tells of the faith?
+=======================
 
-Let's open our notebooks to the course of the seder - there is a section "four questions".
+Let's open our notebooks to the order of the Seder — there is a section called "Four Questions".
 
-    | On all other nights we eat leavened bread and matzah, why on this night only matzah?
+    | On all other nights we eat leavened bread and matzah; why on this one night only matzah?
     |
-    | On all other nights we eat various vegetables. Why on this night do we eat bitter herbs?
+    | On all other nights we eat various vegetables. Why on this one night do we eat bitter herbs?
     |
-    | On all other nights we do not dip food even once, why on this night do we dip it twice?
+    | On all other nights we do not dip our food even once; why on this one night do we dip it twice?
     |
-    | On all other nights we sit on ordinary cushions, why on this night do we sit on soft cushions and lean on the left side?
+    | On all other nights we sit on ordinary cushions; why on this night do we sit on soft cushions and recline on our left side?
 
-- What mandatory questions do we ask during the seder?
+- What questions are we required to ask during the Seder?
 - Who answers these questions?
 
-Let's read such a sentence:
+Let's read this sentence:
 
-    Because I did this for You, you will open the Book of Moses every year at chapter 12 and read to your children what I did for my people
+    Because I did this for you, every year you will open the Book of Moses at chapter 12 and read to your children what I did for my people
 
     -- Author unknown
 
-- How do I feel with such a command? Does it seem real to me?
+- How do I feel about such a command? Does it seem realistic to me?
 
-However, the above fragment does not come from the Holy Scripture, but is an invention of the author of the outline.
+However, the passage above does not come from Sacred Scripture; it was made up by the author of this outline.
 
 Let's read:
 
@@ -42,7 +42,7 @@ Let's read:
 
 - How do I interpret the fact that God wants our story?
 
-There is a temptation to look for a God who always comes with a clear way of dealing with tasks that stand before us. Our God assigns us the task of telling the story ourselves. He raises us to the rank of guides in faith. He does not choose only some of us - this is a task for everyone.
+There is a temptation to look for a God who always comes with a clear way of dealing with the tasks we face. Our God gives us the task of telling the story ourselves. He raises us to the rank of guides in faith. He does not choose only some of us — this is a task for everyone.
 
 Relationships
 =============
@@ -51,21 +51,21 @@ Let's go back once again to Ex 13:8
 
 - For whom does God want us to be guides?
 
-Literally for his children, but in a broader sense - towards those with whom we have relationships.
+Literally for our children, but in a broader sense, for those with whom we have relationships.
 
 - [to everyone] What possibilities does such a context create?
 
-Everything is accelerating - once lectures lasted 1.5h, then one had to "fit in" 15 minutes for anyone to want to listen. Currently we try to convey important things in 60s to fit the requirements of internet algorithms. We learn to evangelize in a few minutes of time devoted to us. Is it bad? No! But it is worth not forgetting that this is not the only way.
+Everything is speeding up: lectures used to last an hour and a half, then you had to "fit" into 15 minutes for anyone to want to listen. Now we try to convey important things in 60 seconds to meet the demands of internet algorithms. We are learning to evangelize in the few minutes of time people give us. Is that bad? No! But it is worth remembering that this is not the only way.
 
-Conversation about faith based on relationship! Where time does not chase us. Where my interlocutor can ask questions, so we have a dialogue. Where the conversation is not public, so it can be intimate. Conversation adapted to the perception of the recipient. This is the desire of God Yahweh - "you shall tell your son".
+A conversation about faith built on a relationship! Where we are not pressed for time. Where the other person can ask questions, so there is a dialogue. Where the conversation is not public, so it can be intimate. A conversation adapted to how the listener perceives things. This is the desire of God, Yahweh: "you shall tell your son".
 
-- What do I appreciate most in such action?
+- What do I value most in this kind of approach?
 - For whom am I a guide in faith?
 
 Resistance
 ==========
 
-Before accepting the role of "guide in faith" a natural resistance may be born in us. Let's read into the story of Moses to see two sources of human fears.
+We may feel a natural resistance to taking on the role of "guide in faith". Let's look closely at the story of Moses to see two sources of human fear.
 
 Let's read:
 
@@ -73,24 +73,24 @@ Let's read:
 
     -- Ex 3:10-11 and Ex 4:10
 
-Even Moses who was the guide of the nation was afraid to undertake this task. Maybe some of us when they heard the question for whom we are "guides in faith" felt exactly like Moses: "Who am I to be a guide?".
+Even Moses, who was the guide of his people, was afraid to take on this task. Perhaps some of us, on hearing the question of whom we are "guides in faith" for, felt just like Moses: "Who am I to be a guide?".
 
-This resistance is as old as the History of Salvation is old. It is natural and difficult at the same time. Often the error of false ideas is hidden in it.
+This resistance is as old as salvation history itself. It is both natural and difficult. Often hidden within it is the error of false notions.
 
-.. note:: The animator takes out two "memes" located at the end of the outline. One of them serves as an explanation of the convention. The second is a canvas for sharing questions.
+.. note:: The animator takes out the two "memes" at the end of the outline. One of them explains the format. The other serves as the basis for the sharing questions.
 
 .. image:: moj_dom.png
 .. image:: przewodnik_w_wierze.png
 
-- [to everyone] What ideas do we have for what could be placed in individual fields?
+- [to everyone] What ideas do we have for what could go in the individual boxes?
 - What does it mean to me to be a guide in faith?
 - What is difficult about it?
 
-Concepts such as "faith", "God" or "spirituality" are beautiful, good, warm, and above all great. Therefore, the impression is not surprising that every thing related to this must necessarily contain a "spectacular element".
+Concepts such as "faith", "God" or "spirituality" are beautiful, good, warm, and above all great. No wonder, then, that we get the impression that everything connected with them must necessarily contain "an element of the spectacular".
 
-It does not have to contain it!
+It does not have to!
 
-- What fragment of the Holy Scripture, in which no miracle happens, do I particularly like?
+- Which passage of Sacred Scripture in which no miracle happens do I particularly like?
 
 “Others will do it better”
 ==========================
@@ -101,34 +101,34 @@ Let's read:
 
     -- Ex 4:13
 
-We come to the second "argument" to push away the role of "Guide" from ourselves - "Others will do it better".
+We come to the second "argument" for pushing the role of "Guide" away from ourselves: "Others will do it better".
 
-- Who speaks beautifully about faith for me?
-- Who will speak better about faith than me?
+- Who, in my eyes, speaks beautifully about faith?
+- Who would speak about faith better than I would?
 
 Let's read:
 
     When he had washed their feet, and taken his garments, and resumed his place, he said to them, “Do you know what I have done to you? You call me Teacher and Lord; and you are right, for so I am. If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another’s feet. For I have given you an example, that you also should do as I have done to you. Truly, truly, I say to you, a servant is not greater than his master; nor is he who is sent greater than he who sent him. If you know these things, blessed are you if you do them.
 
-    --Jn 13:12-17
+    -- Jn 13:12-17
 
-.. note:: This is a place for the animator's testimony how they experience these contents. Thoughts for consideration [provided of course the animator agrees with them - if not then they should be adapted]:
+.. note:: This is the place for the animator's testimony of how he or she experiences this content. Thoughts to consider [provided, of course, that the animator agrees with them — if not, they should be adapted]:
 
-The Gospel is not about miracles, but about relationships. Therefore Jesus in such an important moment washes feet, and does not perform spectacular miracles. Since the content of the Gospel is relationship, no one will convey it better to loved ones than me, who have relationships with them.
+The Gospel is not about miracles but about relationships. That is why, at such an important moment, Jesus washes feet instead of performing spectacular miracles. Since the content of the Gospel is relationship, no one will pass it on to the people close to me better than I can, because I am the one who has a relationship with them.
 
-.. note:: This is a key moment of the meeting. If we don't believe in this, then why do we have actors in the Chorzów Entertainment Theater, and do not watch all broadcasts from Broadway? If we don't believe in this, then why do we sing songs in churches ourselves instead of using mp3 etc.
+.. note:: This is the key moment of the meeting. If we do not believe this, why do we have actors at the Chorzów Entertainment Theatre instead of watching every show broadcast from Broadway? If we do not believe this, why do we sing hymns in church ourselves instead of playing mp3s, etc.?
 
-- Do you believe that Your story here and now will be better for the salvation of others at the retreat than playing them "better speakers" from multimedia (e.g. Langusta na Palmie, Zielone pastwisko)?
+- Do you believe that your story, here and now, will do more for the salvation of others at this retreat than playing them recordings of "better speakers" (e.g. Langusta na palmie, Zielone Pastwisko)?
 
-.. centered:: In Christianity a "medium" answer of a brother or sister next to you is much better than an outstanding answer of an unavailable professor - Christianity is about relationship!
+.. centered:: In Christianity, an "average" answer from the brother or sister next to you is far better than an outstanding answer from an inaccessible professor — Christianity is about relationship!
 
 Application - Haggadah
 ======================
 
-During tonight our group will be responsible for telling a fragment of the Haggadah. Others will not do it better than us. Let's stand before each other today as guides in faith. Just as we are. The Holy Spirit will take care that it is the best that could happen to us.
+Tonight our group will be responsible for telling a passage of the Haggadah. Others will not do it better than us. Let's stand before one another today as guides in faith, just as we are. The Holy Spirit will make sure that it is the best thing that could happen to us.
 
-Our fragment of Salvation History that we are to tell others is the same fragment we worked with at the previous meeting.
+The passage of salvation history that we are to tell the others is the same one we worked with at the previous meeting.
 
-As an application of this meeting let's talk now about how we want to tell it (we all speak? Several people? One?). What seems most important to us in the story to highlight? Do we want to present it as a story? (“A long time ago, about 2600 years ago lived a very believing man named….”) What will be the introduction? It doesn't even have to be a verbal story! We remember that originally Haggadah engaged and was directed to the youngest participants of the meeting. We can stage some dialogue etc.
+To apply this meeting, let's now talk about how we want to tell it (all of us speaking? A few people? One?). What do we think is most important to bring out in the story? Do we want to present it as a narrative? (“A long time ago, about 2,600 years ago, there lived a man of great faith named….”) What will the introduction be? It doesn't even have to be told in words! Let us remember that the Haggadah was originally addressed to the youngest participants of the gathering and drew them in. We can act out a dialogue, etc.
 
-We do not impose anything except one aspect - the time of the story. For organizational reasons we ask that our group's story closes without exceptions in 4 minutes.
+We do not impose anything except one thing: the length of the story. For organizational reasons, we ask that our group's story take no more than 4 minutes, without exception.

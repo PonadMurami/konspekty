@@ -3,32 +3,32 @@ Meeting 1 — I Am
 
 .. tags:: content|identity|Identity, content|truth|Truth, content|word-of-god|Word of God, content|old-testament|Old Testament, method|group-work|Group work, method|text-work|Text work, type|integrative|Integrative
 
-Introduction for the facilitator
+Introduction for the animator
 ================================
 
-The Friday meeting aims primarily at getting to know the members and forming a community of a small sharing group. It is therefore worth devoting an appropriate amount of time to integration and outlining the character of these meetings so that they constitute a safe space. An important goal is also preparation for evening prayer, therefore substantively the most important issue to address is our ideas about God and sharing a fragment from the Book of Exodus.
+The main aim of the Friday meeting is for the members to get to know one another and to form a small sharing group into a community. It is therefore worth devoting enough time to getting acquainted and to outlining the character of these meetings, so that they are a safe space. Another important aim is to prepare for the evening prayer; therefore, as regards content, the most important things to address are our images of God and sharing a passage from the Book of Exodus.
 
 Let's get to know each other!
 =============================
 
 We start with prayer, then move on to getting to know the group members.
 
-Proposal for a form of getting to know each other: participants pair up, talk to each other for a moment (approx. 3 min.) telling about themselves. Then on the group forum we present each other - we describe the person we were paired with, saying everything we managed to remember. It is in a sense a test of mindfulness and a starting point for reflections on the topic of the meeting.
+A suggested way of getting to know one another: participants pair up and talk for a while (approx. 3 min.), telling each other about themselves. Then, in front of the whole group, we introduce each other — we describe the person we were paired with, saying everything we managed to remember. In a sense, this is a test of attentiveness and a starting point for reflection on the topic of the meeting.
 
 - What was difficult for me in this exercise?
 - What was my way of remembering information about the other person?
 - What was more important for me: remembering as many details as possible, or paying attention to what I think is most important? Why?
 
 
-Similarly, it will be with what we managed to take from the introductory conference, each of us probably remembered something different from it. Some certainly paid attention to what the speaker was wearing, what was their way of speaking, others focused mainly on the content. Regardless of what we "took" from this time for ourselves, we had to show mindfulness to some extent for it to happen.
+It will be similar with what we took away from the opening talk: each of us probably remembered something different from it. Some surely noticed what the speaker was wearing or how he or she spoke; others focused mainly on the content. Whatever we "took" from that time for ourselves, we had to be attentive to some degree for that to happen.
 
-Mindfulness in practice
-=======================
+Attentiveness in practice
+=========================
 
-Each of us is different and pays attention to something else, remembers something else. Something else moves him, he is sensitive to something else. This does not mean that one of us was certainly less, and another more mindful.
+Each of us is different: we notice different things and remember different things. Different things move us, and we are sensitive to different things. This does not mean that one of us was necessarily less attentive and another more so.
 
-What is mindfulness for us? How does it manifest itself in relation with God, with others and with oneself?
-How can we be mindful of each other during these meetings?
+What does attentiveness mean to us? How does it show itself in our relationship with God, with others and with ourselves?
+How can we be attentive to one another during these meetings?
 
 Let us read:
 
@@ -36,21 +36,21 @@ Let us read:
 
     -- Jn 12:1-8
 
-The motif of mindfulness is present in the fragment speaking about the anointing in Bethany. Mary notices what is happening with Jesus and anoints Him for His burial: Let her alone, let her keep it for the day of my burial. Judas is indignant, seeing waste in this and potential possibility of profit: Why was this ointment not sold for three hundred denarii and given to the poor?. Mary shows mindfulness to Jesus and what is happening with Him. However, her good gesture meets with criticism from those who are with Jesus every day. Sometimes we are least mindful of those with whom we are closest: wife, husband, parents, siblings. It happens that we assume in advance what they will tell us, how they will react to a given event etc. Jesus defends Mary against criticism from Judas.
+The theme of attentiveness is present in the passage about the anointing at Bethany. Mary sees what is happening to Jesus and anoints him for his burial: let her keep it for the day of my burial. Judas is indignant, seeing it as a waste and a missed chance of profit: Why was this ointment not sold for three hundred denarii and given to the poor? Mary is attentive to Jesus and to what is happening to him. Yet her good gesture meets with criticism from those who are with Jesus every day. Sometimes we are least attentive to those who are closest to us: a wife, a husband, parents, siblings. We sometimes assume in advance what they will say to us, how they will react to a given event, and so on. Jesus defends Mary against Judas's criticism.
 
-- What can make us less mindful of the needs of others and what they communicate? How can I remove these obstacles?
-- How can I develop mindfulness in everyday life towards people with whom I often stay - at home, at work, at university etc.?
+- What can make us less attentive to the needs of others and to what they are communicating? How can I remove these obstacles?
+- How can I grow in attentiveness in everyday life towards the people I spend a lot of time with — at home, at work, at university, etc.?
 
-Our ideas about God
+Our images of God
 ===================
 
-Judas probably overlooked what was happening with Jesus not only because there was no mindfulness in him to His current state, but also because he did not perceive who His Master really is. He expected a powerful Messiah who would liberate Israel, and not a humble servant who would give his life for friends. We ourselves can also have different ideas about what God is like.
+Judas probably missed what was happening to Jesus not only because he was not attentive to the state Jesus was in at that moment, but also because he did not see who his Master really was. He expected a powerful Messiah who would set Israel free, not a humble servant who would lay down his life for his friends. We, too, can have various ideas of what God is like.
 
 - How can God be perceived?
-- What image of God is closest to me currently? How has it changed over time?
-- What influences my way of perceiving God?
+- Which image of God is closest to me at the moment? How has it changed over time?
+- What influences the way I perceive God?
 
-The disciples after the resurrection did not immediately recognize Jesus. In the Gospel we have described several meetings in which only after some time they realized that it was Him. Mary Magdalene at the tomb, disciples going to Emmaus, apostles fishing on Lake Tiberias. Most often they realized that it was Jesus after some specific gesture or sign - after the way he says the name, after how he breaks bread, after the traces of the Passion. The more mindful we are, the faster we are able to recognize Him. At the same time we must have readiness in us to accept God as He currently wants to reveal Himself to us.
+After the resurrection, the disciples did not recognize Jesus straight away. The Gospels describe several encounters in which they realized only after a while that it was him: Mary Magdalene at the tomb, the disciples on the road to Emmaus, the apostles fishing on the Sea of Tiberias. Most often they realized it was Jesus through a specific gesture or sign — the way he spoke a name, the way he broke bread, the marks of the Passion. The more attentive we are, the sooner we can recognize him. At the same time, we must be ready to accept God as he wants to reveal himself to us now.
 
 Let us read:
 
@@ -58,19 +58,19 @@ Let us read:
 
     -- 1 Kgs 19:1-13
 
-This fragment describes one of the more difficult moments in Elijah's life, who doubted the meaning of his vocation, and even generally the meaning of life. Lord God, however, does not give up on his prophet, cares for him and calls him to Mount Horeb to meet with him there.
+This passage describes one of the hardest moments in the life of Elijah, who doubted the meaning of his calling and even of life itself. The Lord God, however, does not give up on his prophet; he takes care of him and calls him to Mount Horeb to meet him there.
 
 - What is the significance of God asking Elijah "What are you doing here?"?
-- What did God want to say about himself, revealing himself to the prophet in such a way?
+- What did God want to say about himself by revealing himself to the prophet in this way?
 - What is my "still small voice" in which I recognize God?
 
-Lord God previously showed his presence in various ways, also in an earthquake or fire (pillar of fire in the Book of Exodus). But at this particular moment of Elijah's life, he revealed himself to him in a gentle breeze. The experience of God, although He himself is unchanging, is never given once and for all in identical form.
+The Lord God had earlier shown his presence in various ways, including in earthquake and fire (the pillar of fire in the Book of Exodus). But at this particular moment in Elijah's life, he revealed himself to him in a still small voice. Although God himself is unchanging, the experience of him is never given once and for all in the same form.
 
 
 He who IS
 =========
 
-Before God revealed himself to Elijah in a gentle breeze, on the same mountain he appeared to his other servant - Moses, for the first time directly revealing his own name to man.
+Before God revealed himself to Elijah in the still small voice, he had appeared on the same mountain to another of his servants, Moses, revealing his own name directly to a human being for the first time.
 
 Let us read:
 
@@ -78,20 +78,20 @@ Let us read:
 
     -- Ex 3:1-16
 
-In the Holy Scripture we can find many different names of God, two basic ones: Elohim (meaning divinity, El - God) and Yahweh (Lord) indicating more a person. Elohim appears in the first chapter of the Book of Genesis, in which God is shown primarily as a powerful Creator of the whole world. In the second chapter, in which the creation of man is described in more detail, next to Elohim appears also the word Yahweh, which shows that God is not only a powerful Creator, but also someone who establishes a personal and intimate relationship with his creation. In the fragment of the Book of Exodus, which we just read, God introduces himself exactly as Yahweh, let's think together about the meaning of this name.
+In Sacred Scripture we find many different names of God, two of them fundamental: Elohim (denoting divinity; El — God) and Yahweh (Lord), which points more to a person. Elohim appears in the first chapter of the Book of Genesis, where God is shown above all as the mighty Creator of the whole world. In the second chapter, which describes the creation of man in more detail, the name Yahweh appears alongside Elohim, showing that God is not only the mighty Creator but also someone who enters into a personal and intimate relationship with his creation. In the passage from the Book of Exodus that we have just read, God introduces himself precisely as Yahweh; let us reflect together on the meaning of this name.
 
-.. note:: These two terms appear in the OT because several sources of written OT texts are distinguished: Elohist (E), Yahwist (J), Deuteronomist (D) and Priestly (P). They arose in different periods, contexts and sometimes in opposition to each other. It is assumed that Elohim and Yahweh are the oldest, and so, one can distinguish in Elohim a God more transcendent, inaccessible, sometimes even un-merciful, in Yahweh more personal, in relationship, moreover relationship to the nation (ethnic group - Abraham) not to ...state (this is more visible in the Deuteronomic source - e.g. in texts about kings).
+.. note:: These two names appear in the OT because several written sources of the OT texts are distinguished: Elohist (E), Yahwist (J), Deuteronomic (D) and Priestly (P). They arose in different periods and contexts, sometimes in opposition to one another. The Elohist and Yahwist sources are assumed to be the oldest; in Elohim one can discern a God who is more transcendent, inaccessible, at times even merciless, and in Yahweh a God who is more personal, in relationship, and moreover in relationship with a people (an ethnic group — Abraham), not with ...a state (this is more visible in the Deuteronomic source, e.g. in the texts about the kings).
 
-- What does God say about himself introducing himself as The One who is?
-- Why did he choose this moment of salvation history to reveal His name to man?
-- What is my experience of God Elohim, and what of God Yahweh?
+- What does God say about himself when he introduces himself as the One who is?
+- Why did he choose this particular moment of salvation history to reveal his name to man?
+- What is my experience of God as Elohim, and what is my experience of God as Yahweh?
 
-God wanted to convey to us that the essence of His existence is simply being: presence filled with mindfulness and awareness in relation to another person (within the Holy Trinity or in relation to man). Since we are Created in His image and likeness, one can say that our basic, specific proto-vocation is also being.
+God wanted to tell us that the essence of his existence is simply being: a presence filled with attentiveness and awareness in relation to another person (within the Holy Trinity, or towards man). Since we are created in his image and likeness, we can say that our basic, primordial vocation is also to be.
 
-- Man who is. I who am - what does this mean to me?
-- In what way can we realize our vocation to be?
+- A human being who is. I, who am — what does this mean to me?
+- How can we live out our vocation to be?
 
 Conclusion and application
 ==========================
 
-We will move to evening prayer in a moment. We will stand in the presence of God who Is and we ourselves will want to primarily be there for Him. Let's try to experience this prayer as consciously and mindfully as possible, let it not be a time that just "somehow passes", but a moment of authentic persistence with Him. Let's remember from this prayer at least one detail, one thought or feeling, which we will write down in the notebook and which we will share at the next group meeting.
+In a moment we will go to evening prayer. We will stand in the presence of God who IS, and we ourselves will want above all to be there for him. Let's try to live this prayer as consciously and attentively as possible: let it not be time that just "somehow passes", but a moment of truly abiding with him. Let's take from this prayer at least one detail, one thought or feeling, which we will write down in our notebooks and share at the next group meeting.
