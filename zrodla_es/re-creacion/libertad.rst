@@ -6,7 +6,7 @@ Encuentro 1. - Libertad
 Introducción para el animador
 =============================
 
-Los contenidos de este encuentro son clave para los objetivos de la parte sustantiva posterior del retiro. La realización correcta del encuentro permitirá a los participantes entrar en el retiro de inmediato: se verán obligados a pensar. Propongo analizar cuidadosamente el esquema en función de su grupo: si alguna pregunta puede resultar demasiado difícil, tal vez algo sea demasiado trivial; aquí cuento con una especie de "instinto de animador". Realizar el encuentro "sobre la marcha" sin analizar el esquema puede ser bastante problemático, por lo que una buena preparación es la clave para dirigir el encuentro. Se han incluido dos fragmentos importantes de la Biblia; propongo rezarlos durante la Tienda del Encuentro. Esto se debe al hecho de que las palabras que pronunciamos deben estar vivas, debe ser notable que de lo que hablamos es nuestro camino de vida o el objetivo al que nos dirigimos. Al mismo tiempo, no se debe temer expresar los propios puntos débiles: aconsejo evitar la actitud de "animador ideal". Esta actitud del animador es el factor básico para la apertura del grupo.
+Los contenidos de este encuentro son clave para los objetivos de la parte sustantiva posterior del retiro. La realización correcta del encuentro permitirá a los participantes entrar en el retiro de inmediato: se verán obligados a pensar. Propongo analizar cuidadosamente el esquema en función de su grupo: si alguna pregunta puede resultar demasiado difícil, tal vez algo sea demasiado trivial; aquí cuento con una especie de "instinto de animador". Realizar el encuentro "sobre la marcha" sin analizar el esquema puede ser bastante problemático, por lo que una buena preparación es la clave para dirigir el encuentro. Se han incluido dos fragmentos importantes de la Biblia; propongo rezarlos durante la Tienda del Encuentro. Esto se debe al hecho de que las palabras que pronunciamos deben estar vivas, debe ser notable que de lo que hablamos es nuestro camino de vida o el objetivo al que nos dirigimos. Al mismo tiempo, no se debe temer expresar los propios puntos débiles: aconsejo evitar la actitud de "animador ideal". La actitud del animador es el factor básico para que el grupo se abra.
 
 Oración
 =======
@@ -25,11 +25,11 @@ Aquí el animador no puede perder este momento: debe ser una entrada fuerte en e
 
 OBJETIVO: Mostrar el problema de la libertad
 
-Poner la canción de Marek Grechuta titulada "Wolność" (Libertad). (Si no hay posibilidad de ponerla, trabajar solo con el texto. Nota: Se mantiene el texto original en polaco por ser una canción específica, pero se puede buscar una canción equivalente en el idioma de destino o traducir el sentido).
+Poner la canción de Marek Grechuta titulada "Wolność" (Libertad). (Si no hay posibilidad de ponerla, se trabaja solo con el texto.)
 
-   | Cuando ves un pájaro en vuelo cuán libre es
-   | Cómo fluye, hasta el fin del cielo.
-   | Sabe - el cielo a veces está lleno de vientos y tormentas
+   | Cuando ves un pájaro en vuelo, qué libre es,
+   | Cómo surca el aire hasta el confín del cielo,
+   | Has de saber: el cielo a veces está lleno de vientos y tormentas
    | Y desde el vuelo del pájaro ya no se ven las rosas.
    |
    | Porque la libertad - no es un fin sino una oportunidad para
@@ -37,9 +37,9 @@ Poner la canción de Marek Grechuta titulada "Wolność" (Libertad). (Si no hay 
    | La libertad - es esa estrella más brillante
    | Un rayo de sol en el bosque denso, la esperanza.
    |
-   | La libertad es un violín del cual el milagro de los sonidos
-   | Puede conjurar el esfuerzo del maestro.
-   | Pero cuando toca en él un jugador débil
+   | La libertad es un violín del que el milagro de los sonidos
+   | Sabe arrancar el esfuerzo del maestro.
+   | Pero cuando lo toca un mal músico
    | Solo se escuchará chirrido, rechinar, llanto.
    |
    | Porque la libertad - es vivir entre gente sabia
@@ -60,7 +60,7 @@ Poner la canción de Marek Grechuta titulada "Wolność" (Libertad). (Si no hay 
    | La libertad es también la resistencia de los corazones
    | Para no intentar ir por el mal camino.
    | Porque hay quienes en el milagro de la libertad
-   | Pueden mezclar la suciedad de sus asuntos.
+   | Saben mezclar el fango de sus fechorías.
    |
    | Y la libertad - es el reino de las buenas palabras,
    | pensamientos sabios, hermosos sueños,
@@ -75,17 +75,17 @@ Poner la canción de Marek Grechuta titulada "Wolność" (Libertad). (Si no hay 
 
 * ¿Os ha gustado especialmente algún fragmento de la canción?
 
-* ¿Cómo entendéis las palabras: "Cuando ves un pájaro en vuelo cuán libre es, cómo fluye, hasta el fin del cielo. Sabe - el cielo a veces está lleno de vientos y tormentas y desde el vuelo del pájaro ya no se ven las rosas."?
+* ¿Cómo entendéis las palabras: "Cuando ves un pájaro en vuelo, qué libre es, cómo surca el aire hasta el confín del cielo, has de saber: el cielo a veces está lleno de vientos y tormentas y desde el vuelo del pájaro ya no se ven las rosas."?
 
 * ¿Cómo entendéis las palabras: "La libertad es un diamante para pulir, y brillará con un resplandor indescriptible."?
 
-* ¿Cómo entendéis las palabras: "La libertad es también la resistencia de los corazones para no intentar ir por el mal camino. Porque hay quienes en el milagro de la libertad pueden mezclar la suciedad de sus asuntos."?
+* ¿Cómo entendéis las palabras: "La libertad es también la resistencia de los corazones para no intentar ir por el mal camino. Porque hay quienes en el milagro de la libertad saben mezclar el fango de sus fechorías."?
 
 * ¿Consideráis que sois libres?
 
 * ¿Qué pensáis? ¿La libertad que conocéis es la misma libertad de la que acabamos de oír hablar? (Aquí pasamos fluidamente al siguiente punto haciendo la siguiente pregunta)
 
-Merytórica propiamente dicha
+Contenido propiamente dicho
 ============================
 
 OBJETIVO: Comprensión adecuada de la palabra libertad y despertar el deseo de luchar por la verdadera libertad, que se puede alcanzar gracias a la verdad, y esta está en Cristo.
@@ -131,7 +131,7 @@ Creo que estaréis de acuerdo en que a menudo nuestras decisiones están dirigid
 
 Lema para la discusión: "¿Cristianismo: fuente de libertad o limitación?" (Aquí permitimos divagaciones libres. Si el animador dirige bien este punto, puede generarse una discusión interesante, pero hay que recordar que el tiempo apremia.)
 
-Cuando los participantes ya hayan dicho algo, se puede intentar "pillarlos" un poco (aquí dependiendo de cuán seguro se sienta el animador) con afirmaciones (sobre todo forzar a pensar, aprender a rechazar esquemas, intento de romper la dirección de pensamiento "digo sí, porque esa es la clave"):
+Cuando los participantes ya hayan dicho algo, se puede intentar "pillarlos" un poco (aquí dependiendo de cuán seguro se sienta el animador) con afirmaciones (sobre todo forzar a pensar, aprender a rechazar esquemas, intento de romper la dirección de pensamiento "lo digo así porque es la respuesta correcta"):
 
 * ¿Qué clase de libertad es la que limita?
 * ¿Cómo se puede llamar libertad a la maraña de prohibiciones y mandatos presentes en el cristianismo?
@@ -152,7 +152,7 @@ Propongo hacer antes la Tienda del Encuentro basándose en dos fragmentos de la 
 
 * ¿Encontráis en este fragmento respuestas a las preguntas planteadas anteriormente? (Esta parte puede ser relativamente difícil y puede requerir leerla dos veces y ayuda en forma de pistas por parte del animador.)
 
-Se puede decir: "Intentad imaginar la siguiente situación: viene a vosotros una persona que no conocéis - yo qué sé... que sea el animador el primer día del retiro y dice que vuestro comportamiento es malo, que lo que hacéis en vuestra vida no es del todo correcto. Sin embargo, añade que podéis hacer algo al respecto, e incluso él os ayudará en ello. ¿Cuál es vuestra reacción? ¿Acaso sus palabras no os entrarían por un oído y os saldrían por el otro? " -> analogía con el fragmento, de manera similar debieron sentirse los que escuchaban la enseñanza de Jesús. ¡No es una enseñanza fácil y sencilla de aceptar! "Vosotros tenéis al diablo por padre y queréis cumplir los deseos de vuestro padre. Él fue homicida desde el principio y no se mantuvo en la verdad, porque no hay verdad en él. Cuando habla mentira, de lo suyo habla, porque es mentiroso y padre de la mentira."
+Se puede decir: "Intentad imaginar la siguiente situación: viene a vosotros una persona que no conocéis - yo qué sé... que sea el animador el primer día del retiro y dice que vuestro comportamiento es malo, que lo que hacéis en vuestra vida no es del todo correcto. Sin embargo, añade que podéis hacer algo al respecto, e incluso él os ayudará en ello. ¿Cuál es vuestra reacción? ¿Acaso sus palabras no os entrarían por un oído y os saldrían por el otro? " -> analogía con el fragmento, de manera similar debieron sentirse los que escuchaban la enseñanza de Jesús. ¡No es una enseñanza fácil y sencilla de aceptar! "Vosotros sois de vuestro padre el diablo y queréis cumplir los deseos de vuestro padre. Este era homicida desde el principio, y no se mantuvo en la verdad, porque no hay verdad en él; cuando dice la mentira, dice lo que le sale de dentro, porque es mentiroso y padre de la mentira."
 
 * ¿Por qué Jesús decía a los judíos que vivían en esclavitud? Al fin y al cabo, nadie los tenía encadenados, podían hacer lo que quisieran. (->deberíamos llegar a la respuesta de que se trata del pecado.)
 
@@ -172,13 +172,13 @@ Leamos:
 
 * ¿De qué vida se habla? - ¿debemos interpretarlo literalmente?
 
-Hay que concienciar al grupo de que cada uno se enfrenta a una elección clara: Dios quiere que tomemos tales decisiones. Conocemos el esquema del "camino" hacia la libertad y sus ciertas consecuencias - ¿realmente quiero emprender el esfuerzo de llegar a la verdadera libertad, más crudamente - elijo la vida (También se puede usar esta pregunta en la aplicación)?
+Hay que concienciar al grupo de que cada uno se enfrenta a una elección clara: Dios quiere que tomemos tales decisiones. Conocemos a grandes rasgos el "camino" hacia la libertad y algunas de sus consecuencias - ¿realmente quiero emprender el esfuerzo de llegar a la verdadera libertad? Dicho más claro: ¿elijo la vida? (También se puede usar esta pregunta en la aplicación.)
 
 Como ya os habéis dado cuenta, la libertad de la que os hablamos aquí se puede alcanzar en Jesús, en la Verdad encarnada. Resumiendo brevemente:
 
 * ¿te trae esto concretamente algún bien? ¿O más bien tienes la impresión de que tienes que hacerlo así porque hay que hacerlo, porque alguien lo dice?
 
-El esfuerzo de la libertad (superficialmente, porque el desarrollo debe ser en la conferencia de la noche)
+El esfuerzo de la libertad (por encima, porque se desarrollará en la conferencia de la noche)
 
 Ya sabéis bastante sobre esta libertad
 
