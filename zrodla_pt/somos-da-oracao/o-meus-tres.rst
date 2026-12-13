@@ -11,24 +11,24 @@ Fundamental para este encontro é assumir o pensamento de Santo Agostinho sobre 
 Introdução
 ==========
 
-É possível a variante de que todos no grupo se conheçam. No entanto, independentemente de nos conhecermos ou não, queiramos começar os nossos encontros com perguntas que nos permitam conhecer-nos:
+Pode acontecer que todos no grupo já se conheçam. No entanto, quer nos conheçamos quer não, comecemos o nosso encontro com perguntas que nos permitam conhecer-nos:
 
 - [se nem todos se conhecem] Por favor, diz algumas palavras sobre ti, o que fazes na vida, o que fazes na Igreja?
 
 - Com que três palavras descreverias hoje a tua fé?
 
-Durante o nosso retiro queremos escutar a voz de outras comunidades/pessoas da Igreja. Tentaremos acolher as palavras do Outro com cordialidade e benevolência. Deus fala-nos não só diretamente na oração, na Liturgia, através da Sagrada Escritura ou do Magistério da Igreja - A Sua voz soa também no Corpo Místico.
+Durante o nosso retiro queremos escutar a voz de outras comunidades/pessoas da Igreja. Tentaremos acolher as palavras do Outro com cordialidade e benevolência. Deus fala-nos não só diretamente na oração, na Liturgia, através da Sagrada Escritura ou do Magistério da Igreja - a Sua voz ressoa também no Corpo Místico.
 
-O encontro de hoje é inspirado na Lectio Divina de um pregador Salvatoriano, textos de Santo Agostinho e a oração da Beata Isabel da Trindade.
+O encontro de hoje inspira-se na Lectio Divina do pregador do retiro, um salvatoriano, nos textos de Santo Agostinho e na oração da Beata Isabel da Trindade.
 
-.. note:: Em princípio, o esquema é construído com base no esquema da Lectio Divina, embora interpretando-o com bastante liberdade. As partes individuais são: Lectio (Evangelho), Meditatio (aprofundamento Santo Agostinho), Contemplatio (Oração, poesia, mística), Actio (Aplicação), Oratio (Oração da noite)
+.. note:: Em princípio, o esquema segue a estrutura da Lectio Divina, embora interpretada com bastante liberdade. As partes são: Lectio (Evangelho), Meditatio (aprofundamento com Santo Agostinho), Contemplatio (Oração, poesia, mística), Actio (Aplicação), Oratio (Oração da noite)
 
 Evangelho
 =========
 
 Leiamos:
 
-    Tenho ainda muito que vos dizer, mas vós não o podeis suportar agora. Quando vier, porém, o Espírito de verdade, ele vos guiará a toda a verdade; porque não falará por si mesmo, mas dirá tudo o que tiver ouvido, e vos anunciará as coisas que hão de vir. Ele me glorificará, porque há de receber do que é meu, e vo-lo há de anunciar. Tudo quanto o Pai tem é meu; por isso eu vos disse que ele recebe do que é meu e vo-lo há de anunciar. Um pouco, e não me vereis; e outra vez um pouco, e ver-me-eis; porquanto vou para o Pai. Então alguns dos seus discípulos disseram uns aos outros: Que é isto que nos diz: Um pouco, e não me vereis; e outra vez um pouco, e ver-me-eis; e: Porquanto vou para o Pai? Diziam, pois: Que quer dizer isto: Um pouco? Não sabemos o que diz. Conheceu, pois, Jesus que o queriam interrogar, e disse-lhes: Indagais entre vós acerca disto que disse: Um pouco, e não me vereis; e outra vez um pouco, e ver-me-eis? Na verdade, na verdade vos digo que vós chorareis e vos lamentareis, e o mundo se alegrará, e vós estareis tristes, mas a vossa tristeza se converterá em alegria. A mulher, quando está para dar à luz, sente tristeza, porque é chegada a sua hora; mas, depois de ter dado à luz a criança, já não se lembra da aflição, pelo prazer de ter nascido um homem no mundo. Assim também vós agora, na verdade, tendes tristeza; mas outra vez vos verei, e o vosso coração se alegrará, e a vossa alegria ninguém vo-la tirará. E naquele dia nada me perguntareis. Na verdade, na verdade vos digo que tudo quanto pedirdes a meu Pai em meu nome, ele vo-lo há de dar. Até agora nada pedistes em meu nome; pedi, e recebereis, para que o vosso gozo se cumpra. Disse-vos isto por parábolas; chega, porém, a hora em que não vos falarei mais por parábolas, mas abertamente vos falarei acerca do Pai. Naquele dia pedireis em meu nome, e não vos digo que eu rogarei por vós ao Pai; Pois o mesmo Pai vos ama, visto como vós me amastes, e crestes que saí de Deus. Saí do Pai, e vim ao mundo; outra vez deixo o mundo, e vou para o Pai. Disseram-lhe os seus discípulos: Eis que agora falas abertamente, e não dizes parábola alguma. Agora conhecemos que sabes tudo, e não precisas de que alguém te interrogue. Por isso cremos que saíste de Deus. Respondeu-lhes Jesus: Credes agora? Eis que chega a hora, e já se aproxima, em que vós sereis dispersos cada um para sua parte, e me deixareis só; mas não estou só, porque o Pai está comigo. Tenho-vos dito isto, para que em mim tenhais paz; no mundo tereis aflições, mas tende bom ânimo, eu venci o mundo.
+    Ainda tenho muitas coisas para vos dizer, mas não as podeis compreender agora. Quando vier o Espírito da Verdade, Ele guiar-vos-á para a verdade plena; porque não falará por si mesmo, mas dirá tudo o que tiver ouvido e anunciar-vos-á o que há de vir. Ele há de glorificar-me, porque receberá do que é meu e vo-lo anunciará. Tudo o que o Pai tem é meu. Por isso vos disse que receberá do que é meu e vo-lo anunciará. Um pouco de tempo e já não me vereis; e mais um pouco de tempo e voltareis a ver-me. Então alguns dos seus discípulos disseram entre si: «Que quer dizer isto que nos diz: "Um pouco de tempo e não me vereis; e mais um pouco de tempo e voltareis a ver-me"; e ainda: "Vou para o Pai"?» Diziam, pois: «Que significa este "pouco de tempo" de que fala? Não sabemos o que quer dizer». Jesus percebeu que o queriam interrogar e disse-lhes: «Perguntais uns aos outros acerca do que eu disse: "Um pouco de tempo e não me vereis; e mais um pouco de tempo e voltareis a ver-me"? Em verdade, em verdade vos digo: Vós haveis de chorar e lamentar-vos, enquanto o mundo se há de alegrar. Vós haveis de andar tristes, mas a vossa tristeza converter-se-á em alegria. A mulher, quando está para dar à luz, sente tristeza, porque chegou a sua hora; mas, depois de ter dado à luz o menino, já não se lembra da aflição, com a alegria de ter vindo um homem ao mundo. Também vós agora estais tristes; mas eu hei de ver-vos de novo, o vosso coração há de alegrar-se, e ninguém vos poderá tirar a vossa alegria. Nesse dia já não me perguntareis nada. Em verdade, em verdade vos digo: Tudo o que pedirdes ao Pai em meu nome, Ele vo-lo dará. Até agora nada pedistes em meu nome: pedi e recebereis, para que a vossa alegria seja completa. Disse-vos estas coisas em parábolas. Vem a hora em que já não vos falarei em parábolas, mas vos falarei abertamente do Pai. Nesse dia pedireis em meu nome, e não vos digo que hei de rogar ao Pai por vós, pois o próprio Pai vos ama, porque vós me amastes e acreditastes que eu saí de Deus. Saí do Pai e vim ao mundo; agora deixo o mundo e vou para o Pai». Disseram-lhe os seus discípulos: «Eis que agora falas abertamente e não usas nenhuma parábola. Agora sabemos que sabes tudo e não precisas de que alguém te interrogue. Por isso acreditamos que saíste de Deus». Respondeu-lhes Jesus: «Agora acreditais? Eis que vem a hora, e já chegou, em que vos dispersareis, cada um para seu lado, e me deixareis sozinho. Mas eu não estou sozinho, porque o Pai está comigo. Disse-vos estas coisas para que tenhais paz em mim. No mundo tereis tribulações; mas tende confiança: eu venci o mundo».
 
     -- Jo 16, 12-33
 
@@ -41,7 +41,7 @@ Após um momento de silêncio:
 Conhece através do amar
 =======================
 
-Santo Agostinho empreendeu meditações sobre este fragmento do Evangelho.
+Santo Agostinho meditou sobre este fragmento do Evangelho.
 
 Leiamos:
 
@@ -51,7 +51,7 @@ Leiamos:
 
 - O que significa muito concretamente para nós partir do crescimento no amor? Como podemos ajudar-nos a "não esperar ouvir o que ainda não podemos suportar"?
 
-- Santo Agostinho diz que se ama o que se "conhece um pouco". O que foi em mim o que eu sabia sobre Deus, e o que em consequência me levou ao amor fervoroso a Jesus?
+- Santo Agostinho diz que se ama o que se "conhece um pouco". O que é que eu sabia sobre Deus que, em consequência, me levou a amar Jesus com fervor?
 
 Santo Agostinho mostra um maravilhoso processo de amadurecimento. Primeiro, antes do conhecimento, deve estar o amor ("Não espereis ouvir de nós... antes crescei no amor"). No entanto, para poder amar realmente é preciso primeiro "conhecer um pouco" ("Pois não se ama o que não se conhece de todo"). Se conhecermos um pouco, e depois amarmos, chegaremos ao pleno conhecimento! ("Mas se se ama o que se conhece um pouco, esse amor faz com que se possa conhecer cada vez melhor e cada vez mais plenamente"), e por isso faremos "progressos no amor"!
 
@@ -60,17 +60,12 @@ O amor e o conhecimento para Santo Agostinho estão entrelaçados, inseparáveis
 Oração
 ======
 
-Querendo partir do amor encontramos um obstáculo claro. É difícil descrever o amor. No entanto, não queremos esquivar-nos e tentaremos enfrentar isso. Entremos na experiência de amar e expressar o amor, inspirando-nos em como o fez a Beata Isabel.
+Querendo partir do amor encontramos um obstáculo claro. É difícil descrever o amor. No entanto, não queremos esquivar-nos e tentaremos enfrentá-lo. Entremos na experiência de amar e de expressar o amor, inspirando-nos no modo como o fez a Beata Isabel.
 
 Leiamos:
 
-    | Ó meu Deus, Trindade que adoro,
-    | ajudai-me a esquecer-me inteiramente de mim mesma
-    | para me fixar em Vós, imóvel e pacífica,
-    | como se a minha alma estivesse já na eternidade.
-    | Que nada possa perturbar a minha paz,
-    | nem fazer-me sair de Vós, ó meu Imutável,
-    | mas que cada minuto me leve
+    | Ó meu Deus eterno,
+    | que cada minuto me leve
     | mais longe na profundidade do vosso Mistério.
     | Pacificai a minha alma,
     | fazei dela o vosso céu,
@@ -92,7 +87,7 @@ Leiamos:
 
     -- Beata Isabel da Trindade
 
-- Que fragmento desta oração é neste momento da vida o mais próximo de mim? Por quê?
+- Que fragmento desta oração é neste momento da vida o mais próximo de mim? Porquê?
 
 - Como é a minha oração pessoal?
 
