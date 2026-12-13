@@ -10,11 +10,11 @@ Lugar de creación de los esquemas:
 Grupo destinatario:
     Oasis parroquial, desde pre-oasis hasta la formación antes del III grado.
 Descripción del retiro:
-    Retiro parroquial organizado por la diaconía local con el objetivo de integrar y aumentar la conciencia de responsabilidad por su comunidad. El retiro surgió en el marco de los tradicionales viajes de integración de la comunidad. Surgió la idea de profundizar la integración añadiendo algún hilo formativo. Fue, por lo tanto, (prácticamente) el primer retiro de fin de semana que organizamos - de ahí solo una reunión de grupo. La retroalimentación que recibimos entonces de nuestros participantes se convirtió en una motivación para desarrollar esta forma.
+    Retiro parroquial organizado por la diaconía local con el objetivo de integrar y de aumentar la conciencia de responsabilidad por la propia comunidad. El retiro surgió en el marco de las tradicionales salidas de integración de la comunidad. Surgió la idea de profundizar la integración añadiendo algún hilo formativo. Fue, por lo tanto, (prácticamente) el primer retiro de fin de semana que organizamos - de ahí un solo encuentro de grupo. Lo que nos dijeron entonces nuestros participantes nos motivó a desarrollar esta forma.
 
 .. only:: html
 
-    .. rubric:: Lista de esquemas de reuniones en grupos
+    .. rubric:: Índice de esquemas de encuentros en grupos
 
 .. toctree::
    la-vida-como-respuesta-al-llamado-al-servicio.rst
