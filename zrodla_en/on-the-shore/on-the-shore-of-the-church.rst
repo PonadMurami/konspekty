@@ -6,52 +6,52 @@ Meeting 3 — "On the Shore of the Church"
 Goal of the meeting
 ===================
 
-Meetings in groups "On the Shore" are to create primarily a space for dialogue and mutual listening to the voice of other members of the Church. The conferences preceding the meetings were subordinated to this goal - to inspire, to create a common experience, to which we can now refer together.
+The "On the Shore" small-group meetings are meant above all to create a space for dialogue and for listening attentively to the voices of other members of the Church. The talks preceding the meetings serve this purpose: to inspire and to create a shared experience that we can now reflect on together.
 
-Today's prayer is the prayer of the faithful for vocations. We want to ask God for new vocations, and also thank him both for vocations to various professions, careers and interests, as well as for the vocation to love, realized in married, consecrated or individual life.
+Today's prayer is the Prayer of the Faithful for vocations. We want to ask God for new vocations, and also to thank him both for callings to various jobs, professions and interests, and for the vocation to love, lived out in married life, consecrated life or single life.
 
-Community bonding - what is a "vocation"?
-=========================================
+Building community -- what is a "vocation"?
+===========================================
 
-We usually associate vocation with priesthood, or broadly understood consecrated life; however, when we think about it more deeply, we will notice that the issue of vocation concerns each of us.
+We usually associate vocation with the priesthood or with consecrated life in the broad sense; however, when we think about it more deeply, we see that the question of vocation concerns each of us.
 
 * What is a vocation?
 
-* What are my associations with the word "vocation"?
+* What do I associate with the word "vocation"?
 
-* What does it mean to be someone "by vocation"?
+* What does it mean to be something "by vocation"?
 
-It is very difficult to define what a vocation is, it is much easier to say what it is not. It is certainly not a conviction that we are good at something, it is certainly not a dream to do something, it is certainly not an idea for life.
+It is very hard to define what a vocation is; it is much easier to say what it is not. It is certainly not a conviction that we are good at something, it is certainly not a dream of doing something, it is certainly not a plan for one's life.
 
 Vocation to holiness
 ====================
 
 Let's read:
 
-    even as he chose us in him before the foundation of the world, that we should be holy and blameless before him. He destined us in love to be his sons through Jesus Christ, according to the purpose of his will, to the praise of his glorious grace which he freely bestowed on us in the Beloved.
+    Even as he chose us in him [Christ] before the foundation of the world, that we should be holy and blameless before him. He destined us in love to be his sons through Jesus Christ, according to the purpose of his will, to the praise of his glorious grace which he freely bestowed on us in the Beloved.
 
     -- Eph 1:4-6
 
-From these words of St. Paul it clearly follows that God's will is for us to be his children through Christ. The only thing this relationship calls for is likeness to the Father and reflecting his holiness. However, the concrete way in which we answer this call is left to the creative freedom of man. Of course, in the case of man, this is not creating from nothing. It takes place on the basis of who we are, our temperament, our desires and abilities, our sensitivity to the surrounding world and the events in which we participate. God's will is not a detailed plan written in advance determining the shape of our life.
+These words of St. Paul make it clear that God's will is for us to be his children through Christ. The only thing this relationship calls us to is to resemble the Father and reflect his holiness. The concrete way in which we respond to this call, however, is left to our creative human freedom. Of course, for human beings this is not creation out of nothing. It builds on who we are: our temperament, our desires and abilities, our sensitivity to the world around us and to the events we take part in. God's will is not a detailed plan, written down in advance, that fixes the shape of our lives.
 
 * How do you understand vocation in the context of free will?
 
-* How do I discern/have I discerned my vocation?
+* How do I discern (or how did I discern) my vocation?
 
 * What does it mean that "God chose us in Christ"?
 
 Vocation to do good
 ===================
 
-Man is born with the capacity for love implanted at the moment of creation. God both enables and calls each of us to love. This love can develop or be buried like the talents from the evangelical parable. Love is our supreme vocation and commandment, in which the whole law is summarized. To the question which commandment is the greatest, Jesus answers:
+Human beings are born with a capacity for love, implanted at the moment of creation. God both enables and calls each of us to love. This love can grow, or it can be buried like the talents in the Gospel parable. Love is our highest vocation and the commandment in which the whole law is summed up. When asked which commandment is the greatest, Jesus answers:
 
-    you shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength.’ The second is this, ‘You shall love your neighbor as yourself.’ There is no other commandment greater than these.”
+    You shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength. The second is this, "You shall love your neighbor as yourself." There is no other commandment greater than these.
 
-    -- Mk 12:30-31
+    -- Mark 12:30-31
 
-We can realize love in things as simple as reading various statements on the internet. Let's try to read selected posts of various public figures and share our thoughts focusing on the positive things we see in the statements.
+We can live out love in things as simple as reading what people post on the internet. Let's read some selected posts by various public figures and share our thoughts, focusing on the positive things we notice in them.
 
-.. note:: Goal of the task - showing that appreciating is building up, on the example of content that we can encounter every day. Participants read posts/tweets, and try to refer to them positively, e.g. appreciate the author's perceptiveness, his sensitivity to a topic, choice of words. It is not about whether the content itself is good, because we tried to choose positive content, but about referring to the whole. Below are the original statements selected for this workshop, the animator should familiarize themselves with them before the group meeting in order to obtain full context.
+.. note:: Aim of the task: to show, using the kind of content we come across every day, that appreciation builds up. Participants read the posts/tweets and try to respond to them positively, e.g. by appreciating the author's perceptiveness, sensitivity to some issue or choice of words. The point is not whether the content itself is good -- we tried to choose positive content anyway -- but how we respond to the whole. Below are the original statements chosen for this workshop; the animator should read them before the group meeting to get the full context.
 
 **Statement number 1**
 
@@ -76,47 +76,47 @@ We can realize love in things as simple as reading various statements on the int
    :align: center
 
 
-* What positive things do I see in this content? What can I appreciate in them?
+* What positive things do I see in these posts? What can I appreciate in them?
 
-* What does my sensitivity to the good in the content I experience look like on a daily basis? Do I see positives or negatives more easily?
+* How sensitive am I, day to day, to the good in the content I come across? Do I find it easier to see the positives or the negatives?
 
 .. note:: we reveal the authors
 
-authors of tweets:
+Authors of the tweets:
     - 1 - Irena Owsiak (@healthyomnomnom)
     - 2 - Bill Gates
-    - 3 - Radio Maryja - quote from Fr. Rydzyk
+    - 3 - Radio Maryja - quoting Fr. Rydzyk
     - 4 - Władysław Kosiniak-Kamysz
 
-After revealing the authors it is recommended to read the questions below to help participants formulate their statements summarizing the workshop. The animator can start by sharing their observations.
+After the authors have been revealed, we recommend reading out the questions below to help participants put into words their conclusions from the workshop. The animator can begin by sharing his or her own observations.
 
-* Knowing the author of the tweet, would I evaluate them similarly?
+* If I had known who wrote the tweet, would I have judged it the same way?
 
-* Would it be harder/easier/irrelevant for me?
+* Would that have made it harder, easier, or no different for me?
 
-* When I read statements, do I first wonder where to assign a given person, and then read what they said?
+* When I read what people say, do I first think about which camp to put the person in, and only then read what they said?
 
 Building the Church
 ===================
 
-Through daily realization of love we build the Church as a **community of believers**. Lay people constitute the greater part of the Church and have a real chance to change it for the better. However, we are not always aware of our importance, possibilities, and responsibility; that we REALLY, DAILY build this community.
+By living out love every day we build the Church as a **community of believers**. Lay people make up the greater part of the Church and have a real chance to change it for the better. But we are not always aware of our importance, our possibilities and our responsibility -- of the fact that we REALLY build this community, EVERY DAY.
 
 Let's read:
 
-    “For this commandment which I command you this day is not too hard for you, neither is it far off. It is not in heaven, that you should say, ‘Who will go up for us to heaven, and bring it to us, that we may hear it and do it?’ Neither is it beyond the sea, that you should say, ‘Who will go over the sea for us, and bring it to us, that we may hear it and do it?’ But the word is very near you; it is in your mouth and in your heart, so that you can do it.
+    For this commandment which I command you this day is not too hard for you, neither is it far off. It is not in heaven, that you should say, ‘Who will go up for us to heaven, and bring it to us, that we may hear it and do it?’ Neither is it beyond the sea, that you should say, ‘Who will go over the sea for us, and bring it to us, that we may hear it and do it?’ But the word is very near you; it is in your mouth and in your heart, so that you can do it.
 
-    -- Deut 30:11-16
+    -- Deut 30:11-14
 
-* What is the reason for my happiness in the Church?
+* What makes me happy in the Church?
 
-* What does "being happy" mean for a man of faith?
+* What does "being happy" mean for a person of faith?
 
 * What would have to change for me to be happier?
 
-* What can we as lay people do towards building happiness in the Church?
+* What can we as lay people do to build up happiness in the Church?
 
-Life in beatitudes
-==================
+Living the Beatitudes
+=====================
 
 Let's read:
 
@@ -129,33 +129,33 @@ Let's read:
     | Blessed are the pure in heart, for they shall see God.
     | Blessed are the peacemakers, for they shall be called sons of God.
     | Blessed are those who are persecuted for righteousness’ sake, for theirs is the kingdom of heaven.
-    | Blessed are you when men revile you and persecute you and utter all kinds of evil against you falsely on my account. Rejoice and be glad, for your reward is great in heaven, for so men persecuted the prophets who were before you.
+    | Blessed are you when men revile you and persecute you and utter all kinds of evil against you falsely on my account. Rejoice and be glad, for your reward is great in heaven.”
     |
-    | -- Mt 5:3-12
+    | -- Matt 5:3-12
 
-Jesus immediately afterwards speaks to the disciples about their task:
+Straight afterwards Jesus tells the disciples what their task is:
 
     | You are the salt of the earth [...]
     | You are the light of the world. [...]
-    | Let your light so shine before men, that they may see your good works and give glory to your Father who is in heaven.”
+    | Let your light so shine before men, that they may see your good works and give glory to your Father who is in heaven.
     |
-    | -- cf. Mt 5:13-16
+    | -- cf. Matt 5:13-16
 
-We are to be the salt of the earth, people of hope who live the Good News. Are we actually them? Let us consider whether people around us can discover that the goal of our aspirations is really residing with God and all the saved.
+We are to be the salt of the earth, people of hope who live by the Good News. Are we really? Let's consider whether the people around us can see that what we are really striving for is to be with God and with all the saved.
 
-* How do you understand living by beatitudes?
+* How do you understand living the Beatitudes?
 
-* What blessing do I bring with me to the community/family/work?
+* What blessing do I bring with me into my community, family, work?
 
-* In what way do the beatitudes connect with the commandments?
+* How are the Beatitudes connected with the commandments?
 
 Application
 ===========
 
-Let's look at our own everyday life and in a free moment let's ask ourselves questions and plan actions!
+Let's take a look at our own everyday lives, and in a free moment ask ourselves these questions and plan what to do!
 
-* How do I realize my vocation to holiness?
+* How am I living out my vocation to holiness?
 
 * Does what I do lead me to holiness?
 
-* What can I really do to go in the right direction?
+* What can I realistically do to go in the right direction?

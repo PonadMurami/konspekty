@@ -8,7 +8,7 @@ Place of the first retreat:
 Place of writing:
     Diocese of Gliwice
 Target group:
-    Open meetings for people from 16 years of age
+    Open meetings for people aged 16 and over
 Retreat description:
     The shore is a place where different worlds intersect. The shore invites us to stop and reflect on where we want to go. We have shelter, time and space here.
 

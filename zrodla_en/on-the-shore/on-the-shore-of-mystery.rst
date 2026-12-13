@@ -6,79 +6,79 @@ Meeting 1 — "On the Shore of Mystery"
 Goal of the meeting
 ===================
 
-Meetings in groups "On the Shore" are to create primarily a space for dialogue and mutual listening to the voice of other members of the Church. The conferences preceding the meetings were subordinated to this goal - to inspire, to create a common experience, to which we can now refer together.
+The "On the Shore" small-group meetings are meant above all to create a space for dialogue and for listening attentively to the voices of other members of the Church. The talks preceding the meetings serve this purpose: to inspire and to create a shared experience that we can now reflect on together.
 
-Today's prayer is an expanded Lord's Prayer. We want to "search where it seems that we already know everything". The goal of this meeting is to explore such spaces in our spiritual life which perhaps "have become obvious" and through a common look seek in this something that will still be refreshing for us.
+Today's prayer is an extended Lord's Prayer. We want "to search where it seems we already know everything". The aim of this meeting is to explore areas of our spiritual life that have perhaps "become obvious" and, by looking at them together, to find in them something that will keep bringing us new life.
 
-Community bonding - why are we on the shore?
-============================================
+Building community -- why are we on the shore?
+==============================================
 
-A moment ago during the conference we heard about millions of offers that compete for our time and each makes a promise that it is important. However, we chose that we want to be here - why? Let's use the answer to this question to get to know each other a little better.
+A moment ago, in the talk, we heard about the millions of offers competing for our time, each promising that it is important. Yet we chose to be here -- why? Let's use our answers to this question to get to know each other a little better.
 
 * How would you describe yourself in 5 sentences?
 
-* Why are you with us "on the shore" now?
+* Why are you here with us "on the shore" now?
 
 Blurred boundaries
 ==================
 
-We spoke a lot today about boundaries that we automatically introduce into our lives. Often it is very reasonable and useful. Let's try to do an exercise together.
+Today we spoke a lot about the boundaries we set up in our lives almost automatically. Often this is very sensible and useful. Let's try an exercise together.
 
-.. note:: The animator takes out prepared boards with colored squares. Participants try to arrange the colors in the order of the color palette writing down numbers in a notebook - in the notebook there is also the answer key.
+.. note:: The animator takes out the prepared boards with colored squares. Participants try to arrange the colors in the order of the color spectrum, writing the numbers down in a notebook -- the notebook also contains the answer key.
 
 .. image:: kolory_tabela.*
    :align: center
 
-* What feelings awaken in me when something that is continuous (spectrum) has been chopped up?
+* What feelings arise in me when something continuous (a spectrum) has been chopped into pieces?
 
-* To what extent am I able to reconstruct the image of the whole by looking through details (fragments)?
+* How far am I able to reconstruct a picture of the whole by looking at the details (fragments)?
 
-.. note:: The animator takes out prepared boards with colored strips. One can see on them a missing element of the spectrum, which we did not have on the squares.
+.. note:: The animator takes out the prepared boards with colored strips. On them you can see an element of the spectrum that was missing from the squares.
 
 .. image:: kolory_gradient.*
    :align: center
 
-* Were we able to notice that among 30 squares an important element is missing?
+* Were we able to notice that an important element was missing among the 30 squares?
 
-* What experience from private life could we juxtapose with the exercise a moment ago?
+* What experience from our personal lives could we compare with the exercise we have just done?
 
-When we want to know something, both the view of the whole and of the detail is important. Dividing the complicated issue of the history of Poland into smaller fragments of 20 years will facilitate our entering into details and real deepened knowledge about individual events. However, we should not stop at this - changing the perspective and capturing the topic more broadly can be critical for seeing repeating problems and motifs.
+When we want to get to know something, both a view of the whole and a view of the details are important. Dividing a complicated subject like the history of Poland into smaller 20-year periods makes it easier to go into detail and gain real, in-depth knowledge of particular events. But we should not stop there -- changing our perspective and looking at the subject more broadly can be crucial for seeing recurring problems and themes.
 
-.. note:: This is a good place for the animator's testimony. The author of the outlines has experience of so-called "Schools of Liturgy" where he became fascinated with detailed guidelines, made dozens of pages of notes, "became sensitized" (because mainly to "errors") to parish liturgy and... very strongly lost at the same time the sense of the whole.
+.. note:: This is a good place for the animator's testimony. The author of these outlines took part in so-called "Schools of Liturgy", where he became fascinated by detailed liturgical norms, filled dozens of pages with notes, became "sensitive" to parish liturgy (mostly to its "mistakes") and... at the same time completely lost sight of the meaning of the whole.
 
-* What from this exercise can we extract for ourselves in the space of our spirituality?
+* What can we take from this exercise for our spiritual lives?
 
-It is the same in the matter of faith and spirituality. If we look at conversations about religion, they most often concern very detailed issues: Should we teach religion in school or catechism rooms? Does taking medicine break the Eucharistic fast? What if, while praying the rosary, we skip one Hail Mary?
-Does excessive exploration of such details not increase the chances that something much more important will escape us?
+It is the same with faith and spirituality. If we look at conversations about religion, they are most often about very detailed questions: Should religion be taught in schools or in parish rooms? Does taking medicine break the Eucharistic fast? What if we skip one Hail Mary while praying the Rosary?
+But doesn't exploring such details too much increase the chances that we will miss something far more important?
 
 Non-existent boundaries
 =======================
 
 Let's read:
 
-    | O Lord, thou hast searched me and known me!
-    | Thou knowest when I sit down and when I rise up;
-    | thou discernest my thoughts from afar.
-    | Thou searchest out my path and my lying down,
-    | and art acquainted with all my ways.
+    | O Lord, you have searched me and known me!
+    | You know when I sit down and when I rise up;
+    | you discern my thoughts from afar.
+    | You search out my path and my lying down,
+    | and are acquainted with all my ways.
     | Even before a word is on my tongue,
-    | lo, O Lord, thou knowest it altogether.
-    | Thou dost beset me behind and before,
-    | and layest thy hand upon me.
+    | lo, O Lord, you know it altogether.
+    | You beset me behind and before,
+    | and lay your hand upon me.
     | Such knowledge is too wonderful for me;
     | it is high, I cannot attain it.
     |
     | -- Ps 139:1-6
 
-The psalmist does not divide his life into "squares". There is no "religious" and "ordinary" space in him. He has a deep awareness that God permeates his whole life.
+The psalmist does not divide his life into "squares". There is no "religious" and "ordinary" space in his life. He is deeply aware that God permeates his whole life.
 
-* At what moment does prayer begin? At what does it end?
+* At what moment does prayer begin? At what moment does it end?
 
-* We describe as "sacred" things that are related to our religion. What things or places are our sacrum?
+* We call things connected with our religion "holy". What things or places are sacred to us?
 
-* Over the course of life has our profanum become sacrum? What steps can be taken for this to happen?
+* Over the course of our lives, has something profane become sacred for us? What steps can be taken for this to happen?
 
-Many boundaries that we defined in our life serve us - they are useful. For example, we function better when we set ourselves time for relaxation and rest, because there is a smaller chance that we will forgo it. God himself during the creation of the world made important divisions - he separated waters from land, day from night, weekdays from the seventh day. However, we introduced some divisions that no longer serve us - they distance us from wisdom. The longing for the lack of tension resulting from "assignment" can be found in Isaiah:
+Many of the boundaries we have set in our lives serve us well -- they are useful. For example, we function better when we set aside time for relaxation and rest, because then we are less likely to give it up. God himself made important divisions when he created the world -- he separated the waters from the dry land, day from night, ordinary days from the seventh day. But we have also introduced some divisions that no longer serve us -- they lead us away from wisdom. In Isaiah we find a longing for a world free of the tension that comes from "pigeonholing":
 
 Let's read:
 
@@ -98,35 +98,33 @@ Let's read:
     |
     | -- Isa 11:6-9
 
-* What categorization in my life is present so strongly that I have stopped even trying to reverse it even though I would very much like to?
+* What categorizing is so deeply rooted in my life that I have stopped even trying to undo it, although I would very much like to?
 
-* What assignment of categories does not serve us in spiritual life?
+* What ways of sorting things into categories do not serve us in our spiritual life?
 
-Ability to let go
-=================
+Learning to let go
+==================
 
-    “Holiness does not mean doing extraordinary things, but doing ordinary things with love and faith.”
+    “Holiness doesn't mean doing extraordinary things, but doing ordinary things with love and faith.”
 
     -- Pope Francis (Twitter, December 2013)
 
-As we heard in the conference, many things present themselves in an attractive way. They are "great", "crazy", "extreme" etc. Exactly the same can happen to our faith and experience of God. We experience this very often in harmless questions such as: "how was it at prayer today?" "how was it at mass?". If we compared these questions to our other realities, we would notice very easily that something is wrong with them. How would we react to the question: "how was it in your marriage today?". If it is simply "good" it means that we experience slow growth, our routine becomes soil for development. One cannot grow stably if our ambition is experiencing a revolution daily.
+As we heard in the talk, many things are presented in an attractive way. They are "great", "crazy", "extreme" and so on. Exactly the same can happen to our faith and our experience of God. We experience this very often in harmless questions such as: "How was prayer today?", "How was Mass?". If we compared these questions with other areas of our lives, we would easily notice that something is wrong with them. How would we react to the question: "How was your marriage today?" If it is simply "good", that means we are experiencing slow growth; our routine is becoming soil for development. We cannot grow steadily if our ambition is to live through a revolution every day.
 
 Let's read:
 
-    “The ordinariness of everyday things is the abode of the silent mystery of God and His grace.”
+    “The ordinariness of everyday things is the dwelling place of the silent mystery of God and his grace.”
 
     -- Karl Rahner
 
-* In what way does this statement resonate with my experience of God?
+* How does this statement resonate with my experience of God?
 
-* To what extent do I expect from my faith that it be extraordinary?
+* How much do I expect my faith to be out of the ordinary?
 
-The path of humility and slow growth in love with God and people is shown to us by the Lord Jesus himself. We can find it not only in his public life, but also, and perhaps even primarily in the vast majority of his life spent in Nazareth. Thirty ordinary, simple years - childhood, growing up and adulthood, about which we know very little. Jesus was then an ordinary man, living like every other Palestinian. With his "hidden life" Jesus sanctifies our hearts wanting to experience great religious impressions. When we live our daily life, we live as Jesus did.
+The Lord Jesus himself shows us the path of humility and of slowly growing in love before God and people. We can find it not only in his public life, but also -- perhaps even above all -- in the great majority of his life, which he spent in Nazareth. Thirty ordinary, simple years -- childhood, youth and adulthood -- about which we know very little. At that time Jesus was an ordinary man, living like any other inhabitant of Palestine. By his "hidden life" Jesus sanctifies our hearts, which long for great religious experiences. When we live our everyday lives, we live as Jesus did.
 
 Let's read:
 
-    | O Lord, my heart is not lifted up,
-    | my eyes are not raised too high;
     | I do not occupy myself with things
     | too great and too marvelous for me.
     | But I have calmed and quieted my soul,
@@ -135,15 +133,15 @@ Let's read:
     |
     | -- Ps 131
 
-* In what way do I meet God in my ordinariness?
+* How do I meet God in my ordinary life?
 
-* Where do I feel in the Church/Faith "like a child at its mother's breast"? Why do I think so?
+* Where in the Church, in the faith, do I feel "like a child quieted at its mother's breast"? Why do I think that is?
 
-* What is hardest for me to let go of in the tension between my image of a believer and the awareness of how it works out for me?
+* What do I find hardest to let go of in the tension between my idea of what a believer should be and my awareness of how well I actually manage?
 
-This is a good place for the animator's testimony concerning letting go of something in faith which really did not lead us to a deepened relationship with Jesus.
+This is a good place for the animator's testimony about letting go of something in their faith that was not really leading them to a deeper relationship with Jesus.
 
 Application
 ===========
 
-* What can I let go this year to give myself a greater chance to meet God in my life?
+* What can I let go of this year to give myself a better chance of meeting God in my life?
