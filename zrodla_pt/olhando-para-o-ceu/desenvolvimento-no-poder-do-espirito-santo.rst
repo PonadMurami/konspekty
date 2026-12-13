@@ -105,7 +105,7 @@ Perguntemos:
 
 * Que passo em frente dão assim os apóstolos na sua fé?
 
-Não é um passo em frente - é uma viragem! **Os apóstolos não dão um "passo em frente", deixam-se arrebatar pelo poder do Espírito Santo**. Não têm dúvidas de que isto não acontece pela sua força (eles no Cenáculo escondiam-se sem saber o que fazer consigo mesmos) - agora graças à promessa realizada de Jesus tudo muda numa só noite.
+Não é um passo em frente - é uma viragem! **Os apóstolos não dão um "passo em frente", deixam-se arrebatar pelo poder do Espírito Santo**. Não têm dúvidas de que isto não acontece pela sua força (eles no Cenáculo escondiam-se sem saber o que fazer consigo mesmos) - agora graças à promessa realizada de Jesus tudo muda num só dia.
 
 * Quando é que o Espírito Santo está mais próximo de ti? O que é o teu Cenáculo?
 

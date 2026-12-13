@@ -6,7 +6,7 @@ Encontro 4. - Máscaras
 Notas para o animador
 =====================
 
-Para este encontro temos apenas cerca de 40 minutos. Aqui já não queremos bombardear os participantes com novos conteúdos; focamo-nos sobretudo na partilha do que vivemos. Deve ser um encontro em que simplesmente conversem em grupo sobre este retiro. O esquema contém perguntas que podem ajudar nisso. Uma breve partilha da Palavra de Deus também servirá para resumir o retiro. Um elemento muito importante do encontro é que os participantes escrevam nas máscaras, que acabaram de fazer no LM, inscrições que reflitam o que para eles é uma máscara que não lhes permite ser eles mesmos. Isso é muito importante: os participantes não terão tempo para fazer isso depois, e as máscaras com as inscrições são necessárias para cada um deles no resumo do Lightmotiv.
+Para este encontro temos apenas cerca de 40 minutos. Aqui já não queremos bombardear os participantes com novos conteúdos; focamo-nos sobretudo na partilha do que vivemos. Deve ser um encontro em que simplesmente conversem em grupo sobre este retiro. O esquema contém perguntas que podem ajudar nisso. Uma breve partilha da Palavra de Deus também servirá para resumir o retiro. Um elemento muito importante do encontro é que os participantes escrevam nas máscaras, que acabaram de fazer no leitmotiv, inscrições que reflitam o que para eles é uma máscara que não lhes permite ser eles mesmos. Isso é muito importante: os participantes não terão tempo para fazer isso depois, e as máscaras com as inscrições são necessárias para cada um deles no resumo do leitmotiv.
 
 Inscrições nas máscaras
 =======================

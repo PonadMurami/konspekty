@@ -117,7 +117,7 @@ Submeter a discussão a afirmação: "liberdade de... (falta de regras) vs. libe
 
 * O que entendem por isto?
 
-   * Liberdade para escolher escola, liberdade para escolher companhia, liberdade para escolher esposa (pode-se mencionar humoristicamente os membros da Igreja da Unificação de Moon, onde a escolha se faz espontaneamente no estádio. O marido vê pela primeira vez a esposa precisamente neste lugar.)
+   * Liberdade para escolher escola, liberdade para escolher companhia, liberdade para escolher esposa (pode-se mencionar humoristicamente os membros da Igreja da Unificação de Moon, onde os casais eram escolhidos pelo próprio Moon, e no estádio realizava-se apenas o casamento em massa. Não raro, o marido via a esposa pela primeira vez só pouco antes dele.)
 
    * Liberdade da escola, liberdade das ordens da mãe, liberdade de ir à igreja (muitas vezes ir à igreja é uma ordem dos pais, há que olhar para isto sob esta luz!),
 

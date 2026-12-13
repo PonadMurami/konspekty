@@ -118,7 +118,7 @@ O Evangelho não é sobre milagres, mas sobre relações. Por isso Jesus, num mo
 
 .. note:: Este é o momento-chave do encontro. Se não acreditamos nisto, porque temos atores no Teatro de Variedades de Chorzów, em vez de vermos só transmissões da Broadway? Se não acreditamos nisto, porque cantamos nós próprios cânticos nas igrejas, em vez de usarmos mp3, etc.?
 
-- Acreditas que a tua narração, aqui e agora, será melhor para a salvação dos outros participantes do retiro do que pôr-lhes a tocar "melhores oradores" em formato multimédia (por exemplo, Langusta na Palmie, Zielone pastwisko)?
+- Acreditas que a tua narração, aqui e agora, será melhor para a salvação dos outros participantes do retiro do que pôr-lhes a tocar "melhores oradores" em formato multimédia (por exemplo, Langusta na palmie, Zielone pastwisko)?
 
 .. centered:: No cristianismo, a resposta "mediana" do irmão ou da irmã ao lado é muito melhor do que a resposta brilhante de um professor inacessível - o cristianismo é sobre a relação!
 

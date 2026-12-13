@@ -11,7 +11,7 @@ Revisão das nossas dúvidas - análise da sua estrutura. Mostrar que as decisõ
 Introdução para o animador
 ===========================
 
-O encontro tem um carácter fortemente partilhado. É necessário controlar muito conscientemente o tempo do encontro - **é mais importante que as pessoas realmente partilhem a sua vida que realizar mesmo ½ deste esquema**. O esquema é extenso - tem 39 perguntas para partilhar (!), escolhe delas o que será de maior valor para o teu grupo - não tentes fazê-las todas. Pode resultar que parte destes conteúdos seja abordada em conferências/testemunhos anteriormente - não podemos prever como soprará o Espírito Santo - este esquema é um buffer que permite ajustar a linha programática.
+O encontro tem um carácter fortemente partilhado. É necessário controlar muito conscientemente o tempo do encontro - **é mais importante que as pessoas realmente partilhem a sua vida que realizar mesmo ½ deste esquema**. O esquema é extenso - tem cerca de 41 perguntas para partilhar (!), escolhe delas o que será de maior valor para o teu grupo - não tentes fazê-las todas. Pode resultar que parte destes conteúdos seja abordada em conferências/testemunhos anteriormente - não podemos prever como soprará o Espírito Santo - este esquema é um buffer que permite ajustar a linha programática.
 
 Oração inicial
 ==============
@@ -239,7 +239,7 @@ Jesus "não se preocupa" com o facto de os discípulos terem de esperar. No enta
 
 * Como reages quando após tomar uma decisão as coisas não se desenrolam segundo as tuas suposições?
 
-Os apóstolos decidiram corajosamente (escolhido = valioso) e além disso apesar da dificuldade, e o curso inesperado da situação (já tinham expulsado demónios antes!) souberam esperar! Não fugiram, não tentaram ocultar o "fracasso", não tentaram combinar com palavras como: "na realidade funcionou, mas só funcionará quando Jesus vier". Embora talvez os tenha afetado que não foram escolhidos para ir com Jesus à montanha, isto não os bloqueou para agir. Esperaram com fé e chegaram a um bom final (esperado = valioso). Aceitaram que ainda não era o seu tempo, que ainda não sabiam algo - Jesus dá-lhes indicações muito precisas para o futuro: "Este género de demónios só se expulsa com a oração e o jejum". Muda então o seu estado de conhecimento, a etapa espiritual em que se encontram.
+Os apóstolos decidiram corajosamente (escolhido = valioso) e além disso apesar da dificuldade, e o curso inesperado da situação (já tinham expulsado demónios antes!) souberam esperar! Não fugiram, não tentaram ocultar o "fracasso", não tentaram combinar com palavras como: "na realidade funcionou, mas só funcionará quando Jesus vier". Embora talvez os tenha afetado que não foram escolhidos para ir com Jesus à montanha, isto não os bloqueou para agir. Esperaram - embora Jesus os tenha repreendido pela sua pouca fé - e chegaram a um bom final (esperado = valioso). Aceitaram que ainda não era o seu tempo, que ainda não sabiam algo - Jesus dá-lhes indicações muito precisas para o futuro: "Este género de demónios só se expulsa com a oração e o jejum". Muda então o seu estado de conhecimento, a etapa espiritual em que se encontram.
 
 .. centered:: Mudaram tanto eles como a situação em que estavam
 

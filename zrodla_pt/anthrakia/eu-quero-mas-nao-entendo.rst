@@ -54,6 +54,12 @@ São Cipriano comenta esta surpresa na vida espiritual à distância, mostrando-
 Partilha do texto
 =================
 
+Leiamos agora mais uma vez, em silêncio, o texto de São Cipriano com o método Västerås. Cada um marca no texto:
+
+#. **sublinhando** - o que é importante ou novo para si,
+#. **com uma seta** - o que sente como um apelo dirigido a si pessoalmente,
+#. **com um ponto de interrogação** - o que não compreende ou o que suscita a sua oposição.
+
 Provavelmente devido a limitações de tempo, só poderemos escolher uma das seguintes perguntas:
 
 - O que marquei sublinhando? Porquê?

@@ -116,7 +116,7 @@ Façamos este exercício (cada um individualmente). Escrevamos numa folha uma li
 2. Não há divórcios na Igreja
 3. Deus é omnisciente
 4. Há festas, memórias e solenidades
-5. As grandes solenidades são seguidas de uma oitava
+5. As duas maiores solenidades - o Natal e a Páscoa - são seguidas de uma oitava
 6. Na Quaresma não cantamos Aleluia
 7. ...
 

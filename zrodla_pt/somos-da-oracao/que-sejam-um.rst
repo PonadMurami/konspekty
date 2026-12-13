@@ -13,7 +13,7 @@ O momento mais importante do encontro é a sua aplicação - a tentativa de cons
 Oração
 ======
 
-O conteúdo da oração antes do encontro fica ao discernimento do animador do grupo. Os encontros anteriores começavam com o acender de uma vela. No encontro de hoje não introduzimos este elemento. A vela é um sinal da presença do Espírito Santo entre nós. Hoje esse papel será cumprido pela Sagrada Escritura.
+O conteúdo da oração antes do encontro fica ao discernimento do animador do grupo. Habitualmente começamos os encontros com o acender de uma vela. No encontro de hoje não introduzimos este elemento. A vela é um sinal da presença do Espírito Santo entre nós. Hoje esse papel será cumprido pela Sagrada Escritura.
 
 Ao iniciar a oração, leiamos o trecho Jo 17, 20-26, e depois coloquemos a Sagrada Escritura no meio da mesa (como faríamos com uma vela).
 

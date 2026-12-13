@@ -104,7 +104,7 @@ A aplicação deste encontro pode ser, por exemplo, criar e pôr em prática um 
 Porque o reino de Deus está entre vós
 ==============================================
 
-Ao resumir o encontro, é preciso notar que, se já agora estamos a construir este Novo Reino, estamos a mudar o mundo à nossa volta. Temos plena consciência do mal deste mundo (conflitos, guerras, etc.), mas mesmo assim vamos para este mundo e queremos torná-lo cada vez melhor. Que este pensamento esteja presente na oração no fim do encontro. Pode também usar-se aqui a oração franciscana, em que o tema da mudança do mundo é muito forte.
+Ao resumir o encontro, é preciso notar que, se já agora estamos a construir este Novo Reino, estamos a mudar o mundo à nossa volta. Temos plena consciência do mal deste mundo (conflitos, guerras, etc.), mas mesmo assim vamos para este mundo e queremos torná-lo cada vez melhor. Que este pensamento esteja presente na oração no fim do encontro. Pode também usar-se aqui a oração atribuída a São Francisco, em que o tema da mudança do mundo é muito forte.
 
     | Ó Senhor, fazei de nós instrumentos da vossa paz;
     | para que semeemos o amor onde há ódio;

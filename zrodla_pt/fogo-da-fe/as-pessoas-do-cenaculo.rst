@@ -93,7 +93,7 @@ Não só podemos desejá-la! Na verdade, ela foi-nos prometida, e não por um qu
 
 * Como nos sentimos com tal promessa de Jesus? O que significa para mim?
 
-O que significa obras maiores? Será que o Senhor Jesus encoraja os quase 7 mil milhões de pessoas vivas a que cada uma delas comece simultaneamente a mover montanhas? Isso traria um ligeiro caos.
+O que significa obras maiores? Será que o Senhor Jesus encoraja os mais de 7 mil milhões de pessoas vivas a que cada uma delas comece simultaneamente a mover montanhas? Isso traria um ligeiro caos.
 
 * O que podem ser portanto estas "obras maiores" de que fala Jesus?
 

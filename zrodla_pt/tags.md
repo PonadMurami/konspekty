@@ -3,8 +3,10 @@
 Este arquivo é uma **lista de etiquetas canônicas** usadas nos esquemas (`.rst`) através da diretiva:
 
 ```rst
-.. tags:: etiqueta1, etiqueta2, etiqueta3
+.. tags:: categoria|id|Etiqueta, categoria|id|Etiqueta
 ```
+
+Cada etiqueta tem a forma `categoria|id|Etiqueta`, em que `categoria` é `conteudo`, `metodo` ou `tipo` (corresponde às secções abaixo), por ex. `conteudo|espirito-santo|Espírito Santo`.
 
 ## Regras
 
@@ -21,7 +23,7 @@ Este arquivo é uma **lista de etiquetas canônicas** usadas nos esquemas (`.rst
   - 1–3 etiquetas de método (como trabalhamos)
   - 0–2 etiquetas de tipo/caráter
   - (opcional) 1 etiqueta auxiliar
-- **Não etiquetamos nomes de ciclos de retiro** (isso já decorre da estrutura de diretórios em `zrodla/`).
+- **Não etiquetamos nomes de ciclos de retiro** (isso já decorre da estrutura de diretórios em `zrodla_pt/`).
 
 ## Conteúdo (sobre o quê)
 

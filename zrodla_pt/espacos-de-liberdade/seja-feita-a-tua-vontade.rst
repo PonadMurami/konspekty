@@ -24,7 +24,7 @@ A oração do Pai-Nosso é, para nós cristãos, uma oração especial. É a pri
 
 A Deus dão-se muitos títulos: Todo-Poderoso, Rei, Altíssimo, etc. Alguns são mais simples e falam mais à nossa mente humana, outros menos. Jesus começa da maneira mais simples possível: "Pai nosso". De modo simples e humano. Afinal, "papá" é uma das primeiras palavras que pronunciamos na vida.
 
-Mais ainda – Jesus chama-Lhe 'Abba' – o que significa "Pai amoroso". Neste momento desaparecem todas as barreiras, a rigidez, a distância. O Pai é alguém bom, próximo, NÃO um estranho. Alguém com quem queremos falar. Queremos, e não somos obrigados. Falar, e não papaguear.
+Mais ainda – Jesus chama-Lhe 'Abba' – o que significa "pai", "papá". Neste momento desaparecem todas as barreiras, a rigidez, a distância. O Pai é alguém bom, próximo, NÃO um estranho. Alguém com quem queremos falar. Queremos, e não somos obrigados. Falar, e não papaguear.
 
 Ao debruçarmo-nos sobre a Oração do Senhor, esta é a primeira coisa a que devemos prestar atenção. Quando converso com o papá [com o pai, como preferirem], quando lhe falo de algo, quando lhe peço algo – falo com todo o meu ser, falo com alguém próximo e, acima de tudo, penso no que estou a dizer. Penso, ou seja, estou plenamente consciente e acredito no que digo. Isto devemos transpor para a relação com o Pai. É preciso lembrar-se disto.
 
@@ -90,11 +90,11 @@ Resumamos:
 
 Ok... peço mas não recebo...
 
-   Pedis, e não recebeis, porque pedis mal
+   Pedis, e não recebeis, porque pedis mal, para satisfazerdes as vossas paixões
 
    -- Tg 4,3
 
-O que significa mal? Jesus dá a resposta:
+O que significa mal? O próprio versículo dá a resposta: pedimos para satisfazer as nossas paixões, e não segundo a vontade de Deus. Jesus acrescenta ainda mais um pensamento:
 
    Seja feito conforme acreditaste
 

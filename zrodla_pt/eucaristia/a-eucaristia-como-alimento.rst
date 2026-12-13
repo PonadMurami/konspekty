@@ -105,7 +105,7 @@ A Eucaristia não pode ser a fonte e o cume da vida do cristão, o seu momento m
 
     Na Eucaristia, diversamente de qualquer outro sacramento, o mistério [da comunhão] é tão perfeito que conduz ao vértice de todos os bens: aqui encontra o seu termo todo o desejo, porque aqui recebemos Deus e Deus une-se perfeitamente a nós.
 
-    -- João Paulo II
+    -- Nicolau Cabasilas (cit. em: João Paulo II, Ecclesia de Eucharistia, 34)
 
 **É isto que significa que a Eucaristia é o cume da vida do cristão: nela se realiza o maior desejo do cristão — unir-se a Deus.**
 

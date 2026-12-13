@@ -213,7 +213,7 @@ A aplicação deste encontro será um compromisso concreto na preparação do re
 Oração
 ======
 
-Para terminar rezemos a oração de São Francisco de Assis pedindo que sempre - sem olhar ao que fazemos - sejamos aqueles que "se possuem no dar-se".
+Para terminar rezemos a oração atribuída a São Francisco de Assis pedindo que sempre - sem olhar ao que fazemos - sejamos aqueles que "se possuem no dar-se".
 
    | Senhor, fazei de mim um instrumento da Vossa paz.
    | Onde houver ódio, que eu leve o amor.

@@ -19,3 +19,4 @@ Descrição dos retiros:
 .. toctree::
    que-decisoes-tomamos.rst
    etapas-da-tomada-de-decisao-o-que-me-guia.rst
+   consequencias-das-escolhas.rst

@@ -49,7 +49,7 @@ Quando somos crianças, a nossa forma de perceber a realidade é infantil. Quand
 
 E como é a minha fé num horizonte temporal mais estreito? O que está a trabalhar em mim agora? O que está a mudar agora/mudou recentemente? Em que planos está a “mudar”?
 
-.. note:: Testemunho do animador: sobre ver na sua vida o papel da “luz” e do seu desenvolvimento, tal como o da “vida”. O desenvolvimento da fé eleva-se sobre estas duas asas. Quando há demasiada luz e a vida coxeia, estou mais próximo dos fariseus. Quando negligencio o desenvolvimento da conversa, a minha fé estará ameaçada pela estagnação.
+.. note:: Testemunho do animador: sobre ver na sua vida o papel da “luz” e do seu desenvolvimento, tal como o da “vida”. O desenvolvimento da fé eleva-se sobre estas duas asas. Quando há demasiada luz e a vida coxeia, estou mais próximo dos fariseus. Quando negligencio o desenvolvimento da luz, a minha fé estará ameaçada pela estagnação.
 
 Tomada de decisão na fé
 =======================

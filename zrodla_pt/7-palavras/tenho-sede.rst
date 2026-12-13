@@ -35,7 +35,7 @@ Toda a conversa começa pela água, isto é, pela necessidade de matar a sede f�
 
     Pois esse mesmo Deus, que declara que não tem necessidade de nos dizer se tem fome, não hesitou em mendigar à Samaritana um pouco de água. Estava sedento... Mas ao dizer "Dá-me de beber", o Criador reclamava precisamente amor da sua pobre criatura. Estava sedento de amor... Ah! Sinto-o mais do que nunca: Jesus tem sede.
 
-    -- Santa Madre Teresa de Calcutá
+    -- Santa Teresa do Menino Jesus
 
 Cristo mostra ao homem os seus desejos. Assim como à Samaritana, aproxima-se de cada um de nós e diz o que deseja. Desta maneira provoca em nós perguntas importantes sobre o que desejamos nós mesmos.
 

@@ -113,9 +113,9 @@ Neste momento vale a pena **abordar o tema dos encontros e dos Encontros**
 
 Depois de tudo o que dissemos, conseguimos estabelecer alguma definição destas duas palavras, aparentemente semelhantes, mas diferentes? Em que difere um encontro de um Encontro? Uma ajuda para isso será...
 
-...apresentar a definição de encontro do dicionário online (http://www.sjp.pl/spotkanie) apresentada em 4 pontos:
+...apresentar a definição do verbo "encontrar" (do qual vem a palavra "encontro") do dicionário online (http://www.sjp.pl/spotkanie) apresentada em 4 pontos:
 
-   | encontro
+   | encontrar
    | 1. topar com alguém ou algo, ver-se com alguém;
    | 2. conhecer alguém;
    | 3. encontrar algo algures;
@@ -165,7 +165,7 @@ Toda esta situação resultou do facto de "sair" dos apóstolos o desejo de domi
 
    -- Gl 2,11-15
 
-Paulo fala com dureza na carta. Está muito irritado com Pedro - com aquele que foi escolhido, distinguido do grupo dos doze. O que poderia Pedro pensar - que aquele que apenas recentemente se tinha convertido o iria instruir? A ele, que conheceu pessoalmente Jesus e, como se não bastasse, foi escolhido por Ele como guia da Igreja? Ah, não! Mas...aceitou estas acusações; veio a verificar-se que Paulo tinha razão - afinal, já no concílio de Jerusalém (At 15) se deu razão à sua posição. Soube aceitar a crítica.
+Paulo fala com dureza na carta. Está muito irritado com Pedro - com aquele que foi escolhido, distinguido do grupo dos doze. O que poderia Pedro pensar - que aquele que outrora perseguira a Igreja o iria instruir? A ele, que conheceu pessoalmente Jesus e, como se não bastasse, foi escolhido por Ele como guia da Igreja? Ah, não! Mas...aceitou estas acusações; veio a verificar-se que Paulo tinha razão - afinal, já no concílio de Jerusalém (At 15) se deu razão à sua posição. Soube aceitar a crítica.
 
    Alguns dias depois, Paulo disse a Barnabé: «Voltemos a visitar os irmãos em todas as cidades onde anunciámos a palavra do Senhor, para ver como estão.» Barnabé queria levar também consigo João, chamado Marcos. Paulo, porém, achava que não deviam levar consigo aquele que os tinha abandonado na Panfília e não os tinha acompanhado no trabalho. Houve um desacordo tão acentuado que se separaram um do outro: Barnabé levou consigo Marcos e embarcou para Chipre. Paulo escolheu Silas para companheiro e partiu, recomendado pelos irmãos à graça do Senhor.
 
@@ -174,7 +174,7 @@ Paulo fala com dureza na carta. Está muito irritado com Pedro - com aquele que 
 Disputa prosaica. Mas vale a pena sublinhar aqui como Paulo e Barnabé saíram disto - às vezes é melhor cada um seguir o seu caminho, para não agravar a situação. Houve conflito, "um desacordo acentuado", mas não se mataram de raiva - encontraram uma solução.
 
 CAMINHAMOS PARA A CONCLUSÃO...
-   * Estas situações fazem-nos perceber que os Apóstolos não eram perfeitos. Mas também que nós hoje, como membros ou futuros membros de comunidades, também não o seremos. E não é disso que se trata. O importante é DAR-SE CONTA DISTO E ACEITÁ-LO. Os conflitos e as dificuldades causam, é certo, várias coisas dolorosas: ressentimentos, a convicção de que já não sou capaz de encontrar uma linguagem comum com alguém. Mas nestas histórias Jesus deixa-nos também indicações de como lidar com o que é afinal um elemento inevitável dos nossos encontros.
+   * Estas situações fazem-nos perceber que os Apóstolos não eram perfeitos. Mas também que nós hoje, como membros ou futuros membros de comunidades, também não o seremos. E não é disso que se trata. O importante é DAR-SE CONTA DISTO E ACEITÁ-LO. Os conflitos e as dificuldades causam, é certo, várias coisas dolorosas: ressentimentos, a convicção de que já não sou capaz de encontrar uma linguagem comum com alguém. Mas estas histórias deixam-nos também indicações de como lidar com o que é afinal um elemento inevitável dos nossos encontros.
    * E na verdade, **paradoxalmente, é preciso alegrar-se com o facto de algo acontecer, de estar bem, mas também com o facto de às vezes ser difícil e doloroso - Porquê? - Porque aí está a vida, verdadeira, não açucarada**. Às vezes é preciso discutir para se encontrar verdadeiramente, para descobrir algo sobre si e sobre os outros. Às vezes tem de doer - porque afinal a força manifesta-se plenamente na fraqueza, embora humanamente soe estranho. Mas para aprender tal alegria é preciso convencer-se a si mesmo de que os encontros difíceis, também na comunidade, não são um castigo de Deus, mas uma lição para cada um de nós e um passo para a maturidade - de vida e cristã.
 
 Reunimos os conteúdos de todo o encontro num todo (pode-se utilizar o resumo anterior e dar uma olhadela aos objetivos do encontro e segundo eles formular algumas palavras para concluir). Recomendo terminar com uma ronda, oral ou escrita, encorajando os participantes a responderem à pergunta "Com que termino este encontro?"

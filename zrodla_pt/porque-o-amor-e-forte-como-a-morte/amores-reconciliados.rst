@@ -25,7 +25,7 @@ Oração ao Espírito Santo pedindo o dom de compreender a sua palavra, o dom do
 Análise do texto
 ================
 
-A primeira parte do encontro é semelhante à de ontem. Lemos os capítulos 6 a 8 e procuramos imaginar, uma a uma, as várias cenas. Vale a pena prestar atenção à cena do reencontro depois da procura, no fim do capítulo 5, e analisar as palavras que os apaixonados dizem um ao outro. Sobretudo o amado, que não repreende a sua escolhida por não lhe ter aberto a porta na véspera. Encontra-a espancada, suja, sem roupa (porque tinha andado à procura do seu amado de noite – ver Ct 5,7). O segundo elemento a que vale a pena dar mais atenção é o próprio ato do casamento (sexto cântico – Ct a partir de 8,5), em que os esposos louvam o amor. Um amor que os absorveu por completo. (Vale a pena, por exemplo, sublinhar que as palavras "Põe-me como selo sobre o teu coração, como selo sobre o teu braço" não foram escritas por Rubik; espero que isto não seja surpresa para ninguém.)
+A primeira parte do encontro é semelhante à de ontem. Lemos os capítulos 6 a 8 e procuramos imaginar, uma a uma, as várias cenas. Vale a pena prestar atenção à cena do reencontro depois da procura, no fim do capítulo 5, e analisar as palavras que os apaixonados dizem um ao outro. Sobretudo o amado, que não repreende a sua escolhida por não lhe ter aberto a porta na véspera. Encontra-a espancada e sem o manto (porque tinha andado à procura do seu amado de noite – ver Ct 5,7). O segundo elemento a que vale a pena dar mais atenção é o próprio ato do casamento (sexto cântico – Ct a partir de 8,5), em que os esposos louvam o amor. Um amor que os absorveu por completo. (Vale a pena, por exemplo, sublinhar que as palavras "Põe-me como selo sobre o teu coração, como selo sobre o teu braço" não foram escritas por Rubik; espero que isto não seja surpresa para ninguém.)
 
 Características do amor
 =======================
@@ -38,7 +38,7 @@ Em seguida, procuremos, juntamente com os participantes, enumerar, com base em t
 
 * Se não, porquê? O que mais abrange?
 
-Partindo destas perguntas, procuremos determinar com os participantes se o amor do Cântico dos Cânticos divide o homem em partes que podem amar e que merecem ser amadas, ou se trata o homem, a pessoa, como um todo. Que a conclusão sejam as palavras de João Paulo II na homilia sobre o Cântico dos Cânticos:
+Partindo destas perguntas, procuremos determinar com os participantes se o amor do Cântico dos Cânticos divide o homem em partes que podem amar e que merecem ser amadas, ou se trata o homem, a pessoa, como um todo. Que a conclusão sejam as palavras de João Paulo II nas catequeses de quarta-feira sobre o Cântico dos Cânticos (1984):
 
    O que o amor deseja é a busca de uma perfeição de vida que abrace numa síntese toda a beleza do homem, a beleza da alma e do corpo.
 
@@ -76,7 +76,7 @@ Pode-se ainda dizer que o Cântico dos Cânticos é também um livro extraordin�
 
    -- Gn 2,22-24
 
-O enlevo de Adão diante da mulher é o mesmo enlevo que o amado exprime no Cântico dos Cânticos. Além disso, no Génesis, não é a mulher que vai viver com o marido, mas o homem que vai para a casa da mulher. Nas primeiras culturas eram precisamente as mulheres que desempenhavam os papéis dominantes na vida social e que intrigavam os homens, os atraíam, eram para eles um mistério. No Cântico dos Cânticos vemos já uma mudança da tradição quanto ao lugar onde se vive depois do casamento, mas a mulher continua a ser tratada como o coroamento da criação.
+O enlevo de Adão diante da mulher é o mesmo enlevo que o amado exprime no Cântico dos Cânticos. Além disso, no Génesis, não é a mulher que vai viver com o marido, mas o homem que vai para a casa da mulher. Em algumas culturas antigas as mulheres desempenhavam um papel importante na vida social e intrigavam os homens, os atraíam, eram para eles um mistério. No Cântico dos Cânticos vemos já uma mudança da tradição quanto ao lugar onde se vive depois do casamento, mas a mulher continua a ser tratada como o coroamento da criação.
 
 Oração final
 ============

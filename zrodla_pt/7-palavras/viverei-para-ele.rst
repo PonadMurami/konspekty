@@ -39,9 +39,9 @@ O salmo, embora tenha surgido muitos séculos antes do nascimento de Cristo, dá
 
 Comparemos isto com o fragmento:
 
-    | Mas os outros diziam: «Espera! Vejamos se Elias vem salvá-lo».
+    | «Confiou em Deus; que Ele o livre agora, se o ama, pois disse: "Eu sou Filho de Deus"».
 
-    -- Mt 27,49
+    -- Mt 27,43
 
 Prestemos atenção também a:
 
@@ -73,7 +73,7 @@ Três atitudes
 - Como muda a atitude do salmista ao longo de todo o salmo?
 - Que partes podemos distinguir neste salmo? É visível o limite entre elas?
 
-Podemos observar neste salmo 3 partes, e ao mesmo tempo 3 tipos de orações - lamentação (versículos 1-19), súplica (versículos 20-23) e ação de graças/louvor (24-32).
+Podemos observar neste salmo 3 partes, e ao mesmo tempo 3 tipos de orações - lamentação (versículos 2-19), súplica (versículos 20-22) e ação de graças/louvor (23-32).
 
 - Em que proporções estão descritas? Que significado pode ter isto?
 - O que distingue as partes individuais entre si? O que é característico de cada uma delas?

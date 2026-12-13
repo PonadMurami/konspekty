@@ -73,7 +73,7 @@ O tempo permite a mudança
 
 * Como se media o tempo antigamente?
 
-    - Gnómon. Provavelmente inventado pelos chineses. Cerca de 2500 a.C. Consistia num poste ou numa vara colocada na vertical, em cuja base se marcavam as horas. A sombra que se deslocava durante o dia fazia de ponteiro.
+    - Gnómon. Conhecido na antiga Babilónia, no Egito e na China. Consistia num poste ou numa vara colocada na vertical, em cuja base se marcavam as horas. A sombra que se deslocava durante o dia fazia de ponteiro.
 
     - Relógio de água. Construído pelos egípcios. Era um dispositivo simples mas impreciso. Consistia num recipiente cheio de água, que escorria através de um orifício no fundo.
 
@@ -99,7 +99,7 @@ Leiamos:
 
     -- Ecl 3,1-11
 
-Pedimos aos participantes que escrevam/indiquem no texto todos os tempos opostos entre si (o primeiro é aquele que queremos mudar). Depois pedimos que expliquem que passos é preciso dar, o que tem de acontecer para que essa mudança se dê.
+Pedimos aos participantes que escrevam/indiquem no texto todos os tempos opostos entre si e que escolham de cada par aquele tempo que queremos mudar. Depois pedimos que expliquem que passos é preciso dar, o que tem de acontecer para que essa mudança se dê.
 
 por exemplo: tempo para morrer → tempo para nascer (por exemplo, abandonar uma maneira de pensar antiga em favor de uma ideia nova - tomar uma decisão)
 

@@ -63,7 +63,7 @@ Podemos realizar o amor em coisas tão simples como ler diferentes declarações
 .. image:: wyp2.*
    :align: center
 
-[TRADUÇÃO] Embora não tenhamos todas as ferramentas necessárias, as que temos permitir-nos-ão reduzir o aquecimento global em 2 graus Celsius. Se queremos evitar uma catástrofe à escala mundial, devemos fazer desta tarefa a nossa prioridade.
+[TRADUÇÃO] Temos algumas, mas não todas as ferramentas necessárias para limitar o aquecimento global a menos de 2 graus Celsius. Temos de dar prioridade a preencher esta lacuna.
 
 **Declaração número 3**
 

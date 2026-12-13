@@ -6,7 +6,7 @@ Encontro 2 - "Uma coisa ainda te falta..."
 Objetivo do encontro + introdução para o animador
 ==================================================
 
-O encontro é longo. Para evitar o cansaço com perguntas e respostas, no meio há uma oficina que deveria ativar as pessoas. **Não tentes fazer todas as perguntas do roteiro (são 35!)**, pois o tempo não te permitirá - trata-as como guias para conduzir o encontro. Lembra-te de que o mais importante é o encontro com Deus na Sagrada Escritura e uns com os outros, e não cumprir cada frase do roteiro.
+O encontro é longo. Para evitar o cansaço com perguntas e respostas, no meio há uma oficina que deveria ativar as pessoas. **Não tentes fazer todas as perguntas do roteiro (são 38!)**, pois o tempo não te permitirá - trata-as como guias para conduzir o encontro. Lembra-te de que o mais importante é o encontro com Deus na Sagrada Escritura e uns com os outros, e não cumprir cada frase do roteiro.
 
 Objetivos:
     - Conhecer o ensino do CIC sobre a liberdade.

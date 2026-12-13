@@ -47,7 +47,7 @@ Os meus valores
 
 No retiro não queremos apenas falar de valores, não queremos analisá-los, decompô-los em partes e olhar para eles. Queremos referir tudo a nós mesmos. A Igreja entende bem esta nossa natureza, por isso deixemo-nos guiar pelas palavras do Papa.
 
-   Cada um de vós, jovens Amigos, encontra também na vida a sua própria Westerplatte, alguma dimensão de tarefas que é preciso empreender e cumprir, alguma causa justa pela qual não se pode não lutar, algum dever, obrigação, da qual não se pode evadir, não se pode desertar. Finalmente, alguma ordem de verdades e valores que é preciso manter e defender, como essa Westerplatte. Manter e defender, em si e ao seu redor, defender para si e para os outros.
+   Cada um de vós, jovens Amigos, encontra também na vida a sua própria "Westerplatte". Alguma dimensão de tarefas que é preciso empreender e cumprir. Alguma causa justa pela qual não se pode não lutar. Algum dever, obrigação, de que não se pode esquivar. Não se pode "desertar". Finalmente - alguma ordem de verdades e valores que é preciso "manter" e "defender", como essa Westerplatte, em si e ao seu redor. Sim, defender - para si e para os outros.
 
    -- João Paulo II, Gdańsk, 12 de junho de 1987.
 

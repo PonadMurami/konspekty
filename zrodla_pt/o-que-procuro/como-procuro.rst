@@ -63,7 +63,7 @@ O homem morno é aquele que tenta esconder as suas dúvidas e perguntas. Que nã
 Sobre o valor da busca
 =======================
 
-As nossas buscas despertam muitas emoções diferentes – falámos disso ontem. Muitas vezes é impaciência, inquietação, talvez até raiva, às vezes alegria. Não dependem de procurarmos algo material ou espiritual. Podemos alegrar-nos ao participar numa caça ao tesouro num jogo ao ar livre, podemos alegrar-nos ao desvendar a Sagrada Escritura. Também nos podemos irritar imenso por não conseguirmos encontrar um documento importante em casa ou por não sabermos de todo responder à pergunta sobre a nossa vocação.
+As nossas buscas despertam muitas emoções diferentes. Muitas vezes é impaciência, inquietação, talvez até raiva, às vezes alegria. Não dependem de procurarmos algo material ou espiritual. Podemos alegrar-nos ao participar numa caça ao tesouro num jogo ao ar livre, podemos alegrar-nos ao desvendar a Sagrada Escritura. Também nos podemos irritar imenso por não conseguirmos encontrar um documento importante em casa ou por não sabermos de todo responder à pergunta sobre a nossa vocação.
 
 *É preciso distinguir claramente entre a alegria de procurar e a de encontrar! São coisas completamente diferentes.*
 

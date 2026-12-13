@@ -16,7 +16,7 @@ Para o animador
 Oração
 ======
 
-Estamos após a conferência (Binia - melhores cumprimentos :P) sobre a coragem de decidir e a responsabilidade, sobre não desperdiçar o tempo. Vale a pena aproveitar o balanço e rezar para que saibamos tirar coisas boas destes três dias, quer queiramos envolver-nos mais numa comunidade, quer não.
+Estamos após a conferência sobre a coragem de decidir e a responsabilidade, sobre não desperdiçar o tempo. Vale a pena aproveitar o balanço e rezar para que saibamos tirar coisas boas destes três dias, quer queiramos envolver-nos mais numa comunidade, quer não.
 
 Introdução ao encontro
 =======================
@@ -114,7 +114,7 @@ A comunidade não cai do céu. A comunidade constrói-se, e para isso são neces
 Decisão sobre agir
 ===================
 
-Leiamos a oração de São Francisco:
+Leiamos a oração atribuída a São Francisco:
 
    | Ó Senhor, fazei de nós instrumentos da vossa paz,
    |
@@ -138,11 +138,11 @@ Leiamos a oração de São Francisco:
 
 * O terceiro desejo da terceira parte desta oração é-nos próximo? Porquê?
 
-* O que revela o facto de São Francisco ter rezado por isto?
+* O que revela o facto de alguém ter rezado por isto?
 
 * Nós próprios tendemos mais a procurar ou sabemos agir?
 
-São Francisco nasceu em 1181/1182. Continuamos a saber mais do que conseguimos pôr em prática. Pode-se olhar para isto de pelo menos duas formas. A primeira é a frustração - há mais de 800 anos que nada muda! A segunda é a esperança - ainda há tanto para fazer, ainda há tantas coisas à espera de pessoas que as assumam.
+Continuamos a saber mais do que conseguimos pôr em prática. Pode-se olhar para isto de pelo menos duas formas. A primeira é a frustração - nada muda! A segunda é a esperança - ainda há tanto para fazer, ainda há tantas coisas à espera de pessoas que as assumam.
 
 * Que atitude me é mais próxima? O que vejo à minha volta motiva-me a agir ou desencoraja-me?
 

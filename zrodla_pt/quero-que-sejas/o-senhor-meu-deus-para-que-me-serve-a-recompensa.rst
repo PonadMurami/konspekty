@@ -253,7 +253,7 @@ Vamos ler:
 
     "O homem que quiser compreender-se a si mesmo profundamente — não apenas segundo critérios e medidas do próprio ser imediatos, parciais, não raro superficiais e até aparentes — deve, com a sua inquietude, incerteza e também fraqueza e pecaminosidade, com a sua vida e com a sua morte, aproximar-se de Cristo. Deve, por assim dizer, entrar n'Ele com tudo o que é em si mesmo, deve «apropriar-se» e assimilar toda a realidade da Encarnação e da Redenção, para se encontrar a si mesmo. Se no homem se atua este processo profundo, então ele produz frutos, não somente de adoração de Deus, mas também de profunda maravilha perante si próprio. Que valor não deve ter o homem aos olhos do Criador, se «mereceu ter tal e tão grande Redentor»"
 
-    Redemptor Hominis
+    Redemptor hominis 10
 
 Na oração da noite haverá hoje a oportunidade de nos dirigirmos assim a Deus. Rezemos uns pelos outros, para que não escondamos a nossa inquietação, incerteza, fraqueza e pecaminosidade, mas falemos abertamente a Jesus dos nossos desejos.
 

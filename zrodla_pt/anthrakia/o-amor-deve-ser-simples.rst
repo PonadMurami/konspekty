@@ -97,7 +97,7 @@ A simplicidade não é apenas uma categoria estética ou uma preferência. Quant
 - Em que experiência de fé me parece que me será mais fácil encontrar uma "linguagem comum" com a pessoa ao meu lado?
 - O que partilhamos entre nós em "Ponad Murami" segundo a minha visão subjetiva na fé?
 
-A expressão desta procura, na fé, do que partilhamos é o Credo. Por isso hoje, no âmbito da Tenda do Encontro, meditaremos este texto.
+A expressão desta procura, na fé, do que partilhamos é o Credo. Por isso amanhã, no âmbito da Tenda do Encontro, meditaremos este texto.
 
 Aplicação
 =========

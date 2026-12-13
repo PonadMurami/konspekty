@@ -55,7 +55,7 @@ A nossa tarefa é ordená-las segundo a ordem adequada desde as que menos me inf
 
 * O que foi o mais fácil?
 
-Depois vale a pena mostrar que às vezes associamos o valor de algo a algo adquirido, a algo que essa coisa tem desde o início, quando afinal vale a pena mudar a perspetiva:
+Depois vale a pena mostrar que às vezes associamos o valor de algo a algo inato, a algo que essa coisa tem desde o início, quando afinal vale a pena mudar a perspetiva:
 
 O valor que algo tem depende do valor que lhe dermos. Exemplos:
 
@@ -114,7 +114,7 @@ Leiamos:
 
 * Ouves muitas vezes falar de Cristo-Servo? Porque achas que é assim? (Podes obter a resposta a esta pergunta verificando se acabaste de escrever este título durante o exercício).
 
-Pedro deixou que lhe lavassem os pés. Durante as bodas trouxeram água a Jesus para que resolvesse a crise deles. E tu, como deixas que Jesus te sirva também a ti?
+Pedro deixou que lhe lavassem os pés. Durante as bodas, os serventes, por ordem de Jesus, encheram as talhas de água, para que Ele resolvesse a crise deles. E tu, como deixas que Jesus te sirva também a ti?
 
 Aqui uma digressão: as palavras "ser servo" podem hoje ter conotações muito negativas. A cultura moldou assim a nossa linguagem. Um servo não é, afinal, um homem livre. Às vezes a própria linguagem que ouvimos na Igreja pode assustar-nos apenas porque é atualmente incompreensível para nós. Este retiro fala sobre a coragem de mudar de perspetiva. Com algum esforço pessoal, é possível familiarizar-se com esta linguagem e chegar ao conteúdo que está por trás dela.
 

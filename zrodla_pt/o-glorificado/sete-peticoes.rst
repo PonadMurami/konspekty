@@ -393,7 +393,7 @@ Realização do plano salvífico de Deus na terra; sujeito agente: Deus. Ação 
 
 **4. "o pão nosso de cada dia nos dai hoje"**
 
-*Artos epiousios* gr. -- pão necessário para existir, quotidiano; "de cada dia" = "pertencente ao Dia do Senhor", pão do banquete celeste; literalmente *epiousios* -- supra-substancial. O~pão, na tradição bíblica, evoca todo o dom salvífico de Deus: o pão da Palavra, o pão eucarístico, o pão quotidiano.
+*Artos epiousios* gr. -- pão necessário para existir, quotidiano, pão do banquete celeste; literalmente *epi-ousios* -- "supra-substancial" (CIC 2837). O~pão, na tradição bíblica, evoca todo o dom salvífico de Deus: o pão da Palavra, o pão eucarístico, o pão quotidiano.
 
 **2837** O~Pai celeste convida-nos, como filhos do céu, a~pedir o Pão do céu.
 

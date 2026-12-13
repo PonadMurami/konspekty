@@ -149,7 +149,7 @@ Leiamos outro texto de um certo observador de há 1800 anos:
 
 A fé é sempre o mistério dos corações dos crentes. Sabemos com certeza que os primeiros cristãos levavam a fé muito a sério (arriscavam a morte por a professarem). Sabemos também que faziam muitas perguntas e procuravam ir ao fundo das coisas. Temos a certeza de que uma fé assim também é possível hoje. Não temos dúvidas, no entanto, de que "não acontece por si".
 
-.. note:: de 325 a 787 realizaram-se 7 concílios ecuménicos. Ou seja, em média um a cada 66 anos.
+.. note:: de 325 a 787 realizaram-se 7 concílios ecuménicos. Ou seja, em média um a cada 77 anos.
 
 A pergunta continua a impor-se: **porque viviam assim, qual era a sua motivação?** Os cristãos são pessoas que descobriram algo muito importante. Esta descoberta tem tal poder que transforma a sua vida e todo o seu ambiente. Os cristãos são pessoas que descobriram a verdade sobre Deus e sobre si mesmos. Somos pessoas em busca, que fazem perguntas e escutam as respostas. A própria busca é uma experiência de fé.
 
@@ -344,7 +344,7 @@ Porque é que, durante a consagração, o acólito toca o gongo?
     Imagina igrejas compridas onde a Missa é celebrada em latim. O povo fiel, sem perceber grande coisa, reza entretanto à sua maneira, como sabe. Numa igreja comprida e mal iluminada, nem sempre todos sabiam em que momento da ação litúrgica se estava. As campainhas ou o gongo facilitavam as coisas. Gostámos disto e mantivemo-lo, embora hoje, no fundo, se pudesse dispensar. Sem rodeios: às vezes nós próprios gostamos deste gongo, porque, quando os pensamentos se dispersam (sim! Cristãos empenhados nem sempre estão totalmente concentrados na Missa), um gongo destes põe-nos logo na ordem :).
 
 Porque é que não posso ir para o céu com o meu cão?
-    Porque o cão não tem alma e não é pessoa.
+    Porque o cão não tem alma imortal e não é pessoa.
 
 Para que precisa Deus dos nossos templos ornamentados, se no céu tem certamente coisas infinitamente mais bonitas?
     Não precisa deles. Jesus apresentou claramente o seu ponto de vista sobre o esplendor humano no capítulo 6 do Evangelho segundo São Mateus: "Olhai como crescem os lírios do campo: não trabalham nem fiam. Pois Eu vos digo: nem Salomão, em toda a sua magnificência, se vestiu como qualquer deles." Construímos assim os templos porque há fiéis a quem isso ajuda. Queremos dar a Deus, à nossa maneira de entender, o que há de melhor e de mais nobre (cf. Jo 12,1-8). Mas não temos dúvidas de que Deus, na verdade, não quer nada de nós: quer-nos a nós.

@@ -91,11 +91,11 @@ Muitas vezes sentimos necessidade de definir e~dar nome àquilo que ainda não t
 
     -- 1 Rs 19,7-8
 
-**Apóstolos (Mt 4,18-22)**
+**Apóstolos (Mt 4,18-20)**
 
     «Enquanto [Jesus] caminhava junto ao mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e~o seu irmão André, que lançavam a~rede ao mar, porque eram pescadores. E~disse-lhes: "Vinde após mim, e~eu farei de vós pescadores de homens." Eles imediatamente deixaram as redes e~seguiram-n'O.»
 
-    -- Mt 4,18-22
+    -- Mt 4,18-20
 
 Pensemos juntos:
 

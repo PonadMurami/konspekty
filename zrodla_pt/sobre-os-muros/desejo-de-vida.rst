@@ -204,7 +204,7 @@ São João, no seu Evangelho, descreve uma situação semelhante, em que uma dec
 
 Vamos observar o próprio lugar onde decorre a ação. A piscina junto à Porta das Ovelhas é completamente real; os pormenores sobre os cinco pórticos foram confirmados por descobertas arqueológicas. O nome da Porta das Ovelhas vem da tradição - por esta porta passavam os animais antes de serem oferecidos no altar. Reparemos na lenda sobre o Anjo que agitava a água, que devia curar o primeiro que nela entrasse. Este trecho analisamo-lo mais do ponto de vista bíblico (podemos permitir-nos mais palavras próprias). Queremos identificar-nos com o protagonista, "pôr-nos na sua pele".
 
-* Vamos caracterizar o nosso protagonista (Está deitado há 38 anos, muito tempo, está deitado num só lugar, espera um milagre e nada.)
+* Vamos caracterizar o nosso protagonista (Está doente há 38 anos, muito tempo, está deitado num só lugar, espera um milagre e nada.)
 
 * Porque é que nada acontece? (Discussão livre sobre isto: "Talvez o Anjo não tenha vindo", "Atrasou-se", "Era demasiado lento a correr", etc., para nos pontos seguintes chegar ao facto de que não havia ninguém que o levasse.)
 
@@ -220,13 +220,13 @@ Jesus na verdade pergunta: Queres isto? Desejas mesmo isto? Queres mesmo ficar s
 
 Chegamos ao facto de que o desejo nos obriga a tomar uma decisão - quero realizar este desejo, quero segui-lo ou não. **Pergunta mais importante: O que queres realmente? É isso que desejas? Voltaremos a estas perguntas na aplicação.**
 
-* Com que duas palavras age Jesus nesta situação? (Levanta-te e anda. O que pensamos ao ouvir tais palavras? Logo nos vem à cabeça 'mas para onde? para quê?')
+* Com que palavras age Jesus nesta situação? (Levanta-te, toma a tua enxerga e anda. O que pensamos ao ouvir tais palavras? Logo nos vem à cabeça 'mas para onde? para quê?')
 
 * Uma decisão pode mudar a vida de uma pessoa? De que forma? Dá exemplos. (Por exemplo, dizer 'sim' no altar, decisões médicas que salvam vidas, etc.)
 
 * Já vivestes uma situação assim? De que forma? O que aconteceu depois?
 
-* O que teria acontecido se o homem não tivesse escutado Jesus? (Provavelmente estaria sentado junto a essa piscina por mais 38 anos. À espera de um milagre.)
+* O que teria acontecido se o homem não tivesse escutado Jesus? (Provavelmente estaria deitado, doente, junto a essa piscina por mais 38 anos. À espera de um milagre.)
 
 * O que nos quer Jesus dizer com isto? Como se relaciona isto com a nossa vida? (Levanta-te, mexe-te. Este lugar onde te encontras atualmente não é para ti.)
 

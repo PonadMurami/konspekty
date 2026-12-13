@@ -31,7 +31,7 @@ Durante o nosso retiro procuramos as raízes cristãs. Fizemo-lo juntos, o que �
 
 Daqui a pouco cada um de nós vai receber o seu texto, com espaços para preencher e um fragmento tapado. Antes de trabalharmos nele, vamos ouvir juntos um excerto musical. Quando cada grupo terminar a sua tarefa, põe as folhas no centro, explicando brevemente que fragmento recebeu e que informações preencheu.
 
-.. note:: Temos 4 excertos musicais. Os três primeiros são, um a um, as diferentes vozes da mesma obra, "Ubi Caritas" de Ola Gjeilo. O excerto 4 mostra como soam todas ao mesmo tempo. Isto ilustra a mudança qualitativa que é ver as coisas ligadas entre si. Corta as tabelas na horizontal em 8 pares de fragmentos e tapa os fragmentos do lado direito com post-its, para que os participantes não os vejam durante a primeira parte da tarefa. Arranca os post-its no momento indicado no esquema.
+.. note:: Temos 4 excertos musicais. Os três primeiros são, um a um, as diferentes vozes da mesma obra, "Ubi Caritas" de Ola Gjeilo. O excerto 4 mostra como soam todas ao mesmo tempo. Isto ilustra a mudança qualitativa que é ver as coisas ligadas entre si. Corta as tabelas na horizontal em 7 pares de fragmentos e tapa os fragmentos do lado direito com post-its, para que os participantes não os vejam durante a primeira parte da tarefa. Arranca os post-its no momento indicado no esquema.
 
 .. important:: baseamo-nos em Dan Stevers, "True and better"
 
@@ -257,7 +257,7 @@ Depois de lermos espontaneamente, durante uns momentos, o que descobrimos nas fi
 - Quando e onde foi o meu Emaús, o momento em que "se me abriram os olhos" e certas coisas se ligaram entre si?
 - O que é difícil em ver as coisas ligadas entre si?
 
-Em Hamlet, William Shakespeare apresenta uma cena em que o protagonista confidencia a Horácio que vê o espírito do seu falecido pai. À pergunta "Onde?" responde: **"Diante dos olhos da minha alma"**. Para ver a realidade escondida em profundidade é precisa a visão espiritual. É uma intuição fundamental da espiritualidade. Esta intuição do poeta, embora expressa num contexto completamente diferente, aplica-se à nossa fé:
+Em Hamlet, William Shakespeare apresenta uma cena em que o protagonista confidencia a Horácio que lhe parece ver o seu falecido pai (do fantasma ainda nada sabe). À pergunta "Onde?" responde: **"Diante dos olhos da minha alma"**. Para ver a realidade escondida em profundidade é precisa a visão espiritual. É uma intuição fundamental da espiritualidade. Esta intuição do poeta, embora expressa num contexto completamente diferente, aplica-se à nossa fé:
 
     Quando o fazemos durante a celebração da Eucaristia, temos diante dos olhos da alma o mistério pascal.
 
@@ -348,7 +348,7 @@ Depois de montado o mapa, tendo já a imagem do todo, leiamos este fragmento:
 
     Em Israel há dois mares: o da Galileia (Kinneret) e o Morto. São tão diferentes quanto se pode imaginar. O mar da Galileia está cheio de vida, e o mar Morto, como o próprio nome indica, não tem vida nenhuma. O estranho é que ambos os mares são alimentados pelo mesmo rio – o Jordão. Qual é a diferença entre estes dois mares? A resposta é que o mar da Galileia recebe a água, mas também a dá na outra extremidade, enquanto o mar Morto recebe a água, mas não a dá.
 
-    -- fragmento - Rabbi Lord Jonathan Sacks: To heal a fractured world, Conferência Sinai Indaba 2015.
+    -- fragmento - Rabbi Lord Jonathan Sacks: To heal a fractured world, Conferência Sinai Indaba 2013 (Joanesburgo).
 
 Já chamámos a atenção para o facto de todos sermos chamados a uma fé fecunda, para que da nossa vida espiritual brotem frutos que valha a pena partilhar com os outros. Os dois mares são uma imagem de que é precisamente a fé que recebe e transmite aos outros que é viva e edificante; mas, quando só recebemos e nada sai de nós, podemos cair na estagnação.
 

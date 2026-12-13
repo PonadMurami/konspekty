@@ -78,7 +78,7 @@ Os participantes podem alargar esta lista!!!
 
     * Nas relações interpessoais domina hoje um olhar analítico, redutor e derivativo. É analítico — ou antes pseudoanalítico — porque trata todo o ser corpóreo-espiritual como composto e, portanto, decomponível;(...) O olhar é redutor, porque pretende reduzir a diversidade da pessoa (...) a estruturas esquemáticas que se repetem por toda a parte.
 
-**Estas DUAS últimas citações o animador TEM OBRIGATORIAMENTE de mudar, se o considerar adequado ao grupo!!!**
+**Estas DUAS últimas citações o animador PODE simplificar, se o considerar adequado ao grupo!!!**
 
 Em busca do Encontro
 ====================

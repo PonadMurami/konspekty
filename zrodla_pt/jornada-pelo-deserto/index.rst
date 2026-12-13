@@ -19,4 +19,3 @@ Descrição do retiro:
 .. toctree::
    saida-para-o-deserto.rst
    o-deserto-nos-molda.rst
-   consequencias-das-escolhas.rst

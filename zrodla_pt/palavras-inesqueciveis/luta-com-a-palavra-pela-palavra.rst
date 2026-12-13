@@ -23,7 +23,7 @@ Pela coragem, por pôr em prática o que ouvimos, pela capacidade de dar testemu
 Introdução ao encontro
 ======================
 
-Há pouco escrevemos em folhas gastas. Cada um escreveu um fragmento. E depois, daquilo que criámos, nasceu um livro. E é um livro que contém as Palavras de Deus.
+Há pouco escrevemos em folhas de papel artesanal. Cada um escreveu um fragmento. E depois, daquilo que criámos, nasceu um livro. E é um livro que contém as Palavras de Deus.
 
 *   Já alguma vez vi uma Sagrada Escritura assim?
 

@@ -102,6 +102,8 @@ As dúvidas são um "presente"! Ao dar-nos dúvidas, Deus certamente tem nisso o
 
     Temos de pôr constantemente em dúvida a nossa fé, perguntar se a confiamos ao Deus verdadeiro, ou aos ídolos que fabricamos para nós mesmos.
 
+    -- Tomáš Halík
+
 **"Constantemente"**! É um elemento normal, quotidiano da fé. Fugir dele significa fugir da fé madura (muitas vezes sob o pretexto de procurar a fé "verdadeira"...).
 
 .. centered:: NÃO EXISTE fé sem dúvidas.

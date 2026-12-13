@@ -19,7 +19,7 @@ Pode acontecer que todos no grupo já se conheçam. No entanto, quer nos conheç
 
 Durante o nosso retiro queremos escutar a voz de outras comunidades/pessoas da Igreja. Tentaremos acolher as palavras do Outro com cordialidade e benevolência. Deus fala-nos não só diretamente na oração, na Liturgia, através da Sagrada Escritura ou do Magistério da Igreja - a Sua voz ressoa também no Corpo Místico.
 
-O encontro de hoje inspira-se na Lectio Divina do pregador do retiro, um salvatoriano, nos textos de Santo Agostinho e na oração da Beata Isabel da Trindade.
+O encontro de hoje inspira-se na Lectio Divina do pregador do retiro, um salvatoriano, nos textos de Santo Agostinho e na oração de Santa Isabel da Trindade.
 
 .. note:: Em princípio, o esquema segue a estrutura da Lectio Divina, embora interpretada com bastante liberdade. As partes são: Lectio (Evangelho), Meditatio (aprofundamento com Santo Agostinho), Contemplatio (Oração, poesia, mística), Actio (Aplicação), Oratio (Oração da noite)
 
@@ -60,12 +60,17 @@ O amor e o conhecimento para Santo Agostinho estão entrelaçados, inseparáveis
 Oração
 ======
 
-Querendo partir do amor encontramos um obstáculo claro. É difícil descrever o amor. No entanto, não queremos esquivar-nos e tentaremos enfrentá-lo. Entremos na experiência de amar e de expressar o amor, inspirando-nos no modo como o fez a Beata Isabel.
+Querendo partir do amor encontramos um obstáculo claro. É difícil descrever o amor. No entanto, não queremos esquivar-nos e tentaremos enfrentá-lo. Entremos na experiência de amar e de expressar o amor, inspirando-nos no modo como o fez Santa Isabel.
 
 Leiamos:
 
-    | Ó meu Deus eterno,
-    | que cada minuto me leve
+    | Ó meu Deus, Trindade que adoro,
+    | ajudai-me a esquecer-me inteiramente de mim mesma
+    | para me estabelecer em Vós,
+    | imóvel e pacífica como se a minha alma estivesse já na eternidade.
+    | Que nada possa perturbar a minha paz
+    | nem fazer-me sair de Vós, ó meu Imutável,
+    | mas que cada minuto me leve
     | mais longe na profundidade do vosso Mistério.
     | Pacificai a minha alma,
     | fazei dela o vosso céu,
@@ -85,7 +90,7 @@ Leiamos:
     | à espera de ir contemplar na vossa luz
     | o abismo das vossas grandezas.
 
-    -- Beata Isabel da Trindade
+    -- Santa Isabel da Trindade
 
 - Que fragmento desta oração é neste momento da vida o mais próximo de mim? Porquê?
 

@@ -138,7 +138,7 @@ Colocamos sobre a mesa a folha com as palavras "A RESSURREIÇÃO É MUITO BARULH
 Conclusões
 ==========
 
-É-nos difícil lidar com a ressurreição. Temos consciência da importância deste acontecimento, alguém cita constantemente São Paulo, que "se Cristo não ressuscitou, vã é a nossa fé"; alguém repete constantemente que a Páscoa é a festa mais importante para os cristãos... mas será que eu carrego isso? Será que eu aceito isso? Será que isso é efetivamente importante para mim? Será que eu quero isso? E não se trata de responder agora afirmativamente a todas estas perguntas, mas de querer estar na verdade e tomar consciência de que POSSO não entender, não aceitar, não carregar, mas não deveria desistir, ser indiferente. Cada um de nós sente que a sua fé pessoal é algo importante para ele. E pelas coisas importantes vale a pena, e até é preciso, lutar.
+É-nos difícil lidar com a ressurreição. Temos consciência da importância deste acontecimento, alguém cita constantemente São Paulo, que "se Cristo não ressuscitou, vã é a vossa fé" (1 Cor 15,17); alguém repete constantemente que a Páscoa é a festa mais importante para os cristãos... mas será que eu carrego isso? Será que eu aceito isso? Será que isso é efetivamente importante para mim? Será que eu quero isso? E não se trata de responder agora afirmativamente a todas estas perguntas, mas de querer estar na verdade e tomar consciência de que POSSO não entender, não aceitar, não carregar, mas não deveria desistir, ser indiferente. Cada um de nós sente que a sua fé pessoal é algo importante para ele. E pelas coisas importantes vale a pena, e até é preciso, lutar.
 
 * Gostariam que isto fosse diferente? Gostariam de mais?
 

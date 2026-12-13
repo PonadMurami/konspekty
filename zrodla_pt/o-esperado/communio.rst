@@ -85,7 +85,7 @@ A comunhão une-nos não só com Jesus, mas também uns com os outros. Unem-nos 
 
 Leiamos um fragmento da Constituição Dogmática sobre a Igreja Lumen Gentium:
 
-    «Contudo, aprouve a Deus salvar e santificar os homens, não individualmente, excluída qualquer ligação entre eles, mas constituindo-os em povo que O conhecesse na verdade e O servisse santamente.»
+    «Contudo, aprouve a Deus salvar e santificar os homens, não individualmente, excluída qualquer ligação entre eles, mas constituindo-os em povo que O conhecesse na verdade e O servisse santamente.» (LG 9)
 
 * Porque é que aprouve a Deus santificar-nos e salvar-nos em comunidade?
 

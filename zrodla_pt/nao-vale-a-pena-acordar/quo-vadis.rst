@@ -195,7 +195,7 @@ Leiamos:
    |
    | Pacientemente tentando de longe aqueles que quereriam atravessar
    | A distância eterna na sua própria escala e extensão
-   | O horizonte terna emoção na pupila indefesa do olho
+   | O horizonte permanece imóvel na pupila indefesa do olho
    | Deixando esperanças demasiado grandes para uma só vida
    |
    | Mais longe do que alcança o pensamento conduzem para a frente as pegadas dos pés

@@ -66,11 +66,11 @@ Atualmente, associamos os fariseus sobretudo a algo negativo. Como em qualquer c
 
 Leiamos:
 
-    Os fariseus eram **especialistas na compreensão e interpretação da Sagrada Escritura**. Eram basicamente um partido de leigos, ao contrário da aristocracia sacerdotal dos saduceus, no entanto, esforçavam-se por observar as regras de pureza do templo na sua conduta. Os fariseus provinham das camadas mais pobres da sociedade judaica e representavam a religiosidade popular judaica. **Estabeleciam escolas e sinagogas em toda a parte**. Também instruíam os pais de família para que se empenhassem em que os seus **filhos recebessem educação na Lei**. Também a recitação diária do "Shema Israel" e outras partes do serviço divino da sinagoga são mérito dos fariseus. Acreditavam na vinda do Messias. **As esperanças messiânicas – ao contrário das opiniões dos saduceus, a quem eram alheias – eram a parte mais importante do seu ensino**, visível em todas as partes da liturgia da sinagoga. Isso significava a espera do reino de Deus. O movimento farisaico desenvolveu-se a partir do final do século III a.C.
+    Os fariseus eram **especialistas na compreensão e interpretação da Sagrada Escritura**. Eram basicamente um partido de leigos, ao contrário da aristocracia sacerdotal dos saduceus, no entanto, esforçavam-se por observar as regras de pureza do templo na sua conduta. Os fariseus provinham das camadas mais pobres da sociedade judaica e representavam a religiosidade popular judaica. **Estabeleciam escolas e sinagogas em toda a parte**. Também instruíam os pais de família para que se empenhassem em que os seus **filhos recebessem educação na Lei**. Também a recitação diária do "Shema Israel" e outras partes do serviço divino da sinagoga são mérito dos fariseus. Acreditavam na vinda do Messias. **As esperanças messiânicas – ao contrário das opiniões dos saduceus, a quem eram alheias – eram a parte mais importante do seu ensino**, visível em todas as partes da liturgia da sinagoga. Isso significava a espera do reino de Deus. O movimento farisaico desenvolveu-se a partir do século II a.C.
     
-    (baseado em "Flávio Josefo: Antiguidades Judaicas")
+    (baseado em parte em "Flávio Josefo: Antiguidades Judaicas" e em estudos históricos)
 
-Quem estava então melhor preparado intelectual e espiritualmente na terra para reconhecer o Messias senão os fariseus? Durante mais de 200 anos, várias gerações leram as Escrituras para se prepararem para a Sua vinda. Faziam-no com zelo - difundindo o ensino entre as pessoas comuns com convicção e dedicação. Eram especialistas.
+Quem estava então melhor preparado intelectual e espiritualmente na terra para reconhecer o Messias senão os fariseus? Durante cerca de 150 anos, várias gerações leram as Escrituras para se prepararem para a Sua vinda. Faziam-no com zelo - difundindo o ensino entre as pessoas comuns com convicção e dedicação. Eram especialistas.
 
 * Como puderam sentir-se os fariseus ao ouvir de São João o anúncio de que não reconheceram o Messias, que não está apenas para chegar, mas já está no meio deles?
 
@@ -78,7 +78,7 @@ Quem estava então melhor preparado intelectual e espiritualmente na terra para 
 
 * O que significa para nós hoje o exemplo descrito no Evangelho?
 
-Pode-se fundar um Movimento que dure 200 anos e construir centenas de escolas. Pode-se expressar diariamente em orações a esperança da vinda do Messias. Podem-se observar muitas regras. Pode-se fazer tudo isso e deixar passar Jesus...
+Pode-se fundar um Movimento que dure 150 anos e construir centenas de escolas. Pode-se expressar diariamente em orações a esperança da vinda do Messias. Podem-se observar muitas regras. Pode-se fazer tudo isso e deixar passar Jesus...
 
 Sintonização espiritual
 =======================

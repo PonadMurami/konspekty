@@ -111,7 +111,7 @@ Se aceitamos Jesus, a nossa vida tem de mudar. Não podemos viver como se Deus n
 
 * De que mudança tenho mais medo? Tenho coragem de aceitar o desafio?
 
-Jesus faz também promessas ligadas à vida segundo a Sua doutrina, segundo os critérios por Ele estabelecidos. Vejamos:
+Deus faz também promessas ligadas à vida segundo a Sua doutrina, segundo os critérios por Ele estabelecidos. Vejamos:
 
    | Brilha aos homens retos, como luz nas trevas,
    | o homem misericordioso, compassivo e justo.
@@ -145,7 +145,7 @@ Cada um de vós vai receber de mim um lápis de cera/lápis. Por favor, tentai p
 
 * É possível? Porquê?
 
-Agora vou pedir a um voluntário forte que parta um molho de lápis. (parto do princípio de que não o vai partir, e se partir, concentramo-nos no facto de que foi muito mais difícil, e mais ainda seria com 1,2 mil milhões de lápis [número de católicos no mundo])
+Agora vou pedir a um voluntário forte que parta um molho de lápis. (parto do princípio de que não o vai partir, e se partir, concentramo-nos no facto de que foi muito mais difícil, e mais ainda seria com 1,4 mil milhões de lápis [número de católicos no mundo])
 
 * Porque é que não resultou?
 
@@ -226,11 +226,14 @@ Dicas para o animador:
 **Redil:**
    temos um só Pastor, que cuida de nós e, quando nos perdemos, nos recebe de volta com alegria. As ovelhas confiam no Pastor, porque Ele sabe onde estão as pastagens viçosas para elas. As ovelhas conhecem o seu Pastor e são fiéis. O Pastor conhece as suas ovelhas e está pronto a arriscar a vida por elas.
 
+**Videira:**
+   Cristo é a videira verdadeira e nós somos os ramos (Jo 15,1-5). O ramo não pode dar fruto por si mesmo se não permanecer na videira - assim também nós, sem Ele, nada podemos fazer. Por todos os ramos corre a mesma seiva: na comunidade todos bebemos de uma só fonte, e o Pai, como Agricultor, limpa cada ramo para que dê mais fruto.
+
 **Nova Jerusalém:**
    cidade que reunirá todos os justos do mundo. A cidade é um lugar de vida, algo "permanente". A cidade é construída em torno de algo - uma praça/catedral que a une. Ao mesmo tempo, o seu "material de construção" não são monumentos, mas casas de famílias - os monumentos na cidade são afirmação daquilo que acontece nas casas dos habitantes. A cidade está aberta aos viajantes e acolhe-os, permitindo-lhes encantar-se com ela e "ler" a sua história e a sua herança.
 
 **Corpo de Cristo:**
-   quando me dói a perna, fico toda triste e sinto-me mal; quando um de nós sofre, os outros também o deveriam sentir. Um membro sozinho não subirá ao Monte Evereste - só a cooperação de todos os membros do corpo levará a isso.
+   quando me dói a perna, fico todo triste e sinto-me mal; quando um de nós sofre, os outros também o deveriam sentir. Um membro sozinho não subirá ao Monte Evereste - só a cooperação de todos os membros do corpo levará a isso.
 
 * O que podemos concluir com base nestas imagens?
 
@@ -249,7 +252,7 @@ Ao analisarmos estas imagens, vem-nos o pensamento - será que observo algo atra
 
 .. note:: Um grupo não é o mesmo que uma comunidade; no entanto, eu teria cuidado com o uso excessivo da palavra "comunidade", porque esta palavra não se associa necessariamente bem para pessoas "de fora" (condomínio). Por isso recomendamos ir ao encontro do participante e usar conscientemente uma palavra semanticamente menos correta, mas mais próxima da sua vida. Distinguir grupo e comunidade não é o objetivo deste fragmento do encontro, embora possa vir a sê-lo, segundo o discernimento do animador.
 
-* Em que comunidades/grupos participas? (turma, equipa desportiva, clã num jogo MORPG, etc.)
+* Em que comunidades/grupos participas? (turma, equipa desportiva, clã num jogo MMORPG, etc.)
 
 * O que ganhas por fazeres parte de uma comunidade?
 
@@ -311,7 +314,7 @@ O animador, com brilho nos olhos, reúne e resume: Estas são palavras do Papa c
 Aplicação
 =========
 
-Escrever no caderno 3 coisas que gostaria de levar deste retiro (agora, se houver tempo) e não as esquecer daqui a meio ano. Programar no telemóvel um alarme/lembrete para 1 de setembro de 2014 com a informação "olha no caderno do retiro <Sobre os Muros> e verifica o que lá escreveste!".
+Escrever no caderno 3 coisas que gostaria de levar deste retiro (agora, se houver tempo) e não as esquecer daqui a meio ano. Programar no telemóvel um alarme/lembrete para daqui a cerca de meio ano com a informação "olha no caderno do retiro <Sobre os Muros> e verifica o que lá escreveste!".
 
 Além disso, cada participante pode, é claro, acrescentar à aplicação algo seu, pessoal, e partilhá-lo com os outros.
 

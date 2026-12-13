@@ -62,7 +62,7 @@ Por exemplo:
 
 #. **[escala da família]** Abrão deve sair de Ur dos caldeus e~alargar o seu mundo.
 #. **[escala da tribo]** O~Egito, embora no início tenha sido muito bom para os judeus, com o tempo torna-se demasiado limitador e, por isso, com Moisés eles partem para a~Terra Prometida.
-#. **[escala da nação]** Muitas cidades e~povoados dão alegria e~paz, mas Deus desperta o desejo de identificação com um povo. Por isso David e~Salomão constroem o templo.
+#. **[escala da nação]** Muitas cidades e~povoados dão alegria e~paz, mas Deus desperta o desejo de identificação com um povo. Por isso David prepara a~construção do templo e~Salomão constrói-o.
 #. **[escala da humanidade]** O~Povo Eleito é uma bênção para o mundo, mas Deus quer que pessoas de toda a~língua se unam. Por isso Jesus funda a~Igreja.
 
 O~alargamento do coração acontece em duas escalas -- macro e~micro. A~escala macro é a~história da salvação. Deus ensina-nos gradualmente uma "capacidade de coração" cada vez maior. A~escala micro é aquilo que acontece no coração de cada crente.
@@ -71,7 +71,7 @@ O~alargamento do coração acontece em duas escalas -- macro e~micro. A~escala m
 
 .. note:: Há muito mais exemplos: o Concílio Vaticano II alarga o acesso à liturgia através das línguas nacionais, há algum tempo ordenamos diáconos permanentes, o que alarga o conjunto de experiências das pessoas que pregam homilias, o movimento ecuménico alarga a~nossa forma de pensar a~Igreja, etc. O~animador deve escolher os exemplos que lhe são mais próximos.
 
-- O~que aprendes com essa pessoa que alargou o seu coração?
+- Quem, à tua volta, alargou o seu coração? O~que aprendes com essa pessoa?
 
 Leiamos:
 
@@ -106,9 +106,9 @@ Voltemos ao exemplo de Abrão.
 
 Leiamos:
 
-    O~Senhor disse a~Abrão: «Sai da tua terra, da tua parentela e~da casa de teu pai, para a~terra que Eu te mostrarei. Farei de ti uma grande nação, abençoar-te-ei e~engrandecerei o teu nome: tornar-te-ás uma bênção. Abençoarei os que te abençoarem, amaldiçoarei os que te amaldiçoarem, e~em ti serão abençoados todos os povos da terra.» Ora Abrão era muito rico em gado, prata e~ouro.
+    O~Senhor disse a~Abrão: «Sai da tua terra, da tua parentela e~da casa de teu pai, para a~terra que Eu te mostrarei. Farei de ti uma grande nação, abençoar-te-ei e~engrandecerei o teu nome: tornar-te-ás uma bênção. Abençoarei os que te abençoarem, amaldiçoarei os que te amaldiçoarem, e~em ti serão abençoados todos os povos da terra.» (...) Abrão tomou consigo Sarai, sua mulher, Lot, filho de seu irmão, todos os bens que possuíam e~os servos que tinham adquirido em Haran, e~partiram para a~terra de Canaã.
 
-    -- Gn 12,1-3; 13,2
+    -- Gn 12,1-3.5
 
 *O animador abre a~"caixa 4" e~dentro dela há turfa. Nela há uma inscrição tapada: "Esperança".*
 
@@ -141,7 +141,7 @@ Leiamos:
 
     -- Ex 15,22-27
 
-**Rapha -- o Senhor cura.** Caminham três dias sem água, depois encontram água envenenada. Deus torna-a potável e, em seguida, dá-lhes a~experiência de doze fontes.
+**Rapha -- o Senhor cura.** Caminham três dias sem água, depois encontram água amarga. Deus torna-a potável e, em seguida, dá-lhes a~experiência de doze fontes.
 
 Leiamos:
 

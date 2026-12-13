@@ -46,11 +46,11 @@ Disposição sobre a mesa de cartões com exemplos do que se pode dizer sobre si
 +-------------------+---------------------+------------+
 | WHATSAPP          | YOUTUBE             | INSTAGRAM  |
 +-------------------+---------------------+------------+
-| FACEBOOK          | FACEBOOK            | COZINHA    |
+| FACEBOOK          | TIKTOK              | COZINHA    |
 +-------------------+---------------------+------------+
 | SNOWBOARD         | INFORMÁTICA         | FLORES     |
 +-------------------+---------------------+------------+
-| SAGRADA ESCRITURA | LITURGIA            | LITURGIA   |
+| SAGRADA ESCRITURA | LITURGIA            | ORAÇÃO     |
 +-------------------+---------------------+------------+
 | SILENTIUM SACRUM  | RETIROS             | BOWLING    |
 +-------------------+---------------------+------------+
@@ -135,7 +135,7 @@ Permanecer em silêncio gera o desejo da Palavra. É a atitude dos ouvintes de J
 Resumo
 ======
 
-Jesus na cruz sofreu, sofreu enormemente (às vezes tenho a impressão de que esta palavra é muito batida, que é tão óbvia para nós). A Sua Paixão durou (na própria cruz) 3 horas. Descobrir a humanidade de Jesus ajuda a ver que ser Deus não a facilitou em nada. Sentia cada ferida exatamente como cada um de nós a sentiria. Muitos teriam certamente desmaiado já no caminho para o Gólgota. Se Jesus sentia da mesma maneira todos os desejos e necessidades, da mesma maneira sentia a dor. Da mesma maneira... ou talvez mais intensamente? Como Deus fê-lo conscientemente, aceitando plenamente a vontade do Pai; sabia que em cada ferida está o pecado, o nosso pecado. 180 minutos de paixão, incluindo apenas cerca de 1 minuto a pronunciar palavras. Quão importantes devem ser estas palavras que Jesus nos deixou. (Fazemos referência aqui ao pensamento da conferência introdutória). Elas são importantes; porque assim como foi conscientemente para a cruz, também sabia o que nos queria transmitir; sabia com o que nos queria deixar e é isso que queremos descobrir no tempo que temos pela frente. No entanto, assim como Jesus na cruz passou muito mais tempo calado do que a falar, também nós devemos calar-nos; devemos entrar no silêncio, que é indispensável para ouvir o que me diz a Cruz, porque, como diz Bento XVI:
+Jesus na cruz sofreu, sofreu enormemente (às vezes tenho a impressão de que esta palavra é muito batida, que é tão óbvia para nós). A Sua Paixão durou (na própria cruz), segundo a tradição, cerca de 3 horas. Descobrir a humanidade de Jesus ajuda a ver que ser Deus não a facilitou em nada. Sentia cada ferida exatamente como cada um de nós a sentiria. Muitos teriam certamente desmaiado já no caminho para o Gólgota. Se Jesus sentia da mesma maneira todos os desejos e necessidades, da mesma maneira sentia a dor. Da mesma maneira... ou talvez mais intensamente? Como Deus fê-lo conscientemente, aceitando plenamente a vontade do Pai; sabia que em cada ferida está o pecado, o nosso pecado. 180 minutos de paixão, incluindo apenas cerca de 1 minuto a pronunciar palavras. Quão importantes devem ser estas palavras que Jesus nos deixou. (Fazemos referência aqui ao pensamento da conferência introdutória). Elas são importantes; porque assim como foi conscientemente para a cruz, também sabia o que nos queria transmitir; sabia com o que nos queria deixar e é isso que queremos descobrir no tempo que temos pela frente. No entanto, assim como Jesus na cruz passou muito mais tempo calado do que a falar, também nós devemos calar-nos; devemos entrar no silêncio, que é indispensável para ouvir o que me diz a Cruz, porque, como diz Bento XVI:
 
     Temos antes a sensação de que no excesso de palavras faltou o mais essencial: a entrada no silêncio de Jesus, de onde nascem as Suas palavras. Se não conseguirmos entrar no Seu silêncio, ouviremos as palavras apenas superficialmente e não as compreenderemos realmente.
 

@@ -104,6 +104,12 @@ Leiamos:
 
     -- 1 Ts 5, 11-13
 
+Leiamos ainda as palavras dirigidas à Igreja de Filadélfia:
+
+    Conheço as tuas obras. Eis que pus diante de ti uma porta aberta, que ninguém pode fechar, porque, apesar de teres pouca força, guardaste a minha palavra e não renegaste o meu nome.
+
+    -- Ap 3,8
+
 * O que há em mim de "forte, apesar da pouca força"?
 * Quem "sobe apoiado em mim"?
 

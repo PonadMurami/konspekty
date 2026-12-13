@@ -145,11 +145,11 @@ Vale a pena fazer aqui uma tempestade de ideias, um mapa mental, e anotar tudo o
 2. "Nunca vou aprender a tocar guitarra." => "Se praticar sistematicamente, em breve aprenderei a tocar guitarra."
 3. "Não sou uma pessoa interessante, por isso é melhor não falar." => "Sou uma pessoa única e irrepetível; se tiver a coragem de falar mais vezes na presença de outras pessoas, poderei mostrar o meu interior interessante."
 
-É impossível elevar-se acima dos muros sem Jesus - só Ele é capaz não apenas de vencer cada uma das nossas fraquezas, mas de as transformar em algo bom. É Ele que hoje se coloca ao meu lado e diz que quer jantar comigo em minha casa. Jesus não nos quer arrancar deste mundo - quer entrar no nosso mundo, deter-se nele e nele permanecer connosco. De forma perfeita exprimiu-o a Santa Madre Teresa de Calcutá (este texto está no caderno):
+É impossível elevar-se acima dos muros sem Jesus - só Ele é capaz não apenas de vencer cada uma das nossas fraquezas, mas de as transformar em algo bom. É Ele que hoje se coloca ao meu lado e diz que quer jantar comigo em minha casa. Jesus não nos quer arrancar deste mundo - quer entrar no nosso mundo, deter-se nele e nele permanecer connosco. De forma perfeita exprimiu-o São Francisco de Sales (este texto está no caderno):
 
    O mesmo Deus infinitamente bom e misericordioso, que cuida de ti hoje, também cuidará de ti amanhã e em todos os dias seguintes. Ou afastará de ti o sofrimento, ou dar-te-á força para o suportares. Por isso, mantém a calma e afasta de ti todo o medo, temor e ansiedade que a tua imaginação te sugere.
 
-   -- Santa Madre Teresa de Calcutá
+   -- São Francisco de Sales
 
 Perceber o horizonte
 ====================
@@ -166,7 +166,7 @@ Tentemos por um momento ativar a imaginação. Fechemos os olhos e tentemos evoc
    | Em tempo arbitrariamente escolhido.
    |
    | A distância do horizonte,
-   | Inerte por razão de suposições,
+   | Desordenada por razão de suposições,
    | Permite aos observadores,
    | Adquirir ilusões sucessivas,
    | E transformá-las em convicções,
@@ -266,7 +266,7 @@ Texto sobre crenças autolimitadoras - para o animador se familiarizar antes do 
 
    O segundo elemento da autoestima é a consciência de que mereço. As pessoas que sabem que merecem ser felizes na vida e acreditam que merecem recompensas pela sua ação geralmente obtêm essas recompensas. As pessoas que estão interiormente convencidas do seu pouco valor não têm fé em si mesmas e colocam-se automaticamente, desde o início, na posição de derrotados. Este aspeto da autoestima foi frequentemente usado ao longo da história para manipular as pessoas. Ao convencer o homem de quão miserável e imperfeita criatura ele é, desenvolve-se nele a convicção de que não merece as recompensas resultantes do seu trabalho. Espera-se, portanto, que entregue os frutos do seu trabalho àqueles que o manipulam (e que só esperam por isso).
 
-   As pessoas controladas a partir do exterior, de que se falou no capítulo 5, entregam voluntariamente a outros o direito de avaliar em que medida merecem as recompensas oferecidas pela vida. A recuperação deste direito pode dar-se através do aumento da autoestima. A reprogramação para o "mereço" não pode, no entanto, ser feita eficazmente com a ajuda de propaganda comum, como frequentemente se observa na América. Ensinar a dizer "sou genial", por si só, não resolve o problema se não houver por trás capacidades reais, ou seja, o "consigo". Tem de haver equilíbrio entre o "consigo" e o "mereço".
+   As pessoas controladas a partir do exterior entregam voluntariamente a outros o direito de avaliar em que medida merecem as recompensas oferecidas pela vida. A recuperação deste direito pode dar-se através do aumento da autoestima. A reprogramação para o "mereço" não pode, no entanto, ser feita eficazmente com a ajuda de propaganda comum, como frequentemente se observa na América. Ensinar a dizer "sou genial", por si só, não resolve o problema se não houver por trás capacidades reais, ou seja, o "consigo". Tem de haver equilíbrio entre o "consigo" e o "mereço".
 
    Deve-se aqui sublinhar que uma autoestima elevada não significa arrogância; pelo contrário, a arrogância e os complexos de superioridade são sintomas de baixa autoestima e uma tentativa de compensar a sua falta. O Dr. Nathaniel Branden descobriu que a autoestima não é uma característica inata e imutável do homem. Pode ser aperfeiçoada e exercitada, tal como, ao fazer exercício físico, se desenvolvem os músculos. Assim como praticamente não há limite para o desenvolvimento das capacidades físicas, o processo de aumentar a autoestima não tem limitações. Cada um de nós pode desenvolver constantemente a autoestima, descobrindo aspetos cada vez mais interessantes e belos do seu EU. Não há ninguém que não pudesse beneficiar do desenvolvimento dos "músculos intelectuais"; basta apenas entender em que consiste este fenómeno e conhecer os exercícios que servem para desenvolver esses "músculos".
 

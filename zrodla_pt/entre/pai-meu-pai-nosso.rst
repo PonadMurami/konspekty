@@ -23,7 +23,7 @@ Esta passagem deve acontecer neste encontro quase sem se dar por isso, de maneir
 
 **Para este encontro leva contigo** as "fichas de trabalho Awinu". Precisas de 5 fichas para cada participante do teu encontro.
 
-.. note:: As fichas serão provavelmente levantadas junto da diaconia da impressão durante o próprio retiro. Nelas estará aquilo que aparece no esquema no ponto 4.
+.. note:: As fichas serão provavelmente levantadas junto da diaconia da impressão durante o próprio retiro. Nelas estará aquilo que no esquema se descreve na parte "Awinu".
 
 Parar e nomear o bem
 ====================
@@ -70,7 +70,7 @@ Com esta disposição, entremos no ponto seguinte do nosso encontro.
 
 *O animador tira as versões impressas da oração do Pai nosso; cada participante encontra a~sua e~leva-a consigo.*
 
-.. note:: Receberás as versões impressas das orações da diaconia "dos impressores" antes do encontro. Pode acontecer que alguém, por diferentes razões, não tenha entregado de todo a~sua oração (por exemplo, não quis entregá-la porque a~criança chorava, ou sentiu-se desconfortável com isso, etc.). Está tudo bem. Tenta encorajar essa pessoa a~partilhar as suas reflexões.
+.. note:: Receberás as versões impressas das orações da diaconia da impressão antes do encontro. Pode acontecer que alguém, por diferentes razões, não tenha entregado de todo a~sua oração (por exemplo, não quis entregá-la porque a~criança chorava, ou sentiu-se desconfortável com isso, etc.). Está tudo bem. Tenta encorajar essa pessoa a~partilhar as suas reflexões.
 
 - Como me senti ao escrever esta oração?
 - Por que a~escrevi dessa forma? O~que foi difícil? Já tinha esse plano desde o início?

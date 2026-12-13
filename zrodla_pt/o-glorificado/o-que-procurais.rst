@@ -142,7 +142,7 @@ No início do encontro dissemos que Deus é fonte. Vejamos, porém, o que Jesus 
 
     -- Jo 4,14
 
-Somos chamados a~tornar-nos nós mesmos fonte! Estar perto de Deus dá fruto no sentido de que já não procuramos tanto para nós, mas damos de nós mesmos -- é nisso que se exprime a~nossa participação, graças à~abertura, através da coragem. A~oração de São Francisco di-lo de modo belo. Rezemo-la juntos no final.
+Somos chamados a~tornar-nos nós mesmos fonte! Estar perto de Deus dá fruto no sentido de que já não procuramos tanto para nós, mas damos de nós mesmos -- é nisso que se exprime a~nossa participação, graças à~abertura, através da coragem. A~oração atribuída a~São Francisco di-lo de modo belo. Rezemo-la juntos no final.
 
 Oração
 ======

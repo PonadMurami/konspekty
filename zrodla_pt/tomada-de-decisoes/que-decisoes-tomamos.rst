@@ -12,9 +12,7 @@ Mostrar os seguintes tipos de decisões:
 
 * materiais
 * morais
-* espirituais (porque vieram a este retiro?)
 * táticas (porque escolheram o lugar onde estão sentados agora?)
-* sentimentais
 
 Todos estes tipos de decisões podem ainda dividir-se em pessoais e comunitárias.
 

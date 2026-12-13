@@ -102,7 +102,7 @@ O peso do nome:
 Deus é também quem me conhece melhor e quem (atenção!) tem um nome para mim - único, destinado apenas a mim.
 
 Vale a pena lembrar aqui:
-1. o peso dos nomes dados por Deus a diferentes pessoas, por exemplo, Pedro=Rocha, Abraão=pai de multidão, mudança de nome Saulo-> Paulo; cada um significa algo e define de alguma maneira a pessoa dada, a sua missão ou tarefa.
+1. o peso dos nomes dados por Deus a diferentes pessoas, por exemplo, Pedro=Rocha, Abraão=pai de multidão, mudança de nome Jacob -> Israel (Gn 32,29); cada um significa algo e define de alguma maneira a pessoa dada, a sua missão ou tarefa.
 2. a forma como Deus se dirigia às pessoas no AT, ou seja, diretamente, PELO NOME, por exemplo, "Samuel, Samuel...", "Moisés...". Isto atesta um vínculo real e direto entre Deus e estas pessoas.
 
 Aprofundamento - significado dos nossos nomes - perguntas:
