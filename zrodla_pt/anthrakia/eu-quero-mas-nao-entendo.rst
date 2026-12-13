@@ -8,13 +8,13 @@ Introdução
 
 .. note:: O encontro baseia-se no texto de São Cipriano de Cartago [http://patres.pl/sw-cyprian-o-jednosci-kosciola/]
 
-Normalmente, no primeiro esquema dos retiros, há um ponto para o grupo se conhecer. A maioria de nós provavelmente caminha lado a lado na fé há anos. No entanto, aproveitemos a oportunidade para tentar nos conhecer melhor.
+Normalmente, no primeiro esquema dos retiros, há um ponto para o grupo se conhecer. A maioria de nós provavelmente caminha lado a lado na fé há anos. No entanto, aproveitemos a oportunidade para tentar conhecer-nos melhor.
 
 Que cada um de nós escreva numa folha três frases sobre a sua vida. Que duas delas sejam verdadeiras e uma falsa. Vamos tentar adivinhar juntos qual delas é mentira.
 
 .. note:: É necessário escrever as frases para ler cada uma delas com a mesma desenvoltura e velocidade. Caso contrário, a frase inventada pode ser fácil de reconhecer pela forma como é apresentada.
 
-- Que conhecimento adquirido sobre outra pessoa do grupo mais me surpreendeu? Porquê?
+- Que coisa que fiquei a saber sobre outra pessoa do grupo mais me surpreendeu? Porquê?
 - Se tivesses que nomear o evento mais importante da tua vida no último ano, qual indicarias?
 
 Deus incompreensível
@@ -45,7 +45,7 @@ São Cipriano comenta esta surpresa na vida espiritual à distância, mostrando-
 
     -- São Cipriano, De unitate Ecclesiae
 
-É um forte aviso para nunca perder a vigilância. São Pedro, embora estivesse perto, tendo tomado a decisão consequente de caminhar com Jesus durante 3 anos (!), ainda estava longe do cume. No entanto, esta perspectiva permite-nos aliviar um certo tipo de tensão que pode haver em nós: a fé é um processo, não tenho que ser perfeito já, contam os degraus, conta se aqui e agora procuro o Bem.
+É um forte aviso para nunca perder a vigilância. São Pedro, embora estivesse perto, tendo tomado a decisão firme de caminhar com Jesus durante 3 anos (!), ainda estava longe do cume. No entanto, esta perspetiva permite-nos aliviar um certo tipo de tensão que pode haver em nós: a fé é um processo, não tenho que ser perfeito já, contam os degraus, conta se aqui e agora procuro o Bem.
 
 - Como é a minha disposição para "não entender" a fé e o amor?
 

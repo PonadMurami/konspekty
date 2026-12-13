@@ -6,7 +6,7 @@ Encontro 3. - "Eu quero, mas não consigo"
 Credo
 =====
 
-Meditámos hoje o Credo. Um texto fundamental para a nossa fé, mas ao mesmo tempo talvez tratado por nós como "óbvio", pois de que outra forma justificar que não nos encontramos comumente com a explicação do seu significado durante a formação?
+Meditámos hoje o Credo. Um texto fundamental para a nossa fé, mas ao mesmo tempo talvez tratado por nós como "óbvio", pois de que outra forma justificar que, durante a formação, raramente encontramos uma explicação do seu significado?
 
 - Que perguntas me coloca o Credo?
 - O que descobri hoje durante a meditação?
@@ -22,7 +22,7 @@ Leiamos:
 
     -- Lc 22, 31-34
 
-O tempo de encarnar a luz na vida por parte de São Pedro começa com a experiência da sinceridade desarmante de Jesus para conosco. Jesus sabe que o amor nos supera e que nos superará. Deus sabe que o negaremos, e ao mesmo tempo dá-nos a tarefa de fortalecer a fé dos irmãos.
+O tempo de encarnar a luz na vida por parte de São Pedro começa com a experiência da sinceridade desarmante de Jesus para connosco. Jesus sabe que o amor nos supera e que nos superará. Deus sabe que o negaremos, e ao mesmo tempo dá-nos a tarefa de fortalecer a fé dos irmãos.
 
 - Que elementos da vida espiritual pode este fragmento purificar de uma compreensão errada?
 - Em que medida em questões de fé tenho em mim o consentimento para "não estar à altura" do amor?
@@ -76,12 +76,12 @@ Leiamos:
 
 - De que tenho medo na pertença à comunidade de crentes?
 
-São Pedro mais uma vez "quer amar, mas não consegue". Desta vez não se engana "um pouco" escolhendo o método errado, mas nega diretamente tudo aquilo em que acreditava. Vê-se toda a cena com pena, porque quase se vê que São Pedro "não tem hipótese" e que num momento será afundado. Tudo se desmorona.
+São Pedro mais uma vez "quer amar, mas não consegue". Desta vez não se engana "um pouco" escolhendo o método errado, mas nega diretamente tudo aquilo em que acreditava. Olha-se para toda a cena com pena, porque quase se percebe que São Pedro "não tem hipótese" e que daqui a pouco vai afundar-se. Tudo se desmorona.
 
-São Pedro está sozinho. Separado do Mestre, separado dos discípulos. Na noite. Tenho a expectativa a nível emocional de que "o meu primeiro papa" mesmo em tais condições resulte ser um herói? Tenho. No entanto, não acontece um "milagre de fé", mas acontece a "consequência da situação". Deus não dá um Anjo de Fogo que dissipe as trevas à volta de São Pedro dando-lhe uma fé sobre-humana. Há lógica, consequência, há vida.
+São Pedro está sozinho. Separado do Mestre, separado dos discípulos. Na noite. Tenho a expectativa a nível emocional de que "o meu primeiro papa" mesmo em tais condições se revele um herói? Tenho. No entanto, não acontece um "milagre de fé", mas acontece a "consequência da situação". Deus não dá um Anjo de Fogo que dissipe as trevas à volta de São Pedro dando-lhe uma fé sobre-humana. Há lógica, consequência, há vida.
 
 - De que maneira concreta nos podemos ajudar a não nos encontrarmos frequentemente numa situação tão difícil como São Pedro?
-- De quem a fé, o amor e a luz rodeio com o meu cuidado na minha vida? (isso não significa que assuma a responsabilidade por ela!)
+- A fé, o amor e a luz de quem rodeio com o meu cuidado na minha vida? (isso não significa que assuma a responsabilidade por ela!)
 
 Notemos o extravio cada vez mais profundo de São Pedro:
 
@@ -102,13 +102,13 @@ Leiamos:
 
 Não somos crentes porque passamos no exame de Deus com distinção. O cristianismo é um encontro com o Ressuscitado.
 
-- O que me surpreendeu ultimamente na fé, superou o horizonte das minhas imaginações?
+- O que me surpreendeu ultimamente na fé, ultrapassou o horizonte daquilo que eu imaginava?
 
 O túmulo vazio é confrontativo, mas de tal maneira que obriga São Pedro a unir tudo o que ouviu de Jesus num todo. É uma abertura à fé, que vira de cabeça para baixo a forma de pensar atual, e por isso muda o coração.
 
 - Que experiência na minha espiritualidade poderia ser o equivalente do "túmulo vazio"?
 
-Hoje à noite partilharemos a experiência do encontro com o Ressuscitado. Por definição, tentaremos portanto contar algo que é difícil de captar e que supera as nossas imaginações.
+Hoje à noite partilharemos a experiência do encontro com o Ressuscitado. Por definição, tentaremos portanto contar algo que é difícil de captar e que ultrapassa o que imaginamos.
 
 - Por que partilhamos mutuamente a fé em Jesus Cristo? O que é que isso dá?
 
