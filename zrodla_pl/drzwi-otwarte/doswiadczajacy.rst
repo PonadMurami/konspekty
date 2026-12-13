@@ -6,7 +6,7 @@ Spotkanie 3. - Doświadczający
 Wprowadzenie dla animatora
 ==========================
 
-To ostatnie grupowe bezpośrednio przed sederem. Jego celem jest nas jak najlepiej przygotować do przeżycia go w~łączności z~Eucharystią. Nie chcemy przekazywać intelektualnej refleksji o~znaczeniu gestów i~słów - koncentrujemy się na uczestnictwie i~doświadczeniu. Seder i, co za tym idzie, Eucharystia są angażujące - nasz czas, nasze ciało, nasze zmysły, nasze serce. Są osoby, które jedząc śniadanie czytają gazetę, odpowiadają na wiadomości i~wyskakują do pokoju obok wywiesić pranie - da się tak spożywać posiłki. Nie tak jednak spożywa się seder i~Eucharystię. Siedzenie przy stole może być angażujące, sprawia, że cały świat sprowadza się do tej przestrzeni tu i~teraz, czas płynie inaczej - o~to chodzi! Spotkanie zawiera aż trzy dynamiki. To po to, aby ćwiczyć, doświadczać bardziej niż się uczyć. Praktykujmy, dotykajmy, smakujmy. Nie na niby, nie w~formie syntetycznych warsztatów, ale realnie. Te dynamiki są treścią, a~nie przerywnikiem w~celu utrzymania koncentracji.
+To ostatnie grupowe bezpośrednio przed sederem. Jego celem jest nas jak najlepiej przygotować do przeżycia go w~łączności z~Eucharystią. Nie chcemy przekazywać intelektualnej refleksji o~znaczeniu gestów i~słów - koncentrujemy się na uczestnictwie i~doświadczeniu. Seder i, co za tym idzie, Eucharystia są angażujące - nasz czas, nasze ciało, nasze zmysły, nasze serce. Są osoby, które, jedząc śniadanie, czytają gazetę, odpowiadają na wiadomości i~wyskakują do pokoju obok wywiesić pranie - da się tak spożywać posiłki. Nie tak jednak spożywa się seder i~Eucharystię. Siedzenie przy stole może być angażujące, sprawia, że cały świat sprowadza się do tej przestrzeni tu i~teraz, czas płynie inaczej - o~to chodzi! Spotkanie zawiera aż trzy dynamiki. To po to, aby ćwiczyć, doświadczać bardziej niż się uczyć. Praktykujmy, dotykajmy, smakujmy. Nie na niby, nie w~formie syntetycznych warsztatów, ale realnie. Te dynamiki są treścią, a~nie przerywnikiem w~celu utrzymania koncentracji.
 
 Odpowiedzialność
 ================
@@ -29,7 +29,7 @@ Odwaga do rzeczy ważnych
 
 Dobrze jest być prowadzonym, gdy ufa się temu, kto prowadzi. Odkrywamy jednak, że nie to jest naszym wyłącznym powołaniem. Effatha “nie jest po to”, aby być bardziej otwartym na słuchanie poleceń. To my bierzemy odpowiedzialność za obieranie kierunku (synodalność)!
 
-Zapraszając na rekolekcje opublikowaliśmy materiały przygotowane na zasadzie zestawienia dwóch tekstów - wersji zmienionej przez nas oraz tekstu oryginalnego. Chcieliśmy w~ten sposób uchwycić skoncentrowanie się na zmianie jaka może się dokonać z~odpowiednią otwartością serca. Wróćmy do kilku tych przykładów.
+Zapraszając na rekolekcje, opublikowaliśmy materiały przygotowane na zasadzie zestawienia dwóch tekstów - wersji zmienionej przez nas oraz tekstu oryginalnego. Chcieliśmy w~ten sposób uchwycić skoncentrowanie się na zmianie, jaka może się dokonać z~odpowiednią otwartością serca. Wróćmy do kilku tych przykładów.
 
 .. note:: Animator wyciąga karty i~rozkłada na stole.
 
@@ -62,7 +62,7 @@ Zapraszając na rekolekcje opublikowaliśmy materiały przygotowane na zasadzie 
 | |d7| | |d8| |
 +------+------+
 
-* Jeśli miałbyś/miałabyś wybrać jedną kartę pokazującą zmianę, która jest dla Ciebie ważna to którą wybierzesz?
+* Jeśli miałbyś/miałabyś wybrać jedną kartę pokazującą zmianę, która jest dla Ciebie ważna, to którą wybierzesz?
 
 * Dlaczego to jest dla Ciebie ważne?
 
@@ -87,7 +87,7 @@ Pod powierzchnią
 
 Wybór przez każdego z~nas, za co bierze odpowiedzialność i~co dla niego jest ważne, jest kluczowy, aby być gotowym na zanurzenie się i~dotknięcie czegoś, co jest głębiej. Przygotowujemy się dzisiaj przez cały dzień do tego.
 
-Zróbmy jeszcze jedno ćwiczenie, a~niech wprowadzi nas do niego abp. Fulton Sheen:
+Zróbmy jeszcze jedno ćwiczenie, a~niech wprowadzi nas do niego abp Fulton Sheen:
 
     Nasz Pan miał boskie poczucie humoru, ponieważ objawił, że cały wszechświat jest sakramentalny. Sakrament, w~szerokim sensie tego słowa, łączy w~sobie dwa elementy: jeden widzialny, drugi niewidzialny; jeden, który można zobaczyć lub usłyszeć, którego można spróbować albo dotknąć; i~drugi - niewidzialny dla oczu. Jest jednak między tymi elementami pewien związek albo wspólna znaczeniowa przestrzeń, która je łączy. Słowo mówione jest rodzajem sakramentu, ponieważ jest w~nim zarówno coś materialnego, co da się wychwycić uchem, jak coś duchowego, czyli znaczenie słowa. Koń słyszy opowiedziany dowcip tak samo jak człowiek. Można nawet przyjąć, że słyszy wypowiadane słowa lepiej. Różnica polega na tym, że gdy człowiek usłyszy dowcip, najczęściej się roześmieje, a~gdy koń go usłyszy - nie wybuchnie końskim śmiechem. Jest tak dlatego, że koń słyszy tylko materialną część “sakramentu”, to znaczy dźwięk, podczas gdy człowiek odbiera również tę niewidzialną albo duchową, czyli sens słów.
 
@@ -95,20 +95,20 @@ Zróbmy jeszcze jedno ćwiczenie, a~niech wprowadzi nas do niego abp. Fulton She
 
 .. note:: Animator wyciąga karty dixit i~rozkłada na stole. Jest ich o~kilka więcej niż uczestników spotkania. Następnie opowiada zasady dixita: trzeba wybrać w~myśli swoją kartę i~wymyślić do niej takie skojarzenie, które nie będzie nazbyt oczywiste, by wszyscy nie zgadli, ale nie będzie też tak nietypowe, aby nikt nie odgadł.
 
-Uczestnicy dzielą się skojarzeniem, a~reszta próbuje odgadnąć co to za karta.
+Uczestnicy dzielą się skojarzeniem, a~reszta próbuje odgadnąć, co to za karta.
 
 * W~jaki sposób podawanie tego skojarzenia łączy się z~wprowadzeniem abp. Sheena i~naszym tematem?
 * Czym w~życiu wspólnoty byłoby podanie zbyt prostego skojarzenia?
 * Czym w~życiu wspólnoty byłoby podanie skojarzenia, którego nikt nie odgadnie?
 
-Podanie zbyt oczywistego skojarzenia to najprawdopodobniej minięcie się z~głębią, powiedzenie czegoś powierzchownego. Podanie skojarzenia, którego nikt nie odgadnie nie buduje wspólnoty tak jak by mogło. Jako wspólnota wierzących jesteśmy nieustannie “rozpięci” pomiędzy tymi dwoma punktami starając się szukać naszego wspólnego wzrostu.
+Podanie zbyt oczywistego skojarzenia to najprawdopodobniej minięcie się z~głębią, powiedzenie czegoś powierzchownego. Podanie skojarzenia, którego nikt nie odgadnie, nie buduje wspólnoty tak, jak by mogło. Jako wspólnota wierzących jesteśmy nieustannie “rozpięci” pomiędzy tymi dwoma punktami, starając się szukać naszego wspólnego wzrostu.
 
 * W~jakich miejscach czuję, że dotykam czegoś, co ważne i~głębokie? Kiedy odkryłem/odkryłam to miejsce?
 
 Przełamanie się
 ===============
 
-Piękny plan rysuje się nam na spotkaniu - mamy być otwarci na nowe spojrzenie, zasłuchani w~Papieża, który zachęca nas do uczestnictwa, wybierający to, co dla nas jest ważne i~głębokie! Czemu patrząc przez okno zdaje się, że niewiele z~nas w~ten sposób żyje?
+Piękny plan rysuje się nam na spotkaniu - mamy być otwarci na nowe spojrzenie, zasłuchani w~Papieża, który zachęca nas do uczestnictwa, wybierający to, co dla nas jest ważne i~głębokie! Czemu, patrząc przez okno, zdaje się, że niewiele z~nas w~ten sposób żyje?
 
 Przeczytajmy:
 
@@ -119,7 +119,7 @@ Przeczytajmy:
 * Do kogo mówi św. Piotr?
 * Do czego zachęca Cię ten fragment?
 
-Jesteśmy powołani do wychodzenia na głębie i~do odważnego stawania się dla samych siebie drabiną do wzrostu. Wiara domaga się maksymalizmu, decyzji uczynienia jej czymś ważnym (tak naprawdę ważnym). To kwestia przełamania się (lub jak kto woli nawrócenia).
+Jesteśmy powołani do wychodzenia na głębię i~do odważnego stawania się dla samych siebie drabiną do wzrostu. Wiara domaga się maksymalizmu, decyzji uczynienia jej czymś ważnym (tak naprawdę ważnym). To kwestia przełamania się (lub, jak kto woli, nawrócenia).
 
 Przeczytajmy:
 
@@ -129,7 +129,7 @@ Przeczytajmy:
 
 To dobre podsumowanie zmiany, na którą Kościół (i~Jezus) czeka.
 
-To się może wydarzyć poprzez cud. Najczęściej się jednak nie wydarza w~ten sposób, ale to nic złego - można inaczej. Wychodzenie na głębie i~koncentrację na tym, co ważne, można ćwiczyć. Codziennie, konsekwentnie.
+To się może wydarzyć poprzez cud. Najczęściej się jednak nie wydarza w~ten sposób, ale to nic złego - można inaczej. Wychodzenie na głębię i~koncentrację na tym, co ważne, można ćwiczyć. Codziennie, konsekwentnie.
 
 * Co by mi pomogło, co mogliby zrobić inni, abym nie wpadał w~płytkość?
 * Co możemy zrobić, aby dawać sobie nawzajem siłę nośną w~Kościele?
@@ -152,7 +152,7 @@ Przypomnijmy sobie cztery sposoby obecności Boga w~Eucharystii:
     | Słusznie zatem uważa się liturgię za wypełnianie kapłańskiej funkcji Jezusa Chrystusa. W~niej przez znaki dostrzegalne wyraża się i~w sposób właściwy dla poszczególnych znaków dokonuje uświęcenie człowieka, a~Mistyczne Ciało Jezusa Chrystusa, to jest Głowa ze swymi członkami, sprawuje pełny kult publiczny.
     | Dlatego każda celebracja liturgiczna jako działanie Chrystusa-Kapłana i~Jego Ciała, czyli Kościoła, jest czynnością w~najwyższym stopniu świętą, której skuteczności z~tego samego tytułu i~w tym samym stopniu nie posiada żadna inna czynność Kościoła.
 
-    -- Konstytucja o~Liturgii Świętej, pkt. 7
+    -- Konstytucja o~Liturgii Świętej, pkt 7
 
 * W~jakich czterech przestrzeniach jest Obecny Chrystus w~czasie Eucharystii?
 * W~których z~tych przestrzeni najrzadziej w~sposób naturalny dotykam czegoś duchowego?
@@ -161,7 +161,7 @@ Przypomnijmy sobie cztery sposoby obecności Boga w~Eucharystii:
 Sensualność
 ===========
 
-Cztery przestrzenie w~których znajdujemy realnie obecnego Chrystusa to coś więcej niż systematyzowanie wiedzy. To wskazówka dla nas, aby się nie “fiksować” na jednej przestrzeni. W~każdej z~nich jest Obecny Jezus - cały w~Pełni, jednak umiejętność doświadczania Go w~każdej z~przestrzeni równocześnie otwiera przed nami nowe możliwe połączenia, które wzbogacają się wzajemnie.
+Cztery przestrzenie, w~których znajdujemy realnie obecnego Chrystusa to coś więcej niż systematyzowanie wiedzy. To wskazówka dla nas, aby się nie “fiksować” na jednej przestrzeni. W~każdej z~nich jest Obecny Jezus - cały w~Pełni, jednak umiejętność doświadczania Go w~każdej z~przestrzeni równocześnie otwiera przed nami nowe możliwe połączenia, które wzbogacają się wzajemnie.
 
 Wykonajmy teraz ćwiczenie z~tym związane.
 
@@ -181,7 +181,7 @@ Wykonajmy teraz ćwiczenie z~tym związane.
 
 * Jaki to smak?
 
-Wyobraźmy sobie, że nigdy nie piliśmy herbaty. Ktoś nalewa ją nam do czarki, widzimy kolor płynu przelewający się do naczynia. Wzrok coś mówi nam o~herbacie. Bierzemy ją w~dłonie i~przybliżamy do siebie czując jej zapach - być może już umiemy rozpoznać z~czego ją zrobiono. Gdy przyłożymy ją do ust doświadczenie się pogłębia.
+Wyobraźmy sobie, że nigdy nie piliśmy herbaty. Ktoś nalewa ją nam do czarki, widzimy kolor płynu przelewający się do naczynia. Wzrok coś mówi nam o~herbacie. Bierzemy ją w~dłonie i~przybliżamy do siebie, czując jej zapach - być może już umiemy rozpoznać, z~czego ją zrobiono. Gdy przyłożymy ją do ust, doświadczenie się pogłębia.
 
 Duchowość jest sensualna. Wiara jest sensualna. I~dosłownie - oddziałuje na wszystkie zmysły i~w przenośni - jest wielowymiarowa i~odpowiedzi są na styku każdego z~wymiarów.
 
@@ -190,13 +190,13 @@ Duchowość jest sensualna. Wiara jest sensualna. I~dosłownie - oddziałuje na 
 * Jakie znaczenie dla duchowości ma zmysł słuchu?
 * Jakie znaczenie dla duchowości ma zmysł smaku?
 
-Pomóżmy sobie dzisiaj przeżyć Eucharystię tak, aby nie robił jej “ktoś inny dla nas”. Eucharystia zaprasza całych nas. Widać to będzie na sederze, który jest jej prawzorem. Eucharystia ma smak wina, dźwięk przełamywanej macy, wygląd migoczącego światła świecy na szatach celebransa, zapach kadzidła, dotyk ciepłej ręki znaku pokoju brata i~siostry i~żar czytanego Słowa. Jakie to wszystko w~najlepszym tego słowa znaczeniu zmysłowe, jakie bliskie! Bóg zrobił wszystko co mógł, abyśmy mogli “wejść cali bez reszty” w~Jego Tajemnicę.
+Pomóżmy sobie dzisiaj przeżyć Eucharystię tak, aby nie robił jej “ktoś inny dla nas”. Eucharystia zaprasza całych nas. Widać to będzie na sederze, który jest jej prawzorem. Eucharystia ma smak wina, dźwięk przełamywanej macy, wygląd migoczącego światła świecy na szatach celebransa, zapach kadzidła, dotyk ciepłej ręki znaku pokoju brata i~siostry i~żar czytanego Słowa. Jakie to wszystko w~najlepszym tego słowa znaczeniu zmysłowe, jakie bliskie! Bóg zrobił wszystko, co mógł, abyśmy mogli “wejść cali bez reszty” w~Jego Tajemnicę.
 
     Człowiek, który chce zrozumieć siebie do końca — nie wedle jakichś tylko doraźnych, częściowych, czasem powierzchownych, a~nawet pozornych kryteriów i~miar swojej własnej istoty — musi ze swoim niepokojem, niepewnością, a~także słabością i~grzesznością, ze swoim życiem i~śmiercią, przybliżyć się do Chrystusa. Musi niejako w~Niego wejść z~sobą samym, musi sobie „przyswoić”, zasymilować całą rzeczywistość Wcielenia i~Odkupienia, aby siebie odnaleźć.
 
     -- Encyklika Redemptor Hominis, Jan Paweł II
 
-* W~jakich gestach/znakach Eucharystii jest dla mnie najbardziej “naturalne” że mam uczestnictwo?
+* W~jakich gestach/znakach Eucharystii jest dla mnie najbardziej “naturalne”, że mam uczestnictwo?
 * Czym jest dla mnie zanurzenie w~śmierci i~zmartwychwstaniu Chrystusa?
 
 Połączone światy
@@ -208,7 +208,7 @@ Przeczytajmy:
 
     -- Mt 5,17
 
-* Dlaczego współcześni Jezusowi mogli myśleć, że chcę coś znieść?
+* Dlaczego współcześni Jezusowi mogli myśleć, że chce coś znieść?
 * Czy jest nam bliska ochota, aby chcieć zobaczyć rzeczy bez łączności z~tym, co było?
 
 Nasza wiara nie spadła z~nieba. Eucharystia nie została objawiona na tablicy kamiennej. Jezus nie wymyślił macy oraz wina. Bóg wchodzi w~świat i~tworzy w~nim nowe połączenia. Bóg tylko tworzy, niczego nie niszczy - to dla wielu z~nas jego podstawowa “tożsamość” - jest Stwórcą/Twórcą. Chcemy razem przeżyć dzisiaj seder, aby utworzyć nowe połączenie - w~sercach, duszy i~umyśle.
@@ -230,11 +230,11 @@ Zacznijmy modlitwę od:
     | gdy bracia mieszkają razem;
     | jest to jak wyborny olejek na głowie,
     | który spływa na brodę,
-    | <brodę Aarona, który spływa
-    | na brzeg jego szaty>
+    | brodę Aarona, który spływa
+    | na brzeg jego szaty
     | jak rosa Hermonu, która spada
     | na górę Syjon:
-    |  bo tam udziela
+    | bo tam udziela
     | Pan błogosławieństwa,
     | życia na wieki.
 

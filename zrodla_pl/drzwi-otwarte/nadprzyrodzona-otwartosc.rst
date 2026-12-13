@@ -6,7 +6,7 @@ Spotkanie 2. - Nadprzyrodzona otwartość
 Wprowadzenie dla animatora
 ==========================
 
-Na tym spotkaniu chcemy wejść głębiej w~temat otwartości. Pokazać dwa jej typy: otwartość humanistyczną oraz otwartość nadprzyrodzoną, która jest treścią nabożeństwa Effatha, które to przeżyjemy w~dniu dzisiejszym. Spotkanie ma przede wszystkim przygotować uczestników do zrozumienia i~przeżycia tego momentu rekolekcji. Na tym spotkaniu chcemy też zachęcić uczestników do zwrócenia uwagi, że otwartość humanistyczna dopełniona nadprzyrodzoną tworzą całość, dzięki której mamy zdolność do karmienia się tym, co już znamy, do wpatrywania się głębiej i~dostrzegania rzeczy z~inną jakością patrzenia.
+Na tym spotkaniu chcemy wejść głębiej w~temat otwartości. Pokazać dwa jej typy: otwartość humanistyczną oraz otwartość nadprzyrodzoną, która jest treścią nabożeństwa Effatha, które to przeżyjemy w~dniu dzisiejszym. Spotkanie ma przede wszystkim przygotować uczestników do zrozumienia i~przeżycia tego momentu rekolekcji. Na tym spotkaniu chcemy też zachęcić uczestników do zwrócenia uwagi, że otwartość humanistyczna dopełniona nadprzyrodzoną tworzy całość, dzięki której mamy zdolność do karmienia się tym, co już znamy, do wpatrywania się głębiej i~dostrzegania rzeczy z~inną jakością patrzenia.
 
 Wprowadzenie
 ============
@@ -28,7 +28,7 @@ Pochylmy się nad otwartością jeszcze raz i~zobaczmy, że można ją podzieli�
 
 .. note:: W~tym miejscu animator rozdaje uczestnikom ankietę (dołączoną do konspektu). Pytania z~ankiety pochodzą z~Raportu o~Kościele (który został opublikowany w~2023 roku). Pytania dotyczą różnych aspektów życia Kościoła, które często są obiektem przekłamań, niedomówień, czy wręcz kłamstw. Rzeczywistość czasami wygląda o~wiele bardziej pozytywnie, niż byśmy się tego spodziewali. Animator powinien zapoznać się z~pytaniami oraz odpowiedziami przed rozpoczęciem spotkania, aby wyniki ankiety nie były dla niego samego zaskoczeniem. Po przeprowadzeniu ankiety animator pokazuje prawdziwe odpowiedzi (wykresy dołączone do konspektu), które najprawdopodobniej w~grupie dzieleniowej także będą dużym zaskoczeniem. Na wykresach ukazane są wyniki jednej ze wspólnot w~Knurowie, w~której ten sam warsztat został przeprowadzony kilka miesięcy temu, oraz oznaczenia, które odpowiedzi są prawidłowe. Celem tego ćwiczenia jest pokazanie, że chociaż jesteśmy członkami Kościoła, często wiemy o~nim bardzo niewiele, a~nasza wiedza w~wielu elementach nie jest pełna.
 
-Jak myślisz, jak przez ostatnie 20 lat zmieniła się liczba osób deklarujących się jako regularnie praktykująca?
+Jak myślisz, jak przez ostatnie 20 lat zmieniła się liczba osób deklarujących się jako regularnie praktykujące?
     1. Zwiększyła się o~10%
     2. Zmniejszyła się o~20%
     3. Zmniejszyła się o~33%
@@ -40,7 +40,7 @@ Jak myślisz, jak zmieniła się w~ciągu ostatnich 25 lat liczba wspólnot kato
     3. Zmniejszyła się o~połowę
     4. Zwiększyła się o~50%
 
-Jak myślisz, ile wolontariuszy w~kraju jest zaangażowanych w~organizacje kościelne?
+Jak myślisz, ilu wolontariuszy w~kraju jest zaangażowanych w~organizacje kościelne?
     1. 25%
     2. 50%
     3. 75%
@@ -61,14 +61,14 @@ Jak myślisz, ile wolontariuszy w~kraju jest zaangażowanych w~organizacje kośc
 
 **Otwartość humanistyczna** ściśle wiąże się z~gotowością na rzeczy nowe, niezbadane. Człowiek otwarty jest przygotowany do ciągłego “testowania” swoich przekonań. Jak mogliśmy zauważyć w~ankiecie, aspekty naszego życia, które były dla nas naturalne, dobrze znane, nie zawsze są oczywiste, a~nasza wiedza z~czasem może się przedawnić i~potrzebować świeżego spojrzenia.
 
-W ankiecie mogliśmy zauważyć zaledwie jeden z~rodzajów weryfikacji naszej wiedzy i~przekonań, a~mianowicie przekształcenie naszego pesymizmu i~braku pasji w~nowe, świeże spojrzenie na rzeczywistość. Kiedy odwrócimy sytuację podaną w~ankiecie zauważymy, że przesadny optymizm i~nadmierne oczekiwania (kiedy spodziewamy się fajerwerków) także mogą zostać zweryfikowane przez rzeczywistość w~dość wyraźny sposób.
+W ankiecie mogliśmy zauważyć zaledwie jeden z~rodzajów weryfikacji naszej wiedzy i~przekonań, a~mianowicie przekształcenie naszego pesymizmu i~braku pasji w~nowe, świeże spojrzenie na rzeczywistość. Kiedy odwrócimy sytuację podaną w~ankiecie, zauważymy, że przesadny optymizm i~nadmierne oczekiwania (kiedy spodziewamy się fajerwerków) także mogą zostać zweryfikowane przez rzeczywistość w~dość wyraźny sposób.
 
 Życie duchowe składa się z~obu tych aspektów, warto, aby ten warsztat pomógł nam to sobie przyswoić. Aby pokazać drugi aspekt weryfikacji naszych przekonań, zwróćmy uwagę na historię wodza Naamana:
 
 Przeczytajmy:
-    Naaman, wódz wojska króla Aramu, miał wielkie znaczenie u~swego pana i~doznawał względów, ponieważ przez niego Pan spowodował ocalenie Aramejczyków. Lecz ten człowiek - <dzielny wojownik> - był trędowaty. Kiedyś podczas napadu zgraje Aramejczyków zabrały z~ziemi Izraela młodą dziewczynę, którą przeznaczono do usług żonie Naamana. Ona rzekła do swojej pani: «O, gdyby pan mój udał się do proroka, który jest w~Samarii! Ten by go wtedy uwolnił od trądu».Naaman przyjechał więc swymi końmi i~swoim powozem, i~stanął przed drzwiami domu Elizeusza. Elizeusz zaś kazał mu przez posłańca powiedzieć: «Idź, obmyj się siedem razy w~Jordanie, a~ciało twoje będzie takie jak poprzednio i~staniesz się czysty!» Rozgniewał się Naaman i~odszedł ze słowami: «Przecież myślałem sobie: Na pewno wyjdzie, stanie, następnie wezwie imienia Pana, Boga swego, poruszywszy ręką nad miejscem [chorym] i~odejmie trąd. Czyż Abana i~Parpar, rzeki Damaszku, nie są lepsze od wszystkich wód Izraela? Czyż nie mogłem się w~nich wykąpać i~być oczyszczonym?» Pełen gniewu zawrócił, by odejść. Lecz słudzy jego przybliżyli się i~przemówili do niego tymi słowami: «Gdyby prorok kazał ci spełnić coś trudnego, czy byś nie wykonał? O~ileż więc bardziej, jeśli ci powiedział: Obmyj się, a~będziesz czysty?» Odszedł więc Naaman i~zanurzył się siedem razy w~Jordanie, według słowa męża Bożego, a~ciało jego na powrót stało się jak ciało małego dziecka i~został oczyszczony.
+    Naaman, wódz wojska króla Aramu, miał wielkie znaczenie u~swego pana i~doznawał względów, ponieważ przez niego Pan spowodował ocalenie Aramejczyków. Lecz ten człowiek - dzielny wojownik - był trędowaty. Kiedyś podczas napadu zgraje Aramejczyków zabrały z~ziemi Izraela młodą dziewczynę, którą przeznaczono do usług żonie Naamana. Ona rzekła do swojej pani: «O, gdyby pan mój udał się do proroka, który jest w~Samarii! Ten by go wtedy uwolnił od trądu». Naaman przyjechał więc swymi końmi i~swoim powozem, i~stanął przed drzwiami domu Elizeusza. Elizeusz zaś kazał mu przez posłańca powiedzieć: «Idź, obmyj się siedem razy w~Jordanie, a~ciało twoje będzie takie jak poprzednio i~staniesz się czysty!» Rozgniewał się Naaman i~odszedł ze słowami: «Przecież myślałem sobie: Na pewno wyjdzie, stanie, następnie wezwie imienia Pana, Boga swego, poruszywszy ręką nad miejscem [chorym] i~odejmie trąd. Czyż Abana i~Parpar, rzeki Damaszku, nie są lepsze od wszystkich wód Izraela? Czyż nie mogłem się w~nich wykąpać i~być oczyszczonym?» Pełen gniewu zawrócił, by odejść. Lecz słudzy jego przybliżyli się i~przemówili do niego tymi słowami: «Gdyby prorok kazał ci spełnić coś trudnego, czy byś nie wykonał? O~ileż więc bardziej, jeśli ci powiedział: Obmyj się, a~będziesz czysty?» Odszedł więc Naaman i~zanurzył się siedem razy w~Jordanie, według słowa męża Bożego, a~ciało jego na powrót stało się jak ciało małego dziecka i~został oczyszczony.
 
-    -- 2 Krl 5,1-4.9-14
+    -- 2 Krl 5,1-3.9-14
 
 * Które przejawy łaski Boga są dla mnie “zbyt zwyczajne”? Gdzie zdarza mi się oczekiwać fajerwerków?
 * Jak wygląda moja otwartość na rzeczy, które już duchowo znam?
