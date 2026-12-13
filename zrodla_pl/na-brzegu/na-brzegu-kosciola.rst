@@ -32,7 +32,7 @@ Przeczytajmy:
 
     -- Ef 1,4-6
 
-Z tych słów św. Pawła jasno wynika, że wolą Boga jest, byśmy przez Chrystusa byli jego dziećmi. Jedyną rzeczą, do jakiej wzywa ta relacja jest podobieństwo do Ojca i~odzwierciedlanie jego świętości. Natomiast konkretny sposób, w~jaki odpowiemy na to wezwanie, pozostawiony jest twórczej wolności człowieka. Oczywiście w~przypadku człowieka nie jest to tworzenie z~niczego. Odbywa się ono na podstawie tego, kim jesteśmy, naszego temperamentu, naszych pragnień i~uzdolnień, naszej wrażliwości na otaczający nas świat i~wydarzenia, w~których uczestniczymy. Wola Boga nie jest z~góry szczegółowo zapisanym planem określającym kształt naszego życia.
+Z tych słów św. Pawła jasno wynika, że wolą Boga jest, byśmy przez Chrystusa byli jego dziećmi. Jedyną rzeczą, do jakiej wzywa ta relacja, jest podobieństwo do Ojca i~odzwierciedlanie jego świętości. Natomiast konkretny sposób, w~jaki odpowiemy na to wezwanie, pozostawiony jest twórczej wolności człowieka. Oczywiście w~przypadku człowieka nie jest to tworzenie z~niczego. Odbywa się ono na podstawie tego, kim jesteśmy, naszego temperamentu, naszych pragnień i~uzdolnień, naszej wrażliwości na otaczający nas świat i~wydarzenia, w~których uczestniczymy. Wola Boga nie jest z~góry szczegółowo zapisanym planem określającym kształt naszego życia.
 
 * Jak rozumiesz powołanie w~kontekście wolnej woli?
 
@@ -43,9 +43,9 @@ Z tych słów św. Pawła jasno wynika, że wolą Boga jest, byśmy przez Chryst
 Powołanie do czynienia dobra
 ============================
 
-Człowiek rodzi się ze zdolnością do miłości wszczepioną w~momencie stwo­rzenia. Bóg zarówno uzdalnia, jak i~po­wołuje każdego z~nas do miłości. Ta miłość może się rozwinąć, albo zostać zakopana jak talenty z~ewangelicznej przypowieści. Miłość jest naszym naczelnym powołaniem i~przykazaniem, w~którym streszcza się całe prawo. Na pytanie, które przykazanie jest największe, Jezus odpowiada:
+Człowiek rodzi się ze zdolnością do miłości wszczepioną w~momencie stworzenia. Bóg zarówno uzdalnia, jak i~powołuje każdego z~nas do miłości. Ta miłość może się rozwinąć albo zostać zakopana jak talenty z~ewangelicznej przypowieści. Miłość jest naszym naczelnym powołaniem i~przykazaniem, w~którym streszcza się całe prawo. Na pytanie, które przykazanie jest największe, Jezus odpowiada:
 
-    Będziesz miłował Pana Boga swego całym sercem swoim, całą swoją duszą, całym swoim umysłem i~całą swą mocą” oraz „Będziesz miłował swego bliźniego jak siebie samego. Nie ma innego przykazania większego od tych”
+    „Będziesz miłował Pana Boga swego całym sercem swoim, całą swoją duszą, całym swoim umysłem i~całą swą mocą” oraz „Będziesz miłował swego bliźniego jak siebie samego. Nie ma innego przykazania większego od tych”.
 
     -- Mk 12, 30-31
 
@@ -63,7 +63,7 @@ Miłość możemy realizować w~rzeczach tak prostych jak czytanie różnych wyp
 .. image:: wyp2.*
    :align: center
 
-[TŁUMACZENIE] Chociaż nie mamy wszystkich potrzebnych narzędzi, to te które mamy pozwolą nam zmniejszyć globalne ocieplenie o~2 stopnie Celsjusza. Jeżeli chcemy uniknąć katastrofy na skalę światową, musimy uczynić to zadanie naszym priorytetem.
+[TŁUMACZENIE] Chociaż nie mamy wszystkich potrzebnych narzędzi, to te, które mamy, pozwolą nam zmniejszyć globalne ocieplenie o~2 stopnie Celsjusza. Jeżeli chcemy uniknąć katastrofy na skalę światową, musimy uczynić to zadanie naszym priorytetem.
 
 **Wypowiedź numer 3**
 
@@ -88,24 +88,24 @@ autorzy tweetów:
     - 3 - Radio Maryja - cytat z~o. Rydzyka
     - 4 - Władysław Kosiniak-Kamysz
 
-Po ujawnieniu autorów rekomenduje się odczytanie poniższych pytań, żeby pomóc uczestnikom sformułować ich wypowiedzi podsumowujące warsztat. Animator może rozpocząć dzieląc się swoimi spostrzeżeniami.
+Po ujawnieniu autorów rekomenduje się odczytanie poniższych pytań, żeby pomóc uczestnikom sformułować ich wypowiedzi podsumowujące warsztat. Animator może rozpocząć, dzieląc się swoimi spostrzeżeniami.
 
 * Czy znając autora tweetu oceniłbym je podobnie?
 
 * Czy byłoby to dla mnie trudniejsze/łatwiejsze/bez znaczenia?
 
-* Czy kiedy czytam wypowiedzi najpierw zastanawiam się nad tym gdzie przyporządkować daną osobę, a~potem czytam, co powiedziała?
+* Czy, kiedy czytam wypowiedzi, najpierw zastanawiam się nad tym, gdzie przyporządkować daną osobę, a~potem czytam, co powiedziała?
 
 Budowanie Kościoła
 ==================
 
-Poprzez codzienne realizowanie miłości budujemy Kościół, jako **wspólnotę ludzi wierzących**. Ludzie świeccy stanowią większą część Kościoła i~mają realną szansę, żeby zmieniać go na lepsze. Nie zawsze jednak jesteśmy świadomi naszego znaczenia i~możliwości oraz odpowiedzialności; tego, że REALNIE, CODZIENNIE  budujemy tę wspólnotę.
+Poprzez codzienne realizowanie miłości budujemy Kościół, jako **wspólnotę ludzi wierzących**. Ludzie świeccy stanowią większą część Kościoła i~mają realną szansę, żeby zmieniać go na lepsze. Nie zawsze jednak jesteśmy świadomi naszego znaczenia i~możliwości oraz odpowiedzialności; tego, że REALNIE, CODZIENNIE budujemy tę wspólnotę.
 
 Przeczytajmy:
 
     Polecenie to bowiem, które ja ci dzisiaj daję, nie przekracza twych możliwości i~nie jest poza twoim zasięgiem. Nie jest w~niebiosach, by można było powiedzieć: «Któż dla nas wstąpi do nieba i~przyniesie je nam, a~będziemy słuchać i~wypełnimy je». I~nie jest za morzem, aby można było powiedzieć: «Któż dla nas uda się za morze i~przyniesie je nam, a~będziemy słuchać i~wypełnimy je». Słowo to bowiem jest bardzo blisko ciebie: w~twych ustach i~w twoim sercu, byś je mógł wypełnić.
 
-    -- Pwt 30, 11-16
+    -- Pwt 30, 11-14
 
 * Co jest powodem mojego szczęścia w~Kościele?
 
@@ -133,13 +133,13 @@ Przeczytajmy:
     | albowiem do nich należy królestwo niebieskie.
     | Błogosławieni jesteście, gdy ludzie wam urągają i~prześladują was, i~gdy mówią kłamliwie wszystko złe na was z~mego powodu. Cieszcie się i~radujcie, albowiem wasza nagroda wielka jest w~niebie”.
     |
-    | -- Mt 5, 3-12
+    | -- Mt 5, 2-12
 
 Jezus zaraz potem mówi uczniom o~ich zadaniu:
 
     | Wy jesteście solą dla ziemi [...]
     | Wy jesteście światłem świata. [...]
-    | Tak niech świeci wasze światło przed ludźmi, aby widzieli wasze dobre uczynki i~chwalili Ojca waszego, który jest w~niebie.”
+    | Tak niech świeci wasze światło przed ludźmi, aby widzieli wasze dobre uczynki i~chwalili Ojca waszego, który jest w~niebie.
     |
     | -- por. Mt 5,13-16
 
@@ -158,6 +158,6 @@ Przyjrzyjmy się własnej codzienności i~w wolnej chwili zadajmy sobie pytania 
 
 * Jak realizuję swoje powołanie do świętości?
 
-* Czy to, co robię prowadzi mnie do świętości?
+* Czy to, co robię, prowadzi mnie do świętości?
 
-* Co mogę realnie zrobić żeby iść w~dobrym kierunku?
+* Co mogę realnie zrobić, żeby iść w~dobrym kierunku?
