@@ -31,11 +31,11 @@ Leamos cierto poema:
    |
    | E iremos a días desconocidos a buscar la fuente del amor
    | Que a todos nos es dada
-   | Solo hay que, solo hay que, solo hay que encontrarla!
+   | ¡Solo hay que, solo hay que, solo hay que encontrarla!
    |
    | Los mapas no nos son necesarios
    | Las guías a un lado pon
-   | Solo llevaremos a nosotros mismos en un hermoso viaje
+   | Solo nos llevaremos a nosotros mismos en un hermoso viaje
    | En este viaje no nos son necesarios los equipajes
    | Nos bastan nuestras manos, nuestros rostros
    | Los mapas no nos son necesarios
@@ -44,7 +44,7 @@ Leamos cierto poema:
    |
    | E iremos a días desconocidos a buscar la fuente del amor
    | Que a todos nos es dada
-   | Solo hay que, solo hay que, solo hay que encontrarla!
+   | ¡Solo hay que, solo hay que, solo hay que encontrarla!
 
    -- Magda Umer -- Los mapas no nos son necesarios
 
@@ -53,7 +53,7 @@ Hagámonos preguntas sobre este poema:
    | Los mapas no nos son necesarios
    | Las guías a un lado pon
 
-* ¿De qué "mapas" dispongo en mi vida? ¿En qué me guío en las elecciones importantes?
+* ¿De qué "mapas" dispongo en mi vida? ¿Qué me guía en las elecciones importantes?
 
 * ¿En qué/en quién confío más?
 
@@ -73,7 +73,7 @@ Leamos el fragmento de la Sagrada Escritura:
 
    -- Mt 19,16-22
 
-* ¿Con qué "equipaje" voy? ¿Qué experiencias, recuerdos me ayudan a "estar en el camino", y cuáles me "retienen" en el lugar?
+* ¿Con qué "equipaje" voy? ¿Qué experiencias, recuerdos me ayudan a "estar en el camino", y cuáles me "retienen" donde estoy?
 
 * ¿Cómo entiendo los sueños? ¿Son fantasías agradables, planes concretos, deseos...?
 
@@ -85,7 +85,7 @@ Leamos el fragmento de la Sagrada Escritura:
 
    -- Mt 13,44-46
 
-* ¿Hay algo en mi vida por lo que realmente vale la pena ir?
+* ¿Hay algo en mi vida por lo que realmente valga la pena ponerse en camino?
 
    | Los mapas no nos son necesarios
    | Cuando la meta atrae
@@ -107,7 +107,7 @@ Leamos el fragmento:
 
    | E iremos a días desconocidos a buscar la fuente del amor
    | Que a todos nos es dada
-   | Solo hay que, solo hay que, solo hay que encontrarla!
+   | ¡Solo hay que, solo hay que, solo hay que encontrarla!
 
 * ¿Cuáles son las fuentes del amor?
 
@@ -119,7 +119,7 @@ Leamos el fragmento:
 
    | Los mapas no nos son necesarios
    | Las guías a un lado pon
-   | Solo llevaremos a nosotros mismos en un hermoso viaje
+   | Solo nos llevaremos a nosotros mismos en un hermoso viaje
    | En este viaje no nos son necesarios los equipajes
    | Nos bastan nuestras manos, nuestros rostros
 
@@ -135,7 +135,7 @@ Leamos el fragmento:
    |
    | E iremos a días desconocidos a buscar la fuente del amor
    | Que a todos nos es dada
-   | Solo hay que, solo hay que, solo hay que encontrarla!
+   | ¡Solo hay que, solo hay que, solo hay que encontrarla!
 
 * ¿Hay en mí deseo, anhelo de "escuchar la voz", "emprender el viaje"?
 
