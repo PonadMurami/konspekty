@@ -22,7 +22,7 @@ Antes de recorrermos à Sagrada Escritura tentemos "lançar" o tema e fazer algu
 
 * O que diríamos sobre Ele se estivéssemos a falar com um fã da Wikipédia?
 
-A Sagrada Escritura é um tesouro de conhecimento, recorramos pois a ela, para recordar algo, refrescar e talvez descobrir. Leremos alguns fragmentos do Antigo e do Novo Testamento. O animador tem preparados cartões com uma referência bíblica em cada um. Tira os cartões um a um (os participantes não veem quantos o animador ainda tem) e todos leem o fragmento indicado e depois anotam numa folha "o que sabemos sobre o Espírito Santo".
+A Sagrada Escritura é um tesouro de conhecimento, recorramos pois a ela, para recordar algo, refrescar e talvez descobrir. Leremos alguns fragmentos do Antigo e do Novo Testamento. O animador tem preparadas peças de puzzle com uma referência bíblica em cada uma. Tira as peças uma a uma (os participantes não veem quantas o animador ainda tem) e todos leem o fragmento nela indicado e depois anotam na peça "o que sabemos sobre o Espírito Santo".
 
 O Espírito Santo no AT:
 
@@ -142,7 +142,7 @@ Aplicação
 
 Reflete e chama pelo nome o assunto/área/coisa da tua vida em que talvez ainda não estejas totalmente pronto para te abrires à ação do Espírito. Depois de o nomeares, diz a Deus que é assim. Simplesmente, por exemplo: "Senhor Deus, sei que no assunto... parece-me que é onde menos sou capaz de abrir-me à ação do Teu Espírito. Tenho consciência disso e com isso apresento-me diante de Ti." Deus não te vai mandar embora... Ele gosta da sinceridade e valoriza-a. Seria bom conseguires fazer isto em qualquer momento antes da oração da noite.
 
-Aplicação
-=========
+Oração
+======
 
 Há uma pessoa que estava radicalmente aberta a tudo o que lhe trazia o Espírito. É Maria. Por isso terminaremos este encontro com uma dezena do terço com cláusulas acrescentadas.

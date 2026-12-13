@@ -49,7 +49,7 @@ Segundo o CIC:
 
 Deus deixa-nos um espaço livre para agir => afinal, temos liberdade. Recebemos sinais de orientação pelos quais nos devemos guiar. Se os observamos e pomos em prática, agimos segundo a vontade do Pai.
 
-Pois bem, tudo muito bonito. Jesus diz "Orai sem cessar" e "Tudo o que pedirdes ao Pai em meu nome, Ele vo-lo dará" (Jo 16, 23). Ok., eu rezo, peço... e depois digo "Seja feita a Tua vontade"...
+Pois bem, tudo muito bonito. São Paulo escreve "Orai sem cessar" (1 Ts 5,17), e Jesus diz "Tudo o que pedirdes ao Pai em meu nome, Ele vo-lo dará" (Jo 16, 23). Ok., eu rezo, peço... e depois digo "Seja feita a Tua vontade"...
 
 * Se a vontade de Deus é a nossa conversão, que cheguemos à salvação, então porque é que nem todos os meus pedidos são atendidos (afinal, às vezes sei que o que peço **é bom**)
 * Para que rezar, se Deus, de qualquer modo, fará à Sua maneira?

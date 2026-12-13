@@ -17,7 +17,7 @@ Para começar, vale a pena citar alguns fragmentos que nos esclarecerão um pouc
     * **"Parte da cultura vocacional é: a capacidade de sonhar e de ter grandes desejos; o espanto que permite apreciar a beleza e escolhê-la pelo seu próprio valor intrínseco, porque torna a vida bela e verdadeira; o altruísmo, que não é apenas solidariedade na necessidade, mas que nasce da descoberta da dignidade de qualquer um dos irmãos e irmãs**. À cultura do prazer, que corre o risco de perder de vista e aniquilar as perguntas sérias, opõe-se uma cultura capaz de encontrar a coragem e o gosto nas grandes perguntas do homem, referentes ao seu futuro. **Na realidade, são grandes aquelas perguntas que tornam grandes também as pequenas respostas**. Nada nem ninguém pode sufocar no homem a pergunta sobre o sentido e o desejo da verdade." (Documento final do Congresso de Vocações em Roma)
 
 | *Notas:*
-| O Pe. Dr. Marek Dziewiecki é desde abril de 1999 o responsável nacional pela pastoral vocacional. Por isso, muitas vezes são citadas aqui as suas palavras, pois assumo que é uma das pessoas mais competentes que escrevem em polaco sobre este assunto.
+| O Pe. Dr. Marek Dziewiecki é psicólogo e sacerdote, autor de muitas publicações sobre a vocação. Por isso, muitas vezes são citadas aqui as suas palavras, pois assumo que é uma das pessoas mais competentes que escrevem em polaco sobre este assunto.
 
 | *Lembrete:*
 | **Os encontros do Movimento Luz-Vida têm carácter de partilha, não de conferência. Devemos enriquecer-nos mutuamente. O valor do encontro não deve ser o conteúdo do esquema, mas o encontro com outra pessoa num espírito de confiança e a partilha de si mesmo.**

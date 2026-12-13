@@ -105,7 +105,7 @@ Leiamos:
 
 * O que é mais difícil de combinar nisto? Porque é que às vezes até saltam faíscas?
 
-Vejamos o testemunho de vida de uma pessoa que vive na Polónia nos tempos atuais:
+Vejamos o testemunho de vida de uma pessoa que viveu na Polónia em tempos próximos de nós:
 
    Assim, na perspetiva do tempo, porque afinal estive envolvido em vários assuntos que causavam risco não só para mim mas também para as pessoas à minha volta, bem... eu diria desde 1940 até ao surgimento da Polónia Independente... quase meio século. Poder-se-ia pensar em como isso se repercutia na minha família, na minha vida pessoal, nas pessoas à minha volta... é preciso dizer com aberta e brutal sinceridade - isso, claro, repercutia-se MAL. Os meus entes queridos sentiam os efeitos de vários tipos de perseguições e devo dizer que a sua plena aprovação e o seu comportamento afirmativo, a sua solidariedade comigo, a sua benevolência para com o caminho que escolhi... bem... ajudavam-me incrivelmente... bem... davam-me forças, e em todo o caso... digamos sinceramente..... libertavam-me de certos problemas morais adicionais - que eu sou aqui, não é, um carrasco para a minha própria família.
 

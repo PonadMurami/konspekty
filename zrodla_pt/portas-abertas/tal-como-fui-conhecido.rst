@@ -70,7 +70,7 @@ Depois da leitura de cada uma das descrições, o animador faz as perguntas:
 
 * O que é que o cristianismo recebeu de cada uma delas?
 
-Os primeiros cristãos, tal como os saduceus, celebravam eles próprios a Eucaristia, acreditavam na imortalidade como os fariseus, formavam comunidades e viviam uma mística à maneira dos essénios, e reconheciam a importância da liberdade pessoal como os zelotes. A abertura e o saber receber dos outros foram inscritos na nossa fé pelo próprio Jesus Cristo. Supõe-se que alguns apóstolos fossem representantes de diferentes correntes - o Evangelho fala-nos, por exemplo, de Simão, que tinha o cognome de "Zelote" - em grego zelotes, o que pode indicar que pertencia aos zelotes; também Judas é por vezes incluído neste grupo. João Batista, devido ao seu modo de vida eremítico, é considerado por algumas fontes um essénio, tal como os seus discípulos, que mais tarde seguiram Jesus. Sabemos também que Nicodemos era fariseu.
+Os primeiros cristãos, tal como os saduceus, prestavam culto no Templo, acreditavam na imortalidade como os fariseus, formavam comunidades e viviam uma mística à maneira dos essénios, e reconheciam a importância da liberdade pessoal como os zelotes. A abertura e o saber receber dos outros foram inscritos na nossa fé pelo próprio Jesus Cristo. Supõe-se que alguns apóstolos fossem representantes de diferentes correntes - o Evangelho fala-nos, por exemplo, de Simão, que tinha o cognome de "Zelote" - em grego zelotes, o que pode indicar que pertencia aos zelotes; também Judas é por vezes incluído neste grupo. João Batista, devido ao seu modo de vida eremítico, é considerado por algumas fontes um essénio, tal como os seus discípulos, que mais tarde seguiram Jesus. Sabemos também que Nicodemos era fariseu.
 
 * Que semelhanças vejo entre as correntes daquele tempo e a Igreja de hoje?
 
@@ -124,6 +124,8 @@ Por vezes admitimos, na nossa fé, que algo já é tão óbvio, tão ouvido, que
 
 Leiamos para terminar:
 
-    Este fragmento vem do final do Hino à Caridade de São Paulo - por agora não somos capazes nem de amar perfeitamente, nem de conhecer ou compreender plenamente o outro. Isso não significa, porém, que não devamos tentar. Daqui a pouco iremos para a oração da noite - não decidamos de antemão o que queremos que aconteça nela; na medida do possível, procuremos libertar-nos das expectativas e ter simplesmente em nós abertura ao que Deus nos quer transmitir. Paremos e despertemos em nós a curiosidade, tanto por Aquele diante de Quem nos vamos colocar, como pelas pessoas com quem vamos rezar. Deixemo-nos surpreender.
+    Agora vemos como num espelho, de maneira confusa; depois, veremos face a face. Agora conheço de modo imperfeito; depois, conhecerei como sou conhecido.
 
     -- 1 Cor 13,12
+
+Este fragmento vem do final do Hino à Caridade de São Paulo - por agora não somos capazes nem de amar perfeitamente, nem de conhecer ou compreender plenamente o outro. Isso não significa, porém, que não devamos tentar. Daqui a pouco iremos para a oração da noite - não decidamos de antemão o que queremos que aconteça nela; na medida do possível, procuremos libertar-nos das expectativas e ter simplesmente em nós abertura ao que Deus nos quer transmitir. Paremos e despertemos em nós a curiosidade, tanto por Aquele diante de Quem nos vamos colocar, como pelas pessoas com quem vamos rezar. Deixemo-nos surpreender.

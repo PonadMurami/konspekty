@@ -108,7 +108,7 @@ Definições de liberdade:
 
    7. A liberdade é o núcleo da dignidade inalienável de cada ser humano, uma vez que constitui o seu "eu" mais profundo.
 
-   8. A liberdade é a possibilidade, enraizada na razão e na vontade, de agir ou não agir, de fazer isto ou aquilo, e portanto de empreender ações voluntárias por si mesmo.
+   8. A liberdade consiste em poder fazer tudo o que não prejudica o outro.
 
 * Com qual das definições poderiam identificar-se mais? (Aqui pomos as definições de liberdade recortadas e encorajamos a escolher.)
 
@@ -117,7 +117,7 @@ Submeter a discussão a afirmação: "liberdade de... (falta de regras) vs. libe
 
 * O que entendem por isto?
 
-   * Liberdade para escolher escola, liberdade para escolher companhia, liberdade para escolher esposa (pode-se mencionar humoristicamente os mórmones onde a escolha se faz espontaneamente no estádio. O marido vê pela primeira vez a esposa precisamente neste lugar.)
+   * Liberdade para escolher escola, liberdade para escolher companhia, liberdade para escolher esposa (pode-se mencionar humoristicamente os membros da Igreja da Unificação de Moon, onde a escolha se faz espontaneamente no estádio. O marido vê pela primeira vez a esposa precisamente neste lugar.)
 
    * Liberdade da escola, liberdade das ordens da mãe, liberdade de ir à igreja (muitas vezes ir à igreja é uma ordem dos pais, há que olhar para isto sob esta luz!),
 

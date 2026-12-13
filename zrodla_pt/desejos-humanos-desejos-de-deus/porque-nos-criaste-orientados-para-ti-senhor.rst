@@ -27,7 +27,7 @@ Citações para utilizar:
 
    Pois o mesmo Deus, que declara que não precisa de nos dizer se tem fome, não hesitou em mendigar à Samaritana um pouco de água. Tinha sede... Mas ao dizer "Dá-me de beber", o Criador pedia precisamente amor à sua pobre criatura. Tinha sede de amor... Ah! Sinto-o mais do que nunca: Jesus tem sede.
 
-   -- Santa Madre Teresa de Calcutá
+   -- Santa Teresa do Menino Jesus
 
    Está muito claro para mim que nas Missionárias e Missionários da Caridade (M.C.) tudo tem como único fim saciar a Sede de Jesus. As suas palavras, escritas na parede de cada capela M.C., não pertencem ao passado, mas estão vivas aqui e agora, são ditas para vocês. Acreditam nisto? Se sim, ouvirão e sentirão a Sua presença... se tivessem que recordar desta carta apenas uma coisa, que seja esta: "Tenho sede" é uma palavra muito mais profunda do que se Jesus tivesse dito simplesmente: "Amo-vos". Enquanto não souberem, e de uma maneira muito pessoal, que Jesus vos deseja, não serão capazes de conhecer quem Ele quer ser para vocês; nem quem quer que vocês sejam para Ele.
 

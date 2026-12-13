@@ -56,7 +56,7 @@ Abri o caderno na introdução. Encontra-se lá a declaração da diaconia Ponad
 
 Na última linha do primeiro parágrafo falta um ponto final, não é verdade? Foi de propósito. Se quiseres, escreve agora aí, depois da vírgula, o teu nome e/ou termina com um ponto final.
 
-.. note:: Pode-se fazer referência aos convites para o retiro. Publicávamos citações, perguntando se tinham sido ditas por alguém da diaconia ou por alguém "sábio e famoso" (como Bento XVI ou Santa Teresa da Cruz). Para muitos de nós foi uma experiência difícil "permitir-nos" sequer pensar que alguém pudesse confundir as nossas palavras com as de "alguém tão grande".
+.. note:: Pode-se fazer referência aos convites para o retiro. Publicávamos citações, perguntando se tinham sido ditas por alguém da diaconia ou por alguém "sábio e famoso" (como Bento XVI ou Santa Teresa Benedita da Cruz). Para muitos de nós foi uma experiência difícil "permitir-nos" sequer pensar que alguém pudesse confundir as nossas palavras com as de "alguém tão grande".
 
 - [para os que escreveram] Como te sentes ao inscrever-te num grupo destes?
 - [para os que não escreveram] O que teria de acontecer para conseguires inscrever-te lá?
@@ -132,7 +132,7 @@ Tríduo
 
 Morreu há pouco tempo um homem que escreveu mais de 60 livros, 3 encíclicas e 4 exortações. Houve um tempo em que era provavelmente quem tinha o maior conhecimento teológico entre os vivos. As suas últimas palavras foram:
 
-    Jesus, amo-Te!
+    Signore, ti amo! (Senhor, amo-Te!)
 
     -- Bento XVI
 

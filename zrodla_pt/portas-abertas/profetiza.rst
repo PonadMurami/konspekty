@@ -79,7 +79,7 @@ Isto não vem sozinho. A imersão é uma etapa difícil, que exige esforço da n
 Sem incenso
 ===========
 
-Meditámos hoje o fragmento da Sagrada Escritura sobre levar uma vida calma e tranquila. Olhemos para estas palavras à luz da exortação Evangelii nuntiandi:
+Meditámos hoje o fragmento da Sagrada Escritura sobre levar uma vida calma e tranquila. Olhemos para estas palavras à luz da exortação apostólica Evangelii nuntiandi:
 
 Leiamos:
 

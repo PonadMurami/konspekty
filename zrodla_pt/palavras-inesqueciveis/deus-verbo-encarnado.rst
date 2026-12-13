@@ -75,7 +75,7 @@ Leiamos:
 
    -- Jo 1, 1-14
 
-No Evangelho de João é usada a palavra grega logos (λoγοσ), que significa palavra. É um termo que vem dos estoicos e não é fácil de traduzir. Tem três significados:
+No Evangelho de João é usada a palavra grega logos (λoγοσ), que significa palavra. É um termo usado na filosofia grega, de Heraclito aos estoicos, e não é fácil de traduzir. Tem três significados:
 
 1.  O Logos escuta-se, porque é palavra;
 2.  O Logos dá compreensão, porque é razão;
@@ -347,7 +347,7 @@ Jesus é o eleito. O Messias anunciado.
 
 *   De que fala a segunda asa?
 
-Jesus é alguém que sente fome e sede, que é tentado por Satanás. Jesus é homem!
+Jesus é alguém que é tentado por Satanás, que está no deserto entre os animais. Jesus é homem!
 
 *   Qual é o eixo de simetria?
 

@@ -38,7 +38,7 @@ Introdução ao encontro
 
 .. note:: ~10 minutos
 
-No início do encontro temos de nos conhecer. Usaremos para isso o método das "frases inacabadas". O animador distribui a cada participante uma folha com 10 frases (ver anexo). Em seguida cada um assina a sua folha e completa as frases. Informamos que o que escrevemos será apresentado aos outros. Em seguida cada um apresenta as suas respostas, e o grupo faz a cada um uma pergunta sobre uma das coisas, para que a desenvolva. Para o animador é uma oportunidade para captar as primeiras informações sobre os seus participantes.
+No início do encontro temos de nos conhecer. Usaremos para isso o método das "frases inacabadas". O animador distribui a cada participante uma folha com 9 frases (ver anexo). Em seguida cada um assina a sua folha e completa as frases. Informamos que o que escrevemos será apresentado aos outros. Em seguida cada um apresenta as suas respostas, e o grupo faz a cada um uma pergunta sobre uma das coisas, para que a desenvolva. Para o animador é uma oportunidade para captar as primeiras informações sobre os seus participantes.
 
 * Aprecio nos outros…
 * Sorrio quando…
