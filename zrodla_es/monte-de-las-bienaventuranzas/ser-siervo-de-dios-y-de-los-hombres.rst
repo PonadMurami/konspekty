@@ -11,9 +11,9 @@ El objetivo del encuentro de hoy es que cada participante elabore un aspecto con
 Introducción
 ============
 
-Ayer en la oración vespertina cada uno de vosotros fue enviado a hacer misericordia. Simbólicamente recibisteis una vela encendida. La Iglesia intercedía ante Dios por vosotros, para que realizarais vuestra vocación.
+Ayer, en la oración vespertina, cada uno de vosotros fue enviado a practicar la misericordia. Simbólicamente recibisteis una vela encendida. La Iglesia intercedía ante Dios por vosotros, para que realizarais vuestra vocación.
 
-* ¿Qué significa para ti este evento, qué sentiste cuando recibías la vela?
+* ¿Qué significa para ti este evento, qué sentiste cuando recibiste la vela?
 
 * ¿Qué esperanzas tienes relacionadas con este tiempo?
 
@@ -22,18 +22,18 @@ Ayer en la oración vespertina cada uno de vosotros fue enviado a hacer miserico
 Oración
 =======
 
-La Iglesia que nos apoyó en la vocación no son solo los "especialmente autorizados". La Iglesia somos nosotros. Vivimos este retiro juntos y, como dijimos en el primer encuentro, somos responsables los unos de los otros. Recemos, pues, ahora en nuestras intenciones para que, al bajar hoy de esta montaña, traslademos una cosa a nuestra vida de manera duradera.
+La Iglesia que nos apoyó en la vocación no son solo los "especialmente autorizados". La Iglesia somos nosotros. Vivimos este retiro juntos y, como dijimos en el primer encuentro, somos responsables los unos de los otros. Recemos ahora, pues, por nuestras intenciones, para que, al bajar hoy de esta montaña, traslademos una cosa a nuestra vida de manera duradera.
 
 Soy llamado
 ===========
 
-Hemos sido enviados. Hemos sido llamados. Es una de las verdades fundamentales de la fe: Dios nos ama y tiene un plan para nosotros. Notad que hasta ahora no os hemos preguntado qué vocación tenéis. No teníamos que hacerlo, porque Dios nos llama a algunas cosas a todos nosotros. Así es, por ejemplo, con el hacer misericordia o la búsqueda de la santidad. Sin embargo, sigue siendo una vocación, que hay que escuchar y luego responder voluntariamente. Aunque es universal/masiva, respeta la libertad de cada uno de nosotros.
+Hemos sido enviados. Hemos sido llamados. Es una de las verdades fundamentales de la fe: Dios nos ama y tiene un plan para nosotros. Notad que hasta ahora no os hemos preguntado qué vocación tenéis. No teníamos que hacerlo, porque Dios nos llama a algunas cosas a todos nosotros. Así ocurre, por ejemplo, con la práctica de la misericordia o la búsqueda de la santidad. Sin embargo, sigue siendo una vocación, que hay que escuchar y luego responder voluntariamente. Aunque es universal/masiva, respeta la libertad de cada uno de nosotros.
 
 * ¿Te sientes llamado al servicio a otra persona? ¿De qué manera?
 
 .. note:: ¡Se puede no saber todavía!
 
-A finales de 1997 y 1998 se celebró en Roma un congreso dedicado a las vocaciones. Intentaremos ahora recurrir a este texto oficial de la Iglesia y medirnos con él.
+A caballo entre 1997 y 1998 se celebró en Roma un congreso dedicado a las vocaciones. Intentaremos ahora recurrir a este texto oficial de la Iglesia y medirnos con él.
 
 Leamos:
 
@@ -85,9 +85,9 @@ Recibí, por tanto doy
 
 Leamos:
 
-    De gracia recibisteis, dad de gracia.
+    Gratis habéis recibido, dad gratis.
 
-    --  Mt 10, 8
+    --  Mt 10,8
 
 * ¿Cuáles son tus "dones específicos" que puedes utilizar? ¿En qué espacios del ejercicio anterior te parece más natural?
 
@@ -95,7 +95,7 @@ Leamos:
 
 * ¿Cómo aceptas los regalos de otros? ¿Te supone un problema?
 
-Verse a uno mismo como alguien dotado, alguien feliz, ayuda mucho a ver al hermano y a la hermana a nuestro lado. Ese sentimiento de bajo valor hace "paradójicamente" que estemos concentrados a menudo tanto en nosotros mismos que no somos capaces de ver plenamente las necesidades de la gente cerca de nosotros.
+Verse a uno mismo como alguien dotado, alguien feliz, ayuda mucho a ver al hermano y a la hermana a nuestro lado. Es precisamente la baja autoestima la que hace, "paradójicamente", que a menudo estemos tan centrados en nosotros mismos que no somos capaces de ver plenamente las necesidades de la gente que nos rodea.
 
 Dios ve en nosotros personas valiosas y dotadas. Si nos miramos a nosotros mismos de esta manera, dar a los otros lo que uno mismo ha recibido se convierte en algo natural.
 
@@ -103,7 +103,7 @@ Dios ve en nosotros personas valiosas y dotadas. Si nos miramos a nosotros mismo
 
 * ¿A quién dedicas más tiempo? ¿A la gente o a los asuntos?
 
-* ¿De qué estás más agradecido en la vida?
+* ¿Por qué estás más agradecido en la vida?
 
 Ver al hermano y a la hermana
 =============================
@@ -120,9 +120,9 @@ Leamos el último fragmento:
 
 Leamos:
 
-    Entonces el Rey dirá a los de su derecha: "Venid, benditos de mi Padre, heredad el reino preparado para vosotros desde la fundación del mundo. Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fui forastero, y me recogisteis; estuve desnudo, y me cubristeis; enfermo, y me visitasteis; en la cárcel, y vinisteis a mí". Entonces los justos le responderán diciendo: "Señor, ¿cuándo te vimos hambriento, y te sustentamos, o sediento, y te dimos de beber? ¿Y cuándo te vimos forastero, y te recogimos, o desnudo, y te cubrimos? ¿O cuándo te vimos enfermo, o en la cárcel, y vinimos a ti?" Y respondiendo el Rey, les dirá: "De cierto os digo que en cuanto lo hicisteis a uno de estos mis hermanos más pequeños, a mí lo hicisteis".
+    Entonces dirá el rey a los de su derecha: “Venid vosotros, benditos de mi Padre; heredad el reino preparado para vosotros desde la creación del mundo. Porque tuve hambre y me disteis de comer, tuve sed y me disteis de beber, fui forastero y me hospedasteis, estuve desnudo y me vestisteis, enfermo y me visitasteis, en la cárcel y vinisteis a verme”. Entonces los justos le contestarán: “Señor, ¿cuándo te vimos con hambre y te alimentamos, o con sed y te dimos de beber?; ¿cuándo te vimos forastero y te hospedamos, o desnudo y te vestimos?; ¿cuándo te vimos enfermo o en la cárcel y fuimos a verte?”. Y el rey les dirá: “En verdad os digo que cada vez que lo hicisteis con uno de estos, mis hermanos más pequeños, conmigo lo hicisteis”.
 
-    -- Mt 25, 34-37
+    -- Mt 25,34-37
 
 * ¿En qué medida eres capaz de vivir en la perspectiva de que en cada ser humano podemos encontrar a Cristo?
 
@@ -130,11 +130,11 @@ Leamos:
 
 * ¿Qué significa el hecho de que los justos estuvieran sorprendidos por tal giro de los acontecimientos?
 
-Ser bueno no es un esfuerzo enorme. Los "bienaventurados" tienen esto inscrito en su ADN, son así "de paso". ¿De qué otra manera podrían ser felices si cada sonrisa, apretón de manos u otra ayuda fuera un esfuerzo con sudor en la frente? Recibimos una vela que se consume. Ese consumirse en el cristianismo es alegre, es natural. De lo contrario, nadie sería cristiano más de unos pocos años por razones de agotamiento mental :).
+Ser bueno no es un esfuerzo enorme. Los "bienaventurados" lo llevan inscrito en su ADN, son así "sin proponérselo". ¿De qué otra manera podrían ser felices si cada sonrisa, apretón de manos u otra ayuda fuera un esfuerzo con sudor en la frente? Recibimos una vela que se consume. Ese consumirse en el cristianismo es alegre, es natural. De lo contrario, nadie sería cristiano más de unos pocos años por razones de agotamiento mental :).
 
 .. note:: Que cada animador encuentre aquí su propio ejemplo. Yo doy el de KWC (Cruzada de Liberación del Hombre), porque es comúnmente conocido.
 
-La clave es precisamente el cambio de perspectiva del viernes. Alguien del trabajo me dijo una vez: "Te admiro por ese esfuerzo de no beber alcohol desde hace 17 años. Debes tener unas técnicas de motivación increíbles y complicadas". El caso es que no las tengo. El cristianismo no es complicado, no tiene mecanismos avanzados. Lo que desde la perspectiva secular parece una maquinaria complicada se puede ver excepcionalmente simple. Cambiemos por un momento la perspectiva y veamos en cada alcohólico a Jesús (o simplemente a un ser humano con la misma dignidad que mi madre) y pensemos que se le puede ayudar no bebiendo. Así que no bebo.
+La clave es precisamente el cambio de perspectiva del viernes. Alguien del trabajo me dijo una vez: "Te admiro por ese esfuerzo de no beber alcohol desde hace 17 años. Debes tener unas técnicas de motivación increíbles y complicadas". El caso es que no las tengo. El cristianismo no es complicado, no tiene mecanismos avanzados. Lo que desde la perspectiva secular parece una maquinaria complicada se puede ver de forma sorprendentemente sencilla. Cambiemos por un momento la perspectiva y veamos en cada alcohólico a Jesús (o simplemente a un ser humano con la misma dignidad que mi madre) y pensemos que se le puede ayudar no bebiendo. Así que no bebo.
 
 * ¿De qué manera tu fe cambia la perspectiva al mirar a otras personas?
 
@@ -143,7 +143,7 @@ La clave es precisamente el cambio de perspectiva del viernes. Alguien del traba
 Servir en la comunidad, hasta el final y... desde ahora
 =======================================================
 
-En el Mensaje para la Cuaresma de este año Francisco recordó: „¡Cómo deseo que **los lugares en los que se manifiesta la Iglesia, en particular nuestras parroquias y nuestras comunidades, lleguen a ser islas de misericordia en medio del mar de la indiferencia!**"
+En el Mensaje para la Cuaresma de este año Francisco recordó: «¡Cuánto deseo que **los lugares en los que se manifiesta la Iglesia, en particular nuestras parroquias y nuestras comunidades, lleguen a ser islas de misericordia en medio del mar de la indiferencia!**»
 
 * El Papa habla de comunidades, grupos. ¿Por qué?
 
@@ -153,32 +153,32 @@ Hablamos de esto ayer interpretando el símbolo de la vela. Es fácil perder el 
 
 * ¿De qué manera puedes mantener en él tu entusiasmo?
 
-Como decía un clásico "se necesitan dos para bailar un tango". El mero hecho de que nosotros queramos estar en una comunidad no es suficiente para que automáticamente no se debilite nuestro entusiasmo. Se necesita también la apertura de esa comunidad para ayudarnos. Podemos, por tanto, ponernos del otro lado, ¿verdad? ¡Ya sabemos cambiar de perspectiva! :).
+Como decía un clásico "se necesitan dos para bailar un tango". El mero hecho de que nosotros queramos estar en una comunidad no es suficiente para que automáticamente no se debilite nuestro entusiasmo. Se necesita también que esa comunidad esté abierta a ayudarnos. Podemos, por tanto, ponernos del otro lado, ¿verdad? ¡Ya sabemos cambiar de perspectiva! :).
 
-* ¿Qué haces para mantener el entusiasmo de otros en tu comunidad para el servicio?
+* ¿Qué haces para mantener vivo el entusiasmo de los demás por el servicio en tu comunidad?
 
 * ¿Qué podrías hacer adicionalmente?
 
-El servicio de la misericordia es algo que se elige permanentemente. Si se ve esta perspectiva evangélica de la que hablamos todo el tiempo aquí, deja ya una huella duradera. Por eso en tal caso "se vuelve de la montaña de las bienaventuranzas siendo ya un hombre diferente".
+El servicio de la misericordia es algo que se elige para siempre. Cuando uno descubre esta perspectiva evangélica de la que estamos hablando todo el tiempo, le deja una huella duradera. Por eso en tal caso "se vuelve de la montaña de las bienaventuranzas siendo ya un hombre diferente".
 
 Leamos un fragmento más de la homilía, cuyos fragmentos leímos ayer en el encuentro:
 
     | “Sabemos que aquí, en este lugar, en Westerplatte, en septiembre de 1939, un grupo de jóvenes polacos, soldados, bajo el mando del mayor Henryk Sucharski, resistió con noble obstinación, emprendiendo una lucha desigual con el invasor. Una lucha heroica.
-    | Permanecieron en la memoria de la nación como un símbolo elocuente. Es necesario que este símbolo siga hablando, que constituya un desafío para cada vez más nuevas personas y generaciones de polacos.
-    | **Cada uno de vosotros, jóvenes amigos, encuentra también en la vida algún «Westerplatte» suyo. Alguna dimensión de tareas que debe emprender y cumplir. Alguna causa justa por la que no se puede no luchar. Algún deber, obligación, de la que no se puede evadir. No se puede «desertar».**
+    | Permanecieron en la memoria de la nación como un símbolo elocuente. Es necesario que este símbolo siga hablando, que constituya un desafío para nuevas personas y nuevas generaciones de polacos.
+    | **Cada uno de vosotros, jóvenes amigos, encuentra también en la vida su propio «Westerplatte». Alguna dimensión de tareas que debe emprender y cumplir. Alguna causa justa por la que no se puede no luchar. Algún deber, alguna obligación a la que no es posible sustraerse. No se puede «desertar».**
     | Finalmente, algún orden de verdades y valores que hay que «mantener» y «defender», como ese Westerplatte, en uno mismo y alrededor de uno mismo. Sí, defender, para uno mismo y para los demás.”
 
     -- Homilía durante la liturgia de la palabra dirigida a la juventud reunida en Westerplatte -- 12 de junio de 1987
 
-A pesar de que estamos juntos menos de dos días, intentaremos en un espíritu de confianza cristiana abrirnos los unos a los otros. ¿Nos enfrentamos a tales preguntas?
+A pesar de que estamos juntos menos de dos días, intentaremos, en un espíritu de confianza cristiana, abrirnos los unos a los otros. Enfrentémonos a estas preguntas:
 
-.. note::  Animador, conoces a tu grupo y discierne si quieres realizar esto en el encuentro.
+.. note::  Animador: tú conoces a tu grupo; discierne si quieres hacer esto en el encuentro.
 
 * ¿Qué es tu Westerplatte? ¿Cómo se ve desde la perspectiva de "más ser que tener"?
 
 * ¿Qué podemos hacer como grupo pequeño para ayudarte a defenderlo?
 
-.. note::  Este es el lugar del animador para el testimonio sobre el hallazgo de "su lugar en la tierra" en la diaconía (¡siempre que sea verdad!)
+.. note::  Aquí cabe el testimonio del animador sobre cómo encontró "su lugar en la tierra" en la diaconía (¡siempre que sea verdad!)
 
 Animemos al grupo a actuar. Pasemos de hablar de la misericordia a hacerla. Aquí y ahora.
 
@@ -186,18 +186,18 @@ Animemos al grupo a actuar. Pasemos de hablar de la misericordia a hacerla. Aqu�
 
 * ¿Qué podemos hacer ahora como grupo pequeño para ayudarte?
 
-¿Alguien quiere oración? Recemos por nuestro hermano (Padre Nuestro común). ¿Alguien quisiera ver qué buenas cualidades tiene? Tomamos hojas y cada uno escribe una cualidad y se la entrega. ¿Alguien quiere hablar de algo? Quedamos ahora para un té antes de la salida.
+¿Alguien quiere oración? Recemos por nuestro hermano (un padrenuestro juntos). ¿Alguien quisiera ver qué buenas cualidades tiene? Tomamos hojas y cada uno escribe una cualidad y se la entrega. ¿Alguien quiere hablar de algo? Quedamos ahora para un té antes de la salida.
 
 **Variante 2 (efecto diferido):**
 
-Cada uno de los participantes trata de realizar un servicio maduro de misericordia respecto a cada uno. El participante recuerda cuál es su "Westerplatte" y luego cada uno (excepto el autor) escribe en una hoja qué hará en este asunto por él para ayudarle en esto y se la entrega. De esta manera el grupo ata un "contrato" peculiar de que se apoyará en el futuro próximo.
+Cada uno de los participantes trata de realizar un servicio maduro de misericordia respecto a cada uno. El participante recuerda cuál es su "Westerplatte" y luego cada uno (excepto el autor) escribe en una hoja qué hará en este asunto por él para ayudarle en esto y se la entrega. De esta manera el grupo sella una especie de "contrato" por el que se compromete a apoyarse en los próximos tiempos.
 
 Resumen + Aplicación
 ====================
 
 El 11 de enero de 2016, durante la oración del Ángelus, Francisco decía: “Es necesaria hoy la misericordia y es esencial que los fieles laicos la vivan y la lleven a los diversos ambientes sociales. ¡Adelante! Estamos viviendo el tiempo de la misericordia, este es precisamente el tiempo de la misericordia.”
 
-Elijamos una cosa que haremos en un acto de misericordia:
+Elijamos una cosa que haremos como obra de misericordia:
 
 1. En este retiro
 2. Al volver a casa
@@ -205,4 +205,4 @@ Elijamos una cosa que haremos en un acto de misericordia:
 
 Anotemos estas cosas en nuestros cuadernos (o si alguien prefiere, metámoslas en hojas dentro de la Sagrada Escritura).
 
-Como parte de la oración, hagámonos cada uno una señal de bendición en la frente y leamos Rom 8, 28-30.
+Como parte de la oración, hagámonos cada uno una señal de bendición en la frente y leamos Rom 8,28-30.
