@@ -285,7 +285,7 @@ Creo que un buen resumen será simplemente compartir aquello a lo que se han abi
 Para aquellos que no tienen un propósito de adviento: elegir uno que me active. En lugar de preguntarme de qué quiero deshacerme, qué puedo limitar, me preguntaré a mí mismo qué puedo hacer para que mi fe, mi vida, mis relaciones con otras personas ganen en bien.
 
 Para aquellos que ya han tomado algunos propósitos:
-Según la definición que da el Catecismo de la Iglesia Católica, "La Iglesia es el germen y el comienzo de este reino. Sus llaves fueron confiadas a Pedro" (CIC 567; cf. Mt 16,19)
+Según la definición que da el Catecismo de la Iglesia Católica, "La Iglesia es el germen y el comienzo de este reino. Sus llaves fueron confiadas a Pedro" (CEC 567; cf. Mt 16,19)
 
 ¡Pero! La Iglesia no es solo una institución, un edificio, un pueblo. La Iglesia soy yo. Y yo cada semana declaro que creo en esta Iglesia mía. ¿Pero qué significa eso para mí? ¿Alguna vez he reflexionado sobre estas palabras? Como aplicación proponemos considerar un fragmento del Credo. Palabra por palabra. Se puede escribir en un cuaderno y añadir la pregunta: ¿Cómo puede realizarse el Reino en la Iglesia?
 

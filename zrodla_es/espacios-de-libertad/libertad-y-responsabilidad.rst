@@ -22,7 +22,7 @@ Me gustaría que partiéramos de una cita y nos quedáramos un poco en su clima.
 
    -- Józef Tischner
 
-Hablamos de libertad desde hace dos días. Sabemos que la tenemos. Sabemos que existe. Sabemos en qué consiste. Y precisamente eso en lo que consiste – ¿no es terrible? El CIC [1734] dice que la libertad nos hace responsables de nuestros actos. Yo iría aún más lejos en la interpretación. No solo de los actos, sino también de las personas con las que vivimos, estamos, nos encontramos, a las que amamos. De lo que decimos, de cómo lo decimos, etc., etc.
+Hablamos de libertad desde hace dos días. Sabemos que la tenemos. Sabemos que existe. Sabemos en qué consiste. Y precisamente eso en lo que consiste – ¿no es terrible? El CEC [1734] dice que la libertad nos hace responsables de nuestros actos. Yo iría aún más lejos en la interpretación. No solo de los actos, sino también de las personas con las que vivimos, estamos, nos encontramos, a las que amamos. De lo que decimos, de cómo lo decimos, etc., etc.
 
 * ¿No es tal libertad algo aterrador?
 * ¿Alguna vez se me ha ocurrido cuántas obligaciones pesan sobre mí precisamente porque se me ha dado la libertad?
@@ -61,7 +61,7 @@ Ejemplo: Estoy ante una elección. Veo las ventajas y los inconvenientes de toma
 
 * ¿Soy en tal caso una persona libre?
 
-Basándome en la definición del CIC – soy libre, porque elegí el bien, el bien para el otro etc. Pero dentro de mí tengo la sensación de que si hubiera elegido de otra manera, me sentiría [siendo egoísta] mejor. Es decir, en el fondo no soy feliz... Por otro lado – si hubiera elegido para mí, ignorando las necesidades del otro – seguramente me remordería la conciencia. Y tampoco sería feliz...
+Basándome en la definición del CEC – soy libre, porque elegí el bien, el bien para el otro etc. Pero dentro de mí tengo la sensación de que si hubiera elegido de otra manera, me sentiría [siendo egoísta] mejor. Es decir, en el fondo no soy feliz... Por otro lado – si hubiera elegido para mí, ignorando las necesidades del otro – seguramente me remordería la conciencia. Y tampoco sería feliz...
 
 ...y Tucídides [historiador griego] dice:
 

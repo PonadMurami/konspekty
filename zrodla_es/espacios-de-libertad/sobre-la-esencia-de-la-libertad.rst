@@ -38,7 +38,7 @@ Después de que todos los participantes se hayan expresado, pasamos a la siguien
 ¿Cómo entiende la Iglesia la libertad?
 ======================================
 
-El CIC da la siguiente definición de libertad:
+El CEC da la siguiente definición de libertad:
 
     La libertad es el poder, radicado en la razón y en la voluntad, de obrar o de no obrar, de hacer esto o aquello, de ejecutar así por sí mismo acciones deliberadas. Por el libre arbitrio cada uno dispone de sí mismo.
 
@@ -50,7 +50,7 @@ El CIC da la siguiente definición de libertad:
 
 * ¿Tiene la libertad sus límites?
 
-En los siguientes puntos del CIC obtenemos indicaciones adicionales:
+En los siguientes puntos del CEC obtenemos indicaciones adicionales:
 
     Cuanto más hace el hombre el bien, más libre se va haciendo. No hay verdadera libertad sino en el servicio del bien y de la justicia. La elección de la desobediencia y del mal es un abuso de la libertad y conduce a la "esclavitud del pecado".
 
@@ -62,7 +62,7 @@ En los siguientes puntos del CIC obtenemos indicaciones adicionales:
 
 * ¿Tu definición de libertad requiere algún complemento?
 
-* ¿La definición formulada de esta manera (CIC) se refiere solo a los católicos o solo a los cristianos?
+* ¿La definición formulada de esta manera (CEC) se refiere solo a los católicos o solo a los cristianos?
 
 * ¿En este contexto percibo la diferencia entre libertad y desenfreno (arbitrariedad)? (límite del pecado, de los mandamientos, de la ley de Dios, de la responsabilidad por la otra persona....)
 

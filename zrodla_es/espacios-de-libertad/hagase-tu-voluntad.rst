@@ -41,7 +41,7 @@ De Dios, como don, todos recibimos la libertad. Qué es la libertad en nuestra v
 
 * ¿Qué es para mí la voluntad de Dios? ¿Cómo entiendo estas palabras?
 
-Según el CIC:
+Según el CEC:
 
 * La voluntad del Padre es "que todos los hombres se salven y lleguen al conocimiento de la verdad" (1 Tim 2,4)
 * "quiere que todos accedan a la conversión" (2 Pe 3,9)

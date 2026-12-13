@@ -176,7 +176,7 @@ Dejarlos con la pregunta:
 Apéndice
 ========
 
-Unas palabras del CIC sobre el peso del nombre - para uso y desarrollo propio del animador:
+Unas palabras del CEC sobre el peso del nombre - para uso y desarrollo propio del animador:
 
    203 Dios se reveló a su pueblo Israel dándole a conocer su Nombre. El nombre expresa la esencia, la identidad de la persona y el sentido de su vida. Dios tiene un nombre. No es una fuerza anónima. Comunicar su nombre es darse a conocer a los otros. Es, en cierta manera, comunicarse a sí mismo haciéndose accesible, capaz de ser más íntimamente conocido y de ser invocado personalmente.
    204 Dios se reveló progresivamente a su pueblo y con diversos nombres, pero la revelación del Nombre divino, hecha a Moisés en la teofanía de la zarza ardiente, en el umbral del Éxodo y de la Alianza del Sinaí, demostró ser la revelación fundamental para la Antigua y la Nueva Alianza.
