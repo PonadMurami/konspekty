@@ -13,11 +13,11 @@ Dizendo mais diretamente: não se pode levar a um lamento comum ou a um concerto
 Introdução para o animador
 ===========================
 
-O encontro não é simples porque as pessoas do nosso grupo provavelmente não se conhecem muito bem, e abordamos o tema mais íntimo possível. É preciso abordar essas pessoas com enorme humildade e respeito! Desfazer-se de todo o pensamento do tipo "realizar o trabalho", e em vez disso procurar encantar-se com o testemunho da outra pessoa. Somos nós que "impostos o carácter" deste encontro através da atitude, do testemunho pessoal. Não contemos com que as pessoas, a quem talvez alguém pela primeira vez nestes retiros fez certas perguntas, por si mesmas queiram falar sobre coisas que nelas (e em nós) foram tocadas. É preciso enorme sensibilidade e intuição...
+O encontro não é simples porque as pessoas do nosso grupo provavelmente não se conhecem muito bem, e abordamos o tema mais íntimo possível. É preciso abordar essas pessoas com enorme humildade e respeito! Desfazer-se de todo o pensamento do tipo "realizar o trabalho", e em vez disso procurar encantar-se com o testemunho da outra pessoa. Somos nós que "impomos o carácter" deste encontro através da atitude, do testemunho pessoal. Não contemos com que as pessoas, a quem talvez alguém pela primeira vez nestes retiros fez certas perguntas, por si mesmas queiram falar sobre coisas que nelas (e em nós) foram tocadas. É preciso enorme sensibilidade e intuição...
 
 O pior que se pode fazer é fazer uma pergunta fundamental a uma pessoa, despertar nela a alegria de que alguém realmente lhe perguntou algo tão importante, e depois não prestar atenção a ela, estando absorvido com o pensamento de como fazer a próxima pergunta, para que o encontro seja "fixe"!
 
-*(se algum dos animadores se sentisse ofendido por ser lembrado de coisas tão básicas, declaro que escrevi isto não por causa de moralizar, mas por causa de mim mesmo.)*
+*(se algum dos animadores se sentisse ofendido por ser lembrado de coisas tão básicas, declaro que escrevi isto não para moralizar, mas a pensar em mim mesmo.)*
 
 Oração inicial
 ==============
@@ -71,13 +71,13 @@ Partilhamos a experiência (por enquanto sem ler tudo!):
 
 * Concentraste-te em coisas relacionadas diretamente com Deus?
 
-* Como pensas, quais destas coisas poderia ter escrito mais alguém do grupo (com as quais esperas que outros também lutem/alegrem-se)? Quais destas coisas esperas que sejam "especialmente tuas"? *(não omitir esta pergunta porque retomamos mais adiante!)*
+* Na tua opinião, quais destas coisas poderia ter escrito também mais alguém do grupo (coisas com que esperas que outros também lutem/se alegrem)? Quais destas coisas esperas que sejam "especialmente tuas"? *(não omitir esta pergunta, porque voltamos a ela mais adiante!)*
 
 Lemos o resultado do nosso trabalho do ponto de vista da procura de semelhanças e diferenças. Procuramos sensibilizar para a procura da ação e do Plano de Deus para connosco.
 
 * Surpreendeu-vos o que ouvistes? Porquê?
 
-* Aconteceu-vos sentir-vos "piores" por terdes "tais coisas" como despertadoras de dúvidas?
+* Aconteceu-vos sentir-vos "piores" por "tais coisas" vos despertarem dúvidas?
 
 Sobre as dúvidas
 ================
@@ -98,15 +98,15 @@ Perguntemos:
 
 * Houve algum momento na tua vida em que foi precisamente das dúvidas que nasceu uma fé mais forte? Qual? **(aqui talvez tenha enorme importância o teu testemunho pessoal...)**
 
-As dúvidas são um "presente"! Deus dando dúvidas provavelmente tem nisso o seu objetivo e é um "anúncio" de alguma transformação do nosso coração por Ele!
+As dúvidas são um "presente"! Ao dar-nos dúvidas, Deus certamente tem nisso o seu objetivo, e elas são o "prenúncio" de alguma transformação que Ele quer operar no nosso coração!
 
-    Temos de submeter constantemente a nossa fé a dúvidas, perguntar se a confiamos ao Deus verdadeiro, ou aos ídolos que fabricamos para nós mesmos.
+    Temos de pôr constantemente em dúvida a nossa fé, perguntar se a confiamos ao Deus verdadeiro, ou aos ídolos que fabricamos para nós mesmos.
 
 **"Constantemente"**! É um elemento normal, quotidiano da fé. Fugir dele significa fugir da fé madura (muitas vezes sob o pretexto de procurar a fé "verdadeira"...).
 
 .. centered:: NÃO EXISTE fé sem dúvidas.
 
-* Alguma vez alguém testemunhou perante nós a sua fé não de "herói" mas tão humana, cheia de perguntas sem resposta, esperando por elas?
+* Alguma vez alguém testemunhou perante nós uma fé não de "herói", mas humana, cheia de perguntas sem resposta e à espera delas?
 
 Confissão de fé
 ===============
@@ -114,7 +114,7 @@ Confissão de fé
 .. note:: (apogeu deste encontro)
 
 Diante de nós está **o momento mais importante deste encontro**. Daqui a pouco vamos levantar-nos e rezar juntos confessando a nossa fé. Mantendo a forma de oração espontânea começando por
-"Creio", e terminando com a palavra "amen", que todos repetiremos. Por exemplo "Creio que Jesus..... Amen". É claro que se pode pronunciar mais do que uma invocação. Desta forma queremos partilhar connosco mesmos e com Deus a nossa fé, aqui e agora, tal como ela é.
+"Creio", e terminando com a palavra "ámen", que todos repetiremos. Por exemplo "Creio que Jesus..... Ámen". É claro que se pode pronunciar mais do que uma invocação. Desta forma queremos partilhar connosco mesmos e com Deus a nossa fé, aqui e agora, tal como ela é.
 
 O que fazer com esta situação?
 ===============================
@@ -127,18 +127,18 @@ Frase da Sagrada Escritura, que parece ser para nós um modelo:
 
 Perguntemos:
 
-* O que significam estas palavras? Como se poderiam pronunciar de outra forma dependendo do contexto? *(que cada um responda! Exemplo: "Creio, Senhor, mas só Tu mesmo podes desenroscar a minha alma, que tem medo de confiar em Ti completamente!")*
+* O que significam estas palavras? Como se poderiam pronunciar de outra forma dependendo do contexto? *(que cada um responda! Exemplo: "Creio, Senhor, mas só Tu mesmo podes descerrar a minha alma, que tem medo de confiar em Ti completamente!")*
 
 * Consigo relacionar estas palavras com a minha vida de fé? De que forma?
 
 Conclusão
 =========
 
-Perguntámos-nos antes sobre as coisas "tipicamente nossas" na fé! A fé de cada um de nós é algo único. **Existem "traços" da nossa espiritualidade que nos parecem particularmente dados**. Tentemos pensar sobre o que na nossa fé é "nosso"! Tentamos descrever/apresentar mutuamente **a nossa fé pessoal**.
+Perguntámo-nos antes sobre as coisas "tipicamente nossas" na fé! A fé de cada um de nós é algo único. **Existem "traços" da nossa espiritualidade que nos parecem particularmente dados**. Tentemos pensar sobre o que na nossa fé é "nosso"! Tentamos descrever/apresentar mutuamente **a nossa fé pessoal**.
 
-A fé é um grande mistério...difícil de descrever e captar em palavras. Já a partilhámos entre nós na palavra (início do encontro) e na oração (há pouco). O cristianismo, no entanto, desde o início usou símbolos na transmissão da fé entre si. Eles são os que melhor servem para transmitir o carácter da fé. Lembremo-nos das belas igrejas e imagens – não é nada mais do que a expressão da fé dos nossos antepassados. Nós mesmos também vamos tentar desta forma apresentar a nossa fé – através de um símbolo. Pode ser um desenho, um sinal gráfico, uma disposição adequada de letras....qualquer coisa.
+A fé é um grande mistério...difícil de descrever e captar em palavras. Já a partilhámos entre nós na palavra (início do encontro) e na oração (há pouco). O cristianismo, no entanto, desde o início usou símbolos para transmitir a fé. Eles são os que melhor servem para transmitir o carácter da fé. Lembremo-nos das belas igrejas e imagens – não é nada mais do que a expressão da fé dos nossos antepassados. Nós mesmos também vamos tentar desta forma apresentar a nossa fé – através de um símbolo. Pode ser um desenho, um sinal gráfico, uma disposição adequada de letras....qualquer coisa.
 
 Cada um dos participantes faz anotações nas suas folhas, o animador coloca no meio uma folha grande
-com a palavra "Fé". Após esperar alguns minutos para a conceção, todos juntos desenhamos na folha o nosso símbolo.
+com a palavra "Fé". Após alguns minutos para pensar na ideia, todos juntos desenhamos na folha o nosso símbolo.
 
 Olhamos para eles por um momento, com curiosidade. Depois tentamos "adivinhar" que mistério cada desenho tenta transmitir...de cada vez no final o autor explica as suas intenções.
