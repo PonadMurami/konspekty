@@ -3,14 +3,14 @@ Eucaristía
 
 Tiempo de creación de los esquemas:
     Otoño de 2006
-Lugar de los primeros retiros:
+Lugar del primer retiro:
     Babice, diócesis de Gliwice
 Lugar de creación de los esquemas:
     Arquidiócesis de Katowice
-Grupo objetivo:
-    Oasis parroquial, desde preoasis hasta formación antes del III grado
-Descripción de los retiros:
-    El tema de los retiros surgió de la observación de tendencias en la comunidad local respecto a la asistencia de participantes a la Eucaristía que precedía a las reuniones grupales los viernes por la noche. Por eso nos propusimos profundizar el tema no desde el aspecto litúrgico-técnico sino en la dimensión comunitaria. Esto dictó tres espacios: Eucaristía como encuentro, como alimento y como unión. Un elemento experiencial importante de estos retiros fue la preparación del pan por cada grupo con sus propias manos. En el marco de la "velada alegre" amasábamos la masa, y por la noche cada grupo tenía un tiempo asignado para hornear el pan, durante el cual tenía lugar una de las reuniones grupales. Gracias a esto, los participantes comprendieron la simplicidad de este alimento, así como la cuestión del "fermento". Durante el desayuno del domingo, cada grupo compartía su pan con otros.
+Grupo destinatario:
+    Oasis parroquial, desde la preoasis hasta la formación antes del III grado
+Descripción del retiro:
+    El tema del retiro surgió de lo que observábamos en la comunidad local: pocos participantes acudían a la Eucaristía que precedía a los encuentros de grupo del viernes por la noche. Por eso quisimos profundizar en el tema no desde el aspecto litúrgico y técnico, sino en su dimensión comunitaria. De ahí salieron tres espacios: la Eucaristía como encuentro, como alimento y como unión. Un elemento vivencial importante de este retiro fue que cada grupo preparó pan con sus propias manos. Durante la "velada alegre" amasamos la masa, y por la noche cada grupo tenía asignado un turno para hornear su pan, durante el cual se celebraba uno de los encuentros de grupo. Gracias a ello, los participantes comprendieron la sencillez de este alimento, y también la cuestión de la "levadura". En el desayuno del domingo cada grupo compartió su pan con los demás.
 
 .. only:: html
 

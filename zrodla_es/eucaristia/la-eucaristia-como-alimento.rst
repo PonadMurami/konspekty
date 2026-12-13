@@ -8,12 +8,12 @@ Introducción para el Animador
 
 El objetivo del encuentro de hoy es:
 
-1. llamar la atención sobre el pan, que es el alimento básico y explicar por qué precisamente bajo este símbolo Jesús nos dejó a sí mismo;
+1. llamar la atención sobre el pan, que es el alimento básico y explicar por qué precisamente bajo este símbolo Jesús se nos dejó a sí mismo;
 2. mostrar la situación en el Antiguo Testamento, el significado del pan, el alimento de Dios para los israelitas;
-3. hacer conscientes de qué cambios introduce en esta relación Jesucristo, que es el alimento **verdadero**;
-4. plantear la pregunta sobre el papel de la Eucaristía, la recepción de Jesús en la comunión, en mi vida y así profundizar la conciencia de este momento de la Eucaristía.
+3. tomar conciencia de los cambios que introduce en esta relación Jesucristo, que es el alimento **verdadero**;
+4. plantear la pregunta sobre el papel de la Eucaristía, la recepción de Jesús en la comunión, en mi vida y así profundizar en la conciencia de este momento de la Eucaristía.
 
-El encuentro de hoy tiene lugar tarde, ya estamos después del Templo del Encuentro y del horneado del pan. Este encuentro se referirá principalmente a estos dos puntos. Es un encuentro basado en gran medida en fragmentos de la Sagrada Escritura. Sin embargo, no se trata de leerlos rápidamente y pasar lo más rápido posible al siguiente fragmento. Cada fragmento debe ser discutido y explicado muy detenidamente con los participantes. Será útil, especialmente en grupos más jóvenes, contar la situación mostrada en la Sagrada Escritura, es decir, dónde tiene lugar, quién participa, cómo pudo haber sido, qué emociones acompañaron esto, etc., referirse al significado del pan en sus vidas, incluso mediante preguntas como: "¿con qué frecuencia comen pan, cuál les gusta más, etc." y referirse al horneado del pan que tuvo lugar anteriormente. "¿Cómo es ser panadero?" En general, debemos esforzarnos para que este encuentro sea lo más posible una CONVERSACIÓN con los participantes. Absolutamente no puede ser una conferencia teológica del animador. Durante el encuentro debemos mostrar las diferencias entre el AT y el NT, qué novedad aporta Jesucristo.
+El encuentro de hoy tiene lugar tarde, cuando ya hemos tenido la Tienda del Encuentro y el horneado del pan. Este encuentro se referirá principalmente a estos dos puntos. Es un encuentro basado en gran medida en fragmentos de la Sagrada Escritura. Sin embargo, no se trata de leerlos rápidamente y pasar lo más rápido posible al siguiente fragmento. Cada fragmento debe ser discutido y explicado muy detenidamente con los participantes. Será útil, especialmente en grupos más jóvenes, contar la situación mostrada en la Sagrada Escritura, es decir, dónde tiene lugar, quién participa, cómo pudo haber sido, qué emociones acompañaron esto, etc., referirse al significado del pan en sus vidas, incluso mediante preguntas como: "¿con qué frecuencia coméis pan?, ¿cuál os gusta más?, etc." y referirse al horneado del pan que tuvo lugar anteriormente. "¿Cómo es ser panadero?" En general, debemos procurar que este encuentro sea, en la mayor medida posible, una CONVERSACIÓN con los participantes. De ningún modo puede ser una conferencia teológica del animador. Durante el encuentro debemos mostrar las diferencias entre el AT y el NT, qué novedad aporta Jesucristo.
 
 Introducción
 ============
@@ -24,28 +24,28 @@ Leamos:
 
     -- Ex 16,1-18.35
 
-Los israelitas murmuran contra el Señor porque no tienen alimento, no tienen pan. Consideran que sería mejor para ellos vivir en Egipto, donde al menos tenían garantizado el alimento. En esta ocasión vale la pena conversar con los participantes sobre cómo es el pan, de qué está hecho. En Israel el pan (torta) se hacía con agua, sal y harina (y posiblemente aceite). Estos son los ingredientes básicos. Los más simples. El pan ázimo, usado durante la Pascua, se hacía sin levadura (es decir, sin el resto de masa que quedaba del horneado anterior), solo con agua y harina. Después de hornear el pan, los participantes deberían tener conciencia de la simplicidad del pan. Al inicio de este encuentro compartan experiencias, reflexiones que tuvieron durante el horneado del pan. A través de esta simplicidad, el pan es el alimento básico de muchas personas, especialmente de los pobres (donde al mismo tiempo es el único componente de la alimentación). Preguntemos qué suelen pedir los pobres (además de dinero).
+Los israelitas murmuran contra el Señor porque no tienen alimento, no tienen pan. Consideran que sería mejor para ellos vivir en Egipto, donde al menos tenían garantizado el alimento. En esta ocasión vale la pena conversar con los participantes sobre cómo es el pan, de qué está hecho. En Israel el pan (torta) se hacía con agua, sal y harina (y posiblemente aceite). Estos son los ingredientes básicos. Los más sencillos. El pan ázimo, usado durante la Pascua, se hacía sin levadura (es decir, sin el resto de masa que quedaba del horneado anterior), solo con agua y harina. Después de hornear el pan, los participantes deberían ser conscientes de su sencillez. Que al inicio de este encuentro compartan las experiencias y reflexiones que tuvieron durante el horneado del pan. Por esta sencillez, el pan es el alimento básico de muchas personas, especialmente de los pobres (para quienes es, a la vez, su único alimento). Preguntemos qué suelen pedir los pobres (además de dinero).
 
 Luego conversemos sobre cómo se trata el pan en nuestros hogares.
 
-* ¿Cuánto pan se desperdicia en nuestros hogares? ¿Qué enfoque tenemos hacia el pan en nuestros hogares? ¿Nos acercamos con respeto al pan (tradición muy extendida en Silesia)?
+* ¿Cuánto pan se desperdicia en nuestros hogares? ¿Qué actitud hay en nuestras casas hacia el pan? ¿Tratamos el pan con respeto (una tradición muy extendida en Silesia)?
 
 Dios se preocupa por nosotros
 ==============================
 
 El Señor Dios también se preocupa por nuestra vida cotidiana, por nuestro alimento temporal (en el "Padre nuestro" pedimos el pan de cada día, que también puede entenderse como el terrenal). Dios escucha las murmuraciones de los israelitas, envía su alimento. En este fragmento del libro del Éxodo prestemos atención a dos cosas. Primero, los israelitas preguntaron "¿qué es esto?", era para ellos un fenómeno extraordinario, nuevo. Segundo, cada uno podía recoger lo suficiente para saciarse. Dios no permite que nadie tenga hambre. Conversemos sobre este fragmento, qué sucedió en él, cuáles fueron las causas, cuáles los efectos. Que sea una conversación relajada sobre este fragmento. Se puede citar un fragmento del salmo:
 
-    | Tentaron a Dios en sus corazones, pidiendo comida para su apetito.
-    | Hablaron contra Dios, dijeron: «¿Acaso puede Dios preparar una mesa en el desierto?» He aquí que golpeó la roca,
-    | brotaron aguas y manaron torrentes:
-    | «¿También puede dar pan
-    | o preparar carne para su pueblo?» Cuando el Señor lo oyó, se encendió su ira, y el fuego se encendió contra Jacob,
-    | <y la ira también se levantó contra Israel>, porque no creyeron en Dios
-    | y no confiaron en su ayuda.
-    | Luego dio orden a las nubes desde lo alto y abrió las compuertas del cielo,
-    | e hizo llover maná para comer:
-    | les dio trigo del cielo.
-    | El hombre comió pan de ángeles — les envió comida hasta saciarlos.
+    | Tentaron a Dios en sus corazones, pidiendo una comida a su gusto;
+    | hablaron contra Dios: «¿Podrá Dios preparar una mesa en el desierto? Él hirió la roca,
+    | brotó el agua y desbordaron los torrentes;
+    | pero ¿podrá también darnos pan
+    | y proveer de carne a su pueblo?». Lo oyó el Señor y se indignó; un fuego se encendió contra Jacob,
+    | hervía su cólera contra Israel, porque no creían en Dios
+    | ni confiaban en su auxilio.
+    | Pero dio orden a las altas nubes, abrió las compuertas del cielo:
+    | hizo llover sobre ellos maná,
+    | les dio un trigo celeste.
+    | Y el hombre comió pan de ángeles, les mandó provisiones hasta la hartura.
 
     -- Sal 78,18-25
 
@@ -59,51 +59,51 @@ Preguntemos:
 
 * ¿Qué significa la expresión "pan de ángeles"? ¿Cómo la entiendes?
 
-* Volviendo al fragmento del libro del Éxodo: ¿cuánto tiempo comieron los israelitas el pan del Señor? ¿Por qué? (Descubrir el significado simbólico: peregrinación – toda nuestra vida, Canaán – el cielo, aún no mencionemos el Cuerpo de Jesucristo.)
+* Volviendo al fragmento del libro del Éxodo: ¿cuánto tiempo comieron los israelitas el pan del Señor? ¿Por qué? (Descubrir el significado simbólico: peregrinación – toda nuestra vida, Canaán – el cielo; no mencionemos todavía el Cuerpo de Jesucristo.)
 
-Dios alimenta a su pueblo durante toda su peregrinación, durante todo el camino. Este alimento les permite ir hacia el objetivo que Dios les destinó. Sin embargo, este milagro no hace que los israelitas dejen de murmurar, de dudar. Por eso la mayoría de ellos murió y no llegó a la tierra prometida.
+Dios alimenta a su pueblo durante toda su peregrinación, durante todo el camino. Este alimento les permite avanzar hacia la meta que Dios les había destinado. Sin embargo, este milagro no hace que los israelitas dejen de murmurar, de dudar. Por eso la mayoría de ellos murió y no llegó a la tierra prometida.
 
 Sacramento
 ==========
 
 Leamos:
 
-    | En el mundo estaba [la Palabra], y el mundo fue hecho por ella, pero el mundo no la conoció.
-    | Vino a su propia casa, y los suyos no la recibieron.
-    | Pero a todos los que la recibieron les dio poder de hacerse hijos de Dios, a los que creen en su nombre —
-    | los cuales no nacieron de sangre,
-    | ni de deseo de carne, ni de voluntad de varón,
-    | sino que nacieron de Dios. Y la Palabra se hizo carne
-    | y habitó entre nosotros.
-    | Y vimos su gloria,
+    | En el mundo estaba [el Verbo]; el mundo se hizo por medio de él, y el mundo no lo conoció.
+    | Vino a su casa, y los suyos no lo recibieron.
+    | Pero a cuantos lo recibieron, les dio poder de ser hijos de Dios, a los que creen en su nombre.
+    | Estos no han nacido de sangre,
+    | ni de deseo de carne, ni de deseo de varón,
+    | sino que han nacido de Dios. Y el Verbo se hizo carne
+    | y habitó entre nosotros,
+    | y hemos contemplado su gloria:
     | gloria como del Unigénito del Padre, lleno de gracia y de verdad.
 
     -- Jn 1,10-14
 
-Basándonos en el fragmento anterior y en el Templo del Encuentro, conversemos sobre la Eucaristía, sobre el Pan que podemos comer hoy. Que los participantes compartan sus reflexiones del Templo del Encuentro.
+Basándonos en el fragmento anterior y en la Tienda del Encuentro, conversemos sobre la Eucaristía, sobre el Pan que podemos comer hoy. Que los participantes compartan sus reflexiones de la Tienda del Encuentro.
 
-* ¿Cuáles son las analogías entre nuestra vida y la peregrinación de los israelitas? Prestemos atención a que el maná fue la respuesta de Dios a las murmuraciones de la gente. La escena del Templo del Encuentro tiene lugar después de la multiplicación del pan, cuando Jesús reprende a la gente porque lo siguen solo porque se saciaron, pero no se preocupan por la vida eterna. ¿Qué diferencia hay aquí entre el Antiguo Testamento y el Nuevo? Reflexionemos cómo es en nuestra vida – ¿acudimos a la comunión solo para saciarnos?
+* ¿Cuáles son las analogías entre nuestra vida y la peregrinación de los israelitas? Fijémonos en que el maná fue la respuesta de Dios a las murmuraciones de la gente. La escena de la Tienda del Encuentro tiene lugar después de la multiplicación de los panes, cuando Jesús reprocha a la gente que lo siga solo porque se ha saciado, sin preocuparse por la vida eterna. ¿Qué diferencia aparece aquí entre el Antiguo Testamento y el Nuevo? Pensemos cómo es en nuestra vida: ¿comulgamos solo para saciarnos?
 
-Retomemos las reflexiones del Templo del Encuentro:
+Retomemos las reflexiones de la Tienda del Encuentro:
 
-* ¿Qué es realmente la recepción de Jesús, el consumo de su Cuerpo y Sangre? Es un don mucho mayor que solo la ayuda en la vida temporal como sucedía en el AT. Aquí el pan significa vida eterna, significa unión con Cristo (de lo cual hablaremos mañana, así que no desarrollemos este hilo), significa finalmente PARTICIPACIÓN EN EL SACRIFICIO DE CRISTO, así como prenda, anticipo del cielo.
+* ¿Qué es realmente recibir a Jesús, comer su Cuerpo y beber su Sangre? Es un don mucho mayor que una simple ayuda para la vida temporal, como sucedía en el AT. Aquí el pan significa vida eterna, significa unión con Cristo (de lo cual hablaremos mañana, así que no desarrollemos este hilo), significa finalmente PARTICIPACIÓN EN EL SACRIFICIO DE CRISTO, así como prenda, anticipo del cielo.
 
-"¿Qué es esto?" = "pero el mundo no la conoció"
+"¿Qué es esto?" = "y el mundo no lo conoció"
 ================================================
 
-Dios quiso permanecer entre nosotros, no quiso dejarnos huérfanos — "Y la Palabra se hizo carne y habitó entre nosotros." Reflexionemos por un momento por qué Dios permaneció con nosotros, por qué nos permitió consumirlo.
+Dios quiso permanecer entre nosotros, no quiso dejarnos huérfanos — "Y el Verbo se hizo carne y habitó entre nosotros." Reflexionemos por un momento por qué Dios permaneció con nosotros, por qué permitió que lo comiéramos.
 
-    Nuestro Señor Jesucristo quiso dejarnos la salvación en su Cuerpo y Sangre. ¿Por qué nos ordena consumir su Cuerpo y Sangre? Porque es humilde. Si no fuera humilde, no podríamos consumirlo ni beberlo. Mira su infinitud: "En el principio era la Palabra y la Palabra estaba con Dios y la Palabra era Dios" (Jn 1,1). He aquí el Alimento eterno: pero lo consumen los ángeles, lo consumen las potestades supremas y los espíritus celestiales. Consumiéndolo, adquieren fuerza, y Aquel que les otorga saciedad y alegría permanece intacto. Entonces, ¿qué tiene que ver el hombre con este Alimento? ¿Quién encontrará un corazón adecuado para tal Alimento? Por eso se transformó en leche y se adaptó a los pequeños. He aquí cómo la Sabiduría de Dios nos alimenta con este Alimento: "La Palabra se hizo carne y habitó entre nosotros" (Jn 1,14). ¡Mirad qué humildad! "Les diste pan del cielo, pan de ángeles come el hombre" (Sal 77,24). La Palabra Eterna, de la cual se alimentan los ángeles, igual al Padre, es consumida por el hombre. Porque "existiendo en forma de Dios, no se aferró a ser igual a Dios" — así se alimentan los ángeles — "sino que se despojó a sí mismo" — para que el hombre pudiera consumir el pan de ángeles — "tomando forma de siervo, haciéndose semejante a los hombres. Y en su aspecto exterior reconocido como hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz" (Flp 2,6-8) — para que recibamos de la cruz el Cuerpo y la Sangre del Señor como nuevo sacrificio.
+    Nuestro Señor Jesucristo quiso dejarnos la salvación en su Cuerpo y en su Sangre. ¿Y por qué nos manda comer su Cuerpo y beber su Sangre? Porque es humilde. Si no fuera humilde, no podríamos comerlo ni beberlo. Mira su infinitud: "En el principio existía el Verbo, y el Verbo estaba junto a Dios, y el Verbo era Dios" (Jn 1,1). He aquí el Alimento eterno; pero lo comen los ángeles, lo comen las potestades supremas y los espíritus celestiales. Al comerlo se fortalecen, y Aquel que los sacia y los llena de alegría permanece intacto. Ahora bien, ¿qué tiene que ver el hombre con este Alimento? ¿Quién tendrá un corazón a la medida de semejante Alimento? Por eso se convirtió en leche y se adaptó a los pequeños. He aquí cómo la Sabiduría de Dios nos alimenta con este Alimento: "El Verbo se hizo carne y habitó entre nosotros" (Jn 1,14). ¡Mirad qué humildad! "Les diste pan del cielo, el hombre come pan de ángeles" (Sal 77,24). El Verbo eterno, del que se alimentan los ángeles, igual al Padre, es comido por el hombre. Porque, "siendo de condición divina, no retuvo ávidamente el ser igual a Dios" — así es Aquel de quien se alimentan los ángeles — "al contrario, se despojó de sí mismo" — para que el hombre pudiera comer el pan de ángeles — "tomando la condición de esclavo, hecho semejante a los hombres. Y así, reconocido como hombre por su presencia, se humilló a sí mismo, hecho obediente hasta la muerte, y una muerte de cruz" (Flp 2,6-8) — para que recibiéramos de la cruz el Cuerpo y la Sangre del Señor como nuevo sacrificio.
 
     -- san Agustín
 
-Jesús quiere permanecer con nosotros porque es una manifestación de su amor por nosotros. Nos amó tanto que quiere que podamos ser uno con él, que podamos ya aquí en la tierra alcanzar, aunque parcialmente, lo que nos espera en el cielo. El cristiano es un hombre que espera la segunda venida de su Salvador, un hombre con la mirada puesta en el cielo. Para que este tiempo de espera sea más soportable para el hombre, Jesús nos dejó su Cuerpo, para que sepamos esperar.
+Jesús quiere permanecer con nosotros: es una manifestación de su amor por nosotros. Nos amó tanto que quiere que podamos ser uno con él, que podamos ya aquí en la tierra alcanzar, aunque parcialmente, lo que nos espera en el cielo. El cristiano es un hombre que espera la segunda venida de su Salvador, un hombre con la mirada puesta en el cielo. Para que este tiempo de espera sea más soportable para el hombre, Jesús nos dejó su Cuerpo, para que sepamos esperar.
 
-* ¿El hombre contemporáneo desea la unión con Dios? ¿Es también nuestro mayor deseo?
+* ¿Desea el hombre de hoy la unión con Dios? ¿Es también nuestro mayor deseo?
 
-No puede ser la Eucaristía fuente y cumbre de la vida del cristiano, su momento más importante, si no desea ante todo la unión con su Salvador, si este no es su objetivo más importante. Nos planteamos aquí la pregunta sobre si Dios es lo más importante para mí. Si miramos esta situación desde el lado de Dios, percibiremos que para Él no hay nada más importante que unirse con su pueblo, con su creación. ¡Él se despojó a sí mismo para poder estar con nosotros!
+La Eucaristía no puede ser fuente y cumbre de la vida del cristiano, su momento más importante, si este no desea ante todo la unión con su Salvador, si este no es su objetivo más importante. Nos planteamos aquí la pregunta sobre si Dios es lo más importante para mí. Si miramos esta situación desde el punto de vista de Dios, veremos que para Él no hay nada más importante que unirse con su pueblo, con su creación. ¡Él se despojó de sí mismo para poder estar con nosotros!
 
-    En la Eucaristía, a diferencia de cualquier otro sacramento, el misterio [de la comunión] es tan perfecto que lleva a la cumbre de todos los bienes: aquí encuentra fin todo deseo, porque aquí recibimos a Dios y Dios entra en perfecta unión con nosotros.
+    En la Eucaristía, a diferencia de cualquier otro sacramento, el misterio [de la comunión] es tan perfecto que lleva a la cumbre de todos los bienes: aquí encuentra su término todo deseo, porque aquí recibimos a Dios y Dios entra en perfecta unión con nosotros.
 
     -- Juan Pablo II
 
@@ -116,17 +116,17 @@ Resumen
 
     -- Madre Teresa de Calcuta
 
-El hombre no puede vivir sin el alimento cotidiano, el cristiano no puede vivir sin el Cuerpo y la Sangre de Cristo. Consumiéndolos, ya no vivimos nosotros, sino que vive en nosotros Cristo.
+El hombre no puede vivir sin el alimento cotidiano, el cristiano no puede vivir sin el Cuerpo y la Sangre de Cristo. Al recibirlos, ya no vivimos nosotros, sino que vive en nosotros Cristo.
 
-* ¿También en nosotros hay temor de que cuando se acabe el pan, volveremos a tener hambre?
+* ¿Hay también en nosotros el temor de que, cuando se acabe el pan, volvamos a tener hambre?
 
-* ¿Tuvimos un período en nuestra vida en el que nos faltó este Alimento? ¿Cómo nos sentimos cuando no podemos recibir a Jesús en nuestro corazón?
+* ¿Hemos tenido alguna época en nuestra vida en la que nos faltó este Alimento? ¿Cómo nos sentimos cuando no podemos recibir a Jesús en nuestro corazón?
 
-* ¿Puedo hacer algo para que estos períodos sean los menos posibles?
+* ¿Puedo hacer algo para que estos períodos sean lo más escasos posible?
 
 Aplicación
 ==========
 
-* me esforzaré por cambiar mi enfoque hacia el alimento, la comida (si es necesario);
+* me esforzaré por cambiar mi actitud hacia el alimento, la comida (si es necesario);
 
-* me esforzaré por evitar en las próximas semanas/meses períodos en los que no pueda acudir a la comunión (la solución a esta situación es acudir lo antes posible al sacramento de la penitencia, y no por ejemplo evitar la misa...)
+* me esforzaré por evitar en las próximas semanas/el próximo mes períodos en los que no pueda comulgar (la solución a esta situación es acudir lo antes posible al sacramento de la penitencia, y no por ejemplo evitar la misa...)
