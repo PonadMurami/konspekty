@@ -97,7 +97,7 @@ Vocation to service as a consequence of the gift of life
 
 Placing oneself at Jesus' complete disposal is nothing other than becoming His instrument and a servant to one's neighbor.
 
-However, we will not know straight away how to be at someone's *"complete disposal"*. Throughout our whole life we struggle for this. Deciding therefore to serve another, we must be aware that we will not be able to serve him perfectly! We will wound with our own selfishness, our own politeness, we will disappoint!
+However, we will not know straight away how to be at someone's *"complete disposal"*. Throughout our whole life we struggle for this. Deciding therefore to serve another, we must be aware that we will not be able to serve him perfectly! We will wound with our own selfishness, our own sinfulness, we will disappoint!
 
 Here lies a dangerous trap of resigning from service for the seemingly greater good of the neighbor!
 
