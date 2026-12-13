@@ -6,7 +6,7 @@ Encontro 3 - O riso de Sara
 Objetivo do encontro - introdução para o animador
 =================================================
 
-Estamos após uma parte significativa do retiro, então podemos resumir certas coisas, enfatizando ao mesmo tempo que elas ainda não terminaram e encorajamos a tirar o máximo proveito no final. Olhamos de lado para Abraão, que já não acredita muito que sua esposa possa presenteá-lo com um filho. A história que apresentaremos em um momento é, na verdade, um belo conto sobre a fidelidade de Deus. Aqui estão os conteúdos mais importantes que queremos transmitir aos participantes:
+Já passamos boa parte do retiro, então podemos resumir certas coisas, enfatizando ao mesmo tempo que ele ainda não terminou, e encorajar a tirar o máximo proveito do final. Olhamos de fora para Abraão, que já não acredita muito que sua esposa possa presenteá-lo com um filho. A história que apresentaremos em um momento é, na verdade, um belo conto sobre a fidelidade de Deus. Aqui estão os conteúdos mais importantes que queremos transmitir aos participantes:
 
 * Se você quer ter um relacionamento verdadeiro com Deus - você deve ser você mesmo, não há outra opção. Com todas as suas ideias, com seu temperamento e caráter, com tristeza e decepções.
 
@@ -40,7 +40,7 @@ A arte de rir diante de Deus
 
 Vamos ler:
 
-    Perguntaram-lhe eles: «Onde está a tua mulher Sara?» Abraão respondeu: «Está ali na tenda.» Disse um deles: «Passarei por aqui no próximo ano, por esta altura, e a tua mulher Sara já terá um filho.» Sara estava a escutar, à entrada da tenda, atrás de Abraão. Abraão e Sara eram velhos, de idade avançada, e Sara já não tinha o que costumam ter as mulheres. Riu-se, então, Sara consigo mesma, dizendo: «Velha como estou, poderei ainda ter prazer? E o meu senhor é também já velho!» O Senhor disse a Abraão: «Porque se riu Sara, dizendo: 'É verdade que hei-de dar à luz, velha como sou?' Haverá, porventura, alguma coisa impossível ao Senhor? No próximo ano, por esta época, voltarei a visitar-te e Sara terá um filho.» Sara protestou, dizendo: «Não me ri!» – pois estava com medo. Mas Ele respondeu: «Não digas isso, pois riste-te mesmo.»
+    Perguntaram-lhe eles: «Onde está a tua mulher Sara?» Abraão respondeu: «Está ali na tenda.» Disse um deles: «Passarei por aqui no próximo ano, por esta altura, e a tua mulher Sara já terá um filho.» Sara estava escutando, à entrada da tenda, atrás de Abraão. Abraão e Sara eram velhos, de idade avançada, e Sara já não tinha o que costumam ter as mulheres. Riu-se, então, Sara consigo mesma, dizendo: «Velha como estou, poderei ainda ter prazer? E o meu senhor é também já velho!» O Senhor disse a Abraão: «Por que se riu Sara, dizendo: 'É verdade que hei de dar à luz, velha como sou?' Haverá, porventura, alguma coisa impossível ao Senhor? No próximo ano, por esta época, voltarei a visitar-te e Sara terá um filho.» Sara protestou, dizendo: «Não me ri!» – pois estava com medo. Mas Ele respondeu: «Não digas isso, pois tu riste, sim.»
 
     -- Gn 18,9-15
 
@@ -50,7 +50,7 @@ Vamos ler:
 
 *"Haverá, porventura, alguma coisa impossível ao Senhor?"* Esta pergunta de Deus nos conscientiza de quão imensamente o Seu olhar supera o nosso e como a categoria do "impossível" está completamente ausente no plano de salvação de Deus. O caminho da fé, para o qual Deus convida os patriarcas, baseia-se não no homem, mas no Deus onipotente. É Ele quem "ri" por último.
 
-* Às vezes me sinto divertido/confuso com as ideias de Deus? Por quê?
+* Às vezes acho graça/fico confuso com as ideias de Deus? Por quê?
 
 * Quando tenho esses momentos em que não sou capaz de acreditar n'Ele 100%?
 
@@ -68,7 +68,7 @@ Falamos sobre identidade, desejos, busca de si mesmo. Tudo isso é muito influen
 
 O caráter pode ser temperado, desenvolvido, etc. O temperamento é algo independente de nós, é uma questão genética (tipo emocional inato), que não está sujeita a avaliação moral (o caráter sim).
 
-Pode-se fazer neste lugar uma pequena forma de atividade (se você se preocupa com o tempo, pode você mesmo apresentar brevemente esses quatro tipos), na qual o papel principal será desempenhado pelos 4 principais tipos de temperamento: colérico, melancólico, sanguíneo, fleumático. Pode-se dividir em 4 grupos, cada um tem um temperamento para caracterizar em uma folha. O animador confronta o nosso conhecimento com base em seu conhecimento extraído das informações atribuídas a cada temperamento nos materiais no final do roteiro.
+Pode-se fazer neste lugar uma pequena forma de atividade (se o tempo estiver curto, você mesmo pode apresentar brevemente esses quatro tipos), na qual o papel principal será desempenhado pelos 4 principais tipos de temperamento: colérico, melancólico, sanguíneo, fleumático. Pode-se dividir em 4 grupos, cada um tem um temperamento para caracterizar em uma folha. O animador confronta o que dissemos com as informações sobre cada temperamento que estão nos materiais no final do roteiro.
 
 * Como o temperamento pode influenciar minha vida espiritual?
 
@@ -84,18 +84,18 @@ Se eu não admitir diante de Deus minha pecaminosidade/fraqueza, nunca poderei e
 
 * Poderíamos até arriscar a afirmação de que Deus se importa mais com a verdade do que com a piedade? O que isso significa para mim?
 
-Sou assim e não de outro jeito não sem motivo. Ele não me criou assim para que eu fingisse ser outra pessoa diante d'Ele. Qual temperamento, caráter - tal relacionamento com Deus. Se sou muito sensível, qual é o sentido de fingir diante de Deus (o que não nos isenta, é claro, de trabalhar em nós mesmos, ela deve resultar dessa admissão) que nada me afeta? O relacionamento com Deus é um reflexo da verdade sobre nós.
+Não é sem motivo que sou assim, e não de outro jeito. Ele não me criou assim para que eu fingisse ser outra pessoa diante d'Ele. Qual temperamento, caráter - tal relacionamento com Deus. Se sou muito sensível, qual é o sentido de fingir diante de Deus (o que, é claro, não nos dispensa de trabalhar em nós mesmos; esse trabalho deve nascer justamente desse reconhecimento) que nada me afeta? O relacionamento com Deus é um reflexo da verdade sobre nós.
 
 Sodoma e Gomorra
 ================
 
 Vamos ler:
 
-    Os homens levantaram-se e olharam para Sodoma. Abraão acompanhou-os para se despedir. O Senhor disse: «Ocultarei a Abraão o que vou fazer? Abraão há-de tornar-se uma nação grande e poderosa e nele serão abençoadas todas as nações da terra. Eu o escolhi para que ordene a seus filhos e à sua casa depois dele, que guardem o caminho do Senhor, praticando a justiça e o direito, a fim de que o Senhor cumpra em favor de Abraão o que lhe prometeu.» O Senhor disse, pois: «O clamor contra Sodoma e Gomorra é tão grande e o seu pecado tão grave, que descerei para ver se, de facto, o que fizeram corresponde ou não ao clamor que chegou até mim.» Os homens partiram dali e foram para Sodoma, enquanto Abraão continuava na presença do Senhor. Abraão aproximou-se e disse: «Será que vais exterminar o justo com o pecador? Se houver cinquenta justos na cidade, destruí-la-ás e não perdoarás à cidade por causa dos cinquenta justos que nela se encontram? Longe de Ti fazeres tal coisa: matar o justo com o pecador, tratando o justo como o pecador! Longe de Ti! O juiz de toda a terra não fará justiça?» O Senhor respondeu: «Se Eu encontrar em Sodoma cinquenta justos, perdoarei a toda a cidade por causa deles.» Abraão prosseguiu: «Atrevo-me a falar ao meu Senhor, eu que sou pó e cinza. Se aos cinquenta justos faltarem cinco, destruirás toda a cidade por causa desses cinco?» O Senhor respondeu: «Não a destruirei, se lá encontrar quarenta e cinco.» Abraão insistiu ainda: «Talvez não se encontrem lá mais do que quarenta.» O Senhor respondeu: «Em atenção a esses quarenta, não o farei.» Abraão disse: «Que o meu Senhor não Se irrite se eu falar. Talvez lá se encontrem apenas trinta.» O Senhor respondeu: «Não o farei se lá encontrar trinta.» Abraão disse: «Atrevo-me a falar ao meu Senhor. Talvez lá se encontrem apenas vinte.» O Senhor respondeu: «Não a destruirei, em atenção a esses vinte.» Abraão disse: «Que o Senhor não Se irrite se eu falar ainda uma vez. Talvez lá se encontrem apenas dez.» O Senhor respondeu: «Não a destruirei em atenção a esses dez.» Tendo acabado de falar a Abraão, o Senhor retirou-Se e Abraão voltou para a sua casa.
+    Os homens levantaram-se e olharam para Sodoma. Abraão acompanhou-os para se despedir. O Senhor disse: «Ocultarei a Abraão o que vou fazer? Abraão há de tornar-se uma nação grande e poderosa e nele serão abençoadas todas as nações da terra. Eu o escolhi para que ordene a seus filhos e à sua casa depois dele, que guardem o caminho do Senhor, praticando a justiça e o direito, a fim de que o Senhor cumpra em favor de Abraão o que lhe prometeu.» O Senhor disse, pois: «O clamor contra Sodoma e Gomorra é tão grande e o seu pecado tão grave, que descerei para ver se, de fato, o que fizeram corresponde ou não ao clamor que chegou até mim.» Os homens partiram dali e foram para Sodoma, enquanto Abraão continuava na presença do Senhor. Abraão aproximou-se e disse: «Será que vais exterminar o justo com o pecador? Se houver cinquenta justos na cidade, destruí-la-ás e não perdoarás à cidade por causa dos cinquenta justos que nela se encontram? Longe de Ti fazeres tal coisa: matar o justo com o pecador, tratando o justo como o pecador! Longe de Ti! O juiz de toda a terra não fará justiça?» O Senhor respondeu: «Se Eu encontrar em Sodoma cinquenta justos, perdoarei a toda a cidade por causa deles.» Abraão prosseguiu: «Atrevo-me a falar ao meu Senhor, eu que sou pó e cinza. Se aos cinquenta justos faltarem cinco, destruirás toda a cidade por causa desses cinco?» O Senhor respondeu: «Não a destruirei, se lá encontrar quarenta e cinco.» Abraão insistiu ainda: «Talvez não se encontrem lá mais do que quarenta.» O Senhor respondeu: «Em atenção a esses quarenta, não o farei.» Abraão disse: «Que o meu Senhor não Se irrite se eu falar. Talvez lá se encontrem apenas trinta.» O Senhor respondeu: «Não o farei se lá encontrar trinta.» Abraão disse: «Atrevo-me a falar ao meu Senhor. Talvez lá se encontrem apenas vinte.» O Senhor respondeu: «Não a destruirei, em atenção a esses vinte.» Abraão disse: «Que o Senhor não Se irrite se eu falar ainda uma vez. Talvez lá se encontrem apenas dez.» O Senhor respondeu: «Não a destruirei em atenção a esses dez.» Tendo acabado de falar a Abraão, o Senhor retirou-Se e Abraão voltou para a sua casa.
 
     -- Gn 18,16-33
 
-Vemos o que resulta de tal verdade. Deus e Abraão estão em tal grau de intimidade que é Ele quem vem a Abraão explicar-se sobre seus planos. Ao mesmo tempo, é uma conversa que ensina a Abraão a responsabilidade paterna. Deus conta com a opinião da criança. E ele não é irrefletido, tem sua opinião, é corajoso e sabe discutir com classe.
+Vemos o que resulta de tal verdade. Deus e Abraão estão em tal grau de intimidade que é Ele quem vem a Abraão explicar-se sobre seus planos. Ao mesmo tempo, é uma conversa que ensina a Abraão a responsabilidade paterna. Deus leva em conta a opinião do filho. E ele não é irrefletido, tem sua opinião, é corajoso e sabe discutir com classe.
 
 * Qual foi a primeira frase que Deus disse para si mesmo? Por quê?
 
@@ -103,7 +103,7 @@ Vemos o que resulta de tal verdade. Deus e Abraão estão em tal grau de intimid
 
 * Como Deus se comporta em relação a ele?
 
-* Consigo imaginar a mim mesmo em uma conversa semelhante com Deus? Com que frequência eu brigo/troco minha opinião diferente com Deus?
+* Consigo imaginar a mim mesmo em uma conversa semelhante com Deus? Com que frequência eu brigo/discordo de Deus?
 
 * Como são essas conversas?
 
@@ -111,7 +111,7 @@ Vemos o que resulta de tal verdade. Deus e Abraão estão em tal grau de intimid
 
 * Como são as minhas brigas com outras pessoas? Como me comporto então?
 
-Deus cumpriu a palavra dada, porque, finalmente, Deus destrói a cidade, mas Ló, o único justo que lá vivia, deixa Sodoma e sobrevive.
+Deus cumpriu a palavra dada, porque, no fim, Deus destrói a cidade, mas Ló, o único justo que lá vivia, deixa Sodoma e sobrevive.
 
 Deus é fiel. Deixe-se surpreender por Deus.
 ===========================================
@@ -138,7 +138,7 @@ Novamente aparece o motivo do riso. Sara refere-se a ele, mas desta vez é um ri
 
 * Que promessas na minha vida se cumpriram?
 
-* Como é para mim o cumprimento de promessas em relação a Deus e ao próximo?
+* Como eu cumpro as promessas feitas a Deus e ao próximo?
 
 * Pelo que estou esperando neste momento? Pelo cumprimento de qual promessa?
 
