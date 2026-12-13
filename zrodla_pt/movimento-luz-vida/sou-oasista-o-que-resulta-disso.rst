@@ -108,9 +108,11 @@ Como já mencionei anteriormente, o animador pode considerar algumas questões c
 
 * **1 Cor 11, 17–20**	Importância da Eucaristia e evitar disputas.
 * **Ef 5, 17–20**	Discernimento da vontade de Deus; oração comum de louvor, em particular oração com canto.
-* **1 Tm 2, 1–4**	Oração comunitária de intercessão pelo mundo. Tg 2,14–19	Obras de misericórdia.
+* **1 Tm 2, 1–4**	Oração comunitária de intercessão pelo mundo.
+* **Tg 2, 14–19**	Obras de misericórdia.
 * **Ef 5, 3–4**	Cultura da palavra.
-* **Gl 6, 1–3**	Apoio mútuo e responsabilidade pelo outro. Fl 2,1–5; Ef 4,1–3 Unanimidade e humildade.
+* **Gl 6, 1–3**	Apoio mútuo e responsabilidade pelo outro.
+* **Fl 2, 1–5; Ef 4, 1–3**	Unanimidade e humildade.
 
 Agir
 ====

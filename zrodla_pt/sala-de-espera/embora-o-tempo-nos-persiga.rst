@@ -77,7 +77,7 @@ O tempo permite a mudança
 
     - Relógio de água. Construído pelos egípcios. Era um dispositivo simples mas impreciso. Consistia num recipiente cheio de água, que escorria através de um orifício no fundo.
 
-    - Ampulheta. Inventada pelos gregos. Baseava-se no mesmo princípio do relógio de água, mas com areia em vez de água. Distinguia-se por uma maior precisão.
+    - Ampulheta. Difundiu-se na Idade Média (os gregos chamavam clepsidra ao relógio de água). Baseava-se no mesmo princípio do relógio de água, mas com areia em vez de água. Distinguia-se por uma maior precisão.
 
 * Com base em quê se media o tempo? O que é que o tempo permite? (A mudança)
 

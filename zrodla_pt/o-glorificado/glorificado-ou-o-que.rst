@@ -98,7 +98,7 @@ Se o louvor é parte inseparável da vida, podemos aprender a~viver nesta chave 
 
 «O fim do homem é a glória de Deus.»
 
-«O homem foi criado para louvar, honrar e~servir o Senhor Deus e, assim, salvar a sua alma.»
+«O homem foi criado para louvar, honrar e~servir o Senhor Deus e, assim, salvar a sua alma.» (Santo Inácio de Loyola, Exercícios Espirituais, Princípio e Fundamento)
 
 Perguntas para partilha
 -----------------------

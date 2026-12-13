@@ -122,7 +122,7 @@ O Criador que se tornou habitante
 
 O lugar originário de habitação do ser humano era o paraíso e, desde que o deixámos, sentimos uma falta profunda. Em certo sentido, toda a~nossa vida é uma viagem que pode ser descrita como um regresso a~casa. No entanto, Deus permanece para nós não apenas como Aquele que nos criou um lugar para viver. Leiamos:
 
-    No mundo estava [a Palavra],
+    Estava no mundo [o Verbo], e o mundo veio à existência por Ele, mas o mundo não O reconheceu. Veio para o que era seu, e os seus não O receberam. Mas a quantos O receberam, aos que n'Ele creem, deu-lhes o poder de se tornarem filhos de Deus - os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus. E o Verbo fez-se carne e habitou entre nós. Nós vimos a sua glória, glória que Lhe vem do Pai, como Filho Unigénito, cheio de graça e de verdade.
 
     -- Jo 1,10-14
 

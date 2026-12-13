@@ -177,7 +177,7 @@ Explicar:
 
 * Porque é que Jesus queria precisamente ficar em casa de Zaqueu (que tinha fama de pecador: "Foi hospedar-se em casa de um pecador"), e não preferiu ficar, por exemplo, em casa de algum sacerdote?
 
-.. note:: "Hoje tenho de ficar em tua casa". δει ("dei" em grego): é necessário/tem de. A mesma palavra é usada, entre outros, em Mc 8,31 "Começou, então, a ensinar-lhes que o Filho do Homem tinha de sofrer muito(...)". μειναι (meinai): permanecer. A mesma palavra é usada em "Mas eles insistiram com Ele, dizendo: Fica connosco, pois a noite vai caindo e o dia já está no ocaso. Entrou para ficar com eles"
+.. note:: "Hoje tenho de ficar em tua casa". δει ("dei" em grego): é necessário/tem de. A mesma palavra é usada, entre outros, em Mc 8,31 "Começou, então, a ensinar-lhes que o Filho do Homem tinha de sofrer muito(...)". μειναι (meinai): permanecer. A mesma palavra é usada em "Mas eles insistiram com Ele, dizendo: Fica connosco, pois a noite vai caindo e o dia já está no ocaso. Entrou para ficar com eles" (Lc 24,29)
 
 Como dissemos, a casa pode simbolizar a situação atual em que nos encontramos. Jesus, em primeiro lugar, não a quer bonita, arrumada, cheia de orações, "para mostrar". Quere-a verdadeira. Só então tudo pode correr bem. Porque só então Ele pode entrar numa relação verdadeira com ela. Só então Ele Se pode dar a conhecer.
 

@@ -56,7 +56,7 @@ Criamos juntos uma lista numa folha. Aqui estão exemplos de coisas que podem es
 2. o que atirámos fora, mais cedo ou mais tarde, volta (porque os outros não o atiraram fora), o que pode levar a viver na mentira (sim, sim.....faço Tenda do Encontro todos os dias uma hora e meia)
 3. Sem consciência das coisas sobre as quais devemos trabalhar, praticamente não há possibilidade de não cairmos na Soberba
 
-Parábola do elefante e dos cegos (origem 2000 anos antes de Cristo) que nos ensina sobre as consequências de "escolher para si" elementos do todo:
+Parábola do elefante e dos cegos (originária da Índia antiga) que nos ensina sobre as consequências de "escolher para si" elementos do todo:
 
     Três cegos queriam saber o que é um elefante. Um agarrou a orelha e disse: "o elefante é como uma folha de couve". O segundo abraçou com as mãos uma das suas pernas e disse: "o elefante é como um tronco de árvore". O terceiro agarrou o elefante pelo rabo e disse: "o elefante é como uma corda". Então - como diz a parábola - começaram a discutir, e gritando: "o elefante é assim e assado", lançaram-se uns contra os outros e começaram a bater-se aos murros.
 

@@ -23,7 +23,7 @@ Para começar, perguntemos aos participantes que 5 objetos levariam para o deser
 .. hlist::
    :columns: 3
 
-   * Trilogia de Tolkien
+   * "O Senhor dos Anéis" de Tolkien
    * Internet sem fios
    * Saco-cama de penas
    * Livrinho das Lamentações Amargas

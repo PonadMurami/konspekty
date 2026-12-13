@@ -64,7 +64,7 @@ O regresso a casa não é o fim do nosso caminho, mas o seu início. Estamos no 
 
 Vejamos o que diz a Igreja sobre pôr-se a caminho, sobre o caminhar:
 
-   Vós, jovens, encontrais-vos muitas vezes numa encruzilhada e não sabeis que caminho escolher, para onde ir. Há muitos caminhos errados, muitas soluções fáceis, bem como muitas incertezas. Nesses momentos, não vos esqueçais de que só Cristo, só o Seu Evangelho, o Seu exemplo, os Seus mandamentos são o caminho certo, que leva à felicidade plena e duradoura. Um caminho espera por vós
+   Vós, jovens, encontrais-vos muitas vezes numa encruzilhada e não sabeis que caminho escolher, para onde ir. Há muitos caminhos errados, muitas soluções fáceis, bem como muitas incertezas. Nesses momentos, não vos esqueçais de que só Cristo, só o Seu Evangelho, o Seu exemplo, os Seus mandamentos são o caminho certo, que leva à felicidade plena e duradoura.
 
    -- São João Paulo II -- Mensagem para o Dia Mundial da Juventude 1989
 

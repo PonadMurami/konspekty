@@ -143,7 +143,7 @@ Daqui a pouco cada um de nós vai receber o seu texto, com espaços para preench
 
        **Quem era Jesus para o povo nesta cena?**
 
-       Mediador entre Deus e o Pai.
+       Mediador entre Deus e os homens.
 
 .. list-table::
    :widths: 50 50

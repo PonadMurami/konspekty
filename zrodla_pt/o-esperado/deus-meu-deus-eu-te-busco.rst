@@ -103,7 +103,7 @@ e opcionalmente:
 
 João Batista também estava profundamente perturbado e dececionado com o comportamento de Jesus. A forma como Jesus cumpria a missão do Messias estava longe do que João ensinava quando batizava nas águas do Jordão. Na prisão vive uma prova de fé peculiar, que o purifica completamente e o aproxima ainda mais do coração de Deus. Lembremo-nos também que João Batista está dececionado simultaneamente com o Messias e com o seu primo.
 
-Jonas, por sua vez, zanga-se com Deus porque Ele cumpriu o que tinha anunciado. Às vezes acontece que no fundo da nossa alma temos a esperança de que Deus faça algo à nossa maneira, e não à sua.
+Jonas, por sua vez, zanga-se com Deus porque Ele não executou o castigo anunciado, mas teve compaixão de Nínive. Às vezes acontece que no fundo da nossa alma temos a esperança de que Deus faça algo à nossa maneira, e não à sua.
 
 * Com que frequência a deceção por causa de uma coisa me oculta todos os outros dons de Deus?
 
@@ -154,7 +154,7 @@ A humildade é um assunto difícil: alguns dizem que a humildade é uma virtude 
 
 Nos assuntos de Deus, o homem humilde deve reconhecer que todo o bem provém apenas de Deus, e olhando para os seus dons e talentos inatos sabe que os recebeu de Deus, por isso, por mais talentoso que seja, não se sentirá melhor nem humilhará os menos capazes, e, não tendo dons naturais especiais, não desesperará nem invejará os outros, pois sabe que se Deus não lhos concedeu, é que evidentemente não precisa deles.
 
-A aplicação do encontro é bastante simples, e ao mesmo tempo significativa no que diz respeito ao nosso caminho para a santidade. A primeira coisa a que devemos prestar atenção é se estamos prontos para a verdade. Jonas é um bom exemplo para nós de que mesmo quando Deus cumprir o que disse, continuaremos insatisfeitos, porque as nossas expectativas não serão satisfeitas.
+A aplicação do encontro é bastante simples, e ao mesmo tempo significativa no que diz respeito ao nosso caminho para a santidade. A primeira coisa a que devemos prestar atenção é se estamos prontos para a verdade. Jonas é um bom exemplo para nós de que mesmo quando Deus mostrar misericórdia, podemos ficar insatisfeitos, porque as nossas expectativas não serão satisfeitas.
 
 Reflitamos sobre os aspetos da nossa vida que precisam de ser conhecidos e procurados. Procuremos as áreas da nossa vida que temos medo de conhecer, porque nos assusta o que podemos descobrir e a deceção que daí pode vir. Pensemos nisto à noite e anotemos as nossas reflexões. Confiemo-las a Deus durante a oração da manhã de sábado.
 

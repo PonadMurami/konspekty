@@ -33,7 +33,7 @@ Fomos enviados. Fomos chamados. É uma das verdades fundamentais da fé - Deus a
 
 .. note:: Pode-se não saber ainda!
 
-Na viragem de 1997 para 1998 realizou-se em Roma um congresso dedicado às vocações. Vamos agora recorrer a este texto oficial da Igreja e confrontar-nos com ele.
+Em maio de 1997 realizou-se em Roma um congresso dedicado às vocações. Vamos agora recorrer a este texto oficial da Igreja e confrontar-nos com ele.
 
 Leiamos:
 
@@ -143,7 +143,7 @@ A chave é precisamente a mudança de perspetiva de sexta-feira. Alguém do trab
 Servir na comunidade, até ao fim e... desde agora
 =================================================
 
-Na Mensagem para a Quaresma deste ano Francisco recordou: «Como desejo que **os lugares onde a Igreja se manifesta, particularmente as nossas paróquias e as nossas comunidades, se tornem ilhas de misericórdia no meio do mar da indiferença!**»
+Na Mensagem para a Quaresma de 2015 Francisco recordou: «Como desejo que **os lugares onde a Igreja se manifesta, particularmente as nossas paróquias e as nossas comunidades, se tornem ilhas de misericórdia no meio do mar da indiferença!**»
 
 * O Papa fala de comunidades, grupos. Porquê?
 
@@ -161,14 +161,14 @@ Como dizia um clássico "são precisos dois para dançar o tango". O simples fac
 
 O serviço da misericórdia é algo que se escolhe para sempre. Quando se vê esta perspetiva evangélica de que aqui temos falado o tempo todo, ela deixa uma marca duradoura. Por isso, nesse caso, "volta-se da montanha das bem-aventuranças já uma pessoa diferente".
 
-Leiamos mais um fragmento da homilia, cujos fragmentos lemos ontem no encontro:
+Leiamos mais um fragmento do discurso, cujos fragmentos lemos ontem no encontro:
 
     | “Sabemos que aqui, neste lugar, em Westerplatte, em setembro de 1939, um grupo de jovens polacos, soldados, sob o comando do major Henryk Sucharski, resistiu com nobre obstinação, empreendendo uma luta desigual com o invasor. Uma luta heroica.
     | Permaneceram na memória da nação como um símbolo eloquente. É preciso que este símbolo continue a falar, que constitua um desafio para pessoas e gerações de polacos sempre novas.
     | **Cada um de vós, jovens amigos, encontra também na vida algum «Westerplatte» seu. Alguma dimensão de tarefas que deve empreender e cumprir. Alguma causa justa pela qual não se pode não lutar. Algum dever, alguma obrigação, a que não se pode fugir. Não se pode «desertar».**
     | Finalmente - alguma ordem de verdades e valores que é preciso «manter» e «defender», como esse Westerplatte, em si e à volta de si. Sim, defender - para si e para os outros.”
 
-    -- Homilia durante a liturgia da palavra dirigida à juventude reunida em Westerplatte -- 12 de junho de 1987
+    -- Discurso durante a liturgia da palavra dirigido à juventude reunida em Westerplatte -- 12 de junho de 1987
 
 Apesar de estarmos juntos há menos de dois dias, tentaremos, num espírito de confiança cristã, abrir-nos uns aos outros. Enfrentamos estas perguntas?
 
@@ -195,7 +195,7 @@ Cada um dos participantes procura prestar um serviço maduro de misericórdia a 
 Resumo + Aplicação
 ==================
 
-A 11 de janeiro de 2016, durante a oração do Angelus, Francisco disse: “É necessária hoje a misericórdia e é essencial que os fiéis leigos a vivam e a levem aos diversos ambientes sociais. Avante! Estamos a viver o tempo da misericórdia, este é precisamente o tempo da misericórdia.”
+A 11 de janeiro de 2015, durante a oração do Angelus, Francisco disse: “É necessária hoje a misericórdia e é essencial que os fiéis leigos a vivam e a levem aos diversos ambientes sociais. Avante! Estamos a viver o tempo da misericórdia, este é precisamente o tempo da misericórdia.”
 
 Escolhamos, para cada um destes momentos, uma coisa que faremos como gesto de misericórdia:
 

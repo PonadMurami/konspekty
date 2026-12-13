@@ -62,7 +62,7 @@ Nos nossos cadernos temos uma lista de 75 valores. Vamos agora fazer um trabalho
 +------------------+---------------+---------------+-----------------+----------------+
 | Conforto         | Respeito      | Intuição      | Tempo livre     | Perseverança   |
 +------------------+---------------+---------------+-----------------+----------------+
-| Sinceridade      | Gratidão      | Apreciação    | Conhecimento    | Espontaneidade |
+| Benevolência     | Gratidão      | Apreciação    | Conhecimento    | Espontaneidade |
 +------------------+---------------+---------------+-----------------+----------------+
 | Realizações      | Inteligência  | Aprendizagem  | Viagens         | Igualdade      |
 +------------------+---------------+---------------+-----------------+----------------+

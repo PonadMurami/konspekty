@@ -6,7 +6,7 @@ Encontro 3. - Como procuro?
 Objetivo do Encontro
 ====================
 
-Partilhar a experiência da própria busca. Descobrir a ilusão que existe entre dizer que se procura e procurar de facto. O objetivo educativo é fazer a cada um dos participantes a pergunta fundamental: o que procuras?
+Descobrir o valor da própria busca, também quando é acompanhada de emoções difíceis e da falta de respostas. Refletir sobre onde e como procuramos respostas às perguntas da fé, em particular sobre o lugar que nisso ocupa o Espírito Santo. O objetivo educativo é convencer os participantes de que a busca incessante, aberta à surpresa, é o caminho normal de quem tem fé.
 
 Observações para o animador
 ============================
@@ -73,7 +73,7 @@ As nossas buscas despertam muitas emoções diferentes – falámos disso ontem.
 
 * Que exemplo vos foi mais fácil encontrar na memória? Porquê?
 
-Na verdade, a resposta a esta pergunta revela-nos até que ponto conseguimos viver a nossa busca como algo valioso em si mesmo. Não há como negar que é difícil. Não devemos desanimar quando não o conseguimos. Façamos uma pergunta através de uma analogia (Artur: que a mim pessoalmente me toca):
+Na verdade, a resposta a esta pergunta revela-nos até que ponto conseguimos viver a nossa busca como algo valioso em si mesmo. Não há como negar que é difícil. Não devemos desanimar quando não o conseguimos. Façamos uma pergunta através de uma analogia:
 
 * Conseguimos alegrar-nos tanto com a própria caminhada até ao cimo da montanha como com a vista no final, ou consideramos a caminhada um "mal necessário" que, ainda assim, vale a pena por causa da bela vista?
 
@@ -83,7 +83,7 @@ Tentemos chegar à "beleza de procurar/buscar/esperar". Imaginemos outro exemplo
 
 * O que dá a busca à pessoa que procura? O que dá a busca à pessoa procurada?
 
-Reparemos que todo este bem acontece apesar das emoções negativas: medo, receio, inquietação, raiva por ainda não termos chegado, etc.! Mas são emoções, e as emoções não têm valor moral. Por outras palavras – podem acontecer coisas boas apesar de emoções pouco agradáveis. O mesmo se passa nas nossas buscas! (Artur: isto não é para incentivar os participantes a chegar tarde a casa! ;))
+Reparemos que todo este bem acontece apesar das emoções negativas: medo, receio, inquietação, raiva por ainda não termos chegado, etc.! Mas são emoções, e as emoções não têm valor moral. Por outras palavras – podem acontecer coisas boas apesar de emoções pouco agradáveis. O mesmo se passa nas nossas buscas!
 
 Cada um de nós procura alguma coisa – fomos tomando consciência disso desde o início deste retiro. Sem dizer o que procuramos (se não quisermos), respondamos a uma pergunta que nos mostrará como podemos aproveitar este nosso tempo de "busca":
 
@@ -120,7 +120,7 @@ Ontem, no encontro, falámos de uma certa dinâmica da busca. Se estamos sempre 
 
    -- Lc 24,13-21
 
-* Porque disseram os apóstolos esta frase? (porque deixaram de procurar)
+* Porque disseram os discípulos esta frase? (porque deixaram de procurar)
 
 * Já vos aconteceu algo semelhante: rotularam alguma coisa e depois ficaram sinceramente surpreendidos ao perceber que se tinham enganado?
 

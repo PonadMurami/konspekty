@@ -109,7 +109,7 @@ Quando todos partilharem a sua resposta, fazemos perguntas de aprofundamento:
 - O que muda cada uma delas no meu olhar sobre Deus?
 - Que perguntas nasceram em mim após conhecer estas interpretações?
 
-Existe ainda outra interpretação possível deste fragmento que diz que Deus tem em mente sobretudo Jesus - que já na criação do mundo existia como homem, com natureza humana. É olhando para Ele que o Pai nos criou. Jesus é, pois, não tanto o Novo Adão, mas na realidade o Adão original, o modelo de toda a humanidade. No entanto, somos capazes de nos aperceber disto apenas olhando para a Bíblia e para a história da salvação na perspetiva do tempo.
+Existe ainda outra interpretação possível deste fragmento que diz que Deus tem em mente sobretudo Jesus - que já na criação do mundo existia como Verbo eterno. É olhando para Ele que o Pai nos criou. Jesus é, pois, não tanto o Novo Adão, mas na realidade o Adão original, o modelo de toda a humanidade. No entanto, somos capazes de nos aperceber disto apenas olhando para a Bíblia e para a história da salvação na perspetiva do tempo.
 
 Interpretação da Palavra de Deus
 ================================

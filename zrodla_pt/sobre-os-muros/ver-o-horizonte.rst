@@ -145,11 +145,11 @@ Vale a pena fazer aqui uma tempestade de ideias, um mapa mental, e anotar tudo o
 2. "Nunca vou aprender a tocar guitarra." => "Se praticar sistematicamente, em breve aprenderei a tocar guitarra."
 3. "Não sou uma pessoa interessante, por isso é melhor não falar." => "Sou uma pessoa única e irrepetível; se tiver a coragem de falar mais vezes na presença de outras pessoas, poderei mostrar o meu interior interessante."
 
-É impossível elevar-se acima dos muros sem Jesus - só Ele é capaz não apenas de vencer cada uma das nossas fraquezas, mas de as transformar em algo bom. É Ele que hoje se coloca ao meu lado e diz que quer jantar comigo em minha casa. Jesus não nos quer arrancar deste mundo - quer entrar no nosso mundo, deter-se nele e nele permanecer connosco. De forma perfeita exprimiu-o a Beata Madre Teresa de Calcutá (este texto está no caderno):
+É impossível elevar-se acima dos muros sem Jesus - só Ele é capaz não apenas de vencer cada uma das nossas fraquezas, mas de as transformar em algo bom. É Ele que hoje se coloca ao meu lado e diz que quer jantar comigo em minha casa. Jesus não nos quer arrancar deste mundo - quer entrar no nosso mundo, deter-se nele e nele permanecer connosco. De forma perfeita exprimiu-o a Santa Madre Teresa de Calcutá (este texto está no caderno):
 
    O mesmo Deus infinitamente bom e misericordioso, que cuida de ti hoje, também cuidará de ti amanhã e em todos os dias seguintes. Ou afastará de ti o sofrimento, ou dar-te-á força para o suportares. Por isso, mantém a calma e afasta de ti todo o medo, temor e ansiedade que a tua imaginação te sugere.
 
-   -- Beata Madre Teresa de Calcutá
+   -- Santa Madre Teresa de Calcutá
 
 Perceber o horizonte
 ====================

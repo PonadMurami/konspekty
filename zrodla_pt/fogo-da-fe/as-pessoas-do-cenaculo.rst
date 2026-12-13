@@ -103,7 +103,7 @@ Mover montanhas não traz grande proveito espiritual. É difícil determinar o q
 
 * O que há entre estar fechado no cenáculo e essa alegria de viver? (O Espírito! A Sua vinda!)
 
-Os apóstolos, que foram a todo o mundo conhecido por eles e anunciaram Jesus em línguas que antes nem sequer entendiam. Não eram perfeitos. Esconderam-se no cenáculo! Eles não entenderam o Seu ensinamento! Dececionaram o Mestre (não estavam junto à cruz)! Falando em português claro, meteram água onde foi possível. Mas... estavam abertos ao Espírito e eram **verdadeiros** (por exemplo, Tomé: se tem dúvidas, não sorri amarelo nem diz que sim a tudo, mas diz de chofre - não acreditarei enquanto não vir!)
+Os apóstolos, que foram a todo o mundo conhecido por eles e anunciaram Jesus em línguas que antes nem sequer entendiam. Não eram perfeitos. Esconderam-se no cenáculo! Eles não entenderam o Seu ensinamento! Dececionaram o Mestre (junto à cruz ficou apenas João)! Falando em português claro, meteram água onde foi possível. Mas... estavam abertos ao Espírito e eram **verdadeiros** (por exemplo, Tomé: se tem dúvidas, não sorri amarelo nem diz que sim a tudo, mas diz de chofre - não acreditarei enquanto não vir!)
 
 Visto que eles puderam ser assim, nós também podemos. Não é nada anormal se temos problemas com a fé, o problema é que nos fechamos ao Autor de Todo o Movimento.
 

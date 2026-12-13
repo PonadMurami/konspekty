@@ -43,7 +43,7 @@ O resumo da troca de opiniões acima é um trecho do Evangelho:
 
 * O que entendo pelo conceito de talento?
 
-Talento é uma antiga unidade monetária usada nas regiões do Médio Oriente e da Grécia. Alguma vez me perguntei que valor tem esta moeda? Segue-se aqui o "truque" com a Bíblia (Biblia Tysiąclecia). Abrimos na palavra Talento e lemos as definições. Mostramos que um talento tinha um valor enorme. Para nos tornarmos mais conscientes do valor desta moeda, destacamos que 1 talento = 6000 diárias (32 quilogramas de ouro, 1 TALENTO). Este facto pode ser ainda mais enfatizado dizendo que com um trabalho normal durante um ano (isto é, 46 semanas por ano, descontando os feriados e o tempo de férias) e 5 dias úteis com 8 horas de trabalho, 46*5=230 diárias por ano, o que dá 26 anos de trabalho -> após tantos anos receberíamos um pagamento no valor de 1 talento.
+Talento é uma antiga unidade de peso, usada também como medida de valor monetário nas regiões do Médio Oriente e da Grécia. Alguma vez me perguntei que valor tinha um talento? Segue-se aqui o "truque" com a Bíblia (Biblia Tysiąclecia). Abrimos na palavra Talento e lemos as definições. Mostramos que um talento tinha um valor enorme. Para nos tornarmos mais conscientes do valor do talento, destacamos que 1 talento = 6000 diárias (cerca de 32 quilogramas de prata, 1 TALENTO). Este facto pode ser ainda mais enfatizado dizendo que com um trabalho normal durante um ano (isto é, 46 semanas por ano, descontando os feriados e o tempo de férias) e 5 dias úteis com 8 horas de trabalho, 46*5=230 diárias por ano, o que dá 26 anos de trabalho -> após tantos anos receberíamos um pagamento no valor de 1 talento.
 
 Para comparar, pode-se ler o texto sobre o óbolo da viúva:
 

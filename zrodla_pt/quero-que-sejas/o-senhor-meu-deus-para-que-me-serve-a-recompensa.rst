@@ -170,7 +170,7 @@ Vamos ler:
 
 * Porque achas que o Evangelista o apresenta desta maneira?
 
-A mãe pedia coisas pouco importantes. Jesus vê que na verdade não é isso que ela quer e faz a pergunta diretamente.
+A mãe pedia alguma coisa, mas não disse diretamente o quê. Jesus vê que na verdade não é isso que ela quer e faz a pergunta diretamente - só então a mãe exprime o seu pedido.
 
 * Qual é a diferença entre "capricho" e desejo?
 

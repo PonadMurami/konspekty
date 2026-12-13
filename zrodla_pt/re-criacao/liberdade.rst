@@ -104,7 +104,7 @@ Definições de liberdade:
 
    5. A liberdade é a possibilidade, enraizada na razão e na vontade, de agir ou não agir, de fazer isto ou aquilo, e portanto de empreender ações voluntárias por si mesmo.
 
-   6. A liberdade é o direito permitido pela lei.
+   6. A liberdade é o direito de fazer tudo o que as leis permitem.
 
    7. A liberdade é o núcleo da dignidade inalienável de cada ser humano, uma vez que constitui o seu "eu" mais profundo.
 

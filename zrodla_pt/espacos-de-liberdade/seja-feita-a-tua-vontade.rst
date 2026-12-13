@@ -45,7 +45,7 @@ Segundo o CIC:
 
 * a vontade do Pai é "que todos os homens se salvem e cheguem ao conhecimento da verdade" (1 Tm 2,4)
 * "pois quer que todos cheguem à conversão" (2 Pe 3,9)
-* toda a vontade de Deus: "que vos ameis uns aos outros como Eu vos amei"
+* toda a vontade de Deus: "que vos ameis uns aos outros como Eu vos amei" (Jo 13,34)
 
 Deus deixa-nos um espaço livre para agir => afinal, temos liberdade. Recebemos sinais de orientação pelos quais nos devemos guiar. Se os observamos e pomos em prática, agimos segundo a vontade do Pai.
 

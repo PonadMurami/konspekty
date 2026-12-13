@@ -99,7 +99,7 @@ Vejamos a que pode levar sucessivamente perder o sentido:
 * Varro o pó para debaixo do tapete, e depois acabo por respirá-lo de qualquer maneira
 * Então porque é que copio nos testes?
 * Então, quando faço o trajeto e me esqueço de validar o bilhete, rasgo o bilhete não validado e deito-o ao lixo?
-* Então na Alemanha, onde não há confissão auricular, já estarias na cama com ela?
+* Então, se não houvesse confissão auricular, já estarias na cama com ela?
 
 Em todos os casos é muito fácil perder o sentido, e isso geralmente leva a uma distorção completa do sentido da nossa ação. Às vezes perdemos o objetivo de vista, mudamos decisões, cometemos erros humanos comuns.
 

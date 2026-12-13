@@ -92,7 +92,7 @@ A abertura não é uma característica estável, dada de uma vez para sempre. N�
 - Que experiências (tuas ou de outras pessoas) influenciaram a~tua realidade ou mudaram algo na tua forma de olhar para o mundo?
 - A~abertura equivale a~uma procura incessante de "terras desconhecidas"?
 
-Um pouco sim e~um pouco não. As novas experiências abrem caminho a~novas possibilidades e~alargam horizontes (por exemplo: a~história dos voos espaciais; a~história dos elementos descobertos pelos cientistas e~depois utilizados na quimio e~na radioterapia -- o polónio e~o rádio; as minhas próprias experiências de vida, que me levaram ao lugar onde estou hoje). No entanto, a~abertura não é apenas a~arte de descobrir coisas novas, mas também a~capacidade de perceber e~explorar detalhes em espaços e~fenómenos que já conhecemos. É descobrir "pequenos sabores" e~alegrar-se com eles. Para decidir participar em alguma coisa é necessária abertura, e~para chegar a~ela precisamos de coragem.
+Um pouco sim e~um pouco não. As novas experiências abrem caminho a~novas possibilidades e~alargam horizontes (por exemplo: a~história dos voos espaciais; a~história da descoberta do polónio e~do rádio pelos cientistas -- o rádio foi depois utilizado na radioterapia; as minhas próprias experiências de vida, que me levaram ao lugar onde estou hoje). No entanto, a~abertura não é apenas a~arte de descobrir coisas novas, mas também a~capacidade de perceber e~explorar detalhes em espaços e~fenómenos que já conhecemos. É descobrir "pequenos sabores" e~alegrar-se com eles. Para decidir participar em alguma coisa é necessária abertura, e~para chegar a~ela precisamos de coragem.
 
 Coragem
 =======
@@ -110,7 +110,7 @@ Para ir em direção ao que é novo, é preciso ter coragem.
 
 .. note:: Neste contexto, a~temeridade é uma atitude que despreza o perigo, uma coragem exibicionista.
 
-A coragem tem muitos rostos (superar o medo, reconhecer um erro, exprimir a~própria opinião); motiva-nos, empurra-nos para a~ação, permite-nos experimentar. Nas páginas da Sagrada Escritura, Jesus muito frequentemente chama e~encoraja a~vencer o medo (diversas formas do apelo de Deus à~coragem aparecem na Escritura 366 vezes). Será que isso significa que já nunca posso sentir medo? Não. O~medo é um elemento natural da vida, mas aqui convém distinguir entre medo e~angústia.
+A coragem tem muitos rostos (superar o medo, reconhecer um erro, exprimir a~própria opinião); motiva-nos, empurra-nos para a~ação, permite-nos experimentar. Nas páginas da Sagrada Escritura, Jesus muito frequentemente chama e~encoraja a~vencer o medo (diversas formas do apelo de Deus à~coragem aparecem na Escritura muitas vezes). Será que isso significa que já nunca posso sentir medo? Não. O~medo é um elemento natural da vida, mas aqui convém distinguir entre medo e~angústia.
 
 Na terminologia psicológica, o medo e~a~angústia são estados emocionais diferentes. O~medo aparece diante de uma ameaça real, enquanto a~angústia resulta de um perigo imaginado ou previsto.
 

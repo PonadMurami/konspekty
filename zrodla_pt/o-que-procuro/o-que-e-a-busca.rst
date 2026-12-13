@@ -48,7 +48,7 @@ Viajantes - buscadores
 
 Vou ler-vos agora um texto mais sério. É uma biografia; adivinhem de quem:
 
-   Nasceu a 25 de agosto ou a 31 de outubro de 1451 em Génova e morreu a 20 de maio de 1506 em Valladolid. Navegador e explorador europeu.
+   Nasceu entre 25 de agosto e 31 de outubro de 1451 em Génova e morreu a 20 de maio de 1506 em Valladolid. Navegador e explorador europeu.
 
    Capitão da expedição que, pela primeira vez na história moderna, atravessou o Oceano Atlântico tropical, em 1492.
 

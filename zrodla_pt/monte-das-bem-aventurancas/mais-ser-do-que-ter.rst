@@ -158,7 +158,7 @@ Leiamos: (ou Jo 13, 1-17 (o lava-pés))
 
 * Como te sentes quando imaginas que outros te chamam por ex. "Camilo servo das pessoas"? Porquê?
 
-Leiamos um fragmento da Homilia de João Paulo II de 1987 em Westerplatte dividindo-a em duas etapas:
+Leiamos um fragmento do discurso de João Paulo II de 1987 em Westerplatte dividindo-o em duas etapas:
 
     | **[1]** São atuais aqui as palavras do cardeal Newman, de que são precisos «homens que conheçam a sua religião e que a aprofundem; que saibam exatamente qual é a sua posição; que estejam conscientes daquilo em que acreditam e daquilo em que não acreditam; que conheçam tão bem o seu Credo que possam dar conta dele; que conheçam a história a tal ponto que saibam defendê-la» (John Henry Newman, On Consulting the Faithful in Matters of Doctrine).
     | **[2]** O jovem do Evangelho tinha uma visão muito clara dos princípios segundo os quais se deve construir a vida humana. E no entanto também ele num certo momento não conseguiu cruzar o limiar dos seus condicionamentos. Quando Cristo, dirigindo-se a ele com amor, disse: «Segue-Me» (cf. Mc 10, 21) - não foi. Não foi, porque «tinha muitos bens» (cf. Mc 10, 22). O desejo de guardar tudo o que tinha impediu-o. O desejo de «ter», de «ter mais», impediu-o de «ser mais».

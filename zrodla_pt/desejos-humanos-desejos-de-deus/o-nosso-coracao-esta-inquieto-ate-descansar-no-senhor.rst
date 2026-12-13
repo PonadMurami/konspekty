@@ -40,7 +40,7 @@ Introdução - será que Santo Agostinho não exagerou sobre Deus?
 
 Lembremos:
 
-   Criaste-nos, ó Deus, orientados para Ti. E o nosso coração está inquieto, até descansar no Senhor
+   Criaste-nos, ó Deus, orientados para Ti. E o nosso coração está inquieto, até descansar em Ti
 
    -- Santo Agostinho
 

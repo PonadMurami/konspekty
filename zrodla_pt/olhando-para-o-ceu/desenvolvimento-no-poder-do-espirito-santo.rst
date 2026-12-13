@@ -156,7 +156,7 @@ Vale a pena mencionar que há muitos mais fragmentos como este, por exemplo, Mt 
 
 * Como te comportas quando recebes responsabilidade por algo?
 
-Analisámos há pouco a Ascensão e o Envio do Espírito Santo. Conscientemente omitimos um acontecimento que teve lugar entre eles. É o primeiro grande desafio para os apóstolos, a sua primeira decisão que têm de tomar sem a presença de Jesus. Já não podem fisicamente aproximar-se e perguntar-Lhe o que Ele acha. São 11 e querem completar o seu grupo. Têm de escolher um bispo.
+Analisámos há pouco a Ascensão e o Envio do Espírito Santo. Conscientemente omitimos um acontecimento que teve lugar entre eles. É o primeiro grande desafio para os apóstolos, a sua primeira decisão que têm de tomar sem a presença de Jesus. Já não podem fisicamente aproximar-se e perguntar-Lhe o que Ele acha. São 11 e querem completar o seu grupo. Têm de escolher o décimo segundo apóstolo.
 
 Leiamos:
 

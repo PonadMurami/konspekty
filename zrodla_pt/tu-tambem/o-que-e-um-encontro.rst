@@ -165,7 +165,7 @@ Toda esta situação resultou do facto de "sair" dos apóstolos o desejo de domi
 
    -- Gl 2,11-14
 
-Paulo fala com dureza na carta. Está muito irritado com Pedro - com aquele que foi escolhido, distinguido do grupo dos doze. O que poderia Pedro pensar - que aquele que apenas recentemente se tinha convertido o iria instruir? A ele, que conheceu pessoalmente Jesus e, como se não bastasse, foi escolhido por Ele como guia da Igreja? Ah, não! Mas...aceitou estas acusações; veio a verificar-se que Paulo tinha razão e no concílio deu-se razão à sua posição. Soube aceitar a crítica.
+Paulo fala com dureza na carta. Está muito irritado com Pedro - com aquele que foi escolhido, distinguido do grupo dos doze. O que poderia Pedro pensar - que aquele que apenas recentemente se tinha convertido o iria instruir? A ele, que conheceu pessoalmente Jesus e, como se não bastasse, foi escolhido por Ele como guia da Igreja? Ah, não! Mas...aceitou estas acusações; veio a verificar-se que Paulo tinha razão - afinal, já no concílio de Jerusalém (At 15) se deu razão à sua posição. Soube aceitar a crítica.
 
    Alguns dias depois, Paulo disse a Barnabé: «Voltemos a visitar os irmãos em todas as cidades onde anunciámos a palavra do Senhor, para ver como estão.» Barnabé queria levar também consigo João, chamado Marcos. Paulo, porém, achava que não deviam levar consigo aquele que os tinha abandonado na Panfília e não os tinha acompanhado no trabalho. Houve um desacordo tão acentuado que se separaram um do outro: Barnabé levou consigo Marcos e embarcou para Chipre. Paulo escolheu Silas para companheiro e partiu, recomendado pelos irmãos à graça do Senhor.
 

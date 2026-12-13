@@ -109,7 +109,7 @@ Ao resumir o encontro, é preciso notar que, se já agora estamos a construir es
     | Ó Senhor, fazei de nós instrumentos da vossa paz;
     | para que semeemos o amor onde há ódio;
     | o perdão onde há ofensa,
-    | a união onde há dúvida;
+    | a fé onde há dúvida;
     | a esperança onde há desespero;
     | a luz onde há trevas;
     | a alegria onde há tristeza.
