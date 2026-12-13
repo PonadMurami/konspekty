@@ -6,7 +6,7 @@ Encuentro 3. - La risa de Sara
 Objetivo del encuentro - introducción para el animador
 ======================================================
 
-Estamos después de una parte significativa del retiro, así que podemos resumir ciertas cosas, destacando al mismo tiempo que aún no han terminado y animamos a exprimir al máximo el final. Miramos desde un lado a Abraham, que ya no cree mucho que su esposa pueda obsequiarle con un hijo. La historia que presentaremos en un momento es en realidad un hermoso relato sobre la fidelidad de Dios. He aquí los contenidos más importantes que queremos transmitir a los participantes:
+Ya ha pasado buena parte del retiro, así que podemos resumir ciertas cosas, destacando al mismo tiempo que aún no ha terminado y animando a aprovechar al máximo el final. Miramos desde fuera a Abraham, que ya no cree mucho que su esposa pueda darle un hijo. La historia que presentaremos en un momento es en realidad un hermoso relato sobre la fidelidad de Dios. He aquí los contenidos más importantes que queremos transmitir a los participantes:
 
 * Si quieres tener una verdadera relación con Dios - tienes que ser tú mismo, no hay otra opción. Con todas tus ideas, con tu temperamento y carácter, con la tristeza y las decepciones.
 
@@ -40,7 +40,7 @@ El arte de reírse ante Dios
 
 Leamos:
 
-    Entonces ellos le dijeron: «¿Dónde está Sara tu mujer?». Y él respondió: «Allí en la tienda». Y dijo uno de ellos: «Ciertamente volveré a ti por este tiempo el año que viene; y he aquí, Sara tu mujer tendrá un hijo». Y Sara estaba escuchando a la puerta de la tienda que estaba detrás de él. Abraham y Sara eran ancianos, entrados en años; y a Sara le había cesado ya la costumbre de las mujeres. Y Sara se rió para sus adentros, diciendo: «¿Tendré placer después de haber envejecido, siendo también viejo mi señor?». Y el Señor dijo a Abraham: «¿Por qué se ha reído Sara, diciendo: “¿Concebiré en verdad siendo yo tan vieja?”. ¿Hay algo demasiado difícil para el Señor? Volveré a ti al tiempo señalado, por este tiempo el año que viene, y Sara tendrá un hijo». Entonces Sara lo negó, diciendo: «No me he reído», porque tuvo miedo. Mas El dijo: «No, es cierto que te has reído».
+    Ellos le dijeron: «¿Dónde está Sara, tu mujer?». Contestó: «Aquí, en la tienda». Y uno añadió: «Cuando vuelva a ti, dentro del tiempo de costumbre, Sara habrá tenido un hijo». Sara estaba escuchando detrás de la entrada de la tienda. Abraham y Sara eran ancianos, de edad muy avanzada, y Sara ya no tenía sus períodos. Sara se rio para sus adentros, pensando: «Cuando ya estoy agotada, ¿voy a tener placer, con un marido tan viejo?». Entonces el Señor dijo a Abraham: «¿Por qué se ha reído Sara, diciendo: "¿De verdad que voy a tener un hijo, yo tan vieja?". ¿Hay algo demasiado difícil para el Señor? Cuando vuelva a visitarte por esta época, dentro del tiempo de costumbre, Sara habrá tenido un hijo». Pero Sara lo negó: «No me he reído», dijo, pues estaba asustada. Él replicó: «No lo niegues, te has reído».
 
     -- Gn 18,9-15
 
@@ -50,11 +50,11 @@ Leamos:
 
 *“¿Hay algo demasiado difícil para el Señor?”* Esta pregunta de Dios nos hace conscientes de cuán enormemente Su mirada supera a la nuestra y cómo la categoría de "imposible" está completamente ausente en el plan de salvación de Dios. El camino de la fe, al que Dios invita a los patriarcas, se basa pues no en el hombre, sino en el Dios todopoderoso. Es Él quien se "ríe" el último.
 
-* ¿A veces me siento divertido/desorientado por las ideas de Dios? ¿Por qué?
+* ¿A veces las ideas de Dios me hacen gracia o me desconciertan? ¿Por qué?
 
 * ¿Cuándo tengo esos momentos en los que no soy capaz de creerle al 100%?
 
-No importa cuántos años tengamos, cuánto hayamos pasado con Dios y cuánto Lo hayamos conocido. Puede parecernos que nuestra relación después de cruzar cierto "grado de intimidad" permanecerá en el mismo nivel estable y nada nos sorprenderá. Y, sin embargo, a Dios le gusta asombrar y lo hace con bastante buen estilo. No hay de qué defenderse, vale la pena ser sorprendido así.
+No importa cuántos años tengamos, cuánto hayamos pasado con Dios y cuánto Lo hayamos conocido. Puede parecernos que nuestra relación después de cruzar cierto "grado de intimidad" permanecerá en el mismo nivel estable y nada nos sorprenderá. Y, sin embargo, a Dios le gusta asombrar y lo hace con bastante buen estilo. No hay por qué resistirse: vale la pena dejarse sorprender así.
 
 **Temperamento en la fe**
 
@@ -68,57 +68,57 @@ Hablábamos de identidad, deseos, búsqueda de uno mismo. En todo esto tiene gra
 
 El carácter se puede templar, desarrollar, etc. El temperamento es algo independiente de nosotros, es una cuestión genética (tipo emocional innato), que no está sujeta a evaluación moral (el carácter sí).
 
-Se puede hacer aquí una pequeña forma activadora (si te importa el tiempo puedes presentar tú mismo brevemente estos cuatro tipos), en la que el papel principal lo jugarán los 4 tipos principales de temperamento: colérico, melancólico, sanguíneo, flemático. Se puede dividir en 4 grupos, cada uno tiene un temperamento para caracterizar en una hoja. El animador confronta nuestro conocimiento basándose en su conocimiento extraído de la información que se asigna a cada temperamento en los materiales al final del esquema.
+Se puede hacer aquí una pequeña dinámica (si vas justo de tiempo, puedes presentar tú mismo brevemente estos cuatro tipos), en la que el papel principal lo jugarán los 4 tipos principales de temperamento: colérico, melancólico, sanguíneo, flemático. Se puede dividir a los participantes en 4 grupos; cada uno describe en una hoja un temperamento. El animador contrasta lo que hemos dicho con la información sobre cada temperamento que se encuentra en los materiales al final del esquema.
 
 * ¿Cómo puede influir el temperamento en mi vida espiritual?
 
 * ¿Cómo se refleja en la relación directa con Dios?
 
-* ¿Hay en mí tal tentación de fingir ante Dios (por ejemplo en la oración) ser más "piadoso"? ¿Me pongo de puntillas, me exalto a la fuerza, a pesar de que caigo, para sentirme más "blanqueado"?
+* ¿Hay en mí tal tentación de fingir ante Dios (por ejemplo en la oración) ser más "piadoso"? ¿Me pongo de puntillas, intento elevarme a la fuerza, a pesar de que caigo, para sentirme más "blanqueado"?
 
 Si no admito ante Dios mi pecaminosidad/debilidad, nunca podré experimentar verdaderamente Su amor.
 
 * ¿Tengo a veces esa impresión de que no sé ser totalmente yo mismo ante Dios? ¿Por qué?
 
-* ¿Me siento lo suficientemente digno ante Dios para hablar con él totalmente sinceramente, ser yo mismo con todos mis defectos y virtudes? ¿Por qué sí/no?
+* ¿Me siento lo suficientemente digno ante Dios para hablar con Él con total sinceridad, ser yo mismo con todos mis defectos y virtudes? ¿Por qué sí/no?
 
 * ¿Podríamos incluso arriesgarnos a afirmar que a Dios le importa más la verdad que la piedad? ¿Qué significa esto para mí?
 
-Soy tal y no otro no sin razón. No me creó así para que fingiera ante Él ser otro. Tal temperamento, carácter - tal relación con Dios. Si soy muy sensible, ¿qué sentido tiene fingir ante Dios (lo que no nos exime por supuesto del trabajo sobre nosotros mismos, que debe resultar de dicha admisión) que nada me afecta? La relación con Dios es un reflejo de la verdad sobre nosotros.
+No sin razón soy como soy. No me creó así para que fingiera ante Él ser otro. Según sean mi temperamento y mi carácter, así será mi relación con Dios. Si soy muy sensible, ¿qué sentido tiene fingir ante Dios (lo que no nos exime por supuesto del trabajo sobre nosotros mismos, que debe resultar de dicha admisión) que nada me afecta? La relación con Dios es un reflejo de la verdad sobre nosotros.
 
 Sodoma y Gomorra
 ================
 
 Leamos:
 
-    Entonces los hombres se levantaron de allí, y miraron hacia Sodoma; y Abraham iba con ellos para despedirlos. Y el Señor dijo: «¿Ocultaré a Abraham lo que voy a hacer, puesto que ciertamente Abraham llegará a ser una nación grande y poderosa, y en él serán benditas todas las naciones de la tierra? Porque yo lo he escogido para que mande a sus hijos y a su casa después de él que guarden el camino del Señor, haciendo justicia y juicio, para que el Señor cumpla en Abraham todo lo que El ha dicho acerca de él». Y el Señor dijo: «El clamor de Sodoma y Gomorra es ciertamente grande, y su pecado es sumamente grave. Descenderé ahora y veré si han hecho en todo conforme a su clamor, el cual ha llegado hasta mí; y si no, lo sabré». Y se apartaron de allí los hombres y fueron hacia Sodoma, mientras Abraham estaba todavía de pie delante del Señor. Y Abraham se acercó, y dijo: «¿En verdad destruirás al justo junto con el impío? Tal vez haya cincuenta justos dentro de la ciudad; ¿en verdad la destruirás y no perdonarás el lugar por amor a los cincuenta justos que hay en ella? Lejos de ti hacer tal cosa: matar al justo con el impío, de modo que el justo y el impío sean tratados de la misma manera. ¡Lejos de ti! El Juez de toda la tierra, ¿no hará justicia?». Entonces el Señor dijo: «Si hallo en Sodoma cincuenta justos dentro de la ciudad, perdonaré a todo el lugar por amor a ellos». Y Abraham respondió, y dijo: «He aquí, ahora me he atrevido a hablar al Señor, yo que soy polvo y ceniza. Tal vez falten cinco para los cincuenta justos, ¿destruirás por los cinco a toda la ciudad?». Y El respondió: «No la destruiré si hallo allí cuarenta y cinco». Le habló de nuevo, y dijo: «Tal vez se hallen allí cuarenta». Y El respondió: «No lo haré, por amor a los cuarenta». Entonces dijo: «No se enoje ahora el Señor, y hablaré; tal vez se hallen allí treinta». Y El respondió: «No lo haré si hallo allí treinta». Y dijo: «He aquí, ahora me he atrevido a hablar al Señor; tal vez se hallen allí veinte». Y El respondió: «No la destruiré por amor a los veinte». Entonces dijo: «No se enoje ahora el Señor, y hablaré solo esta vez; tal vez se hallen allí diez». Y El respondió: «No la destruiré por amor a los diez». Y el Señor se fue tan pronto como acabó de hablar con Abraham; y Abraham volvió a su lugar.
+    Los hombres se levantaron de allí y miraron hacia Sodoma; Abraham los acompañaba para despedirlos. El Señor pensó: «¿Puedo ocultarle a Abraham lo que voy a hacer? Abraham se convertirá en un pueblo grande y numeroso, y en él se bendecirán todos los pueblos de la tierra. Lo he escogido para que mande a sus hijos y a su casa después de él que guarden el camino del Señor, practicando la justicia y el derecho, para que el Señor cumpla a Abraham lo que le ha prometido». Por tanto, el Señor dijo: «El clamor contra Sodoma y Gomorra es fuerte y su pecado es grave; voy a bajar, a ver si realmente sus acciones responden a la queja llegada a mí; y si no, lo sabré». Los hombres se volvieron de allí y se dirigieron a Sodoma, mientras Abraham seguía en pie ante el Señor. Abraham se acercó y le dijo: «¿Es que vas a destruir al inocente con el culpable? Si hay cincuenta inocentes en la ciudad, ¿los destruirás y no perdonarás el lugar por los cincuenta inocentes que hay en él? ¡Lejos de ti hacer tal cosa!, matar al inocente con el culpable, de modo que la suerte del inocente sea como la del culpable; ¡lejos de ti! El juez de toda la tierra, ¿no hará justicia?». El Señor contestó: «Si encuentro en la ciudad de Sodoma cincuenta inocentes, perdonaré a toda la ciudad en atención a ellos». Abraham respondió: «¡Me he atrevido a hablar a mi Señor, yo que soy polvo y ceniza! Y si faltan cinco para el número de cincuenta inocentes, ¿destruirás, por cinco, toda la ciudad?». Respondió el Señor: «No la destruiré, si es que encuentro allí cuarenta y cinco». Abraham insistió: «Quizá no se encuentren más que cuarenta». Él dijo: «En atención a los cuarenta, no lo haré». Abraham siguió: «Que no se enfade mi Señor si sigo hablando. ¿Y si se encuentran treinta?». Él contestó: «No lo haré, si encuentro allí treinta». Insistió Abraham: «Ya que me he atrevido a hablar a mi Señor, ¿y si se encuentran allí veinte?». Respondió el Señor: «En atención a los veinte, no la destruiré». Abraham continuó: «Que no se enfade mi Señor si hablo una vez más: ¿y si se encuentran diez?». Contestó el Señor: «En atención a los diez, no la destruiré». Al acabar de hablar con Abraham, el Señor se fue; y Abraham volvió a su lugar.
 
     -- Gn 18,16-33
 
-Vemos lo que resulta de tal verdad. Dios con Abraham están en tal grado de intimidad que es Él quien viene a Abraham a explicarse sobre sus planes. Al mismo tiempo, es una conversación que enseña a Abraham la responsabilidad paterna. Dios cuenta con la opinión del hijo. Y él no es irreflexivo, tiene su opinión, es valiente y sabe discutir con clase.
+Vemos lo que resulta de tal verdad. Dios y Abraham tienen tal grado de intimidad que es Él quien viene a Abraham a explicarse sobre sus planes. Al mismo tiempo, es una conversación que enseña a Abraham la responsabilidad paterna. Dios cuenta con la opinión del hijo. Y él no es irreflexivo, tiene su opinión, es valiente y sabe discutir con clase.
 
 * ¿Cuál fue la primera frase que Dios se dijo a sí mismo? ¿Por qué?
 
-* ¿Cómo fue el regateo por parte de Abraham? ¿Por qué lo hacía? ¿Hay algo que nos sorprenda en este intercambio de frases? ¿Qué?
+* ¿Cómo fue el regateo por parte de Abraham? ¿Por qué lo hacía? ¿Hay algo que nos choque en este intercambio de palabras? ¿Qué?
 
 * ¿Cómo se comporta Dios con respecto a él?
 
-* ¿Soy capaz de imaginarme a mí mismo en una conversación similar con Dios? ¿Con qué frecuencia discuto/intercambio mi opinión diferente con Dios?
+* ¿Soy capaz de imaginarme a mí mismo en una conversación similar con Dios? ¿Con qué frecuencia discuto con Dios o le expreso mi desacuerdo?
 
 * ¿Cómo son esas conversaciones?
 
-* ¿Sé en tales situaciones mantener la clase? (Clase es clase, pero a veces en serio necesitamos echar algo fuera de nosotros. Y eso no es malo.)
+* ¿Sé en tales situaciones mantener la clase? (La clase está muy bien, pero a veces de verdad necesitamos desahogarnos. Y eso no es malo.)
 
-* ¿Cómo son en mí las discusiones con otras personas? ¿Cómo me comporto entonces?
+* ¿Cómo son mis discusiones con otras personas? ¿Cómo me comporto entonces?
 
-Dios cumplió la palabra dada, porque finalmente, Dios destruye la ciudad, pero Lot, el único justo que vivía allí, abandona Sodoma y sobrevive...
+Dios cumplió la palabra dada, porque finalmente, Dios destruye la ciudad, pero Lot, el único justo que vivía allí, abandona Sodoma y sobrevive.
 
 Dios es fiel. Déjate sorprender por Dios
 ========================================
 
 Leamos:
 
-    Entonces el Señor visitó a Sara como había dicho, e hizo el Señor por Sara como había prometido. Y Sara concibió y dio a luz un hijo a Abraham en su vejez, en el tiempo señalado que Dios le había dicho. Y Abraham le puso el nombre de Isaac al hijo que le nació, que le dio a luz Sara. Y circuncidó Abraham a su hijo Isaac a los ocho días, como Dios le había mandado. Abraham tenía cien años cuando le nació su hijo Isaac. Y dijo Sara: «Dios me ha hecho reír; cualquiera que lo oiga se reirá conmigo». Y añadió: «¿Quién le hubiera dicho a Abraham que Sara amamantaría hijos? Pues he dado a luz un hijo en su vejez».
+    El Señor se fijó en Sara, como había dicho, y el Señor cumplió a Sara lo que le había prometido. Sara concibió y dio a Abraham un hijo en su vejez, en el plazo que Dios le había anunciado. Abraham llamó Isaac al hijo que le había nacido, el que le había dado Sara. Abraham circuncidó a su hijo Isaac a los ocho días, como le había mandado Dios. Abraham tenía cien años cuando le nació su hijo Isaac. Sara dijo: «Dios me ha hecho reír; todo el que lo oiga reirá conmigo». Y añadió: «¿Quién le habría dicho a Abraham que Sara iba a criar hijos? Pues le he dado un hijo en su vejez».
 
     -- Gn 21,1-7
 
@@ -132,17 +132,17 @@ Leamos:
 
 .. note:: Isaac (Yitzhak) – nombre masculino de origen hebreo. Deriva de la palabra que significa "risa"
 
-Aparece de nuevo el motivo de la risa. Sara se refiere a él, pero esta vez es una risa de felicidad y alegría que experimentó al dar a luz al hijo. Sara decía: *Dios me ha hecho reír; cualquiera que lo oiga se reirá conmigo* (Gn 21,6). Isaac es la "sonrisa de Dios" para Sara.
+Aparece de nuevo el motivo de la risa. Sara se refiere a él, pero esta vez es una risa de felicidad y alegría que experimentó al dar a luz al hijo. Sara decía: *Dios me ha hecho reír; todo el que lo oiga reirá conmigo* (Gn 21,6). Isaac es la "sonrisa de Dios" para Sara.
 
 * ¿De qué manera podemos describir a Dios cumpliendo las promesas?
 
 * ¿Qué promesas en mi vida se han cumplido?
 
-* ¿Cómo es en mí el cumplimiento de las promesas con respecto a Dios y al prójimo?
+* ¿Cómo cumplo yo mis promesas a Dios y al prójimo?
 
-* ¿Qué espero en un momento dado? ¿El cumplimiento de qué promesa?
+* ¿Qué estoy esperando ahora mismo? ¿El cumplimiento de qué promesa?
 
-Dios no es indiferente a la palabra dada. A veces por alguna razón nos hace esperar un poco más (bueno, por ejemplo 25 años), pero como promete, siempre cumple. Confiamos y creemos que lo hará en el tiempo más adecuado para nosotros (independientemente de cuán absurdo parezca todo). Y gracias a tal espera, tenemos la oportunidad de aprender muchas cosas.
+Dios no es indiferente a la palabra dada. A veces por alguna razón nos hace esperar un poco más (bueno, por ejemplo 25 años), pero cuando promete, siempre cumple. Confiamos y creemos que lo hará en el tiempo más adecuado para nosotros (independientemente de cuán absurdo parezca todo). Y gracias a tal espera, tenemos la oportunidad de aprender muchas cosas.
 
 **Sobre sabores, novedades y salir de la zona de confort.**
 
@@ -154,11 +154,11 @@ Dios no es indiferente a la palabra dada. A veces por alguna razón nos hace esp
 
 * ¿Hubo momentos en mi vida en los que me sentí sorprendido por Dios? ¿Cuáles?
 
-* ¿Qué espacios en mi vida están excepcionalmente bloqueados? ¿Qué temo? (Se puede en este momento utilizar la tabla para imprimir al final del esquema y hablar de las propias limitaciones.)
+* ¿Qué espacios en mi vida están especialmente bloqueados? ¿Qué temo? (Se puede en este momento utilizar la tabla para imprimir al final del esquema y hablar de las propias limitaciones.)
 
 * ¿Hubo situaciones en las que algo grande me pasó de largo, solo porque no supe abandonar el espacio/situación en el que me siento cómodo? ¿Cómo me sentí entonces?
 
-* ¿Qué limitaciones me gustaría superar? ¿Qué me daría eso en absoluto?
+* ¿Qué limitaciones me gustaría superar? ¿Qué me daría eso, en realidad?
 
 * ¿Qué cosa nueva en asuntos de fe he probado recientemente? ¿Cómo sabía, qué me dio?
 
@@ -171,12 +171,12 @@ Dios no es indiferente a la palabra dada. A veces por alguna razón nos hace esp
 Resumen
 =======
 
-El resumen lo dejamos en manos de los participantes. Cada uno puede elegir una cosa que le haya golpeado/quedado en la memoria/gustado excepcionalmente y explicarla.
+El resumen lo dejamos en manos de los participantes. Cada uno puede elegir una cosa que le haya impactado/quedado en la memoria/gustado especialmente y explicarla.
 
 Testimonios
 ===========
 
-Esta parte del encuentro está destinada a los testimonios personales del retiro del animador y los participantes. Si quieres, puedes alargarla a costa de acortar otras partes del esquema.
+Esta parte del encuentro está destinada a los testimonios personales del animador y de los participantes sobre el retiro. Si quieres, puedes alargarla a costa de acortar otras partes del esquema.
 
 Aplicación
 ==========
