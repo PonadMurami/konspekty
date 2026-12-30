@@ -359,6 +359,5 @@ body:not(.pm-home):not(.pm-tags) .rst-content [role=main] section { max-width: 8
 .rst-content [role=main] section > img:not(section):not(.toctree-wrapper), .rst-content [role=main] img { max-width: 100%; height: auto; }
 .rst-content [role=main] img.align-center { margin: 24px auto; }
 
-/* ---------- v18: zdanie o Scriptorium pod spisem treści ---------- */
-.rst-content .pm-scriptorium { border-top: 2px solid var(--ink); margin-top: 64px; padding-top: 24px; }
-.rst-content .pm-scriptorium p { text-align: left; hyphens: manual; margin: 0; }
+/* ---------- v18: narzędzia w menu, z krótkim opisem ---------- */
+.wy-menu-vertical .pm-tools p { margin: 0; padding: 0 24px 8px; font: 400 14px/20px var(--sans); color: var(--grey); text-align: left; hyphens: manual; }

@@ -46,9 +46,3 @@ Spis treści
    drzwi-otwarte/index
    chleb-wino-miod/index
    pomiedzy/index
-
-.. only:: html and not epub
-
-   .. container:: pm-scriptorium
-
-      W~tworzeniu konspektów pomaga nam nasze autorskie narzędzie: `Scriptorium – wyszukiwarka cytatów z~Biblii, Ojców i~dokumentów Kościoła <https://scriptorium.ponadmurami.pl/pl>`__. Pytasz własnymi słowami, a~ono znajduje pasujące fragmenty i~otwiera je w~całym tekście. Za darmo i~bez konta.
