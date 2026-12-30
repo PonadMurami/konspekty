@@ -1,4 +1,5 @@
 :orphan:
+:description: Os textos dos nossos esboços de reuniões para pequenos grupos estão no GitHub. Comunique um erro ou proponha uma correção.
 
 Os esboços no GitHub
 ====================
@@ -13,7 +14,7 @@ Lá é possível:
 
 Para comunicar um erro é necessária uma conta gratuita no GitHub. Basta indicar o endereço da página e a frase que contém o erro. Pode escrever-se em português.
 
-.. container:: pm-go
+.. container:: pm-go donthyphenate
 
    `Abrir os esboços no GitHub <https://github.com/PonadMurami/konspekty>`__
 

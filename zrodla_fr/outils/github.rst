@@ -1,4 +1,5 @@
 :orphan:
+:description: Les textes de nos schémas de réunions pour petits groupes sont sur GitHub. Signalez une erreur ou proposez une correction.
 
 Les schémas sur GitHub
 ======================
@@ -13,7 +14,7 @@ Vous pouvez y :
 
 Pour signaler une erreur, il faut un compte GitHub gratuit. Indiquez l’adresse de la page et la phrase qui contient l’erreur. Vous pouvez écrire en français.
 
-.. container:: pm-go
+.. container:: pm-go donthyphenate
 
    `Ouvrir les schémas sur GitHub <https://github.com/PonadMurami/konspekty>`__
 

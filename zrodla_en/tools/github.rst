@@ -1,4 +1,5 @@
 :orphan:
+:description: The texts of our small group meeting outlines are available on GitHub. Report a mistake in a text or translation, or suggest a correction.
 
 Outlines on GitHub
 ==================
@@ -13,7 +14,7 @@ Go there if you would like to:
 
 To report a mistake you need a free GitHub account. Please give the page address and the sentence with the mistake. You can write in English.
 
-.. container:: pm-go
+.. container:: pm-go donthyphenate
 
    `Open the outlines on GitHub <https://github.com/PonadMurami/konspekty>`__
 
