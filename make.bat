@@ -87,8 +87,9 @@ if "%1" == "html" (
 	if errorlevel 1 exit /b 1
 	if not exist %BUILDDIR%\html mkdir %BUILDDIR%\html
 	python scripts\generate_landing.py %BUILDDIR%\html
-	python scripts\generate_sitemap_index.py %BUILDDIR%\html http://konspekty.ponadmurami.pl/
+	python scripts\generate_sitemap_index.py %BUILDDIR%\html https://konspekty.ponadmurami.pl/
 	copy /Y shared\.htaccess %BUILDDIR%\html\.htaccess >nul
+	copy /Y shared\robots.txt %BUILDDIR%\html\robots.txt >nul
 	echo.
 	echo.Build finished. The HTML pages are in %HTMLDIR%/pl and %HTMLDIR%/en.
 	goto end

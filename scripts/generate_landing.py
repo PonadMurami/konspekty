@@ -20,12 +20,13 @@ HTML = """<!doctype html>
     <meta name="twitter:card" content="summary_large_image">
     <meta name="robots" content="index,follow" />
 
-    <link rel="alternate" hreflang="pl" href="./pl/" />
-    <link rel="alternate" hreflang="en" href="./en/" />
-    <link rel="alternate" hreflang="es" href="./es/" />
-    <link rel="alternate" hreflang="pt" href="./pt/" />
-    <link rel="alternate" hreflang="fr" href="./fr/" />
-    <link rel="alternate" hreflang="x-default" href="./" />
+    <link rel="canonical" href="https://konspekty.ponadmurami.pl/" />
+    <link rel="alternate" hreflang="pl" href="https://konspekty.ponadmurami.pl/pl/" />
+    <link rel="alternate" hreflang="en" href="https://konspekty.ponadmurami.pl/en/" />
+    <link rel="alternate" hreflang="es" href="https://konspekty.ponadmurami.pl/es/" />
+    <link rel="alternate" hreflang="pt" href="https://konspekty.ponadmurami.pl/pt/" />
+    <link rel="alternate" hreflang="fr" href="https://konspekty.ponadmurami.pl/fr/" />
+    <link rel="alternate" hreflang="x-default" href="https://konspekty.ponadmurami.pl/" />
     <link rel="shortcut icon" href="./pl/_static/favicon.ico" />
 
     <!-- System wizualny Ponad Murami (Diakonia → Baza wiedzy → Identyfikacja) -->
@@ -74,6 +75,11 @@ HTML = """<!doctype html>
       .numbers .item { flex: 1 1 0; min-width: 160px; margin: 0; }
       .num { display: block; font: 400 64px/72px var(--serif); color: var(--accent); }
 
+      .tool { border-top: var(--line); padding: 64px 0; }
+      .tool h2 { grid-column: 1 / span 4; font: 400 28px/32px var(--serif); margin: 0; }
+      .tool p { grid-column: 6 / span 7; margin: 0; max-width: 42em; font-size: 18px; line-height: 28px; }
+      .tool a { text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
       .get { border-top: var(--line); padding: 64px 0 96px; }
       .get h2 { grid-column: 1 / span 4; font: 400 28px/32px var(--serif); margin: 0; }
       .get p { grid-column: 1 / span 4; margin: 16px 0 0; color: var(--grey); }
@@ -93,6 +99,8 @@ HTML = """<!doctype html>
         .hero figure { margin-top: 64px; }
         .get h2, .get p, .tiles { grid-column: 1 / -1; }
         .tiles { margin-top: 32px; }
+        .tool h2, .tool p { grid-column: 1 / -1; }
+        .tool p { margin-top: 16px; }
       }
       @media (max-width: 767px) {
         .wrap { padding: 0 24px; }
@@ -105,6 +113,7 @@ HTML = """<!doctype html>
         .numbers { padding: 48px 0; }
         .numbers .item { flex-basis: 40%; min-width: 120px; }
         .num { font-size: 40px; line-height: 48px; }
+        .tool { padding: 48px 0; }
         .get { padding: 48px 0 64px; }
         .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       }
@@ -145,6 +154,12 @@ HTML = """<!doctype html>
           <p class="item"><span class="num">__MEETINGS__</span><span class="label">konspektów</span></p>
           __PAGES__
           <p class="item"><span class="num">5</span><span class="label">języków</span></p>
+        </div>
+      </section>
+      <section class="tool">
+        <div class="wrap grid">
+          <h2>Jak powstają konspekty</h2>
+          <p>W&nbsp;tworzeniu konspektów pomaga nam nasze autorskie narzędzie: <a href="https://scriptorium.ponadmurami.pl/pl">Scriptorium – wyszukiwarka cytatów z&nbsp;Biblii, Ojców i&nbsp;dokumentów Kościoła</a>. Pytasz własnymi słowami, a&nbsp;ono znajduje pasujące fragmenty i&nbsp;otwiera je w&nbsp;całym tekście. Za darmo i&nbsp;bez konta.</p>
         </div>
       </section>
       <section class="get">

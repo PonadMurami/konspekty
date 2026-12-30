@@ -46,3 +46,9 @@ Table des matières
    portes-ouvertes/index
    pain-vin-miel/index
    entre-deux/index
+
+.. only:: html and not epub
+
+   .. container:: pm-scriptorium
+
+      Nous préparons nos schémas avec un outil de notre création : `Scriptorium – recherche de citations dans la Bible, chez les Pères et dans les documents de l’Église <https://scriptorium.ponadmurami.pl/fr>`__. Posez votre question avec vos mots : il trouve les passages et les ouvre dans leur texte intégral. Gratuit et sans compte.

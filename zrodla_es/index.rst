@@ -46,3 +46,9 @@ Tabla de contenido
    puertas-abiertas/index
    pan-vino-miel/index
    en-medio/index
+
+.. only:: html and not epub
+
+   .. container:: pm-scriptorium
+
+      Preparamos nuestros esquemas con una herramienta propia: `Scriptorium – buscador de citas de la Biblia, los Padres y los documentos de la Iglesia <https://scriptorium.ponadmurami.pl/es>`__. Usted pregunta con sus palabras y él encuentra los pasajes y los abre en su texto completo. Gratis y sin cuenta.
