@@ -1,4 +1,5 @@
 import os
+import re
 import sys
 from datetime import datetime, timezone
 
@@ -11,6 +12,12 @@ def _xml_escape(s: str) -> str:
         .replace('"', "&quot;")
         .replace("'", "&apos;")
     )
+
+
+def fix_addresses(xml: str, site_baseurl: str, lang: str) -> str:
+    """Adresy takie, pod jakimi strony naprawdę są: katalog języka zamiast kodu Sphinksa (pt, nie pt_br), bez index.html."""
+    xml = re.sub(r"<loc>" + re.escape(site_baseurl) + r"[^/<]+/", f"<loc>{site_baseurl}{lang}/", xml)
+    return re.sub(r"(<loc>[^<]*/)index\.html</loc>", r"\1</loc>", xml)
 
 
 def main() -> int:
@@ -31,6 +38,15 @@ def main() -> int:
     ]
 
     os.makedirs(out_dir, exist_ok=True)
+
+    for lang, _loc in sitemaps:
+        path = os.path.join(out_dir, lang, "sitemap.xml")
+        if not os.path.isfile(path):
+            continue
+        with open(path, encoding="utf-8") as f:
+            xml = f.read()
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(fix_addresses(xml, site_baseurl, lang))
 
     # sitemap index is commonly served from /sitemap.xml
     out_path = os.path.join(out_dir, "sitemap.xml")
