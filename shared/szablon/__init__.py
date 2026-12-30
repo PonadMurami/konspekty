@@ -2,6 +2,7 @@ from docutils import nodes
 import sphinx.writers.html
 import sphinx.writers.latex
 import json
+import hashlib
 import os
 
 # Do PDF-a (A5) i EPUB-a (z niego DOCX) zdjęcia nie muszą mieć 5000 px — zmniejszamy kopie w katalogu wyjściowym.
@@ -11,6 +12,7 @@ PRINT_JPEG_QUALITY = 90
 BaseTranslatorHtml = sphinx.writers.html.HTMLTranslator
 BaseTranslatorLatex = sphinx.writers.latex.LaTeXTranslator
 
+WEB_ONLY_FOLDERS = ['narzedzia', 'tools', 'herramientas', 'ferramentas', 'outils']
 SUPPORTED_LANGUAGES = ['pl', 'en', 'es', 'pt', 'fr']
 
 
@@ -217,10 +219,21 @@ def _get_docname_for_lang(app, current_lang: str, target_lang: str, pagename: st
     return pagename
 
 
+def _pm_css_version() -> str:
+    """Skrót treści pm.css: po zmianie wyglądu przeglądarka pobiera nowy plik, zamiast brać stary z pamięci."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sphinx_rtd_theme", "static", "pm", "pm.css")
+    with open(path, "rb") as f:
+        return hashlib.md5(f.read().replace(b"\r\n", b"\n")).hexdigest()[:8]
+
+
+PM_CSS_VERSION = _pm_css_version()
+
+
 def add_i18n_context(app, pagename, templatename, context, doctree):
     current_lang = _normalize_lang_code(app.config.language or "en")
     # szablony porównują język z katalogiem strony (pt), a Sphinx podaje swój kod (pt_BR)
     context["language"] = current_lang
+    context["pm_css_version"] = PM_CSS_VERSION
 
     site_baseurl = _site_baseurl(app)
     current_lang_baseurl = _lang_baseurl(site_baseurl, current_lang)
@@ -292,7 +305,14 @@ def _shrink_copied_images(app):
     builder.copy_image_files = copy_and_shrink
 
 
+def _skip_web_only_pages(app):
+    """Strony z menu „Narzędzia” są tylko w wersji www: nie ma ich w PDF, EPUB, MOBI ani DOCX."""
+    if app.builder.name != "html":
+        app.config.exclude_patterns = [*app.config.exclude_patterns, *(f"{folder}/*" for folder in WEB_ONLY_FOLDERS)]
+
+
 def setup(app):
+    app.connect("builder-inited", _skip_web_only_pages)
     app.connect("builder-inited", _shrink_copied_images)
     app.connect("html-page-context", add_i18n_context)
 
