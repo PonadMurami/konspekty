@@ -11,7 +11,7 @@ SRCDIR_EN     = zrodla_en
 SRCDIR_ES     = zrodla_es
 SRCDIR_PT     = zrodla_pt
 SRCDIR_FR     = zrodla_fr
-SITE_BASEURL ?= http://konspekty.ponadmurami.pl/
+SITE_BASEURL ?= https://konspekty.ponadmurami.pl/
 HTMLDIR       = $(BUILDDIR)/html
 EBOOK_CONVERT ?= /opt/calibre/ebook-convert
 PANDOC        ?= pandoc
@@ -81,6 +81,7 @@ sitemap:
 htaccess:
 	@mkdir -p $(HTMLDIR)
 	cp -f shared/.htaccess $(HTMLDIR)/.htaccess
+	cp -f shared/robots.txt $(HTMLDIR)/robots.txt
 
 html:
 	@mkdir -p $(HTMLDIR)

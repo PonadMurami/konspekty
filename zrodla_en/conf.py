@@ -52,7 +52,7 @@ extensions = [
 ]
 
 # Base URL of the site root (language prefixes are added by sitemap/i18n helpers)
-html_baseurl = 'http://konspekty.ponadmurami.pl/'
+html_baseurl = 'https://konspekty.ponadmurami.pl/'
 
 # Add any paths that contain templates here.
 templates_path = [SHARED_DIR]

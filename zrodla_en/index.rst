@@ -46,3 +46,9 @@ Table of Contents
    open-doors/index
    bread-wine-honey/index
    in-between/index
+
+.. only:: html and not epub
+
+   .. container:: pm-scriptorium
+
+      We prepare our outlines with a tool of our own: `Scriptorium – search the Bible, the Church Fathers and Church documents <https://scriptorium.ponadmurami.pl/en>`__. Ask in your own words, and it finds fitting passages and opens them in their full text. Free, with no account.

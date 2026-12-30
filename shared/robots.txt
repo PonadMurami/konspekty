@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://konspekty.ponadmurami.pl/sitemap.xml

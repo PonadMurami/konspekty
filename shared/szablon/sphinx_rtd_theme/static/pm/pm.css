@@ -358,3 +358,7 @@ body:not(.pm-home):not(.pm-tags) .rst-content [role=main] section { max-width: 8
 /* na wąskim ekranie obraz nie wystaje poza kolumnę */
 .rst-content [role=main] section > img:not(section):not(.toctree-wrapper), .rst-content [role=main] img { max-width: 100%; height: auto; }
 .rst-content [role=main] img.align-center { margin: 24px auto; }
+
+/* ---------- v18: zdanie o Scriptorium pod spisem treści ---------- */
+.rst-content .pm-scriptorium { border-top: 2px solid var(--ink); margin-top: 64px; padding-top: 24px; }
+.rst-content .pm-scriptorium p { text-align: left; hyphens: manual; margin: 0; }
