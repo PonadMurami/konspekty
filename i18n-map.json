@@ -1326,5 +1326,21 @@
     "es": "unidos/el-amor-vinculo-de-unidad",
     "fr": "unis/l-amour-lien-d-unite",
     "pt": "unidos/o-amor-vinculo-da-unidade"
+  },
+  {
+    "en": "tools/scriptorium",
+    "id": "narzedzia/scriptorium",
+    "pl": "narzedzia/scriptorium",
+    "es": "herramientas/scriptorium",
+    "fr": "outils/scriptorium",
+    "pt": "ferramentas/scriptorium"
+  },
+  {
+    "en": "tools/github",
+    "id": "narzedzia/github",
+    "pl": "narzedzia/github",
+    "es": "herramientas/github",
+    "fr": "outils/github",
+    "pt": "ferramentas/github"
   }
 ]
