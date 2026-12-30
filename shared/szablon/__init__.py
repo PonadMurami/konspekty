@@ -219,7 +219,9 @@ def _get_docname_for_lang(app, current_lang: str, target_lang: str, pagename: st
 
 def add_i18n_context(app, pagename, templatename, context, doctree):
     current_lang = _normalize_lang_code(app.config.language or "en")
-    
+    # szablony porównują język z katalogiem strony (pt), a Sphinx podaje swój kod (pt_BR)
+    context["language"] = current_lang
+
     site_baseurl = _site_baseurl(app)
     current_lang_baseurl = _lang_baseurl(site_baseurl, current_lang)
     canonical_url = _docname_to_url(current_lang_baseurl, pagename)

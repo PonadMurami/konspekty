@@ -46,9 +46,3 @@
    portas-abertas/index
    pao-vinho-mel/index
    entre/index
-
-.. only:: html and not epub
-
-   .. container:: pm-scriptorium
-
-      Preparamos os nossos esboços com uma ferramenta própria: `Scriptorium – pesquisa de citações da Bíblia, dos Padres e dos documentos da Igreja <https://scriptorium.ponadmurami.pl/pt>`__. Pergunta-se com as próprias palavras e ele encontra as passagens e abre-as no texto completo. Grátis e sem conta.

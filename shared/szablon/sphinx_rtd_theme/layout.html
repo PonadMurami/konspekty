@@ -144,7 +144,7 @@
       <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
 		{% include "sidebar.html" %}
 		
-		<h3>{% if language == 'pl' %}Spis treści{% else %}Contents{% endif %}</h3>
+		<h3>{{ {'pl': 'Spis treści', 'en': 'Contents', 'es': 'Índice', 'pt': 'Índice', 'fr': 'Sommaire'}[language] }}</h3>
         {% set toctree = toctree(maxdepth=2, collapse=False, includehidden=True) %}
         {% if toctree %}
             {{ toctree }}

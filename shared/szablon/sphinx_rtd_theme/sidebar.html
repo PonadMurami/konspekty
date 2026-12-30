@@ -24,6 +24,19 @@
     <li><a href="{{ pathto('./', 1) }}konspekty.docx">DOCX</a></li>
 </ul>
 
+{%- set _tools = {
+    'pl': ('Narzędzia', 'Wyszukiwarka cytatów z&nbsp;Biblii, Ojców i&nbsp;dokumentów Kościoła', 'Konspekty na GitHubie', 'Źródła tekstów: zgłoś błąd albo zaproponuj zmianę'),
+    'en': ('Tools', 'Search the Bible, the Church Fathers and Church documents', 'Outlines on GitHub', 'Source texts: report a&nbsp;mistake or suggest a&nbsp;change'),
+    'es': ('Herramientas', 'Buscador de citas de la Biblia, los Padres y los documentos de la Iglesia', 'Los esquemas en GitHub', 'Textos fuente: avise de un error o proponga un cambio'),
+    'pt': ('Ferramentas', 'Pesquisa de citações da Bíblia, dos Padres e dos documentos da Igreja', 'Os esboços no GitHub', 'Textos-fonte: comunique um erro ou proponha uma alteração'),
+    'fr': ('Outils', 'Recherche de citations dans la Bible, chez les Pères et dans les documents de l’Église', 'Les schémas sur GitHub', 'Textes sources&nbsp;: signalez une erreur ou proposez une modification')
+}[language] -%}
+<h3>{{ _tools[0] }}</h3>
+<ul class="pm-tools">
+    <li><a href="https://scriptorium.ponadmurami.pl/{{ language }}">Scriptorium</a><p>{{ _tools[1]|safe }}</p></li>
+    <li><a href="https://github.com/PonadMurami/konspekty">{{ _tools[2] }}</a><p>{{ _tools[3]|safe }}</p></li>
+</ul>
+
 <h3>{% if language == 'pl' %}Tagi{% elif language == 'es' %}Etiquetas{% elif language == 'pt' %}Etiquetas{% elif language == 'fr' %}Étiquettes{% else %}Tags{% endif %}</h3>
 <ul>
     {# These links depend on how sphinx-tags generates slugs. We assume it uses the translated categories from conf.py #}

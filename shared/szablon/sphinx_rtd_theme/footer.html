@@ -2,10 +2,10 @@
   {% if next or prev %}
     <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
       {% if next %}
-        <a href="{{ next.link|e }}" class="btn btn-neutral float-right" title="{{ next.title|striptags|e }}"> dalej</a>
+        <a href="{{ next.link|e }}" class="btn btn-neutral float-right" title="{{ next.title|striptags|e }}">{{ {'pl': 'dalej', 'en': 'next', 'es': 'siguiente', 'pt': 'seguinte', 'fr': 'suivant'}[language] }}</a>
       {% endif %}
       {% if prev %}
-        <a href="{{ prev.link|e }}" class="btn btn-neutral" title="{{ prev.title|striptags|e }}"> wstecz </a>
+        <a href="{{ prev.link|e }}" class="btn btn-neutral" title="{{ prev.title|striptags|e }}">{{ {'pl': 'wstecz', 'en': 'back', 'es': 'anterior', 'pt': 'anterior', 'fr': 'précédent'}[language] }}</a>
       {% endif %}
     </div>
   {% endif %}
