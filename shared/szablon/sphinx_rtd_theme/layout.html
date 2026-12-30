@@ -14,7 +14,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   {% block htmltitle %}
-  <title>{{ title|striptags|e }}{{ titlesuffix }}</title>
+  {# Strona może mieć w .rst własny tytuł i opis dla Google: pola :title-tag: i :description: na początku pliku #}
+  <title>{% if (meta or {}).get('title-tag') %}{{ meta['title-tag']|e }}{% else %}{{ title|striptags|e }}{{ titlesuffix }}{% endif %}</title>
   {% endblock %}
 
   {# Podgląd linku (Messenger, WhatsApp, Facebook) #}
@@ -26,10 +27,11 @@
       'pt': 'Encontros formativos prontos para pequenos grupos: objetivo, perguntas, textos e métodos para o animador. Grátis, em cinco línguas.',
       'fr': 'Rencontres de formation prêtes pour petits groupes : objectif, questions, textes et méthodes pour l’animateur. Gratuit, en cinq langues.'
     }.get(language, '') -%}
+  {%- set _pm_desc = (meta or {}).get('description') or _pm_desc -%}
   <meta name="description" content="{{ _pm_desc|e }}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ project|e }}">
-  <meta property="og:title" content="{{ title|striptags|e }}">
+  <meta property="og:title" content="{{ (meta or {}).get('title-tag') or title|striptags|e }}">
   <meta property="og:description" content="{{ _pm_desc|e }}">
   <meta property="og:url" content="{{ _pm_base }}{{ pagename }}.html">
   <meta property="og:image" content="{{ _pm_base }}_static/pm/og.jpg">

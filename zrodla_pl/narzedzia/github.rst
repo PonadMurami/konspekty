@@ -1,4 +1,5 @@
 :orphan:
+:description: Teksty konspektów spotkań w małych grupach są dostępne na GitHubie. Zgłoś błąd w tekście lub tłumaczeniu albo zaproponuj własną poprawkę.
 
 Konspekty na GitHubie
 =====================
@@ -13,7 +14,7 @@ Zajrzyj tam, jeśli chcesz:
 
 Do zgłoszenia błędu potrzebne jest bezpłatne konto w~serwisie GitHub. Podaj adres strony i~zdanie, w~którym jest błąd. Możesz pisać po polsku.
 
-.. container:: pm-go
+.. container:: pm-go donthyphenate
 
    `Otwórz konspekty na GitHubie <https://github.com/PonadMurami/konspekty>`__
 
