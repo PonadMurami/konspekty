@@ -199,24 +199,19 @@ def _load_i18n_map(app) -> dict:
     return lookup
 
 
-def _get_docname_for_lang(app, current_lang: str, target_lang: str, pagename: str) -> str:
-    mapping = _load_i18n_map(app)
-    key = f"{_normalize_lang_code(current_lang)}:{pagename}"
-    
-    entry = mapping.get(key)
-    if not entry:
-        return pagename
+# Strony, których nie ma w mapie tłumaczeń, a które są w każdym języku: same w sobie albo pod nazwą katalogu tagów.
+SAME_IN_EVERY_LANGUAGE = {"index", "search", "genindex"}
+TAG_DIRS = {"pl": "tag", "en": "tag", "es": "etiqueta", "pt": "etiqueta", "fr": "etiquette"}
 
-    # Handle legacy format
-    if "_legacy_target" in entry:
-        # This is limited to 2 languages usually, not robust for 5
-        # But we assume migration script was run.
-        return pagename
 
-    if target_lang in entry:
-        return entry[target_lang]
-    
-    return pagename
+def _find_translation(app, current_lang: str, target_lang: str, pagename: str):
+    """Nazwa tej strony w innym języku albo None, gdy jej tam nie ma. Tagi każdy język ma własne."""
+    if target_lang == current_lang or pagename in SAME_IN_EVERY_LANGUAGE:
+        return pagename
+    if pagename == f"{TAG_DIRS[current_lang]}/tagsindex":
+        return f"{TAG_DIRS[target_lang]}/tagsindex"
+    entry = _load_i18n_map(app).get(f"{current_lang}:{pagename}", {})
+    return entry.get(target_lang)
 
 
 def _pm_css_version() -> str:
@@ -248,10 +243,13 @@ def add_i18n_context(app, pagename, templatename, context, doctree):
     hreflang_links.append(("x-default", site_baseurl))
 
     for lang in SUPPORTED_LANGUAGES:
-        target_docname = _get_docname_for_lang(app, current_lang, lang, pagename)
+        target_docname = _find_translation(app, current_lang, lang, pagename)
         lang_baseurl = _lang_baseurl(site_baseurl, lang)
+        if target_docname is None:
+            # przełącznik prowadzi wtedy na początek, a wyszukiwarki nie dostają adresu, którego nie ma
+            lang_switch_urls[lang] = lang_baseurl
+            continue
         url = _docname_to_url(lang_baseurl, target_docname)
-        
         hreflang_links.append((lang, url))
         lang_switch_urls[lang] = url
 
