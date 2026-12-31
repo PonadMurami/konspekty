@@ -1,3 +1,5 @@
+:description: Encontro em pequeno grupo sobre a unidade a partir de Jo 17,20-26. Vai das perguntas sobre o envio à partilha de orações e sonhos.
+
 Encontro 4. - "Que sejam um"
 ****************************
 

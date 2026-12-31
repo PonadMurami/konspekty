@@ -1,3 +1,5 @@
+:description: Plan de rencontre pour redécouvrir ce qui semble évident dans la foi : un exercice de couleurs sur les limites et un Notre Père développé.
+
 Rencontre 1. - “Sur le Rivage du Mystère”
 *****************************************
 

@@ -1,3 +1,5 @@
+:description: Konspekt o wierze przeżywanej w domu: zdziwienie, liturgia domowa, mezuza i kapłaństwo ochrzczonych jako przygotowanie do sederu.
+
 Spotkanie 3. - Wiara zadomowiona
 ********************************
 

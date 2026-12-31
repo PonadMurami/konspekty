@@ -1,3 +1,5 @@
+:description: Rencontre en ligne à la veille de la Pentecôte : ce qui nous retient dans l’Église, litanie ou séquence à l’Esprit et partage d’intentions.
+
 Rencontre 3. - “Unité de l'Esprit”
 **********************************
 

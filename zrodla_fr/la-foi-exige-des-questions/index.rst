@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite de Carême des 13 à 23 ans sur la foi comme route, la valeur du doute et l’expérience personnelle.
+
 La foi exige des questions
 ##########################
 

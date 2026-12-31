@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o rodzajach decyzji, od materialnych i taktycznych po moralne. Z zadaniem o wyprawie w góry lub nad morze i dyskusją w grupie.
+
 Spotkanie 1. - Jakie decyzje podejmujemy?
 *****************************************
 

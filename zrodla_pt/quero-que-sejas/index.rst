@@ -1,3 +1,5 @@
+:description: Guiões de encontro em grupo para pessoas dos 13 aos 32 anos. Um retiro nos passos de Abraão e Sara sobre partir, os desejos e as relações.
+
 Quero que sejas
 ###############
 

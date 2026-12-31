@@ -1,3 +1,5 @@
+:description: Último encuentro de grupo del retiro: qué viene después, imágenes de la Iglesia como comunidad, el Espíritu Santo y un primer paso concreto.
+
 Encuentro 3. - Emprender el camino que es la meta
 *************************************************
 

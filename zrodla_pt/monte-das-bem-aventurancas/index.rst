@@ -1,3 +1,5 @@
+:description: Guiões de encontro para um retiro dos 13 aos 23 anos: uma nova perspetiva, ser mais do que ter, a misericórdia e o chamamento a servir.
+
 Monte das Bem-Aventuranças
 ##########################
 

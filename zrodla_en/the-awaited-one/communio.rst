@@ -1,3 +1,5 @@
+:description: A group meeting on the presence of Christ in the Eucharist and community as a place where love grows, with testimonies and a resolution to take home.
+
 Meeting 4. - Communio
 *********************
 

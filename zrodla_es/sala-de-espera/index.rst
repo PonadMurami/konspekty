@@ -1,3 +1,5 @@
+:description: Serie de guiones de un retiro de Adviento sobre la espera activa del Reino de los Cielos, para jóvenes de 13 a 23 años.
+
 Sala de espera
 ##############
 

@@ -1,3 +1,5 @@
+:description: Jak czytać Biblię jako żywe Słowo? Spotkanie w grupie o roli pytań, o 1 Kor 2,6-16 i o interpretowaniu Pisma, które trwa całe życie.
+
 Spotkanie 2. - Wtedy otworzyły się im oczy
 ******************************************
 

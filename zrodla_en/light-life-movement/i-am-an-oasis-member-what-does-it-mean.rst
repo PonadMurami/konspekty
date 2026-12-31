@@ -1,3 +1,5 @@
+:description: A sharing meeting on belonging to Oasis: what it consists of, how we live the Light-Life Movement and what we build our identity on.
+
 Meeting 2 - I am an Oasis Member - What Does It Mean?
 *****************************************************
 

@@ -1,3 +1,5 @@
+:description: Plan d’une rencontre d’intégration : participer au lieu d’observer, l’ouverture et le courage, avec la question de Jésus à ses disciples.
+
 Rencontre 1. - "Que cherchez-vous ?"
 ****************************************
 

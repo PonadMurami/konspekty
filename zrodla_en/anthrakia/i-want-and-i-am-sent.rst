@@ -1,3 +1,5 @@
+:description: Plan for the final retreat meeting on Jesus and Peter and the command Feed my sheep, about growing in faith and taking responsibility for others.
+
 Meeting 4 — "I Want and I Am Sent"
 ************************************
 

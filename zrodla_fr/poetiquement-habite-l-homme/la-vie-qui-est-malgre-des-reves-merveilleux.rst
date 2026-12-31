@@ -1,3 +1,5 @@
+:description: Que faire des jours ordinaires et gris ? Plan de rencontre sur le quotidien comme un don : travail et repos en Gn 2, Marthe et Marie.
+
 Rencontre 2. - La vie qui est là malgré de merveilleux (?) rêves
 ****************************************************************
 

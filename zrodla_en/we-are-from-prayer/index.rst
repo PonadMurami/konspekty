@@ -1,3 +1,5 @@
+:description: Meeting plans for a community retreat on the High Priestly Prayer of Jesus: love, the Spirit of Truth, eternal life, joy and unity.
+
 We Are from Prayer!
 ###################
 

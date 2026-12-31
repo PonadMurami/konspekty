@@ -1,3 +1,5 @@
+:description: Guião sobre o chamamento à santidade e o carisma da vida: a própria formação, os dons de 1 Cor 12 e a espiritualidade pessoal.
+
 Encontro 2. - "Sede perfeitos, como o vosso Pai celeste é perfeito"
 ********************************************************************
 

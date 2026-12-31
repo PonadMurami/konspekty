@@ -1,3 +1,5 @@
+:description: Guião sobre a fé como escolha e procura da verdade: as decisões e as grandes e pequenas perguntas, com um texto do livro de Ben Sirá.
+
 Encontro 2. - Porque é que as perguntas são importantes?
 ********************************************************
 

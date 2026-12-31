@@ -1,3 +1,5 @@
+:description: Breve encuentro final de grupo: cada participante escribe en su máscara de yeso lo que le impide mostrarse tal como es y comparte lo vivido en el retiro.
+
 Encuentro 4. - Máscaras
 ***********************
 

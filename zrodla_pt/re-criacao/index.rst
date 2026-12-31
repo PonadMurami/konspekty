@@ -1,3 +1,5 @@
+:description: Quatro guiões de retiro dos 13 aos 23 anos: liberdade em Cristo, identidade dada por Deus, a Nova Cultura e as máscaras que não deixam ser quem se é.
+
 Re-criação
 ##########
 

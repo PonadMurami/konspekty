@@ -1,3 +1,5 @@
+:description: Guion sobre decisiones y responsabilidad: qué ocurre en la vida casi sin querer, qué elegimos y si queremos construir juntos una comunidad.
+
 Encuentro 3. - La comunidad es una decisión
 *******************************************
 

@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la foi comme choix et quête de vérité : les décisions, les grandes et petites questions, avec un passage du Siracide.
+
 Rencontre 2. - Pourquoi les questions sont importantes ?
 *********************************************************
 

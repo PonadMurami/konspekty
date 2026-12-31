@@ -1,3 +1,5 @@
+:description: Cykl trzech konspektów rekolekcji o wspólnocie dla osób od 13 do 23 lat: indywidualność, prawdziwe spotkanie i decyzja, by tworzyć ją razem.
+
 Ty Też?
 #######
 

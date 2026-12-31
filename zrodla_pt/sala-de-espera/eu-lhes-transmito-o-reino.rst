@@ -1,3 +1,5 @@
+:description: Encontro em grupo sobre o Reino de Deus: como a Igreja o espera, a Nova Jerusalém e como as nossas escolhas ajudam a construí-lo.
+
 Encontro 3 - Transmito-vos o Reino
 ***************************************
 

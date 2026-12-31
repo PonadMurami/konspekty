@@ -1,3 +1,5 @@
+:description: Group meeting on witness and being sent to proclaim the Gospel, with the story of Gideon’s army, leading participants to concrete resolutions.
+
 Meeting 3 - I Am *Christianoi*
 ******************************
 

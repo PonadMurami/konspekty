@@ -1,3 +1,5 @@
+:description: Konspekt o dojrzewaniu w wierze i uważności na Boga, który jest pośród nas. Grupa czyta między innymi o objawieniu imienia JESTEM Mojżeszowi.
+
 Spotkanie 2. - Poznał i~uwierzył
 ********************************
 

@@ -1,3 +1,5 @@
+:description: Quatro guiões de encontro para um retiro dos 13 aos 32 anos: da procura de Deus, pelas desilusões e pela Palavra, até à Eucaristia e à unidade.
+
 O Esperado
 ##########
 

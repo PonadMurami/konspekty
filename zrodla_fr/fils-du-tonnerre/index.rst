@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite de Pâques sur le radicalisme évangélique, en petits groupes d’adolescents et de jeunes de 13 à 23 ans.
+
 Fils du Tonnerre
 #################
 

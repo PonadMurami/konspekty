@@ -1,3 +1,5 @@
+:description: Small group meeting plans for an open retreat for adults and children, leading from God the Creator through the letters Aleph and Bet to Our Father.
+
 In Between
 ##########
 

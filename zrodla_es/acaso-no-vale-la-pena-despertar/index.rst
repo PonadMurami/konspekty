@@ -1,3 +1,5 @@
+:description: Serie de cuatro guiones de encuentro para un retiro de 13 a 23 años: despertar, metas y decisiones, como preparación para las fiestas pascuales.
+
 ¿Acaso no vale la pena despertar?
 ###################################
 

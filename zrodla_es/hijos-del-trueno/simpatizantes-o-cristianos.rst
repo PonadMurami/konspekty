@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre la fidelidad y vivir la fe por entero, con las pasiones, Noé, el joven rico y lo que cada uno quiere cambiar.
+
 Encuentro 2. - ¿Simpatizantes o cristianos?
 ********************************************
 

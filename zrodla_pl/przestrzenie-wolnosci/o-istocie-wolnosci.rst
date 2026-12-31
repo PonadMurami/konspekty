@@ -1,3 +1,5 @@
+:description: Czym jest wolność, a czym samowola? Konspekt spotkania w grupie: własne definicje uczestników, Katechizm Kościoła i teksty z Pisma Świętego.
+
 Spotkanie 1. - O~istocie wolności
 *********************************
 

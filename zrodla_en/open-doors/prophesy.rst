@@ -1,3 +1,5 @@
+:description: Plan for the last retreat meeting, after the Seder and the Eucharist, on immersion in faith, the witness of life and our dreams for the Church.
+
 Meeting 4 — Prophesy!
 ***********************
 

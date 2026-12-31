@@ -1,3 +1,5 @@
+:description: Meeting plans for a retreat for ages 13 to 23 on discerning one’s path in life, the value of seeking and the motives behind our choices.
+
 What Am I Looking For?
 ######################
 

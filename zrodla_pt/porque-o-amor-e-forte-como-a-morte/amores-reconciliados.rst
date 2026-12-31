@@ -1,3 +1,5 @@
+:description: Encontro sobre o Cântico dos Cânticos: o amor de Deus como ágape e eros, o lugar do corpo no amor e a entrega livre de duas pessoas.
+
 Encontro 2. - Amores "reconciliados"
 ************************************
 

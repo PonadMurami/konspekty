@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o tym, czym jest prawdziwe spotkanie z drugim człowiekiem, z myślą Martina Bubera. Konspekt prowadzi ku Mszy Świętej.
+
 Spotkanie 1. - Eucharystia jako spotkanie z~człowiekiem i~Bogiem
 ****************************************************************
 

@@ -1,3 +1,5 @@
+:description: A meeting plan on human worth and the parable of the talents: what matters to us, what we value in ourselves and what God has given us.
+
 Meeting 1. - Discovery of human value
 *************************************
 

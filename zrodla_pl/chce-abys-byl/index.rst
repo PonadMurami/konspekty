@@ -1,3 +1,5 @@
+:description: Cykl konspektów spotkań w grupach dla osób od 13 do 32 lat. Rekolekcje śladem Abrahama i Sary o wyjściu w nieznane, pragnieniach i relacjach.
+
 Chcę, abyś był
 ##############
 

@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite d’adultes sur le récit de la Même Nuit, dont nous faisons partie : de l’écoute à sa propre Haggadah.
+
 Cette Même Nuit
 ###############
 

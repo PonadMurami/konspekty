@@ -1,3 +1,5 @@
+:description: Jak szukać odpowiedzi na pytania wiary? Spotkanie w grupie o letniości z Apokalipsy, roli Ducha Świętego i otwartości na zaskoczenie.
+
 Spotkanie 3. - Jak szukam?
 **************************
 

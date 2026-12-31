@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o skutkach wyborów, niepewności po podjętej decyzji i odpowiedzialności za nią, także w świetle przypowieści o talentach.
+
 Spotkanie 3. - "KONSEKWENCJE!!!" czy po prostu "Konsekwencje"?
 ***************************************************************
 

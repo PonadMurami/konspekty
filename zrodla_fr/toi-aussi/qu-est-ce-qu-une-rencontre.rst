@@ -1,3 +1,5 @@
+:description: Plan pour un groupe sur ce qui distingue une vraie rencontre d’une rencontre ordinaire : relations directes et en ligne, difficultés, communauté.
+
 Rencontre 2. - Qu'est-ce qu'une rencontre ?
 ********************************************
 

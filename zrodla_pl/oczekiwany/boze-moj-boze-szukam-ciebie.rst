@@ -1,3 +1,5 @@
+:description: Konspekt pierwszego spotkania małej grupy: poznanie się, tęsknota za Bogiem, rozczarowanie w wierze i uczniowie z Emaus w drodze poszukiwania.
+
 Spotkanie 1. - Boże, mój Boże, szukam Ciebie
 ********************************************
 

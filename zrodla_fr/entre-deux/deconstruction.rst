@@ -1,3 +1,5 @@
+:description: Rencontre de groupe pour sortir du familier dans la foi, à la suite d’Abram, avec les lettres Aleph et Beth, des noms de Dieu et une frise de sa foi.
+
 Rencontre 2. - Déconstruction
 *****************************
 

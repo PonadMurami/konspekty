@@ -1,3 +1,5 @@
+:description: Guiões de encontro dos 13 aos 23 anos sobre a paixão e o quotidiano, a partir da imagem de uma cidade onde os dois espaços coexistem.
+
 "Poeticamente habita o homem" - O teu quotidiano - As tuas fascinações
 ######################################################################
 

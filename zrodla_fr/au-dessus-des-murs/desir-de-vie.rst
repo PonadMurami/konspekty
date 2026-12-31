@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les désirs et le choix de changer : la curiosité de Zachée, sortir de ses quatre murs et accueillir l’amour de Dieu.
+
 Réunion 1. - Désir de vie
 **************************
 

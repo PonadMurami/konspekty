@@ -1,3 +1,5 @@
+:description: Encontro sobre o Espírito Santo: o Cenáculo, a Ascensão e o Pentecostes. Ajuda a pôr em palavras o que se viveu no retiro.
+
 Encontro 3. - "Desenvolvimento no poder do Espírito Santo"
 **********************************************************
 

@@ -1,3 +1,5 @@
+:description: A closing group meeting on what links the Old and New Testaments, the Passover Seder and the Eucharist, the prophets and the apostles.
+
 Meeting 4 — Old-New
 *******************
 

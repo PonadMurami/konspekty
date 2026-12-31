@@ -1,3 +1,5 @@
+:description: Série de guiões de retiro sobre a força da palavra, da fala do dia a dia à Palavra de Deus e a Cristo, para jovens dos 13 aos 23 anos.
+
 Palavras (in)esquecíveis
 ########################
 

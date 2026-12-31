@@ -1,3 +1,5 @@
+:description: Guiões para um retiro paroquial da Quaresma sobre a espiritualidade, a caminho da confissão, para grupos do movimento Oásis.
+
 Espiritualidade humana
 #######################
 

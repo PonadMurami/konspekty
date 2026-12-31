@@ -1,3 +1,5 @@
+:description: Three retreat meeting plans on community for ages 13 to 23: individuality, real encounter and the decision to build community together.
+
 You Too?
 ########
 

@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre os motivos das nossas escolhas, com associações em torno de escolha e escolhido e uma análise das próprias decisões.
+
 Encontro 2. - Etapas da tomada de decisão – o que me guia?
 **********************************************************
 

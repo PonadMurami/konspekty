@@ -1,3 +1,5 @@
+:description: Pierwsze spotkanie w grupie: poznanie się, człowieczeństwo Jezusa, Krzyż i wartość ciszy, która pozwala usłyszeć Jego słowa.
+
 Spotkanie 1. - "Zobaczyć, żeby usłyszeć"
 ****************************************
 

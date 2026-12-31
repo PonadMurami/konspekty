@@ -1,3 +1,5 @@
+:description: Plan de rencontre pour mûrir dans la foi et prêter attention à Dieu présent parmi nous, avec la révélation du nom JE SUIS à Moïse.
+
 Rencontre 2 - Il a connu et il a cru
 ************************************
 

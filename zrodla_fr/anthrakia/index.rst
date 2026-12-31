@@ -1,3 +1,5 @@
+:description: Quatre plans de rencontre en petit groupe pour la communauté Ponad Murami. Le chemin de saint Pierre, de sa profession de foi à Pais mes brebis.
+
 Anthrakia
 #########
 

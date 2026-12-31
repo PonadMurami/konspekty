@@ -1,3 +1,5 @@
+:description: Guião para redescobrir o que na fé parece evidente, com um exercício de cores sobre os limites e o todo e um Pai-Nosso desenvolvido.
+
 Encontro 1. - “Na Margem do Mistério”
 *************************************
 

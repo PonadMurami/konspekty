@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre a oração de louvor: o que a distingue da ação de graças, onde está na Eucaristia e na Bíblia, e como vivê-la.
+
 Encontro 4. - Glorificado ou o quê?
 ***********************************
 

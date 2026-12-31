@@ -1,3 +1,5 @@
+:description: Pierwsze spotkanie o wspólnocie jako darze: co jej zawdzięczamy i czym jest prawdziwa rozmowa. Konspekt z tekstem Bubera i Hbr 10,23-25.
+
 Spotkanie 1. - Jesteśmy Oazą!
 *****************************
 

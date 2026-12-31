@@ -1,3 +1,5 @@
+:description: Cykl konspektów rekolekcyjnych o mocy słowa: od codziennych słów po Słowo Boże i Chrystusa. Dla młodzieży i młodych od 13 do 23 lat.
+
 Słowa (nie)zapomniane
 #####################
 

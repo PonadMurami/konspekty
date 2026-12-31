@@ -1,3 +1,5 @@
+:description: Meeting plan for the last small group gathering: freedom and responsibility, each personal path of faith, the needs of the world and one resolution.
+
 Meeting 3 — What to bring to people?
 ************************************
 

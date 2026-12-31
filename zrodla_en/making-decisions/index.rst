@@ -1,3 +1,5 @@
+:description: Meeting plans for a retreat for ages 13 to 23 on discerning your path in life, finding the courage to make decisions and trusting God.
+
 Making Decisions
 ################
 

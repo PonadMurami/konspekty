@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre la presencia de Cristo en la Eucaristía y la comunidad donde crece el amor, con testimonios y un propósito tras el retiro.
+
 Encuentro 4. - Communio
 ***********************
 

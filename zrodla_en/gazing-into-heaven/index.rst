@@ -1,3 +1,5 @@
+:description: Meeting plans for ages 13 to 23: growth in daily life, your own spirituality and charism, the Upper Room and the coming of the Holy Spirit.
+
 Gazing into Heaven
 ##################
 

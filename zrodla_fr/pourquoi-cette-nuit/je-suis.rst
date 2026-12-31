@@ -1,3 +1,5 @@
+:description: Plan de la première rencontre du groupe : faire connaissance, l’attention à l’autre, nos images de Dieu et un passage de l’Exode sur Celui qui EST.
+
 Rencontre 1. - Je suis
 **********************
 

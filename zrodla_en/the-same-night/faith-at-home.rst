@@ -1,3 +1,5 @@
+:description: A meeting plan on faith lived at home: wonder, domestic liturgy, the mezuzah and the priesthood of the baptised, as preparation for the Seder.
+
 Meeting 3 - Faith at Home
 *************************
 

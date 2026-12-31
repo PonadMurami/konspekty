@@ -1,3 +1,5 @@
+:description: Trois plans de retraite sur la communauté pour les 13 à 23 ans : l’individualité, la vraie rencontre et la décision de la bâtir ensemble.
+
 Toi Aussi ?
 ###########
 

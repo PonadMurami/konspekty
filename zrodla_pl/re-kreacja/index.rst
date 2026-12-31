@@ -1,3 +1,5 @@
+:description: Cykl czterech konspektów rekolekcji dla osób od 13 do 23 lat: wolność w Chrystusie, tożsamość od Boga, Nowa Kultura i maski, które nosimy.
+
 Re-kreacja
 ##########
 

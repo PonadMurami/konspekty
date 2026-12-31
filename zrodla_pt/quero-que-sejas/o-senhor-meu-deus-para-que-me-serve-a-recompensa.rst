@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre falar a Deus com sinceridade dos desejos, como Abrão, com a consolação, a desolação e a promessa de Deus.
+
 Encontro 2 - "Ó Senhor meu Deus, para que me serve a recompensa?"
 *****************************************************************
 

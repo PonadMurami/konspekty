@@ -1,3 +1,5 @@
+:description: Four small group meeting plans written for the Ponad Murami community, following Saint Peter from confessing the Messiah to the words Feed my sheep.
+
 Anthrakia
 #########
 

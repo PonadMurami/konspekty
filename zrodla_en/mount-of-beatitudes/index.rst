@@ -1,3 +1,5 @@
+:description: Meeting plans for a retreat for ages 13 to 23: a new perspective, being more rather than having, mercy and the calling to serve.
+
 Mount of Beatitudes
 ###################
 

@@ -1,3 +1,5 @@
+:description: Meeting plans for a parish Lenten retreat on spirituality, leading towards confession, for Oasis movement groups before the third stage.
+
 Human Spirituality
 ##################
 

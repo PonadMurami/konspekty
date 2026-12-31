@@ -1,3 +1,5 @@
+:description: Primer encuentro sobre la búsqueda: un poema sobre unas gafas perdidas, el viaje de Colón, héroes de libros y películas y textos bíblicos.
+
 Encuentro 1. - ¿Qué es la búsqueda?
 **************************************
 

@@ -1,3 +1,5 @@
+:description: A group meeting with a workshop on asking questions: what questions do for faith and relationships, and the Jewish Haggadah as an answer to them.
+
 Meeting 2 — Searching for Questions
 *************************************
 

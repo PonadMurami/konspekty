@@ -1,3 +1,5 @@
+:description: Cykl konspektów dla osób od 13 do 32 lat o szukaniu najpierw Królestwa Bożego. Sprawy drugorzędne, wolność, rozeznawanie i czekanie na przyjście Pana.
+
 Równowaga
 #########
 

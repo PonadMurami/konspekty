@@ -1,3 +1,5 @@
+:description: Guiones de encuentro de 13 a 23 años: crecer en lo cotidiano, la propia espiritualidad y carisma, el Cenáculo y Pentecostés.
+
 Mirando al cielo
 ################
 

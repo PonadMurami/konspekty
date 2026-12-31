@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre los efectos de las elecciones, la incertidumbre tras decidir y la responsabilidad, con la parábola de los talentos.
+
 Encuentro 3. - ¿"¡¡¡CONSECUENCIAS!!!" o simplemente "Consecuencias"?
 *********************************************************************
 

@@ -1,3 +1,5 @@
+:description: Série de plans de rencontre de retraite sur les sept dernières paroles de Jésus en croix, pour des petits groupes de 16 à 35 ans.
+
 7 paroles
 #########
 

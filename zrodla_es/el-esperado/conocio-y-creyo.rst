@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre madurar en la fe y estar atentos a Dios presente entre nosotros, con la revelación del nombre YO SOY a Moisés.
+
 Encuentro 2. - Conoció y creyó
 ******************************
 

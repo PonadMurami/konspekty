@@ -1,3 +1,5 @@
+:description: Matériel pour un week-end de retraite paroissiale sur la responsabilité envers la communauté et le service, pour les groupes Oasis.
+
 Responsabilité pour la communauté
 #################################
 

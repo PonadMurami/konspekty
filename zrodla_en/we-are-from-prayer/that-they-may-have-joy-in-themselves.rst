@@ -1,3 +1,5 @@
+:description: A meeting plan on unity and joy from John 17:6-19: an exercise on a line from war to unity, the gift of the Name and the Word, and mystical unity.
+
 Meeting 3. - "That They May Have Joy Fulfilled in Themselves"
 *************************************************************
 

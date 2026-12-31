@@ -1,3 +1,5 @@
+:description: The closing meeting plan of a retreat on the words from the cross: Christ’s sacrifice, salvation history and the gratitude that sets us free.
+
 Meeting 4 — “Gratitude and Freedom”
 ***********************************
 

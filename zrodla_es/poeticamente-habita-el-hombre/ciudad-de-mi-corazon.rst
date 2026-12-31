@@ -1,3 +1,5 @@
+:description: Encuentro para conocerse sobre pasiones y prioridades: el grupo construye una ciudad con lo más importante para cada persona.
+
 Encuentro 1. - Ciudad de mi corazón
 ***********************************
 

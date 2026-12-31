@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o św. Piotrze pod Cezareą Filipową i o tym, czego w wierze nie rozumiemy. Z zabawą na poznanie się i tekstem św. Cypriana.
+
 Spotkanie 1. - "Chcę, ale nie rozumiem"
 ***************************************
 

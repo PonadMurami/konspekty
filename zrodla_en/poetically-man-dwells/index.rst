@@ -1,3 +1,5 @@
+:description: Meeting plans for ages 13 to 23 on passion and everyday life, built around the image of a city where both kinds of space exist side by side.
+
 "Poetically Man Dwells" - Your Everyday Life - Your Fascinations
 ##################################################################
 

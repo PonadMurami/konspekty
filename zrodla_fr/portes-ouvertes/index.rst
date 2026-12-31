@@ -1,3 +1,5 @@
+:description: Série de plans de rencontre en groupe pour une retraite ouverte aux adultes et aux enfants, sur l’ouverture et l’unité dans un monde divisé.
+
 Portes Ouvertes
 ###############
 

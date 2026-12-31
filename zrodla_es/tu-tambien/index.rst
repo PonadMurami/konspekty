@@ -1,3 +1,5 @@
+:description: Tres guiones de retiro sobre la comunidad para jóvenes de 13 a 23 años: la individualidad, el encuentro verdadero y la decisión de construirla.
+
 ¿Tú también?
 ############
 

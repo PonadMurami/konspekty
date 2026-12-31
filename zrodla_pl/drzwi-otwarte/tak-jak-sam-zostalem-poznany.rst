@@ -1,3 +1,5 @@
+:description: Pierwsze spotkanie w grupie, które pomaga się poznać i rozmawiać o otwartości w Kościele i u Jezusa. Z pracą w parach nad tekstami z Ewangelii.
+
 Spotkanie 1. - Tak, jak sam zostałem poznany
 ********************************************
 

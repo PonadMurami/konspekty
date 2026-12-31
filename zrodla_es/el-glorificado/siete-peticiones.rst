@@ -1,3 +1,5 @@
+:description: Guion sobre el Padrenuestro y sus siete peticiones: depender de los demás y de Dios es natural, y saber pedir ayuda construye relaciones.
+
 Encuentro 3. - "7 peticiones"
 *****************************
 

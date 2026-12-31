@@ -1,3 +1,5 @@
+:description: Small group meeting on Peter’s denial, from Gethsemane and the sword to the courtyard fire and the empty tomb, when our faith falls short.
+
 Meeting 3 — "I Want, But I Cannot"
 ************************************
 

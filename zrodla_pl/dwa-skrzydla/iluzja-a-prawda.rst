@@ -1,3 +1,5 @@
+:description: Spotkanie wprowadzające dla grupy: czym jest prawdziwa wolność, jak odróżnić ją od złudzenia i gdzie ją widać w moim życiu. Z tekstami św. Pawła.
+
 Spotkanie 1. - Iluzja a~prawda
 ******************************
 

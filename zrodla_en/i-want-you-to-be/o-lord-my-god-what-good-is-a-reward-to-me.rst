@@ -1,3 +1,5 @@
+:description: Group meeting on telling God honestly what we long for, as Abram did, with consolation and desolation and God’s promise from Genesis.
+
 Meeting 2 - "O Lord God, what good is a reward to me?"
 ******************************************************
 

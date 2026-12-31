@@ -1,3 +1,5 @@
+:description: Encontro em grupo com uma oficina sobre fazer perguntas: o papel delas na fé e nas relações, e a Hagadá judaica como resposta.
+
 Encontro 2. - Em busca de perguntas
 ***********************************
 

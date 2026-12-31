@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre cómo meditar la Biblia: el método Västerås, imaginar la escena y las palabras clave, y después compartir en grupo.
+
 Encuentro 3. - Saborear la Palabra
 **********************************
 

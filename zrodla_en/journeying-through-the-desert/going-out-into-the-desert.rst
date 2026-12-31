@@ -1,3 +1,5 @@
+:description: An opening group meeting: what the desert brings to mind, what to take there and why the Israelites leaving Egypt had to go through it.
+
 Meeting 1 - Going Out into the Desert
 **************************************
 

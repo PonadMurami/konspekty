@@ -1,3 +1,5 @@
+:description: The last group meeting of a retreat: what comes next, images of the Church as a community, the Holy Spirit and a first concrete step to take.
+
 Meeting 3. - To Set Out on a Journey That Is the Goal
 ******************************************************
 

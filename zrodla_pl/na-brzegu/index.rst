@@ -1,3 +1,5 @@
+:description: Cykl trzech konspektów spotkań dla osób od 16 roku życia o tajemnicy, znakach i Kościele. Czas, by się zatrzymać i zapytać, dokąd chcemy iść.
+
 Na Brzegu
 #########
 

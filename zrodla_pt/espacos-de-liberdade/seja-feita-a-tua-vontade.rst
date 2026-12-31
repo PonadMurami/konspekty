@@ -1,3 +1,5 @@
+:description: Guião sobre as palavras Seja feita a Tua vontade do Pai-Nosso: a relação com o Pai, a vontade de Deus e a oração que parece não ser ouvida.
+
 Encontro 2. - Seja feita a Tua vontade
 **************************************
 

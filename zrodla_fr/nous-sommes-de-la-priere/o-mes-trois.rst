@@ -1,3 +1,5 @@
+:description: Rencontre sur l’amour de la Trinité inspirée de la lectio divina : Jn 16,12-33, saint Augustin et la prière de sainte Élisabeth de la Trinité.
+
 Rencontre 1. - "Ô mes Trois ! Ô mon tout !"
 *******************************************
 

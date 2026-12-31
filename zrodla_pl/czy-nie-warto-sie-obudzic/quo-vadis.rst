@@ -1,3 +1,5 @@
+:description: Konspekt o tym, dokąd zmierzam: cele na tydzień, rok, 5 i 10 lat, potknięcia po drodze i odwaga, by postawić następny krok po rekolekcjach.
+
 Spotkanie 4. - Quo vadis?
 *************************
 

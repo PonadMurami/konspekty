@@ -1,3 +1,5 @@
+:description: An opening retreat meeting on hospitality and Sukkot: a modelling clay workshop and the stories of the widow of Zarephath and Zacchaeus.
+
 Meeting 1 — Sukkot
 ******************
 

@@ -1,3 +1,5 @@
+:description: Guião sobre o amor que une apesar das diferenças, com Cl 3,11-15: relações difíceis, rótulos e a filiação divina.
+
 Encontro 4. - “O amor, vínculo da unidade”
 ******************************************
 

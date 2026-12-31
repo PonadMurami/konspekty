@@ -1,3 +1,5 @@
+:description: Como procurar respostas às perguntas da fé? Encontro de grupo sobre a tibieza no Apocalipse, o Espírito Santo e a abertura à surpresa.
+
 Encontro 3. - Como procuro?
 ***************************
 

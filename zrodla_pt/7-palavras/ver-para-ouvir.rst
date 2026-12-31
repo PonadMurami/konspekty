@@ -1,3 +1,5 @@
+:description: Primeiro encontro em grupo: apresentação, a humanidade de Jesus, a Cruz e o valor do silêncio que permite ouvir as suas palavras.
+
 Encontro 1. - "Ver para ouvir"
 ******************************
 

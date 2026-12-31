@@ -1,3 +1,5 @@
+:description: A meeting plan on decisions and responsibility: what happens in our lives just in passing, what we choose and whether we want to build community.
+
 Meeting 3. - Community is a decision
 *************************************
 

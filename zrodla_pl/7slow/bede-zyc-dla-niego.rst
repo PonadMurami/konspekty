@@ -1,3 +1,5 @@
+:description: Konspekt o Psalmie 22 i słowach Jezusa: Boże mój, czemuś mnie opuścił? Kontekst psalmu, jego proroczy charakter i przygotowanie do Namiotu Spotkania.
+
 Spotkanie 2. - "Będę żyć dla Niego"
 ***********************************
 

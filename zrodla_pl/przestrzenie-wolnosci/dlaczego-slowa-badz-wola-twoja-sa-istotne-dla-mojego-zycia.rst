@@ -1,3 +1,5 @@
+:description: Które sfery życia trudno oddać Bogu? Spotkanie w grupie o wolności i woli Bożej z hierarchią wartości i historią bogatego młodzieńca.
+
 Spotkanie 3. - Dlaczego słowa "Bądź wola Twoja" są istotne dla mojego życia?
 ****************************************************************************
 

@@ -1,3 +1,5 @@
+:description: Cuatro guiones de encuentro para un retiro de 13 a 32 años: de la búsqueda de Dios, las decepciones y la Palabra a la Eucaristía y la unidad.
+
 El Esperado
 ###########
 

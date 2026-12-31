@@ -1,3 +1,5 @@
+:description: Rencontre de partage sur l’appartenance à l’Oasis : ce qui la compose, comment vivre Lumière-Vie et sur quoi fonder son identité.
+
 Rencontre 2. - Je suis oasien - qu'est-ce que cela signifie ?
 **************************************************************
 

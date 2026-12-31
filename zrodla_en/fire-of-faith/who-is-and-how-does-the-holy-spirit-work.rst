@@ -1,3 +1,5 @@
+:description: A group meeting on the Holy Spirit: Old and New Testament passages, handed out as puzzle pieces, show who he is and how he works.
+
 Meeting 3. - Who Is the Holy Spirit and How Does He Work?
 *********************************************************
 

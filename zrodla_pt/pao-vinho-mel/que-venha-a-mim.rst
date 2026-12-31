@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre dois costumes de Sukkot, os convidados na tenda e a água de Siloé, para refletir sobre três aspetos da fé.
+
 Encontro 2. - "Que venha a Mim"
 ****************************************
 

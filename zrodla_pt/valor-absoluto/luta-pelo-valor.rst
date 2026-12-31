@@ -1,3 +1,5 @@
+:description: Encontro em grupo sobre lutar pelos valores: o que vale de verdade na minha vida, o que é vazio e como não desistir de os defender.
+
 Encontro 2 - Luta pelo valor
 ****************************
 

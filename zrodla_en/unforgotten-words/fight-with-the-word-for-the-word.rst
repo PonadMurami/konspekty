@@ -1,3 +1,5 @@
+:description: A final retreat meeting plan: how to fight for the living Word of God, keep listening to it and put it into practice after the retreat.
+
 Meeting 4 - Fight with the Word - for the Word
 ************************************************
 

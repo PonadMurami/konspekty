@@ -1,3 +1,5 @@
+:description: Primer encuentro de retiro sobre la hospitalidad en Sukkot: un taller con plastilina y los relatos de la viuda de Sarepta y de Zaqueo.
+
 Encuentro 1. - Sukkot
 *********************
 

@@ -1,3 +1,5 @@
+:description: Pode o quotidiano santificar? Guião sobre unir as tarefas comuns ao deslumbramento, com o Salmo 139, Karl Rahner e a Eucaristia.
+
 Encontro 3. - Quotidiano e paixão - dois pilares de uma mesma morada
 ********************************************************************
 

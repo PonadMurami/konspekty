@@ -1,3 +1,5 @@
+:description: Spotkanie online w wigilię Zesłania Ducha Świętego: co trzyma nas w Kościele, modlitwa litanią lub sekwencją i wymiana intencji.
+
 Spotkanie 3. - “Jedność Ducha”
 ******************************
 

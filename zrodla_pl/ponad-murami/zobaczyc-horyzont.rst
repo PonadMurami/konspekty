@@ -1,3 +1,5 @@
+:description: Konspekt o barierach i słabościach, które można nazwać i oddać Jezusowi. Jak Zacheusz na sykomorze, grupa uczy się patrzeć ponad własne mury.
+
 Spotkanie 2. - Zobaczyć horyzont
 ********************************
 

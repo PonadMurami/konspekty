@@ -1,3 +1,5 @@
+:description: Guion para redescubrir lo que en la fe parece obvio, con un ejercicio de colores sobre los límites y el conjunto y un Padrenuestro ampliado.
+
 Encuentro 1. - “En la orilla del misterio”
 ******************************************
 

@@ -1,3 +1,5 @@
+:description: Cykl konspektów rekolekcyjnych o godności człowieka, obronie własnych wartości i dzieleniu się nimi, dla młodzieży od 13 do 23 lat.
+
 Wartość bezwzględna
 ###################
 

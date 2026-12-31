@@ -1,3 +1,5 @@
+:description: Quatre plans de rencontre pour une retraite de jeunes de 13 à 23 ans : se réveiller, se fixer un but, décider, avant de vivre les fêtes pascales.
+
 Ne vaut-il pas la peine de se réveiller ?
 ##########################################
 

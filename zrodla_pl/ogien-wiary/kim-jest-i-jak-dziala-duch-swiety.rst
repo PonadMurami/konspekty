@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o Duchu Świętym: fragmenty Starego i Nowego Testamentu zapisane na puzzlach pokazują, kim On jest i jak działa.
+
 Spotkanie 3. - Kim jest i~jak działa Duch Święty?
 *************************************************
 

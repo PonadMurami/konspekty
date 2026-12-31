@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les mots Que ta volonté soit faite du Notre Père : le lien au Père, la volonté de Dieu et la prière qui semble sans réponse.
+
 Rencontre 2. - Que ta volonté soit faite
 ****************************************
 

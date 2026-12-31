@@ -1,3 +1,5 @@
+:description: Primer encuentro en grupo sobre un crecimiento que no separa la vida en profana y espiritual, con la llamada de Pedro en Lc 5,1-11.
+
 Encuentro 1. - Desarrollo "tridimensional"
 ******************************************
 

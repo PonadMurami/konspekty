@@ -1,3 +1,5 @@
+:description: Plan de la dernière rencontre de la retraite sur Jésus, Pierre et l’appel Pais mes brebis, pour grandir dans la foi et se soucier des autres.
+
 Rencontre 4. - "Je veux et je suis envoyé"
 ******************************************
 

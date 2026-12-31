@@ -1,3 +1,5 @@
+:description: Tres guiones para un primer retiro basado en el encuentro de Zaqueo con Jesús, para jóvenes y estudiantes ajenos al Movimiento Luz-Vida.
+
 Sobre los muros
 ###############
 

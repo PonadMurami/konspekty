@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur le Notre Père et ses sept demandes : dépendre des autres et de Dieu est naturel, et demander construit les relations.
+
 Rencontre 3. - "7 demandes"
 ************************************
 

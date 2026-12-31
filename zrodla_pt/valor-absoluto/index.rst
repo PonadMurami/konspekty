@@ -1,3 +1,5 @@
+:description: Série de guiões de retiro sobre a dignidade humana, a defesa dos próprios valores e a sua partilha, para jovens dos 13 aos 23 anos.
+
 Valor absoluto
 ##############
 

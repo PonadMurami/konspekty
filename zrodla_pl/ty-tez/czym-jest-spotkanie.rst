@@ -1,3 +1,5 @@
+:description: Konspekt o tym, czym prawdziwe Spotkanie różni się od zwykłego: relacje na żywo i w sieci, trudności w kontaktach i wspólnota. Praca ze zdjęciami.
+
 Spotkanie 2. - Czym jest spotkanie?
 ***********************************
 

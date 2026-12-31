@@ -1,3 +1,5 @@
+:description: Première rencontre sur une croissance qui ne sépare pas la vie profane et la vie spirituelle, avec l’appel de Pierre en Lc 5,1-11.
+
 Rencontre 1. - Développement « tridimensionnel »
 **************************************************
 

@@ -1,3 +1,5 @@
+:description: Konspekt o szukaniu świeżości w tym, co w wierze wydaje się oczywiste. Ćwiczenie z kolorami o granicach i całości oraz rozbudowane Ojcze nasz.
+
 Spotkanie 1. - “Na Brzegu Tajemnicy”
 ************************************
 

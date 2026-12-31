@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite des 13 à 23 ans sur le discernement de son chemin de vie, le courage de décider et la confiance en Dieu.
+
 Prise de décision
 #################
 

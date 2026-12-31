@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre la Última Cena, el amor y la comunidad, a partir de una homilía de Jueves Santo de Mons. Ryś, con un ejercicio de valores.
+
 Encuentro 2. - "El amor debe ser simple"
 ****************************************
 

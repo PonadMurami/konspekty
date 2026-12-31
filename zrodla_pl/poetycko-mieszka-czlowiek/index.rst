@@ -1,3 +1,5 @@
+:description: Cykl konspektów dla młodzieży od 13 do 23 lat o pasji i codzienności, oparty na obrazie miasta, w którym obie przestrzenie istnieją razem.
+
 "Poetycko mieszka człowiek" - Twoja codzienność - Twoje fascynacje
 ##################################################################
 

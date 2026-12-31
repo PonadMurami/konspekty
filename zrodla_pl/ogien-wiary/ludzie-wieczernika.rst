@@ -1,3 +1,5 @@
+:description: Konspekt o uczniach zamkniętych w Wieczerniku (J 20,19-23) i o nas: lęk i rozczarowanie w wierze oraz pytanie, jakiej wiary pragniemy.
+
 Spotkanie 2. - Ludzie wieczernika
 *********************************
 

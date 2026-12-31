@@ -1,3 +1,5 @@
+:description: Première rencontre sur la recherche : un poème sur des lunettes perdues, le voyage de Colomb, des héros de livres et de films, la Bible.
+
 Rencontre 1. - Qu'est-ce que la recherche ?
 *******************************************
 

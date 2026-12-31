@@ -1,3 +1,5 @@
+:description: An opening group meeting: what true freedom is, how to tell it from an illusion and where it shows in my life, with texts from Saint Paul.
+
 Meeting 1 — Illusion vs. Truth
 ******************************
 

@@ -1,3 +1,5 @@
+:description: Konspekt o tym, czym jest prawdziwa wolność i jak odbiera ją grzech. Grupa pracuje z piosenką Marka Grechuty Wolność i Ewangelią według św. Jana.
+
 Spotkanie 1. - Wolność
 **********************
 

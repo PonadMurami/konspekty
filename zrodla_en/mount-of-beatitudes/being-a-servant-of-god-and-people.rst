@@ -1,3 +1,5 @@
+:description: A group meeting on the calling to serve and works of mercy, helping each person choose one concrete thing to put into practice.
+
 Meeting 3 — Being a Servant of God and People
 ***********************************************
 

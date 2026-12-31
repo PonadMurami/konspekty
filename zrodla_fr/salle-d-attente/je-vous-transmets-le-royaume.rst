@@ -1,3 +1,5 @@
+:description: Rencontre sur le Royaume de Dieu : comment l’Église l’attend, la Jérusalem nouvelle et la façon dont nos choix contribuent à le bâtir.
+
 Rencontre 3. - Je vous transmets le Royaume
 ********************************************
 

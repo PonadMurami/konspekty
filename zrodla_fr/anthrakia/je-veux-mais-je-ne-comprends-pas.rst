@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur saint Pierre à Césarée de Philippe et ce que la foi garde d’incompris, avec un jeu pour se connaître et un texte de saint Cyprien.
+
 Rencontre 1. - "Je veux, mais je ne comprends pas"
 **************************************************
 

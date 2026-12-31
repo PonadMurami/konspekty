@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o wartości i mocy słowa: kiedy czyjeś słowo nas zmieniło, jak słowa tracą znaczenie i jak uważnie słuchać.
+
 Spotkanie 2. - Wartość słowa
 ****************************
 

@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre a liberdade e o discernimento do essencial, com o Catecismo, o jovem rico e um atelier prático com dilemas.
+
 Encontro 2 - "Uma coisa ainda te falta..."
 *******************************************
 

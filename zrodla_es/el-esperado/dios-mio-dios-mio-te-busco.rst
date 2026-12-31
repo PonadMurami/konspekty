@@ -1,3 +1,5 @@
+:description: Guion del primer encuentro de grupo: conocerse, el anhelo de Dios, las decepciones en la fe y los discípulos de Emaús en el camino de la búsqueda.
+
 Encuentro 1. - Dios mío, Dios mío, te busco
 *******************************************
 

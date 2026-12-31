@@ -1,3 +1,5 @@
+:description: Guiones para un retiro parroquial de Cuaresma sobre la espiritualidad, orientado a la confesión, para grupos del movimiento Oasis.
+
 Espiritualidad del hombre
 #########################
 

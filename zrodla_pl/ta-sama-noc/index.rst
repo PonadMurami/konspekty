@@ -1,3 +1,5 @@
+:description: Cykl konspektów na rekolekcje dla dorosłych o opowieści Tej Samej Nocy, której sami jesteśmy uczestnikami: od słuchania po własną haggadę.
+
 Ta Sama Noc
 ###########
 

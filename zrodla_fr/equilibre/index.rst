@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour les 13 à 32 ans sur la recherche du Royaume avant tout, le secondaire, la liberté, le discernement et l’Avent.
+
 Équilibre
 #########
 

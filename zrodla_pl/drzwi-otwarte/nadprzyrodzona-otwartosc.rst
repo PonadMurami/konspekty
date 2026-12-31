@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o dwóch rodzajach otwartości, ludzkiej i tej od Boga. Konspekt przygotowuje uczestników do przeżycia nabożeństwa Effatha.
+
 Spotkanie 2. - Nadprzyrodzona otwartość
 ***************************************
 

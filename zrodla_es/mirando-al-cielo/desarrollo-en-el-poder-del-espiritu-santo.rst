@@ -1,3 +1,5 @@
+:description: Encuentro sobre el Espíritu Santo: el Cenáculo, la Ascensión y Pentecostés. Ayuda a poner nombre a lo vivido durante el retiro.
+
 Encuentro 3. - "Desarrollo en el poder del Espíritu Santo"
 ***********************************************************
 

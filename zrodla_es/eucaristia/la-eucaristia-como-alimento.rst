@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre el pan, el maná del desierto en el Éxodo y Jesús que se da en la comunión, con mucho diálogo en torno a la Escritura.
+
 Encuentro 2. - La Eucaristía como alimento
 ********************************************
 

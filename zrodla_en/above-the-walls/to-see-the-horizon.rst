@@ -1,3 +1,5 @@
+:description: A meeting plan on barriers and weaknesses that can be named and given to Jesus, learning to look beyond our walls like Zacchaeus in the sycamore.
+
 Meeting 2. - To See the Horizon
 ********************************
 

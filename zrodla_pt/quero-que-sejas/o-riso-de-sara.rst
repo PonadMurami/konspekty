@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre Sara, que se ri da promessa de um filho, e a fidelidade de Deus, perante quem podemos ser nós próprios, mesmo com dúvidas.
+
 Encontro 3 - O riso de Sara
 ***************************
 

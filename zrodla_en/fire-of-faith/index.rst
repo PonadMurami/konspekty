@@ -1,3 +1,5 @@
+:description: A series of Easter retreat meeting plans on the Holy Spirit and preparing for Pentecost, for teenagers and young adults aged 13 to 23.
+
 Fire of Faith
 #############
 

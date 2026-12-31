@@ -1,3 +1,5 @@
+:description: Group meeting on what a true encounter with another person is, drawing on Martin Buber, as a way of preparing to meet God and others at Mass.
+
 Meeting 1. - The Eucharist as a Meeting with Man and God
 ********************************************************
 

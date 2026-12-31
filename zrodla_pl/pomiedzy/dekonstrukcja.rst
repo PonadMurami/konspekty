@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o wychodzeniu poza to, co w wierze oswojone, na przykładzie Abrama. Z literami Alef i Bet, imionami Boga i osią czasu wiary.
+
 Spotkanie 2. - Dekonstrukcja
 ****************************
 

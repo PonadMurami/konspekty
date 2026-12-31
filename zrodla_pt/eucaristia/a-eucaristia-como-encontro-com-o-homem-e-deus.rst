@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre o que é um verdadeiro encontro com outra pessoa, a partir de Martin Buber, como preparação para a Santa Missa.
+
 Encontro 1. - A Eucaristia como encontro com o homem e com Deus
 ****************************************************************
 

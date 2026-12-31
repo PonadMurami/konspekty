@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o tym, że wartości wymagają walki: co w moim życiu jest ważne, co puste i jak nie poddać się, gdy trzeba ich bronić.
+
 Spotkanie 2. - Walka o~wartość
 ******************************
 

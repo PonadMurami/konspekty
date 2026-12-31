@@ -1,3 +1,5 @@
+:description: Konspekt podsumowujący rekolekcje o słowach z krzyża: ofiara Chrystusa, historia zbawienia oraz wdzięczność, która daje wolność.
+
 Spotkanie 4. - "Wdzięczność i~wolność"
 **************************************
 

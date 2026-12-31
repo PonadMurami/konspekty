@@ -1,3 +1,5 @@
+:description: Czym jest życie wieczne? Konspekt spotkania w grupie nad J 17,1-5: sens życia, poznawanie Boga oraz chwała Boga i człowieka.
+
 Spotkanie 2. - "Aby znali Ciebie"
 *********************************
 

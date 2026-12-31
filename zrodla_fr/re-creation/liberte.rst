@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la vraie liberté et la façon dont le péché l’enlève, avec une chanson de Marek Grechuta et l’Évangile selon saint Jean.
+
 Réunion 1. - Liberté
 ********************
 

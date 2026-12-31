@@ -1,3 +1,5 @@
+:description: Konspekt o Nowej Kulturze w codzienności: czym jest, skąd się wzięła i jak żyć miłością Boga i bliźniego, być solą ziemi i światłem świata.
+
 Spotkanie 3. - Przejawy Nowej Kultury w~życiu chrześcijańskim
 *************************************************************
 

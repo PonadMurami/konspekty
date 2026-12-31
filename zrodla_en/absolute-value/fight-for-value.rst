@@ -1,3 +1,5 @@
+:description: A group meeting on fighting for what matters: what has real worth in my life, what is empty and how not to give up when values need defending.
+
 Meeting 2. - Fight for value
 ****************************
 

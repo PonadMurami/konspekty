@@ -1,3 +1,5 @@
+:description: A sharing meeting after personal prayer with Scripture: how talking with God differs from analysing a text. The group makes a poster of the passage.
+
 Meeting 2. - "Speak to Me, Lord"
 ********************************
 

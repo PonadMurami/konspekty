@@ -1,3 +1,5 @@
+:description: Encuentro en grupo sobre el tiempo: qué es, cómo lo respetamos, qué significa en la Iglesia y cómo permite cambiar mediante decisiones.
+
 Encuentro 1. - Aunque el tiempo nos persiga
 *******************************************
 

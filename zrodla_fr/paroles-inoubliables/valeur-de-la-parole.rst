@@ -1,3 +1,5 @@
+:description: Rencontre sur la valeur et la force de la parole : quand une parole nous a changés, comment les mots perdent leur sens et comment écouter.
+
 Rencontre 2. - Valeur de la parole
 **********************************
 

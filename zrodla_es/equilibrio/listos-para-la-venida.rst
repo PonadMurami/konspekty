@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre la conversión como camino de toda la vida, el Adviento y el Reino de Dios, las decisiones diarias y la espera del Señor.
+
 Encuentro 3. - "Listos para la venida"
 **************************************
 

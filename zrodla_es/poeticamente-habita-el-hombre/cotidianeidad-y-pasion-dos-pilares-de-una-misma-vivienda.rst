@@ -1,3 +1,5 @@
+:description: ¿Puede santificar la vida diaria? Guion sobre unir las tareas corrientes y el asombro, con el salmo 139, Karl Rahner y la Eucaristía.
+
 Encuentro 3. - Cotidianeidad y pasión - dos pilares de una misma vivienda
 *************************************************************************
 

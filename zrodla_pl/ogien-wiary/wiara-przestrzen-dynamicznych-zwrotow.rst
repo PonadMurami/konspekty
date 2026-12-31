@@ -1,3 +1,5 @@
+:description: Szczera rozmowa w grupie na start rekolekcji: wiara nie jest monolitem, a historia Jezusa i uczniów pełna jest zwrotów akcji i rozczarowań.
+
 Spotkanie 1. - Wiara - przestrzeń dynamicznych zwrotów
 ******************************************************
 

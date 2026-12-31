@@ -1,3 +1,5 @@
+:description: Plan de la dernière rencontre, après le Séder et l’Eucharistie, sur l’immersion dans la foi, le témoignage de vie et nos rêves pour l’Église.
+
 Rencontre 4. - Prophétise !
 ****************************
 

@@ -1,3 +1,5 @@
+:description: Plan d’une première rencontre de groupe : faire connaissance, le désir de Dieu, la déception dans la foi et les disciples sur la route d’Emmaüs.
+
 Rencontre 1 - Dieu, tu es mon Dieu, je te cherche
 *************************************************
 

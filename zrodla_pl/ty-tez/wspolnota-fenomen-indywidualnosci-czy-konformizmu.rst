@@ -1,3 +1,5 @@
+:description: Spotkanie na poznanie się grupy: czy we wspólnocie traci się siebie? Ćwiczenia o indywidualności i Kościół jako pojednana różnorodność.
+
 Spotkanie 1. - Wspólnota - fenomen indywidualności czy konformizmu?
 *******************************************************************
 

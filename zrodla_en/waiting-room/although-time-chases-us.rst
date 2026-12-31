@@ -1,3 +1,5 @@
+:description: A group meeting about time: what it is, how we respect it, what it means in the Church and how it lets us change through our decisions.
+
 Meeting 1. - Although Time Chases Us
 ************************************
 

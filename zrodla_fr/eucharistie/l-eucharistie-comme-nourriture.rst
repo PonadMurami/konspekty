@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur le pain, la manne au désert dans l’Exode et Jésus qui se donne dans la communion, avec une large place à l’échange biblique.
+
 Rencontre 2. - L'Eucharistie comme nourriture
 **********************************************
 

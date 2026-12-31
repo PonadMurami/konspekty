@@ -1,3 +1,5 @@
+:description: Guião sobre as mudanças que o Espírito Santo traz: partilha após a oração pelos seus dons e leitura do Acatisto ao Espírito Santo.
+
 Encontro 4 - O Espírito Santo como aquele que transforma
 ********************************************************
 

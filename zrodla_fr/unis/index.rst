@@ -1,3 +1,5 @@
+:description: Série de plans de rencontre d’une retraite en ligne sur l’unité dans l’Église, écrite pendant la pandémie de covid-19, dès 14 ans.
+
 Unis
 ####
 

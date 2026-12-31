@@ -1,3 +1,5 @@
+:description: Guião sobre um Deus que deseja o ser humano e sente a sua falta: Deus como Pessoa e Jesus Emanuel, após a adoração noturna.
+
 Encontro 2. - Porque nos criaste orientados para Ti Senhor
 **********************************************************
 

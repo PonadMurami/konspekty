@@ -1,3 +1,5 @@
+:description: Plan d’une première rencontre sur Abram qui part vers l’inconnu dans la Genèse, la foi comme aventure et décision, avec des questions pour se connaître.
+
 Rencontre 1 - Le début du voyage
 ********************************
 

@@ -1,3 +1,5 @@
+:description: Cykl konspektów na rekolekcje dla dorosłych, inspirowany pytaniem z wieczoru sederowego. Zamiast gotowych odpowiedzi proponuje szukanie pytań.
+
 Dlaczego ta noc?
 ################
 

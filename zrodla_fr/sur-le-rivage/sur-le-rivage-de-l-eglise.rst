@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur la vocation, qui concerne tout le monde : la sainteté, faire le bien, bâtir l’Église et vivre les Béatitudes.
+
 Rencontre 3. - “Sur le Rivage de l'Église”
 ******************************************
 

@@ -1,3 +1,5 @@
+:description: Guião do primeiro encontro sobre o tempo gasto no que é secundário e o que diz Jesus, com um exercício e uma passagem do Evangelho de Lucas.
+
 Encontro 1 - "Não se atormentem"
 *********************************
 

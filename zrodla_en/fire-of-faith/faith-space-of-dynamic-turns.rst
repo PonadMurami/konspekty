@@ -1,3 +1,5 @@
+:description: An honest group talk to open a retreat: faith is not a monolith, and the story of Jesus and his disciples is full of twists and disappointments.
+
 Meeting 1. - Faith - a Space of Dynamic Turns
 ******************************************************
 

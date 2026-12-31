@@ -1,3 +1,5 @@
+:description: Meeting plans for a retreat for parish Oasis groups, especially newcomers, on identity in the Light-Life Movement and what follows from it.
+
 Light-Life Movement - What Does It Mean?
 ########################################
 

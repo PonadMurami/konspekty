@@ -1,3 +1,5 @@
+:description: Plan d’une première rencontre sur le temps pris par le secondaire et ce qu’en dit Jésus, avec un exercice et un passage de l’Évangile de Luc.
+
 Réunion 1 - "Ne vous tourmentez pas"
 *************************************
 

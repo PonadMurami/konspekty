@@ -1,3 +1,5 @@
+:description: Primer encuentro de grupo en línea: normas, presentación, firmas para una carta de unidad, diálogo sobre las cartas y oración con la Palabra.
+
 Encuentro 1. - “Con un solo corazón y una sola voz”
 ***************************************************
 

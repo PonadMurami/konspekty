@@ -1,3 +1,5 @@
+:description: Konspekt ostatniego spotkania rekolekcji o zanurzeniu w wierze, świadectwie życia i marzeniach o Kościele, po przeżyciu sederu i Eucharystii.
+
 Spotkanie 4. - Prorokuj!
 ************************
 

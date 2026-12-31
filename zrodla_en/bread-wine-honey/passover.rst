@@ -1,3 +1,5 @@
+:description: A group meeting on Passover and presence: pilgrimage, rites of passage and the Haggadah. It prepares for a Seder celebrated together with the Eucharist.
+
 Meeting 3 — Passover
 ********************
 

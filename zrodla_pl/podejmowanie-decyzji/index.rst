@@ -1,3 +1,5 @@
+:description: Cykl konspektów na rekolekcje dla osób od 13 do 23 lat o rozeznawaniu drogi życiowej, odwadze w podejmowaniu decyzji i zaufaniu Bogu.
+
 Podejmowanie decyzji
 ####################
 

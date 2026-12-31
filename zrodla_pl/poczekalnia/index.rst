@@ -1,3 +1,5 @@
+:description: Cykl konspektów rekolekcji adwentowych o aktywnym oczekiwaniu na Królestwo Niebieskie, dla młodzieży i młodych od 13 do 23 lat.
+
 Poczekalnia
 ###########
 

@@ -1,3 +1,5 @@
+:description: Série de guiões de encontro em grupo para um retiro aberto a adultos e crianças, sobre a abertura e a unidade num mundo dividido e na Igreja.
+
 Portas Abertas
 ##############
 

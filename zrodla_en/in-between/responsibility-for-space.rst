@@ -1,3 +1,5 @@
+:description: Meeting plan on the Hebrew word av, meaning father, and on making room for others to grow, also by expressing faith in our own words.
+
 Meeting 3. - Responsibility for Space
 *************************************
 

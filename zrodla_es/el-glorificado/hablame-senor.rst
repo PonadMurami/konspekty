@@ -1,3 +1,5 @@
+:description: Encuentro para compartir tras la oración personal con la Biblia: hablar con Dios no es solo analizar un texto. El grupo crea un cartel del pasaje.
+
 Encuentro 2. - "Háblame, Señor"
 *************************************
 

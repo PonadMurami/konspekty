@@ -1,3 +1,5 @@
+:description: Guião sobre a fé vivida em casa: o espanto, a liturgia doméstica, a mezuzá e o sacerdócio dos batizados, como preparação para o Seder.
+
 Encontro 3. - A fé no lar
 *************************
 

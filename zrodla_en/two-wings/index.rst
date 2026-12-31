@@ -1,3 +1,5 @@
+:description: Three retreat meeting plans for ages 13 to 23: freedom and its illusions, choosing faith consciously, asking questions and bringing truth to others.
+
 Two Wings
 #########
 

@@ -1,3 +1,5 @@
+:description: Encuentro en línea en la vigilia de Pentecostés: qué nos mantiene en la Iglesia, oración con letanía o secuencia e intenciones compartidas.
+
 Encuentro 3. - “Unidad del Espíritu”
 ************************************
 

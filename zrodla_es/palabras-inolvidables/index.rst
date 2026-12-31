@@ -1,3 +1,5 @@
+:description: Serie de guiones de retiro sobre la fuerza de la palabra, desde el habla diaria hasta la Palabra de Dios y Cristo, para jóvenes de 13 a 23 años.
+
 Palabras (in)olvidables
 #######################
 

@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie wokół pytania Kim jestem? Ćwiczenie z okręgami, znaczenie imienia i teksty biblijne o wartości człowieka stworzonego przez Boga.
+
 Spotkanie 2. - Tożsamość
 ************************
 

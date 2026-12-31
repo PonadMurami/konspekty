@@ -1,3 +1,5 @@
+:description: A small group meeting plan about life as a journey and the motivation to set out, working with the lyrics of a Polish song about needing no maps.
+
 Meeting 2 — If We Want to Reach the Goal – We Will Reach It?
 ************************************************************
 

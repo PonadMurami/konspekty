@@ -1,3 +1,5 @@
+:description: Encuentro para compartir sobre el precio de la libertad y la responsabilidad que conlleva, con citas de Józef Tischner, Camus y Dostoievski.
+
 Encuentro 4 - Libertad y responsabilidad
 *****************************************
 

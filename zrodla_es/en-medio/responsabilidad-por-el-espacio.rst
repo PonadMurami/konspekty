@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre la palabra hebrea av, padre, y sobre crear para otros un espacio donde crecer, también al contar la fe a nuestra manera.
+
 Encuentro 3. - Responsabilidad por el espacio
 *********************************************
 

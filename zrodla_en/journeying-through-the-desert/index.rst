@@ -1,3 +1,5 @@
+:description: Two Lenten retreat meeting plans for ages 16 to 23 about the desert: hardship and emptiness in life, and the questions and decisions they bring.
+
 Journeying Through the Desert
 #############################
 

@@ -1,3 +1,5 @@
+:description: Plan de la dernière rencontre de retraite : comment lutter pour la Parole vivante de Dieu, l’écouter et la mettre en pratique après.
+
 Rencontre 4. - Combat avec la parole - pour la parole
 *****************************************************
 

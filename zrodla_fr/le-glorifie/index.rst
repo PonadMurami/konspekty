@@ -1,3 +1,5 @@
+:description: Quatre plans de retraite pour les jeunes sur la prière : de la question Que cherchez-vous ?, par la Parole et le Notre Père, jusqu’à la louange.
+
 Le Glorifié
 ###########
 

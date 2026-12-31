@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o czasie: czym jest, jak go szanujemy, co znaczy w Kościele i jak pozwala się zmieniać przez podejmowane decyzje.
+
 Spotkanie 1. - Choć goni nas czas
 *********************************
 

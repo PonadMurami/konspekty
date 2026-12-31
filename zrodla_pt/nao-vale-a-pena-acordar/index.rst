@@ -1,3 +1,5 @@
+:description: Série de quatro guiões de encontro para um retiro dos 13 aos 23 anos: despertar, objetivos e decisões, em preparação para as festas pascais.
+
 Não vale a pena acordar?
 #########################
 

@@ -1,3 +1,5 @@
+:description: Encuentro final en grupo sobre los lazos entre el Antiguo y el Nuevo Testamento, el Séder y la Eucaristía, los profetas y los apóstoles.
+
 Encuentro 4. - Viejo-Nuevo
 **************************
 

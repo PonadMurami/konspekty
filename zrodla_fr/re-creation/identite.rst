@@ -1,3 +1,5 @@
+:description: Rencontre de groupe autour de la question Qui suis-je ? Un exercice avec des cercles, le sens du prénom et des textes bibliques sur notre valeur.
+
 Réunion 2. - Identité
 *********************
 

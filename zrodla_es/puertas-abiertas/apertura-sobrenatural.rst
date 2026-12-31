@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre dos tipos de apertura, la humana y la que viene de Dios, que prepara a los participantes para la celebración del Effetá.
+
 Encuentro 2. - Apertura sobrenatural
 *************************************
 

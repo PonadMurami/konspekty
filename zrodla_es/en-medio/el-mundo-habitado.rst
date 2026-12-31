@@ -1,3 +1,5 @@
+:description: Guion del primer encuentro sobre Dios Creador en el Génesis, que da al ser humano un espacio para vivir, y sobre lo conocido y lo por descubrir.
+
 Encuentro 1. - El mundo habitado
 ********************************
 

@@ -1,3 +1,5 @@
+:description: Plan de rencontre après un Chemin de croix en silence : le désert, un don qui façonne, avec le manque et la pyramide de Maslow à discuter.
+
 Rencontre 2. - Le désert nous façonne
 *************************************
 

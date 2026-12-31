@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o powołaniu do świętości i charyzmacie życia: własna droga formacji, dary z 1 Kor 12 i duchowość każdej osoby.
+
 Spotkanie 2. - “Bądźcie więc wy doskonali, jak doskonały jest Ojciec wasz niebieski”
 ************************************************************************************
 

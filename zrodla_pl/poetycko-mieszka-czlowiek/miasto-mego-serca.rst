@@ -1,3 +1,5 @@
+:description: Spotkanie integracyjne o pasjach i hierarchii wartości: grupa buduje miasto z tego, co dla każdej osoby najważniejsze. Konspekt dla animatora.
+
 Spotkanie 1. - Miasto mego serca
 ********************************
 

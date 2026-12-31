@@ -1,3 +1,5 @@
+:description: Cykl czterech konspektów rekolekcyjnych dla osób od 13 do 32 lat: od szukania Boga, przez rozczarowania i Słowo, po Eucharystię i jedność.
+
 Oczekiwany
 ##########
 

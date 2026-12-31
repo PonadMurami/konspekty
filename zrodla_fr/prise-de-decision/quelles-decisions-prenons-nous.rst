@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les types de décisions, matérielles, tactiques et morales, avec un exercice sur la montagne ou la mer et un débat.
+
 Réunion 1 - Quelles décisions prenons-nous ?
 ********************************************
 

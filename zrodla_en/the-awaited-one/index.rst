@@ -1,3 +1,5 @@
+:description: Four retreat meeting plans for ages 13 to 32: from seeking God, through disappointment in faith and the Word, to the Eucharist and unity.
+
 The Awaited One
 ###############
 

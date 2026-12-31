@@ -1,3 +1,5 @@
+:description: Première rencontre de retraite sur l’hospitalité et Soukkot : un atelier de pâte à modeler et les récits de la veuve de Sarepta et de Zachée.
+
 Rencontre 1. - Soukkot
 **********************
 

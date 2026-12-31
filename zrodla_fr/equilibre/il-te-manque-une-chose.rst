@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur la liberté et le discernement de l’essentiel, avec le Catéchisme, le jeune homme riche et un atelier sur des dilemmes.
+
 Réunion 2 - "Il te manque encore une chose..."
 **********************************************
 

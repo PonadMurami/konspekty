@@ -1,3 +1,5 @@
+:description: A meeting plan following a silent Way of the Cross: the desert as a gift that shapes us, with talk about lack and a look at Maslow’s pyramid.
+
 Meeting 2 - The Desert Shapes Us
 **************************************
 

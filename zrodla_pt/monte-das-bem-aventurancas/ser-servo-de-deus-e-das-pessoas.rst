@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre o chamamento a servir e as obras de misericórdia, para cada pessoa escolher um gesto concreto a pôr em prática.
+
 Encontro 3. - Ser servo de Deus e das pessoas
 *********************************************
 

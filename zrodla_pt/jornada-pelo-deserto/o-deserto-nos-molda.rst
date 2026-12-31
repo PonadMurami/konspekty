@@ -1,3 +1,5 @@
+:description: Guião para depois de uma Via-Sacra em silêncio: o deserto como dom que molda, conversando sobre a falta e analisando a pirâmide de Maslow.
+
 Encontro 2. - O deserto molda-nos
 *********************************
 

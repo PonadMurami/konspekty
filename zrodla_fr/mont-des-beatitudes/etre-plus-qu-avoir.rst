@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur le service et la miséricorde : le vin nouveau de Mc 2,18-22, les valeurs, le Christ Serviteur et la zone de confort.
+
 Rencontre 2. - Être plus qu'avoir
 *********************************
 

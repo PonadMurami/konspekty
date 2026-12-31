@@ -1,3 +1,5 @@
+:description: What about ordinary, dull days? A meeting plan on everyday life as a gift: work and rest in Genesis 2 and the story of Martha and Mary.
+
 Meeting 2 - Life That Goes On in Spite of Wonderful (?) Dreams
 **************************************************************
 

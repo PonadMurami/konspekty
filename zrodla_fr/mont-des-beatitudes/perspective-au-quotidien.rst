@@ -1,3 +1,5 @@
+:description: Première rencontre sur le changement de regard au quotidien : faire connaissance, exercices pratiques, discussion et le texte de Jn 8,1-11.
+
 Rencontre 1. - Perspective au quotidien
 ***************************************
 

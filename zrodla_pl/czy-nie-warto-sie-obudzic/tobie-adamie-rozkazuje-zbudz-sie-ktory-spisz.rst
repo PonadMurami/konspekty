@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie po Drodze Krzyżowej: dzielenie się tym, co przeżyliśmy, rozmowa o drodze Jezusa i przygotowanie do sakramentu pokuty.
+
 Spotkanie 3. - Tobie, Adamie, rozkazuję: Zbudź się, który śpisz!
 ****************************************************************
 

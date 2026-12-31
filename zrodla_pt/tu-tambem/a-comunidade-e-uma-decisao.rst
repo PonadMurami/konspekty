@@ -1,3 +1,5 @@
+:description: Guião sobre decisões e responsabilidade: o que acontece na vida quase sem darmos conta, o que escolhemos e se queremos construir comunidade.
+
 Encontro 3. - A comunidade é uma decisão
 *****************************************
 

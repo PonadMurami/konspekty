@@ -1,3 +1,5 @@
+:description: Guiões de encontro para um retiro quaresmal, dos 13 aos 23 anos, sobre a liberdade, que não é fazer o que se quer, à luz da Semana Santa.
+
 Espaços de liberdade
 ####################
 

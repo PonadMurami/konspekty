@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la Nouvelle Culture au quotidien : son origine et son sens, l’amour de Dieu et du prochain, être sel de la terre et lumière.
+
 Réunion 3. - Manifestations de la Nouvelle Culture dans la vie chrétienne
 *************************************************************************
 

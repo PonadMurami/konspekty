@@ -1,3 +1,5 @@
+:description: Guião de integração para um pequeno grupo: participar em vez de observar, abertura e coragem, e a pergunta de Jesus aos discípulos.
+
 Encontro 1. - "O que procurais?"
 ********************************
 

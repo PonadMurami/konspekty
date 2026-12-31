@@ -32,6 +32,9 @@ def _read_first_title_line(lines: List[str], suffix: str) -> str:
         # Skip the tags directive if it appears before a title (rare).
         if s.startswith(".. tags::") or s.startswith("```{tags}"):
             continue
+        # Skip the fields for search engines (":description:", ":title-tag:") above the title.
+        if re.match(r":[\w-]+:(\s|$)", s):
+            continue
         if suffix == ".md" and s.startswith("#"):
             return s.lstrip("#").strip()
         return s

@@ -1,3 +1,5 @@
+:description: Três guiões de encontro a partir dos 16 anos sobre o mistério, os sinais e a Igreja: tempo para parar e perguntar para onde queremos ir.
+
 Na Margem
 #########
 

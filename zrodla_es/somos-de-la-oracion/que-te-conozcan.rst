@@ -1,3 +1,5 @@
+:description: ¿Qué es la vida eterna? Guion de encuentro sobre Jn 17,1-5: el sentido de la vida, conocer a Dios y la gloria de Dios y del ser humano.
+
 Encuentro 2. - "Para que te conozcan"
 *************************************
 

@@ -1,3 +1,5 @@
+:description: Cykl dwóch konspektów rekolekcji wielkopostnych dla osób od 16 do 23 lat o pustyni: trudnościach i pustce w życiu, pytaniach i decyzjach.
+
 Podróżowanie po pustyni
 #######################
 

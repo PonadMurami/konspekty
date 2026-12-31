@@ -1,3 +1,5 @@
+:description: Cykl konspektów na rekolekcje dla dorosłych i dzieci o Sukkot, Pesach i Szawuot, trzech świętach pielgrzymich w świetle Triduum Paschalnego.
+
 Chleb. Wino. Miód.
 ##################
 

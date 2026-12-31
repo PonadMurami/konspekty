@@ -1,3 +1,5 @@
+:description: Encuentro en grupo sobre la espiritualidad: qué es, su relación con el cuerpo, la mente y las emociones y cómo está nuestra vida interior.
+
 Encuentro 1. - Condición espiritual del hombre
 ***********************************************
 

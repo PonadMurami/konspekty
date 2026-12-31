@@ -1,3 +1,5 @@
+:description: Guiones de encuentro en grupos para personas de 13 a 32 años. Un retiro tras los pasos de Abrahán y Sara sobre salir, desear y relacionarse.
+
 Quiero que seas
 ###############
 

@@ -1,3 +1,5 @@
+:description: Konspekt spotkania integracyjnego dla małej grupy: uczestnictwo zamiast bycia obserwatorem, otwartość i odwaga oraz pytanie Jezusa do uczniów.
+
 Spotkanie 1. - "Czego szukacie?"
 ********************************
 

@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre los altibajos de la fe, con el texto del Apocalipsis sobre la tibieza y la imagen de una marcha por la montaña.
+
 Encuentro 3. - Dinamismo de la fe
 ***********************************
 

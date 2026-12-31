@@ -1,3 +1,5 @@
+:description: An icebreaker meeting plan for a small group: taking part instead of watching, openness and courage, and the question Jesus asked his disciples.
+
 Meeting 1. - "What Are You Looking For?"
 ****************************************
 

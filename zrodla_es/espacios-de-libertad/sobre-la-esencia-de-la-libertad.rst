@@ -1,3 +1,5 @@
+:description: ¿Qué es la libertad y qué el libertinaje? Guion de encuentro con definiciones personales, el Catecismo de la Iglesia Católica y la Biblia.
+
 Encuentro 1 - Sobre la esencia de la libertad
 **********************************************
 

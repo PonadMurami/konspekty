@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur les suites de nos choix, le doute après une décision et la responsabilité, à la lumière de la parabole des talents.
+
 Rencontre 3. - "CONSÉQUENCES !!!" ou simplement "Conséquences" ?
 ******************************************************************
 

@@ -1,3 +1,5 @@
+:description: Three meeting plans for people aged 16 and over on mystery, signs and the Church: time to stop and ask where we want to go.
+
 On The Shore
 ############
 

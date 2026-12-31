@@ -1,3 +1,5 @@
+:description: Pierwsze spotkanie w małej grupie o rozwoju, który nie dzieli życia na świeckie i duchowe, z powołaniem Piotra z Łk 5,1-11.
+
 Spotkanie 1. - Rozwój "trójwymiarowy"
 *************************************
 

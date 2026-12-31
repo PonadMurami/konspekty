@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur la présence du Christ dans l’Eucharistie et la communauté où grandit l’amour, avec témoignages et résolution à emporter.
+
 Rencontre 4 - Communio
 **********************
 

@@ -1,3 +1,5 @@
+:description: Primeiro encontro para formar o grupo: conversar sobre os nomes e comparar os quatro relatos da instituição da Eucaristia.
+
 Encontro 1. - Conta-me
 **********************
 

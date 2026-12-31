@@ -1,3 +1,5 @@
+:description: Rencontre pour faire connaissance autour des passions et des priorités : le groupe bâtit une ville avec ce qui compte le plus pour chacun.
+
 Rencontre 1. - Ville de mon cœur
 ********************************
 

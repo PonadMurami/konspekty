@@ -1,3 +1,5 @@
+:description: Small group meeting plans for ages 13 to 32. A retreat in the footsteps of Abraham and Sarah about setting out, our desires and relationships.
+
 I Want You to Be
 ################
 

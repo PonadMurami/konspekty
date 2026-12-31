@@ -1,3 +1,5 @@
+:description: Spotkanie o miłości w Trójcy Świętej w układzie zbliżonym do lectio divina: J 16,12-33, św. Augustyn i modlitwa św. Elżbiety od Trójcy.
+
 Spotkanie 1. - "O moi "Trzej"! O~moje wszystko!"
 ************************************************
 

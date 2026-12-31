@@ -1,3 +1,5 @@
+:description: Konspekt spotkania na Szawuot o duchowym wzroku: łączenie wątków Pisma, uczniowie z Emaus, dwa morza Izraela i dzielenie się wiarą.
+
 Spotkanie 4. - Szawuot
 **********************
 

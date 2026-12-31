@@ -1,3 +1,5 @@
+:description: Guion sobre los deseos y la decisión de cambiar algo: la curiosidad de Zaqueo, salir de las propias cuatro paredes y acoger el amor de Dios.
+
 Encuentro 1. - Deseo de Vida
 *****************************
 

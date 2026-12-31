@@ -1,3 +1,5 @@
+:description: Rencontre de partage sur l’écart entre dire que l’on cherche et chercher vraiment, avec des questions et le texte de Dt 30,11-14.
+
 Rencontre 2. - Qu'est-ce que je cherche ?
 *****************************************
 

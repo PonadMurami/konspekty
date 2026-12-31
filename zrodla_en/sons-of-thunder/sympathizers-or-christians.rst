@@ -1,3 +1,5 @@
+:description: Meeting plan on faithfulness and living the faith wholeheartedly, with our passions, Noah, the rich young man and what we want to change.
+
 Meeting 2 - Sympathizers or Christians?
 ***************************************
 

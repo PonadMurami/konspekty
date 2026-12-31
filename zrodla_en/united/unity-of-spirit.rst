@@ -1,3 +1,5 @@
+:description: An online meeting for Pentecost Eve: what keeps us in the Church, prayer with a litany or the Pentecost sequence, and sharing intentions.
+
 Meeting 3. - “Unity of Spirit”
 *******************************
 

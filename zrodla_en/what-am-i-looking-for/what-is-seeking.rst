@@ -1,3 +1,5 @@
+:description: A first meeting plan on seeking: a Polish poem about lost glasses, the voyage of Columbus, heroes of books and films, and Bible passages.
+
 Meeting 1 — What Is Seeking?
 ****************************
 

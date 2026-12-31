@@ -1,3 +1,5 @@
+:description: Série de plans de rencontre d’une retraite de l’Avent sur l’attente active du Royaume des Cieux, pour les jeunes de 13 à 23 ans.
+
 Salle d'attente
 ###############
 

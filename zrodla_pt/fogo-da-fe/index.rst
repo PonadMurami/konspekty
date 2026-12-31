@@ -1,3 +1,5 @@
+:description: Série de guiões de um retiro pascal sobre o Espírito Santo e a preparação para o Pentecostes, para jovens dos 13 aos 23 anos.
+
 Fogo da fé
 ##########
 

@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o Sarze, która śmieje się z obietnicy syna, i o wierności Boga. O tym, że przed Bogiem warto być sobą, także ze zwątpieniem.
+
 Spotkanie 3. - Śmiech Sary
 **************************
 

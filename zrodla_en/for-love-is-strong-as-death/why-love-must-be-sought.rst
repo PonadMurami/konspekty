@@ -1,3 +1,5 @@
+:description: A meeting plan on Song of Songs chapters 1 to 5: why the bride keeps seeking her beloved and why love begins with a sense of longing and lack.
+
 Meeting 1 — Why Must Love Be Sought?
 *************************************
 

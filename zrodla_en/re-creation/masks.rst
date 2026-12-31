@@ -1,3 +1,5 @@
+:description: A short closing group meeting: participants write on their plaster masks what keeps them from being themselves and share their retreat experience.
+
 Meeting 4. - Masks
 *******************
 

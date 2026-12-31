@@ -1,3 +1,5 @@
+:description: A series of retreat meeting plans on the power of words, from everyday speech to the Word of God and Christ, for young people aged 13 to 23.
+
 (Un)forgotten Words
 ###################
 

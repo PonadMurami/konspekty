@@ -1,3 +1,5 @@
+:description: Konspekt o zmianach, które przynosi Duch Święty: dzielenie się po modlitwie o Jego dary i wspólna lektura Akatystu ku czci Ducha Świętego.
+
 Spotkanie 4. - Duch Święty jako ten, który zmienia
 **************************************************
 

@@ -1,3 +1,5 @@
+:description: Meeting plan on kinds of decisions, material, tactical and moral, with a task about a trip to the mountains or the sea and a discussion.
+
 Meeting 1. - What Decisions Do We Make?
 *****************************************
 

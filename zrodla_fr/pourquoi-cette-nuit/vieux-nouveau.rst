@@ -1,3 +1,5 @@
+:description: Dernière rencontre en groupe sur les liens entre l’Ancien et le Nouveau Testament, le Séder et l’Eucharistie, les prophètes et les apôtres.
+
 Rencontre 4. - Vieux-Nouveau
 ****************************
 

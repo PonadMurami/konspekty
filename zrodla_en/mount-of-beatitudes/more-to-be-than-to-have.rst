@@ -1,3 +1,5 @@
+:description: A meeting plan on service and mercy: the new wine of Mark 2:18-22, our values, Christ the Servant and stepping out of the comfort zone.
+
 Meeting 2 — Being More Rather Than Having
 *****************************************
 

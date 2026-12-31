@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre a negação de Pedro, do Getsémani e da espada até à fogueira e ao túmulo vazio, quando a nossa fé não está à altura.
+
 Encontro 3. - "Eu quero, mas não consigo"
 *****************************************
 

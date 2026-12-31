@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o wierności i życiu wiarą na całego. O pasjach, Noem i bogatym młodzieńcu oraz o tym, co w sobie chcemy zmienić.
+
 Spotkanie 2. - Sympatycy czy chrześcijanie?
 *******************************************
 

@@ -1,3 +1,5 @@
+:description: Plans de rencontre, de 13 à 23 ans, sur la passion et le quotidien, à partir de l’image d’une ville où ces deux espaces coexistent.
+
 "Poétiquement habite l'homme" - Ton quotidien - Tes fascinations
 ################################################################
 

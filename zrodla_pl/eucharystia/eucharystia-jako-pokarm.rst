@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o chlebie i mannie na pustyni z Księgi Wyjścia oraz o Jezusie, który daje siebie w komunii. Dużo rozmowy nad Pismem Świętym.
+
 Spotkanie 2. - Eucharystia jako pokarm
 **************************************
 

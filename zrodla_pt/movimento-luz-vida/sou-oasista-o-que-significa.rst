@@ -1,3 +1,5 @@
+:description: Encontro de partilha sobre a pertença ao Oásis: o que a compõe, como se vive o Movimento Luz-Vida e em que assenta a identidade.
+
 Encontro 2. - Sou Oasista - o que significa?
 *********************************************
 

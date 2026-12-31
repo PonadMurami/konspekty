@@ -1,3 +1,5 @@
+:description: Plan de rencontre selon la méthode voir, juger, agir : la communauté Oasis à la lumière de Rm 12 et des résolutions concrètes.
+
 Rencontre 3. - Je suis oasien – qu'est-ce qui en découle ?
 **********************************************************
 

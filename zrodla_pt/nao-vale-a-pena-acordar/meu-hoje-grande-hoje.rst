@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre viver aqui e agora: o meu dia a dia, os planos e as mudanças, com uma canção e a porta estreita de que fala o Evangelho.
+
 Encontro 1. - Meu hoje, grande hoje
 ************************************
 

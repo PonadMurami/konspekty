@@ -1,3 +1,5 @@
+:description: Konspekt do rozdziałów 1–5 Pieśni nad Pieśniami: dlaczego oblubienica szuka ukochanego i skąd w miłości doświadczenie braku i pustki.
+
 Spotkanie 1. - Czemu miłości trzeba szukać?
 *******************************************
 

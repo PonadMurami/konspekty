@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la fidélité et une foi vécue à fond, avec nos passions, Noé, le jeune homme riche et ce que l’on veut changer.
+
 Rencontre 2. - Sympathisants ou chrétiens ?
 *******************************************
 

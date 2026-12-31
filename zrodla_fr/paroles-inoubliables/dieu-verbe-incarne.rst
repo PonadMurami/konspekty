@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur le prologue de l’Évangile de Jean : le Verbe s’est fait chair. Comment la parole de Dieu peut-elle changer notre vie ?
+
 Rencontre 3. - Dieu - Verbe incarné
 ***********************************
 

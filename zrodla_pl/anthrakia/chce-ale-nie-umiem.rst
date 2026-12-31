@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o zaparciu się św. Piotra, od Ogrodu Oliwnego i miecza po ognisko i pusty grób. Konspekt o wierze, która nie dorasta do miłości.
+
 Spotkanie 3. - "Chcę, ale nie umiem"
 ************************************
 

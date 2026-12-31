@@ -1,3 +1,5 @@
+:description: Spotkanie dzieleniowe o tym, że wolność kosztuje i wiąże się z odpowiedzialnością. Konspekt z cytatami Tischnera, Camusa i Dostojewskiego.
+
 Spotkanie 4. - Wolność i~odpowiedzialność
 *****************************************
 

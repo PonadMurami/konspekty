@@ -1,3 +1,5 @@
+:description: A meeting plan on how God sees us: John Paul II’s Redemptor hominis, the image of Ecce Homo and accepting the love that gives life meaning.
+
 Meeting 2. - God's View of Man
 ******************************
 

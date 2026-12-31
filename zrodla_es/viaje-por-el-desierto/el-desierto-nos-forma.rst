@@ -1,3 +1,5 @@
+:description: Guion para después de un Vía Crucis en silencio: el desierto como un don que forma, hablando de la carencia y analizando la pirámide de Maslow.
+
 Encuentro 2. - El desierto nos forma
 ************************************
 

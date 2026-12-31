@@ -1,3 +1,5 @@
+:description: Plan de débat sur ce qu’est la foi et ce qui la distingue d’admettre que Dieu existe, avec des textes de saint Thomas, saint Augustin et Buber.
+
 Rencontre 1. - Être une question pour soi-même
 ************************************************
 

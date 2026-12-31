@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur le psaume 22 et le cri de Jésus : Mon Dieu, pourquoi m’as-tu abandonné ? Contexte, portée prophétique et préparation à la prière.
+
 Rencontre 2. - "Je vivrai pour Lui"
 ***********************************
 

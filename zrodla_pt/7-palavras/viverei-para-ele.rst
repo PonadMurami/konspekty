@@ -1,3 +1,5 @@
+:description: Guião sobre o Salmo 22 e as palavras de Jesus: Meu Deus, porque me abandonaste? Contexto do salmo, caráter profético e preparação para a oração.
+
 Encontro 2. - "Viverei para Ele"
 ********************************
 

@@ -1,3 +1,5 @@
+:description: Guião de encontro sobre a palavra hebraica av, pai, e sobre criar para os outros espaço para crescer, também ao dizer a fé por palavras próprias.
+
 Encontro 3. - Responsabilidade pelo Espaço
 ******************************************
 

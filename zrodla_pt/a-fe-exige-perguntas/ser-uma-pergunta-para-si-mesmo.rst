@@ -1,3 +1,5 @@
+:description: Guião de debate sobre o que é a fé e em que difere de admitir que Deus existe, com textos de São Tomás, Santo Agostinho e Buber.
+
 Encontro 1. - Ser uma pergunta para si mesmo
 *********************************************
 

@@ -1,3 +1,5 @@
+:description: Guião para depois da missa de domingo sobre a unidade dada pelo Corpo e Sangue de Cristo, a participação ativa e as atitudes no dia a dia.
+
 Encontro 3. - A Eucaristia como união com as pessoas e com Deus
 ****************************************************************
 

@@ -1,3 +1,5 @@
+:description: Conversa sincera para abrir um retiro: a fé não é um bloco, e a história de Jesus e dos discípulos está cheia de reviravoltas e desilusões.
+
 Encontro 1 - Fé: espaço de reviravoltas dinâmicas
 *************************************************
 

@@ -1,3 +1,5 @@
+:description: Guion de cierre de un retiro sobre las palabras desde la cruz: el sacrificio de Cristo, la historia de la salvación y la gratitud que libera.
+
 Encuentro 4. - "Gratitud y libertad"
 ************************************
 

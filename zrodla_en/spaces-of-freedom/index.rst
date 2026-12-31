@@ -1,3 +1,5 @@
+:description: Meeting plans for a Lenten retreat for ages 13 to 23 on freedom, which is not the same as doing as you please, in the context of Holy Week.
+
 Spaces of Freedom
 ##################
 

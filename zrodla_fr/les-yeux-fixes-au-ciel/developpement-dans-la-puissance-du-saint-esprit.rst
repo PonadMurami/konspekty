@@ -1,3 +1,5 @@
+:description: Rencontre sur l’Esprit Saint : le Cénacle, l’Ascension et la Pentecôte. Elle aide à mettre des mots sur ce qui s’est vécu pendant la retraite.
+
 Rencontre 3. - « Développement dans la puissance de l'Esprit Saint »
 **********************************************************************
 

@@ -1,3 +1,5 @@
+:description: Guião sobre a unidade e a alegria em Jo 17,6-19: um exercício com um eixo da guerra à unidade, o dom do Nome e da Palavra e a mística.
+
 Encontro 3. - "Para que tenham em si mesmos a minha alegria completa"
 *********************************************************************
 

@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur deux formes d’ouverture, l’une humaine, l’autre venue de Dieu, pour préparer les participants à la célébration de l’Effata.
+
 Rencontre 2. - Ouverture surnaturelle
 *************************************
 

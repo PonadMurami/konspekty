@@ -1,3 +1,5 @@
+:description: Deux plans de retraite de Carême pour les 16 à 23 ans sur le désert : les épreuves et le vide dans la vie, les questions et les décisions.
+
 Voyage à travers le désert
 ##########################
 

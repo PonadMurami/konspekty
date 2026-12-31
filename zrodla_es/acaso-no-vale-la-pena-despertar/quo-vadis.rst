@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre hacia dónde voy: metas para una semana, un año, 5 y 10 años, los tropiezos del camino y el valor de dar el siguiente paso.
+
 Encuentro 4. - Quo vadis?
 **************************
 

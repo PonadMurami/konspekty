@@ -1,3 +1,5 @@
+:description: Konspekt krótkiego spotkania o pragnieniach: czym są, czego pragnie dzisiejszy człowiek i jak małe pragnienia sięgają poza doczesność.
+
 Spotkanie 1. - Niespokojne jest serce nasze
 *******************************************
 

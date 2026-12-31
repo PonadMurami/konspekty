@@ -1,3 +1,5 @@
+:description: Tres guiones de encuentro sobre la Eucaristía como encuentro, alimento y unión, para el Oasis parroquial, desde el pre-Oasis hasta antes del III grado.
+
 Eucaristía
 ##########
 

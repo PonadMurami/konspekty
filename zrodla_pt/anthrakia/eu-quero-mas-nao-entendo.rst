@@ -1,3 +1,5 @@
+:description: Guião de encontro sobre São Pedro em Cesareia de Filipe e o que não entendemos na fé, com um jogo para se conhecerem e um texto de São Cipriano.
+
 Encontro 1. - "Eu quero, mas não entendo"
 *****************************************
 

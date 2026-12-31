@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o obecności Chrystusa w Eucharystii i o wspólnocie, w której rośnie miłość, ze świadectwami i postanowieniem po rekolekcjach.
+
 Spotkanie 4. - Communio
 ***********************
 

@@ -1,3 +1,5 @@
+:description: Pierwsze spotkanie w grupie o niedoskonałym świecie, tęsknocie serca i radykalizmie ewangelicznym. Z pytaniem, czym różni się on od fanatyzmu.
+
 Spotkanie 1. - Tęsknota za ideałem
 **********************************
 

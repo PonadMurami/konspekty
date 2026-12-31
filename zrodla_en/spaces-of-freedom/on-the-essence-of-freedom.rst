@@ -1,3 +1,5 @@
+:description: What is freedom and what is mere licence? A group meeting plan with personal definitions, the Catechism of the Catholic Church and Scripture.
+
 Meeting 1. - On the Essence of Freedom
 ***************************************
 

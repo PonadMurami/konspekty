@@ -1,3 +1,5 @@
+:description: A meeting plan on Psalm 22 and Jesus’ cry, My God, why have you forsaken me? Its context, its prophetic nature and preparation for personal prayer.
+
 Meeting 2 — “I Will Live for Him”
 *********************************
 

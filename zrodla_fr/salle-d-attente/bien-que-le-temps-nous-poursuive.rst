@@ -1,3 +1,5 @@
+:description: Rencontre sur le temps : ce qu’il est, comment nous le respectons, son sens dans l’Église et le changement qu’il permet par nos décisions.
+
 Rencontre 1. - Bien que le temps nous poursuive
 ***********************************************
 

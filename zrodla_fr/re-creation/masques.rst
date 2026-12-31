@@ -1,3 +1,5 @@
+:description: Courte rencontre de fin de retraite : chacun écrit sur son masque de plâtre ce qui l’empêche d’être soi-même, puis le groupe partage son vécu.
+
 Réunion 4. - Masques
 ********************
 

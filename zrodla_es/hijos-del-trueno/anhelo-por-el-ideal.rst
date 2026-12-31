@@ -1,3 +1,5 @@
+:description: Primer encuentro de grupo sobre un mundo imperfecto, el anhelo del corazón y el radicalismo evangélico, y en qué se distingue del fanatismo.
+
 Encuentro 1. - Anhelo por el ideal
 ************************************
 

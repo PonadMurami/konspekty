@@ -1,3 +1,5 @@
+:description: A group meeting on the love of the Trinity, loosely following lectio divina: John 16:12-33, St Augustine and a prayer of St Elizabeth of the Trinity.
+
 Meeting 1. - "O my 'Three'! O my all!"
 ***************************************
 

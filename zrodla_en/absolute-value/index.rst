@@ -1,3 +1,5 @@
+:description: A series of retreat meeting plans on human dignity, standing up for your values and sharing them, for young people aged 13 to 23.
+
 Absolute Value
 ##############
 

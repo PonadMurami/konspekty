@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o powołaniu do służby i czynach miłosierdzia. Konspekt pomaga każdej osobie wybrać konkretną rzecz do wprowadzenia w życie.
+
 Spotkanie 3. - Być sługą Boga i~ludzi
 *************************************
 

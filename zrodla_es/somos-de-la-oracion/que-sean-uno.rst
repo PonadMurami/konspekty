@@ -1,3 +1,5 @@
+:description: Encuentro en grupo pequeño sobre la unidad a partir de Jn 17,20-26. Lleva de las preguntas sobre el envío a compartir oraciones y sueños.
+
 Encuentro 4. - "Que sean uno"
 *****************************
 

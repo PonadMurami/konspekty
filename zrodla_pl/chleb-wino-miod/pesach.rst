@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o Pesach i obecności: pielgrzymowanie, rytuał przejścia i haggada. Konspekt przygotowuje do sederu połączonego z Eucharystią.
+
 Spotkanie 3. - Pesach
 *********************
 

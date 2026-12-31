@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie z warsztatem zadawania pytań: rola pytań w wierze i w relacjach oraz żydowska Haggada jako odpowiedź na pytania.
+
 Spotkanie 2. - Poszukując pytań
 *******************************
 

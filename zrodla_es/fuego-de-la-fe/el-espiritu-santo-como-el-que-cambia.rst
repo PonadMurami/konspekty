@@ -1,3 +1,5 @@
+:description: Guion sobre los cambios que trae el Espíritu Santo: compartir tras la oración por sus dones y leer juntos el Akáthistos al Espíritu Santo.
+
 Encuentro 4 - El Espíritu Santo como el que cambia
 **************************************************
 

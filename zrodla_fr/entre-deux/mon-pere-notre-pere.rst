@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur le Notre Père. Chacun partage sa version de la prière, médite le mot Avinou et commence à animer à son tour.
+
 Rencontre 4. - Mon Père - Notre Père
 ************************************
 

@@ -1,3 +1,5 @@
+:description: Rencontre de groupe pour dire à Dieu ses désirs en toute franchise, comme Abram, avec la consolation, la désolation et la promesse divine.
+
 Rencontre 2 - "Ô Seigneur, mon Dieu, à quoi bon une récompense ?"
 *****************************************************************
 

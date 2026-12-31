@@ -1,3 +1,5 @@
+:description: Que áreas da vida custa entregar a Deus? Encontro de grupo sobre liberdade e vontade de Deus, com uma hierarquia de valores e o jovem rico.
+
 Encontro 3. - Porque é que as palavras "Seja feita a Tua vontade" são importantes para a minha vida?
 ****************************************************************************************************
 

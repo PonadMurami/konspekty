@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o Królestwie Bożym: jak czeka na nie Kościół, czym jest Nowe Jeruzalem i jak nasze codzienne wybory je budują.
+
 Spotkanie 3. - Ja przekazuję wam królestwo
 ******************************************
 

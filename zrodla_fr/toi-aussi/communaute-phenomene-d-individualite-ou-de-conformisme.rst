@@ -1,3 +1,5 @@
+:description: Rencontre pour faire connaissance : se perd-on dans une communauté ? Des exercices sur l’individualité et l’Église, diversité réconciliée.
+
 Rencontre 1. - Communauté - phénomène d'individualité ou de conformisme ?
 **************************************************************************
 

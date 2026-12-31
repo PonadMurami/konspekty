@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur les questions et les choix dans la foi : Thomas demande le chemin, le rôle de l’Esprit Saint et la confirmation.
+
 Rencontre 2. - “Sur le Rivage des Signes”
 *****************************************
 

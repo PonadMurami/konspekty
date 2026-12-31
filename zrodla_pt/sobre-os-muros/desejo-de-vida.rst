@@ -1,3 +1,5 @@
+:description: Guião sobre os desejos e a decisão de mudar algo: a curiosidade de Zaqueu, sair das próprias quatro paredes e acolher o amor de Deus.
+
 Encontro 1. - Desejo de Vida
 *****************************
 

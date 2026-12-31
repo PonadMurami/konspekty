@@ -1,3 +1,5 @@
+:description: A closing group meeting: what is unique in your experience of God and how to pass that story on, drawing on the Seder and the Haggadah.
+
 Meeting 4 - My Haggadah
 ***********************
 

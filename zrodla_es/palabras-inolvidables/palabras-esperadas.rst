@@ -1,3 +1,5 @@
+:description: Encuentro de integración con una canción y diálogo: qué palabras deseamos oír, cuáles hieren y qué esperan los demás oír de nosotros.
+
 Encuentro 1. - Palabras esperadas
 *********************************
 

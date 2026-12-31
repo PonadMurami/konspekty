@@ -1,3 +1,5 @@
+:description: Guion sobre los discípulos encerrados en el Cenáculo (Jn 20,19-23) y nosotros: miedo, decepción en la fe y la fe que deseamos.
+
 Encuentro 2 - La gente del Cenáculo
 ***********************************
 

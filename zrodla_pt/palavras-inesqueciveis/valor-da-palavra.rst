@@ -1,3 +1,5 @@
+:description: Encontro em grupo sobre o valor e a força da palavra: quando ela nos mudou, como perde o sentido e como escutar com atenção.
+
 Encontro 2 - Valor da palavra
 *****************************
 

@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre os altos e baixos da fé, com a passagem do Apocalipse sobre a tibieza e a imagem de uma caminhada na montanha.
+
 Encontro 3. - Dinamismo da fé
 ******************************
 

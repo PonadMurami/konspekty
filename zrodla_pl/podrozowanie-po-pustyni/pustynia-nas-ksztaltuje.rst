@@ -1,3 +1,5 @@
+:description: Konspekt spotkania po Drodze Krzyżowej w ciszy: pustynia jako dar, który kształtuje. Grupa rozmawia o braku i analizuje piramidę Maslowa.
+
 Spotkanie 2. - Pustynia nas kształtuje
 **************************************
 

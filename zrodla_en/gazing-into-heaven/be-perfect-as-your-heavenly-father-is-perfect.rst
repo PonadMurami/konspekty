@@ -1,3 +1,5 @@
+:description: A meeting plan on the call to holiness and the charism of one’s life: personal formation, the gifts of 1 Corinthians 12 and individual spirituality.
+
 Meeting 2. - "You, therefore, must be perfect, as your heavenly Father is perfect"
 **********************************************************************************
 

@@ -1,3 +1,5 @@
+:description: Série de guiões de retiro sobre os desejos, a partir das palavras de santo Agostinho sobre o coração inquieto, para jovens dos 13 aos 23 anos.
+
 Desejos humanos, desejos de Deus
 ################################
 

@@ -1,3 +1,5 @@
+:description: A series of small group meeting plans for an open retreat for adults and children, on openness and unity in a divided world and in the Church.
+
 Open Doors
 ##########
 

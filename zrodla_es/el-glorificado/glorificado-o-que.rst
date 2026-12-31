@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre la alabanza: en qué se distingue de la acción de gracias, dónde está en la Eucaristía y la Biblia, y cómo vivirla.
+
 Encuentro 4. - ¿Glorificado o qué?
 **********************************
 

@@ -1,3 +1,5 @@
+:description: Dokument dla animatorów, który pokazuje duchową drogę rekolekcji od piątku do niedzieli, od tęsknoty za pełnym życiem po wytrwałość i spełnienie.
+
 Dokument programowy
 *******************
 

@@ -1,3 +1,5 @@
+:description: Guiones de encuentro para un retiro de 13 a 23 años sobre el discernimiento del camino de vida, el valor de buscar y los motivos al elegir.
+
 ¿Qué busco?
 #############
 

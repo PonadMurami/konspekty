@@ -1,3 +1,5 @@
+:description: Guion breve sobre los deseos: qué son, qué anhela la gente de hoy y cómo incluso los deseos pequeños apuntan más allá de lo terreno.
+
 Encuentro 1. - Nuestro corazón está inquieto
 ********************************************
 

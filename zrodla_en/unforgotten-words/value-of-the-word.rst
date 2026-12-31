@@ -1,3 +1,5 @@
+:description: A group meeting on the value and power of words: when someone’s words changed us, how words lose their meaning and how to listen closely.
+
 Meeting 2 - Value of the Word
 *****************************
 

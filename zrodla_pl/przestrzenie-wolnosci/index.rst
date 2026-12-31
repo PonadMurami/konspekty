@@ -1,3 +1,5 @@
+:description: Cykl konspektów na rekolekcje wielkopostne dla młodzieży od 13 do 23 lat o wolności, która nie jest samowolą, w kontekście Wielkiego Tygodnia.
+
 Przestrzenie wolności
 #####################
 

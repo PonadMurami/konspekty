@@ -1,3 +1,5 @@
+:description: Konspekt o jedności i radości z J 17,6-19: ćwiczenie z osią od wojny do jedności, dar Imienia i Słowa oraz mistyka jedności.
+
 Spotkanie 3. - "Aby radość mieli w~sobie w~całej pełni"
 *******************************************************
 

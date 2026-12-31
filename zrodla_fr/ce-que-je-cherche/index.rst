@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite de 13 à 23 ans sur le discernement de son chemin de vie, la valeur de la recherche et nos motivations.
+
 Qu'est-ce que je cherche ?
 ##########################
 

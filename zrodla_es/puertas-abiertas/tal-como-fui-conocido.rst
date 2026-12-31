@@ -1,3 +1,5 @@
+:description: Primer encuentro de grupo para conocerse y hablar de la apertura en la Iglesia y en Jesús, con textos del Evangelio trabajados en parejas.
+
 Encuentro 1. - Tal como fui conocido
 *************************************
 

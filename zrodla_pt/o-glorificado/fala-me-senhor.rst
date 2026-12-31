@@ -1,3 +1,5 @@
+:description: Encontro de partilha após a oração pessoal com a Bíblia: falar com Deus é mais do que analisar um texto. O grupo faz um cartaz com a passagem.
+
 Encontro 2. - "Fala-me, Senhor"
 *******************************
 

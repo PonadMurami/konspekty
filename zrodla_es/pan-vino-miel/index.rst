@@ -1,3 +1,5 @@
+:description: Guiones de encuentro para un retiro de adultos y niños sobre Sukkot, Pesaj y Shavuot, tres fiestas de peregrinación a la luz del Triduo Pascual.
+
 Pan. Vino. Miel.
 ##################
 

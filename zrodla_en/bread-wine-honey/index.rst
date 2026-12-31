@@ -1,3 +1,5 @@
+:description: Meeting plans for a retreat for adults and children on Sukkot, Passover and Shavuot, the three pilgrim festivals seen in the light of the Paschal Triduum.
+
 Bread. Wine. Honey.
 ###################
 

@@ -1,3 +1,5 @@
+:description: Spotkanie w małej grupie o jedności na podstawie J 17,20-26. Konspekt prowadzi od pytań o posłanie do dzielenia się tym, o co się modlimy.
+
 Spotkanie 4. - "Aby byli jedno"
 *******************************
 

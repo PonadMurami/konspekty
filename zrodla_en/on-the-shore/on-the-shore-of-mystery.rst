@@ -1,3 +1,5 @@
+:description: A meeting plan on finding freshness in what seems obvious in faith, with a colour exercise on boundaries and the whole, and an expanded Our Father.
+
 Meeting 1 — "On the Shore of Mystery"
 ***************************************
 

@@ -1,3 +1,5 @@
+:description: Meeting plans for an Easter retreat on Gospel radicalism, written for small groups of teenagers and young people aged 13 to 23.
+
 Sons of Thunder
 ###############
 

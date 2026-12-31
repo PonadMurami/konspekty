@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o świadectwie i posłaniu do głoszenia Ewangelii, z historią wojska Gedeona. Konspekt prowadzi do konkretnych postanowień.
+
 Spotkanie 3. - Jestem *Christianoi*
 ***********************************
 

@@ -1,3 +1,5 @@
+:description: Plan d’une rencontre de partage sur notre foi d’aujourd’hui, avec nos doutes, le Credo et le cri d’un père dans l’Évangile de Marc.
+
 Rencontre 2. - Expérience personnelle de la foi
 ************************************************
 

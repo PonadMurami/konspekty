@@ -1,3 +1,5 @@
+:description: Encontro final de retiro: como Deus molda os nossos desejos, porque a sede permanece na terra e qual é o papel da comunidade.
+
 Encontro 3. - O nosso coração está inquieto até descansar no Senhor
 *******************************************************************
 

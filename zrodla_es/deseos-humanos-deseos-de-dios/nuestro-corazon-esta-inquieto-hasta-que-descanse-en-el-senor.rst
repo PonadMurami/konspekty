@@ -1,3 +1,5 @@
+:description: Encuentro final de retiro: cómo Dios moldea nuestros deseos, por qué seguimos sintiendo sed en la tierra y qué papel tiene la comunidad.
+
 Encuentro 3. - Nuestro corazón está inquieto hasta que descanse en el Señor
 ***************************************************************************
 

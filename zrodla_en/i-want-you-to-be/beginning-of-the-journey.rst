@@ -1,3 +1,5 @@
+:description: Plan for a first meeting on Abram in Genesis setting out into the unknown, on faith as adventure and decision, with get-to-know-you questions.
+
 Meeting 1 - The Beginning of the Journey
 ****************************************
 

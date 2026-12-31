@@ -1,3 +1,5 @@
+:description: A getting-to-know-you meeting: do you lose yourself in a community? Exercises on individuality and the Church as reconciled diversity.
+
 Meeting 1. - Community - phenomenon of individuality or conformity?
 *******************************************************************
 

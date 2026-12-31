@@ -1,3 +1,5 @@
+:description: A group meeting on the Song of Songs: divine love as both agape and eros, the place of the body in love and the free self-giving of two people.
+
 Meeting 2 — "Reconciled" Loves
 *******************************
 

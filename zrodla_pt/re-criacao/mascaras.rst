@@ -1,3 +1,5 @@
+:description: Breve encontro final de grupo: cada participante escreve na sua máscara de gesso o que trava a sua autenticidade e partilha o que viveu no retiro.
+
 Encontro 4. - Máscaras
 **********************
 

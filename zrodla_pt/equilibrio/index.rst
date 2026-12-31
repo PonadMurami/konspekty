@@ -1,3 +1,5 @@
+:description: Guiões de encontro dos 13 aos 32 anos sobre procurar primeiro o Reino de Deus, o secundário, a liberdade, o discernimento e o Advento.
+
 Equilíbrio
 ##########
 

@@ -1,3 +1,5 @@
+:description: Plan for a first meeting on how much time goes to secondary things and what Jesus says about worry, with an exercise and a passage from Luke 12.
+
 Meeting 1 - "Do Not Worry"
 **************************
 

@@ -1,3 +1,5 @@
+:description: Guion sobre las palabras Hágase tu voluntad del Padrenuestro: la relación con el Padre, la voluntad de Dios y la oración que parece no escuchada.
+
 Encuentro 2 - Hágase tu voluntad
 *********************************
 

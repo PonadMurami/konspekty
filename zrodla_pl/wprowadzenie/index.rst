@@ -1,3 +1,5 @@
+:description: Jak powstawały konspekty spotkań na rekolekcje w Babicach koło Raciborza i po co je udostępniamy. Słowo wstępne do zbioru dla animatorów.
+
 Wprowadzenie
 ************
 

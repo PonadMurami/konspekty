@@ -1,3 +1,5 @@
+:description: A meeting plan on how to meditate on Scripture: the Västerås method, picturing the scene and finding key words, then sharing insights in the group.
+
 Meeting 3. - Tasting the Word
 *****************************
 

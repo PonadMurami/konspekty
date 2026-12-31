@@ -1,3 +1,5 @@
+:description: Meeting plan for a first small group gathering: getting acquainted, longing for God, disappointment in faith and the disciples on the road to Emmaus.
+
 Meeting 1. - O God, my God, I seek you
 *****************************************
 

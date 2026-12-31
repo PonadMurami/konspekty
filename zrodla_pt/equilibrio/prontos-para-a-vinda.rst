@@ -1,3 +1,5 @@
+:description: Guião de encontro sobre a conversão como caminho de toda a vida, o Advento e o Reino de Deus, as escolhas diárias e a espera do Senhor.
+
 Encontro 3 - "Prontos para a vinda"
 *************************************
 

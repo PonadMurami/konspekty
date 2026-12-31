@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o nawróceniu jako drodze przez całe życie, Adwencie i Królestwie Bożym. O codziennych wyborach i czekaniu na przyjście Pana.
+
 Spotkanie 3. - "Gotowi na przyjście"
 *******************************************
 

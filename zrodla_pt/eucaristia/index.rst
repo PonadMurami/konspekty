@@ -1,3 +1,5 @@
+:description: Três guiões de encontro sobre a Eucaristia como encontro, alimento e união, para o Oásis paroquial, do pré-Oásis à formação antes do III grau.
+
 Eucaristia
 ##########
 

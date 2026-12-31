@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite de 13 à 23 ans : un regard nouveau, être plus qu’avoir, la miséricorde et l’appel à servir.
+
 Mont des Béatitudes
 ###################
 

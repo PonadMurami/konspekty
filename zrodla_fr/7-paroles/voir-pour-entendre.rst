@@ -1,3 +1,5 @@
+:description: Première rencontre en groupe : faire connaissance, l’humanité de Jésus, la Croix et le silence qui permet d’entendre ses paroles.
+
 Rencontre 1. - "Voir pour entendre"
 ***********************************
 

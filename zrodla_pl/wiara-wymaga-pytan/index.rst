@@ -1,3 +1,5 @@
+:description: Cykl konspektów na wielkopostne rekolekcje dla osób od 13 do 23 lat o wierze jako wędrówce, wątpliwościach i osobistym doświadczeniu wiary.
+
 Wiara wymaga pytań
 ##################
 

@@ -1,3 +1,5 @@
+:description: Krótkie spotkanie w grupie na koniec rekolekcji: uczestnicy zapisują na gipsowych maskach to, co nie pozwala im być sobą, i dzielą się przeżyciami.
+
 Spotkanie 4. - Maski
 ********************
 

@@ -1,3 +1,5 @@
+:description: Guião de encontro sobre o pão, o maná no deserto no Êxodo e Jesus que se dá na comunhão, com muito diálogo em torno da Sagrada Escritura.
+
 Encontro 2. - A Eucaristia como alimento
 ****************************************
 

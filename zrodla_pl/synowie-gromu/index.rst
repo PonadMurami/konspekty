@@ -1,3 +1,5 @@
+:description: Cykl konspektów na wielkanocne rekolekcje o radykalizmie ewangelicznym. Spotkania w małych grupach dla młodzieży i młodych od 13 do 23 lat.
+
 Synowie Gromu
 #############
 

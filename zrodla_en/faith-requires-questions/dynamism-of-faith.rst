@@ -1,3 +1,5 @@
+:description: Group meeting on the highs and lows of faith, with the passage from Revelation about being lukewarm and the image of hiking in the mountains.
+
 Meeting 3 - Dynamism of Faith
 *****************************
 

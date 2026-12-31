@@ -1,3 +1,5 @@
+:description: Encuentro de envío al final del retiro: el tiempo como don, la responsabilidad por los demás, el testimonio del animador y el servicio.
+
 Encuentro 3. - El nacimiento del Animador
 *****************************************
 

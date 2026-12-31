@@ -1,3 +1,5 @@
+:description: Co zrobić ze zwykłym, szarym czasem? Konspekt spotkania o codzienności jako darze: praca i odpoczynek w Rdz 2 oraz Marta i Maria.
+
 Spotkanie 2. - Życie, które jest pomimo wspaniałych (?) marzeń
 ***************************************************************
 

@@ -1,3 +1,5 @@
+:description: Le quotidien peut-il sanctifier ? Plan de rencontre pour unir les tâches ordinaires et l’émerveillement : psaume 139, Karl Rahner, Eucharistie.
+
 Rencontre 3. - Quotidien et passion - deux piliers d'une même habitation
 ************************************************************************
 

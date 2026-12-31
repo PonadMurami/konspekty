@@ -1,3 +1,5 @@
+:description: Guião de encontro sobre os tipos de decisões, materiais, táticas e morais, com uma tarefa sobre uma viagem à montanha ou ao mar e um debate em grupo.
+
 Encontro 1. - Que decisões tomamos?
 ***********************************
 

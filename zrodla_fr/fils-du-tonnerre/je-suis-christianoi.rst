@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur le témoignage et l’envoi pour annoncer l’Évangile, avec l’armée de Gédéon, pour aboutir à des résolutions concrètes.
+
 Rencontre 3. - Je suis *Christianoi*
 ************************************
 

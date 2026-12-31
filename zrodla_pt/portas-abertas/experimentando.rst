@@ -1,3 +1,5 @@
+:description: Guião de encontro que prepara o grupo para o Seder e a Eucaristia pela experiência, sobre a responsabilidade na Igreja e a presença de Cristo.
+
 Encontro 3 - Experimentando
 ***************************
 

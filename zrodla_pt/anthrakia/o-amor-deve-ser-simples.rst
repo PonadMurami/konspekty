@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre a Última Ceia, o amor e a comunidade, a partir de uma homilia de Quinta-feira Santa de D. Ryś, com um exercício de valores.
+
 Encontro 2. - "O amor deve ser simples"
 ****************************************
 

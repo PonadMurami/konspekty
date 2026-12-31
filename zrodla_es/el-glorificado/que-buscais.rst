@@ -1,3 +1,5 @@
+:description: Guion de integración para un grupo pequeño: participar en vez de observar, apertura y valentía, y la pregunta de Jesús a los discípulos.
+
 Encuentro 1. - "¿Qué buscáis?"
 ********************************
 

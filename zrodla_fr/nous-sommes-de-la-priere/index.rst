@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite de communauté sur la prière sacerdotale de Jésus : amour, Esprit de Vérité, vie éternelle, joie et unité.
+
 Nous sommes de la prière !
 ##########################
 

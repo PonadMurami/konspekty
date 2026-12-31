@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o szczerym mówieniu Bogu o swoich pragnieniach, jak Abram. Konspekt o pocieszeniu, strapieniu i Bożej obietnicy.
+
 Spotkanie 2. - "O, Panie, mój Boże, na cóż mi nagroda?"
 *******************************************************
 

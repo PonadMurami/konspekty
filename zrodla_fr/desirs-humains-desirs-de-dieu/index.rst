@@ -1,3 +1,5 @@
+:description: Série de plans de retraite sur les désirs, à partir des mots de saint Augustin sur le cœur sans repos, pour les jeunes de 13 à 23 ans.
+
 Désirs humains, désirs de Dieu
 ##############################
 
