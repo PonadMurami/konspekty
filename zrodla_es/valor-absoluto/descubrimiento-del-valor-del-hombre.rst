@@ -1,3 +1,5 @@
+:description: Guion sobre el valor de la persona y la parábola de los talentos: qué nos importa, qué apreciamos en nosotros y qué nos ha dado Dios.
+
 Encuentro 1. - Descubrimiento del valor del hombre
 **************************************************
 

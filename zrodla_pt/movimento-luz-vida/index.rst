@@ -1,3 +1,5 @@
+:description: Guiões de encontro para um retiro de grupos Oásis paroquiais, sobretudo de novos membros, sobre a identidade no Movimento Luz-Vida.
+
 Movimento Luz-Vida - o que significa?
 #####################################
 

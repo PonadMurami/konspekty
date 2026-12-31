@@ -1,3 +1,5 @@
+:description: Small group meeting on the Last Supper, love and community, based on a Holy Thursday homily by Archbishop Ryś, with an exercise on personal values.
+
 Meeting 2 — "Love Must Be Simple"
 ************************************
 

@@ -1,3 +1,5 @@
+:description: Primeiro encontro sobre mudar de perspetiva no dia a dia: conhecer o grupo, exercícios práticos, conversa e a passagem de Jo 8,1-11.
+
 Encontro 1. - Perspetiva no quotidiano
 **************************************
 

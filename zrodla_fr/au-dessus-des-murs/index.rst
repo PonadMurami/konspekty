@@ -1,3 +1,5 @@
+:description: Trois plans pour une première retraite autour de la rencontre de Zachée avec Jésus, pour des jeunes hors du Mouvement Lumière-Vie.
+
 Au-dessus des murs
 ##################
 

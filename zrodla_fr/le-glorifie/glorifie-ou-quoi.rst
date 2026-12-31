@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur la prière de louange : ce qui la distingue de l’action de grâce, sa place à la messe, dans la Bible et dans toute la vie.
+
 Rencontre 4. - Glorifié ou quoi ?
 *********************************
 

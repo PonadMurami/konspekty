@@ -1,3 +1,5 @@
+:description: Guião do último encontro do retiro: como lutar pela Palavra viva de Deus, escutá-la e pô-la em prática depois do retiro.
+
 Encontro 4 - Luta com a palavra - pela palavra
 ************************************************
 

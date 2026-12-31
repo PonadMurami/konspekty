@@ -1,3 +1,5 @@
+:description: Cykl konspektów rekolekcji online o jedności w Kościele, przygotowany w czasie pandemii covid-19, do spotkań w grupach dla osób od 14 lat.
+
 Zjednoczeni
 ###########
 

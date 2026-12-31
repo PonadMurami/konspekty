@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la valeur de l’homme et la parabole des talents : ce qui compte pour nous, nos qualités et les dons reçus de Dieu.
+
 Rencontre 1. - Découverte de la valeur de l'homme
 *************************************************
 

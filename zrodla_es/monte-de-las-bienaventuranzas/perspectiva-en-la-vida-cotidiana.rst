@@ -1,3 +1,5 @@
+:description: Primer encuentro sobre cambiar de perspectiva en la vida diaria: conocerse, ejercicios prácticos, diálogo y el pasaje de Jn 8,1-11.
+
 Encuentro 1. - Perspectiva en la vida cotidiana
 ***********************************************
 

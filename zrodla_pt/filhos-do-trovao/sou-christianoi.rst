@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre o testemunho e o envio a anunciar o Evangelho, com a história do exército de Gedeão, para chegar a decisões concretas.
+
 Encontro 3. - Sou *Christianoi*
 ********************************
 

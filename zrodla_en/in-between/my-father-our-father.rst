@@ -1,3 +1,5 @@
+:description: Group meeting on the Our Father, where participants share their own version of the prayer, reflect on the word Avinu and start leading themselves.
+
 Meeting 4. - My Father - Our Father
 ***********************************
 

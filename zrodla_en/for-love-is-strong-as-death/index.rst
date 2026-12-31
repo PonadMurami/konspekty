@@ -1,3 +1,5 @@
+:description: Two retreat meeting plans on love, based entirely on the Song of Songs, for Light-Life Movement communities and their invited guests.
+
 For Love Is Strong as Death
 ###########################
 

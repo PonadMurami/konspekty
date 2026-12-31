@@ -1,3 +1,5 @@
+:description: ¿Qué hacer con el tiempo corriente y gris? Guion sobre lo cotidiano como don: trabajo y descanso en Gn 2 y el relato de Marta y María.
+
 Encuentro 2. - La vida, que es a pesar de los maravillosos (?) sueños
 *********************************************************************
 

@@ -1,3 +1,5 @@
+:description: Cykl konspektów na własne rekolekcje wspólnoty: Modlitwa Arcykapłańska Jezusa, czyli miłość, Duch Prawdy, życie wieczne, radość i jedność.
+
 Jesteśmy z~modlitwy!
 ####################
 

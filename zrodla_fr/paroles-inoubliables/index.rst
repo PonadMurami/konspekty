@@ -1,3 +1,5 @@
+:description: Série de plans de rencontre sur la force des mots, du langage quotidien à la Parole de Dieu et au Christ, pour les jeunes de 13 à 23 ans.
+
 Paroles (in)oubliables
 ######################
 

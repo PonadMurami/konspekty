@@ -1,3 +1,5 @@
+:description: Cuatro guiones de encuentro para grupos de la comunidad Ponad Murami. El camino de san Pedro desde confesar al Mesías hasta Apacienta mis ovejas.
+
 Anthrakia
 #########
 

@@ -1,3 +1,5 @@
+:description: Konspekt spotkania dzieleniowego o tym, jak dziś wygląda nasza wiara. O wątpliwościach, wyznaniu wiary i słowach ojca z Ewangelii św. Marka.
+
 Spotkanie 2. - Osobiste doświadczenie wiary
 *******************************************
 

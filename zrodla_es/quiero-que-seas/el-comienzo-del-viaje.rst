@@ -1,3 +1,5 @@
+:description: Guion del primer encuentro sobre Abrán, que en el Génesis parte hacia lo desconocido. La fe como aventura y decisión, con preguntas para conocerse.
+
 Encuentro 1. - El comienzo del viaje
 ************************************
 

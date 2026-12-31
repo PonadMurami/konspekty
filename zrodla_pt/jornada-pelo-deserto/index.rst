@@ -1,3 +1,5 @@
+:description: Dois guiões de retiro quaresmal dos 16 aos 23 anos sobre o deserto: as dificuldades e o vazio na vida, as perguntas e as decisões.
+
 Jornada pelo deserto
 ####################
 

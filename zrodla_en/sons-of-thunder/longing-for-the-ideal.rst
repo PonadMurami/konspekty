@@ -1,3 +1,5 @@
+:description: First group meeting on an imperfect world, the longing of the heart and Gospel radicalism, asking how radicalism differs from fanaticism.
+
 Meeting 1 - Longing for the Ideal
 *********************************
 

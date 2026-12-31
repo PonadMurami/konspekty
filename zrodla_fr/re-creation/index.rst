@@ -1,3 +1,5 @@
+:description: Quatre plans de retraite pour les 13 à 23 ans : la liberté dans le Christ, l’identité reçue de Dieu, la Nouvelle Culture et les masques portés.
+
 Re-création
 ###########
 

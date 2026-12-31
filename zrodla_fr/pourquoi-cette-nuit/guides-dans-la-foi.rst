@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la transmission de la foi : la Haggada, les quatre questions du Séder, Exode 13,8 et la peur que d’autres fassent mieux.
+
 Rencontre 3. - Guides dans la foi
 *********************************
 

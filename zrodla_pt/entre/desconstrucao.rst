@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre ir além do que é familiar na fé, como Abrão, com as letras Alef e Bet, nomes de Deus e uma linha do tempo da fé.
+
 Encontro 2. - Desconstrução
 ***************************
 

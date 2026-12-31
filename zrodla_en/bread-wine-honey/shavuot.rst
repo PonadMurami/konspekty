@@ -1,3 +1,5 @@
+:description: A Shavuot meeting plan on spiritual sight: connecting threads of Scripture, the disciples of Emmaus, the two seas of Israel and sharing faith.
+
 Meeting 4 — Shavuot
 *******************
 

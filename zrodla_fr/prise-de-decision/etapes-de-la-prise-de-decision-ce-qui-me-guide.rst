@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur les motivations de nos choix, avec des associations autour des mots choix et choisi et l’analyse de ses propres décisions.
+
 Réunion 2 - Étapes de la prise de décision – qu'est-ce qui me guide ?
 *********************************************************************
 

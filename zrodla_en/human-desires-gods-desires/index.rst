@@ -1,3 +1,5 @@
+:description: A series of retreat meeting plans on human desire, built on St Augustine’s words about the restless heart, for young people aged 13 to 23.
+
 Human Desires, God's Desires
 #############################
 

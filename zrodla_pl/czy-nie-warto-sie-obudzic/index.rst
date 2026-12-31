@@ -1,3 +1,5 @@
+:description: Cykl czterech konspektów na rekolekcje dla osób od 13 do 23 lat: o przebudzeniu, celach i decyzjach, przed przeżyciem Świąt Paschalnych.
+
 Czy nie warto się obudzić?
 ##########################
 

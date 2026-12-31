@@ -1,3 +1,5 @@
+:description: How to read the Bible as a living Word? A group meeting on the role of questions, 1 Corinthians 2:6-16 and a lifetime of interpreting Scripture.
+
 Meeting 2 - Then Their Eyes Were Opened
 ***************************************
 

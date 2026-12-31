@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les disciples enfermés au Cénacle (Jn 20,19-23) et sur nous : la peur, la déception et la foi que nous désirons.
+
 Rencontre 2 - Les gens du Cénacle
 *********************************
 

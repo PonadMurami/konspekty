@@ -1,3 +1,5 @@
+:description: Première rencontre de groupe en ligne : règles, présentations, signatures pour une lettre d’unité, échange sur les lettres et prière.
+
 Rencontre 1. - “D'un seul cœur et d'une seule voix”
 ***************************************************
 

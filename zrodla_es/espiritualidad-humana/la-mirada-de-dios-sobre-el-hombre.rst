@@ -1,3 +1,5 @@
+:description: Guion sobre cómo nos mira Dios: un texto de Juan Pablo II en Redemptor hominis, el Ecce Homo y la acogida del amor que da sentido.
+
 Encuentro 2. - La mirada de Dios sobre el hombre
 **************************************************
 

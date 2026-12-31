@@ -1,3 +1,5 @@
+:description: Serie de guiones de un retiro pascual sobre el Espíritu Santo y la preparación a Pentecostés, para jóvenes de 13 a 23 años.
+
 Fuego de la fe
 ##############
 

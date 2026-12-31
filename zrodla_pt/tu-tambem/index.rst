@@ -1,3 +1,5 @@
+:description: Três guiões de retiro sobre a comunidade dos 13 aos 23 anos: a individualidade, o encontro verdadeiro e a decisão de a construir em conjunto.
+
 Tu Também?
 ##########
 

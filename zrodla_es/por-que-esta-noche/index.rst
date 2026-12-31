@@ -1,3 +1,5 @@
+:description: Serie de guiones de retiro para adultos, inspirada en la pregunta de la cena del Séder. En vez de respuestas hechas, propone buscar preguntas.
+
 ¿Por qué esta noche?
 ####################
 

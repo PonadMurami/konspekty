@@ -1,3 +1,5 @@
+:description: Plans de rencontre en groupe pour une retraite d’adultes et d’enfants, de Dieu Créateur au Notre Père en passant par les lettres Aleph et Beth.
+
 Entre-deux
 ##########
 

@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o słowach Bądź wola Twoja z modlitwy Ojcze nasz: relacja z Ojcem, wola Boga i modlitwa, która wydaje się niewysłuchana.
+
 Spotkanie 2. - Bądź wola Twoja
 ******************************
 

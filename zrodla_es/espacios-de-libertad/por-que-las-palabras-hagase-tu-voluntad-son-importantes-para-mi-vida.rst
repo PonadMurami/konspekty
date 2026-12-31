@@ -1,3 +1,5 @@
+:description: ¿Qué ámbitos de la vida cuesta entregar a Dios? Encuentro sobre libertad y voluntad de Dios, con una jerarquía de valores y el joven rico.
+
 Encuentro 3 - ¿Por qué las palabras "Hágase tu voluntad" son importantes para mi vida?
 ****************************************************************************************
 

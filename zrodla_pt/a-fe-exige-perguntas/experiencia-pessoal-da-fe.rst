@@ -1,3 +1,5 @@
+:description: Guião de um encontro de partilha sobre como está hoje a nossa fé, com as dúvidas, o Credo e as palavras de um pai no Evangelho de Marcos.
+
 Encontro 2. - Experiência pessoal da fé
 ****************************************
 

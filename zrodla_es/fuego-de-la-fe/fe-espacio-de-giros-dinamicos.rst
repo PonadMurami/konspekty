@@ -1,3 +1,5 @@
+:description: Conversación sincera para abrir un retiro: la fe no es un bloque, y la historia de Jesús y sus discípulos está llena de giros y decepciones.
+
 Encuentro 1 - Fe: espacio de giros dinámicos
 ********************************************
 

@@ -1,3 +1,5 @@
+:description: How do we seek answers to questions of faith? A group meeting on being lukewarm in Revelation, the Holy Spirit and openness to surprise.
+
 Meeting 3 — How Do I Seek?
 **************************
 

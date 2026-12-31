@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie nad Pieśnią nad Pieśniami: Boża miłość jako agape i eros, miejsce ciała w miłości oraz wzajemne, dobrowolne oddanie dwojga osób.
+
 Spotkanie 2. - Miłości "pogodzone"
 **********************************
 

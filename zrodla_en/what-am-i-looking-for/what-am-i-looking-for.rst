@@ -1,3 +1,5 @@
+:description: A sharing meeting on the gap between saying we are searching and really searching, with discussion questions and Deuteronomy 30:11-14.
+
 Meeting 2 — What Am I Looking For?
 ************************************
 

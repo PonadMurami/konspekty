@@ -1,3 +1,5 @@
+:description: Guion para el primer encuentro del grupo: presentación, atención al otro, nuestras imágenes de Dios y un pasaje del Éxodo sobre el que ES.
+
 Encuentro 1. - Yo soy
 *********************
 

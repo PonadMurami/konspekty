@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o wolności i rozeznawaniu, co ważne, a co najważniejsze. Z Katechizmem, historią bogatego młodzieńca i warsztatem dylematów.
+
 Spotkanie 2. - "Jednego ci jeszcze brak..."
 *******************************************
 

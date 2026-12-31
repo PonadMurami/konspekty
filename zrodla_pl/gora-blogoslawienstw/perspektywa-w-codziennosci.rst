@@ -1,3 +1,5 @@
+:description: Integracyjne spotkanie o zmianie perspektywy na co dzień: zapoznanie grupy, praktyczne ćwiczenia, dyskusja oraz Ewangelia z J 8,1-11.
+
 Spotkanie 1. - Perspektywa w~codzienności
 *****************************************
 

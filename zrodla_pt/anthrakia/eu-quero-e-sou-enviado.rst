@@ -1,3 +1,5 @@
+:description: Guião do último encontro do retiro sobre Jesus, Pedro e o pedido Apascenta as minhas ovelhas, sobre crescer na fé e responder pelos outros.
+
 Encontro 4. - "Eu quero e sou enviado"
 **************************************
 

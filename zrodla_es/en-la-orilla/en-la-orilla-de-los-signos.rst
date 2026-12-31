@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre preguntas y decisiones en la fe: Tomás pregunta por el camino, el papel del Espíritu Santo y la Confirmación.
+
 Encuentro 2. - “En la orilla de los signos”
 *******************************************
 

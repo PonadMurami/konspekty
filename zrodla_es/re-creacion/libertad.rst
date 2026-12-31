@@ -1,3 +1,5 @@
+:description: Guion sobre qué es la verdadera libertad y cómo el pecado la quita, a partir de una canción de Marek Grechuta y del Evangelio según san Juan.
+
 Encuentro 1. - Libertad
 ***********************
 

@@ -1,3 +1,5 @@
+:description: A series of retreat meeting plans for adults, inspired by the question asked at the Passover Seder. It looks for questions rather than answers.
+
 Why This Night?
 ###############
 

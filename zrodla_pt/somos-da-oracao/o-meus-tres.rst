@@ -1,3 +1,5 @@
+:description: Encontro sobre o amor da Trindade ao jeito da lectio divina: Jo 16,12-33, Santo Agostinho e a oração de Santa Isabel da Trindade.
+
 Encontro 1. - "Ó meus Três! Ó meu tudo!"
 ****************************************
 

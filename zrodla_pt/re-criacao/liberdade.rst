@@ -1,3 +1,5 @@
+:description: Guião sobre o que é a verdadeira liberdade e como o pecado a tira, a partir de uma canção de Marek Grechuta e do Evangelho segundo São João.
+
 Encontro 1. - Liberdade
 ***********************
 

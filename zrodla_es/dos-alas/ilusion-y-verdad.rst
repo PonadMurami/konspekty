@@ -1,3 +1,5 @@
+:description: Encuentro inicial de grupo: qué es la verdadera libertad, cómo distinguirla de una ilusión y dónde aparece en mi vida, con textos de san Pablo.
+
 Encuentro 1. - Ilusión y verdad
 *********************************
 

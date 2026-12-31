@@ -1,3 +1,5 @@
+:description: Quatre plans de rencontre de retraite, de 13 à 32 ans : de la recherche de Dieu, par les déceptions et la Parole, à l’Eucharistie et l’unité.
+
 L'Attendu
 #########
 

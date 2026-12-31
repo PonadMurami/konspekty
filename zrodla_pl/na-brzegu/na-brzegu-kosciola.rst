@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o powołaniu, które dotyczy każdego: świętość, czynienie dobra, budowanie Kościoła i życie według błogosławieństw.
+
 Spotkanie 3. - “Na Brzegu Kościoła”
 ***********************************
 

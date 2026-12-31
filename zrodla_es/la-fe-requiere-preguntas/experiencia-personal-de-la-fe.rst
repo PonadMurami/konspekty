@@ -1,3 +1,5 @@
+:description: Guion para compartir en grupo cómo está hoy nuestra fe, con las dudas, el Credo y las palabras de un padre en el Evangelio de Marcos.
+
 Encuentro 2. - Experiencia personal de la fe
 *********************************************
 

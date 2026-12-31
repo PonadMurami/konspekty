@@ -1,3 +1,5 @@
+:description: Guião para grupos sobre o que distingue um verdadeiro encontro de um encontro banal: relações presenciais e na internet, dificuldades e comunidade.
+
 Encontro 2. - O que é um encontro?
 *************************************
 

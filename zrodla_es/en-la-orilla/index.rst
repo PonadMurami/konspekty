@@ -1,3 +1,5 @@
+:description: Tres guiones de encuentro a partir de 16 años sobre el misterio, los signos y la Iglesia: tiempo para detenerse y preguntarse adónde queremos ir.
+
 En la orilla
 ############
 

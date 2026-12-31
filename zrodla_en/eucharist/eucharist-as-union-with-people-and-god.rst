@@ -1,3 +1,5 @@
+:description: Meeting plan for after Sunday Mass on the unity given by the Body and Blood of Christ, active participation in the liturgy and everyday attitudes.
+
 Meeting 3. - The Eucharist as Union with People and God
 *******************************************************
 

@@ -1,3 +1,5 @@
+:description: Meeting plans for an adult retreat on the story of the Same Night, a story we ourselves are part of: from listening to it to your own Haggadah.
+
 The Same Night
 ##############
 

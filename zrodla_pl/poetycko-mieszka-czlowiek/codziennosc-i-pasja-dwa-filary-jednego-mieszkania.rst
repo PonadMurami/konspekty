@@ -1,3 +1,5 @@
+:description: Czy codzienność może uświęcać? Konspekt spotkania o łączeniu zwykłych zajęć z zachwytem: Psalm 139, Karl Rahner i Eucharystia.
+
 Spotkanie 3. - Codzienność i~pasja - dwa filary jednego mieszkania
 ******************************************************************
 

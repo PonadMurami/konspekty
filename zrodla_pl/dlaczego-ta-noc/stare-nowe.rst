@@ -1,3 +1,5 @@
+:description: Spotkanie podsumowujące rekolekcje w grupie: więź Starego i Nowego Testamentu, Sederu i Eucharystii oraz proroków i apostołów.
+
 Spotkanie 4. - Stare-Nowe
 *************************
 

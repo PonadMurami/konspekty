@@ -1,3 +1,5 @@
+:description: A meeting plan on maturing in faith and being attentive to God who is among us, reading among other texts how God revealed I AM to Moses.
+
 Meeting 2. - He came to know and believed
 ******************************************
 

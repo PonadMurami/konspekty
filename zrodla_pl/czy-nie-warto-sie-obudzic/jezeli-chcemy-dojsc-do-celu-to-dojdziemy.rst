@@ -1,3 +1,5 @@
+:description: Konspekt o życiu jako wędrówce i motywacji, by wyruszyć w drogę. Grupa pracuje z tekstem piosenki Magdy Umer Mapy są nam niepotrzebne.
+
 Spotkanie 2. - Jeśli chcemy dojść do celu – to dojdziemy?
 *********************************************************
 

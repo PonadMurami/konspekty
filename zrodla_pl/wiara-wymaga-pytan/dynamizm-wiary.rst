@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o tym, że wiara ma wzloty i kryzysy. Z fragmentem Apokalipsy o letniości i porównaniem życia wiary do wędrówki po górach.
+
 Spotkanie 3. - Dynamizm wiary
 *****************************
 

@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur le reniement de Pierre, de Gethsémani et l’épée jusqu’au feu dans la cour et au tombeau vide, quand la foi n’est pas à la hauteur.
+
 Rencontre 3. - "Je veux, mais je ne peux pas"
 *********************************************
 

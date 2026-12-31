@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre la vocación, que es cosa de todos: la santidad, hacer el bien, construir la Iglesia y vivir las bienaventuranzas.
+
 Encuentro 3. - “En la orilla de la Iglesia”
 *******************************************
 

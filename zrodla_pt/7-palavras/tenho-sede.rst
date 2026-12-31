@@ -1,3 +1,5 @@
+:description: Encontro em grupo sobre as palavras de Jesus Tenho sede: os nossos desejos, a samaritana e a Eucaristia como lugar onde os desejos se encontram.
+
 Encontro 3. - "Tenho sede"
 **************************
 

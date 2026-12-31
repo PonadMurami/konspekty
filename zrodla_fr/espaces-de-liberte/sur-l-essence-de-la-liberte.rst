@@ -1,3 +1,5 @@
+:description: Qu’est-ce que la liberté, et qu’est-ce que la licence ? Plan de rencontre avec des définitions personnelles, le Catéchisme et la Bible.
+
 Rencontre 1. - Sur l'essence de la liberté
 ******************************************
 

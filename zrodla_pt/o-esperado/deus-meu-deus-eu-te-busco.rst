@@ -1,3 +1,5 @@
+:description: Guião do primeiro encontro de grupo: conhecer-se, a saudade de Deus, a desilusão na fé e os discípulos de Emaús no caminho de quem procura.
+
 Encontro 1 - Deus, meu Deus, eu Te busco
 ****************************************
 

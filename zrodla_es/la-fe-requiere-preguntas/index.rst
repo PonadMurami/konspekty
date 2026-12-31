@@ -1,3 +1,5 @@
+:description: Guiones de encuentro para un retiro de Cuaresma de 13 a 23 años sobre la fe como camino, el valor de las dudas y la experiencia personal.
+
 La fe requiere preguntas
 ########################
 

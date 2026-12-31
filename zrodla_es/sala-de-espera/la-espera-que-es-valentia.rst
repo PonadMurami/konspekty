@@ -1,3 +1,5 @@
+:description: Guion sobre dudas y decisiones: por qué una elección valiente puede ser mejor que la parálisis y cómo aprender a esperar los frutos.
+
 Encuentro 2. - La espera que es valentía
 ****************************************
 

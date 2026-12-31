@@ -1,3 +1,5 @@
+:description: A meeting plan on vocation: life as a gift, the question of my own path and serving as Jesus did, with prayer and a practical step.
+
 Meeting 1. - Life as a Response to the Call to Service
 ******************************************************
 

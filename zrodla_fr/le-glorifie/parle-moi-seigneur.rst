@@ -1,3 +1,5 @@
+:description: Rencontre de partage après la prière personnelle avec la Bible : parler avec Dieu n’est pas analyser un texte. Le groupe crée une affiche.
+
 Rencontre 2. - "Parle-moi, Seigneur"
 ****************************************
 

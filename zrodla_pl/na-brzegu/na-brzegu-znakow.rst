@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o pytaniach w wierze i decyzjach: pytanie Tomasza o drogę z Ewangelii Jana, rola Ducha Świętego i sakrament bierzmowania.
+
 Spotkanie 2. - “Na Brzegu Znaków”
 *********************************
 

@@ -1,3 +1,5 @@
+:description: Konspekt o biblijnych obrazach Kościoła: który jest mi najbliższy i jakie jest w nim moje miejsce, z modlitwą echem Słowa w grupie.
+
 Spotkanie 2. - “Aby byli jedno”
 ************************************************************************************
 

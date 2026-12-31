@@ -1,3 +1,5 @@
+:description: Dernière rencontre de groupe de la retraite : la suite à lui donner, des images de l’Église comme communauté, l’Esprit Saint et un premier pas.
+
 Réunion 3. - Partir sur le chemin qui est le but
 *************************************************
 

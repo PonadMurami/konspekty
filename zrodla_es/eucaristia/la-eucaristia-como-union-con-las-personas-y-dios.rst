@@ -1,3 +1,5 @@
+:description: Guion para después de la misa dominical sobre la unidad que dan el Cuerpo y la Sangre de Cristo, la participación activa y la vida diaria.
+
 Encuentro 3. - La Eucaristía como unión con las personas y Dios
 *****************************************************************
 

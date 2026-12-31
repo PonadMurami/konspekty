@@ -1,3 +1,5 @@
+:description: Dyskusja w grupie o tym, czym jest wiara i czym różni się od uznawania, że Bóg istnieje. Konspekt z tekstami św. Tomasza, św. Augustyna i Bubera.
+
 Spotkanie 1. - Sam dla siebie pytaniem
 **************************************
 

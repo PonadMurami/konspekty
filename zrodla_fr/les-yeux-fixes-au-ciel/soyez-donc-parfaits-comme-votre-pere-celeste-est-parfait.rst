@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur l’appel à la sainteté et le charisme de sa vie : sa formation, les dons de 1 Co 12 et la spiritualité personnelle.
+
 Rencontre 2. - « Soyez donc parfaits, comme votre Père céleste est parfait »
 ******************************************************************************
 

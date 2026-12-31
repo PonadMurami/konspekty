@@ -1,3 +1,5 @@
+:description: Guiões de encontro para um retiro quaresmal dos 13 aos 23 anos sobre a fé como caminhada, o valor das dúvidas e a experiência pessoal.
+
 A fé exige perguntas
 ####################
 

@@ -1,3 +1,5 @@
+:description: Konspekt oparty na prologu Ewangelii Jana: Słowo stało się ciałem. Spotkanie w grupie o tym, jak słowo Boga może przemieniać nasze życie.
+
 Spotkanie 3. - Bóg - Słowo wcielone
 ***********************************
 

@@ -1,3 +1,5 @@
+:description: A first small group meeting to get to know each other and talk about openness in the Church and in Jesus, with Gospel passages studied in pairs.
+
 Meeting 1 — Just as I Have Been Fully Known
 *******************************************
 

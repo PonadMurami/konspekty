@@ -1,3 +1,5 @@
+:description: A getting-to-know-you meeting on passions and priorities: the group builds a city out of what matters most to each person.
+
 Meeting 1 - The City of My Heart
 ********************************
 

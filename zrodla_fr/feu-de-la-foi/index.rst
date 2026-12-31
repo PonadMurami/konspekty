@@ -1,3 +1,5 @@
+:description: Série de plans de rencontre d’une retraite pascale sur l’Esprit Saint et la préparation à la Pentecôte, pour les jeunes de 13 à 23 ans.
+
 Feu de la foi
 #############
 

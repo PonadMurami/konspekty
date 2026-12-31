@@ -1,3 +1,5 @@
+:description: A group meeting plan on what sets a real encounter apart from an ordinary one: relationships face to face and online, their difficulties, and community.
+
 Meeting 2. - What Is a Meeting?
 ***********************************
 

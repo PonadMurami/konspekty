@@ -1,3 +1,5 @@
+:description: O que fazer com o tempo comum e cinzento? Guião sobre o quotidiano como dom: trabalho e descanso em Gn 2 e a história de Marta e Maria.
+
 Encontro 2. - A vida, que é apesar dos sonhos maravilhosos (?)
 **************************************************************
 

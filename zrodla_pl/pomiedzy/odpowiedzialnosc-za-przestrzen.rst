@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o hebrajskim słowie aw, czyli ojciec, i o tym, jak tworzyć innym przestrzeń do wzrostu, także przez własne rozumienie wiary.
+
 Spotkanie 3. - Odpowiedzialność za przestrzeń
 *********************************************
 

@@ -1,3 +1,5 @@
+:description: A meeting plan on the words Thy will be done from the Our Father: our bond with the Father, God’s will and prayers that seem to go unanswered.
+
 Meeting 2. - Thy Will Be Done
 ******************************
 

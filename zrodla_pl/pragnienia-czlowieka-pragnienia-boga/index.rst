@@ -1,3 +1,5 @@
+:description: Cykl konspektów rekolekcji o pragnieniach, oparty na słowach św. Augustyna o niespokojnym sercu. Dla młodzieży i młodych od 13 do 23 lat.
+
 Pragnienia człowieka, pragnienia Boga
 #####################################
 

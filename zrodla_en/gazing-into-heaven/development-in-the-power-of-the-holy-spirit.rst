@@ -1,3 +1,5 @@
+:description: A group meeting on the Holy Spirit: the Upper Room, the Ascension and Pentecost. It helps participants put into words what happened on the retreat.
+
 Meeting 3. - "Development in the power of the Holy Spirit"
 **********************************************************
 

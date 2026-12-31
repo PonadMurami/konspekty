@@ -1,3 +1,5 @@
+:description: Encontro online na vigília de Pentecostes: o que nos mantém na Igreja, oração com ladainha ou sequência e partilha de intenções.
+
 Encontro 3. - “Unidade do Espírito”
 ***********************************
 

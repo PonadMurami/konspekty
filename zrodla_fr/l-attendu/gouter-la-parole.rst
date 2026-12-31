@@ -1,3 +1,5 @@
+:description: Plan de rencontre pour méditer la Bible : la méthode de Västerås, la visualisation de la scène et les mots clés, puis un partage en groupe.
+
 Rencontre 3 - Goûter la Parole
 ******************************
 

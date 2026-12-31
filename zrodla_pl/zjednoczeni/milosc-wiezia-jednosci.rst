@@ -1,3 +1,5 @@
+:description: Konspekt o miłości, która łączy mimo różnic, z tekstem Kol 3,11-15: trudne relacje, etykietki, dziecięctwo Boże i świadectwa na koniec.
+
 Spotkanie 4. - “Miłość więzią jedności”
 ***************************************
 

@@ -1,3 +1,5 @@
+:description: Rencontre en groupe autour de deux coutumes de Soukkot, les invités sous la tente et l’eau de Siloé, pour réfléchir à trois aspects de la foi.
+
 Rencontre 2. - « Qu'il vienne à moi »
 ****************************************
 

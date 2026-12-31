@@ -1,3 +1,5 @@
+:description: Guion sobre la fe vivida en casa: el asombro, la liturgia doméstica, la mezuzá y el sacerdocio de los bautizados, como preparación al Séder.
+
 Encuentro 3. - La fe en el hogar
 ********************************
 

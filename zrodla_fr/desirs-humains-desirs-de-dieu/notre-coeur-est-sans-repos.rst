@@ -1,3 +1,5 @@
+:description: Plan d’une courte rencontre sur les désirs : ce qu’ils sont, ce que l’on désire aujourd’hui et comment les plus petits visent plus loin.
+
 Rencontre 1. - Notre cœur est sans repos
 ****************************************
 

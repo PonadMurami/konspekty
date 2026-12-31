@@ -1,3 +1,5 @@
+:description: Rencontre d’envoi en fin de retraite : le temps comme don, la responsabilité envers les autres, le témoignage de l’animateur et le service.
+
 Rencontre 3. - Naissance de l'animateur
 ***************************************
 

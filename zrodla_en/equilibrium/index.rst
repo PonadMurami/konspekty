@@ -1,3 +1,5 @@
+:description: Meeting plans for ages 13 to 32 on seeking God’s Kingdom first, covering secondary concerns, freedom, discernment and readiness in Advent.
+
 Equilibrium
 ###########
 

@@ -1,3 +1,5 @@
+:description: Meeting plans for a Lent retreat for ages 13 to 23 on faith as a journey, the value of doubts and a personal experience of believing.
+
 Faith Requires Questions
 ########################
 

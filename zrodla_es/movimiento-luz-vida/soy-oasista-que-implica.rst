@@ -1,3 +1,5 @@
+:description: Guion de revisión de vida (ver, juzgar, actuar) sobre la comunidad Oasis a la luz de Rm 12, que termina en propósitos concretos.
+
 Encuentro 3. - Soy Oasista – ¿qué implica esto?
 ****************************************************
 

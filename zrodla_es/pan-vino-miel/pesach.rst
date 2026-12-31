@@ -1,3 +1,5 @@
+:description: Encuentro en grupo sobre Pesaj y la presencia: la peregrinación, el rito de paso y la Hagadá. Prepara para un Séder unido a la Eucaristía.
+
 Encuentro 3. - Pesaj
 *********************
 

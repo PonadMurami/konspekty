@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur la Cène, l’amour et la communauté, d’après une homélie du Jeudi saint de Mgr Ryś, avec un exercice sur les valeurs.
+
 Rencontre 2. - "L'amour doit être simple"
 *****************************************
 

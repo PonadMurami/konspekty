@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre hablar a Dios con sinceridad de los deseos, como Abrán, con la consolación, la desolación y la promesa de Dios.
+
 Encuentro 2. - "Oh Señor, Dios mío, ¿para qué me sirve la recompensa?"
 **********************************************************************
 

@@ -1,3 +1,5 @@
+:description: Série de guiões de retiro sobre as sete últimas palavras de Jesus na cruz, para pequenos grupos de pessoas dos 16 aos 35 anos.
+
 7 palavras
 ##########
 

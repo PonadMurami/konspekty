@@ -1,3 +1,5 @@
+:description: Spotkanie dzieleniowe po Namiocie Spotkania: czym rozmowa z Bogiem różni się od analizy tekstu. Grupa tworzy plakat z fragmentem Pisma Świętego.
+
 Spotkanie 2. - "Mów do mnie, Panie"
 *************************************
 

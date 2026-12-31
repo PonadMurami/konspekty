@@ -1,3 +1,5 @@
+:description: Encontro inicial de grupo: o que é a verdadeira liberdade, como distingui-la de uma ilusão e onde surge na minha vida, com textos de São Paulo.
+
 Encontro 1. - Ilusão e verdade
 ******************************
 

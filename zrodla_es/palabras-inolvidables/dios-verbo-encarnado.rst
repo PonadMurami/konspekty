@@ -1,3 +1,5 @@
+:description: Guion basado en el prólogo del Evangelio de Juan: el Verbo se hizo carne. Encuentro sobre cómo la palabra de Dios puede transformar la vida.
+
 Encuentro 3. - Dios - Verbo encarnado
 *************************************
 

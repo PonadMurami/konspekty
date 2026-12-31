@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre el Padre nuestro. Cada uno comparte su versión de la oración, medita la palabra Avinu y pasa a animar el encuentro.
+
 Encuentro 4. - Padre mío - Padre nuestro
 ****************************************
 

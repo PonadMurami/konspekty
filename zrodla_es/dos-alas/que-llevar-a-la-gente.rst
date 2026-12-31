@@ -1,3 +1,5 @@
+:description: Guion del último encuentro de grupo: libertad y responsabilidad, el camino de fe de cada persona, las necesidades del mundo y un propósito concreto.
+
 Encuentro 3. - ¿Qué llevar a la gente?
 ****************************************
 

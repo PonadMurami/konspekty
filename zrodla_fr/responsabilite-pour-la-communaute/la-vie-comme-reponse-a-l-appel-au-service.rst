@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la vocation : la vie comme don, la question de mon chemin et le service à l’exemple de Jésus, avec prière.
+
 Rencontre 1. - La vie comme réponse à l'appel au service
 ********************************************************
 

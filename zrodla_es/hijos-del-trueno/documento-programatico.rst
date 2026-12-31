@@ -1,3 +1,5 @@
+:description: Documento para animadores que muestra el camino del retiro de viernes a domingo, desde el anhelo de una vida plena hasta la perseverancia.
+
 Documento programático
 **********************
 

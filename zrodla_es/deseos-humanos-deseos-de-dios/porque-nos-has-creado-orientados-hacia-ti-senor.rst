@@ -1,3 +1,5 @@
+:description: Guion sobre un Dios que desea y añora al ser humano: Dios como Persona y Jesús, el Emmanuel. Para compartir tras la adoración nocturna.
+
 Encuentro 2. - Porque nos has creado orientados hacia Ti Señor
 **************************************************************
 

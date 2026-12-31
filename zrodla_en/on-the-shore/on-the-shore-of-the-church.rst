@@ -1,3 +1,5 @@
+:description: A group meeting on vocation as something for everyone: holiness, doing good, building up the Church and living by the Beatitudes.
+
 Meeting 3 — "On the Shore of the Church"
 ****************************************
 

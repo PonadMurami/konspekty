@@ -1,3 +1,5 @@
+:description: Guiões de encontro para um retiro dos 13 aos 23 anos sobre o discernimento do caminho de vida, o valor da busca e os motivos das escolhas.
+
 O que procuro?
 ##############
 

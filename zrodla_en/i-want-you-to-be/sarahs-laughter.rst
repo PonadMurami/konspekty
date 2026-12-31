@@ -1,3 +1,5 @@
+:description: Group meeting on Sarah laughing at the promise of a son and on God’s faithfulness, and why we can be ourselves before God, doubts and all.
+
 Meeting 3 - Sarah's Laughter
 ****************************
 

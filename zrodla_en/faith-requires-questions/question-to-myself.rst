@@ -1,3 +1,5 @@
+:description: Group discussion plan on what faith is and how it differs from accepting that God exists, with texts from Aquinas, Saint Augustine and Buber.
+
 Meeting 1 - Question to Myself
 ******************************
 

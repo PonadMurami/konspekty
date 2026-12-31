@@ -1,3 +1,5 @@
+:description: A meeting plan on where I am heading: goals for a week, a year, 5 and 10 years, stumbles on the way and the courage to take the next step.
+
 Meeting 4 — Quo Vadis?
 ************************
 

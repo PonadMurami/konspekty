@@ -1,3 +1,5 @@
+:description: Ostatnie spotkanie w grupie na rekolekcjach: co dalej, obrazy Kościoła jako wspólnoty, Duch Święty i pierwszy konkretny krok po wyjeździe.
+
 Spotkanie 3. - Wyruszyć w~drogę, która jest celem
 *************************************************
 

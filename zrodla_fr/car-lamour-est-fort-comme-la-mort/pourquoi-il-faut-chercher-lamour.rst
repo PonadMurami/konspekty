@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur le Cantique des cantiques, chapitres 1 à 5 : pourquoi la bien-aimée cherche son bien-aimé et d’où vient le manque.
+
 Rencontre 1. - Pourquoi faut-il chercher l'amour ?
 **************************************************
 

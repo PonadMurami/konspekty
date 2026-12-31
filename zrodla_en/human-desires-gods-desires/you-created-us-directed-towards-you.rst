@@ -1,3 +1,5 @@
+:description: A meeting plan on God who longs for each person: God as someone, not something, and Jesus as Emmanuel. For sharing after night adoration.
+
 Meeting 2. - For You Created Us Directed Towards You Lord
 **********************************************************
 

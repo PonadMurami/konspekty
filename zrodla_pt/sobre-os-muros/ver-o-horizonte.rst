@@ -1,3 +1,5 @@
+:description: Guião sobre barreiras e fraquezas que se podem nomear e entregar a Jesus, para ver além dos próprios muros, como Zaqueu no sicómoro.
+
 Encontro 2. - Ver o horizonte
 ******************************
 

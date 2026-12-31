@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie na koniec rekolekcji: jak Bóg kształtuje nasze pragnienia, dlaczego niedosyt na ziemi trwa i jaką rolę ma wspólnota.
+
 Spotkanie 3. - Niespokojne jest serce nasze, dopóki nie spocznie w~Panu
 ***********************************************************************
 

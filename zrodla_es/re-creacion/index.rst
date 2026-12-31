@@ -1,3 +1,5 @@
+:description: Cuatro guiones de retiro para jóvenes de 13 a 23 años: libertad en Cristo, identidad dada por Dios, la Nueva Cultura y las máscaras que llevamos.
+
 Re-creación
 ###########
 

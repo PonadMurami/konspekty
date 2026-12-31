@@ -1,3 +1,5 @@
+:description: Série de plans de retraite sur la dignité humaine, la défense de ses valeurs et leur partage, pour les jeunes de 13 à 23 ans.
+
 Valeur absolue
 ##############
 

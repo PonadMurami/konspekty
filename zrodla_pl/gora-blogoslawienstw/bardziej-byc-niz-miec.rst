@@ -1,3 +1,5 @@
+:description: Konspekt spotkania o służbie i miłosierdziu: nowe wino z Mk 2,18-22, świat wartości, Chrystus Sługa i wyjście ze strefy komfortu.
+
 Spotkanie 2. - Bardziej być niż mieć
 ************************************
 

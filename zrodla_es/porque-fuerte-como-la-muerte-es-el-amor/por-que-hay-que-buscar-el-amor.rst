@@ -1,3 +1,5 @@
+:description: Guion sobre el Cantar de los Cantares, capítulos 1 a 5: por qué la amada busca a su amado y por qué el amor nace de una sensación de vacío.
+
 Encuentro 1. - ¿Por qué hay que buscar el amor?
 ***********************************************
 

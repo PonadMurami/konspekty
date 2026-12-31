@@ -1,3 +1,5 @@
+:description: Dernier plan de rencontre d’une retraite sur les paroles en croix : le sacrifice du Christ, l’histoire du salut et la gratitude qui libère.
+
 Rencontre 4. - "Gratitude et liberté"
 *************************************
 

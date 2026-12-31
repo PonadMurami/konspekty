@@ -1,3 +1,5 @@
+:description: Guião sobre a vocação: a vida como dom, a pergunta sobre o meu caminho e o serviço a exemplo de Jesus, com oração e um compromisso.
+
 Encontro 1. - A vida como resposta ao chamamento ao serviço
 ***********************************************************
 

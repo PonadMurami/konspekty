@@ -1,3 +1,5 @@
+:description: Konspekt o decyzjach i odpowiedzialności: co w życiu dzieje się mimochodem, co wybieramy świadomie i czy chcemy współtworzyć wspólnotę.
+
 Spotkanie 3. - Wspólnota jest decyzją
 *************************************
 

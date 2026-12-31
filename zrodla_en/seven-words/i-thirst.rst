@@ -1,3 +1,5 @@
+:description: A group meeting on Jesus’ words I thirst: our own desires, the Samaritan woman at the well, and the Eucharist as a place where desires meet.
+
 Meeting 3 — “I Thirst”
 ************************
 

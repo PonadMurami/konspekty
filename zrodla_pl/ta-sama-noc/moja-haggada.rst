@@ -1,3 +1,5 @@
+:description: Ostatnie spotkanie w grupie: co w moim doświadczeniu Boga jest wyjątkowe i jak opowiadać je dalej. Konspekt z tradycją sederu i haggady.
+
 Spotkanie 4. - Moja Haggada
 ***************************
 

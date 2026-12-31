@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la foi vécue à la maison : étonnement, liturgie domestique, mezouza et sacerdoce des baptisés, pour préparer le Séder.
+
 Rencontre 3. - La foi au foyer
 ******************************
 

@@ -1,3 +1,5 @@
+:description: A first group meeting: getting to know each other, the humanity of Jesus, the Cross and the value of silence that lets us hear his words.
+
 Meeting 1 — “To See So as to Hear”
 **********************************
 

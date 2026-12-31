@@ -1,3 +1,5 @@
+:description: Plan for a first group meeting on God the Creator in Genesis, who gives people a space to live in, and on what is familiar and undiscovered there.
+
 Meeting 1. - The Inhabited World
 ********************************
 

@@ -1,3 +1,5 @@
+:description: Encuentro en grupo sobre las palabras de Jesús Tengo sed: nuestros deseos, la samaritana y la Eucaristía como lugar donde se encuentran los deseos.
+
 Encuentro 3. - "Tengo sed"
 **************************
 

@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur l’unité et la joie en Jn 17,6-19 : un exercice sur un axe de la guerre à l’unité, le don du Nom et de la Parole, la mystique.
+
 Rencontre 3. - "Qu'ils aient en eux ma joie, et qu'ils en soient comblés"
 *************************************************************************
 

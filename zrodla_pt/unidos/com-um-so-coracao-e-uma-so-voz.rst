@@ -1,3 +1,5 @@
+:description: Primeiro encontro de grupo online: regras, apresentações, assinaturas para uma carta de unidade, conversa sobre cartas e oração.
+
 Encontro 1. - “Com um só coração e uma só voz”
 **********************************************
 

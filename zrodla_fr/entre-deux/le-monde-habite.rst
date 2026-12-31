@@ -1,3 +1,5 @@
+:description: Plan d’une première rencontre sur Dieu Créateur dans la Genèse, qui donne à l’homme un espace de vie, entre ce qui est connu et à découvrir.
+
 Rencontre 1. - Le monde habité
 ******************************
 

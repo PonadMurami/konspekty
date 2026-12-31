@@ -1,3 +1,5 @@
+:description: Último encuentro en grupo: qué hay de único en la propia experiencia de Dios y cómo seguir contándola, a partir del Séder y la Hagadá.
+
 Encuentro 4. - Mi Hagadá
 ************************
 

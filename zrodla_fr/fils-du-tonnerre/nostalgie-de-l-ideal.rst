@@ -1,3 +1,5 @@
+:description: Première rencontre de groupe sur un monde imparfait, la soif du cœur et le radicalisme évangélique, et ce qui le distingue du fanatisme.
+
 Rencontre 1. - Nostalgie de l'idéal
 ***********************************
 

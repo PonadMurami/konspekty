@@ -1,3 +1,5 @@
+:description: Encontro de partilha sobre a distância entre dizer que se procura e procurar de verdade, com perguntas e o texto de Dt 30,11-14.
+
 Encontro 2. - O que procuro?
 ****************************
 

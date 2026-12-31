@@ -1,3 +1,5 @@
+:description: A first meeting to bring a group together: talking about names and comparing the four accounts of the institution of the Eucharist.
+
 Meeting 1 - Tell Me
 *********************
 

@@ -1,3 +1,5 @@
+:description: A meeting plan on doubts and decisions: why a bold choice can be better than paralysis, and how to learn to wait patiently for the fruit.
+
 Meeting 2. - Waiting Which Is Courage
 ******************************************
 

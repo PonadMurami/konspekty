@@ -1,3 +1,5 @@
+:description: Guião de encontro sobre a vida como caminho e a motivação para partir, a partir da letra de uma canção polaca sobre mapas que não são precisos.
+
 Encontro 2. - Se quisermos alcançar a meta – alcançaremos?
 ***********************************************************
 

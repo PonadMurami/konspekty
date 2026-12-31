@@ -1,3 +1,5 @@
+:description: Guion del último encuentro del retiro sobre Jesús y Pedro y el mandato Apacienta mis ovejas, sobre crecer en la fe y responder por otros.
+
 Encuentro 4. - "Quiero y soy enviado"
 **************************************
 

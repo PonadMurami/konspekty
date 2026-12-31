@@ -1,3 +1,5 @@
+:description: Série de plans de rencontre pour une retraite d’adultes, inspirée de la question du Séder pascal. Elle invite à chercher des questions.
+
 Pourquoi cette nuit ?
 #####################
 

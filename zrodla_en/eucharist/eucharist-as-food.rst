@@ -1,3 +1,5 @@
+:description: Meeting plan on bread, the manna in the desert from Exodus and Jesus giving himself in Communion, with plenty of conversation around Scripture.
+
 Meeting 2. - The Eucharist as Food
 **********************************
 

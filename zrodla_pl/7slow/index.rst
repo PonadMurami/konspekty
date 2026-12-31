@@ -1,3 +1,5 @@
+:description: Cykl konspektów rekolekcyjnych o siedmiu ostatnich słowach Jezusa na krzyżu, do spotkań w małych grupach dla osób od 16 do 35 lat.
+
 7 słów
 ######
 

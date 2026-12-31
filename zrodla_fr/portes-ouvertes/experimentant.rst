@@ -1,3 +1,5 @@
+:description: Plan de rencontre pour préparer un groupe au Séder et à l’Eucharistie par l’expérience, sur la responsabilité dans l’Église et la présence du Christ.
+
 Rencontre 3. - Faire l'expérience
 *********************************
 

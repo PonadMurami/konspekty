@@ -1,3 +1,5 @@
+:description: Four retreat meeting plans for young people on prayer: from the question What are you looking for?, through the Word and the Our Father, to worship.
+
 The Glorified One
 ##################
 

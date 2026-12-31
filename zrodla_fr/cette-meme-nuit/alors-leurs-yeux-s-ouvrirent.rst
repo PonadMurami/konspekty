@@ -1,3 +1,5 @@
+:description: Comment lire la Bible comme une Parole vivante ? Rencontre sur le rôle des questions, 1 Co 2,6-16 et une interprétation qui dure toute la vie.
+
 Rencontre 2. - Alors leurs yeux s'ouvrirent
 ********************************************
 

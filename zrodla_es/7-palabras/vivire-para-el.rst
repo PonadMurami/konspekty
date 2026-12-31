@@ -1,3 +1,5 @@
+:description: Guion sobre el Salmo 22 y las palabras de Jesús: Dios mío, ¿por qué me has abandonado? Contexto, carácter profético y preparación para la oración.
+
 Encuentro 2. - "Viviré para Él"
 *******************************
 

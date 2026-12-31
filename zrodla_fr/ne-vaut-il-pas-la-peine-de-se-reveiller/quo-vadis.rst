@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la direction de ma vie : des buts pour une semaine, un an, 5 et 10 ans, les faux pas et le courage de faire le pas suivant.
+
 Rencontre 4. - Quo vadis ?
 **************************
 

@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre las negaciones de Pedro, desde Getsemaní y la espada hasta la hoguera y el sepulcro vacío, cuando la fe no alcanza.
+
 Encuentro 3. - "Quiero, pero no puedo"
 **************************************
 

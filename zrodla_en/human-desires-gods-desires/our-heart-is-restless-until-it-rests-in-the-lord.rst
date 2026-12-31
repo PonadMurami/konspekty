@@ -1,3 +1,5 @@
+:description: A closing retreat group meeting: how God shapes our desires, why longing remains on earth and what part the community plays.
+
 Meeting 3. - Our Heart is Restless Until it Rests in the Lord
 **************************************************************
 

@@ -1,3 +1,5 @@
+:description: Konspekt ostatniego spotkania rekolekcji o rozmowie Jezusa z Piotrem i poleceniu Paś owce moje. O wzroście wiary i odpowiedzialności za innych.
+
 Spotkanie 4. - "Chcę i~jestem posłany"
 **************************************
 

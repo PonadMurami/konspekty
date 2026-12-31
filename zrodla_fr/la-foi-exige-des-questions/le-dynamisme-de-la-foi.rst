@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur les hauts et les bas de la foi, avec le passage de l’Apocalypse sur la tiédeur et l’image d’une marche en montagne.
+
 Rencontre 3. - Le dynamisme de la foi
 **************************************
 

@@ -1,3 +1,5 @@
+:description: Guion sobre el amor que une a pesar de las diferencias, con Col 3,11-15: relaciones difíciles, etiquetas y la filiación divina.
+
 Encuentro 4. - “El amor, vínculo de unidad”
 *******************************************
 

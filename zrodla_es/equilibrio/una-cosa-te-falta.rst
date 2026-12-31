@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre la libertad y discernir lo más importante, con el Catecismo, el joven rico y un taller práctico con dilemas.
+
 Encuentro 2. - "Una cosa te falta..."
 *******************************************
 

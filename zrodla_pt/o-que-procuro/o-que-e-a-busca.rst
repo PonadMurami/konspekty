@@ -1,3 +1,5 @@
+:description: Primeiro encontro sobre a busca: um poema sobre uns óculos perdidos, a viagem de Colombo, heróis de livros e filmes e textos bíblicos.
+
 Encontro 1. - O que é a busca?
 ********************************
 

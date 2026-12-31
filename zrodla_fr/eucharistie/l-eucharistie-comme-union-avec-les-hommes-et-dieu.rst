@@ -1,3 +1,5 @@
+:description: Plan de rencontre après la messe du dimanche sur l’unité donnée par le Corps et le Sang du Christ, la participation active et la vie quotidienne.
+
 Rencontre 3. - L'Eucharistie comme union avec les hommes et avec Dieu
 **********************************************************************
 

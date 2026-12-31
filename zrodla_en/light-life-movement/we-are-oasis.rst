@@ -1,3 +1,5 @@
+:description: A first meeting on community as a gift: what we owe to it and what real conversation is, with a text by Martin Buber and Hebrews 10:23-25.
+
 Meeting 1 - We Are Oasis!
 *************************
 

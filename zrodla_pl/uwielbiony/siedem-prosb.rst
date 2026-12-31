@@ -1,3 +1,5 @@
+:description: Konspekt o modlitwie Ojcze nasz i jej siedmiu prośbach. Uczy, że zależność od innych i od Boga jest naturalna, a prośba buduje relacje.
+
 Spotkanie 3. - "7 próśb"
 ************************
 

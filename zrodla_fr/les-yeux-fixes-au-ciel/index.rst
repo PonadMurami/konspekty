@@ -1,3 +1,5 @@
+:description: Plans de rencontre, de 13 à 23 ans : grandir au quotidien, sa spiritualité et son charisme, le Cénacle et la venue de l’Esprit Saint.
+
 Les yeux fixes au ciel
 ######################
 

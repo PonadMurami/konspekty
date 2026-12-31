@@ -1,3 +1,5 @@
+:description: Spotkanie dzieleniowe o tym, czym różni się deklarowanie, że czegoś szukamy, od prawdziwego szukania. Konspekt z pytaniami i Pwt 30,11-14.
+
 Spotkanie 2. - Czego szukam?
 ****************************
 

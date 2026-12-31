@@ -1,3 +1,5 @@
+:description: Guião do último encontro do retiro, após o Seder e a Eucaristia, sobre a imersão na fé, o testemunho de vida e os sonhos para a Igreja.
+
 Encontro 4. - Profetiza!
 *************************
 

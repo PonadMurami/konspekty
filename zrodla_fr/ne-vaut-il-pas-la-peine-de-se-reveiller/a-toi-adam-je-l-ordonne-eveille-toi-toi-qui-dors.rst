@@ -1,3 +1,5 @@
+:description: Rencontre de groupe après le Chemin de croix : partager ce qui a été vécu, parler de la route de Jésus et se préparer au sacrement de pénitence.
+
 Rencontre 3. - À toi, Adam, j'ordonne : Éveille-toi, toi qui dors !
 *******************************************************************
 

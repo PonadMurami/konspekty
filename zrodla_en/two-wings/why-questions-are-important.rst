@@ -1,3 +1,5 @@
+:description: A meeting plan on faith as a choice and a search for truth: decisions and big and small questions about belief, with a passage from the Book of Sirach.
+
 Meeting 2 — Why are questions important?
 ****************************************
 

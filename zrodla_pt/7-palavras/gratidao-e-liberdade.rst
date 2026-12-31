@@ -1,3 +1,5 @@
+:description: Guião final de um retiro sobre as palavras da cruz: o sacrifício de Cristo, a história da salvação e a gratidão que liberta.
+
 Encontro 4. - "Gratidão e liberdade"
 ************************************
 

@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur un Dieu qui désire l’homme et se languit de lui : Dieu comme Personne et Jésus Emmanuel, après l’adoration de nuit.
+
 Rencontre 2. - Car Tu nous as créés orientés vers Toi Seigneur
 **************************************************************
 

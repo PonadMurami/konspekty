@@ -1,3 +1,5 @@
+:description: A sending-out meeting at the end of a retreat: time as a gift, responsibility for others, the leader’s witness and a readiness to serve.
+
 Meeting 3. - Birth of an Animator
 *********************************
 

@@ -1,3 +1,5 @@
+:description: Cykl czterech konspektów spotkań w grupach dla wspólnoty Ponad Murami. Droga św. Piotra od wyznania wiary w Mesjasza po słowa Paś owce moje.
+
 Anthrakia
 #########
 

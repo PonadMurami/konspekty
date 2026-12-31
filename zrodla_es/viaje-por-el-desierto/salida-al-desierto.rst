@@ -1,3 +1,5 @@
+:description: Encuentro inicial de grupo: qué evoca el desierto, qué llevar allí y por qué los israelitas tuvieron que atravesarlo al salir de Egipto.
+
 Encuentro 1. - Salida al desierto
 *********************************
 

@@ -1,3 +1,5 @@
+:description: How our meeting plans from retreats in Babice near Racibórz came about and why we share them. A foreword for small group leaders.
+
 Introduction
 ************
 

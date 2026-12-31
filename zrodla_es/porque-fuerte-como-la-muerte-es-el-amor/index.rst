@@ -1,3 +1,5 @@
+:description: Dos guiones de retiro sobre el amor, basados por completo en el Cantar de los Cantares, para comunidades de Luz-Vida y personas invitadas.
+
 Porque es fuerte el amor como la muerte
 #######################################
 

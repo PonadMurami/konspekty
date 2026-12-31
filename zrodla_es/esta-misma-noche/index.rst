@@ -1,3 +1,5 @@
+:description: Guiones de encuentro para un retiro de adultos sobre el relato de la Misma Noche, del que somos parte: desde la escucha hasta la propia Hagadá.
+
 Esta Misma Noche
 ################
 

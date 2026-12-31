@@ -1,3 +1,5 @@
+:description: Guiones de encuentro para un retiro de 13 a 23 años: una nueva perspectiva, ser más que tener, la misericordia y la llamada a servir.
+
 Monte de las Bienaventuranzas
 #############################
 

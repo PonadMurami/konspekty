@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite d’adultes et d’enfants sur Soukkot, Pessah et Chavouot, trois fêtes de pèlerinage à la lumière du Triduum pascal.
+
 Pain. Vin. Miel.
 ##################
 

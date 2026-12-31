@@ -1,3 +1,5 @@
+:description: Rencontre sur l’Esprit Saint : des textes de l’Ancien et du Nouveau Testament, en pièces de puzzle, montrent qui il est et comment il agit.
+
 Rencontre 3 - Qui est et comment agit le Saint-Esprit ?
 *******************************************************
 

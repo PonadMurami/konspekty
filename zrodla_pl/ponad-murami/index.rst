@@ -1,3 +1,5 @@
+:description: Cykl trzech konspektów rekolekcji na start, opartych na spotkaniu Zacheusza z Jezusem, dla młodzieży i studentów spoza Ruchu Światło-Życie.
+
 Ponad murami
 ############
 

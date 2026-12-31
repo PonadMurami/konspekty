@@ -1,3 +1,5 @@
+:description: Konspekt metodą Ewangelicznej Rewizji Życia: widzieć, osądzić, działać. Wspólnota oazowa w świetle Rz 12 i konkretne postanowienia.
+
 Spotkanie 3. - Jestem Oazowiczem – co z~tego wynika?
 ****************************************************
 

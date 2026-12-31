@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les barrières et les faiblesses à nommer et à confier à Jésus, pour voir au-delà des murs, comme Zachée sur son sycomore.
+
 Réunion 2. - Voir l'horizon
 ****************************
 

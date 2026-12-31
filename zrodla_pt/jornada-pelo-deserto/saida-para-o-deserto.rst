@@ -1,3 +1,5 @@
+:description: Encontro inicial de grupo: o que o deserto faz lembrar, o que levar para lá e porque os israelitas o atravessaram ao sair do Egito.
+
 Encontro 1. - Saída para o deserto
 **********************************
 

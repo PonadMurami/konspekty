@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les images bibliques de l’Église : laquelle me parle, quelle est ma place, avec une prière en écho à la Parole.
+
 Rencontre 2. - “Qu'ils soient un”
 *********************************
 

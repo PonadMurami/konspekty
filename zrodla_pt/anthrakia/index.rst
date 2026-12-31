@@ -1,3 +1,5 @@
+:description: Quatro guiões de encontro em grupo para a comunidade Ponad Murami. O caminho de São Pedro, da confissão do Messias até Apascenta as minhas ovelhas.
+
 Anthrakia
 #########
 

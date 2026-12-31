@@ -1,3 +1,5 @@
+:description: Pierwsze spotkanie rekolekcji: gościnność w duchu Sukkot, warsztat z plasteliną oraz historie wdowy z Sarepty i Zacheusza. Konspekt dla animatora.
+
 Spotkanie 1. - Sukkot
 *********************
 

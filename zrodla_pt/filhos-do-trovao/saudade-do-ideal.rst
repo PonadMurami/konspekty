@@ -1,3 +1,5 @@
+:description: Primeiro encontro de grupo sobre um mundo imperfeito, o anseio do coração e o radicalismo evangélico, e o que o distingue do fanatismo.
+
 Encontro 1. - Saudade do ideal
 ********************************
 

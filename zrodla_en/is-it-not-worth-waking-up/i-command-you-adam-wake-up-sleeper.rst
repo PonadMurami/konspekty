@@ -1,3 +1,5 @@
+:description: A group meeting after the Way of the Cross: sharing what we have experienced, talking about the path Jesus took and preparing for confession.
+
 Meeting 3 — I Command You, Adam: Wake Up, You Who Sleep!
 *********************************************************
 

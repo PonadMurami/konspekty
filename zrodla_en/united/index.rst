@@ -1,3 +1,5 @@
+:description: A series of online retreat meeting plans on unity in the Church, written during the covid-19 pandemic, for small groups aged 14 and over.
+
 United
 ######
 

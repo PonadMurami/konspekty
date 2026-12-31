@@ -1,3 +1,5 @@
+:description: Guião sobre a transmissão da fé: a Hagadá, as quatro perguntas do Séder, Êxodo 13,8 e a ideia de que outros o fariam melhor.
+
 Encontro 3. - Guias na fé
 **************************
 

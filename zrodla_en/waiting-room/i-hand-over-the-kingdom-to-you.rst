@@ -1,3 +1,5 @@
+:description: A group meeting on the Kingdom of God: how the Church awaits it, the image of the New Jerusalem and how our daily choices help build it.
+
 Meeting 3. - I Hand Over the Kingdom to You
 *******************************************
 

@@ -1,3 +1,5 @@
+:description: Encontro em grupo sobre o tempo: o que é, como o respeitamos, o que significa na Igreja e como permite mudar através das decisões.
+
 Encontro 1 - Embora o tempo nos persiga
 ****************************************
 

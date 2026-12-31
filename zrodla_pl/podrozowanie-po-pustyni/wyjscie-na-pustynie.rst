@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie na początek rekolekcji: z czym kojarzy się pustynia, co warto na nią zabrać i czemu Izraelici po wyjściu z Egiptu szli przez nią.
+
 Spotkanie 1. - Wyjście na pustynię
 **********************************
 

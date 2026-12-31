@@ -1,3 +1,5 @@
+:description: Guiones de encuentro de 13 a 32 años sobre buscar primero el Reino de Dios, lo secundario, la libertad, el discernimiento y el Adviento.
+
 Equilibrio
 ##########
 

@@ -1,3 +1,5 @@
+:description: Konspekt o wątpliwościach i decyzjach: dlaczego odważny wybór bywa lepszy niż paraliż i jak uczyć się cierpliwie czekać na owoce.
+
 Spotkanie 2. - Czekanie, które jest odwagą
 ******************************************
 

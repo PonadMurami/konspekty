@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre san Pedro en Cesarea de Filipo y lo que no entendemos de la fe, con un juego para conocerse y un texto de san Cipriano.
+
 Encuentro 1. - "Quiero, pero no entiendo"
 *****************************************
 

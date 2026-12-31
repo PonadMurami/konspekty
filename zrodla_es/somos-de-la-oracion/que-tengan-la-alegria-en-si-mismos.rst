@@ -1,3 +1,5 @@
+:description: Guion sobre la unidad y la alegría en Jn 17,6-19: un ejercicio con un eje de la guerra a la unidad, el don del Nombre y la Palabra y la mística.
+
 Encuentro 3. - "Para que tengan en sí mismos mi alegría cumplida"
 *****************************************************************
 

@@ -1,3 +1,5 @@
+:description: Cykl konspektów dla młodzieży od 13 do 23 lat: rozwój w codzienności, własna duchowość i charyzmat, Wieczernik i Zesłanie Ducha Świętego.
+
 Wpatrzeni w~niebo
 #################
 

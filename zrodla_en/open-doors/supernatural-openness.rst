@@ -1,3 +1,5 @@
+:description: Small group meeting on two kinds of openness, the human one and the one that comes from God, preparing participants for the Ephphatha service.
+
 Meeting 2 — Supernatural Openness
 ***********************************
 

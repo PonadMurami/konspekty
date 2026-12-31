@@ -1,3 +1,5 @@
+:description: Guiones de encuentro de 13 a 23 años sobre la pasión y la vida cotidiana, con la imagen de una ciudad donde ambos espacios conviven.
+
 "Poéticamente habita el hombre" - Tu vida cotidiana - Tus fascinaciones
 #######################################################################
 

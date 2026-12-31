@@ -1,3 +1,5 @@
+:description: A first small group meeting on growth that does not split life into secular and spiritual, with the calling of Peter in Luke 5:1-11.
+
 Meeting 1. - "Three-dimensional" development
 ********************************************
 

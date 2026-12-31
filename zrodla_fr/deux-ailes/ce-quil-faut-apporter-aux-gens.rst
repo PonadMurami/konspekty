@@ -1,3 +1,5 @@
+:description: Plan de la dernière rencontre de groupe : liberté et responsabilité, le chemin de foi de chacun, les besoins du monde et une résolution concrète.
+
 Rencontre 3. - Qu'apporter aux gens ?
 ************************************************
 

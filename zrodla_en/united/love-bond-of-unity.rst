@@ -1,3 +1,5 @@
+:description: A meeting plan on love that unites despite differences, based on Colossians 3:11-15: hard relationships, labels and being children of God.
+
 Meeting 4. - “Love is the bond of unity”
 *****************************************
 

@@ -1,3 +1,5 @@
+:description: Première rencontre sur la communauté comme un don : ce qu’on lui doit et ce qu’est une vraie conversation, avec Martin Buber et He 10,23-25.
+
 Rencontre 1. - Nous sommes l'Oasis !
 ************************************
 

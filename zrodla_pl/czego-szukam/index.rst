@@ -1,3 +1,5 @@
+:description: Cykl konspektów na rekolekcje dla młodzieży od 13 do 23 lat o rozeznawaniu drogi życiowej, wartości poszukiwania i motywach wyborów.
+
 Czego szukam?
 #############
 

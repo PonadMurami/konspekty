@@ -1,3 +1,5 @@
+:description: Konspekt spotkania, które przygotowuje grupę do sederu i Eucharystii przez doświadczenie. O odpowiedzialności w Kościele i obecności Chrystusa.
+
 Spotkanie 3. - Doświadczający
 *****************************
 

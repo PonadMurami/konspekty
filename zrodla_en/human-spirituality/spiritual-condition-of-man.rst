@@ -1,3 +1,5 @@
+:description: A group meeting on spirituality: what it is, how it relates to body, mind and emotions, and what shape our spiritual life is in.
+
 Meeting 1. - The Spiritual Condition of Man
 *******************************************
 

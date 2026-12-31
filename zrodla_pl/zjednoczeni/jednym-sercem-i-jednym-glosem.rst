@@ -1,3 +1,5 @@
+:description: Pierwsze spotkanie małej grupy online: zasady, integracja, podpisy do listu jedności, rozmowa o listach i wspólna modlitwa Słowem Bożym.
+
 Spotkanie 1. - “Jednym sercem i~jednym głosem”
 **********************************************
 

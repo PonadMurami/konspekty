@@ -1,3 +1,5 @@
+:description: Encuentro en grupo sobre el Espíritu Santo: textos del Antiguo y del Nuevo Testamento, en piezas de puzle, muestran quién es y cómo actúa.
+
 Encuentro 3 - ¿Quién es y cómo actúa el Espíritu Santo?
 *******************************************************
 

@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o słowie Jezusa z krzyża: Pragnę. Nasze pragnienia, rozmowa z Samarytanką, psalmy i Eucharystia jako spotkanie pragnień.
+
 Spotkanie 3. - "Pragnę"
 ***********************
 

@@ -1,3 +1,5 @@
+:description: Encuentro para compartir sobre la distancia entre decir que buscamos y buscar de verdad, con preguntas y el texto de Dt 30,11-14.
+
 Encuentro 2. - ¿Qué busco?
 ****************************
 

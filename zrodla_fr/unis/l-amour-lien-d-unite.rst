@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur l’amour qui unit malgré les différences, avec Col 3,11-15 : relations difficiles, étiquettes et filiation divine.
+
 Rencontre 4. - “L'amour, lien de l'unité”
 *****************************************
 

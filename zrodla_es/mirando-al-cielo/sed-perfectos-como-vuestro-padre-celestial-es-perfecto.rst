@@ -1,3 +1,5 @@
+:description: Guion sobre la llamada a la santidad y el carisma de la vida: la propia formación, los dones de 1 Co 12 y la espiritualidad personal.
+
 Encuentro 2. - "Sed, pues, perfectos como vuestro Padre celestial es perfecto"
 ******************************************************************************
 

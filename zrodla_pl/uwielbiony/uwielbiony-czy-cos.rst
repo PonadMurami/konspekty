@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o modlitwie uwielbienia: czym różni się od dziękczynienia, gdzie jest w Eucharystii i Biblii i jak może stać się stylem życia.
+
 Spotkanie 4. - Uwielbiony czy coś?
 **********************************
 

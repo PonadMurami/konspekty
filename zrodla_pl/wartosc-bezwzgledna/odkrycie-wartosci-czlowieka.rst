@@ -1,3 +1,5 @@
+:description: Konspekt o wartości człowieka i przypowieści o talentach: co jest dla nas ważne, co cenimy w sobie i jaki potencjał dał nam Bóg.
+
 Spotkanie 1. - Odkrycie wartości człowieka
 ******************************************
 

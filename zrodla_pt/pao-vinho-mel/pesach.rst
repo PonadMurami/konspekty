@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre o Pesach e a presença: a peregrinação, o rito de passagem e a Hagadá. Prepara para um Seder unido à Eucaristia.
+
 Encontro 3. - Pesach
 *********************
 

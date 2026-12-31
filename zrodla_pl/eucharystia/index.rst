@@ -1,3 +1,5 @@
+:description: Cykl trzech konspektów o Eucharystii jako spotkaniu, pokarmie i zjednoczeniu. Na rekolekcje oazy parafialnej, od preoazy po formację przed III stopniem.
+
 Eucharystia
 ###########
 

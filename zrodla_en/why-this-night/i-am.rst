@@ -1,3 +1,5 @@
+:description: A first small group meeting plan: getting acquainted, attentiveness, our images of God and a passage from Exodus about the One who IS.
+
 Meeting 1 — I Am
 ******************
 

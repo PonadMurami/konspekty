@@ -1,3 +1,5 @@
+:description: Guião sobre as imagens bíblicas da Igreja: qual me é mais próxima e qual é o meu lugar, com oração em eco da Palavra.
+
 Encontro 2. - “Que sejam um”
 ****************************
 

@@ -1,3 +1,5 @@
+:description: Guião breve sobre os desejos: o que são, o que se deseja hoje e como até os pequenos desejos apontam para além desta vida.
+
 Encontro 1. - O nosso coração está inquieto
 *******************************************
 

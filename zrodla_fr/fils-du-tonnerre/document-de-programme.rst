@@ -1,3 +1,5 @@
+:description: Document pour les animateurs sur le chemin spirituel de la retraite du vendredi au dimanche, du désir d’une vie pleine à la persévérance.
+
 Document de programme
 *********************
 

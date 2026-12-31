@@ -1,3 +1,5 @@
+:description: Rencontre pour faire connaissance, avec chanson et débat : quels mots espérons-nous entendre, lesquels blessent, qu’attend-on de nous ?
+
 Rencontre 1. - Paroles attendues
 ********************************
 

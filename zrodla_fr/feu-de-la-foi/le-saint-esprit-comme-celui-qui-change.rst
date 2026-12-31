@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les changements qu’apporte l’Esprit Saint : partage après la prière pour ses dons et lecture de l’Acathiste à l’Esprit.
+
 Rencontre 4 - Le Saint-Esprit comme celui qui change
 ****************************************************
 

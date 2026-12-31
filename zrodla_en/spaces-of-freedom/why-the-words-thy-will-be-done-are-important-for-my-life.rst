@@ -1,3 +1,5 @@
+:description: Which areas of life are hard to hand over to God? A group meeting on freedom and God’s will, with a ranking exercise and the rich young man.
+
 Meeting 3. - Why the Words "Thy Will Be Done" Are Important for My Life
 **************************************************************************
 

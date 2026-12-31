@@ -1,3 +1,5 @@
+:description: Guiones de encuentro en grupos para un retiro de adultos y niños, un camino desde Dios Creador, por las letras Alef y Bet, hasta el Padre nuestro.
+
 En medio
 ########
 

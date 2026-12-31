@@ -1,3 +1,5 @@
+:description: A series of retreat meeting plans on the seven last words of Jesus on the cross, for small groups of people aged 16 to 35.
+
 Seven Words
 ###########
 

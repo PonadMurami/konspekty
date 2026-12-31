@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la conversion comme chemin de toute une vie, l’Avent et le Royaume de Dieu, les choix quotidiens et l’attente du Seigneur.
+
 Rencontre 3 - "Prêts pour la venue"
 ***********************************
 

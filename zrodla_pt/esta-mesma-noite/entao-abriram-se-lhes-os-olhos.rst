@@ -1,3 +1,5 @@
+:description: Como ler a Bíblia como Palavra viva? Encontro de grupo sobre o papel das perguntas, 1 Cor 2,6-16 e uma interpretação que dura toda a vida.
+
 Encontro 2. - Então abriram-se-lhes os olhos
 ********************************************
 

@@ -1,3 +1,5 @@
+:description: Rencontre avec un atelier pour apprendre à questionner : les questions dans la foi et les relations, et la Haggada juive comme réponse.
+
 Rencontre 2. - À la recherche de questions
 ******************************************
 

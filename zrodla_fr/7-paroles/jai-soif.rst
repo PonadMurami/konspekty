@@ -1,3 +1,5 @@
+:description: Rencontre en groupe sur la parole de Jésus J’ai soif : nos désirs, la Samaritaine et l’Eucharistie comme lieu où les désirs se rencontrent.
+
 Rencontre 3. - "J'ai soif"
 **************************
 

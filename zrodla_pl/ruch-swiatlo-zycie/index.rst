@@ -1,3 +1,5 @@
+:description: Cykl konspektów na rekolekcje dla oaz parafialnych, zwłaszcza nowych osób, o tożsamości w Ruchu Światło-Życie i tym, co z niej wynika.
+
 Ruch Światło-Życie - co to znaczy?
 ##################################
 

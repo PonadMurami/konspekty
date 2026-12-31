@@ -1,3 +1,5 @@
+:description: Dernière rencontre en groupe : ce qu’il y a d’unique dans son expérience de Dieu et comment la transmettre, à partir du Séder et de la Haggadah.
+
 Rencontre 4. - Ma Haggadah
 **************************
 

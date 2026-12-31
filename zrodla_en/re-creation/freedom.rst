@@ -1,3 +1,5 @@
+:description: A meeting plan on what true freedom is and how sin takes it away, working with a song by Marek Grechuta and a passage from the Gospel of John.
+
 Meeting 1. - Freedom
 **********************
 

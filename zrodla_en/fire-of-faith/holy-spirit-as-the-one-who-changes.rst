@@ -1,3 +1,5 @@
+:description: A meeting plan on how the Holy Spirit changes us: sharing after the prayer for his gifts and reading the Akathist to the Holy Spirit together.
+
 Meeting 4. - The Holy Spirit as the One Who Changes
 ***************************************************
 

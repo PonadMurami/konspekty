@@ -1,3 +1,5 @@
+:description: Plan for a sharing meeting on where our faith stands today, with our doubts, the profession of faith and the father’s cry in the Gospel of Mark.
+
 Meeting 2 - Personal Experience of Faith
 ****************************************
 

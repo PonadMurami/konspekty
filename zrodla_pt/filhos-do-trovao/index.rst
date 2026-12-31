@@ -1,3 +1,5 @@
+:description: Guiões de encontro para um retiro pascal sobre o radicalismo evangélico, em pequenos grupos de adolescentes e jovens dos 13 aos 23 anos.
+
 Filhos do Trovão
 #################
 

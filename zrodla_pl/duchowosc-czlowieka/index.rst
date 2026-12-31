@@ -1,3 +1,5 @@
+:description: Cykl konspektów parafialnych rekolekcji wielkopostnych o duchowości, prowadzących ku spowiedzi, dla grup oazowych przed III stopniem.
+
 Duchowość człowieka
 ###################
 

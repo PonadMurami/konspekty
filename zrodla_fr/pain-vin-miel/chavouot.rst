@@ -1,3 +1,5 @@
+:description: Plan de rencontre pour Chavouot sur le regard spirituel : relier les Écritures, les disciples d’Emmaüs, les deux mers d’Israël, partager la foi.
+
 Rencontre 4. - Chavouot
 ***********************
 

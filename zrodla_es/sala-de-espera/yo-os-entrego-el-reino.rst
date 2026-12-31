@@ -1,3 +1,5 @@
+:description: Encuentro en grupo sobre el Reino de Dios: cómo lo espera la Iglesia, la Nueva Jerusalén y cómo nuestras decisiones ayudan a construirlo.
+
 Encuentro 3. - Yo os entrego el Reino
 *************************************
 

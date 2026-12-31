@@ -1,3 +1,5 @@
+:description: Can everyday life make us holy? A meeting plan on joining ordinary tasks with wonder, with Psalm 139, Karl Rahner and the Eucharist.
+
 Meeting 3 - Everyday Life and Passion - Two Pillars of One Dwelling
 ********************************************************************
 

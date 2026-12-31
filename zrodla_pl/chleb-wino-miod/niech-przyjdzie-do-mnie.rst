@@ -1,3 +1,5 @@
+:description: Konspekt spotkania w grupie: żydowskie zwyczaje Sukkot, goście w szałasie i woda z Siloe, a w nich wiara zapraszająca, wymagająca i uwalniająca.
+
 Spotkanie 2. - “Niech przyjdzie do Mnie”
 ****************************************
 

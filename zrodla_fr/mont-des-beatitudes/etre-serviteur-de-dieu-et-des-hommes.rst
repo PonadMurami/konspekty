@@ -1,3 +1,5 @@
+:description: Rencontre en groupe sur l’appel à servir et les œuvres de miséricorde, pour choisir un geste concret à mettre en pratique.
+
 Rencontre 3. - Être serviteur de Dieu et des hommes
 ***************************************************
 

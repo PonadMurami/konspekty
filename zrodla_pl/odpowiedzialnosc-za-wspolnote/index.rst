@@ -1,3 +1,5 @@
+:description: Konspekt parafialnych rekolekcji weekendowych o odpowiedzialności za wspólnotę i służbie, dla grup oazowych przed III stopniem formacji.
+
 Odpowiedzialność za wspólnotę
 #############################
 

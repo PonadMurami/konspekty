@@ -1,3 +1,5 @@
+:description: Encontro de integração com uma canção e debate: que palavras queremos ouvir, quais magoam e o que os outros esperam ouvir de nós.
+
 Encontro 1 - Palavras esperadas
 *******************************
 

@@ -1,3 +1,5 @@
+:description: Qu’est-ce que la vie éternelle ? Plan de rencontre sur Jn 17,1-5 : le sens de la vie, connaître Dieu, la gloire de Dieu et celle de l’homme.
+
 Rencontre 2. - "Qu'ils te connaissent"
 **************************************
 

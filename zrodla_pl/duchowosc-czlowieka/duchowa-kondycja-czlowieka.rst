@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o duchowości: czym jest, jak łączy się z ciałem, psychiką i emocjami oraz w jakiej kondycji jest nasze życie duchowe.
+
 Spotkanie 1. - Duchowa kondycja człowieka
 *****************************************
 

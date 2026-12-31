@@ -1,3 +1,5 @@
+:description: Encuentro en grupo sobre la llamada a servir y las obras de misericordia, para elegir un paso concreto que llevar a la vida.
+
 Encuentro 3. - Ser siervo de Dios y de los hombres
 **************************************************
 

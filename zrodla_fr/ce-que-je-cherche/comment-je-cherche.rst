@@ -1,3 +1,5 @@
+:description: Comment chercher des réponses aux questions de foi ? Rencontre sur la tiédeur dans l’Apocalypse, l’Esprit Saint et l’ouverture à la surprise.
+
 Rencontre 3. - Comment je cherche ?
 ***********************************
 

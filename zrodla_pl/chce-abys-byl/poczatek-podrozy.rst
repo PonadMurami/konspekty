@@ -1,3 +1,5 @@
+:description: Konspekt pierwszego spotkania o Abramie z Księgi Rodzaju, który rusza w nieznane. O wierze jako przygodzie i decyzji, z pytaniami na poznanie się.
+
 Spotkanie 1. - Początek podróży
 *******************************
 

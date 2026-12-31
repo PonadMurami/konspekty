@@ -1,3 +1,5 @@
+:description: Série de guiões de um retiro do Advento sobre a espera ativa do Reino dos Céus, para jovens dos 13 aos 23 anos.
+
 Sala de espera
 ##############
 

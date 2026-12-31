@@ -1,3 +1,5 @@
+:description: Meeting plan on Saint Peter at Caesarea Philippi and what we do not understand in faith, with a get-to-know-you game and a text by Saint Cyprian.
+
 Meeting 1 — “I Want, But I Do Not Understand”
 *********************************************
 

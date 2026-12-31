@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les choix et la responsabilité : ce qui arrive en passant, ce que nous décidons et l’envie de bâtir une communauté.
+
 Rencontre 3. - La communauté est une décision
 **********************************************
 

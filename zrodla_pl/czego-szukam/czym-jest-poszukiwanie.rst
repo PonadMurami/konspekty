@@ -1,3 +1,5 @@
+:description: Konspekt pierwszego spotkania o poszukiwaniu: wiersz Okulary, wyprawa Kolumba, bohaterowie książek i filmów oraz teksty z Biblii.
+
 Spotkanie 1. - Czym jest poszukiwanie?
 **************************************
 

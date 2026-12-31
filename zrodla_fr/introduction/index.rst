@@ -1,3 +1,5 @@
+:description: Comment sont nés nos plans de rencontre et de retraites à Babice, près de Racibórz, et pourquoi nous les partageons. Avant-propos pour animateurs.
+
 Introduction
 ************
 

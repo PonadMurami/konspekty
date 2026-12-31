@@ -1,3 +1,5 @@
+:description: Como surgiram os nossos guiões de encontros e retiros em Babice, perto de Racibórz, e porque os partilhamos. Prefácio para animadores.
+
 Introdução
 **********
 

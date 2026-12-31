@@ -1,3 +1,5 @@
+:description: A series of Advent retreat meeting plans on actively waiting for the Kingdom of Heaven, for teenagers and young adults aged 13 to 23.
+
 Waiting Room
 ############
 

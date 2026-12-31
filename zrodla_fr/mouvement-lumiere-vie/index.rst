@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite de groupes Oasis paroissiaux, surtout de nouveaux membres, sur l’identité dans Lumière-Vie.
+
 Mouvement Lumière-Vie - qu'est-ce que cela signifie ?
 #######################################################
 

@@ -1,3 +1,5 @@
+:description: Cykl konspektów na rekolekcje dla młodzieży od 13 do 23 lat: nowa perspektywa, bardziej być niż mieć, miłosierdzie i powołanie do służby.
+
 Góra Błogosławieństw
 ####################
 

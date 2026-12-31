@@ -1,3 +1,5 @@
+:description: A meeting plan based on the prologue of John’s Gospel: the Word became flesh. A group discussion on how God’s word can change our lives.
+
 Meeting 3 - God - The Word Incarnate
 ************************************
 

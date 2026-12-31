@@ -1,3 +1,5 @@
+:description: Première rencontre pour former le groupe : parler de nos prénoms et comparer les quatre récits de l’institution de l’Eucharistie.
+
 Rencontre 1. - Raconte-moi
 **************************
 

@@ -1,3 +1,5 @@
+:description: Série de guiões de retiro para adultos, inspirada na pergunta da ceia do Séder. Em vez de respostas prontas, propõe procurar perguntas.
+
 Porquê esta noite?
 ###################
 

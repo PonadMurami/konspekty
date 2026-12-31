@@ -1,3 +1,5 @@
+:description: A document for leaders showing the spiritual path of the retreat from Friday to Sunday, from longing for a full life to perseverance and fulfilment.
+
 Programmatic Document
 *********************
 

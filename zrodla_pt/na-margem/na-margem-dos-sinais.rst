@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre perguntas e decisões na fé: Tomé pergunta pelo caminho, o papel do Espírito Santo e o sacramento da Confirmação.
+
 Encontro 2. - “Na Margem dos Sinais”
 ************************************
 

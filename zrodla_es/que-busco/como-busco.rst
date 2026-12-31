@@ -1,3 +1,5 @@
+:description: ¿Cómo buscar respuestas a las preguntas de fe? Encuentro sobre la tibieza en el Apocalipsis, el Espíritu Santo y la apertura a la sorpresa.
+
 Encuentro 3. - ¿Cómo busco?
 ***************************
 

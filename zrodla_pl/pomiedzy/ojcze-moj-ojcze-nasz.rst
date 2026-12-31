@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o modlitwie Ojcze nasz. Uczestnicy dzielą się własną wersją tej modlitwy, rozważają słowo Awinu i sami przejmują prowadzenie.
+
 Spotkanie 4. - Ojcze Mój - Ojcze Nasz
 *************************************
 

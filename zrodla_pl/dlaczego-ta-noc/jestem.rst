@@ -1,3 +1,5 @@
+:description: Konspekt na pierwsze spotkanie małej grupy: integracja, uważność na siebie, nasze wyobrażenia o Bogu i fragment Księgi Wyjścia o Tym, który JEST.
+
 Spotkanie 1. - Jestem
 *********************
 

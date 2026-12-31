@@ -1,3 +1,5 @@
+:description: Un échange sincère pour ouvrir une retraite : la foi n’est pas un bloc, et l’histoire de Jésus et des disciples est pleine de rebondissements.
+
 Rencontre 1 - La foi : espace de tournants dynamiques
 *****************************************************
 

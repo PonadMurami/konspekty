@@ -1,3 +1,5 @@
+:description: Rencontre d’ouverture : ce qu’évoque le désert, ce qu’on y emporterait et pourquoi les Israélites sortis d’Égypte ont dû le traverser.
+
 Rencontre 1. - Sortie au désert
 *******************************
 

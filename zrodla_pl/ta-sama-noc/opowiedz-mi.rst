@@ -1,3 +1,5 @@
+:description: Spotkanie na zawiązanie grupy: rozmowa o imionach i porównanie czterech opisów ustanowienia Eucharystii. Konspekt dla animatora.
+
 Spotkanie 1. - Opowiedz mi
 **************************
 

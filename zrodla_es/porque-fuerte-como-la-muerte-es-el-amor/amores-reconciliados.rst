@@ -1,3 +1,5 @@
+:description: Encuentro sobre el Cantar de los Cantares: el amor de Dios como ágape y eros, el lugar del cuerpo en el amor y la entrega libre de dos personas.
+
 Encuentro 2. - Amores "reconciliados"
 *************************************
 

@@ -1,3 +1,5 @@
+:description: A small group meeting on unity based on John 17:20-26. It moves from questions about being sent to sharing what each person prays and dreams of.
+
 Meeting 4. - "That They May Be One"
 ***********************************
 

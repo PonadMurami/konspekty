@@ -1,3 +1,5 @@
+:description: Rencontre en groupe sur Pessah et la présence : le pèlerinage, le rite de passage et la Haggadah. Elle prépare à un Séder uni à l’Eucharistie.
+
 Rencontre 3. - Pessah
 *********************
 

@@ -1,3 +1,5 @@
+:description: Spotkanie posłania na koniec rekolekcji: czas jako dar, odpowiedzialność za innych, świadectwo animatora i modlitwa o gotowość do służby.
+
 Spotkanie 3. - Narodziny Animatora
 **********************************
 

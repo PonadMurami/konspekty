@@ -1,3 +1,5 @@
+:description: Material para un retiro parroquial de fin de semana sobre la responsabilidad por la comunidad y el servicio, para grupos del movimiento Oasis.
+
 Responsabilidad por la comunidad
 ################################
 

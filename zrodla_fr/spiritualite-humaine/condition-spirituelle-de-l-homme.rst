@@ -1,3 +1,5 @@
+:description: Rencontre sur la spiritualité : ce qu’elle est, son lien avec le corps, le psychisme et les émotions, et l’état de notre vie spirituelle.
+
 Rencontre 1. - Condition spirituelle de l'homme
 ***********************************************
 

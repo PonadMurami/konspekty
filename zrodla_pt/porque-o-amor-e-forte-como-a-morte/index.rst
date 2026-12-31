@@ -1,3 +1,5 @@
+:description: Dois guiões de retiro sobre o amor, baseados inteiramente no Cântico dos Cânticos, para comunidades do Movimento Luz-Vida e convidados.
+
 Porque o amor é forte como a morte
 ##################################
 

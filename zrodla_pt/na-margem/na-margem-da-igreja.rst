@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre a vocação, que diz respeito a todos: a santidade, fazer o bem, edificar a Igreja e viver as bem-aventuranças.
+
 Encontro 3. - “Na Margem da Igreja”
 ************************************
 

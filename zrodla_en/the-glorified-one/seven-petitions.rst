@@ -1,3 +1,5 @@
+:description: A meeting plan on the Our Father and its seven petitions: depending on others and on God is natural, and asking for help builds relationships.
+
 Meeting 3. - "Seven Petitions"
 ******************************
 

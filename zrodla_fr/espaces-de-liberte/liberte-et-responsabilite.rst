@@ -1,3 +1,5 @@
+:description: Rencontre de partage sur le prix de la liberté et la responsabilité qu’elle entraîne, avec des citations de Józef Tischner, Camus et Dostoïevski.
+
 Rencontre 4. - Liberté et responsabilité
 ****************************************
 

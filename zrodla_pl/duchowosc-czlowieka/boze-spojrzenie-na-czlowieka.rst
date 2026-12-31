@@ -1,3 +1,5 @@
+:description: Konspekt o tym, jak widzi nas Bóg: tekst Jana Pawła II z Redemptor hominis, obraz Ecce Homo i przyjęcie miłości, która nadaje życiu sens.
+
 Spotkanie 2. - Boże spojrzenie na człowieka
 *******************************************
 

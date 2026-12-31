@@ -1,3 +1,5 @@
+:description: Group meeting on the motives behind our choices, with word associations around choice and chosen and a step-by-step look at your own decisions.
+
 Meeting 2. - Stages of Decision-Making – What Guides Me?
 *********************************************************
 

@@ -1,3 +1,5 @@
+:description: Guião sobre o Pai-Nosso e as suas sete petições: depender dos outros e de Deus é natural, e saber pedir ajuda constrói relações.
+
 Encontro 3. - "7 petições"
 **************************
 

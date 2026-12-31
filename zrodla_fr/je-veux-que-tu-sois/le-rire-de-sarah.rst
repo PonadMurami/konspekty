@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur Sara qui rit de la promesse d’un fils et sur la fidélité de Dieu, devant qui on peut être soi-même, doutes compris.
+
 Rencontre 3 - Le rire de Sara
 ******************************
 

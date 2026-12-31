@@ -1,3 +1,5 @@
+:description: Encontro de grupo depois da Via-Sacra: partilhar o que se viveu, conversar sobre o caminho de Jesus e preparar o sacramento da penitência.
+
 Encontro 3. - A ti, Adão, eu ordeno: Desperta, tu que dormes!
 **************************************************************
 

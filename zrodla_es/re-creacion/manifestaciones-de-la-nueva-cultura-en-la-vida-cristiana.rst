@@ -1,3 +1,5 @@
+:description: Guion sobre la Nueva Cultura en el día a día: qué es, de dónde viene y cómo vivir el amor a Dios y al prójimo, siendo sal de la tierra y luz.
+
 Encuentro 3. - Manifestaciones de la Nueva Cultura en la vida cristiana
 ***********************************************************************
 

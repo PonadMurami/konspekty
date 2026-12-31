@@ -1,3 +1,5 @@
+:description: Guiões de encontro para um retiro dos 13 aos 23 anos sobre discernir o caminho de vida, ter coragem para decidir e confiar em Deus.
+
 Tomada de decisões
 ##################
 

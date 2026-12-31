@@ -1,3 +1,5 @@
+:description: Guião sobre como Deus nos vê: um texto de João Paulo II na Redemptor hominis, o Ecce Homo e o acolhimento do amor que dá sentido.
+
 Encontro 2. - O olhar de Deus sobre o homem
 *******************************************
 

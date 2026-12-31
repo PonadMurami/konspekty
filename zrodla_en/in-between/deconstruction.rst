@@ -1,3 +1,5 @@
+:description: Group meeting on stepping beyond the familiar in faith, following Abram, with the letters Aleph and Bet, names of God and a personal faith timeline.
+
 Meeting 2. - Deconstruction
 ***************************
 

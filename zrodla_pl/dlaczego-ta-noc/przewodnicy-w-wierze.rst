@@ -1,3 +1,5 @@
+:description: Konspekt o przekazywaniu wiary: Haggada i cztery pytania sederu, Wj 13,8 oraz opór przed opowiadaniem o Bogu, bo inni zrobią to lepiej.
+
 Spotkanie 3. - Przewodnicy w~wierze
 ***********************************
 

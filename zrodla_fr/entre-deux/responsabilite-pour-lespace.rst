@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur le mot hébreu av, père, et sur l’espace où d’autres peuvent grandir, aussi grâce à notre propre façon de dire la foi.
+
 Rencontre 3. - Responsabilité de l'espace
 *******************************************
 

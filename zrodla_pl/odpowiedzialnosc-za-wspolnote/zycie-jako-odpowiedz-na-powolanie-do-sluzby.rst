@@ -1,3 +1,5 @@
+:description: Konspekt o powołaniu: życie jako dar, pytanie o moją drogę i służba na wzór Jezusa. Do rozmowy w małej grupie z modlitwą i zastosowaniem.
+
 Spotkanie 1. - Życie jako odpowiedź na powołanie do służby
 **********************************************************
 

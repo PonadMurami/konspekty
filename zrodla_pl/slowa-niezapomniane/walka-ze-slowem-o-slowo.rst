@@ -1,3 +1,5 @@
+:description: Konspekt na ostatnie spotkanie rekolekcji: jak walczyć o żywe Słowo Boże, słuchać go i wprowadzać w życie po rekolekcjach.
+
 Spotkanie 4. - Walka ze słowem - o~słowo
 ****************************************
 

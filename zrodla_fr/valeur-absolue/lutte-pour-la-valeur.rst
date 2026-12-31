@@ -1,3 +1,5 @@
+:description: Rencontre sur le combat pour ses valeurs : ce qui compte vraiment dans ma vie, ce qui est vide et comment tenir bon pour les défendre.
+
 Rencontre 2. - Lutte pour la valeur
 ***********************************
 

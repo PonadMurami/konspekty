@@ -1,3 +1,5 @@
+:description: Konspekt spotkania po niedzielnej Mszy o jedności, którą daje Ciało i Krew Chrystusa, czynnym udziale w liturgii i postawach na co dzień.
+
 Spotkanie 3. - Eucharystia jako zjednoczenie z~ludźmi i~Bogiem
 **************************************************************
 

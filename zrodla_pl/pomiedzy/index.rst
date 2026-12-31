@@ -1,3 +1,5 @@
+:description: Cykl konspektów spotkań w grupach na rekolekcje dla dorosłych i dzieci. Droga od Boga Stwórcy, przez litery Alef i Bet, do modlitwy Ojcze nasz.
+
 Pomiędzy
 ########
 

@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur la vie comme un voyage et la motivation pour se mettre en route, à partir des paroles d’une chanson polonaise sur les cartes.
+
 Rencontre 2. - Si nous voulons atteindre le but – l'atteindrons-nous ?
 *************************************************************************
 

@@ -1,3 +1,5 @@
+:description: Guião sobre o Cântico dos Cânticos, capítulos 1 a 5: porque a amada procura o amado e porque o amor começa numa experiência de falta.
+
 Encontro 1. - Porque é preciso buscar o amor?
 **********************************************
 

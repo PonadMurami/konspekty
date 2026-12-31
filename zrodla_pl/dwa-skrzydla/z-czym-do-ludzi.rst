@@ -1,3 +1,5 @@
+:description: Konspekt ostatniego spotkania w grupie: wolność i odpowiedzialność, własna droga wiary, potrzeby świata i jedno konkretne postanowienie.
+
 Spotkanie 3. - Z~czym do ludzi?
 *******************************
 

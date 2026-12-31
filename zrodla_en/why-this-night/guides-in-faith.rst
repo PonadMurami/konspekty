@@ -1,3 +1,5 @@
+:description: A meeting plan on passing on the faith: the Haggadah, the four Seder questions, Exodus 13:8 and the feeling that others would tell it better.
+
 Meeting 3 — Guides in Faith
 ***************************
 

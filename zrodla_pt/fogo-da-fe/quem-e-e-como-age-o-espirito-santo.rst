@@ -1,3 +1,5 @@
+:description: Encontro em grupo sobre o Espírito Santo: textos do Antigo e do Novo Testamento, em peças de puzzle, mostram quem é e como age.
+
 Encontro 3 - Quem é e como age o Espírito Santo?
 ************************************************
 

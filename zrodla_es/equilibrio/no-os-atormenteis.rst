@@ -1,3 +1,5 @@
+:description: Guion del primer encuentro sobre cuánto tiempo se va en lo secundario y qué dice Jesús, con un ejercicio y un pasaje del Evangelio de Lucas.
+
 Encuentro 1. - "No os atormentéis"
 **********************************
 

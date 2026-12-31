@@ -1,3 +1,5 @@
+:description: A meeting plan on desires and deciding to change something: the curiosity of Zacchaeus, leaving our own four walls and accepting God’s love.
+
 Meeting 1. - The Desire of a Lifetime
 *************************************
 

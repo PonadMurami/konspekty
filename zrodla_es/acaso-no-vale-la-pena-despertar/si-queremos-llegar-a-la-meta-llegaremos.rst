@@ -1,3 +1,5 @@
+:description: Guion de encuentro sobre la vida como camino y la motivación para ponerse en marcha, a partir de la letra de una canción polaca sobre los mapas.
+
 Encuentro 2. - Si queremos llegar a la meta – ¿llegaremos?
 **********************************************************
 

@@ -1,3 +1,5 @@
+:description: A group meeting around the question of who I am: an exercise with circles, the meaning of our names and Bible texts on our worth as people made by God.
+
 Meeting 2. - Identity
 ***********************
 

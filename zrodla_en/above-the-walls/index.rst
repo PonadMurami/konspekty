@@ -1,3 +1,5 @@
+:description: Three meeting plans for a first retreat built on Zacchaeus meeting Jesus, for teenagers and students outside the Light-Life Movement.
+
 Above the Walls
 ###############
 

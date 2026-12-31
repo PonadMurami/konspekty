@@ -1,3 +1,5 @@
+:description: A group meeting plan using two Sukkot customs, welcoming guests into the booth and carrying water from Siloam, to reflect on three sides of faith.
+
 Meeting 2 — “Let Him Come to Me”
 **********************************
 

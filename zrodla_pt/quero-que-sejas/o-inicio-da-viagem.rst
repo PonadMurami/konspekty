@@ -1,3 +1,5 @@
+:description: Guião do primeiro encontro sobre Abrão, que no Génesis parte para o desconhecido. A fé como aventura e decisão, com perguntas para se conhecerem.
+
 Encontro 1 - O início da viagem
 *******************************
 

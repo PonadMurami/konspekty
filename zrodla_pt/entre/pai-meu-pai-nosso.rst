@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre o Pai Nosso. Cada um partilha a sua versão da oração, medita a palavra Avinu e passa também a animar o encontro.
+
 Encontro 4. - Pai Meu - Pai Nosso
 *********************************
 

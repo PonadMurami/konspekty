@@ -1,3 +1,5 @@
+:description: A meeting plan using the see, judge, act method of Gospel review of life: your Oasis community in the light of Romans 12 and concrete resolutions.
+
 Meeting 3 - I am an Oasis Member – What Follows?
 ************************************************
 

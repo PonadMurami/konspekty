@@ -1,3 +1,5 @@
+:description: Trois plans de rencontre dès 16 ans sur le mystère, les signes et l’Église : un temps pour s’arrêter et se demander où nous voulons aller.
+
 Sur le Rivage
 #############
 

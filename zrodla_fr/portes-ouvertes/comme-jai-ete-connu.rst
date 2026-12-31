@@ -1,3 +1,5 @@
+:description: Première rencontre de groupe pour faire connaissance et parler de l’ouverture dans l’Église et chez Jésus, avec des textes d’Évangile lus à deux.
+
 Rencontre 1. - Comme j'ai été connu
 ***********************************
 

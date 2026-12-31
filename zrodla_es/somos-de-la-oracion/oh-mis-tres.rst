@@ -1,3 +1,5 @@
+:description: Encuentro sobre el amor de la Trinidad al estilo de la lectio divina: Jn 16,12-33, san Agustín y la oración de santa Isabel de la Trinidad.
+
 Encuentro 1. - "¡Oh mis Tres! ¡Oh mi todo!"
 *******************************************
 

@@ -1,3 +1,5 @@
+:description: Cykl czterech konspektów rekolekcji dla młodzieży o modlitwie: od pytania Czego szukacie?, przez Słowo i Ojcze nasz, po uwielbienie Boga.
+
 Uwielbiony
 ##########
 

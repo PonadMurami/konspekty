@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o życiu tu i teraz: jak widzę swoją codzienność, plany i zmiany. Z piosenką Moje dziś i obrazem ciasnej bramy z Ewangelii.
+
 Spotkanie 1. - Moje dziś, wielkie dziś
 **************************************
 

@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre qué es un verdadero encuentro con otra persona, con ideas de Martin Buber, como preparación para la Santa Misa.
+
 Encuentro 1. - La Eucaristía como encuentro con el hombre y Dios
 ****************************************************************
 

@@ -1,3 +1,5 @@
+:description: Série de guiões de um retiro online sobre a unidade na Igreja, criada durante a pandemia de covid-19, para grupos a partir dos 14 anos.
+
 Unidos
 ######
 

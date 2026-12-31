@@ -1,3 +1,5 @@
+:description: Four retreat meeting plans for ages 13 to 23: freedom in Christ, identity given by God, the New Culture and the masks that keep us from being ourselves.
+
 Re-creation
 ###########
 

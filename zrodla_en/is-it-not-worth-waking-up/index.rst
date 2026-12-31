@@ -1,3 +1,5 @@
+:description: A series of four meeting plans for a retreat for ages 13 to 23: waking up, setting goals and making decisions, in preparation for the Paschal feasts.
+
 Is It Not Worth Waking Up?
 ##########################
 

@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre la pregunta quién soy: un ejercicio con círculos, el sentido del nombre y textos bíblicos sobre el valor de cada persona.
+
 Encuentro 2. - Identidad
 ************************
 

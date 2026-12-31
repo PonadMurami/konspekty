@@ -1,3 +1,5 @@
+:description: Cykl konspektów rekolekcji wielkanocnych o Duchu Świętym i przygotowaniu do Pięćdziesiątnicy, dla młodzieży i młodych od 13 do 23 lat.
+
 Ogień wiary
 ###########
 

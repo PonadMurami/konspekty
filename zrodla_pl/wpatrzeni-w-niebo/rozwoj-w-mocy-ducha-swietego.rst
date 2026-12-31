@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o Duchu Świętym: Wieczernik, Wniebowstąpienie i Zesłanie Ducha. Konspekt pomaga nazwać to, co wydarzyło się na rekolekcjach.
+
 Spotkanie 3. - “Rozwój w~mocy Ducha Świętego”
 ************************************************************************************
 

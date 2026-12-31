@@ -1,3 +1,5 @@
+:description: Rencontre d’ouverture : qu’est-ce que la vraie liberté, comment la distinguer d’une illusion et où la voir dans ma vie, avec saint Paul.
+
 Rencontre 1. - Illusion et vérité
 **********************************
 

@@ -1,3 +1,5 @@
+:description: Guion sobre barreras y debilidades que se pueden nombrar y entregar a Jesús, para mirar más allá de los muros como Zaqueo en el sicómoro.
+
 Encuentro 2. - Ver el horizonte
 ********************************
 

@@ -1,3 +1,5 @@
+:description: Encuentro de grupo sobre salir de lo conocido en la fe, como Abram, con las letras Alef y Bet, nombres de Dios y una línea del tiempo de la fe.
+
 Encuentro 2. - Deconstrucción
 *****************************
 

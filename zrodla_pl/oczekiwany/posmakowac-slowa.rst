@@ -1,3 +1,5 @@
+:description: Konspekt o tym, jak rozważać Pismo Święte: metoda Västerås, wyobrażenie sobie sceny i słowa klucze, a potem dzielenie się odkryciami w grupie.
+
 Spotkanie 3. - Posmakować Słowa
 *******************************
 

@@ -1,3 +1,5 @@
+:description: Guião de encontro para Shavuot sobre o olhar espiritual: ligar fios da Escritura, Emaús, os dois mares de Israel e partilhar a fé.
+
 Encontro 4. - Shavuot
 **********************
 

@@ -1,3 +1,5 @@
+:description: Encuentro en grupo sobre dos costumbres de Sukkot, los invitados en la cabaña y el agua de Siloé, para hablar de tres aspectos de la fe.
+
 Encuentro 2. - "Que venga a mí"
 ****************************************
 

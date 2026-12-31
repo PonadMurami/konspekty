@@ -1,3 +1,5 @@
+:description: Guião de encontro sobre amadurecer na fé e prestar atenção a Deus presente no meio de nós, com a revelação do nome EU SOU a Moisés.
+
 Encontro 2 - Conheceu e acreditou
 *********************************
 

@@ -1,3 +1,5 @@
+:description: What is eternal life? A group meeting plan on John 17:1-5 about the meaning of life, knowing God, and the glory of God and of the human person.
+
 Meeting 2. - "That They May Know You"
 *************************************
 

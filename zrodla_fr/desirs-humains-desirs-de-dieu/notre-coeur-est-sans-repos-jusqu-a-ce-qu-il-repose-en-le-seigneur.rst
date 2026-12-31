@@ -1,3 +1,5 @@
+:description: Rencontre de fin de retraite : comment Dieu façonne nos désirs, pourquoi le manque demeure sur terre et quel est le rôle de la communauté.
+
 Rencontre 3. - Notre cœur est sans repos, jusqu'à ce qu'il repose dans le Seigneur
 **********************************************************************************
 

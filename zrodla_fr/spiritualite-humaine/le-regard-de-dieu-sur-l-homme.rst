@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur le regard de Dieu : Redemptor hominis de Jean-Paul II, l’Ecce Homo et l’accueil de l’amour qui donne sens à la vie.
+
 Rencontre 2. - Le regard de Dieu sur l'homme
 ********************************************
 

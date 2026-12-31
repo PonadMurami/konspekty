@@ -1,3 +1,5 @@
+:description: Guion sobre la fe como elección y búsqueda de la verdad: las decisiones y las grandes y pequeñas preguntas, con un texto del libro del Eclesiástico.
+
 Encuentro 2. - ¿Por qué las preguntas son importantes?
 ******************************************************
 

@@ -1,3 +1,5 @@
+:description: A meeting plan on biblical images of the Church: which one speaks to me and where my place is, with a shared echo prayer on Scripture.
+
 Meeting 2. - “That they may be one”
 ************************************
 

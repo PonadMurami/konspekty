@@ -1,3 +1,5 @@
+:description: A group meeting on the prayer of praise: how it differs from thanksgiving, where we find it in the Eucharist and the Bible, and praise as a way of life.
+
 Meeting 4. - Glorified or What?
 *******************************
 

@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o Ostatniej Wieczerzy, miłości i wspólnocie, oparte na homilii abp. Rysia na Wielki Czwartek. Z ćwiczeniem o wartościach.
+
 Spotkanie 2. - "Miłość musi być prosta"
 ***************************************
 

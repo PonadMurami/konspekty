@@ -1,3 +1,5 @@
+:description: Konspekt pierwszego spotkania o Bogu Stwórcy z Księgi Rodzaju, który daje człowiekowi przestrzeń do życia. O tym, co w niej znane i nieodkryte.
+
 Spotkanie 1. - Świat zamieszkany
 ********************************
 

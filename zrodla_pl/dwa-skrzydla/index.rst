@@ -1,3 +1,5 @@
+:description: Cykl trzech konspektów rekolekcji dla osób od 13 do 23 lat: wolność i jej iluzje, świadomy wybór wiary, pytania i niesienie prawdy do ludzi.
+
 Dwa Skrzydła
 ############
 

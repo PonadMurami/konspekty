@@ -1,3 +1,5 @@
+:description: Encuentro en grupo con un taller para aprender a preguntar: las preguntas en la fe y en las relaciones, y la Hagadá judía como respuesta.
+
 Encuentro 2. - Buscando preguntas
 *********************************
 

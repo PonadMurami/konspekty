@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur ce qu’est une vraie rencontre avec autrui, à partir de Martin Buber, pour se préparer à la rencontre de la messe.
+
 Rencontre 1. - L'Eucharistie comme rencontre avec l'homme et avec Dieu
 ************************************************************************
 

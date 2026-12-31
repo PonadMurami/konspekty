@@ -1,3 +1,5 @@
+:description: Meeting plan preparing a group for the Seder and the Eucharist through experience, on shared responsibility in the Church and Christ’s presence.
+
 Meeting 3 — Experiencing
 ************************
 

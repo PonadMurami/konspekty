@@ -1,3 +1,5 @@
+:description: An icebreaker meeting with a song and discussion: which words we long to hear, which ones hurt and what others are waiting to hear from us.
+
 Meeting 1 - Awaited Words
 *************************
 

@@ -1,3 +1,5 @@
+:description: Trois plans de rencontre sur l’Eucharistie comme rencontre, nourriture et union, pour l’Oasis paroissiale, du pré-Oasis aux groupes avant le IIIe degré.
+
 Eucharistie
 ###########
 

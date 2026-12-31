@@ -1,3 +1,5 @@
+:description: Guiones de encuentro para un retiro comunitario sobre la oración sacerdotal de Jesús: amor, Espíritu de la Verdad, vida eterna, alegría y unidad.
+
 ¡Somos de la oración!
 #####################
 

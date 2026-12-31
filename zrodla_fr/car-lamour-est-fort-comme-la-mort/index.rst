@@ -1,3 +1,5 @@
+:description: Deux plans de retraite sur l’amour, fondés entièrement sur le Cantique des cantiques, pour des communautés Lumière-Vie et leurs invités.
+
 Car l'amour est fort comme la mort
 ##################################
 

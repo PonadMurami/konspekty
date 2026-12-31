@@ -1,3 +1,5 @@
+:description: O que é a vida eterna? Guião de encontro sobre Jo 17,1-5: o sentido da vida, conhecer Deus e a glória de Deus e do ser humano.
+
 Encontro 2. - "Para que te conheçam"
 ************************************
 

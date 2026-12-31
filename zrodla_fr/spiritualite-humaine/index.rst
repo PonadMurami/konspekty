@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite paroissiale de Carême sur la spiritualité, menant à la confession, pour des groupes du mouvement Oasis.
+
 Spiritualité de l'homme
 ########################
 

@@ -1,3 +1,5 @@
+:description: Serie de guiones de retiro sobre los deseos, a partir de las palabras de san Agustín sobre el corazón inquieto, para jóvenes de 13 a 23 años.
+
 Deseos humanos, deseos de Dios
 ##############################
 

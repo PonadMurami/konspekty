@@ -1,3 +1,5 @@
+:description: Guião com o método ver, julgar, agir: revisão de vida sobre a comunidade Oásis à luz de Rm 12 e propósitos concretos.
+
 Encontro 3. - Sou Oasista – o que resulta disso?
 ************************************************
 

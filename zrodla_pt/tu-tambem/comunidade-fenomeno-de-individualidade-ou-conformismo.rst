@@ -1,3 +1,5 @@
+:description: Encontro para o grupo se conhecer: perde-se a identidade numa comunidade? Exercícios sobre a individualidade e a Igreja como diversidade.
+
 Encontro 1. - Comunidade - fenómeno de individualidade ou conformismo?
 **********************************************************************
 

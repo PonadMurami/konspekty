@@ -1,3 +1,5 @@
+:description: A meeting plan on the New Culture in everyday life: what it is, where it comes from and how to love God and neighbour as salt and light of the world.
+
 Meeting 3. - Manifestations of New Culture in Christian Life
 *************************************************************
 

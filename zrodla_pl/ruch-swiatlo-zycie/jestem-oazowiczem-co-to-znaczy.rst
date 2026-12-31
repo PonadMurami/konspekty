@@ -1,3 +1,5 @@
+:description: Spotkanie dzieleniowe o przynależności do oazy: co ją tworzy, jak przeżywamy Ruch Światło-Życie i na czym budujemy swoją tożsamość.
+
 Spotkanie 2. - Jestem Oazowiczem - co to znaczy?
 ************************************************
 

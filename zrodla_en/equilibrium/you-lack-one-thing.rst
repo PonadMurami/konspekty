@@ -1,3 +1,5 @@
+:description: Group meeting on freedom and discerning what matters most, with the Catechism, the rich young man and a practical workshop on dilemmas.
+
 Meeting 2 - "One thing you lack..."
 ***********************************
 

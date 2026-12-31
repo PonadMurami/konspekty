@@ -1,3 +1,5 @@
+:description: Meeting material for a parish weekend retreat on responsibility for the community and service, for Oasis movement groups before stage three.
+
 Responsibility for the Community
 ################################
 

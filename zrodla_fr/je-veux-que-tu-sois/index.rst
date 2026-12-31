@@ -1,3 +1,5 @@
+:description: Plans de rencontre en groupe pour les 13 à 32 ans. Une retraite sur les pas d’Abraham et de Sara, entre départ, désirs et relations.
+
 Je veux que tu sois
 ###################
 

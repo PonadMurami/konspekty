@@ -1,3 +1,5 @@
+:description: Konspekt o wierze jako wyborze i szukaniu prawdy: o decyzjach, dużych i małych pytaniach religijnych. Z fragmentem z Mądrości Syracha.
+
 Spotkanie 2. - Dlaczego pytania są ważne?
 *****************************************
 

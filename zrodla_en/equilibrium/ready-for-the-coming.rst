@@ -1,3 +1,5 @@
+:description: Meeting plan on conversion as a lifelong road, on Advent and the Kingdom of God, about daily choices and waiting for the Lord to come.
+
 Meeting 3 - "Ready for the Coming"
 **********************************
 

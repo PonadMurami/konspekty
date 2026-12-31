@@ -1,3 +1,5 @@
+:description: Konspekt o Bogu, który pragnie i tęskni za człowiekiem: Bóg jako Osoba i Jezus Emmanuel. Rozmowa w grupie po nocnej adoracji.
+
 Spotkanie 2. - Stworzyłeś nas bowiem jako skierowanych ku Tobie, Panie
 **********************************************************************
 

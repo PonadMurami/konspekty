@@ -1,3 +1,5 @@
+:description: Guion sobre el servicio y la misericordia: el vino nuevo de Mc 2,18-22, los valores, Cristo Siervo y salir de la zona de confort.
+
 Encuentro 2. - Más ser que tener
 ********************************
 

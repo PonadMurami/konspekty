@@ -1,3 +1,5 @@
+:description: Encuentro de grupo tras el Vía Crucis: compartir lo vivido, hablar del camino que recorrió Jesús y prepararse para el sacramento de la penitencia.
+
 Encuentro 3. - A ti, Adán, te ordeno: ¡Despierta, tú que duermes!
 ******************************************************************
 

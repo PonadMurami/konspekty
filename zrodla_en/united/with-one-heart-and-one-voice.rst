@@ -1,3 +1,5 @@
+:description: A first online small group meeting: ground rules, getting acquainted, signatures for a letter of unity, talking about letters and prayer.
+
 Meeting 1. - “With one heart and one voice”
 *******************************************
 

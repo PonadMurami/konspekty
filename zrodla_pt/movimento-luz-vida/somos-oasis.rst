@@ -1,3 +1,5 @@
+:description: Primeiro encontro sobre a comunidade como dom: o que lhe devemos e o que é uma conversa verdadeira, com Martin Buber e Heb 10,23-25.
+
 Encontro 1. - Somos Oásis!
 **************************
 

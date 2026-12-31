@@ -1,3 +1,5 @@
+:description: Spotkanie w grupie o motywacjach, które stoją za naszymi wyborami. Ze skojarzeniami wokół słów wybór i wybrany oraz analizą własnych decyzji.
+
 Spotkanie 2. - Etapy podejmowania decyzji – czym się kieruję?
 *************************************************************
 

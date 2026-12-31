@@ -1,3 +1,5 @@
+:description: Cykl konspektów spotkań w grupach na rekolekcje otwarte dla dorosłych i dzieci. Tematem są otwartość i jedność w podzielonym świecie i Kościele.
+
 Drzwi Otwarte
 #############
 

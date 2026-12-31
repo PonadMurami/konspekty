@@ -1,3 +1,5 @@
+:description: Three meeting plans on the Eucharist as encounter, food and union, for parish Oasis groups, from pre-Oasis to formation before the third degree.
+
 Eucharist
 #########
 

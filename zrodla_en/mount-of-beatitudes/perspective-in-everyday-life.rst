@@ -1,3 +1,5 @@
+:description: A first group meeting on changing perspective in daily life: getting to know each other, practical exercises, discussion and John 8:1-11.
+
 Meeting 1 — Perspective in everyday life
 ****************************************
 

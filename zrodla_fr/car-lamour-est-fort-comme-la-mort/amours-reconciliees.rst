@@ -1,3 +1,5 @@
+:description: Rencontre sur le Cantique des cantiques : l’amour de Dieu, agapè et éros, la place du corps dans l’amour et le don libre de deux personnes.
+
 Rencontre 2. - Amours "réconciliées"
 ************************************
 

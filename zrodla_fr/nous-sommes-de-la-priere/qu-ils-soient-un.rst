@@ -1,3 +1,5 @@
+:description: Rencontre en petit groupe sur l’unité à partir de Jn 17,20-26. Elle mène des questions sur l’envoi au partage des prières et des rêves de chacun.
+
 Rencontre 4. - "Qu'ils soient un"
 *********************************
 

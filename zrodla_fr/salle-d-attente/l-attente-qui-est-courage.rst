@@ -1,3 +1,5 @@
+:description: Plan de rencontre sur les doutes et les choix : pourquoi oser décider vaut mieux que rester paralysé et comment attendre les fruits.
+
 Rencontre 2. - L'attente qui est courage
 *****************************************
 

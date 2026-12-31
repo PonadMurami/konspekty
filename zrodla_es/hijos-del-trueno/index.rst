@@ -1,3 +1,5 @@
+:description: Guiones de encuentro para un retiro de Pascua sobre el radicalismo evangélico, en pequeños grupos de adolescentes y jóvenes de 13 a 23 años.
+
 Hijos del Trueno
 #################
 

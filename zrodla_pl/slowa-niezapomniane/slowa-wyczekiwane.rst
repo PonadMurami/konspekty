@@ -1,3 +1,5 @@
+:description: Spotkanie integracyjne z piosenką i dyskusją: jakie słowa chcemy usłyszeć, które nas ranią i na jakie słowa od nas czekają inni.
+
 Spotkanie 1. - Słowa wyczekiwane
 ********************************
 

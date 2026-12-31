@@ -1,3 +1,5 @@
+:description: Guion para grupos sobre lo que distingue un verdadero encuentro de uno cualquiera: relaciones en persona y en la red, dificultades y comunidad.
+
 Encuentro 2. - ¿Qué es un encuentro?
 ************************************
 

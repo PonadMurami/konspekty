@@ -1,3 +1,5 @@
+:description: Rencontre de groupe sur l’ici et maintenant : mon quotidien, mes projets et les changements, avec une chanson et la porte étroite de l’Évangile.
+
 Rencontre 1. - Mon aujourd'hui, grand aujourd'hui
 **************************************************
 

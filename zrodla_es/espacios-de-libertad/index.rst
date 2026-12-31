@@ -1,3 +1,5 @@
+:description: Guiones de encuentro para un retiro de Cuaresma, de 13 a 23 años, sobre la libertad, que no es hacer lo que se quiera, en torno a la Semana Santa.
+
 Espacios de libertad
 ####################
 

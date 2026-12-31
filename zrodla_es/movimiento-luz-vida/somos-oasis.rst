@@ -1,3 +1,5 @@
+:description: Primer encuentro sobre la comunidad como don: qué le debemos y qué es una conversación verdadera, con Martin Buber y Hb 10,23-25.
+
 Encuentro 1. - ¡Somos Oasis!
 *****************************
 

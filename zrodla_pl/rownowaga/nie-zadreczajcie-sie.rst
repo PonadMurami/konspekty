@@ -1,3 +1,5 @@
+:description: Konspekt pierwszego spotkania o tym, ile czasu zajmują nam sprawy drugorzędne i co na to Jezus. Z ćwiczeniem i fragmentem z Ewangelii św. Łukasza.
+
 Spotkanie 1. - "Nie zadręczajcie się"
 *************************************
 

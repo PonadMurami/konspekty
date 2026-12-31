@@ -1,3 +1,5 @@
+:description: Três guiões para um primeiro retiro assente no encontro de Zaqueu com Jesus, para jovens e universitários fora do Movimento Luz-Vida.
+
 Sobre os muros
 ##############
 

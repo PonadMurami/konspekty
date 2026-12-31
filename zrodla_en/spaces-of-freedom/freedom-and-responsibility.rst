@@ -1,3 +1,5 @@
+:description: A sharing meeting on the cost of freedom and the responsibility it brings, with quotations from Józef Tischner, Camus and Dostoevsky.
+
 Meeting 4. - Freedom and Responsibility
 ****************************************
 

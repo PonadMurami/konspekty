@@ -1,3 +1,5 @@
+:description: Encontro de grupo sobre dois tipos de abertura, a humana e a que vem de Deus, que prepara os participantes para a celebração do Effatá.
+
 Encontro 2. - Abertura sobrenatural
 ************************************
 

@@ -1,3 +1,5 @@
+:description: Guião sobre dúvidas e decisões: porque uma escolha corajosa pode ser melhor que a paralisia e como aprender a esperar pelos frutos.
+
 Encontro 2 - A espera que é coragem
 *************************************
 

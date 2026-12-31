@@ -1,3 +1,5 @@
+:description: Group meeting on the results of our choices, the doubt that follows a decision and taking responsibility for it, with the parable of the talents.
+
 Meeting 3 - "CONSEQUENCES!!!" or Simply "Consequences"?
 ***************************************************************
 

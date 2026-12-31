@@ -1,3 +1,5 @@
+:description: Plans de rencontre pour une retraite de Carême, de 13 à 23 ans, sur la liberté, qui n’est pas le bon plaisir, à la lumière de la Semaine sainte.
+
 Espaces de liberté
 ##################
 

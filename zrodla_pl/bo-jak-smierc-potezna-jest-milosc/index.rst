@@ -1,3 +1,5 @@
+:description: Cykl dwóch konspektów rekolekcji o miłości, opartych w całości na Pieśni nad Pieśniami, dla wspólnot Ruchu Światło-Życie i zaproszonych gości.
+
 Bo jak śmierć potężna jest miłość
 #################################
 

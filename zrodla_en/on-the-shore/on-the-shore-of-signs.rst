@@ -1,3 +1,5 @@
+:description: A group meeting on questions and decisions in faith: Thomas asking about the way in John’s Gospel, the Holy Spirit and the sacrament of Confirmation.
+
 Meeting 2 — "On the Shore of Signs"
 *************************************
 

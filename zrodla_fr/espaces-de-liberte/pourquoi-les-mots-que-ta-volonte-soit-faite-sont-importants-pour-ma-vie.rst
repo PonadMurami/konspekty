@@ -1,3 +1,5 @@
+:description: Quels domaines de la vie est-il difficile de confier à Dieu ? Rencontre sur la liberté et la volonté de Dieu, avec l’épisode du jeune homme riche.
+
 Rencontre 3. - Pourquoi les mots "Que ta volonté soit faite" sont importants pour ma vie ?
 ******************************************************************************************
 

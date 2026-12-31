@@ -1,3 +1,5 @@
+:description: Cuatro guiones de retiro para jóvenes sobre la oración: de la pregunta ¿Qué buscáis?, por la Palabra y el Padrenuestro, hasta la alabanza.
+
 El Glorificado
 ##############
 

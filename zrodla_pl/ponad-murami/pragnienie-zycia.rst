@@ -1,3 +1,5 @@
+:description: Konspekt o pragnieniach i decyzji, by coś zmienić: ciekawość Zacheusza, wyjście ze swoich czterech ścian i przyjęcie Bożej miłości.
+
 Spotkanie 1. - Pragnienie Życia
 *******************************
 

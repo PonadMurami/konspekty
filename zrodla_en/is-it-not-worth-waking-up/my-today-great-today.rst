@@ -1,3 +1,5 @@
+:description: A group meeting on living here and now: how I see my daily life, plans and changes, with a song about today and the narrow gate from the Gospel.
+
 Meeting 1 — My Today, Great Today
 *********************************
 

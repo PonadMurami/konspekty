@@ -1,3 +1,5 @@
+:description: ¿Cómo leer la Biblia como Palabra viva? Encuentro sobre el papel de las preguntas, 1 Co 2,6-16 y una interpretación que dura toda la vida.
+
 Encuentro 2. - Entonces se les abrieron los ojos
 ************************************************
 

@@ -1,3 +1,5 @@
+:description: Cómo nacieron nuestros guiones de encuentros y retiros en Babice, cerca de Racibórz, y por qué los compartimos. Prólogo para animadores.
+
 Introducción
 ************
 

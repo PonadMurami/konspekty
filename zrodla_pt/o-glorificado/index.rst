@@ -1,3 +1,5 @@
+:description: Quatro guiões de retiro para jovens sobre a oração: da pergunta Que procurais?, pela Palavra e pelo Pai-Nosso, até ao louvor de Deus.
+
 O Glorificado
 #############
 

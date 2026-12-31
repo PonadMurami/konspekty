@@ -1,3 +1,5 @@
+:description: A short meeting plan on desires: what they are, what people long for today and how even small desires can point beyond this earthly life.
+
 Meeting 1. - Our Heart is Restless
 ***********************************
 

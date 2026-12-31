@@ -1,3 +1,5 @@
+:description: A meeting plan on the disciples behind locked doors (John 20:19-23) and on us: fear, disappointment in faith and the faith we long for.
+
 Meeting 2. - People of the Upper Room
 *************************************
 
